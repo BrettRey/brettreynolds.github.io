@@ -4,7 +4,7 @@ Wilhelm von Humboldt · developing English translation
 
 English-reading review completed; German fidelity remains provisional.
 
-Edition snapshot: 005c28a87b6f092892674c9c4153558fde901f73
+Edition snapshot: fdc03661981f8ac3ff55f2e20e6699b2cd23ecf5
 
 Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-translation
 
@@ -56,7 +56,7 @@ Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-tr
 
 [^thought-other-forms]: The German leaves the noun unexpressed. *Forms* is supplied from the preceding *fixed form*; ‘thoughts’ is also possible. (Trans.)
 
-[^period]: A *period* here means ‘an extended, articulated sentence’, rather than ‘a full stop’. *Periodenbau* concerns its construction or structure. (Trans.)
+[^period]: A *period* (*Periode*) is the grammatical whole of a stretch of connected discourse. In §§136–137 Humboldt gives the *sentence* (*Satz*) its unity through the relations of thought among its parts. The period also has the unity given by the language’s way of expressing those relations. (Trans.)
 
 [^basic-sounds]: *Basic sounds* (*Grundlaute*) leaves open whether elementary speech sounds or root-like sound formations are in view; it is not a substitution of the modern term *phonemes*. (Trans.)
 

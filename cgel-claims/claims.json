@@ -3,9 +3,9 @@
   "author": "Brett Reynolds",
   "url": "https://brettreynolds.ca/cgel-claims/",
   "snapshot": {
-    "date": "2026-11-20",
+    "date": "2026-12-01",
     "commit": "92eaeb3",
-    "dirty_data": false
+    "dirty_data": true
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
   "labels": {
@@ -26,7 +26,7 @@
     },
     {
       "heading": "Selection and scope",
-      "text": "The first audit reviewed all 20 numbered sections of Chapter 5. Three cross-chapter follow-ups (CG-0058–0060) test claims from Chapters 14 and 19 against other passages and usage data. The catalogue includes positive controls and known errata. Its proportions cannot estimate a chapter-wide error rate. CG-0063–0105 come from a section-by-section error sweep on 19 November 2026. CG-0103–0104 correct references to Chapter 5 printed in Chapters 6 and 15. CG-0106–0111 test lexical claims against the Oxford English Dictionary. CG-0112–0176 come from a section-by-section audit of Chapter 8, The clause: adjuncts, on 20 November 2026. Leads that no source yet supports were left out. CG-0170–0176 record errors in other chapters found during that audit: four references into Chapter 8, a misnumbered example, a wrong reference and two misprints. CG-0177, found while the list of errata for the authors was being checked, turned out to be in the authors’ errata already."
+      "text": "The first audit reviewed all 20 numbered sections of Chapter 5. Three cross-chapter follow-ups (CG-0058–0060) test claims from Chapters 14 and 19 against other passages and usage data. The catalogue includes positive controls and known errata. Its proportions cannot estimate a chapter-wide error rate. CG-0063–0105 come from a section-by-section error sweep on 19 November 2026. CG-0103–0104 correct references to Chapter 5 printed in Chapters 6 and 15. CG-0106–0111 test lexical claims against the Oxford English Dictionary. CG-0112–0176 come from a section-by-section audit of Chapter 8, The clause: adjuncts, on 20 November 2026. Leads that no source yet supports were left out. CG-0170–0176 record errors in other chapters found during that audit: four references into Chapter 8, a misnumbered example, a wrong reference and two misprints. CG-0177, found while the list of errata for the authors was being checked, turned out to be in the authors’ errata already. CG-0178–0191 come from the Chapter 7 audit on 1 December 2026. That audit also added evidence to CG-0049."
     },
     {
       "heading": "Editorial assessments",
@@ -62,19 +62,20 @@
       "id": "CG-0049",
       "topic": "Participants introduced by nominal <i>by</i>",
       "assessment": "Correction",
+      "reviewed": false,
       "cgel": {
         "chapter": 5,
         "section": "16.5.3",
         "page": 476
       },
-      "claim": "CGEL limits nominal <i>by</i>-obliques to agents and uses that limit in its argument against voice in NPs.",
-      "evidence_summary": "Bruening’s receipt example makes Gift Processing the recipient of a form. In the advance-knowledge example the investors are the people who knew about the attacks. The latter state can hold without the investors doing anything. Neither <i>by</i>-phrase gives a place, instrument or time.",
+      "claim": "CGEL limits nominal <i>by</i>-obliques to agents and uses that limit in its argument against voice in NPs. Chapter 7 repeats the restriction and stars an example with <i>hatred</i>.",
+      "evidence_summary": "Bruening’s receipt example makes Gift Processing the recipient of a form. In the advance-knowledge example the investors are the people who knew about the attacks. Beck’s 2000 thesis uses <i>the persistent hatred of the Jews by Christians</i>, with the same head and sequence of dependents as CGEL’s starred Chapter 7 example.",
       "finding": "The examples defeat the agent-only premise in reason (c). Reasons (a) and (b) still stand: nominal forms lack the active/passive contrast, and a single nominal can express both participants as obliques. These data alone do not decide nominal voice.",
       "semantic_inference": true,
       "condition": "Necessary",
       "internal_tension": true,
-      "related": "227–228, 476 [57–58]",
-      "proposed_wording": "The nominal head constrains which participant can be expressed in a <i>by</i>-phrase. Attested possibilities include the agent of a conquest, the recipient in a receipt event, the experiencer of a perception, and the holder of knowledge.",
+      "related": "227–228, 476 [57–58], 655 §6.2 following [9]",
+      "proposed_wording": "The nominal head constrains which participant can be expressed in a <i>by</i>-phrase. Attested possibilities include the agent of a conquest, the recipient in a receipt event, the experiencer of a perception or an attitude such as hatred, and the holder of knowledge.",
       "traditional_parallel": "Pp. 227–228 separate subject function from typical agenthood. P. 476 uses an agent-only contrast as one argument about nominal voice. Bruening removes that empirical contrast. Showing a double standard would also require holding the competing structural diagnostics constant.",
       "inference": "Must the <i>by</i>-phrase of an event or state nominal denote an agent?",
       "family": "Genitives, nominal arguments and subjecthood",
@@ -105,6 +106,15 @@
           "example": "The title combines the nominal “<i>perception of rhythmic units in speech</i>” with “<i>by infants and adults</i>”. The abstract identifies the people who perceived the stimuli.",
           "establishes": "Independent attestation of experiencers with nominal <i>by</i>. The article is a source for the wording of its title.",
           "locator": "Article title and abstract. The title predates CGEL."
+        },
+        {
+          "role": "Attestation",
+          "source": "James Samuel Beck (2000). The Anabaptists and the Jews.",
+          "url": "https://www.collectionscanada.gc.ca/obj/s4/f2/dsk2/ftp03/MQ57445.pdf#page=74",
+          "passage": "Chapter 7, §6.2, p. 655, following [9]. The book accepts <i>The boss was hated by everyone</i> and stars <i>the hatred of the boss by everyone</i>.",
+          "example": "<i>the persistent hatred of the Jews by Christians</i> occurs as the complement of <i>with</i> following <i>was compared</i>. The <i>of</i>-phrase gives the target of the attitude and the <i>by</i>-phrase gives the experiencers.",
+          "establishes": "An attestation predating CGEL with the same nominal head and order of dependents as its starred example.",
+          "locator": "Printed p. 68, PDF p. 74."
         },
         {
           "role": "Audit note",
@@ -6680,6 +6690,599 @@
         }
       ],
       "url": "https://brettreynolds.ca/cgel-claims/CG-0177/"
+    },
+    {
+      "id": "CG-0178",
+      "topic": "Comparative <i>than</i> and the adjunct criterion",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "2.1",
+        "page": 603
+      },
+      "claim": "The overview in the second display numbered [9] says that every preposition can head a non-predicative adjunct.",
+      "evidence_summary": "Chapter 7 p. 654 [5] treats comparative <i>than</i> as heading only complements. Chapter 13 p. 1106 likewise treats the standard phrase as a complement.",
+      "finding": "The universal in the overview needs an exception under the book’s own analysis of comparative <i>than</i>.",
+      "semantic_inference": false,
+      "condition": "Necessary",
+      "internal_tension": true,
+      "related": "603 [second 9ii], 654 [5], 1106",
+      "proposed_wording": "Prepositions generally head phrases that can function as non-predicative adjuncts. Comparative <i>than</i> is an exception.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §2.1, p. 603.",
+          "example": "Chapter 7 p. 654 [5] treats comparative <i>than</i> as heading only complements. Chapter 13 p. 1106 likewise treats the standard phrase as a complement.",
+          "establishes": "The universal in the overview needs an exception under the book’s own analysis of comparative <i>than</i>.",
+          "locator": "Entry for p. 603.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0178/"
+    },
+    {
+      "id": "CG-0179",
+      "topic": "Clause complements of <i>given</i> and <i>granted</i>",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "2.3",
+        "page": 611
+      },
+      "claim": "The summary after [24] says that, apart from the use of <i>to</i> and <i>for</i> marked there, the complements must be NPs.",
+      "evidence_summary": "The next paragraph and Chapter 11 p. 971 [58] give clause complements of <i>given</i> and <i>granted</i>. Both heads appear unmarked in [24].",
+      "finding": "The summary needs to register both clause-taking uses already described in the book.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": true,
+      "related": "611 [24], 971 [58]",
+      "proposed_wording": "Explicitly allow declarative content clauses with <i>given</i> and <i>granted</i>.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §2.3, p. 611.",
+          "example": "The next paragraph and Chapter 11 p. 971 [58] give clause complements of <i>given</i> and <i>granted</i>. Both heads appear unmarked in [24].",
+          "establishes": "The summary needs to register both clause-taking uses already described in the book.",
+          "locator": "Entry for p. 611.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0179/"
+    },
+    {
+      "id": "CG-0180",
+      "topic": "Locative <i>underfoot</i> as a complement",
+      "assessment": "Correction",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "2.4(c)",
+        "page": 615
+      },
+      "claim": "The chapter says that <i>underfoot</i> does not occur as a locative complement.",
+      "evidence_summary": "<i>Toys and books were always underfoot</i> occurs in a description of the physical clutter in shared living space.",
+      "finding": "The spatial use occurs in the same post-<i>be</i> environment as other locative complements. Goal use requires separate evidence.",
+      "semantic_inference": true,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "614–615 [30]",
+      "proposed_wording": "Include locative complements of <i>be</i> among the uses of <i>underfoot</i>.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §2.4(c), p. 615.",
+          "example": "<i>Toys and books were always underfoot</i> occurs in a description of the physical clutter in shared living space.",
+          "establishes": "The spatial use occurs in the same post-<i>be</i> environment as other locative complements. Goal use requires separate evidence.",
+          "locator": "Entry for p. 615.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "The Atlantic (December 2021), family essay on divorce and parenting.",
+          "url": "https://www.theatlantic.com/family/archive/2021/12/divorce-parenting/621054/",
+          "passage": "Chapter 7, §2.4(c), p. 615.",
+          "example": "<i>Toys and books were always underfoot.</i>",
+          "establishes": "A spatial complement of <i>be</i>.",
+          "locator": "The description of toys and books in the living space."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0180/"
+    },
+    {
+      "id": "CG-0181",
+      "topic": "Adverb complements and the preference use of <i>rather</i>",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "2.4",
+        "page": 617
+      },
+      "claim": "Chapter 7 says that adverbs which license complements have the suffix <i>-ly</i> and that adverb complements are never obligatory.",
+      "evidence_summary": "Chapter 6 p. 571 limits the suffix claim to direct complements and p. 572 [8ii] illustrates indirect licensing with <i>harder than he does</i>. Chapter 13 p. 1128 [21] requires the <i>than</i>-complement in the preference construction. Chapter 15 p. 1317 analyzes <i>rather</i> as an adverb in that frontable use.",
+      "finding": "On CGEL’s analysis, preference <i>rather</i> is an exception to both Chapter 7 generalizations.",
+      "semantic_inference": false,
+      "condition": "Necessary",
+      "internal_tension": true,
+      "related": "571–572 [8ii], 617, 1128 [21], 1317 [71]",
+      "proposed_wording": "Distinguish direct and indirect licensing and explicitly allow the obligatory <i>than</i>-complement of preference <i>rather</i>.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §2.4, p. 617.",
+          "example": "Chapter 6 p. 571 limits the suffix claim to direct complements and p. 572 [8ii] illustrates indirect licensing with <i>harder than he does</i>. Chapter 13 p. 1128 [21] requires the <i>than</i>-complement in the preference construction. Chapter 15 p. 1317 analyzes <i>rather</i> as an adverb in that frontable use.",
+          "establishes": "On CGEL’s analysis, preference <i>rather</i> is an exception to both Chapter 7 generalizations.",
+          "locator": "Entry for p. 617.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0181/"
+    },
+    {
+      "id": "CG-0182",
+      "topic": "Noun modification in <i>in search of</i> and <i>by dint of</i>",
+      "assessment": "Correction",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "3.1",
+        "page": 619
+      },
+      "claim": "The chapter treats noun premodification in these two expressions as unavailable in [6iii] and [7iii].",
+      "evidence_summary": "<i>In desperate search of</i> appears in published prose before and after CGEL. The exact starred sequence <i>by pure dint of effort</i> is recorded from a news corpus.",
+      "finding": "Both expressions admit the attested modifiers. What the resulting strings show about constituency is a separate question.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "618–619 [4], [6iii], [7iii]",
+      "proposed_wording": "Qualify the restriction and include the attested modifiers <i>desperate</i> and <i>pure</i>.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §3.1, p. 619.",
+          "example": "<i>In desperate search of</i> appears in published prose before and after CGEL. The exact starred sequence <i>by pure dint of effort</i> is recorded from a news corpus.",
+          "establishes": "Both expressions admit the attested modifiers. What the resulting strings show about constituency is a separate question.",
+          "locator": "Entry for p. 619.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "The Observer (12 September 1980).",
+          "url": "https://archives.nd.edu/Observer/v15/1980-09-12_v15_016.pdf#page=15",
+          "passage": "Chapter 7, §3.1, p. 619.",
+          "example": "<i>In desperate search of Alabama tickets.</i>",
+          "establishes": "Adjective premodification before CGEL.",
+          "locator": "Issue page 15, notice for tickets."
+        },
+        {
+          "role": "Attestation",
+          "source": "The Guardian (4 February 2014), Fulham v Sheffield United live coverage.",
+          "url": "https://www.theguardian.com/football/blog/2014/feb/04/fulham-v-sheffield-united-fa-cup-mbm",
+          "passage": "Chapter 7, §3.1, p. 619.",
+          "example": "<i>in desperate search of entertainment</i>",
+          "establishes": "An independent attestation of premodification.",
+          "locator": "Match commentary."
+        },
+        {
+          "role": "Attestation",
+          "source": "Susanne Z. Riehemann (2001). A Constructional Approach to Idioms and Word Formation. Stanford University dissertation.",
+          "url": "https://mally.stanford.edu/~sr/sr-diss.pdf#page=42",
+          "passage": "Chapter 7, §3.1, p. 619.",
+          "example": "<i>by pure dint of effort</i>",
+          "establishes": "The exact sequence tested in CGEL.",
+          "locator": "Printed p. 28, example (23a), from the North American News Text Corpus."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0182/"
+    },
+    {
+      "id": "CG-0183",
+      "topic": "<i>In league with</i> in the PP-fronting inventory",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "3.1",
+        "page": 622
+      },
+      "claim": "The list following [13] purports to give the expressions from [4] that allow PP fronting.",
+      "evidence_summary": "[13] illustrates the pattern with <i>with whom he was in league</i>. The expression is in [4] on p. 618 and absent from the inventory on p. 622.",
+      "finding": "An exhaustive list includes the expression used to illustrate the construction.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": true,
+      "related": "618 [4], 622 [13]",
+      "proposed_wording": "Add <i>in league with</i>, or introduce the entries as additional examples.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §3.1, p. 622.",
+          "example": "[13] illustrates the pattern with <i>with whom he was in league</i>. The expression is in [4] on p. 618 and absent from the inventory on p. 622.",
+          "establishes": "An exhaustive list includes the expression used to illustrate the construction.",
+          "locator": "Entry for p. 622.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0183/"
+    },
+    {
+      "id": "CG-0184",
+      "topic": "Preposition stranding after <i>who ever</i> in an elliptical question",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "4.1",
+        "page": 630
+      },
+      "claim": "The restriction after [12] rules out stranding in an elliptical interrogative when its interrogative phrase consists of more than one word.",
+      "evidence_summary": "Chapter 17 p. 1541 allows <i>Who ever to?</i> and identifies a narrower restriction when the interrogative word is a determiner.",
+      "finding": "The generalization should allow the <i>who ever</i> construction. The rejection of <i>Which tutor with?</i> is compatible with the narrower condition.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": true,
+      "related": "630 [12], 1541 [77]",
+      "proposed_wording": "State the restriction in terms of an interrogative determiner, as in Chapter 17.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §4.1, p. 630.",
+          "example": "Chapter 17 p. 1541 allows <i>Who ever to?</i> and identifies a narrower restriction when the interrogative word is a determiner.",
+          "establishes": "The generalization should allow the <i>who ever</i> construction. The rejection of <i>Which tutor with?</i> is compatible with the narrower condition.",
+          "locator": "Entry for p. 630.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0184/"
+    },
+    {
+      "id": "CG-0185",
+      "topic": "Predicative preposing with <i>although</i>",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "4.4",
+        "page": 634
+      },
+      "claim": "The chapter gives a star to preposed predicative material with <i>although</i> in the pattern discussed after [21iib].",
+      "evidence_summary": "<i>Strange although it may seem</i> occurs in a Glasgow dissertation printed in 1971.",
+      "finding": "This construction is available at least in the <i>strange</i> plus <i>seem</i> frame. The attestation leaves the exact judgment for <i>incredible</i> open.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "634 [21iib]",
+      "proposed_wording": "Recognize predicative preposing with <i>although</i> in the attested <i>strange</i> plus <i>seem</i> frame.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §4.4, p. 634.",
+          "example": "<i>Strange although it may seem</i> occurs in a Glasgow dissertation printed in 1971.",
+          "establishes": "This construction is available at least in the <i>strange</i> plus <i>seem</i> frame. The attestation leaves the exact judgment for <i>incredible</i> open.",
+          "locator": "Entry for p. 634.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Millar (1971), University of Glasgow doctoral dissertation.",
+          "url": "https://theses.gla.ac.uk/72751/1/10647025.pdf#page=109",
+          "passage": "Chapter 7, §4.4, p. 634.",
+          "example": "<i>Strange although it may seem</i>",
+          "establishes": "An attestation with a fronted predicative adjective before concessive <i>although</i>.",
+          "locator": "Printed p. 94."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0185/"
+    },
+    {
+      "id": "CG-0186",
+      "topic": "Status of goal <i>to under</i> after motion verbs",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "5.1(c)",
+        "page": 640
+      },
+      "claim": "Chapter 7 says that overt goal <i>to</i> is generally avoided in the <i>crawl</i> example. Chapter 4 says it cannot be added in the parallel <i>slip</i> example.",
+      "evidence_summary": "P. 640 marks <i>He crawled to under the bed</i> with a question mark. P. 258 stars <i>Ed slipped to under the car</i>. P. 640 separately accepts <i>moved to across the river</i>.",
+      "finding": "The descriptions differ in strength. The examples use different verbs, so the precise distribution of marked goal <i>to</i> calls for testing.",
+      "semantic_inference": true,
+      "condition": "Distributional restriction",
+      "internal_tension": true,
+      "related": "258 §5.2, 640 §5.1(c), 686",
+      "proposed_wording": "Say where overt <i>to</i> is disfavoured and give the status of each motion-verb frame explicitly.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §5.1(c), p. 640.",
+          "example": "P. 640 marks <i>He crawled to under the bed</i> with a question mark. P. 258 stars <i>Ed slipped to under the car</i>. P. 640 separately accepts <i>moved to across the river</i>.",
+          "establishes": "The descriptions differ in strength. The examples use different verbs, so the precise distribution of marked goal <i>to</i> calls for testing.",
+          "locator": "Entry for p. 640.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0186/"
+    },
+    {
+      "id": "CG-0187",
+      "topic": "Colloquial <i>blood all on my shirt</i>",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "5.2(e)",
+        "page": 645
+      },
+      "claim": "CGEL stars <i>He had blood all on his shirt</i> in its discussion of PP modifiers.",
+      "evidence_summary": "A Santa Barbara Corpus speaker produces the first-person equivalent as a single intonation unit while explaining where the blood went.",
+      "finding": "The whole string is available in colloquial conversation. The attestation leaves the attachment of <i>all</i> open.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "645 §5.2(e)",
+      "proposed_wording": "Qualify the example’s status for colloquial usage and state any attachment claim separately.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §5.2(e), p. 645.",
+          "example": "A Santa Barbara Corpus speaker produces the first-person equivalent as a single intonation unit while explaining where the blood went.",
+          "establishes": "The whole string is available in colloquial conversation. The attestation leaves the attachment of <i>all</i> open.",
+          "locator": "Entry for p. 645.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Santa Barbara Corpus of Spoken American English, conversation SBC036.",
+          "url": "https://www.linguistics.ucsb.edu/sites/default/files/sitefiles/research/SBC/SBC036.trn",
+          "passage": "Chapter 7, §5.2(e), p. 645.",
+          "example": "<i>and I had blood all on my shirt</i>",
+          "establishes": "A naturally occurring use closely matching the starred example.",
+          "locator": "Marie, 371.742–372.862 seconds."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0187/"
+    },
+    {
+      "id": "CG-0188",
+      "topic": "A finger <i>in a ring</i> when the ring confines it",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "6.1",
+        "page": 650
+      },
+      "claim": "The discussion of functional containment says that a foot can be <i>in a stirrup</i> but a finger is not described as <i>in a ring</i>.",
+      "evidence_summary": "A report about emergency workers removing a ring describes <i>her finger stuck in a ring</i> and locates the ring <i>on</i> the finger in its headline.",
+      "finding": "Both locative descriptions occur. Describing the finger as confined favours the overtly attested <i>in</i> wording in this context. The use with <i>stuck</i> leaves ordinary unmodified uses open.",
+      "semantic_inference": true,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "650 §6.1",
+      "proposed_wording": "Use the ring example to illustrate the preference for <i>on</i> when locating jewellery. Allow <i>in</i> when the finger’s confinement is at issue.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §6.1, p. 650.",
+          "example": "A report about emergency workers removing a ring describes <i>her finger stuck in a ring</i> and locates the ring <i>on</i> the finger in its headline.",
+          "establishes": "Both locative descriptions occur. Describing the finger as confined favours the overtly attested <i>in</i> wording in this context. The use with <i>stuck</i> leaves ordinary unmodified uses open.",
+          "locator": "Entry for p. 650.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Khaleej Times (2018), Ring stuck on woman’s finger: Ajman Civil Defence to the rescue.",
+          "url": "https://www.khaleejtimes.com/uae/ring-stuck-on-womans-finger-ajman-civil-defence-to-the-rescue",
+          "passage": "Chapter 7, §6.1, p. 650.",
+          "example": "<i>her finger stuck in a ring</i>",
+          "establishes": "The same report has both locative descriptions.",
+          "locator": "Headline and opening description of the incident."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0188/"
+    },
+    {
+      "id": "CG-0189",
+      "topic": "Success with conative <i>at</i>",
+      "assessment": "Textual mismatch",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "6.2",
+        "page": 654
+      },
+      "claim": "Chapter 7 says of conative <i>at</i> that the action was aimed or attempted but unsuccessful.",
+      "evidence_summary": "Chapter 4 p. 298 treats failure as an implicature. In a New York appellate opinion, the same report describes a shot directed <i>at</i> a victim and says that it hit him.",
+      "finding": "A successful outcome is compatible with the conative phrasing. The Chapter 4 formulation captures that compatibility.",
+      "semantic_inference": true,
+      "condition": "Necessary",
+      "internal_tension": true,
+      "related": "298 §8.1.1, 654 [8]",
+      "proposed_wording": "Say that this construction can suggest an unsuccessful outcome, with the outcome resolved by context.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Audit note",
+          "source": "Chapter 7 audit, 1 December 2026",
+          "url": null,
+          "passage": "Chapter 7, §6.2, p. 654.",
+          "example": "Chapter 4 p. 298 treats failure as an implicature. In a New York appellate opinion, the same report describes a shot directed <i>at</i> a victim and says that it hit him.",
+          "establishes": "A successful outcome is compatible with the conative phrasing. The Chapter 4 formulation captures that compatibility.",
+          "locator": "Entry for p. 654.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "People v Atkinson (2005 NY Slip Op 06038), New York Appellate Division.",
+          "url": "https://www.nycourts.gov/Reporter/3dseries/2005/2005_06038.htm",
+          "passage": "Chapter 7, §6.2, p. 654.",
+          "example": "The opinion says the defendant shot <i>at</i> the victim and hit him.",
+          "establishes": "A reported use compatible with a successful outcome.",
+          "locator": "Statement of the facts."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0189/"
+    },
+    {
+      "id": "CG-0190",
+      "topic": "Misprints and references in Chapter 7",
+      "assessment": "Production error",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "various",
+        "page": "613–655"
+      },
+      "claim": "Seven production corrections in the audited printing.",
+      "evidence_summary": "The affected items are two misspellings, a misprinted section reference, an example range, two identical running heads, a table introduction and an example pointer.",
+      "finding": "The corresponding examples, headings and surrounding text give the intended readings.",
+      "semantic_inference": false,
+      "condition": "None",
+      "internal_tension": false,
+      "related": "613, 614, 628, 642, 643, 645, 649, 655",
+      "proposed_wording": "Apply the seven repairs listed below.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 613 §2.4(a), prose after [27].",
+          "example": "<i>nothwithstanding</i>",
+          "establishes": "Read <i>notwithstanding</i>, as in [27].",
+          "locator": "613 §2.4(a)",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 614 §2.4(c), cross-reference to p. 631 [16iib].",
+          "example": "§4 .2",
+          "establishes": "Read §4.2, the section containing [16iib].",
+          "locator": "614 §2.4(c)",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 628 §4.1 [5i] and [5ii].",
+          "example": "<i>grafitti artists</i>",
+          "establishes": "Read <i>graffiti artists</i> in both examples, as on p. 629.",
+          "locator": "628 §4.1 [5i] and [5ii]",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 642 §5.1(g), between [21] and [22].",
+          "example": "[22i–xi]",
+          "establishes": "Read [22i–xii], including the pair [21xii] and [22xii].",
+          "locator": "642 §5.1(g)",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 643 and 645, running heads.",
+          "example": "§.5.2",
+          "establishes": "Read §5.2, as in the section heading.",
+          "locator": "643 and 645",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 649 §6.1, prose before [3].",
+          "example": "static uses of <i>off</i> and <i>on</i>",
+          "establishes": "Read static uses of <i>off</i> and <i>out</i>, as on p. 648 and in [3].",
+          "locator": "649 §6.1",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Page check",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "passage": "Printed p. 655 §6.2, prose after [9] before the starred <i>hatred</i> example.",
+          "example": "[iib]",
+          "establishes": "Read [iia], the hated-boss clause. The next [iib] correctly refers to the Calvino example.",
+          "locator": "655 §6.2",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0190/"
+    },
+    {
+      "id": "CG-0191",
+      "topic": "Stranded <i>under</i> in <i>out from under</i>",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 7,
+        "section": "4.1",
+        "page": 630
+      },
+      "claim": "The prose accompanying [10] rules out stranding <i>under</i> when its PP is the complement of <i>from</i>.",
+      "evidence_summary": "In a 1998 oral history, Marilyn Holmes asks <i>What rock did she crawl out from under?</i>",
+      "finding": "The idiomatic frame with <i>out</i> licenses stranding. The printed example uses a literal source and lacks <i>out</i>, so its status is a separate matter.",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "related": "630 [10]",
+      "proposed_wording": "Allow stranding in the attested <i>crawl out from under a rock</i> frame and state the restriction on the literal example separately.",
+      "family": "Prepositions, subordinators and connectives",
+      "evidence": [
+        {
+          "role": "Attestation",
+          "source": "Marilyn Holmes interview, 11 May 1998, Library of Congress.",
+          "url": "https://tile.loc.gov/storage-services/service/mss/mfdip/2004/2004hol08/2004hol08.pdf#page=62",
+          "passage": "Chapter 7, §4.1, p. 630 [10].",
+          "example": "<i>What rock did she crawl out from under?</i>",
+          "establishes": "A natural example of stranded <i>under</i> in the idiomatic frame with <i>out</i>.",
+          "locator": "PDF p. 62."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-0191/"
     }
   ]
 }

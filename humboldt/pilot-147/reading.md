@@ -1,10 +1,10 @@
-# Later sample: passage 147
+# Earlier translation pilot: passage 147
 
 Wilhelm von Humboldt · developing English translation
 
 English-reading review completed; German fidelity remains provisional.
 
-Edition snapshot: 847c25c34c02ad087a4faf731a3c9ec0b7c1e81b
+Edition snapshot: 14ae72707ed226d5918e831dec2903be06ad3f44
 
 Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-translation
 

@@ -1,0 +1,29 @@
+{
+  "id": "CG-0667",
+  "topic": "Some American technical styles put punctuation outside quoted literal strings",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "6",
+    "page": 1755
+  },
+  "claim": "The chapter states the American preference for commas and periods inside closing quotation marks as a rule irrespective of scope.",
+  "finding": "Google’s American developer documentation guide makes a specific exception for quoted keywords and other literal strings. Outside placement preserves the distinction between the exact string and the surrounding punctuation.",
+  "proposed_wording": "State the usual American convention for prose and document the literal-string exception in technical writing.",
+  "related": "p. 1755 §6(d), relative order of punctuation and closing quotation mark",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Editorial convention",
+      "source": "Google developer documentation style guide, Quotation marks",
+      "url": "https://developers.google.com/style/quotation-marks",
+      "locator": "Exception after the comma/period rule",
+      "example": "<i>If you enter \"escape\", the program crashes.</i>"
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-0667/"
+}

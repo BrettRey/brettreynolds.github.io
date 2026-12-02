@@ -1,0 +1,28 @@
+{
+  "id": "CG-0669",
+  "topic": "A soft hyphen specifies a discretionary break even when entered manually",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.2.1",
+    "page": "1759–1760"
+  },
+  "claim": "The explanation distinguishes hard and soft hyphens by keyboard entry versus program insertion.",
+  "finding": "A user can explicitly insert a discretionary soft hyphen. Unicode gives it a character whose display depends on line breaking. A permanent visible hyphen remains part of the written word even when a program generates it.",
+  "proposed_wording": "Define the distinction by whether the break and visible mark are conditional. Describe software insertion as one way to supply a discretionary break.",
+  "related": "pp. 1759–1760 §8.2.1, [2] and discussion",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Encoding standard",
+      "source": "Unicode Standard Annex #14, Unicode Line Breaking Algorithm",
+      "url": "https://www.unicode.org/reports/tr14/#SoftHyphen",
+      "locator": "Section 5.4, Use of Soft Hyphen"
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-0669/"
+}

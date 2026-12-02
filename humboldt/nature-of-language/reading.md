@@ -4,7 +4,7 @@ Wilhelm von Humboldt · developing English translation
 
 English-reading review completed; German fidelity remains provisional.
 
-Edition snapshot: 937d84f40b28756ddff27214941e2d06d1c8d6fb
+Edition snapshot: d0debb81d8d4bfc8670d36271ef3050ce1cace55
 
 Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-translation
 

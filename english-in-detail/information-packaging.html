@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{color-scheme:light;--ink:#191919;--sub:#505050;--accent:#800020;--line:#d3d0cb;--paper:white;--wash:#f7f6f3;--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-size:1em;vertical-align:baseline}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0 0 .7em}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:white;scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.ex-sentence{font-weight:400;line-height:1.27}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:#fbfbfa}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:#c5b4bb;background:#f4eff0}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid #e7e4e0}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:white}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:#6e6e6e;stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:#9b9b9b;stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 16 Information packaging — English in Detail</title><style>@page{@top-left{content:"Chapter 16 Information packaging"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/information-packaging.html"></head><body><div class="frame"><nav class="side" aria-label="Chapter sections"><p class="navtitle">Chapter contents</p><ol><li class="has-subsections"><a href="#presenting-the-same-event">1 Presenting the same event</a><details><summary aria-label="Subsections of 1 Presenting the same event" title="Subsections of 1 Presenting the same event"></summary><ol class="subsections"><li><a href="#what-the-question-leaves-open">1.1 What the question leaves open</a></li><li><a href="#topic-and-focus">1.2 Topic and informational focus</a></li></ol></details></li><li class="has-subsections"><a href="#changing-the-topic">2 Changing the topic</a><details><summary aria-label="Subsections of 2 Changing the topic" title="Subsections of 2 Changing the topic"></summary><ol class="subsections"><li><a href="#carrying-a-question-over">2.1 Carrying a question over to someone or something else</a></li><li><a href="#giving-the-next-clause-a-topic">2.2 Giving the next clause a topic</a></li><li><a href="#initial-np-with-a-pronoun-or-a-gap">2.3 An initial NP with a pronoun or a gap</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="information-packaging">Chapter 16 Information packaging</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#presenting-the-same-event">1 Presenting the same event</a></li><li><a href="#changing-the-topic">2 Changing the topic</a></li></ol></nav>
+<h2 id="presenting-the-same-event"><span class="secno">1 </span>Presenting the same event</h2>
+<h3 id="what-the-question-leaves-open">1.1 What the question leaves open</h3>
+<p>Suppose someone asks <em>What did Amy open?</em> The active in <a class="ref" href="#ex-1.1">[1.1]</a> lets us name Amy first and give the answer at the end. Now suppose someone asks <em>Who opened the gate?</em> The passive in <a class="ref" href="#ex-1.2">[1.2]</a> lets us begin with the gate and give the answer at the end again. The two statements describe the same opening. Each offers a different way of fitting it into the conversation. This is <strong>information packaging</strong>.</p>
+<details class="example has-diagram print-branching" id="ex-1.1" style="--print-tree-width: 353.7px;"><summary><span class="ex-num">[1.1]</span><span class="ex-sentence"><em><span class="u1">Amy</span> opened <span class="u2">the gate</span>.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1"><svg width="393" height="342" viewBox="0 0 393 342" role="img" aria-labelledby="diagram-title-1.1 diagram-desc-1.1"><title id="diagram-title-1.1">Constituent tree for example 1.1</title><desc id="diagram-desc-1.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="139.04313850402832" y1="59" x2="57.492950439453125" y2="81"></line><line class="branch" x1="139.04313850402832" y1="59" x2="220.59332656860352" y2="81"></line><line class="terminal-branch" x1="57.492950439453125" y1="128" x2="57.492950439453125" y2="282"></line><line class="branch" x1="220.59332656860352" y1="128" x2="148.96987915039062" y2="150"></line><line class="branch" x1="220.59332656860352" y1="128" x2="292.2167739868164" y2="150"></line><line class="terminal-branch" x1="148.96987915039062" y1="197" x2="148.96987915039062" y2="282"></line><line class="branch" x1="292.2167739868164" y1="197" x2="243.08580780029297" y2="219"></line><line class="branch" x1="292.2167739868164" y1="197" x2="341.34774017333984" y2="219"></line><line class="terminal-branch" x1="243.08580780029297" y1="266" x2="243.08580780029297" y2="282"></line><line class="terminal-branch" x1="341.34774017333984" y1="266" x2="341.34774017333984" y2="282"></line></g><g><text x="139.04313850402832" y="28" class="category">Clause (declarative,</text><text x="139.04313850402832" y="51" class="category">active)</text><text x="57.492950439453125" y="97" class="relation">Subject:</text><text x="57.492950439453125" y="120" class="category">NP</text><text x="57.492950439453125" y="305" class="word">Amy</text><text x="57.492950439453125" y="324" class="lex">(proper noun)</text><text x="220.59332656860352" y="97" class="relation">Head:</text><text x="220.59332656860352" y="120" class="category">VP</text><text x="148.96987915039062" y="166" class="relation">Head:</text><text x="148.96987915039062" y="189" class="category">V</text><text x="148.96987915039062" y="305" class="word">opened</text><text x="292.2167739868164" y="166" class="relation">Direct object:</text><text x="292.2167739868164" y="189" class="category">NP</text><text x="243.08580780029297" y="235" class="relation">Determiner:</text><text x="243.08580780029297" y="258" class="category">DP</text><text x="243.08580780029297" y="305" class="word">the</text><text x="243.08580780029297" y="324" class="lex">(determinative)</text><text x="341.34774017333984" y="235" class="relation">Head:</text><text x="341.34774017333984" y="258" class="category">nominal</text><text x="341.34774017333984" y="305" class="word">gate</text><text x="341.34774017333984" y="324" class="lex">(noun)</text></g></svg></div><pre class="text"><code>Clause (declarative, active)
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   opened
+   └─ Direct object · NP
+      ├─ Determiner · DP   the (determinative)
+      └─ Head · nominal   gate (noun)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-1.2" style="--print-tree-width: 533.7px;"><summary><span class="ex-num">[1.2]</span><span class="ex-sentence"><em><span class="u2">The gate</span> was opened by <span class="u1">Amy</span>.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2"><svg width="593" height="480" viewBox="0 0 593 480" role="img" aria-labelledby="diagram-title-1.2 diagram-desc-1.2"><title id="diagram-title-1.2">Constituent tree for example 1.2</title><desc id="diagram-desc-1.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="225.77530813217163" y1="59" x2="109.2629165649414" y2="81"></line><line class="branch" x1="225.77530813217163" y1="59" x2="342.28769969940186" y2="81"></line><line class="branch" x1="109.2629165649414" y1="128" x2="60.13195037841797" y2="150"></line><line class="branch" x1="109.2629165649414" y1="128" x2="158.39388275146484" y2="150"></line><line class="terminal-branch" x1="60.13195037841797" y1="197" x2="60.13195037841797" y2="420"></line><line class="terminal-branch" x1="158.39388275146484" y1="197" x2="158.39388275146484" y2="420"></line><line class="branch" x1="342.28769969940186" y1="128" x2="262.2767791748047" y2="150"></line><line class="branch" x1="342.28769969940186" y1="128" x2="422.298620223999" y2="150"></line><line class="terminal-branch" x1="262.2767791748047" y1="197" x2="262.2767791748047" y2="420"></line><line class="branch" x1="422.298620223999" y1="197" x2="422.298620223999" y2="219"></line><line class="branch" x1="422.298620223999" y1="266" x2="362.013671875" y2="288"></line><line class="branch" x1="422.298620223999" y1="266" x2="482.58356857299805" y2="288"></line><line class="terminal-branch" x1="362.013671875" y1="335" x2="362.013671875" y2="420"></line><line class="branch" x1="482.58356857299805" y1="335" x2="439.44359588623047" y2="357"></line><line class="branch" x1="482.58356857299805" y1="335" x2="525.7235412597656" y2="357"></line><line class="terminal-branch" x1="439.44359588623047" y1="404" x2="439.44359588623047" y2="420"></line><line class="terminal-branch" x1="525.7235412597656" y1="404" x2="525.7235412597656" y2="420"></line></g><g><text x="225.77530813217163" y="28" class="category">Clause (declarative,</text><text x="225.77530813217163" y="51" class="category">passive)</text><text x="109.2629165649414" y="97" class="relation">Subject:</text><text x="109.2629165649414" y="120" class="category">NP</text><text x="60.13195037841797" y="166" class="relation">Determiner:</text><text x="60.13195037841797" y="189" class="category">DP</text><text x="60.13195037841797" y="443" class="word">The</text><text x="60.13195037841797" y="462" class="lex">(determinative)</text><text x="158.39388275146484" y="166" class="relation">Head:</text><text x="158.39388275146484" y="189" class="category">nominal</text><text x="158.39388275146484" y="443" class="word">gate</text><text x="158.39388275146484" y="462" class="lex">(noun)</text><text x="342.28769969940186" y="97" class="relation">Head:</text><text x="342.28769969940186" y="120" class="category">VP</text><text x="262.2767791748047" y="166" class="relation">Head:</text><text x="262.2767791748047" y="189" class="category">V</text><text x="262.2767791748047" y="443" class="word">was</text><text x="262.2767791748047" y="462" class="lex">(passive auxiliary)</text><text x="422.298620223999" y="166" class="relation">Complement:</text><text x="422.298620223999" y="189" class="category">past-participial clause</text><text x="422.298620223999" y="235" class="relation">Head:</text><text x="422.298620223999" y="258" class="category">VP</text><text x="362.013671875" y="304" class="relation">Head:</text><text x="362.013671875" y="327" class="category">V</text><text x="362.013671875" y="443" class="word">opened</text><text x="482.58356857299805" y="304" class="relation">Internalised complement:</text><text x="482.58356857299805" y="327" class="category">PP</text><text x="439.44359588623047" y="373" class="relation">Head:</text><text x="439.44359588623047" y="396" class="category">P</text><text x="439.44359588623047" y="443" class="word">by</text><text x="525.7235412597656" y="373" class="relation">Complement:</text><text x="525.7235412597656" y="396" class="category">NP</text><text x="525.7235412597656" y="443" class="word">Amy</text><text x="525.7235412597656" y="462" class="lex">(proper noun)</text></g></svg></div><pre class="text"><code>Clause (declarative, passive)
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · nominal   gate (noun)
+└─ Head · VP
+   ├─ Head · V   was (passive auxiliary)
+   └─ Complement · past-participial clause
+      └─ Head · VP
+         ├─ Head · V   opened
+         └─ Internalised complement · PP
+            ├─ Head · P   by
+            └─ Complement · NP   Amy (proper noun)</code></pre></details>
+
+<p>The underlines follow the two participants across the change of voice. <em>Amy</em> keeps the same role in the event whether the NP functions as subject or as complement of <em>by</em>. The NP referring to the gate changes from direct object to subject. The clause patterns for both voices are set out in <a href="clause-patterns.html#which-participant-is-the-subject">Valency and complementation, §8.1</a>.</p>
+<h3 id="topic-and-focus">1.2 Topic and informational focus</h3>
+<p>The <strong>topic</strong> is what the speaker is talking about. A speaker can mark it explicitly, as in <a href="#changing-the-topic">§2</a>. The <strong>focus</strong> singles out the part of a message presented as especially informative. One way to find the focus in a reply is to ask which words supply the answer. Another is to listen for the strongest stress. After <em>Who opened the gate, Amy or Chi?</em>, we can perfectly well use the active in <a class="ref" href="#ex-1.1">[1.1]</a>, with the strongest stress on <em>Amy</em>. Both people have already been mentioned. What the listener learns is which of them opened it.</p>
+<p>Now suppose we know which gate Chi opened and want the corresponding entry for Amy. We can ask <em>Which gate did Amy open?</em> with the strongest stress on <em>Amy</em>. The interrogative NP <em>which gate</em> marks this as a constituent interrogative. It asks for the gate’s identity. The stress on <em>Amy</em> distinguishes her from Chi. <a href="clause-type.html#questioning-the-subject-or-object">Chapter 10, §2.1</a></p>
+<p><strong>Sources for §1.</strong> The examples are constructed. Reynolds uses two questions about a purchase to separate subject and informational focus in <em>Language Landscapes</em>, ch.&nbsp;14. For familiarity, focus, and the distribution of long passives, see Ward, Birner, and Huddleston (2002), §§2 and 10.2. <a href="https://doi.org/10.1017/9781316423530.017">Ward, Birner, and Huddleston, “Information packaging”</a></p>
+<h2 id="changing-the-topic"><span class="secno">2 </span>Changing the topic</h2>
+<h3 id="carrying-a-question-over">2.1 Carrying a question over to someone or something else</h3>
+<p>Amy and Chi are packing. <em>Everything’s in the bag</em>, Amy says. Chi thinks of one item that Amy hasn’t mentioned.</p>
+<details class="example has-diagram print-branching" id="ex-2.1" style="--print-tree-width: 461.7px;"><summary><span class="ex-num">[2.1]</span><span class="ex-sentence"><em>What about <span class="u1">the spare key</span>?</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1"><svg width="513" height="428" viewBox="0 0 513 428" role="img" aria-labelledby="diagram-title-2.1 diagram-desc-2.1"><title id="diagram-title-2.1">Constituent tree for example 2.1</title><desc id="diagram-desc-2.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="177.82208919525146" y1="59" x2="82.6439208984375" y2="81"></line><line class="branch" x1="177.82208919525146" y1="59" x2="273.00025749206543" y2="81"></line><line class="terminal-branch" x1="82.6439208984375" y1="145" x2="82.6439208984375" y2="368"></line><line class="branch" x1="273.00025749206543" y1="145" x2="194.39881896972656" y2="167"></line><line class="branch" x1="273.00025749206543" y1="145" x2="351.6016960144043" y2="167"></line><line class="terminal-branch" x1="194.39881896972656" y1="214" x2="194.39881896972656" y2="368"></line><line class="branch" x1="351.6016960144043" y1="214" x2="283.6417465209961" y2="236"></line><line class="branch" x1="351.6016960144043" y1="214" x2="419.5616455078125" y2="236"></line><line class="terminal-branch" x1="283.6417465209961" y1="283" x2="283.6417465209961" y2="368"></line><line class="branch" x1="419.5616455078125" y1="283" x2="377.2556686401367" y2="305"></line><line class="branch" x1="419.5616455078125" y1="283" x2="461.8676223754883" y2="305"></line><line class="terminal-branch" x1="377.2556686401367" y1="352" x2="377.2556686401367" y2="368"></line><line class="terminal-branch" x1="461.8676223754883" y1="352" x2="461.8676223754883" y2="368"></line></g><g><text x="177.82208919525146" y="28" class="category">Clause analogue</text><text x="177.82208919525146" y="51" class="category">(verbless interrogative)</text><text x="82.6439208984375" y="97" class="relation">Fixed interrogative</text><text x="82.6439208984375" y="114" class="relation">element:</text><text x="82.6439208984375" y="137" class="category">NP</text><text x="82.6439208984375" y="391" class="word">What</text><text x="82.6439208984375" y="410" class="lex">(interrogative pronoun)</text><text x="273.00025749206543" y="97" class="relation">Dependent:</text><text x="273.00025749206543" y="137" class="category">PP</text><text x="194.39881896972656" y="183" class="relation">Head:</text><text x="194.39881896972656" y="206" class="category">P</text><text x="194.39881896972656" y="391" class="word">about</text><text x="351.6016960144043" y="183" class="relation">Complement:</text><text x="351.6016960144043" y="206" class="category">NP</text><text x="283.6417465209961" y="252" class="relation">Determiner:</text><text x="283.6417465209961" y="275" class="category">DP</text><text x="283.6417465209961" y="391" class="word">the</text><text x="283.6417465209961" y="410" class="lex">(determinative)</text><text x="419.5616455078125" y="252" class="relation">Head:</text><text x="419.5616455078125" y="275" class="category">nominal</text><text x="377.2556686401367" y="321" class="relation">Modifier:</text><text x="377.2556686401367" y="344" class="category">AdjP</text><text x="377.2556686401367" y="391" class="word">spare</text><text x="377.2556686401367" y="410" class="lex">(adjective)</text><text x="461.8676223754883" y="321" class="relation">Head:</text><text x="461.8676223754883" y="344" class="category">nominal</text><text x="461.8676223754883" y="391" class="word">key</text><text x="461.8676223754883" y="410" class="lex">(noun)</text></g></svg></div><pre class="text"><code>Clause analogue (verbless interrogative)
+├─ Fixed interrogative element · NP   What (interrogative pronoun)
+└─ Dependent · PP
+   ├─ Head · P   about
+   └─ Complement · NP
+      ├─ Determiner · DP   the (determinative)
+      └─ Head · nominal
+         ├─ Modifier · AdjP   spare (adjective)
+         └─ Head · nominal   key (noun)</code></pre></details>
+
+<p><em>It’s in the side pocket</em> settles the issue. The preposition <em>about</em> takes an NP that names the item for consideration. Why it matters comes from the previous turn. Change that turn to <em>The main key won’t fit. What else could we try?</em> and Chi’s very same words offer the spare key as a possible solution. <em>Good idea</em> accepts her proposal. A familiar form can also hold the topic steady. If Amy begins <em>I found the spare key</em>, Chi’s <em>What about it?</em> invites Amy to say what happened.</p>
+<details class="example has-diagram print-branching" id="ex-2.2" style="--print-tree-width: 406.8px;"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em>What of <span class="u1">the shopkeepers</span>?</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="452" height="359" viewBox="0 0 452 359" role="img" aria-labelledby="diagram-title-2.2 diagram-desc-2.2"><title id="diagram-title-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="171.68035793304443" y1="59" x2="82.6439208984375" y2="81"></line><line class="branch" x1="171.68035793304443" y1="59" x2="260.71679496765137" y2="81"></line><line class="terminal-branch" x1="82.6439208984375" y1="145" x2="82.6439208984375" y2="299"></line><line class="branch" x1="260.71679496765137" y1="145" x2="190.287841796875" y2="167"></line><line class="branch" x1="260.71679496765137" y1="145" x2="331.14574813842773" y2="167"></line><line class="terminal-branch" x1="190.287841796875" y1="214" x2="190.287841796875" y2="299"></line><line class="branch" x1="331.14574813842773" y1="214" x2="275.41979217529297" y2="236"></line><line class="branch" x1="331.14574813842773" y1="214" x2="386.8717041015625" y2="236"></line><line class="terminal-branch" x1="275.41979217529297" y1="283" x2="275.41979217529297" y2="299"></line><line class="terminal-branch" x1="386.8717041015625" y1="283" x2="386.8717041015625" y2="299"></line></g><g><text x="171.68035793304443" y="28" class="category">Clause analogue</text><text x="171.68035793304443" y="51" class="category">(verbless interrogative)</text><text x="82.6439208984375" y="97" class="relation">Fixed interrogative</text><text x="82.6439208984375" y="114" class="relation">element:</text><text x="82.6439208984375" y="137" class="category">NP</text><text x="82.6439208984375" y="322" class="word">What</text><text x="82.6439208984375" y="341" class="lex">(interrogative pronoun)</text><text x="260.71679496765137" y="97" class="relation">Dependent:</text><text x="260.71679496765137" y="137" class="category">PP</text><text x="190.287841796875" y="183" class="relation">Head:</text><text x="190.287841796875" y="206" class="category">P</text><text x="190.287841796875" y="322" class="word">of</text><text x="331.14574813842773" y="183" class="relation">Complement:</text><text x="331.14574813842773" y="206" class="category">NP</text><text x="275.41979217529297" y="252" class="relation">Determiner:</text><text x="275.41979217529297" y="275" class="category">DP</text><text x="275.41979217529297" y="322" class="word">the</text><text x="275.41979217529297" y="341" class="lex">(determinative)</text><text x="386.8717041015625" y="252" class="relation">Head:</text><text x="386.8717041015625" y="275" class="category">nominal</text><text x="386.8717041015625" y="322" class="word">shopkeepers</text><text x="386.8717041015625" y="341" class="lex">(noun)</text></g></svg></div><pre class="text"><code>Clause analogue (verbless interrogative)
+├─ Fixed interrogative element · NP   What (interrogative pronoun)
+└─ Dependent · PP
+   ├─ Head · P   of
+   └─ Complement · NP
+      ├─ Determiner · DP   the (determinative)
+      └─ Head · nominal   shopkeepers (noun)</code></pre></details>
+
+<p>Suppose the town plans to redevelop a block and Dev has just said that the tenants can stay. In <a class="ref" href="#ex-2.2">[2.2]</a> the NP after <em>of</em> introduces another group. The question of whether people can stay carries over. The reply <em>They’ll have to move</em> answers it. Speakers can mark the link with an initial <em>and</em>, as in <em>And what of the shopkeepers?</em> A listener who says <em>What of it?</em> after an unwelcome remark can instead be challenging its relevance.</p>
+<p>Two expressions can divide the work of a single transition. Collins COBUILD gives <em>Well, so much for the producers. But what of the consumers?</em> The speaker closes one topic and brings the second group up for discussion. Compare <em>The power’s out. So much for our live broadcast!</em> Here the broadcast plan has fallen through. The speaker can express that disappointment even if the broadcast remains the topic for the next ten minutes. <a href="https://www.collinsdictionary.com/dictionary/english/so-much-for">Collins COBUILD, <em>so much for</em></a> · Constructionary, dismissal</p>
+<p>The choice between <em>what</em> and <em>how</em> likewise leaves room for the setting to decide the use. Over lunch, <em>What about a short walk?</em> and <em>How about a short walk?</em> both put forward a proposal. In <em>I liked the play. How about you?</em>, the speaker keeps the question of how the play was received and turns it back to the listener. The syntax of these short forms and the responses to proposals are discussed in <a href="clause-type.html#short-questions-and-proposals">Chapter 10, §3.5</a>.</p>
+<h3 id="giving-the-next-clause-a-topic">2.2 Giving the next clause a topic</h3>
+<p>Amy says the hinges on the gate have finally been repaired. The mention of the gate reminds Chi of another piece of news.</p>
+<details class="example has-diagram" id="ex-2.3"><summary><span class="ex-num">[2.3]</span><span class="ex-sentence"><em><span class="u1">Speaking of the gate</span>, <span class="u2">the key</span> has disappeared.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.3"><svg width="876" height="480" viewBox="0 0 876 480" role="img" aria-labelledby="diagram-title-2.3 diagram-desc-2.3"><title id="diagram-title-2.3">Constituent tree for example 2.3</title><desc id="diagram-desc-2.3">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="414.5445890426636" y1="36" x2="130.56667137145996" y2="58"></line><line class="branch" x1="414.5445890426636" y1="36" x2="468.45470428466797" y2="58"></line><line class="branch" x1="414.5445890426636" y1="36" x2="698.5225067138672" y2="58"></line><line class="branch" x1="130.56667137145996" y1="128" x2="130.56667137145996" y2="150"></line><line class="branch" x1="130.56667137145996" y1="197" x2="56.333961486816406" y2="219"></line><line class="branch" x1="130.56667137145996" y1="197" x2="204.79938125610352" y2="219"></line><line class="terminal-branch" x1="56.333961486816406" y1="266" x2="56.333961486816406" y2="420"></line><line class="branch" x1="204.79938125610352" y1="266" x2="137.6679229736328" y2="288"></line><line class="branch" x1="204.79938125610352" y1="266" x2="271.9308395385742" y2="288"></line><line class="terminal-branch" x1="137.6679229736328" y1="335" x2="137.6679229736328" y2="420"></line><line class="branch" x1="271.9308395385742" y1="335" x2="222.79987335205078" y2="357"></line><line class="branch" x1="271.9308395385742" y1="335" x2="321.06180572509766" y2="357"></line><line class="terminal-branch" x1="222.79987335205078" y1="404" x2="222.79987335205078" y2="420"></line><line class="terminal-branch" x1="321.06180572509766" y1="404" x2="321.06180572509766" y2="420"></line><line class="branch" x1="468.45470428466797" y1="105" x2="419.32373809814453" y2="150"></line><line class="branch" x1="468.45470428466797" y1="105" x2="517.5856704711914" y2="150"></line><line class="terminal-branch" x1="419.32373809814453" y1="197" x2="419.32373809814453" y2="420"></line><line class="terminal-branch" x1="517.5856704711914" y1="197" x2="517.5856704711914" y2="420"></line><line class="branch" x1="698.5225067138672" y1="105" x2="621.783576965332" y2="150"></line><line class="branch" x1="698.5225067138672" y1="105" x2="775.2614364624023" y2="150"></line><line class="terminal-branch" x1="621.783576965332" y1="197" x2="621.783576965332" y2="420"></line><line class="branch" x1="775.2614364624023" y1="197" x2="775.2614364624023" y2="219"></line><line class="branch" x1="775.2614364624023" y1="266" x2="775.2614364624023" y2="288"></line><line class="terminal-branch" x1="775.2614364624023" y1="335" x2="775.2614364624023" y2="420"></line></g><g><text x="414.5445890426636" y="28" class="category">Clause (declarative)</text><text x="130.56667137145996" y="74" class="relation">Adjunct:</text><text x="130.56667137145996" y="97" class="category">gerund-participial</text><text x="130.56667137145996" y="120" class="category">clause</text><text x="130.56667137145996" y="166" class="relation">Head:</text><text x="130.56667137145996" y="189" class="category">VP</text><text x="56.333961486816406" y="235" class="relation">Head:</text><text x="56.333961486816406" y="258" class="category">V</text><text x="56.333961486816406" y="443" class="word">Speaking</text><text x="204.79938125610352" y="235" class="relation">Complement:</text><text x="204.79938125610352" y="258" class="category">PP</text><text x="137.6679229736328" y="304" class="relation">Head:</text><text x="137.6679229736328" y="327" class="category">P</text><text x="137.6679229736328" y="443" class="word">of</text><text x="271.9308395385742" y="304" class="relation">Complement:</text><text x="271.9308395385742" y="327" class="category">NP</text><text x="222.79987335205078" y="373" class="relation">Determiner:</text><text x="222.79987335205078" y="396" class="category">DP</text><text x="222.79987335205078" y="443" class="word">the</text><text x="222.79987335205078" y="462" class="lex">(determinative)</text><text x="321.06180572509766" y="373" class="relation">Head:</text><text x="321.06180572509766" y="396" class="category">nominal</text><text x="321.06180572509766" y="443" class="word">gate</text><text x="321.06180572509766" y="462" class="lex">(noun)</text><text x="468.45470428466797" y="74" class="relation">Subject:</text><text x="468.45470428466797" y="97" class="category">NP</text><text x="419.32373809814453" y="166" class="relation">Determiner:</text><text x="419.32373809814453" y="189" class="category">DP</text><text x="419.32373809814453" y="443" class="word">the</text><text x="419.32373809814453" y="462" class="lex">(determinative)</text><text x="517.5856704711914" y="166" class="relation">Head:</text><text x="517.5856704711914" y="189" class="category">nominal</text><text x="517.5856704711914" y="443" class="word">key</text><text x="517.5856704711914" y="462" class="lex">(noun)</text><text x="698.5225067138672" y="74" class="relation">Head:</text><text x="698.5225067138672" y="97" class="category">VP</text><text x="621.783576965332" y="166" class="relation">Head:</text><text x="621.783576965332" y="189" class="category">V</text><text x="621.783576965332" y="443" class="word">has</text><text x="621.783576965332" y="462" class="lex">(perfect auxiliary)</text><text x="775.2614364624023" y="166" class="relation">Complement:</text><text x="775.2614364624023" y="189" class="category">past-participial clause</text><text x="775.2614364624023" y="235" class="relation">Head:</text><text x="775.2614364624023" y="258" class="category">VP</text><text x="775.2614364624023" y="304" class="relation">Head:</text><text x="775.2614364624023" y="327" class="category">V</text><text x="775.2614364624023" y="443" class="word">disappeared</text></g></svg></div><pre class="text"><code>Clause (declarative)
+├─ Adjunct · gerund-participial clause
+│  └─ Head · VP
+│     ├─ Head · V   Speaking
+│     └─ Complement · PP
+│        ├─ Head · P   of
+│        └─ Complement · NP
+│           ├─ Determiner · DP   the (determinative)
+│           └─ Head · nominal   gate (noun)
+├─ Subject · NP
+│  ├─ Determiner · DP   the (determinative)
+│  └─ Head · nominal   key (noun)
+└─ Head · VP
+   ├─ Head · V   has (perfect auxiliary)
+   └─ Complement · past-participial clause
+      └─ Head · VP
+         └─ Head · V   disappeared</code></pre></details>
+
+<p>In <a class="ref" href="#ex-2.3">[2.3]</a> the first underline marks the whole adjunct. It picks up something Amy has just mentioned and gives Chi a starting point for the news about the key. The second underline marks the subject of <em>has disappeared</em>. A useful comparison is <em>Speaking quietly, Chi broke the news</em>. There, <em>speaking quietly</em> describes what Chi was doing. In <a class="ref" href="#ex-2.3">[2.3]</a> the key can scarcely be doing any speaking.</p>
+<p>With <em>as for</em>, the speaker can return to an earlier item. Imagine a discussion of the gate and the fence that has moved on to the cost of replacing the fence. <em>As for the gate, Amy can repair it</em> brings the gate back. The NP <em>Amy</em> is the subject of <em>can repair it</em>, while the pronoun <em>it</em> is the direct object of <em>repair</em>. The topic of this part of the discussion is the gate.</p>
+<h3 id="initial-np-with-a-pronoun-or-a-gap">2.3 An initial NP with a pronoun or a gap</h3>
+<p>Suppose Dev wants both the fence and the gate repaired. Amy tells him that the fence is beyond her. She can continue with either <a class="ref" href="#ex-2.4">[2.4]</a> or <a class="ref" href="#ex-2.5">[2.5]</a>. Both initial NPs occupy the <strong>prenucleus</strong> (<em>Pre</em> in the trees), the position before the clause nucleus.</p>
+<details class="example has-diagram print-branching" id="ex-2.4" style="--print-tree-width: 594px;"><summary><span class="ex-num">[2.4]</span><span class="ex-sentence"><em><span class="u1">The gate</span>, I can repair <span class="u2">it</span>.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.4"><svg width="661" height="480" viewBox="0 0 661 480" role="img" aria-labelledby="diagram-title-2.4 diagram-desc-2.4"><title id="diagram-title-2.4">Constituent tree for example 2.4</title><desc id="diagram-desc-2.4">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="237.69068145751953" y1="59" x2="109.2629165649414" y2="81"></line><line class="branch" x1="237.69068145751953" y1="59" x2="366.11844635009766" y2="81"></line><line class="branch" x1="109.2629165649414" y1="128" x2="60.13195037841797" y2="150"></line><line class="branch" x1="109.2629165649414" y1="128" x2="158.39388275146484" y2="150"></line><line class="terminal-branch" x1="60.13195037841797" y1="197" x2="60.13195037841797" y2="420"></line><line class="terminal-branch" x1="158.39388275146484" y1="197" x2="158.39388275146484" y2="420"></line><line class="branch" x1="366.11844635009766" y1="128" x2="267.9117965698242" y2="150"></line><line class="branch" x1="366.11844635009766" y1="128" x2="464.3250961303711" y2="150"></line><line class="terminal-branch" x1="267.9117965698242" y1="197" x2="267.9117965698242" y2="420"></line><line class="branch" x1="464.3250961303711" y1="197" x2="390.8346633911133" y2="219"></line><line class="branch" x1="464.3250961303711" y1="197" x2="537.8155288696289" y2="219"></line><line class="terminal-branch" x1="390.8346633911133" y1="266" x2="390.8346633911133" y2="420"></line><line class="branch" x1="537.8155288696289" y1="266" x2="537.8155288696289" y2="288"></line><line class="branch" x1="537.8155288696289" y1="335" x2="486.5375747680664" y2="357"></line><line class="branch" x1="537.8155288696289" y1="335" x2="589.0934829711914" y2="357"></line><line class="terminal-branch" x1="486.5375747680664" y1="404" x2="486.5375747680664" y2="420"></line><line class="terminal-branch" x1="589.0934829711914" y1="404" x2="589.0934829711914" y2="420"></line></g><g><text x="237.69068145751953" y="28" class="category">Clause (declarative, left</text><text x="237.69068145751953" y="51" class="category">dislocation)</text><text x="109.2629165649414" y="97" class="relation">Pre:</text><text x="109.2629165649414" y="120" class="category">NPᵢ</text><text x="60.13195037841797" y="166" class="relation">Determiner:</text><text x="60.13195037841797" y="189" class="category">DP</text><text x="60.13195037841797" y="443" class="word">The</text><text x="60.13195037841797" y="462" class="lex">(determinative)</text><text x="158.39388275146484" y="166" class="relation">Head:</text><text x="158.39388275146484" y="189" class="category">nominal</text><text x="158.39388275146484" y="443" class="word">gate</text><text x="158.39388275146484" y="462" class="lex">(noun)</text><text x="366.11844635009766" y="97" class="relation">Nucleus:</text><text x="366.11844635009766" y="120" class="category">clause</text><text x="267.9117965698242" y="166" class="relation">Subject:</text><text x="267.9117965698242" y="189" class="category">NP</text><text x="267.9117965698242" y="443" class="word">I</text><text x="267.9117965698242" y="462" class="lex">(personal pronoun)</text><text x="464.3250961303711" y="166" class="relation">Head:</text><text x="464.3250961303711" y="189" class="category">VP</text><text x="390.8346633911133" y="235" class="relation">Head:</text><text x="390.8346633911133" y="258" class="category">V</text><text x="390.8346633911133" y="443" class="word">can</text><text x="390.8346633911133" y="462" class="lex">(modal auxiliary)</text><text x="537.8155288696289" y="235" class="relation">Complement:</text><text x="537.8155288696289" y="258" class="category">bare infinitival clause</text><text x="537.8155288696289" y="304" class="relation">Head:</text><text x="537.8155288696289" y="327" class="category">VP</text><text x="486.5375747680664" y="373" class="relation">Head:</text><text x="486.5375747680664" y="396" class="category">V</text><text x="486.5375747680664" y="443" class="word">repair</text><text x="589.0934829711914" y="373" class="relation">Direct object:</text><text x="589.0934829711914" y="396" class="category">NP</text><text x="589.0934829711914" y="443" class="word">itᵢ</text><text x="589.0934829711914" y="462" class="lex">(personal pronoun)</text></g></svg></div><pre class="text"><code>Clause (declarative, left dislocation)
+├─ Pre · NPᵢ
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · nominal   gate (noun)
+└─ Nucleus · clause
+   ├─ Subject · NP   I (personal pronoun)
+   └─ Head · VP
+      ├─ Head · V   can (modal auxiliary)
+      └─ Complement · bare infinitival clause
+         └─ Head · VP
+            ├─ Head · V   repair
+            └─ Direct object · NP   itᵢ (personal pronoun)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-2.5" style="--print-tree-width: 576.9px;"><summary><span class="ex-num">[2.5]</span><span class="ex-sentence"><em><span class="u1">The gate</span> I can repair.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.5"><svg width="641" height="480" viewBox="0 0 641 480" role="img" aria-labelledby="diagram-title-2.5 diagram-desc-2.5"><title id="diagram-title-2.5">Constituent tree for example 2.5</title><desc id="diagram-desc-2.5">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="237.08493423461914" y1="59" x2="109.2629165649414" y2="81"></line><line class="branch" x1="237.08493423461914" y1="59" x2="364.9069519042969" y2="81"></line><line class="branch" x1="109.2629165649414" y1="128" x2="60.13195037841797" y2="150"></line><line class="branch" x1="109.2629165649414" y1="128" x2="158.39388275146484" y2="150"></line><line class="terminal-branch" x1="60.13195037841797" y1="197" x2="60.13195037841797" y2="420"></line><line class="terminal-branch" x1="158.39388275146484" y1="197" x2="158.39388275146484" y2="420"></line><line class="branch" x1="364.9069519042969" y1="128" x2="267.9117965698242" y2="150"></line><line class="branch" x1="364.9069519042969" y1="128" x2="461.90210723876953" y2="150"></line><line class="terminal-branch" x1="267.9117965698242" y1="197" x2="267.9117965698242" y2="420"></line><line class="branch" x1="461.90210723876953" y1="197" x2="390.8346633911133" y2="219"></line><line class="branch" x1="461.90210723876953" y1="197" x2="532.9695510864258" y2="219"></line><line class="terminal-branch" x1="390.8346633911133" y1="266" x2="390.8346633911133" y2="420"></line><line class="branch" x1="532.9695510864258" y1="266" x2="532.9695510864258" y2="288"></line><line class="branch" x1="532.9695510864258" y1="335" x2="487.0115966796875" y2="357"></line><line class="branch" x1="532.9695510864258" y1="335" x2="578.9275054931641" y2="357"></line><line class="terminal-branch" x1="487.0115966796875" y1="404" x2="487.0115966796875" y2="420"></line><line class="terminal-branch" x1="578.9275054931641" y1="404" x2="578.9275054931641" y2="420"></line></g><g><text x="237.08493423461914" y="28" class="category">Clause (declarative,</text><text x="237.08493423461914" y="51" class="category">complement preposing)</text><text x="109.2629165649414" y="97" class="relation">Pre:</text><text x="109.2629165649414" y="120" class="category">NPᵢ</text><text x="60.13195037841797" y="166" class="relation">Determiner:</text><text x="60.13195037841797" y="189" class="category">DP</text><text x="60.13195037841797" y="443" class="word">The</text><text x="60.13195037841797" y="462" class="lex">(determinative)</text><text x="158.39388275146484" y="166" class="relation">Head:</text><text x="158.39388275146484" y="189" class="category">nominal</text><text x="158.39388275146484" y="443" class="word">gate</text><text x="158.39388275146484" y="462" class="lex">(noun)</text><text x="364.9069519042969" y="97" class="relation">Nucleus:</text><text x="364.9069519042969" y="120" class="category">clause</text><text x="267.9117965698242" y="166" class="relation">Subject:</text><text x="267.9117965698242" y="189" class="category">NP</text><text x="267.9117965698242" y="443" class="word">I</text><text x="267.9117965698242" y="462" class="lex">(personal pronoun)</text><text x="461.90210723876953" y="166" class="relation">Head:</text><text x="461.90210723876953" y="189" class="category">VP</text><text x="390.8346633911133" y="235" class="relation">Head:</text><text x="390.8346633911133" y="258" class="category">V</text><text x="390.8346633911133" y="443" class="word">can</text><text x="390.8346633911133" y="462" class="lex">(modal auxiliary)</text><text x="532.9695510864258" y="235" class="relation">Complement:</text><text x="532.9695510864258" y="258" class="category">bare infinitival clause</text><text x="532.9695510864258" y="304" class="relation">Head:</text><text x="532.9695510864258" y="327" class="category">VP</text><text x="487.0115966796875" y="373" class="relation">Head:</text><text x="487.0115966796875" y="396" class="category">V</text><text x="487.0115966796875" y="443" class="word">repair</text><text x="578.9275054931641" y="373" class="relation">Direct object:</text><text x="578.9275054931641" y="396" class="category">gap</text><text x="578.9275054931641" y="443" class="word">—ᵢ</text></g></svg></div><pre class="text"><code>Clause (declarative, complement preposing)
+├─ Pre · NPᵢ
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · nominal   gate (noun)
+└─ Nucleus · clause
+   ├─ Subject · NP   I (personal pronoun)
+   └─ Head · VP
+      ├─ Head · V   can (modal auxiliary)
+      └─ Complement · bare infinitival clause
+         └─ Head · VP
+            ├─ Head · V   repair
+            └─ Direct object · gap   —ᵢ</code></pre></details>
+
+<p>In <strong>left dislocation</strong> <a class="ref" href="#ex-2.4">[2.4]</a>, the nucleus has a direct object of its own, the pronoun <em>it</em>. The subscript shows that the two NPs refer to the same thing. In <strong>complement preposing</strong> <a class="ref" href="#ex-2.5">[2.5]</a>, the direct-object position contains a gap. The subscript connects it to the NP whose function there we can see in the ordinary order <em>I can repair the gate</em>. The gate and the fence are the two alternatives Dev has just raised. This gives Amy a reason to put <em>the gate</em> first.</p>
+<p>Compare <em>As for the gate, the hinges are bent</em>. The initial PP explicitly marks a topic and the comment can concern one of its parts. In <a class="ref" href="#ex-2.4">[2.4]</a> an overt NP in the nucleus picks up the initial referent. A speaker can even use left dislocation to introduce someone new, as in <em>A man on the bus, he gave me this key</em>. Complement preposing in an ordinary declarative needs a connection to what is already under discussion. The constituent interrogative <em>Which gate can I repair?</em> also has a gap after <em>repair</em>. There the initial NP singles out what the listener is being asked to identify. <a href="clause-type.html#questioning-the-subject-or-object">Chapter 10, §2.1</a></p>
+<p><strong>Sources for §§2.1–2.2.</strong> The examples and contexts are constructed apart from the producers and consumers example, quoted from Collins COBUILD. The spare-key and shopkeeper illustrations adapt examples from the English Constructionary. Huddleston (2002), pp.&nbsp;909–910, compares suggestion and topic-change uses of <em>how about</em> and <em>what about</em>. Ward, Birner, and Huddleston (2002), p.&nbsp;1371, discuss topic-marking adjuncts, including <em>as for</em> and <em>speaking of</em>. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/clause-type-and-illocutionary-force/572ADD0ECBB93BDDAB2E87919B5A6E80">“Clause type and illocutionary force”</a> · <a href="https://doi.org/10.1017/9781316423530.017">“Information packaging”</a> · <a href="/constructionary/linguist/what-about-topic-001/">Constructionary, <em>What about X?</em></a> · <em>What of X?</em> · <em>Speaking of X</em> · <a href="/constructionary/linguist/how-about-proposal-001/"><em>How about X?</em></a></p>
+<p><strong>Sources for §2.3.</strong> The examples are constructed. Ward, Birner, and Huddleston (2002), pp.&nbsp;1372–1373 and 1408–1410, distinguish the pronoun in left dislocation, the gap in complement preposing, and explicit topic marking with <em>as for</em>. <a href="https://doi.org/10.1017/9781316423530.017">“Information packaging”</a> · <a href="/constructionary/linguist/left-dislocation-001/">Constructionary, left dislocation</a> · <a href="/constructionary/linguist/complement-preposing-001/">Complement preposing</a></p>
+</main></div><script>document.addEventListener("DOMContentLoaded",function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const e=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else e.open=true;
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+},{once:true});</script></body></html>

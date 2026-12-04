@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-size:1em;vertical-align:baseline}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.ex-sentence{font-weight:400;line-height:1.27}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 14 Non-finite clauses and non-clausal predication — English in Detail</title><style>@page{@top-left{content:"Chapter 14 Non-finite clauses and non-clausal predication"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/non-finite-clauses.html"></head><body><div class="frame"><nav class="side" aria-label="Chapter sections"><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#non-clausal-predication">1 Non-clausal predication</a><details><summary aria-label="Subsections of 1 Non-clausal predication" title="Subsections of 1 Non-clausal predication"></summary><ol class="subsections"><li><a href="#clause-and-adjective-phrase">1.1 A clause and an adjective phrase with an external complement</a></li><li><a href="#pp-with-an-external-complement">1.2 A preposition phrase with an external complement</a></li><li><a href="#np-with-an-external-complement">1.3 A noun phrase with an external complement (NP⁺)</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="non-finite-clauses">Chapter 14 Non-finite clauses and non-clausal predication</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#non-clausal-predication">1 Non-clausal predication</a></li></ol></nav>
+<h2 id="non-clausal-predication"><span class="secno">1 </span>Non-clausal predication</h2>
+<p><span id="predication-without-a-clause"></span><em>Amy was asleep</em> and <em>Amy slept</em> could describe the same two hours. The first tells us what condition Amy was in. The second presents those hours as an episode of sleeping. Both are canonical clauses. In each, the NP <em>Amy</em> is the subject and a VP heads the clause. Even a more specific construction can have several related meanings. The two-object pattern in <em>gave Chi the contract</em> and <em>cost Chi the contract</em> expresses a gain for Chi in one case and a loss in the other. Such <strong>polysemy</strong> is familiar throughout the grammar. <a href="clause-patterns.html#ex-4.8a">Chapter 4, §4</a></p>
+<p>Now consider <em>Amy crept downstairs, <span class="constituent-bracket">[</span>both children asleep<span class="constituent-bracket">]</span></em>. The bracketed words form a <strong>supplement</strong> giving the circumstances of Amy’s descent. Within it, <em>asleep</em> ascribes a state to the children. This is <strong>predication</strong>, and the children are the <strong>predicand</strong>. A clause can express much the same meaning. In <em>both children were asleep</em>, the VP <em>were asleep</em> heads the clause. In the supplement, the adjective <em>asleep</em> heads an adjective phrase (AdjP), which in turn heads the whole expression.</p>
+<p>This is where the analysis departs from <em>The Cambridge Grammar of the English Language</em> (CGEL). Its overview says that the head of a clause “is realised by a VP” (p.&nbsp;50), yet it also recognises <strong>verbless clauses</strong> (p.&nbsp;65) and assigns <em>both children asleep</em> to that category (ch.&nbsp;14, §10, pp.&nbsp;1267–68). Treating the predication itself as grounds for that assignment conflates a semantic relation with a syntactic category. This grammar uses <strong>clause</strong> for a constituent headed by a VP. The adjective-headed supplement illustrates <strong>non-clausal predication</strong>.</p>
+<p>In <em>both children <span class="constituent-bracket">[</span>sound asleep<span class="constituent-bracket">]</span></em>, <em>sound</em> is a modifier inside the AdjP. The NP <em>both children</em> combines with that whole phrase one level up. Its function there is <strong>external complement</strong>. The label <strong>AdjP⁺</strong> (adjective phrase plus) identifies the larger constituent. <strong>PP⁺</strong> and <strong>NP⁺</strong> follow the same convention for a preposition phrase or noun phrase with an external complement. A clause can also function as external complement, as <a class="ref" href="#ex-1.3a">[1.3a]</a> illustrates.</p>
+<p>What does ⁺ tell the reader about meaning? Consider <em>Both children started their homework, <span class="constituent-bracket">[</span>Amy reluctantly<span class="constituent-bracket">]</span></em>. Here <em>Amy</em> singles out one of the children, and <em>reluctantly</em> tells us that she was reluctant to start. Now compare <em>I signed both letters, <span class="constituent-bracket">[</span>the second reluctantly<span class="constituent-bracket">]</span></em>. Here <em>the second</em> singles out a letter, and the reluctance is the signer’s. In both examples the main clause supplies the act to which <em>reluctantly</em> applies.</p>
+<p>An <strong>AdvP⁺</strong> analysis would give the NP the same syntactic function in both supplements. It would also identify the adverb phrase as head. The difference between Amy’s starting reluctantly and my signing reluctantly tells us how to interpret the supplements. To decide whether to draw the AdvP⁺ tree for either one requires evidence about how its parts combine.</p>
+<h3 id="clause-and-adjective-phrase">1.1 A clause and an adjective phrase with an external complement</h3>
+<p>Amy waits for her children to fall asleep before going downstairs. Either sentence below could describe what happens next. The brackets enclose the supplement in each example, and the trees show its internal structure.</p>
+<details class="example has-diagram print-branching" id="ex-1.1" style="--print-tree-width: 211.5px;"><summary><span class="ex-num">[1.1]</span><span class="ex-sentence"><em>Amy crept downstairs, <span class="constituent-bracket">[</span>both children sleeping<span class="constituent-bracket">]</span>.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1"><svg width="235" height="256" viewBox="0 0 235 256" role="img" aria-labelledby="diagram-title-1.1 diagram-desc-1.1"><title id="diagram-title-1.1">Constituent tree for example 1.1</title><desc id="diagram-desc-1.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="128.04140090942383" y1="59" x2="72.7679443359375" y2="81"></line><line class="branch" x1="128.04140090942383" y1="59" x2="183.31485748291016" y2="81"></line><line class="terminal-branch" x1="72.7679443359375" y1="128" x2="72.7679443359375" y2="213"></line><line class="branch" x1="183.31485748291016" y1="128" x2="183.31485748291016" y2="150"></line><line class="terminal-branch" x1="183.31485748291016" y1="197" x2="183.31485748291016" y2="213"></line></g><g><text x="128.04140090942383" y="28" class="category">Clause</text><text x="128.04140090942383" y="51" class="category">(gerund-participial)</text><text x="72.7679443359375" y="97" class="relation">Subject:</text><text x="72.7679443359375" y="120" class="category">NP</text><text x="72.7679443359375" y="236" class="word">both children</text><text x="183.31485748291016" y="97" class="relation">Head:</text><text x="183.31485748291016" y="120" class="category">VP</text><text x="183.31485748291016" y="166" class="relation">Head:</text><text x="183.31485748291016" y="189" class="category">V</text><text x="183.31485748291016" y="236" class="word">sleeping</text></g></svg></div><pre class="text"><code>Clause (gerund-participial)
+├─ Subject · NP   both children
+└─ Head · VP
+   └─ Head · V   sleeping</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-1.2" style="--print-tree-width: 223.20000000000002px;"><summary><span class="ex-num">[1.2]</span><span class="ex-sentence"><em>Amy crept downstairs, <span class="constituent-bracket">[</span>both children asleep<span class="constituent-bracket">]</span>.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2"><svg width="248" height="256" viewBox="0 0 248 256" role="img" aria-labelledby="diagram-title-1.2 diagram-desc-1.2"><title id="diagram-title-1.2">Constituent tree for example 1.2</title><desc id="diagram-desc-1.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="146.06435012817383" y1="59" x2="87.45990753173828" y2="81"></line><line class="branch" x1="146.06435012817383" y1="59" x2="204.66879272460938" y2="81"></line><line class="terminal-branch" x1="87.45990753173828" y1="128" x2="87.45990753173828" y2="213"></line><line class="branch" x1="204.66879272460938" y1="128" x2="204.66879272460938" y2="150"></line><line class="terminal-branch" x1="204.66879272460938" y1="197" x2="204.66879272460938" y2="213"></line></g><g><text x="146.06435012817383" y="28" class="category">AdjP⁺ (absolute</text><text x="146.06435012817383" y="51" class="category">supplement)</text><text x="87.45990753173828" y="97" class="relation">External complement:</text><text x="87.45990753173828" y="120" class="category">NP</text><text x="87.45990753173828" y="236" class="word">both children</text><text x="204.66879272460938" y="97" class="relation">Head:</text><text x="204.66879272460938" y="120" class="category">AdjP</text><text x="204.66879272460938" y="166" class="relation">Head:</text><text x="204.66879272460938" y="189" class="category">Adj</text><text x="204.66879272460938" y="236" class="word">asleep</text></g></svg></div><pre class="text"><code>AdjP⁺ (absolute supplement)
+├─ External complement · NP   both children
+└─ Head · AdjP
+   └─ Head · Adj   asleep</code></pre></details>
+
+<p>In both sentences the children are asleep when Amy goes downstairs. The trees distinguish the structures of the two supplements by showing what heads each one.</p>
+<p>Consider first <em>both children sleeping</em> in <a class="ref" href="#ex-1.1">[1.1]</a>. The word <em>sleeping</em> is the gerund-participle of the verb <em>sleep</em>. Adding a modifier makes the VP easier to see in <em>both children <span class="constituent-bracket">[</span>sleeping soundly<span class="constituent-bracket">]</span></em>. The adverb <em>soundly</em> modifies <em>sleeping</em> inside the VP. The NP <em>both children</em> combines with that VP to form a clause. Within the clause, the NP is the subject and the VP is the head. The gerund-participle makes the clause non-finite. In the original example, <em>sleeping</em> heads the VP on its own.</p>
+<p>Now expand <a class="ref" href="#ex-1.2">[1.2]</a> to <em>both children <span class="constituent-bracket">[</span>sound asleep<span class="constituent-bracket">]</span></em>. The adjective <em>asleep</em> heads the AdjP <em>sound asleep</em>. That phrase describes a state. The NP <em>both children</em> identifies who is in that state. In the tree it is the external complement because it joins the AdjP one level up, inside the supplement. The head and the whole have different labels here, just as they do in the familiar noun phrase <em>both children</em>, where the determiner <em>both</em> combines with the nominal <em>children</em> to form an NP. In <em>both children sound asleep</em>, the AdjP <em>sound asleep</em> heads the larger constituent <strong>AdjP⁺</strong>, read “adjective phrase plus”. In the shorter <em>both children asleep</em>, the inner AdjP consists of the adjective alone.</p>
+<p>What happens if <em>being</em> is added? In <em>both children being sound asleep</em>, the AdjP <em>sound asleep</em> is still present. It now functions as the predicative complement of <em>being</em>. The verb heads the VP <em>being sound asleep</em>, and <em>both children</em> is the subject of the resulting clause. Adding <em>being</em> changes the syntax while preserving the predication. The availability of this paraphrase gives no independent grounds for positing an unspoken verb in <a class="ref" href="#ex-1.2">[1.2]</a>.</p>
+<p>The bracketing also matters in Chapter 4’s <em>hammered the metal flat</em>. There <em>the metal</em> is the direct object of <em>hammered</em>, and the AdjP <em>flat</em> is a predicative complement in the same VP. Both are dependents of the verb. The flatness is predicated of the metal, but <em>the metal flat</em> forms no constituent of its own. <a href="clause-patterns.html#ex-3.6">Chapter 4, example 3.6</a></p>
+<h3 id="pp-with-an-external-complement">1.2 A preposition phrase with an external complement</h3>
+<details class="example has-diagram print-branching" id="ex-1.3" style="--print-tree-width: 377.1px;"><summary><span class="ex-num">[1.3]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>With head in hands<span class="constituent-bracket">]</span>, she bemoaned her fate.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.3"><svg width="419" height="319" viewBox="0 0 419 319" role="img" aria-labelledby="diagram-title-1.3 diagram-desc-1.3"><title id="diagram-title-1.3">Constituent tree for example 1.3</title><desc id="diagram-desc-1.3">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="139.21390056610107" y1="36" x2="42.05598449707031" y2="58"></line><line class="branch" x1="139.21390056610107" y1="36" x2="236.37181663513184" y2="58"></line><line class="terminal-branch" x1="42.05598449707031" y1="105" x2="42.05598449707031" y2="259"></line><line class="branch" x1="236.37181663513184" y1="105" x2="158.5718765258789" y2="127"></line><line class="branch" x1="236.37181663513184" y1="105" x2="314.17175674438477" y2="127"></line><line class="terminal-branch" x1="158.5718765258789" y1="174" x2="158.5718765258789" y2="259"></line><line class="branch" x1="314.17175674438477" y1="174" x2="271.0317840576172" y2="196"></line><line class="branch" x1="314.17175674438477" y1="174" x2="357.31172943115234" y2="196"></line><line class="terminal-branch" x1="271.0317840576172" y1="243" x2="271.0317840576172" y2="259"></line><line class="terminal-branch" x1="357.31172943115234" y1="243" x2="357.31172943115234" y2="259"></line></g><g><text x="139.21390056610107" y="28" class="category">PP (supplement)</text><text x="42.05598449707031" y="74" class="relation">Head:</text><text x="42.05598449707031" y="97" class="category">P</text><text x="42.05598449707031" y="282" class="word">With</text><text x="236.37181663513184" y="74" class="relation">Complement:</text><text x="236.37181663513184" y="97" class="category">PP⁺</text><text x="158.5718765258789" y="143" class="relation">External complement:</text><text x="158.5718765258789" y="166" class="category">NP</text><text x="158.5718765258789" y="282" class="word">head</text><text x="158.5718765258789" y="301" class="lex">(noun)</text><text x="314.17175674438477" y="143" class="relation">Head:</text><text x="314.17175674438477" y="166" class="category">PP</text><text x="271.0317840576172" y="212" class="relation">Head:</text><text x="271.0317840576172" y="235" class="category">P</text><text x="271.0317840576172" y="282" class="word">in</text><text x="357.31172943115234" y="212" class="relation">Complement:</text><text x="357.31172943115234" y="235" class="category">NP</text><text x="357.31172943115234" y="282" class="word">hands</text><text x="357.31172943115234" y="301" class="lex">(noun)</text></g></svg></div><pre class="text"><code>PP (supplement)
+├─ Head · P   With
+└─ Complement · PP⁺
+   ├─ External complement · NP   head (noun)
+   └─ Head · PP
+      ├─ Head · P   in
+      └─ Complement · NP   hands (noun)</code></pre></details>
+
+<p><span id="pp-and-np-with-external-predicands"></span>In <a class="ref" href="#ex-1.3">[1.3]</a> <em>hands</em> is the internal complement of <em>in</em>. The first NP, <em>head</em>, identifies the thing located and is external to the PP <em>in hands</em>. The resulting <strong>PP⁺</strong>, <em>head in hands</em>, is the complement of <em>with</em>. The brackets enclose the larger PP headed by <em>with</em>. In <em>Head in hands, she bemoaned her fate</em>, the PP⁺ itself serves as the supplement. Chapter 7 describes the complements licensed by <em>with</em>, and Chapter 15 takes up supplementation.</p>
+<p>The same position is occupied by a clause in a report on housing costs.</p>
+<details class="example has-diagram print-branching" id="ex-1.3a" style="--print-tree-width: 447.3px;"><summary><span class="ex-num">[1.3a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>With buying a home increasingly out of reach<span class="constituent-bracket">]</span>, more families are continuing to rent, …</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.3a"><svg width="497" height="394" viewBox="0 0 497 394" role="img" aria-labelledby="diagram-title-1.3a diagram-desc-1.3a"><title id="diagram-title-1.3a">Constituent tree for example 1.3a</title><desc id="diagram-desc-1.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="157.09100818634033" y1="36" x2="42.05598449707031" y2="58"></line><line class="branch" x1="157.09100818634033" y1="36" x2="272.12603187561035" y2="58"></line><line class="terminal-branch" x1="42.05598449707031" y1="105" x2="42.05598449707031" y2="351"></line><line class="branch" x1="272.12603187561035" y1="105" x2="165.70939254760742" y2="127"></line><line class="branch" x1="272.12603187561035" y1="105" x2="378.5426712036133" y2="127"></line><line class="branch" x1="165.70939254760742" y1="197" x2="165.70939254760742" y2="219"></line><line class="branch" x1="165.70939254760742" y1="266" x2="118.26094055175781" y2="288"></line><line class="branch" x1="165.70939254760742" y1="266" x2="213.15784454345703" y2="288"></line><line class="terminal-branch" x1="118.26094055175781" y1="335" x2="118.26094055175781" y2="351"></line><line class="terminal-branch" x1="213.15784454345703" y1="335" x2="213.15784454345703" y2="351"></line><line class="terminal-branch" x1="378.5426712036133" y1="174" x2="378.5426712036133" y2="351"></line></g><g><text x="157.09100818634033" y="28" class="category">PP (supplement)</text><text x="42.05598449707031" y="74" class="relation">Head:</text><text x="42.05598449707031" y="97" class="category">P</text><text x="42.05598449707031" y="374" class="word">With</text><text x="272.12603187561035" y="74" class="relation">Complement:</text><text x="272.12603187561035" y="97" class="category">PP⁺</text><text x="165.70939254760742" y="143" class="relation">External complement:</text><text x="165.70939254760742" y="166" class="category">Clause</text><text x="165.70939254760742" y="189" class="category">(gerund-participial)</text><text x="165.70939254760742" y="235" class="relation">Head:</text><text x="165.70939254760742" y="258" class="category">VP</text><text x="118.26094055175781" y="304" class="relation">Head:</text><text x="118.26094055175781" y="327" class="category">V</text><text x="118.26094055175781" y="374" class="word">buying</text><text x="213.15784454345703" y="304" class="relation">Direct object:</text><text x="213.15784454345703" y="327" class="category">NP</text><text x="213.15784454345703" y="374" class="word">a home</text><text x="378.5426712036133" y="143" class="relation">Head:</text><text x="378.5426712036133" y="166" class="category">PP</text><text x="378.5426712036133" y="374" class="word">increasingly out of reach</text></g></svg></div><pre class="text"><code>PP (supplement)
+├─ Head · P   With
+└─ Complement · PP⁺
+   ├─ External complement · Clause (gerund-participial)
+   │  └─ Head · VP
+   │     ├─ Head · V   buying
+   │     └─ Direct object · NP   a home
+   └─ Head · PP   increasingly out of reach</code></pre></details>
+
+<p>What has become increasingly out of reach is the purchase of a home. The external complement <em>buying a home</em> is a gerund-participial clause. The verb <em>buying</em> takes the NP <em>a home</em> as its direct object. The larger constituent is a PP⁺ because <em>increasingly out of reach</em> heads it. <a href="https://nhm-pa.org/wp-content/uploads/Squeezed-by-high-prices-a-growing-number-of-Americans-find-shelter-in-long-term-motels.pdf#page=7">Shannon Pettypiece, NBC News, 25 December 2024</a></p>
+<h3 id="np-with-an-external-complement">1.3 A noun phrase with an external complement (NP⁺)</h3>
+<p><span id="np-with-an-external-predicand"></span>In <a class="ref" href="#ex-1.4">[1.4]</a> both parts of the NP⁺ are noun phrases. One picks out certain contestants. The other assigns them to a class.</p>
+<details class="example has-diagram print-branching" id="ex-1.4" style="--print-tree-width: 352.8px;"><summary><span class="ex-num">[1.4]</span><span class="ex-sentence"><em>The contestants, <span class="constituent-bracket">[</span>some of them primary school children<span class="constituent-bracket">]</span>, were kept waiting for two hours.</em></span></summary><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.4"><svg width="392" height="164" viewBox="0 0 392 164" role="img" aria-labelledby="diagram-title-1.4 diagram-desc-1.4"><title id="diagram-title-1.4">Constituent tree for example 1.4</title><desc id="diagram-desc-1.4">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="182.1663055419922" y1="36" x2="87.45990753173828" y2="58"></line><line class="branch" x1="182.1663055419922" y1="36" x2="276.8727035522461" y2="58"></line><line class="terminal-branch" x1="87.45990753173828" y1="105" x2="87.45990753173828" y2="121"></line><line class="terminal-branch" x1="276.8727035522461" y1="105" x2="276.8727035522461" y2="121"></line></g><g><text x="182.1663055419922" y="28" class="category">NP⁺ (supplement)</text><text x="87.45990753173828" y="74" class="relation">External complement:</text><text x="87.45990753173828" y="97" class="category">NP</text><text x="87.45990753173828" y="144" class="word">some of them</text><text x="276.8727035522461" y="74" class="relation">Head:</text><text x="276.8727035522461" y="97" class="category">NP</text><text x="276.8727035522461" y="144" class="word">primary school children</text></g></svg></div><pre class="text"><code>NP⁺ (supplement)
+├─ External complement · NP   some of them
+└─ Head · NP   primary school children</code></pre></details>
+
+<p>The NP <em>some of them</em> picks out members of the group mentioned in <em>the contestants</em>. The NP <em>primary school children</em> says what those members were. This second NP, whose head noun is <em>children</em>, heads the whole expression. The first NP is its external complement. The brackets enclose the <strong>NP⁺</strong>, read “noun phrase plus”, and the whole NP⁺ functions as a supplement.</p>
+<p>Omit <em>some of them</em> and the supplement consists of the single NP <em>primary school children</em>. The description then applies to the contestants as a group. In <a class="ref" href="#ex-1.4">[1.4]</a> it applies to the contestants picked out by <em>some of them</em>. Whether the description fits them all is left open.</p>
+<p><strong>Sources for §1.</strong> Huddleston (2002) states the VP-head analysis in chapter 2, §3, p.&nbsp;50, lists verbless clauses in §14, p.&nbsp;65, and returns to the VP as head in chapter 14, §1, p.&nbsp;1175. For the verbless constructions, see chapter 14, §10(a, c), pp.&nbsp;1267–68. Footnote 53 identifies <em>in</em> as the ultimate head of <em>hat in hand</em>, with <em>hat</em> as its external complement. Examples <a class="ref" href="#ex-1.1">[1.1]</a>–<a class="ref" href="#ex-1.3">[1.3]</a> are constructed. Example <a class="ref" href="#ex-1.4">[1.4]</a> is Huddleston’s [5ii], p.&nbsp;1268. <a href="https://doi.org/10.1017/9781316423530.003">“Syntactic overview”</a> · <a href="https://doi.org/10.1017/9781316423530.015">“Non-finite and verbless clauses”</a></p>
+</main></div><script>document.addEventListener("DOMContentLoaded",function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const e=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else e.open=true;
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+},{once:true});</script></body></html>

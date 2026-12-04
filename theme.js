@@ -53,7 +53,8 @@
     button.type = "button";
     button.className = "theme-toggle";
     button.innerHTML = '<span class="theme-toggle-icon" aria-hidden="true"></span><span class="theme-toggle-label"></span>';
-    document.body.appendChild(button);
+    const host = document.querySelector("[data-theme-control]") || document.body;
+    host.appendChild(button);
     updateButton(button);
 
     button.addEventListener("click", () => {

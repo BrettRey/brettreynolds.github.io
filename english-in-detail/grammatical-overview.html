@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="fonts.css"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
 
 
-:root{color-scheme:light;--ink:#191919;--sub:#505050;--accent:#800020;--line:#d3d0cb;--paper:white;--wash:#f7f6f3;--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
@@ -29,7 +29,8 @@ a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07e
 button,summary,a{touch-action:manipulation}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 .side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
-.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0 0 .7em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
 .side ol,.printnav ol{list-style:none;padding:0;margin:0}
 .side li{margin:0}
 .side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
@@ -42,7 +43,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .side .subsections .subentry{margin-left:.65em}
 #toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
 .printnav{display:none}
-.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:white;scroll-margin-top:15px}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
 .example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
 .example summary::-webkit-details-marker{display:none}
 .example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
@@ -56,15 +57,15 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
 pre code{font:inherit;white-space:inherit}
 .diagram-tools,.diagram-scroll{display:none}
-.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:#fbfbfa}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
 .diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
-.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:#c5b4bb;background:#f4eff0}
-.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid #e7e4e0}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
 .has-diagram[data-mode=diagram]>pre{display:none}
-.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:white}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
 .diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-.diagram-scroll .branch{stroke:#6e6e6e;stroke-width:1.25;fill:none}
-.diagram-scroll .terminal-branch{stroke:#9b9b9b;stroke-width:1;fill:none}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
 .diagram-scroll text{text-anchor:middle;fill:var(--ink)}
 .diagram-scroll .category{font:400 20px var(--serif)}
 .diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
@@ -250,7 +251,7 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-</script><title>Grammatical overview — English in Detail</title><style>@page{@top-left{content:"Grammatical overview"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/grammatical-overview.html"></head><body><div class="frame"><nav class="side" aria-label="Chapter sections"><p class="navtitle">Chapter contents</p><ol><li><a href="#constructions-and-inheritance">Constructions and inheritance</a></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="grammatical-overview">Grammatical overview</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#constructions-and-inheritance">Constructions and inheritance</a></li></ol></nav>
+</script><title>Grammatical overview — English in Detail</title><style>@page{@top-left{content:"Grammatical overview"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/grammatical-overview.html"></head><body><div class="frame"><nav class="side" aria-label="Chapter sections"><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li><a href="#constructions-and-inheritance">Constructions and inheritance</a></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="grammatical-overview">Grammatical overview</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#constructions-and-inheritance">Constructions and inheritance</a></li></ol></nav>
 <h2 id="constructions-and-inheritance">Constructions and inheritance</h2>
 <p>A <strong>construction</strong> is a conventional pairing of grammatical form with meaning or use. One clause can illustrate several constructions at once. Compare <em>Amy opened the gate</em> with <em>Amy remembered the gate</em>. In each clause <em>Amy</em> is subject and <em>the gate</em> is direct object. We can describe that object relation once, as part of the monotransitive construction. A more specific construction <strong>inherits</strong> a property when that property already follows from the more general pattern.</p>
 <p>What does the more specific pattern contribute? With causative <em>open</em>, Amy brings about the change that the gate undergoes. A corresponding intransitive clause, <em>The gate opened</em>, makes the gate the subject and describes the change without naming a causer. We cannot infer either the change of state or this alternation merely from the presence of a direct object. Remembering the gate can leave it exactly as it was.</p>

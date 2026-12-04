@@ -5,21 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Brett Reynolds’s working reference grammar of contemporary English, with analysed examples and expandable syntax trees.">
   <title>English in Detail — A Reference Grammar · Brett Reynolds</title>
+  <script src="/theme.js"></script>
   <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="reader-theme.css">
   <style>
     :root {
-      color-scheme: light;
       --serif: "EB Garamond", Garamond, Georgia, serif;
       --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --ink: #191919;
-      --muted: #505050;
-      --accent: #800020;
-      --rule: #d3d0cb;
+      --muted: var(--sub);
+      --rule: var(--line);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
-      background: white;
+      background: var(--paper);
       color: var(--ink);
       font: 1.25rem/1.4 var(--serif);
       font-variant-numeric: oldstyle-nums proportional-nums;
@@ -42,7 +41,7 @@
       left: .5rem;
       transform: translateY(-180%);
       padding: .25rem .65rem;
-      background: white;
+      background: var(--paper);
       z-index: 1;
     }
     .skip:focus { transform: none; }
@@ -56,6 +55,8 @@
       font: .92rem/1.4 var(--sans);
     }
     .masthead a { color: var(--ink); }
+    .masthead-tools { display: flex; align-items: center; gap: .85rem; flex-wrap: wrap; }
+    .masthead { align-items: center; flex-wrap: wrap; gap: .45rem; }
     .hero {
       display: grid;
       grid-template-columns: 1.25fr 1fr;
@@ -152,7 +153,7 @@
     <header>
       <div class="masthead">
         <a href="https://brettreynolds.ca/">Brett Reynolds</a>
-        <span>Working edition</span>
+        <div class="masthead-tools"><span>Working edition</span><span data-theme-control></span></div>
       </div>
       <div class="hero">
         <div>

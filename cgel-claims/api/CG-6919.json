@@ -1,0 +1,40 @@
+{
+  "id": "CG-6919",
+  "topic": "Scope conflicts also involve syntactic hyphens",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.2.2",
+    "page": "1761–1762"
+  },
+  "claim": "Conflicts of scope are treated under lexical hyphens, with examples including <i>Australian-born and -educated</i>.",
+  "finding": "<i>Australian-born</i> is of the same type as <i>Bradford-based</i> in [5i], which the text treats as having a syntactic hyphen. Scope conflicts arise with syntactic hyphens generally, as in <i>a New York-based firm</i>.",
+  "proposed_wording": "Say that scope conflicts arise with both lexical and syntactic hyphens, or move them to follow the syntactic hyphen discussion.",
+  "related": "p. 1761 §8.2.2 [4i]; p. 1762 [5i]",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1762 [5i]",
+      "example": "<i>a Bradford-based company</i>",
+      "establishes": "A proper name plus past participle is given as a syntactic hyphen.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "scope conflict with a syntactic hyphen",
+      "example": "<i>a New York-based firm</i>",
+      "establishes": "The hyphen joins only <i>York</i> and <i>based</i>, though the modifier is <i>New York-based</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6919/"
+}

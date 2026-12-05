@@ -1,0 +1,39 @@
+{
+  "id": "CG-6903",
+  "topic": "Forward-pointing parenthesised comments can precede their anchor",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "4",
+    "page": 1749
+  },
+  "claim": "CGEL says non-integrable parenthesised elements must follow their anchor. It contrasts [1ii] with a starred example in which the parenthesis precedes <i>Southern liberals</i>.",
+  "finding": "Main-clause comments that point forward, often with cataphoric <i>this</i>, precede the constituent they concern: <i>She married (and this will surprise you) a Republican</i>; <i>He owns (I'm not making this up) eleven cats</i>. The starred example also separates <i>of</i> from its object, so it doesn't isolate the effect of order.",
+  "proposed_wording": "Restrict the constraint to elements that comment back on an anchor. Test it with a control that doesn't split a preposition from its complement, such as <i>The committee included (there are still a few around) Southern liberals</i>.",
+  "related": "p. 1749 §4, Linear position, and [1ii]",
+  "semantic_inference": true,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1749 §4, Linear position",
+      "example": "∗ <i>The committee included a group of (there are still a few around) Southern liberals.</i>",
+      "establishes": "The test example both reverses the order and strands <i>of</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>She married (and this will surprise you) a Republican.</i>",
+      "establishes": "A main-clause comment can precede the constituent it concerns.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6903/"
+}

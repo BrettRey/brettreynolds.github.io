@@ -1,0 +1,47 @@
+{
+  "id": "CG-6984",
+  "topic": "The default letterform is relative to the surrounding text",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.1",
+    "page": 1724
+  },
+  "claim": "CGEL says ordinary lower-case roman is the default form. It treats italics, capitals, bold face and small capitals as modifications of that default.",
+  "finding": "The default depends on the surrounding text. Style manuals set titles and other normally italicised items in roman inside italic matter, a convention known as reverse italics. Contrast with the surrounding text gives the punctuational value, not departure from roman as such.",
+  "proposed_wording": "The default is the form of the surrounding text, normally lower-case roman, and the marked form is whatever contrasts with it. Inside italic text, for example, a title is set in roman.",
+  "related": "p. 1724 §1.1 [1] and preceding paragraph",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "italic caption",
+      "example": "An italic caption that sets the title <i>Middlemarch</i> in roman",
+      "establishes": "Inside italic text, roman is the marked form.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "U.S. Government Printing Office 2008, GPO Style Manual, ch. 11 Italic",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2008/html/GPO-STYLEMANUAL-2008-13.htm",
+      "locator": "rule 11.12",
+      "example": "“In italic matter, roman letters are used.”",
+      "establishes": "When the surrounding text is italic, roman is the contrasting (marked) form."
+    },
+    {
+      "role": "Reference",
+      "source": "Purchase College, SUNY, Editorial Style Guide, 'Italics and Underlining'",
+      "url": "https://purchase.edu/editorial-style-guide/general-style-preferences/italics-and-underlining",
+      "locator": "Italics and Underlining",
+      "example": "“When a title or sentence is italicized, a word that normally would be italicized in running text … should appear in roman type. This is called reverse italics.”",
+      "establishes": "Reverse italics is a named editorial convention: a form that would be marked in italics is marked in roman inside italic text."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6984/"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CG-6997",
+  "topic": "Boundary capitals also follow a colon in some styles",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "7",
+    "page": 1757
+  },
+  "claim": "As a boundary marker, capitalisation normally applies to the first letter of a sentence, or in verse to the first letter of a line.",
+  "finding": "Some styles capitalise a complete sentence that follows a colon, including Chicago since its 18th edition (§6.67). In those styles a capital can mark a left boundary inside an orthographic sentence. Other American styles, such as GPO, lowercase in some of these cases.",
+  "proposed_wording": "In some styles a capital also marks the start of a complete sentence following a colon, as in <i>The verdict was clear: The committee rejected the plan.</i>",
+  "related": "p. 1757 §7, opening paragraph",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "colon before a full sentence",
+      "example": "<i>The verdict was clear: The committee rejected the plan.</i>",
+      "establishes": "A capital marks a left boundary inside an orthographic sentence.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "University of Chicago Press, 2024, \"What's New in the 18th Edition\", The Chicago Manual of Style Online",
+      "url": "https://www.chicagomanualofstyle.org/help-tools/what-s-new.html",
+      "locator": "§6.67 (Changed)",
+      "example": "“The first letter of a complete sentence following a colon is now capitalized.”",
+      "establishes": "Chicago 18 capitalises a complete sentence after a colon, so a boundary capital can fall inside an orthographic sentence."
+    },
+    {
+      "role": "Reference",
+      "source": "U.S. Government Printing Office, 2000, GPO Style Manual, ch. 3",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2000/html/GPO-STYLEMANUAL-2000-7.htm",
+      "locator": "rules 3.42, 3.44",
+      "example": "“Revolutions are not made: they come.”",
+      "establishes": "Other American styles lowercase after a colon before a supplementary remark, so the practice varies by style."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6997/"
+}

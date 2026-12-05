@@ -1,0 +1,47 @@
+{
+  "id": "CG-7010",
+  "topic": "The slash also separates the parts of numeric dates",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.5",
+    "page": 1764
+  },
+  "claim": "The slash indicates an “or” relationship, alternates with the long hyphen in some styles, and occurs in a few abbreviations such as <i>a/c</i> and <i>c/o</i>.",
+  "finding": "A frequent unspaced use is missing: numeric dates such as <i>5/12/2026</i>. These are read day first in BrE and month first in AmE.",
+  "proposed_wording": "The slash also separates the parts of numeric dates, as in <i>5/12/2026</i>, which BrE reads day first and AmE month first.",
+  "related": "p. 1764 §8.5 [11] and discussion",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "numeric date",
+      "example": "<i>5/12/2026</i>",
+      "establishes": "The slash separates date components, a use the section doesn't list.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "Wikipedia, \"Date and time notation in the United Kingdom\", accessed 2026-12-05",
+      "url": "https://en.wikipedia.org/wiki/Date_and_time_notation_in_the_United_Kingdom",
+      "locator": "all-numeric dates",
+      "example": "The year may also be written in full (<i>31/12/1999</i>). ... in the United States, <i>2/11/03</i> is interpreted as 11 February 2003.",
+      "establishes": "Slash-separated numeric dates put the day first in the UK and the month first in the US."
+    },
+    {
+      "role": "Reference",
+      "source": "Universitat Oberta de Catalunya, Language Service, \"British and American English: Dates\"",
+      "url": "https://www.uoc.edu/en/services/language/style/british-american-english/dates",
+      "locator": "dates",
+      "example": "“In the UK, dates tend to be formatted day + month + year ... in the USA, they are usually formatted month + day + year”",
+      "establishes": "The general order of date elements differs between BrE and AmE in the same way."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7010/"
+}

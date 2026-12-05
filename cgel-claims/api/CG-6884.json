@@ -1,0 +1,31 @@
+{
+  "id": "CG-6884",
+  "topic": "A closing parenthesis can occur without an opening one",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.5",
+    "page": 1731
+  },
+  "claim": "CGEL says parentheses occur in pairs, with distinct opening and closing characters.",
+  "finding": "In enumerations a closing parenthesis can follow the enumerator on its own, as in <i>a)</i>, <i>b)</i> or <i>1)</i>, <i>2)</i>.",
+  "proposed_wording": "Say that parentheses normally occur in pairs, and note the enumerator use.",
+  "related": "p. 1731 §1.5 Organisation of this chapter",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "run-in list",
+      "example": "<i>Bring a) a pen and b) a notebook.</i>",
+      "establishes": "A closing parenthesis occurs with no opening one.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6884/"
+}

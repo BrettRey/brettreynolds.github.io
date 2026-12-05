@@ -1,0 +1,48 @@
+{
+  "id": "CG-7006",
+  "topic": "The en rule also separates sports scores",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.2.2",
+    "page": 1762
+  },
+  "claim": "The long hyphen joins nouns or proper names meaning “between X and Y” or “from X to Y” in modifiers, and gives spans of pages and dates.",
+  "finding": "The en rule is also used between the numerals of sports scores, as in <i>United won 3–1</i>. This is neither a span nor a relation between X and Y, and it occurs outside modifier function.",
+  "proposed_wording": "The long hyphen is also used between the numerals of sports scores, as in <i>won 3–1</i>.",
+  "related": "p. 1762 §8.2.2, The long hyphen",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "score outside modifier function",
+      "example": "<i>United won 3–1.</i>",
+      "establishes": "The long hyphen occurs in a use the account doesn't list.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1762 §8.2.2",
+      "example": "<i>This hyphen is also used in giving spans of page numbers, dates, or the like</i>",
+      "establishes": "CGEL lists modifiers and spans but not scores.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "University of Wisconsin–Madison, Editorial Style Guide",
+      "url": "https://editorial-styleguide.strategiccommunication.wisc.edu/?p=601",
+      "locator": "en dash entry",
+      "example": "“use numerals and an en dash between the numerals of sports scores; see CMS 6.78”",
+      "establishes": "Style-manual practice uses the en rule in sports scores."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7006/"
+}

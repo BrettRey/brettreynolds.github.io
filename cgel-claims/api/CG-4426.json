@@ -1,6 +1,6 @@
 {
   "id": "CG-4426",
-  "topic": "A is excluded after a determiner even when the numeral is head",
+  "topic": "The omission of <i>a</i> extends beyond dependent numerals",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 1718
   },
   "claim": "CGEL says <i>a</i>, as a variant of <i>one</i>, is dropped if the matrix numeral functions as a dependent in NP structure and is preceded by a determiner.",
-  "finding": "<i>A</i> is just as impossible after a determiner when the numeral is a fused head: <i>I'll repay the hundred</i> but not <i>*I'll repay the a hundred</i>. The relevant condition is the preceding determiner, not dependent function.",
-  "proposed_wording": "State the condition as a preceding determiner, whether the numeral is a dependent or a fused head.",
-  "related": "p. 1718 §5.10.1 [70] and preceding text",
+  "finding": "<i>A</i> is just as impossible after a determiner when the numeral is a fused head: <i>I'll repay the hundred</i> but not <i>*I'll repay the a hundred</i>. The relevant condition is the preceding determiner, not dependent function. Inside compound modifiers the numeral also lacks a multiplier, with no determiner before it: <i>hundred-dollar bills</i>, <i>thousand-year-old ruins</i>. In <i>a hundred-dollar bill</i> the article belongs to the whole NP, not to the numeral.",
+  "proposed_wording": "State the condition as a preceding determiner, whether the numeral is a dependent or a fused head, and extend the account to numerals within compounds, where the multiplier is normally absent.",
+  "related": "p. 1718 §5.10.1 [70] and preceding text; p. 1718 §5.10.1 [70] and discussion",
   "semantic_inference": false,
   "condition": "Necessary",
   "internal_tension": false,
@@ -33,6 +33,24 @@
       "locator": "p. 1718 [70]",
       "example": "<i>I'll repay the hundred</i> / *<i>I'll repay the a hundred</i>",
       "establishes": "The same exclusion holds when the numeral is a fused head.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1718 §5.10.1 [70iiib]",
+      "example": "<i>the hundred pounds I owe you</i>",
+      "establishes": "The text covers omission only after a determiner.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1718 §5.10.1",
+      "example": "<i>thousand-year-old ruins</i> / *<i>a-thousand-year-old ruins</i>",
+      "establishes": "The multiplier is absent in compounds with no preceding determiner.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

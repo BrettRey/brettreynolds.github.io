@@ -1,6 +1,6 @@
 {
   "id": "CG-2256",
-  "topic": "<i>The Dutch</i> denotes the people of the Netherlands, not Holland",
+  "topic": "<i>The French</i> and <i>the Dutch</i> denote the peoples, and <i>the Dutch</i> isn't tied to Holland",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 417
   },
   "claim": "<i>The French</i> and <i>the Dutch</i> are said to denote the inhabitants of France and Holland.",
-  "finding": "<i>Dutch</i> pertains to the Netherlands as a whole, while Holland is a region and former province on its western coast. Glossing <i>the Dutch</i> with Holland misidentifies the country.",
-  "proposed_wording": "Say that <i>the French</i> and <i>the Dutch</i> denote the inhabitants of France and the Netherlands.",
-  "related": "p. 417 §9.3(f) discussion of [29i]",
+  "finding": "<i>Dutch</i> pertains to the Netherlands as a whole, while Holland is a region and former province on its western coast. Glossing <i>the Dutch</i> with Holland misidentifies the country. These NPs denote the people of the nationality. French people living abroad are among <i>the French</i>, and foreign residents of France aren't. \"Inhabitants\" is the wrong gloss.",
+  "proposed_wording": "Gloss <i>the French</i> and <i>the Dutch</i> as the French and Dutch people, and refer to the Netherlands rather than Holland.",
+  "related": "p. 417 §9.3(f) discussion of [29i]; p. 417 §9.3(f) [29i] and discussion",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -33,6 +33,15 @@
       "locator": "opening sentence",
       "example": "<i>Holland is a geographical region and former province on the western coast of the Netherlands.</i>",
       "establishes": "Holland is a region of the Netherlands, not the whole country."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 417 [29i] frame",
+      "example": "<i>The French living in London voted at the consulate.</i>",
+      "establishes": "The French includes nationals who don't live in France.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-claims/CG-2256/"

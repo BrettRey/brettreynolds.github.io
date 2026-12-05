@@ -1,0 +1,39 @@
+{
+  "id": "CG-4450",
+  "topic": "Lack of flanking spaces doesn't make the slash word-level",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.5",
+    "page": 1731
+  },
+  "claim": "CGEL treats the slash as word-level punctuation because it is not normally flanked by spaces.",
+  "finding": "The dash can be realised by an em-rule without flanking spaces, yet it is higher-level punctuation, so the criterion isn't sufficient. The slash also links multiword phrases, as in <i>the Hoover Dam/Lake Mead area</i>.",
+  "proposed_wording": "Base the classification on what the slash links, or present it as a mark that operates at both levels.",
+  "related": "p. 1731 §1.5; p. 1725 §1.2 on the dash",
+  "semantic_inference": false,
+  "condition": "Sufficient",
+  "internal_tension": true,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1725, §1.2 text",
+      "example": "<i>while the other two realisations may or may not be</i>",
+      "establishes": "An unspaced dash is possible, yet the dash is not word-level.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>the Hoover Dam/Lake Mead area</i>",
+      "establishes": "The slash links units larger than words.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4450/"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "CG-2360",
+  "topic": "Unquantified extents don't make a process bounded",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "5.3",
+    "page": 692
+  },
+  "claim": "CGEL says \"Adding an extent element to a clause expressing a process has the effect of making it bounded\", illustrated in [9].",
+  "finding": "This holds for a quantified extent or a terminal point, as in all the [9b] examples. Extents without a fixed measure leave the clause unbounded: <i>She walked for miles</i> and <i>The price rose further and further</i> don't take an <i>in</i> phrase.",
+  "proposed_wording": "Restrict the claim to extent elements that give a specific quantity or a terminal point.",
+  "related": "p. 692 §5.3 \"Bounding potential\" [9]",
+  "semantic_inference": true,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Time, aspect and duration",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>She walked for miles</i> / *<i>She walked for miles in an hour</i>",
+      "establishes": "An extent element with no fixed measure doesn't bound the clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2360/"
+}

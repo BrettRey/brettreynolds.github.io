@@ -1,0 +1,31 @@
+{
+  "id": "CG-1247",
+  "topic": "Exhaustiveness with definite variables resists cancellation",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 4,
+    "section": "5.5.2",
+    "page": 271
+  },
+  "claim": "CGEL says specifying clauses with a definite variable, such as <i>The ones he invited were Kim and Max</i>, carry an implicature of exhaustiveness and contrast. Footnote 40 says adverbs like <i>primarily</i> remove it.",
+  "finding": "Adding a further value gives a contradiction rather than new information: <i>#The ones he invited were Kim and Max, and Pat too</i>. With a definite plural variable, exhaustiveness looks entailed. Contrast (others he might have invited) is cancellable. The adverbs in footnote 40 change the content rather than cancelling anything.",
+  "proposed_wording": "Separate exhaustiveness, which is entailed with definite variables, from contrast, which is implicated. Support the split with a cancellation test.",
+  "related": "p. 271 §5.5.2(e) and n. 40",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "The clause: complements",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 271 §5.5.2(e)",
+      "example": "#<i>The ones he invited were Kim and Max, and Pat too.</i>",
+      "establishes": "The exhaustiveness inference can't be cancelled with a definite variable.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1247/"
+}

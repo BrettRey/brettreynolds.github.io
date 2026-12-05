@@ -1,0 +1,48 @@
+{
+  "id": "CG-4436",
+  "topic": "More than two punctuation marks occur word-internally",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.1",
+    "page": 1724
+  },
+  "claim": "CGEL says two punctuation marks are normally word-internal, the apostrophe and the hyphen.",
+  "finding": "The chapter treats the slash as word-level because it normally lacks flanking spaces, so by the definition of the orthographic word it is normally word-internal. The long hyphen in <i>London–Glasgow</i> and the abbreviation full stop in <i>U.S.A.</i> also stand inside orthographic words.",
+  "proposed_wording": "Say that the main word-internal marks are the apostrophe and the hyphens, with the slash and the abbreviation full stop also occurring inside words.",
+  "related": "p. 1724 §1.1; p. 1731 §1.5 on the slash; p. 1730 [12]",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1731, §1.5 text",
+      "example": "<i>We treat the slash as a word-level punctuation indicator</i>",
+      "establishes": "The chapter itself treats a third mark as word-level.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1730 [12i]",
+      "example": "<i>the redevelopment/acquisition programme</i>",
+      "establishes": "The slash appears inside a single orthographic word.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>U.S.A.</i>",
+      "establishes": "The abbreviation full stop occurs word-internally.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4436/"
+}

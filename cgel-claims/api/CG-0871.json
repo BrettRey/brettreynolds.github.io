@@ -1,0 +1,40 @@
+{
+  "id": "CG-0871",
+  "topic": "Apparently can interrupt the VP after be and auxiliaries",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 1,
+    "section": "4.2.1",
+    "page": 21
+  },
+  "claim": "As a rough account for clauses as simple as <i>A bird hit the car</i>, the text says a modal adverb like <i>apparently</i> can go anywhere in the clause provided it doesn't interrupt a constituent. [3iib] is excluded because it interrupts <i>hit the car</i>.",
+  "finding": "In <i>She was apparently ill</i>, a clause no more complex than the model, <i>apparently</i> stands inside the VP <i>was ill</i>. The same holds after an auxiliary: <i>A bird has apparently hit the car</i>. The hedge limits clause size, not verb type, so the rule wrongly excludes these.",
+  "proposed_wording": "Limit the rough rule to clauses with a lexical verb, or add that the adverb may follow <i>be</i> or an auxiliary.",
+  "related": "p. 21 §4.2.1 [3] and discussion",
+  "semantic_inference": false,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Preliminaries",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 21 [3]",
+      "example": "<i>She was apparently ill.</i>",
+      "establishes": "<i>Apparently</i> can interrupt the VP in a simple copular clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 21 [3iib]",
+      "example": "∗<i>A bird hit apparently the car.</i>",
+      "establishes": "The VP-interruption case the rule is meant to exclude.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-0871/"
+}

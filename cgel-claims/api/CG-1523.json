@@ -1,0 +1,31 @@
+{
+  "id": "CG-1523",
+  "topic": "Entailment argument confuses impossibility with contradiction",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "5.2",
+    "page": 364
+  },
+  "claim": "CGEL argues that if [18b] entailed the negation of [18a], it would be logically impossible for [18a] to entail [18b].",
+  "finding": "If [b] entailed not-[a] and [a] entailed [b], then [a] would entail its own negation. That makes [a] contradictory, not the entailment impossible, since a contradiction entails everything. The argument needs the premise that [a] is consistent.",
+  "proposed_wording": "Say that [a] would then entail its own negation, which it plainly doesn't, since [a] is not self-contradictory.",
+  "related": "p. 364 §5.2 [18] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 364 [18a]",
+      "example": "<i>All of her children have emigrated.</i>",
+      "establishes": "This sentence is consistent, so it can't entail its own negation.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1523/"
+}

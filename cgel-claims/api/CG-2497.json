@@ -1,0 +1,30 @@
+{
+  "id": "CG-2497",
+  "topic": "Non-restrictiveness test fails when the matrix has a bound pronoun",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "14.6",
+    "page": 761
+  },
+  "claim": "Exhaustive conditional adjuncts are said to be semantically non-restrictive: they can be dropped without affecting the truth of the proposition, so [71ia/b] both entail <i>I'm buying it</i>.",
+  "finding": "When a matrix pronoun covaries with the interrogative phrase, dropping the adjunct doesn't leave the same proposition. In <i>Whatever you give him, he'll eat it</i>, <i>it</i> takes its value from each answer in turn. On its own, <i>He'll eat it</i> needs some other antecedent.",
+  "proposed_wording": "Restrict the statement to cases where the matrix has no pronoun anaphoric to the interrogative phrase, or state the entailment as holding for each answer.",
+  "related": "p. 761 §14.6 [71] and discussion",
+  "semantic_inference": true,
+  "condition": "Diagnostic only",
+  "internal_tension": false,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>Whatever you give him, he'll eat it.</i> / <i>Whoever wins, they'll have earned it.</i>",
+      "establishes": "The matrix pronoun depends on the adjunct, so the adjunct can't be dropped while keeping the proposition expressed.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2497/"
+}

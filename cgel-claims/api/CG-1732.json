@@ -1,0 +1,40 @@
+{
+  "id": "CG-1732",
+  "topic": "'Carmen' the opera fails CGEL's own appositive test",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "14.3",
+    "page": 447
+  },
+  "claim": "CGEL defines appositives as dependents that yield an entailment when substituted for the matrix NP. It then gives <i>['Carmen' the opera]</i>, with a proper name as head and a definite NP as appositive.",
+  "finding": "Substituting the appositive gives <i>The opera is performed more often than the ballet</i>, which isn't entailed by the original. So <i>the opera</i> doesn't satisfy the definition given for [18].",
+  "proposed_wording": "Restrict the substitution definition to appositives that identify the referent, or classify <i>the opera</i> in this construction separately.",
+  "related": "p. 447 §14.3 [18] and final paragraph",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": true,
+  "family": "Definiteness, reference and names",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 447 [18ia–b]",
+      "example": "<i>She sang in [the opera 'Carmen'].</i> / <i>She sang in 'Carmen'.</i>",
+      "establishes": "This is the defining entailment pattern.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 447 §14.3",
+      "example": "<i>The opera is performed more often than the ballet.</i>",
+      "establishes": "Substituting the appositive doesn't preserve entailment here.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1732/"
+}

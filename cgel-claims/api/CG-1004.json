@@ -1,0 +1,40 @@
+{
+  "id": "CG-1004",
+  "topic": "Repeated and serial definitions miss bounded recurrence without a number",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 3,
+    "section": "3.2.4",
+    "page": 123
+  },
+  "claim": "CGEL defines repeated multiplicity by an indication of how many subsituations are involved. It defines serial multiplicity as unbounded recurrence.",
+  "finding": "The two criteria aren't complementary. <i>She saw him often last week</i> gives no number, yet its recurrence is bounded by <i>last week</i>, so it fits neither type. The contrast doing the work is bounded vs unbounded recurrence.",
+  "proposed_wording": "Define repeated multiplicity as bounded recurrence, whether or not a number is given (<i>twice</i>, <i>often last week</i>). Define serial multiplicity as unbounded recurrence.",
+  "related": "p. 123 §3.2.4 [20ii–iii] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "The verb",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 123 [20ii]",
+      "example": "<i>She saw him twice</i> / <i>several times last week.</i>",
+      "establishes": "CGEL's repeated examples are bounded by last week as well as numbered.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 123",
+      "example": "<i>She saw him often last week.</i>",
+      "establishes": "Bounded recurrence without a number fits neither definition as stated.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1004/"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CG-4649",
+  "topic": "Hyphenation software does provide British English patterns",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.2.1",
+    "page": 1760
+  },
+  "claim": "CGEL says automatic word separation systems are mostly developed in the United States and not redesigned to take account of other countries' hyphenation practices.",
+  "finding": "Widely used systems ship separate British English hyphenation data. TeX distributions include <i>en-gb</i> patterns, and LibreOffice includes a British English hyphenation file alongside the American one.",
+  "proposed_wording": "Automatic word-separation systems were largely developed in the United States, though widely used ones such as TeX and LibreOffice also provide British English hyphenation patterns.",
+  "related": "p. 1760 §8.2.1, The soft hyphen",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1760 §8.2.1",
+      "example": "<i>most part developed in the United States and not redesigned to take account of other</i>",
+      "establishes": "CGEL says automatic hyphenation systems were not adapted to non-US practice.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "TeX hyphenation patterns project (hyph-utf8), hyphenation.org",
+      "url": "https://www.hyphenation.org/",
+      "locator": "English language list",
+      "example": "<i>ukenglish, british, UKenglish → en-gb (Dominik Wujastyk, Graham Toal)</i>",
+      "establishes": "TeX distributions ship separate British English hyphenation patterns."
+    },
+    {
+      "role": "Reference",
+      "source": "LibreOffice, dictionaries repository, en directory",
+      "url": "https://github.com/LibreOffice/dictionaries/tree/master/en",
+      "locator": "file listing",
+      "example": "<i>hyph_en_GB.dic</i>, <i>hyph_en_US.dic</i>",
+      "establishes": "LibreOffice's English dictionaries package includes a British English hyphenation file."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4649/"
+}

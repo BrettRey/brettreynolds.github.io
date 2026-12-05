@@ -1,0 +1,39 @@
+{
+  "id": "CG-4621",
+  "topic": "The year-first ISO date format is missing from the survey",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.10.2",
+    "page": 1719
+  },
+  "claim": "[73] illustrates ways of writing dates and notes that the figure-only forms in [73ii] are ambiguous between BrE and AmE readings.",
+  "finding": "The year-first format <i>1980-06-02</i> (ISO 8601) is standard in computing and technical writing. Because the year comes first and the month always precedes the day, it avoids the ambiguity that the discussion of [73ii] raises.",
+  "proposed_wording": "Add <i>1980-06-02</i> to [73ii], noting that the year-first order avoids the BrE/AmE ambiguity.",
+  "related": "p. 1719 §5.10.2 [73ii] and discussion",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1719 [73ii]",
+      "example": "<i>2/6/80</i>, <i>2.6.80</i>, <i>2-6-80</i>",
+      "establishes": "The text discusses the ambiguity of figure-only dates, and the year-first format bears directly on it.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "W3C, 'Use international date format (ISO)', QA Tips",
+      "url": "https://www.w3.org/QA/Tips/iso-date",
+      "locator": "QA Tips page",
+      "example": "<i>the best choice for a date representation that is universally (and accurately) understandable</i>",
+      "establishes": "The W3C describes ISO 8601 as <i>YYYY-MM-DD</i> and recommends it because national formats like <i>02/04/03</i> are read differently from country to country."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4621/"
+}

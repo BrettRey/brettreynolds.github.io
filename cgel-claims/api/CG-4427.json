@@ -1,0 +1,40 @@
+{
+  "id": "CG-4427",
+  "topic": "Half and quarter are not converted from ordinal numerals",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.10.2",
+    "page": 1719
+  },
+  "claim": "The chapter says the head of a fraction NP is a noun or nominal converted from an ordinal numeral.",
+  "finding": "Two items in [72] don't fit. <i>Half</i> isn't an ordinal: the ordinal for 2 is <i>second</i>, and <i>*one second</i> can't mean \"1/2\". <i>Quarter</i> is likewise a separate noun, not the ordinal <i>fourth</i>.",
+  "proposed_wording": "Say the head is a noun or nominal usually converted from an ordinal numeral, the exceptions being <i>half</i> and <i>quarter</i>.",
+  "related": "p. 1719 §5.10.2 [72] and discussion",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1719 [72]",
+      "example": "<i>(a/one) half</i>, <i>three quarters</i>",
+      "establishes": "The heads for 1/2 and 3/4 aren't the ordinals <i>second</i> and <i>fourth</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1719 [72]",
+      "example": "<i>*one second</i> (for \"1/2\")",
+      "establishes": "The ordinal for 2 isn't used as the denominator.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4427/"
+}

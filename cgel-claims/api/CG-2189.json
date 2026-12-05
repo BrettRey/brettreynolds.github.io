@@ -1,0 +1,48 @@
+{
+  "id": "CG-2189",
+  "topic": "Adjectives outnumber verbs in the dictionary",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 6,
+    "section": "1",
+    "page": 526
+  },
+  "claim": "The introduction says verbs are second only to nouns in both text and dictionary frequency.",
+  "finding": "The ranking holds for text frequency but not for the dictionary. WordNet 3.0 lists 21,479 adjective strings against 11,529 verb strings, nearly twice as many, and p. 527 itself stresses how numerous adjectives are.",
+  "proposed_wording": "Verbs are second only to nouns in text frequency; in the dictionary, adjectives outnumber them.",
+  "related": "p. 526 §1, first paragraph; p. 527 §1",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Adjectives and adverbs",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 527 §1",
+      "example": "<i>Adjectives and adverbs are numerous in English</i>; <i>there are many thousands of each</i>",
+      "establishes": "The chapter itself stresses the large size of the adjective inventory.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 526 §1",
+      "example": "<i>they are second only to nouns in text and dictionary frequency</i>",
+      "establishes": "CGEL ranks verbs second to nouns in dictionary frequency as well as text frequency.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "Princeton University, WordNet 3.0, wnstats(7WN) manual page (Debian package 1:3.0-39)",
+      "url": "https://dyn.manpages.debian.org/trixie/wordnet/wnstats.7wn",
+      "locator": "table 'Number of words, synsets, and senses'",
+      "example": "<i>Verb 11529 13767 25047</i>; <i>Adjective 21479 18156 30002</i>",
+      "establishes": "WordNet 3.0 lists 21,479 unique adjective strings against 11,529 verb strings, nearly twice as many."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2189/"
+}

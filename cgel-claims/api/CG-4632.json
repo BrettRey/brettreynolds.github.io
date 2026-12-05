@@ -1,0 +1,38 @@
+{
+  "id": "CG-4632",
+  "topic": "Em and en are type units, not letter widths",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.2",
+    "page": 1726
+  },
+  "claim": "Footnote 2 says the em-rule and en-rule are so called because their lengths approximate those of the letters <i>m</i> and <i>n</i>.",
+  "finding": "The em-rule and en-rule take their names from units of typographic measurement, not from the letters. An em equals the point size of the type, and an en is half an em.",
+  "proposed_wording": "The em-rule is one em long, an em being a unit equal to the point size of the type, and the en-rule is half that length.",
+  "related": "p. 1726 §1.2 footnote 2",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Reference",
+      "source": "Matthew Butterick, Practical Typography, 'Hyphens and dashes'",
+      "url": "https://practicaltypography.com/hyphens-and-dashes.html",
+      "locator": "Hyphens and dashes",
+      "example": "<i>Em and en refer to units of typographic measurement, not to the letters M and N.</i>",
+      "establishes": "The dashes are named after type units, not letter widths."
+    },
+    {
+      "role": "Reference",
+      "source": "PrintWiki, 'Em'",
+      "url": "https://printwiki.org/Em",
+      "locator": "Em entry",
+      "example": "<i>In typography, a fixed space having a height and a width equal to that of the point size.</i>",
+      "establishes": "The em equals the point size and the en is half an em. Defining the em as a capital M is described as no longer accurate."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4632/"
+}

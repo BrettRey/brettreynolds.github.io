@@ -1,0 +1,49 @@
+{
+  "id": "CG-2169",
+  "topic": "Altitude at without a crossing path",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 7,
+    "section": "6.1",
+    "page": 651
+  },
+  "claim": "CGEL explains <i>The bomb exploded at 1,000 feet</i> and similar examples as the point where a path crosses some non-parallel line.",
+  "finding": "<i>The plane is cruising at 30,000 feet</i> has a path parallel to the altitude plane, and <i>The helicopter hovered at 1,000 feet</i> has no path, yet <i>at</i> is natural in both. Here <i>at</i> locates the trajector at a point on a scale. The text also calls 1,000 feet a plane and then a line.",
+  "proposed_wording": "Restrict the path-crossing account to examples like <i>at the water jump</i>, and treat altitude <i>at</i> as location at a point on a scale. Use <i>plane</i> consistently.",
+  "related": "p. 651 §6.1 Point location and at, first two paragraphs",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Prepositions, subordinators and connectives",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "parallel path",
+      "example": "<i>The plane is cruising at 30,000 feet.</i>",
+      "establishes": "At is natural where the path never crosses the plane.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "no path",
+      "example": "<i>The helicopter hovered at 1,000 feet.</i>",
+      "establishes": "At is natural without any path.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 651 §6.1 Point location and at",
+      "example": "<i>The bomb exploded at 1,000 feet (intersection of downward path of the bomb with the plane of 1,000 feet)</i>",
+      "establishes": "The text calls the altitude a plane, then speaks of a non-parallel line.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2169/"
+}

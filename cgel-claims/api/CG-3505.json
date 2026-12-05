@@ -1,0 +1,40 @@
+{
+  "id": "CG-3505",
+  "topic": "Multiple exclusive disjunction needs an exactly-one definition",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 15,
+    "section": "2.2.1",
+    "page": "1294–1296"
+  },
+  "claim": "CGEL defines exclusive disjunction for two propositions. For [18ii] it says that negating \"just one of them\" would mean all three, any two, or none.",
+  "finding": "Iterated binary exclusive disjunction is true when one or all three disjuncts are true, and its negation is true when two or none are. The argument assumes an n-ary \"exactly one\" operator that isn't defined.",
+  "proposed_wording": "State that the exclusive analysis of [18i] is taken as \"exactly one of the alternatives\", and note that the iterated binary version fails as well.",
+  "related": "p. 1294 Inclusive and exclusive disjunction; p. 1296 [18] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Coordination and supplementation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1294, Inclusive and exclusive disjunction",
+      "example": "<i>It is true if and only if exactly one of “P” and “Q” is true.</i>",
+      "establishes": "Exclusive disjunction is defined only for two propositions.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "three disjuncts, all true",
+      "example": "<i>(Kim ⊕ Pat) ⊕ Alex</i>",
+      "establishes": "The iterated binary formula is true when all three are appointed.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-3505/"
+}

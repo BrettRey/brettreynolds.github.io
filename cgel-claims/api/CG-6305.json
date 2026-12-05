@@ -1,0 +1,40 @@
+{
+  "id": "CG-6305",
+  "topic": "Binary asyndetic layering adds a parse for [13ii]",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 15,
+    "section": "1.2",
+    "page": 1279
+  },
+  "claim": "CGEL says [13ii] <i>He invited Kim, Tom and Pat, and your parents</i> has two possible structures. The first layer is either [<i>Kim, Tom and Pat</i>] + [<i>your parents</i>] or [<i>Kim</i>] + [<i>Tom and Pat</i>] + [<i>your parents</i>].",
+  "finding": "CGEL admits binary asyndetic coordination ([4ii]). That makes a third first-layer division available: [<i>Kim</i>] + [<i>Tom and Pat, and your parents</i>], with the second coordinate itself layered. The count of two holds only if asyndetic upper layers are excluded, and the text doesn't say so.",
+  "proposed_wording": "Either state that layers without any coordinator are being set aside, or add the parse [<i>Kim</i>] + [[<i>Tom and Pat</i>] <i>and your parents</i>] as a further, less natural, possibility.",
+  "related": "p. 1279 §1.2 [13ii] and discussion",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Coordination and supplementation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1276 [4ii]",
+      "example": "<i>He invited [all his colleagues, all his students].</i>",
+      "establishes": "Binary asyndetic coordination is grammatical.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>He invited [Kim], [[Tom and Pat], and your parents].</i>",
+      "establishes": "This parse has a binary asyndetic first layer and is not among the two structures CGEL lists.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6305/"
+}

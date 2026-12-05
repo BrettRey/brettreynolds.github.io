@@ -1,0 +1,40 @@
+{
+  "id": "CG-4487",
+  "topic": "Optional sub-word parentheses can nest inside parentheses",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "4",
+    "page": 1749
+  },
+  "claim": "CGEL says one pair of parentheses is normally inadmissible within another, leaving aside the secondary uses of footnote 15. Alternating parentheses with dashes is the usual solution.",
+  "finding": "Parentheses marking optional material within a word, as in [1vii], occur inside a parenthesised sentence without strain: <i>(Any file(s) checked out must be approved by the librarian.)</i> Dashes can't enclose part of a word, so the alternation solution isn't available for this type.",
+  "proposed_wording": "Exempt parentheses enclosing part of a word, as in [1vii], along with the secondary uses of footnote 15.",
+  "related": "p. 1749 §4 The single layer constraint; p. 1748 [1vii]",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "nesting of the [1vii] type",
+      "example": "<i>(Any file(s) checked out must be approved by the librarian.)</i>",
+      "establishes": "Sub-word parentheses nest inside a parenthesised sentence acceptably.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1751 §5",
+      "example": "<i>Dashes cannot enclose part of a word or a separate whole sentence</i>",
+      "establishes": "The dash alternation offered for nesting can't apply to sub-word parentheses.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4487/"
+}

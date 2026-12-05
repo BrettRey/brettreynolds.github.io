@@ -1,0 +1,40 @@
+{
+  "id": "CG-2482",
+  "topic": "The if P, then not-Q component of unless is cancellable",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "14.3",
+    "page": 755
+  },
+  "claim": "CGEL says that Q unless P entails both <i>If not-P, then Q</i> and <i>If P, then not-Q</i>, so that not-P is a necessary and sufficient condition for Q.",
+  "finding": "When Q is negative, the [53b] component can be cancelled without contradiction: <i>I wouldn't suggest such a plan unless I thought it was feasible, and even then I might not</i>. Likewise, <i>You can't enter unless you have a ticket</i> doesn't commit the speaker to every ticket-holder getting in. So [53b] isn't an entailment in all cases.",
+  "proposed_wording": "Treat [53b] as cancellable when Q is negative, or weaken it to a default, and check that the account of [55i–ii] still goes through.",
+  "related": "p. 755 §14.3 [52]–[53] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 755 [52iv]",
+      "example": "<i>I wouldn’t suggest such a plan unless I thought it was feasible.</i>",
+      "establishes": "This is CGEL's own remote unless example with a negative Q.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 755",
+      "example": "<i>I wouldn't suggest such a plan unless I thought it was feasible, and even then I might not.</i>",
+      "establishes": "The [53b] component can be cancelled without contradiction.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2482/"
+}

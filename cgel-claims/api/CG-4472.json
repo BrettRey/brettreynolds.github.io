@@ -1,0 +1,40 @@
+{
+  "id": "CG-4472",
+  "topic": "Colon before a marked supplement requires a following position",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "3.2.2",
+    "page": "1740–1741"
+  },
+  "claim": "Supplements introduced by markers such as <i>namely</i> and <i>that is</i> may be preceded by any of the secondary boundary marks.",
+  "finding": "The §3.1 constraint that the text invokes for asyndetic supplements on p. 1741 applies here too. A marked supplement interpolated within its clause can't take a colon or a semicolon: <i>*The cases: that is, sales by manufacturers, were settled quickly.</i>",
+  "proposed_wording": "Add that a colon or semicolon is possible only when the supplement follows the clause containing its anchor, as stated for asyndetic supplements before [14].",
+  "related": "p. 1740 §3.2.2, Markers of supplementation; p. 1741 before [14]",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1741 §3.2.2, before [14]",
+      "example": "<i>the colon is admissible only if the supplement follows the clause containing the anchor</i>",
+      "establishes": "The text states the positional restriction for asyndetic supplements but not for marked ones.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "interpolated marked supplement",
+      "example": "<i>*The cases: that is, sales by manufacturers, were settled quickly.</i>",
+      "establishes": "A colon is excluded before an interpolated marked supplement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4472/"
+}

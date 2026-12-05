@@ -1,0 +1,40 @@
+{
+  "id": "CG-5069",
+  "topic": "Scalar implicature generalisation needs an upward-entailing context",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "5.2",
+    "page": 364
+  },
+  "claim": "CGEL says that, more generally, the selection of a particular term on some scale implicates the negation of stronger ones.",
+  "finding": "This fails in downward-entailing contexts. <i>Everyone who has four children qualifies</i> doesn't implicate that people with five don't qualify. <i>If some of her children emigrate she'll be upset</i> doesn't convey \"some but not all\".",
+  "proposed_wording": "Restrict the generalisation to contexts where the stronger term would make a stronger statement, typically positive upward-entailing ones.",
+  "related": "p. 364 §5.2 discussion following [17]; [18]",
+  "semantic_inference": true,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "restrictor of every",
+      "example": "<i>Everyone who has four children qualifies.</i>",
+      "establishes": "There's no \"not five\" implicature in this context.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "antecedent of a conditional",
+      "example": "<i>If some of her children emigrate she'll be upset.</i>",
+      "establishes": "There's no \"not all\" implicature in this context.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5069/"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "CG-5633",
+  "topic": "Falsity of P in [13] is inferred, not implicated",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "14.1.1",
+    "page": 742
+  },
+  "claim": "CGEL says [13] <i>If that is Princess Anne, I'm a Dutchman</i> is a use of <i>if</i> “that has the falsity of P as an implicature”. Its reasoning is that since I'm obviously not a Dutchman, “P must be false too”.",
+  "finding": "The reasoning given is modus tollens: the invariant meaning [3i] plus the obvious falsity of Q yields not-P. On that account, not-P follows from what is said in context. It can't be cancelled the way the [3ii–iv] implicatures can: #<i>If that is Princess Anne, I'm a Dutchman, and in fact it is her</i>. For the parallel [10], CGEL says the conclusion “follows from [10]”, so the two cases are treated inconsistently.",
+  "proposed_wording": "Say that [13] conveys the falsity of P by inference from the invariant meaning and the evident falsity of Q, as with [10], rather than as an implicature.",
+  "related": "p. 742 §14.1.1 [13] and discussion; [10]",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 742 [10]",
+      "example": "<i>She’s eighty if she’s a day.</i>",
+      "establishes": "CGEL says the parallel conclusion follows from [10], not that it is implicated.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "cancellation test",
+      "example": "#<i>If that is Princess Anne, I'm a Dutchman, and in fact it is her.</i>",
+      "establishes": "Not-P can't be cancelled, unlike the implicatures in [3ii–iv].",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5633/"
+}

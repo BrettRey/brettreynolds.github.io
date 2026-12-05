@@ -1,0 +1,49 @@
+{
+  "id": "CG-5065",
+  "topic": "Not-some-not definition of all drops the existential presupposition",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "5.1",
+    "page": 359
+  },
+  "claim": "CGEL says universal quantification can be defined in terms of existential quantification and negation, and that [3ia] <i>All of the meat was fresh</i> and [3ib] <i>None of the meat wasn't fresh</i> have identical truth conditions.",
+  "finding": "On p. 362 CGEL says a universally quantified set is normally presupposed to be non-empty. The not-some-not paraphrase carries no such presupposition. <i>No left-handed philosophers aren't rich</i> is true if there are no left-handed philosophers, but <i>All left-handed philosophers are rich</i> presupposes that there are some. In [3] the definite partitive <i>the meat</i> supplies the presupposition to both sides, which hides the difference.",
+  "proposed_wording": "Add that the definition holds given a non-empty set, as footnote 17 already says for the entailment from all to some.",
+  "related": "p. 359 §5.1 [3] and preceding text; p. 362 existential presupposition; p. 364 fn. 17",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 362, existential presupposition of universal quantification",
+      "example": "“It is normally presupposed, taken for granted, that a universally quantified set is not empty.”",
+      "establishes": "CGEL credits universals with a presupposition that the not-some-not definition lacks.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 364 fn. 17",
+      "example": "“Strictly speaking, the entailment relation holds only if the universally quantified set is not empty”",
+      "establishes": "CGEL adds this proviso for the all/some entailment but not for the definition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "empty restrictor",
+      "example": "<i>No left-handed philosophers aren't rich.</i>",
+      "establishes": "It is true if no such philosophers exist, unlike the universal.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5065/"
+}

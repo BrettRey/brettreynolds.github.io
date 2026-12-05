@@ -1,0 +1,31 @@
+{
+  "id": "CG-2425",
+  "topic": "Restriction \"when people came\" makes [20iib] false",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "9",
+    "page": 718
+  },
+  "claim": "In CGEL's scenario, the postman came 120 times and Fido barked at him 50 times. CGEL says [20iib] can still be true if most of Fido's barking was provoked by the postman, and gives its hidden restriction as \"when people came\", or perhaps just \"when he barked\".",
+  "finding": "With the restriction \"when people came\", [20iib] says Fido barked at the postman on most visits. That is false, since the postman alone came 120 times and Fido barked at him on only 50. Only a restriction to Fido's barking gives the truth value CGEL describes.",
+  "proposed_wording": "Give the restriction for [20iib] as \"when Fido barked at someone\" and drop \"when people came\".",
+  "related": "p. 718 §9 [20] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Time, aspect and duration",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 718, discussion of [20]",
+      "example": "<i>Suppose, for example, that the postman came 120 times, and that Fido barked at him 50 times</i>",
+      "establishes": "Over all visits, Fido barked at the postman on a minority of occasions.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2425/"
+}

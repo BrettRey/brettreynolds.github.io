@@ -1,0 +1,40 @@
+{
+  "id": "CG-1626",
+  "topic": "Extinct is a kind-level predicate, not a set predicate",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "8.3",
+    "page": 407
+  },
+  "claim": "CGEL excludes generic <i>a lion</i> in [15] because <i>extinct</i> is a predicate that \"can only be applied to a set\". It glosses generic <i>lions</i> in [14ia] as \"any lion or set of lions that exists\".",
+  "finding": "An arbitrary set of lions can't become extinct, so the gloss of [14ia] doesn't predict that <i>Lions will soon be extinct</i> is acceptable. <i>Extinct</i> applies to the kind. Class <i>the lion</i> also fails with genuinely collective predicates (<i>Lions gather at waterholes</i> vs <i>*The lion gathers at waterholes</i>), so the class use isn't a set use either.",
+  "proposed_wording": "Describe <i>extinct</i> as a predicate that applies only to a kind. Then explain why bare plurals and class <i>the lion</i> can denote kinds and singular indefinites can't.",
+  "related": "p. 407 §8.3(i) [14ia], [15] and discussion",
+  "semantic_inference": true,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 407 [15]",
+      "example": "<i>Lions</i> / ∗<i>A lion</i> / <i>The lion will soon be extinct in this part of Africa.</i>",
+      "establishes": "The same predicate accepts the class singular, which isn't a set.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 407 [15]",
+      "example": "<i>Lions gather at waterholes.</i> / *<i>The lion gathers at waterholes.</i>",
+      "establishes": "A true collective predicate separates bare plurals from class <i>the lion</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1626/"
+}

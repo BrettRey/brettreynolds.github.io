@@ -1,0 +1,39 @@
+{
+  "id": "CG-5690",
+  "topic": "With frequency adjuncts, the <i>if</i> clause restricts the quantifier",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "14.1.1",
+    "page": 743
+  },
+  "claim": "CGEL says that with multiple situations the conditional adjunct generally has narrow scope relative to the multiple quantification, giving multiple instances of cycling-to-work-if-she-got-up-early-enough. It adds that a frequency adjunct such as <i>sometimes</i> can make the quantification explicit.",
+  "finding": "If the conditional, with the invariant meaning of [3i], held of individual occasions under <i>sometimes</i>, then <i>She sometimes cycled to work if she got up early enough</i> would be made true by any occasion when she overslept, since P is false then. It isn't. The <i>if</i> clause instead restricts the occasions the frequency adjunct ranges over, as in the standard analysis of adverbs of quantification (Lewis 1975).",
+  "proposed_wording": "Say that with multiple situations the protasis restricts the set of occasions quantified over, explicitly or implicitly, so that [16] means roughly “on occasions when she got up early enough, she cycled to work”.",
+  "related": "p. 743 §14.1.1, Multiple situations, [16] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "explicit frequency adjunct",
+      "example": "<i>She sometimes cycled to work if she got up early enough.</i>",
+      "establishes": "This is not made true by occasions when she overslept, against a narrow-scope conditional reading.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "Paul R. Kroeger, Analyzing Meaning: An Introduction to Semantics and Pragmatics, §19.5 \"If as a restrictor\" (LibreTexts, CC BY 4.0)",
+      "url": "https://socialsci.libretexts.org/Bookshelves/Linguistics/Analyzing_Meaning_-_An_Introduction_to_Semantics_and_Pragmatics_(Kroeger)/19%3A_Conditionals/19.05%3A_If_as_a_restrictor",
+      "locator": "§19.5, examples (27)–(28)",
+      "example": "Lewis analyzes adverbs like <i>always</i>, <i>sometimes</i>, <i>usually</i>, <i>never</i>, etc. as \"unselective quantifiers\"; the <i>if</i>-clause \"has no meaning apart from the adverb it restricts.\"",
+      "establishes": "The standard analysis (Lewis 1975) treats an if-clause under an adverb of quantification as restricting the occasions quantified over, e.g. <i>sometimes</i>: ∃d [SUNNY(d) ∧ play(d)]."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5690/"
+}

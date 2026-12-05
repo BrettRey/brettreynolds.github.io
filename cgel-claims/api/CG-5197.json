@@ -1,0 +1,31 @@
+{
+  "id": "CG-5197",
+  "topic": "Order within manufacture modifiers is unstated",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "15",
+    "page": 454
+  },
+  "claim": "Manufacture modifiers are treated as one class, covering composition modifiers (<i>cotton</i>, <i>wood</i>) and mode modifiers (<i>carved</i>, <i>enamelled</i>). No order is given within the class.",
+  "finding": "Mode modifiers normally precede composition modifiers: <i>a carved oak chest</i> vs <i>?an oak carved chest</i>, and <i>an enamelled iron pot</i> vs <i>?an iron enamelled pot</i>. The class description doesn't say so.",
+  "proposed_wording": "Add that within manufacture modifiers, mode modifiers normally precede composition modifiers.",
+  "related": "p. 454 §15, manufacture modifiers",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Licensing and order of dependents",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 454 manufacture modifiers",
+      "example": "<i>a carved oak chest</i> / ?<i>an oak carved chest</i>; <i>an enamelled iron pot</i> / ?<i>an iron enamelled pot</i>",
+      "establishes": "Mode precedes composition by default within the manufacture class.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5197/"
+}

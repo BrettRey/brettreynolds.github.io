@@ -1,0 +1,49 @@
+{
+  "id": "CG-2916",
+  "topic": "Inversion constraint should refer to subject position after the auxiliary",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 11,
+    "section": "4.3.1",
+    "page": 961
+  },
+  "claim": "CGEL attributes the exclusion of [19ii] to a general constraint preventing a finite clause occurring in post-auxiliary position.",
+  "finding": "In CGEL <i>be</i> is an auxiliary, and finite clauses follow it in [15i] and [25ii], so the constraint as worded is too broad. The relevant position is subject after an inverted auxiliary. That position also excludes infinitival clauses (<i>*Isn't to give up now cowardly?</i>) but not gerund-participials (<i>Isn't giving up now cowardly?</i>).",
+  "proposed_wording": "Restate the constraint as barring finite and infinitival clauses from the subject position after an inverted auxiliary.",
+  "related": "p. 961 §4.3.1 [19] and discussion",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
+  "family": "Content clauses and reported speech",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 959 [15i]",
+      "example": "<i>The reason he resigned was that he didn’t get on with the boss.</i>",
+      "establishes": "A finite clause follows the auxiliary <i>was</i> without problem.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 962 [25ii]",
+      "example": "<i>It’s just that there hasn’t been time to consider the matter carefully.</i>",
+      "establishes": "A finite clause follows auxiliary <i>be</i> in the impersonal construction.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 961 [19ii]",
+      "example": "*<i>Isn't to give up now cowardly?</i>",
+      "establishes": "Infinitival clauses are also excluded from subject position after an inverted auxiliary.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2916/"
+}

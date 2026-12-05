@@ -1,0 +1,40 @@
+{
+  "id": "CG-1955",
+  "topic": "Entailment failure isn't tied to medium or weak modality",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 6,
+    "section": "4.1",
+    "page": 557
+  },
+  "claim": "Modal attributives in [13i] expressing medium or weak modality are said to fail the entailment test, as with <i>a potential customer</i>.",
+  "finding": "Strong <i>certain</i> also fails: <i>He's a certain winner</i> doesn't entail <i>He's a winner</i>. The text's own paraphrase, <i>one who will certainly be a winner</i>, shows that future orientation causes the failure, not modal strength.",
+  "proposed_wording": "Say that entailment fails when the modal qualification is weak or medium or the nominal's applicability is located in the future, as with <i>certain winner</i>.",
+  "related": "p. 557 §4.1(e) [13i] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Adjectives and adverbs",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 557 §4.1(e), after [13]",
+      "example": "<i>one who will certainly be a winner</i>",
+      "establishes": "The paraphrase of a certain winner is future-oriented.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 557 §4.1(e)",
+      "example": "<i>He's a certain winner, but he hasn't won yet.</i>",
+      "establishes": "Strong-modality certain doesn't yield entailment to He's a winner.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1955/"
+}

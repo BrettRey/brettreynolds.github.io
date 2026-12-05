@@ -1,0 +1,40 @@
+{
+  "id": "CG-3633",
+  "topic": "Example [4] fails both conditions on complement preposing at once",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 16,
+    "section": "3",
+    "page": 1373
+  },
+  "claim": "CGEL attributes the infelicity of [4] to the lack of any relationship between <i>an interesting guy</i> and the preceding discourse. It then adds a second condition, a discourse-old open proposition, which most cases satisfy.",
+  "finding": "Mentioning the library gives no basis for inferring the open proposition \"I met x\", so [4] fails the second condition as well. It can't show that the missing link alone causes the infelicity.",
+  "proposed_wording": "Attribute [4] to both missing conditions, or add a pair that varies the link alone. One test is <i>I was in the library last night and the librarian I met</i>, which has a link but still no old open proposition.",
+  "related": "p. 1373 §3 [4] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Information packaging",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1373 [4]",
+      "example": "<i>I was in the library last night and [#an interesting guy I met].</i>",
+      "establishes": "The context supplies neither a linked set nor an inferrable proposition \"I met x\".",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1373 [4]",
+      "example": "<i>I was in the library last night and the librarian I met.</i>",
+      "establishes": "This keeps the missing open proposition but supplies a link, so it separates the two conditions.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-3633/"
+}

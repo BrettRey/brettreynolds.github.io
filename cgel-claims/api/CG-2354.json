@@ -1,0 +1,39 @@
+{
+  "id": "CG-2354",
+  "topic": "Reversing source and goal works only with some static verbs",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "4.4",
+    "page": 690
+  },
+  "claim": "CGEL gives as \"one difference between the static and dynamic types\" that [35iii] <i>The road runs from the village to the castle</i> is equivalent to <i>The road runs from the castle to the village</i>.",
+  "finding": "This holds for direction-neutral verbs like <i>run</i>, not for static situations generally. <i>The road climbs from the village to the castle</i> isn't equivalent to <i>The road climbs from the castle to the village</i>. [35iv] <i>The valley broadens out into a fertile plain</i> has no reversed counterpart either.",
+  "proposed_wording": "Restrict the difference to static clauses whose verb doesn't impose a direction, such as <i>run</i> or <i>stretch</i>. Note that <i>climb</i>, <i>descend</i> and <i>broaden out</i> keep a fixed orientation even in static uses.",
+  "related": "p. 690 §4.4 discussion of [35iii]",
+  "semantic_inference": true,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Location, motion and extent",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>The road climbs from the village to the castle</i> / <i>The road climbs from the castle to the village</i>",
+      "establishes": "A static clause with source and goal need not allow them to be reversed.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 689 [35iv]",
+      "example": "<i>The valley broadens out into a fertile plain.</i>",
+      "establishes": "Another static example in the same set has a fixed orientation.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2354/"
+}

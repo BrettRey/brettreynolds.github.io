@@ -1,0 +1,40 @@
+{
+  "id": "CG-6245",
+  "topic": "Forbid patterns with permit but is classed differently",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 14,
+    "section": "5.5",
+    "page": "1239–1240"
+  },
+  "claim": "The index assigns permit to 3 Aii and forbid to 3 Ai.",
+  "finding": "Forbid allows the same voice-neutral complement as permit: <i>The rules forbid alcohol to be served on Sundays</i> parallels <i>The rules permit alcohol to be served on Sundays</i>. The NP alcohol has no role of forbidding, so the evidence for 3 Aii is the same.",
+  "proposed_wording": "Classify forbid with permit, or say what distinguishes them.",
+  "related": "p. 1239 §5.5 index, forbid; p. 1240 permit",
+  "semantic_inference": true,
+  "condition": "Diagnostic only",
+  "internal_tension": true,
+  "family": "Non-finite and verbless clauses",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1240 §5.5 index",
+      "example": "<i>permit 3 Aii</i>",
+      "establishes": "Permit is classed with the raised-object verbs.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1239 §5.5",
+      "example": "<i>The rules forbid alcohol to be served on Sundays.</i>",
+      "establishes": "Forbid takes an inanimate NP that bears no role of forbidding.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6245/"
+}

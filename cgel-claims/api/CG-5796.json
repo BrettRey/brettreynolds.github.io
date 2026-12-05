@@ -1,0 +1,40 @@
+{
+  "id": "CG-5796",
+  "topic": "Polarity reversal fails with polarity-sensitive items",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 10,
+    "section": "4.3",
+    "page": 868
+  },
+  "claim": "CGEL says the propositional content of one answer to a polar question is expressed in the question itself, and the content of the other is obtained by reversing the polarity.",
+  "finding": "With negatively-oriented items, the question's content isn't a possible declarative answer. <i>Has anyone called?</i> doesn't yield <i>Anyone has called</i>, which is ungrammatical; the positive answer is <i>Someone has called</i>. <i>Have you read it yet?</i> likewise needs <i>already</i> in the positive answer.",
+  "proposed_wording": "Add that polarity-sensitive items are replaced by their counterparts of the opposite orientation (<i>any</i> by <i>some</i>, <i>yet</i> by <i>already</i>), and cross-refer to §4.7.4.",
+  "related": "p. 868 §4.3, Answers to polar questions",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Clause type and illocutionary force",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>Has anyone called?</i> / *<i>Anyone has called.</i> / <i>Someone has called.</i>",
+      "establishes": "The positive answer isn't the question's content as expressed; <i>any</i> must become <i>some</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>Have you read it yet?</i> / <i>I've read it already.</i>",
+      "establishes": "<i>Yet</i> must be replaced in the positive answer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5796/"
+}

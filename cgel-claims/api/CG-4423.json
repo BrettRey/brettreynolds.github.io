@@ -1,0 +1,40 @@
+{
+  "id": "CG-4423",
+  "topic": "Unbounded numeral embedding depends on the same-head exception",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.10.1",
+    "page": "1717–1718"
+  },
+  "claim": "CGEL says there's no limit to how many layers of embedding one numeral can have within another, just as there's no largest number.",
+  "finding": "By [67i] a subordinate numeral's head must be lower than the matrix head. Since the power-of-ten words in use are finite, depth is bounded except through the exception for high numbers (<i>two billion billion</i>). The argument doesn't mention that it depends on this exception.",
+  "proposed_wording": "Tie the claim of unbounded depth explicitly to the exception in [67i], which allows repeated heads such as <i>billion billion</i>.",
+  "related": "p. 1717 §5.10.1 discussion of [65]; [67i]; p. 1718 discussion of [68]",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1717 [67i]",
+      "example": "<i>The head word in a subordinate numeral must be lower than that in the matrix</i>",
+      "establishes": "Ordinary embedding descends through a finite set of heads.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1718 discussion of [68]",
+      "example": "<i>two billion billion</i>",
+      "establishes": "Unbounded depth needs repeated heads.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4423/"
+}

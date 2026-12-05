@@ -1,0 +1,39 @@
+{
+  "id": "CG-1879",
+  "topic": "Ward 17 doesn't fit the descriptor-plus-head pattern of [4v]",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "20.2.2",
+    "page": 518
+  },
+  "claim": "[4v] illustrates pre-head descriptors indicating what kind of entity the name applies to, with the name itself as head. <i>Ward 17</i> is listed with <i>Lake Michigan</i> and <i>Mount Everest</i>.",
+  "finding": "On that analysis <i>17</i> would be the head, but <i>17</i> alone doesn't name the ward. In <i>Ward 17</i>, <i>Room 101</i> and <i>Platform 9</i> the noun is more plausibly the head, with the numeral as post-head dependent.",
+  "proposed_wording": "Move <i>Ward 17</i> out of [4v] and treat noun-plus-numeral names (<i>Room 101</i>, <i>Platform 9</i>) as a separate type with the noun as head.",
+  "related": "p. 518 §20.2.2 [4v]; p. 519 Other pre-head dependents",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "NP structure and headedness",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 519, Other pre-head dependents",
+      "example": "<i>The descriptors are generally omissible: compare Everest, the Thames, and so on.</i>",
+      "establishes": "The descriptor analysis predicts that the residue names the entity.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>She's in Ward 17.</i> / *<i>She's in 17 (as a name of the ward).</i>",
+      "establishes": "The numeral alone doesn't serve as the name.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1879/"
+}

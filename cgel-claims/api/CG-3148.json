@@ -1,0 +1,49 @@
+{
+  "id": "CG-3148",
+  "topic": "Symmetric set equality is exact, not \"at least\"",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 13,
+    "section": "1.2",
+    "page": 1102
+  },
+  "claim": "CGEL states without restriction that scalar comparison of equality indicates \"at least equal\", and footnote 5 treats exact equality as an exceptional interpretation. [8] gives <i>Sue and Ed are equally good</i> as scalar set equality.",
+  "finding": "In symmetric set comparison the lower bound runs in both directions, so <i>Sue and Ed are equally good</i> can only mean exact equality. <i>Sue and Ed are equally good, Sue somewhat more so in fact</i> is contradictory, unlike the parallel term comparison. The \"at least\" generalisation holds for term comparison only.",
+  "proposed_wording": "Restrict the \"at least equal\" generalisation to term comparison and note that symmetric set comparisons with <i>equally</i> express exact equality.",
+  "related": "p. 1102 §1.2 [8]; p. 1100 §1.1 heading; p. 1102 fn 5",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Comparative constructions",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1102 [8]",
+      "example": "<i>Sue and Ed are equally good.</i>",
+      "establishes": "Scalar set equality is illustrated with a symmetric construction.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1102 fn 5",
+      "example": "<i>This is one place where scalar equality is interpreted as exact equality</i>",
+      "establishes": "The text treats exact equality as exceptional.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>Sue and Ed are equally good, Sue somewhat more so in fact.</i>",
+      "establishes": "The upper bound can't be cancelled in symmetric set equality.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-3148/"
+}

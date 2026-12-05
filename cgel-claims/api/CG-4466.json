@@ -1,0 +1,40 @@
+{
+  "id": "CG-4466",
+  "topic": "The two-colon example [8] has a natural parse that breaks [6]",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "3.1",
+    "page": 1738
+  },
+  "claim": "CGEL says the topmost division in [8] is the semicolon, so its two colons lie in separate constituents and neither has scope over the other.",
+  "finding": "After <i>gave them the rules:</i> the natural reading takes both semicolon-joined clauses as the rules. On that parse the first colon has scope over the semicolon and the second colon is at a lower level, which the single level constraint excludes. The example doesn't clearly show what it's cited for.",
+  "proposed_wording": "Replace [8] with an example whose first clause can't introduce both following clauses.",
+  "related": "p. 1738 §3.1 [8] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1738 [8]",
+      "example": "<i>The press secretary gave them the rules: they were not allowed to speak to the committee directly</i>; <i>all other members were forbidden to discuss what the committee had decided: a hiring freeze would take place.</i>",
+      "establishes": "The rules can be read as both following clauses.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1737 [6ii]",
+      "example": "∗<i>A new policy has been instituted: the evaluation will be made by groups that will have only one responsibility: to prepare the year-end reports.</i>",
+      "establishes": "A second colon at a lower level is ruled out.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4466/"
+}

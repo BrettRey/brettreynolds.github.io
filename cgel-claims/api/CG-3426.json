@@ -1,0 +1,39 @@
+{
+  "id": "CG-3426",
+  "topic": "Mutual entailment fails with quantified subjects",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 14,
+    "section": "6.3",
+    "page": 1248
+  },
+  "claim": "CGEL says [8ia] and [8ib] entail each other, and that each member of [3] is deducible from the other.",
+  "finding": "This fails with quantified NPs. <i>It is hard to please everyone</i> can be true when <i>Everyone is hard to please</i> is false, because the quantifier takes different scope relative to <i>hard</i>.",
+  "proposed_wording": "Limit the mutual entailment to referential NPs and note the scope difference with quantified ones.",
+  "related": "p. 1248 §6.3(a), paragraph after [9], on [8i] and [3]",
+  "semantic_inference": true,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Non-finite and verbless clauses",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>It is hard to please everyone ≠ Everyone is hard to please.</i>",
+      "establishes": "The pair differ in truth conditions when the NP is quantified.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1247 [8i]",
+      "example": "<i>Her criticism was hard [for Ed to accept ].</i>",
+      "establishes": "The equivalence is argued from a definite referential NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-3426/"
+}

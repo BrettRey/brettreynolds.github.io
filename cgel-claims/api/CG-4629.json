@@ -1,0 +1,39 @@
+{
+  "id": "CG-4629",
+  "topic": "<i>Megabyte</i> is an ambiguous illustration of 10^6",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.10.3",
+    "page": 1720
+  },
+  "claim": "[75] illustrates 10^6 with <i>megabyte</i>.",
+  "finding": "In computing, <i>megabyte</i> is widely used for 2^20 (1,048,576) bytes, which is why the IEC introduced the binary prefix <i>mebi·</i> in 1998. The example doesn't cleanly show 10^6.",
+  "proposed_wording": "Use an unambiguous unit such as <i>megawatt</i> or <i>megajoule</i>.",
+  "related": "p. 1720 §5.10.3 [75]",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1720 [75]",
+      "example": "<i>mega·byte</i>",
+      "establishes": "The illustration chosen for 10^6.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "NIST, Physical Measurement Laboratory, Prefixes for binary multiples",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "locator": "main text and table of binary prefixes",
+      "example": "most manufacturers use <i>megabyte</i> to mean 2＜sup>20＜/sup> = 1 048 576 bytes",
+      "establishes": "<i>Megabyte</i> is widely used for 2^20 bytes, and the IEC approved binary prefixes in December 1998 (<i>mebi</i>, Mi; 1 MiB = 2^20 B) in IEC 60027-2 Amendment 2."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-4629/"
+}

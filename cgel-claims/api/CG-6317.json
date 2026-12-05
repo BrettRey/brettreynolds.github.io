@@ -1,0 +1,40 @@
+{
+  "id": "CG-6317",
+  "topic": "Layered coordination puts two coordinators inside one expanded coordinate",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 15,
+    "section": "2.1",
+    "page": 1292
+  },
+  "claim": "Property (f) says the coordinators are mutually exclusive, with a single coordinate containing at most one of them.",
+  "finding": "In layered coordination such as <i>Kim and either Pat or Alex</i>, the second expanded coordinate of the outer coordination contains <i>and</i> and, inside it, <i>or</i>. What [10i] excludes is two coordinators marking the same coordinate, not two coordinators inside it.",
+  "proposed_wording": "Restate (f): a coordinate is marked by at most one coordinator, though it may contain a coordination with its own coordinator.",
+  "related": "p. 1292 §2.1(f) [10]",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Coordination and supplementation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1273, chapter outline §1.2",
+      "example": "<i>Kim and either Pat or Alex</i>",
+      "establishes": "CGEL's own layered example has an expanded coordinate containing both <i>and</i> and <i>or</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "cf. p. 1292 [10i]",
+      "example": "<i>She was extremely bright and either very humble or very shy.</i>",
+      "establishes": "Two coordinators can occur in one expanded coordinate if they mark different coordinates.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-6317/"
+}

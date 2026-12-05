@@ -1,0 +1,40 @@
+{
+  "id": "CG-2437",
+  "topic": "Reason entailment holds only outside the scope of negation",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "12.1",
+    "page": 727
+  },
+  "claim": "With reason adjuncts the subordinate proposition is entailed: [5i–iii] are said to entail that he couldn't find his keys, that he had overslept, and that it would be dark soon.",
+  "finding": "This holds only when the reason adjunct is outside the scope of negation or questioning. <i>He didn't leave because he was tired but because he was bored</i> doesn't entail that he was tired, and neither does <i>Did he leave because he was tired?</i> [5iii] has a negative matrix and also allows the reading with <i>because</i> inside the scope of negation, on which it doesn't entail that it would be dark soon.",
+  "proposed_wording": "Restrict the claim to reason adjuncts outside the scope of negation and questioning, and note that [5iii] has the entailment only on that reading.",
+  "related": "p. 727 §12.1, Entailment; [5]",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 727 [5iii]",
+      "example": "<i>He didn't want to go with them because it would be dark soon.</i>",
+      "establishes": "The cited example contains negation, so the entailment depends on scope.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 727",
+      "example": "<i>He didn't leave because he was tired but because he was bored.</i>",
+      "establishes": "A <i>because</i> adjunct within the scope of negation doesn't entail its complement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2437/"
+}

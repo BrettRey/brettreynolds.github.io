@@ -1,0 +1,40 @@
+{
+  "id": "CG-5071",
+  "topic": "A lower bound of three for <i>a few</i> is too strong as an entailment",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "5.2",
+    "page": "366–367"
+  },
+  "claim": "CGEL says the lower bound for <i>a few</i> is three, and the parenthesis on p. 367 says <i>a few</i> entails that the lower bound is greater than two.",
+  "finding": "Two isn't clearly excluded. <i>I'll be back in a few minutes</i> isn't false if I return after two minutes, and <i>I've read a few of her novels</i> said of two novels is at worst a little loose. Excluding two looks like a vague boundary or an implicature from the availability of <i>a couple</i>, not an entailment.",
+  "proposed_wording": "Say that <i>a few</i> entails more than one and normally conveys more than two, and don't present the lower bound of three as an entailment.",
+  "related": "p. 366 §5.2 Paucal quantification; p. 367 [33] and following parenthesis",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 367, parenthesis after [33]",
+      "example": "“(A few entails, in fact, that the lower bound is greater than two.)”",
+      "establishes": "CGEL treats the exclusion of two as an entailment.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>I'll be back in a few minutes.</i> (said by someone who returns after two minutes)",
+      "establishes": "Use with two is not judged false.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5071/"
+}

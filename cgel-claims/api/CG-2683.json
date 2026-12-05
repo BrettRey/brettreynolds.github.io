@@ -1,0 +1,40 @@
+{
+  "id": "CG-2683",
+  "topic": "Not only in [3iv] doesn't mark clausal negation by itself",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 9,
+    "section": "6.1",
+    "page": "844–845"
+  },
+  "claim": "§6.1 is introduced as covering separate semantic negations in a single clause, each of which could by itself mark clausal negation. [3iv] <i>We not only made no progress</i> is one of its examples.",
+  "finding": "<i>Not only</i> doesn't make a clause negative: <i>We not only made progress, didn’t we?</i> takes the negative tag of a positive clause. So [3iv] doesn't fit the description.",
+  "proposed_wording": "Restrict the description to the examples in [2] and [3i–iii], and present [3iv] as a case where only one of the negators can mark clausal negation.",
+  "related": "p. 844 §6, last paragraph; p. 845 §6.1(b) [3iv]",
+  "semantic_inference": false,
+  "condition": "Diagnostic only",
+  "internal_tension": true,
+  "family": "Negation and polarity",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 845 §6.1(b) [3iv]",
+      "example": "<i>We not only made progress, didn’t we?</i>",
+      "establishes": "A clause with <i>not only</i> and no other negator is positive by the tag test.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 845 §6.1(b), after [3]",
+      "example": "<i>we can drop the not only without affecting the other negative</i>",
+      "establishes": "The text already treats [3iv] as different from the other types.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-2683/"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "CG-5567",
+  "topic": "The do so test fails for PP extents",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "5.3",
+    "page": 692
+  },
+  "claim": "CGEL says extent elements “cannot fall outside the scope of anaphoric do so”, citing [8iii] *<i>Coles have raised the price by $5, while the corner shop has done so by $8.50</i>.",
+  "finding": "The star on [8iii] is doubtful: <i>Coles raised prices by 5%, and Woolworths did so by 8%</i> seems acceptable. Spatial <i>for</i> phrases, not tested in [8], behave the same: <i>She cycled for ten miles and Liz did so for twenty</i> is as good as the duration case <i>Jill slept for two hours and Liz did so for three</i>. The test supports complement status for NP extents only.",
+  "proposed_wording": "Restrict the do so argument to NP extents, and either mark [8iii] ? or drop it, adding a tested <i>for</i> phrase.",
+  "related": "p. 692 §5.3(b) [8iii]; p. 692 [7iib]",
+  "semantic_inference": false,
+  "condition": "Diagnostic only",
+  "internal_tension": false,
+  "family": "Complements and adjuncts",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>Coles raised prices by 5%, and Woolworths did so by 8%.</i>",
+      "establishes": "A scalar change <i>by</i> phrase can stand outside do so.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>She cycled for ten miles and Liz did so for twenty.</i>",
+      "establishes": "A spatial overall-extent <i>for</i> phrase can stand outside do so, like a duration adjunct.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-5567/"
+}

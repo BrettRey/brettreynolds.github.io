@@ -1,0 +1,39 @@
+{
+  "id": "CG-1239",
+  "topic": "Transitive get should be marked as taking only AdjPs",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 4,
+    "section": "5.4",
+    "page": 265
+  },
+  "claim": "In [42i], <i>get</i> has no annotation, which implies that it takes NP as well as AdjP PCs. Intransitive <i>get</i> is marked 'adj' in [36].",
+  "finding": "Transitive <i>get</i> rejects NP predicatives: <i>*The scandal got him a laughing stock</i> has only a ditransitive reading. The annotation conflicts with the 'adj' mark on intransitive <i>get</i>.",
+  "proposed_wording": "Annotate <i>get</i> in [42i] as 'adj'.",
+  "related": "p. 265 §5.4 [42i]; cf. p. 264 [36]",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
+  "family": "The clause: complements",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 264 [36]",
+      "example": "<i>get adj inf</i>",
+      "establishes": "Intransitive get is restricted to AdjP PCs.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>The scandal got him angry.</i> / *<i>The scandal got him a laughing stock.</i>",
+      "establishes": "Transitive get also excludes NP predicatives.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-1239/"
+}

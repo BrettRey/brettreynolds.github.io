@@ -64,7 +64,7 @@
       gap: 2.3rem;
       padding-block: clamp(2.5rem, 6.5vw, 5rem);
     }
-    h1, h2, p, figure, figcaption, ol { margin: 0; }
+    h1, h2, p, ol { margin: 0; }
     h1 {
       font-size: clamp(3.8rem, 7.7vw, 6.6rem);
       line-height: .98;
@@ -82,24 +82,29 @@
     .specimen {
       justify-self: end;
       width: 100%;
-      max-width: 21rem;
-      text-align: center;
+      max-width: 24rem;
+      border-top: 1px solid var(--rule);
     }
-    .tree { padding: .4rem .3rem 1.35rem; }
-    .root { font-size: 1.65rem; line-height: 1.2; }
-    .fork { display: grid; grid-template-columns: 1fr 1fr; position: relative; padding-top: 1.65rem; }
-    .fork::before {
-      content: ""; position: absolute; left: 50%; top: 0;
-      height: .85rem; border-left: 1px solid var(--muted);
+    .specimen ol { padding: 0; }
+    .specimen li { display: block; padding: 0; }
+    .specimen a {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: .7rem;
+      align-items: baseline;
+      padding: .62rem 0;
+      color: var(--ink);
+      text-decoration: none;
     }
-    .fork::after {
-      content: ""; position: absolute; left: 25%; right: 25%; top: .85rem;
-      height: .8rem; border: 1px solid var(--muted); border-bottom: 0;
+    .specimen i { font-size: clamp(1.25rem, 2.3vw, 1.9rem); line-height: 1.12; }
+    .specimen-key { color: var(--accent); }
+    .specimen-label { color: var(--muted); font: .76rem/1.3 var(--sans); }
+    .specimen-label::after { content: " →" / ""; color: var(--accent); }
+    .specimen a:is(:hover, :focus-visible) .specimen-label {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: .2em;
     }
-    .branch { padding-top: .25rem; }
-    .function { color: var(--muted); font: .9rem/1.4 var(--sans); }
-    .words { display: block; font-size: 1.55rem; line-height: 1.35; }
-    figcaption { font-size: 1.03rem; }
     #contents {
       display: flex;
       align-items: baseline;
@@ -140,8 +145,7 @@
       h1 { font-size: clamp(3rem, 10vw, 4rem); }
       h1 em { display: inline; }
       .subtitle { margin-top: .65rem; }
-      .specimen { max-width: 17rem; margin: 1.5rem auto 0; }
-      .tree { padding-bottom: .45rem; }
+      .specimen { max-width: none; margin: 1.4rem auto 0; }
       li { grid-template-columns: minmax(0,1fr); padding-block: .95rem 1rem; }
       .entry, .description { grid-column: 1; }
     }
@@ -161,16 +165,14 @@
           <p class="subtitle">A reference grammar of contemporary English</p>
           <p><a href="grammatical-overview.html#grammar-lookup">Find an analysis by question</a> · <a href="grammar-and-rhetoric.html#two-sustained-readings">Read a passage grammatically</a></p>
         </div>
-        <figure class="specimen">
-          <div class="tree" role="img" aria-label="In The gate opened, the noun phrase the gate is subject and the verb phrase opened is head of the clause.">
-            <div class="root">Clause</div>
-            <div class="fork">
-              <div class="branch"><span class="function">Subject · NP</span><em class="words">The gate</em></div>
-              <div class="branch"><span class="function">Head · VP</span><em class="words">opened</em></div>
-            </div>
-          </div>
-          <figcaption><a href="clause-patterns.html#ex-1.1" aria-label="See the full tree for The gate opened, Chapter 4, example 1.1">See the full tree in Chapter 4</a></figcaption>
-        </figure>
+        <nav class="specimen" aria-label="Four routes into the grammar">
+          <ol>
+            <li><a href="clause-patterns.html#ex-1.1"><i>The <span class="specimen-key">gate</span> opened.</i><span class="specimen-label">Clause patterns</span></a></li>
+            <li><a href="clause-type.html#inversion-and-do"><i>Did the <span class="specimen-key">gate</span> open?</i><span class="specimen-label">Clause type</span></a></li>
+            <li><a href="relative-constructions.html#antecedents-and-gap-functions"><i>the <span class="specimen-key">gate</span> that opened</i><span class="specimen-label">Relatives</span></a></li>
+            <li><a href="deixis-and-anaphora.html#antecedents-and-inference"><i><span class="specimen-key">It</span> opened.</i><span class="specimen-label">Anaphora</span></a></li>
+          </ol>
+        </nav>
       </div>
     </header>
     <nav aria-labelledby="contents">

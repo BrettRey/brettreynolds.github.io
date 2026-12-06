@@ -1,0 +1,1395 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-size:1em;vertical-align:baseline}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+
+.grouping-demo { margin: 1em 0; }
+.grouping-visual { container-type: inline-size; }
+.grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-controls button, .grouping-point {
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+  border-radius: .26rem; cursor: pointer;
+}
+.grouping-controls button { padding: .4rem .53rem; font: .77rem/1.3 var(--sans); }
+.grouping-controls button[aria-pressed="true"], .grouping-point[aria-pressed="true"] {
+  background: var(--pressed); border-color: var(--accent); color: var(--accent);
+}
+.grouping-controls button:hover, .grouping-point:hover { border-color: var(--accent); }
+.grouping-controls .grouping-overlay { margin-inline-start: auto; }
+.grouping-scene {
+  position: relative; isolation: isolate; height: clamp(510px, 68cqi, 570px);
+  border-block: 1px solid var(--line); background: var(--tools);
+}
+.grouping-scene canvas, .grouping-axis-labels {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.grouping-axis-labels { transition: opacity .16s ease; }
+.grouping-scene[data-turning] .grouping-axis-labels { opacity: 0; }
+.grouping-tick, .grouping-axis-name {
+  position: absolute; margin: 0; font: .72rem/1.18 var(--sans); color: var(--sub);
+}
+.grouping-axis-name { font-weight: 600; color: var(--ink); }
+.grouping-horizontal { text-align: center; transform: translateX(-50%); }
+.grouping-vertical { text-align: end; transform: translateY(-50%); }
+.grouping-point {
+  position: absolute; transform: translate(-50%, -100%); width: max-content; min-width: 2rem;
+  padding: .18rem .32rem; font: italic clamp(.85rem, 2.5cqi, 1.08rem)/1.16 var(--serif);
+}
+.grouping-point em { font: inherit; }
+.grouping-point .grouping-target { font-weight: 600; }
+.grouping-point .grouping-context-fragment { color: var(--sub); }
+.grouping-scene[data-turning] .grouping-context-fragment { display: none; }
+.grouping-demo:is([data-grammatical-grouping="nominal"], [data-grammatical-grouping="custom"]) .grouping-context-fragment { display: inline; }
+.grouping-demo[data-grammatical-grouping="custom"] .grouping-scene { min-height: var(--grouping-min-height, 0px); }
+.grouping-demo[data-grammatical-grouping="custom"] :is(.grouping-point, .grouping-tick) { overflow-wrap: anywhere; }
+.grouping-point[aria-pressed="true"], .grouping-point:focus-visible { z-index: 20 !important; }
+.grouping-point:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grouping-point::before {
+  content: ""; position: absolute; left: var(--point-x, 50%); bottom: 0;
+  transform: translate(-50%, 50%); width: .24rem; height: .24rem;
+  border-radius: 50%; background: var(--branch); pointer-events: none;
+}
+.grouping-scene[data-polarity] .grouping-point[data-item]::before {
+  width: .38rem; height: .38rem; background: var(--accent);
+}
+.grouping-scene[data-polarity] .grouping-point[data-question]::after {
+  content: ""; position: absolute; left: var(--point-x, 50%); bottom: 0;
+  transform: translate(-50%, 50%); width: .58rem; height: .58rem;
+  border: 1px solid var(--accent); border-radius: 50%; pointer-events: none;
+}
+.grouping-legend {
+  display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .52rem 0;
+  color: var(--sub); font: .73rem/1.28 var(--sans);
+}
+.grouping-legend[hidden] { display: none; }
+.grouping-legend span::before {
+  content: ""; display: inline-block; width: .42rem; height: .42rem;
+  margin-inline-end: .26rem; border-radius: 50%; border: 1px solid var(--accent);
+}
+.grouping-legend span:first-child::before { background: var(--accent); }
+.grouping-readout {
+  margin: .62rem 0; padding: .39rem .62rem .46rem;
+  border-inline-start: 2px solid var(--accent); background: var(--wash);
+}
+.grouping-readout p { margin: 0; }
+.grouping-readout .grouping-memberships { font: .77rem/1.38 var(--sans); color: var(--sub); }
+.grouping-form { font-weight: 600; }
+.grouping-readout .grouping-form { color: var(--accent); }
+.grouping-examples table th:first-child, .grouping-examples table td:first-child { width: 34%; }
+@container (width < 40rem) { .grouping-scene { height: 610px; } }
+@container (width < 32rem) {
+  .grouping-controls button { font-size: .69rem; padding-inline: .43rem; }
+  .grouping-controls .grouping-overlay { margin-inline-start: 0; }
+  .grouping-tick, .grouping-axis-name { font-size: .63rem; }
+  .grouping-scene { height: 690px; }
+  .grouping-point { padding-inline: .23rem; }
+}
+@media (max-width: 520px) {
+  .grouping-examples table { table-layout: fixed; overflow-wrap: anywhere; }
+  .grouping-examples table :is(th, td) { padding-inline: .24em; }
+}
+@media (prefers-reduced-motion: reduce) { .grouping-axis-labels { transition: none; } }
+@media print {
+  .grouping-visual, .grouping-examples summary { display: none; }
+  .grouping-examples::details-content { content-visibility: visible; }
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 13 Comparative constructions — English in Detail</title><style>@page{@top-left{content:"Chapter 13 Comparative constructions"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/comparative-constructions.html"></head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#comparison-standards">1 Scales, standards and comparative phrases</a><details><summary aria-label="Subsections of 1 Scales, standards and comparative phrases" title="Subsections of 1 Scales, standards and comparative phrases"></summary><ol class="subsections"><li><a href="#the-governor-of-the-comparison">1.1 The governor of the comparison</a></li><li><a href="#inflectional-and-analytic-grading">1.2 Inflectional and analytic grading</a></li><li><a href="#terms-and-standards">1.3 The two terms, the scale, and the standard</a></li><li><a href="#comparison-measures">1.4 Difference, ratio, and the quantity being compared</a></li><li><a href="#lexical-comparisons">1.5 Lexical comparisons and their complements</a></li></ol></details></li><li class="has-subsections"><a href="#comparative-clauses">2 Comparative clauses and reduction</a><details><summary aria-label="Subsections of 2 Comparative clauses and reduction" title="Subsections of 2 Comparative clauses and reduction"></summary><ol class="subsections"><li><a href="#a-comparison-with-a-clause-as-standard">2.1 A comparison with a clause as standard</a></li><li><a href="#short-standards-and-ambiguity">2.2 Short standards and ambiguity</a></li><li><a href="#comparative-gaps">2.3 What can be left implicit</a></li><li><a href="#short-comparative-standards">2.4 Immediate phrases and reduction to one remnant</a></li><li><a href="#comparative-phrase-and-placement">2.5 The phrase containing the comparison and the position of its complement</a></li><li><a href="#comparative-illusions">2.6 When a comparison has no matching second quantity</a></li></ol></details></li><li class="has-subsections"><a href="#equality-and-sets">3 Equality, difference and set comparisons</a><details><summary aria-label="Subsections of 3 Equality, difference and set comparisons" title="Subsections of 3 Equality, difference and set comparisons"></summary><ol class="subsections"><li><a href="#equal-degree-and-identity">3.1 Equal degree and identity</a></li><li class="subentry"><a href="#alternatives-to-the-first-as">3.1.1 Alternatives to the first as</a></li><li><a href="#superlatives-and-the-comparison-set">3.2 Superlatives and the comparison set</a></li><li><a href="#identity-likeness-instances-and-role">3.3 Identity, likeness, instances, and role</a></li><li><a href="#the-superlative-comparison-set">3.4 Comparing candidates, objects, and degrees</a></li><li><a href="#free-and-incorporated-superlatives">3.5 Superlatives inside NPs and elsewhere</a></li><li><a href="#non-scalar-governors-and-standards">3.6 The shape of the standard in non-scalar comparison</a></li></ol></details></li><li class="has-subsections"><a href="#special-comparatives">4 Comparative constructions with special uses</a><details><summary aria-label="Subsections of 4 Comparative constructions with special uses" title="Subsections of 4 Comparative constructions with special uses"></summary><ol class="subsections"><li><a href="#correlated-change">4.1 Correlated change</a></li><li><a href="#alternatives-in-wording-and-degree-idioms">4.2 Alternatives in wording and degree idioms</a></li><li><a href="#correlative-order">4.3 The two orders of the correlative</a></li><li><a href="#bounds-and-metalinguistic-comparison">4.4 Degree idioms, bounds, and disputed wording</a></li><li><a href="#comparisons-across-a-passage">4.5 Reading a specification and a report</a></li><li class="subentry"><a href="#comparison-basis-in-a-report">4.5.1 Keeping the same basis for a decision</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="comparative-constructions">Chapter 13 Comparative constructions</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#comparison-standards">1 Scales, standards and comparative phrases</a></li><li><a href="#comparative-clauses">2 Comparative clauses and reduction</a></li><li><a href="#equality-and-sets">3 Equality, difference and set comparisons</a></li><li><a href="#special-comparatives">4 Comparative constructions with special uses</a></li></ol></nav>
+<p>A comparison tells the reader what to compare and what to compare it with. <em>The front gate is heavier than the side gate</em> orders the two gates by weight. <em>The front gate takes the same key as the side gate</em> tests identity of object or kind. <em>The heaviest gate at the site</em> selects a member of a set. The standard can come from a phrase, a clause, or the situation.</p>
+<p>Start with the expression that licenses the standard. The inflected adjective <em>heavier</em> licenses one, as do expressions with quite different forms, including the equative <em>as heavy as the side gate</em> and <em>similar to the side gate</em>. Once the licensor is identified, check how the standard is expressed and how much of the phrase belongs to the comparison.</p>
+<h2 data-example-prefix="compare-" id="comparison-standards"><span class="secno">1 </span>Scales, standards and comparative phrases</h2>
+<h3 id="the-governor-of-the-comparison">1.1 The governor of the comparison</h3>
+<details class="example has-diagram" id="ex-compare-1.1"><summary><span class="ex-num">[1.1]</span><span class="ex-sentence"><em>The front gate is <span class="constituent-bracket">[</span>much heavier than the side gate<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1"><ul><li>Clause<ul><li>Subject, NP: The front gate</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, DP (degree difference): much</li><li>Head, Adj (comparative): heavier</li><li>Complement, PP (comparative)<ul><li>Head, P: than</li><li>Complement, NP: the side gate</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1"><svg width="761" height="371" viewBox="0 0 761 371" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-1.1 diagram-desc-compare-1.1"><title id="diagram-title-compare-1.1">Constituent tree for example 1.1</title><desc id="diagram-desc-compare-1.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="202.5290732383728" y1="36" x2="76.95895385742188" y2="58"></line><line class="branch" x1="202.5290732383728" y1="36" x2="328.09919261932373" y2="58"></line><line class="terminal-branch" x1="76.95895385742188" y1="105" x2="76.95895385742188" y2="328"></line><line class="branch" x1="328.09919261932373" y1="105" x2="178.91790771484375" y2="127"></line><line class="branch" x1="328.09919261932373" y1="105" x2="477.2804775238037" y2="127"></line><line class="terminal-branch" x1="178.91790771484375" y1="174" x2="178.91790771484375" y2="328"></line><line class="branch" x1="477.2804775238037" y1="174" x2="307.8278350830078" y2="196"></line><line class="branch" x1="477.2804775238037" y1="174" x2="486.8077163696289" y2="196"></line><line class="branch" x1="477.2804775238037" y1="174" x2="646.7331199645996" y2="196"></line><line class="terminal-branch" x1="307.8278350830078" y1="243" x2="307.8278350830078" y2="328"></line><line class="terminal-branch" x1="486.8077163696289" y1="243" x2="486.8077163696289" y2="328"></line><line class="branch" x1="646.7331199645996" y1="243" x2="600.2156524658203" y2="265"></line><line class="branch" x1="646.7331199645996" y1="243" x2="693.2505874633789" y2="265"></line><line class="terminal-branch" x1="600.2156524658203" y1="312" x2="600.2156524658203" y2="328"></line><line class="terminal-branch" x1="693.2505874633789" y1="312" x2="693.2505874633789" y2="328"></line></g><g><text x="202.5290732383728" y="28" class="category">Clause</text><text x="76.95895385742188" y="74" class="relation">Subject:</text><text x="76.95895385742188" y="97" class="category">NP</text><text x="76.95895385742188" y="351" class="word">The front gate</text><text x="328.09919261932373" y="74" class="relation">Head:</text><text x="328.09919261932373" y="97" class="category">VP</text><text x="178.91790771484375" y="143" class="relation">Head:</text><text x="178.91790771484375" y="166" class="category">V</text><text x="178.91790771484375" y="351" class="word">is</text><text x="477.2804775238037" y="143" class="relation">Predicative complement:</text><text x="477.2804775238037" y="166" class="category">AdjP</text><text x="307.8278350830078" y="212" class="relation">Modifier:</text><text x="307.8278350830078" y="235" class="category">DP (degree difference)</text><text x="307.8278350830078" y="351" class="word">much</text><text x="486.8077163696289" y="212" class="relation">Head:</text><text x="486.8077163696289" y="235" class="category">Adj (comparative)</text><text x="486.8077163696289" y="351" class="word">heavier</text><text x="646.7331199645996" y="212" class="relation">Complement:</text><text x="646.7331199645996" y="235" class="category">PP (comparative)</text><text x="600.2156524658203" y="281" class="relation">Head:</text><text x="600.2156524658203" y="304" class="category">P</text><text x="600.2156524658203" y="351" class="word">than</text><text x="693.2505874633789" y="281" class="relation">Complement:</text><text x="693.2505874633789" y="304" class="category">NP</text><text x="693.2505874633789" y="351" class="word">the side gate</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The front gate
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · DP (degree difference)   much
+      ├─ Head · Adj (comparative)   heavier
+      └─ Complement · PP (comparative)
+         ├─ Head · P   than
+         └─ Complement · NP   the side gate</code></pre></details>
+
+<p>Comparative <em>heavier</em> licenses the <em>than</em>-PP, which gives a standard. <em>Much</em> modifies the size of the difference. It does not give an absolute measure of either gate’s weight. <em>A little heavier</em> can describe a small difference even if both gates are difficult to lift. A comparative can leave the standard implicit. A fitter who has tried several keys can use <em>This one is smaller</em> with the relevant previous key understood.</p>
+<p>The <em>than</em>-PP can follow the expression that licenses it or occur later, as in <em>Amy bought a heavier latch than I expected</em>. In that example <em>heavier</em> occurs inside the object NP, and the comparative phrase can follow the noun. Where a comparative modifier is attracted to the left of its own complement, the two are still in a licensing relation. <a href="adjectives-and-adverbs.html">Chapter 6</a></p>
+<h3 id="inflectional-and-analytic-grading">1.2 Inflectional and analytic grading</h3>
+<p><em>Smaller/smallest</em> are forms of <em>small</em>. <em>More reliable/most reliable</em> use a separate degree expression. <em>Better/best</em> are irregular forms associated with <em>good</em> or <em>well</em>. There is overlap for some adjectives, as with <em>simpler</em> and <em>more simple</em>. The analytic option can also help coordinate comparisons, as in <em>more compact and more reliable</em>.</p>
+<p>In <em>more keys</em>, <em>more</em> expresses quantity and can be contrasted with <em>fewer</em>. In <em>more reliable</em>, it modifies the adjective’s degree. Compare <em>more of the keys</em>, where the quantity expression can occur without a following head noun. <em>Most of the keys</em> can mean a majority. <em>The most reliable key</em> picks out a highest rank on a scale. <a href="noun-phrases.html">Chapter 5</a> · <a href="inflection.html#degree-inflection">Chapter 18</a></p>
+<p>In <em>more keys</em> the determinative heads a DP supplying the determiner within the NP. <em>More</em> is a comparative shape for both <em>many</em> and <em>much</em>. Compare <em>more keys</em> and <em>more time</em>, where what increases is a count or an amount. In <em>a more reliable key</em> the adverb heads an AdvP in modifier function within the AdjP <em>more reliable</em>. The determiner <em>a</em> still belongs to the NP, and the adjective supplies the scale. <em>Dev checks more carefully</em> has the adverb again, within a larger AdvP. <em>A slightly more reliable key</em> keeps the analytic comparison and grades the difference.</p>
+<p><em>Less time</em> and <em>the least time</em> can compare amounts. <em>Less reliable</em> and <em>least reliably</em> compare degrees of a property or manner. <em>A lesser risk</em> has an adjective with a restricted attributive distribution, alongside the freely predicative <em>The risk is lower</em>. <em>Lesser</em> cannot substitute for the analytic modifier in <em>less reliable</em>. Inspecting the whole phrase helps distinguish comparison in the nominal system from comparison within an adjective or adverb phrase. <a href="adjectives-and-adverbs.html#adjective-degree-diagnostics">Chapter 6, degree and category</a></p>
+<h3 id="terms-and-standards">1.3 The two terms, the scale, and the standard</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>Governor</th>
+<th>Standard or selection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scalar inequality</td>
+<td><em>wider, more careful, less often</em></td>
+<td><em>than the path, than Dev, than before</em></td>
+</tr>
+<tr>
+<td>Scalar equality</td>
+<td>degree <em>as</em>, also <em>so</em> in restricted contexts</td>
+<td><em>as we expected, as the old one</em></td>
+</tr>
+<tr>
+<td>Identity or likeness</td>
+<td><em>same, similar, identical, such</em></td>
+<td><em>as mine, to mine, to the example, as these</em></td>
+</tr>
+<tr>
+<td>Difference</td>
+<td><em>different, other, else, differ</em></td>
+<td><em>from / to / than mine, than Dev, from the original</em></td>
+</tr>
+<tr>
+<td>Preference or rank</td>
+<td><em>prefer, would rather, superior</em></td>
+<td><em>to the other one, than give up, to the original</em></td>
+</tr>
+<tr>
+<td>Set comparison</td>
+<td><em>younger, youngest, most reliable</em></td>
+<td>Selection from a set, as in <em>of the two candidates</em> or <em>among these designs</em></td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>term comparison</strong> compares a primary term with another term. <a class="ref" href="#ex-compare-1.1">[1.1]</a> relates the weight of the front gate to that of the side gate. The two positions can even be occupied by measurements of the same object. <em>The gate is heavier than it was before the repair</em> compares two stages of the gate. A term can be left unspecified when the context supplies it. In a review of replacement latches, <em>This one is stronger</em> may be a comparison with the model under discussion or with what the reader is entitled to expect from a latch of its kind. The construction alone does not pick the standard.</p>
+<p>In a <strong>set comparison</strong>, a member or selected portion of a set outranks the others in a certain respect. <em>The stronger of the two latches</em> uses a comparative form in this construction. It gives a set containing two latches, including the one being selected. <em>Stronger than the other latch</em> gives the other latch as a term of comparison. <em><span class="judgement star">*</span>Stronger than the two latches</em> cannot ordinarily select one member of that set. The form of the standard determines what the reader has to compare.</p>
+<p>The expression that licenses a comparative complement is its <strong>governor</strong>. In <em>Amy worked faster than Dev</em>, <em>faster</em> governs the <em>than</em>-PP and <em>than</em> takes <em>Dev</em> as its complement. <em>Amy worked like Dev</em> has a single preposition that establishes resemblance and can take the secondary term directly. <em>Amy resembles Dev</em> expresses likeness with a verb and its direct object. In each case the constituents that depend on heads can be identified even when their contribution to the comparison is similar. <a href="preposition-phrases.html">Chapter 7</a></p>
+<p>Turn the diagram to classify the same examples by scale, relation, and kind of standard. A set can include the latch being selected whether the expression uses comparative or superlative grade. Identity and resemblance can both have terms as their standards.</p>
+<div id="comparison-views" class="grouping-demo" data-grammatical-grouping="custom">
+<details class="chapter-table grouping-examples">
+<summary>
+Scales, relations and standards in comparison
+</summary>
+<table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th>Expression in context</th>
+<th>Basis</th>
+<th>Relation</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amy weighed two latches. The brass one was <span class="grouping-form" data-before="one was">heavier than the steel one</span>.</td>
+<td>Scalar</td>
+<td>Ranking</td>
+<td>Term</td>
+</tr>
+<tr>
+<td>Dev weighed both latches. The brass one was <span class="grouping-form" data-before="one was">as heavy as the steel one</span>. The readings matched.</td>
+<td>Scalar</td>
+<td>Equal degree</td>
+<td>Term</td>
+</tr>
+<tr>
+<td>Amy tried two latches. She installed <span class="grouping-form" data-before="She installed">the heavier of the pair</span>.</td>
+<td>Scalar</td>
+<td>Ranking</td>
+<td>Set</td>
+</tr>
+<tr>
+<td>Amy compared four latches. She installed <span class="grouping-form" data-before="She installed">the heaviest of the lot</span>.</td>
+<td>Scalar</td>
+<td>Ranking</td>
+<td>Set</td>
+</tr>
+<tr>
+<td>Chi and Dev were sharing tools. Chi used <span class="grouping-form" data-before="Chi used">the same key as Dev</span> after he put it down.</td>
+<td>Non-scalar</td>
+<td>Identity</td>
+<td>Term</td>
+</tr>
+<tr>
+<td>The spare and the original are different keys. The spare is <span class="grouping-form" data-before="The spare is">like the original</span> in shape.</td>
+<td>Non-scalar</td>
+<td>Likeness</td>
+<td>Term</td>
+</tr>
+<tr>
+<td>The room was warmer yesterday. Today it is <span class="grouping-form" data-before="Today it is">less warm than it was</span>.</td>
+<td>Scalar</td>
+<td>Ranking</td>
+<td>Term</td>
+</tr>
+<tr>
+<td>Amy compared the two entryways. The side entrance was <span class="grouping-form" data-before="entrance was">exactly as wide as the front</span>.</td>
+<td>Scalar</td>
+<td>Equal degree</td>
+<td>Term</td>
+</tr>
+</tbody>
+</table>
+</details>
+</div>
+<h3 id="comparison-measures">1.4 Difference, ratio, and the quantity being compared</h3>
+<div class="tree-comparison">
+<details class="example has-diagram" id="ex-compare-1.2a"><summary><span class="ex-num">[1.2a]</span><span class="ex-sentence"><em>This cabinet is <span class="constituent-bracket">[</span>twenty centimetres deeper than that cabinet<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.2a"><ul><li>Clause<ul><li>Subject, NP: This cabinet</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, NP (differential measure): twenty centimetres</li><li>Head, Adj (comparative): deeper</li><li>Complement, PP<ul><li>Head, P: than</li><li>Complement, NP: that cabinet</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2a"><svg width="726" height="394" viewBox="0 0 726 394" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-1.2a diagram-desc-compare-1.2a"><title id="diagram-title-compare-1.2a">Constituent tree for example 1.2a</title><desc id="diagram-desc-compare-1.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="187.04344129562378" y1="36" x2="69.07194519042969" y2="58"></line><line class="branch" x1="187.04344129562378" y1="36" x2="305.01493740081787" y2="58"></line><line class="terminal-branch" x1="69.07194519042969" y1="105" x2="69.07194519042969" y2="351"></line><line class="branch" x1="305.01493740081787" y1="105" x2="163.14389038085938" y2="127"></line><line class="branch" x1="305.01493740081787" y1="105" x2="446.88598442077637" y2="127"></line><line class="terminal-branch" x1="163.14389038085938" y1="174" x2="163.14389038085938" y2="351"></line><line class="branch" x1="446.88598442077637" y1="174" x2="282.3288345336914" y2="196"></line><line class="branch" x1="446.88598442077637" y1="174" x2="451.58373260498047" y2="196"></line><line class="branch" x1="446.88598442077637" y1="174" x2="611.4431343078613" y2="196"></line><line class="terminal-branch" x1="282.3288345336914" y1="266" x2="282.3288345336914" y2="351"></line><line class="terminal-branch" x1="451.58373260498047" y1="243" x2="451.58373260498047" y2="351"></line><line class="branch" x1="611.4431343078613" y1="243" x2="564.9916687011719" y2="288"></line><line class="branch" x1="611.4431343078613" y1="243" x2="657.8945999145508" y2="288"></line><line class="terminal-branch" x1="564.9916687011719" y1="335" x2="564.9916687011719" y2="351"></line><line class="terminal-branch" x1="657.8945999145508" y1="335" x2="657.8945999145508" y2="351"></line></g><g><text x="187.04344129562378" y="28" class="category">Clause</text><text x="69.07194519042969" y="74" class="relation">Subject:</text><text x="69.07194519042969" y="97" class="category">NP</text><text x="69.07194519042969" y="374" class="word">This cabinet</text><text x="305.01493740081787" y="74" class="relation">Head:</text><text x="305.01493740081787" y="97" class="category">VP</text><text x="163.14389038085938" y="143" class="relation">Head:</text><text x="163.14389038085938" y="166" class="category">V</text><text x="163.14389038085938" y="374" class="word">is</text><text x="446.88598442077637" y="143" class="relation">Predicative complement:</text><text x="446.88598442077637" y="166" class="category">AdjP</text><text x="282.3288345336914" y="212" class="relation">Modifier:</text><text x="282.3288345336914" y="235" class="category">NP (differential</text><text x="282.3288345336914" y="258" class="category">measure)</text><text x="282.3288345336914" y="374" class="word">twenty centimetres</text><text x="451.58373260498047" y="212" class="relation">Head:</text><text x="451.58373260498047" y="235" class="category">Adj (comparative)</text><text x="451.58373260498047" y="374" class="word">deeper</text><text x="611.4431343078613" y="212" class="relation">Complement:</text><text x="611.4431343078613" y="235" class="category">PP</text><text x="564.9916687011719" y="304" class="relation">Head:</text><text x="564.9916687011719" y="327" class="category">P</text><text x="564.9916687011719" y="374" class="word">than</text><text x="657.8945999145508" y="304" class="relation">Complement:</text><text x="657.8945999145508" y="327" class="category">NP</text><text x="657.8945999145508" y="374" class="word">that cabinet</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   This cabinet
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · NP (differential measure)   twenty centimetres
+      ├─ Head · Adj (comparative)   deeper
+      └─ Complement · PP
+         ├─ Head · P   than
+         └─ Complement · NP   that cabinet</code></pre></details>
+
+<details class="example has-diagram" id="ex-compare-1.2b"><summary><span class="ex-num">[1.2b]</span><span class="ex-sentence"><em>This cabinet is <span class="constituent-bracket">[</span>twice as deep as that cabinet<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.2b"><ul><li>Clause<ul><li>Subject, NP: This cabinet</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP (comparative degree)<ul><li>Modifier, AdvP (factor): twice</li><li>Head, Adv (comparative governor): as</li></ul></li><li>Head, Adj: deep</li><li>Indirect complement, PP<ul><li>Head, P: as</li><li>Complement, NP: that cabinet</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2b"><svg width="741" height="417" viewBox="0 0 741 417" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-1.2b diagram-desc-compare-1.2b"><title id="diagram-title-compare-1.2b">Constituent tree for example 1.2b</title><desc id="diagram-desc-compare-1.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="195.2306981086731" y1="36" x2="69.07194519042969" y2="58"></line><line class="branch" x1="195.2306981086731" y1="36" x2="321.3894510269165" y2="58"></line><line class="terminal-branch" x1="69.07194519042969" y1="105" x2="69.07194519042969" y2="374"></line><line class="branch" x1="321.3894510269165" y1="105" x2="163.14389038085938" y2="127"></line><line class="branch" x1="321.3894510269165" y1="105" x2="479.63501167297363" y2="127"></line><line class="terminal-branch" x1="163.14389038085938" y1="174" x2="163.14389038085938" y2="374"></line><line class="branch" x1="479.63501167297363" y1="174" x2="332.5638122558594" y2="196"></line><line class="branch" x1="479.63501167297363" y1="174" x2="517.4237365722656" y2="196"></line><line class="branch" x1="479.63501167297363" y1="174" x2="626.7062110900879" y2="196"></line><line class="branch" x1="332.5638122558594" y1="266" x2="259.7438507080078" y2="288"></line><line class="branch" x1="332.5638122558594" y1="266" x2="405.38377380371094" y2="288"></line><line class="terminal-branch" x1="259.7438507080078" y1="335" x2="259.7438507080078" y2="374"></line><line class="terminal-branch" x1="405.38377380371094" y1="358" x2="405.38377380371094" y2="374"></line><line class="terminal-branch" x1="517.4237365722656" y1="243" x2="517.4237365722656" y2="374"></line><line class="branch" x1="626.7062110900879" y1="243" x2="580.4237365722656" y2="288"></line><line class="branch" x1="626.7062110900879" y1="243" x2="672.9886856079102" y2="288"></line><line class="terminal-branch" x1="580.4237365722656" y1="335" x2="580.4237365722656" y2="374"></line><line class="terminal-branch" x1="672.9886856079102" y1="335" x2="672.9886856079102" y2="374"></line></g><g><text x="195.2306981086731" y="28" class="category">Clause</text><text x="69.07194519042969" y="74" class="relation">Subject:</text><text x="69.07194519042969" y="97" class="category">NP</text><text x="69.07194519042969" y="397" class="word">This cabinet</text><text x="321.3894510269165" y="74" class="relation">Head:</text><text x="321.3894510269165" y="97" class="category">VP</text><text x="163.14389038085938" y="143" class="relation">Head:</text><text x="163.14389038085938" y="166" class="category">V</text><text x="163.14389038085938" y="397" class="word">is</text><text x="479.63501167297363" y="143" class="relation">Predicative complement:</text><text x="479.63501167297363" y="166" class="category">AdjP</text><text x="332.5638122558594" y="212" class="relation">Modifier:</text><text x="332.5638122558594" y="235" class="category">AdvP (comparative</text><text x="332.5638122558594" y="258" class="category">degree)</text><text x="259.7438507080078" y="304" class="relation">Modifier:</text><text x="259.7438507080078" y="327" class="category">AdvP (factor)</text><text x="259.7438507080078" y="397" class="word">twice</text><text x="405.38377380371094" y="304" class="relation">Head:</text><text x="405.38377380371094" y="327" class="category">Adv (comparative</text><text x="405.38377380371094" y="350" class="category">governor)</text><text x="405.38377380371094" y="397" class="word">as</text><text x="517.4237365722656" y="212" class="relation">Head:</text><text x="517.4237365722656" y="235" class="category">Adj</text><text x="517.4237365722656" y="397" class="word">deep</text><text x="626.7062110900879" y="212" class="relation">Indirect complement:</text><text x="626.7062110900879" y="235" class="category">PP</text><text x="580.4237365722656" y="304" class="relation">Head:</text><text x="580.4237365722656" y="327" class="category">P</text><text x="580.4237365722656" y="397" class="word">as</text><text x="672.9886856079102" y="304" class="relation">Complement:</text><text x="672.9886856079102" y="327" class="category">NP</text><text x="672.9886856079102" y="397" class="word">that cabinet</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   This cabinet
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP (comparative degree)
+      │  ├─ Modifier · AdvP (factor)   twice
+      │  └─ Head · Adv (comparative governor)   as
+      ├─ Head · Adj   deep
+      └─ Indirect complement · PP
+         ├─ Head · P   as
+         └─ Complement · NP   that cabinet</code></pre></details>
+
+</div>
+<p>If the second cabinet is forty centimetres deep, <a class="ref" href="#ex-compare-1.2a">[1.2a]</a> gives sixty centimetres and <a class="ref" href="#ex-compare-1.2b">[1.2b]</a> gives eighty. The NP measures the difference. The factor measures a ratio. <em>Twice as deep</em> and <em>half as deep</em> give clear directions. <em>Twice deeper</em> is used with several interpretations and is ill suited to specifications that depend on an exact ratio. <em>Very deep</em> grades an absolute description. <em><span class="judgement star">*</span>Very deeper</em> is unavailable in the ordinary comparative construction, which admits <em>much</em>, <em>far</em>, <em>slightly</em>, <em>a little</em>, and a measurable difference where a unit is available. <a href="https://brettreynolds.ca/constructionary/linguist/differential-measure-comparative-001/">English Constructionary, differential measure</a> · <a href="https://brettreynolds.ca/constructionary/linguist/comparative-factor-001/">English Constructionary, comparative factor</a></p>
+<details class="example has-diagram print-branching" id="ex-compare-1.3" style="--print-tree-width: 594px;"><summary><span class="ex-num">[1.3]</span><span class="ex-sentence"><em>Chi logged <span class="constituent-bracket">[</span>three more faults than Dev<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.3"><ul><li>Clause<ul><li>Subject, NP: Chi</li><li>Head, VP<ul><li>Head, V: logged</li><li>Direct object, NP<ul><li>Determiner, DP<ul><li>Modifier, DP (difference in number): three</li><li>Head, determinative: more</li></ul></li><li>Head, Nom<ul><li>Head, N: faults</li><li>Indirect complement, PP: than Dev</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.3"><svg width="681" height="394" viewBox="0 0 681 394" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-1.3 diagram-desc-compare-1.3"><title id="diagram-title-compare-1.3">Constituent tree for example 1.3</title><desc id="diagram-desc-compare-1.3">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="158.58506965637207" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="158.58506965637207" y1="36" x2="272.3681755065918" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="351"></line><line class="branch" x1="272.3681755065918" y1="105" x2="121.48690032958984" y2="127"></line><line class="branch" x1="272.3681755065918" y1="105" x2="423.24945068359375" y2="127"></line><line class="terminal-branch" x1="121.48690032958984" y1="174" x2="121.48690032958984" y2="351"></line><line class="branch" x1="423.24945068359375" y1="174" x2="308.8097839355469" y2="196"></line><line class="branch" x1="423.24945068359375" y1="174" x2="537.6891174316406" y2="196"></line><line class="branch" x1="308.8097839355469" y1="243" x2="237.50982666015625" y2="265"></line><line class="branch" x1="308.8097839355469" y1="243" x2="380.1097412109375" y2="265"></line><line class="terminal-branch" x1="237.50982666015625" y1="335" x2="237.50982666015625" y2="351"></line><line class="terminal-branch" x1="380.1097412109375" y1="312" x2="380.1097412109375" y2="351"></line><line class="branch" x1="537.6891174316406" y1="243" x2="480.55967712402344" y2="265"></line><line class="branch" x1="537.6891174316406" y1="243" x2="594.8185577392578" y2="265"></line><line class="terminal-branch" x1="480.55967712402344" y1="312" x2="480.55967712402344" y2="351"></line><line class="terminal-branch" x1="594.8185577392578" y1="312" x2="594.8185577392578" y2="351"></line></g><g><text x="158.58506965637207" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="374" class="word">Chi</text><text x="272.3681755065918" y="74" class="relation">Head:</text><text x="272.3681755065918" y="97" class="category">VP</text><text x="121.48690032958984" y="143" class="relation">Head:</text><text x="121.48690032958984" y="166" class="category">V</text><text x="121.48690032958984" y="374" class="word">logged</text><text x="423.24945068359375" y="143" class="relation">Direct object:</text><text x="423.24945068359375" y="166" class="category">NP</text><text x="308.8097839355469" y="212" class="relation">Determiner:</text><text x="308.8097839355469" y="235" class="category">DP</text><text x="237.50982666015625" y="281" class="relation">Modifier:</text><text x="237.50982666015625" y="304" class="category">DP (difference in</text><text x="237.50982666015625" y="327" class="category">number)</text><text x="237.50982666015625" y="374" class="word">three</text><text x="380.1097412109375" y="281" class="relation">Head:</text><text x="380.1097412109375" y="304" class="category">determinative</text><text x="380.1097412109375" y="374" class="word">more</text><text x="537.6891174316406" y="212" class="relation">Head:</text><text x="537.6891174316406" y="235" class="category">Nom</text><text x="480.55967712402344" y="281" class="relation">Head:</text><text x="480.55967712402344" y="304" class="category">N</text><text x="480.55967712402344" y="374" class="word">faults</text><text x="594.8185577392578" y="281" class="relation">Indirect complement:</text><text x="594.8185577392578" y="304" class="category">PP</text><text x="594.8185577392578" y="374" class="word">than Dev</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Chi
+└─ Head · VP
+   ├─ Head · V   logged
+   └─ Direct object · NP
+      ├─ Determiner · DP
+      │  ├─ Modifier · DP (difference in number)   three
+      │  └─ Head · determinative   more
+      └─ Head · Nom
+         ├─ Head · N   faults
+         └─ Indirect complement · PP   than Dev</code></pre></details>
+
+<p>Here the things counted are faults. <em>Three</em> measures the difference between the counts. <em>Three more faults</em>, in a sentence about a second inspection, can instead mean three additional faults beyond those previously logged. <em>Dev found less damage</em> compares quantity with a non-count nominal. <em>Dev found fewer cracks</em> counts individual cracks, with <em>less</em> also found in some count constructions, especially ones understood as quantities or measurements. <em>It took less than three minutes</em> compares time, even though <em>minutes</em> is plural. <em>Dev found the most cracks</em> ranks counts in a set. <em>Dev found most cracks</em> can say that he found the majority of those that were there. <a href="noun-phrases.html">Chapter 5</a></p>
+<h3 id="lexical-comparisons">1.5 Lexical comparisons and their complements</h3>
+<p><em>Prefer tea to coffee</em> ranks options. <em>Tea</em> is direct object in the VP. <em>Coffee</em> is complement in the selected <em>to</em>-PP. <em>Prefer to walk rather than take the bus</em> compares two ways of travelling. Compare <em><span class="judgement star">*</span>prefer to walk to to take the bus</em>. The syntax of the complements matters even though the ranking can be expressed with <em>like better</em> in both cases. <em>Would rather walk than take the bus</em> takes a plain-form clause after <em>rather</em>, and <em>I’d rather Chi walked than that she took the bus</em> has a tensed clause there. <a href="non-finite-clauses.html">Chapter 14</a></p>
+<p><em>Superior</em>, <em>inferior</em>, <em>senior</em>, and <em>junior</em> take a secondary term headed by <em>to</em> in examples such as <em>The new latch is superior to the old one</em>. <em><span class="judgement star">*</span>Superior than the old one</em> uses the wrong preposition for this construction. <em>The new latch is better than the old one</em> uses the expected companion of an ordinary comparative form. The related <em>Amy is two years my senior</em> expresses the comparison term through a genitive. The whole phrase can serve as predicative complement, and its distribution warrants caution about assigning it the same status as an ordinary NP such as <em>my supervisor</em>.</p>
+<h2 data-example-prefix="compare-" id="comparative-clauses"><span class="secno">2 </span>Comparative clauses and reduction</h2>
+<h3 id="a-comparison-with-a-clause-as-standard">2.1 A comparison with a clause as standard</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-compare-2.1a" style="--print-tree-width: 374.40000000000003px;"><summary><span class="ex-num">[2.1a]</span><span class="ex-sentence"><em>The gate is <span class="constituent-bracket">[</span>wider than the path<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1a"><ul><li>Clause<ul><li>Subject, NP: The gate</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Head, Adj: wider</li><li>Complement, PP<ul><li>Head, P: than</li><li>Complement, NP: the path</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1a"><svg width="416" height="371" viewBox="0 0 416 371" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-2.1a diagram-desc-compare-2.1a"><title id="diagram-title-compare-2.1a">Constituent tree for example 2.1a</title><desc id="diagram-desc-compare-2.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="124.05944490432739" y1="36" x2="53.869972229003906" y2="58"></line><line class="branch" x1="124.05944490432739" y1="36" x2="194.24891757965088" y2="58"></line><line class="terminal-branch" x1="53.869972229003906" y1="105" x2="53.869972229003906" y2="328"></line><line class="branch" x1="194.24891757965088" y1="105" x2="132.7399444580078" y2="127"></line><line class="branch" x1="194.24891757965088" y1="105" x2="255.75789070129395" y2="127"></line><line class="terminal-branch" x1="132.7399444580078" y1="174" x2="132.7399444580078" y2="328"></line><line class="branch" x1="255.75789070129395" y1="174" x2="200.2029266357422" y2="196"></line><line class="branch" x1="255.75789070129395" y1="174" x2="311.3128547668457" y2="196"></line><line class="terminal-branch" x1="200.2029266357422" y1="243" x2="200.2029266357422" y2="328"></line><line class="branch" x1="311.3128547668457" y1="243" x2="268.00389099121094" y2="265"></line><line class="branch" x1="311.3128547668457" y1="243" x2="354.62181854248047" y2="265"></line><line class="terminal-branch" x1="268.00389099121094" y1="312" x2="268.00389099121094" y2="328"></line><line class="terminal-branch" x1="354.62181854248047" y1="312" x2="354.62181854248047" y2="328"></line></g><g><text x="124.05944490432739" y="28" class="category">Clause</text><text x="53.869972229003906" y="74" class="relation">Subject:</text><text x="53.869972229003906" y="97" class="category">NP</text><text x="53.869972229003906" y="351" class="word">The gate</text><text x="194.24891757965088" y="74" class="relation">Head:</text><text x="194.24891757965088" y="97" class="category">VP</text><text x="132.7399444580078" y="143" class="relation">Head:</text><text x="132.7399444580078" y="166" class="category">V</text><text x="132.7399444580078" y="351" class="word">is</text><text x="255.75789070129395" y="143" class="relation">Predicative complement:</text><text x="255.75789070129395" y="166" class="category">AdjP</text><text x="200.2029266357422" y="212" class="relation">Head:</text><text x="200.2029266357422" y="235" class="category">Adj</text><text x="200.2029266357422" y="351" class="word">wider</text><text x="311.3128547668457" y="212" class="relation">Complement:</text><text x="311.3128547668457" y="235" class="category">PP</text><text x="268.00389099121094" y="281" class="relation">Head:</text><text x="268.00389099121094" y="304" class="category">P</text><text x="268.00389099121094" y="351" class="word">than</text><text x="354.62181854248047" y="281" class="relation">Complement:</text><text x="354.62181854248047" y="304" class="category">NP</text><text x="354.62181854248047" y="351" class="word">the path</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The gate
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Head · Adj   wider
+      └─ Complement · PP
+         ├─ Head · P   than
+         └─ Complement · NP   the path</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-compare-2.1b" style="--print-tree-width: 576.9px;"><summary><span class="ex-num">[2.1b]</span><span class="ex-sentence"><em>The gate is <span class="constituent-bracket">[</span>wider than the path is <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1b"><ul><li>Clause<ul><li>Subject, NP: The gate</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Head, Adj: wider</li><li>Complement, PP<ul><li>Head, P: than</li><li>Complement, comparative clause<ul><li>Subject, NP: the path</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, gap: —</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1b"><svg width="641" height="509" viewBox="0 0 641 509" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-2.1b diagram-desc-compare-2.1b"><title id="diagram-title-compare-2.1b">Constituent tree for example 2.1b</title><desc id="diagram-desc-compare-2.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="127.77753758430481" y1="36" x2="53.869972229003906" y2="58"></line><line class="branch" x1="127.77753758430481" y1="36" x2="201.6851029396057" y2="58"></line><line class="terminal-branch" x1="53.869972229003906" y1="105" x2="53.869972229003906" y2="466"></line><line class="branch" x1="201.6851029396057" y1="105" x2="132.7399444580078" y2="127"></line><line class="branch" x1="201.6851029396057" y1="105" x2="270.6302614212036" y2="127"></line><line class="terminal-branch" x1="132.7399444580078" y1="174" x2="132.7399444580078" y2="466"></line><line class="branch" x1="270.6302614212036" y1="174" x2="200.2029266357422" y2="196"></line><line class="branch" x1="270.6302614212036" y1="174" x2="341.05759620666504" y2="196"></line><line class="terminal-branch" x1="200.2029266357422" y1="243" x2="200.2029266357422" y2="466"></line><line class="branch" x1="341.05759620666504" y1="243" x2="268.00389099121094" y2="265"></line><line class="branch" x1="341.05759620666504" y1="243" x2="414.11130142211914" y2="265"></line><line class="terminal-branch" x1="268.00389099121094" y1="312" x2="268.00389099121094" y2="466"></line><line class="branch" x1="414.11130142211914" y1="312" x2="345.2428436279297" y2="334"></line><line class="branch" x1="414.11130142211914" y1="312" x2="482.9797592163086" y2="334"></line><line class="terminal-branch" x1="345.2428436279297" y1="381" x2="345.2428436279297" y2="466"></line><line class="branch" x1="482.9797592163086" y1="381" x2="422.14381408691406" y2="403"></line><line class="branch" x1="482.9797592163086" y1="381" x2="543.8157043457031" y2="403"></line><line class="terminal-branch" x1="422.14381408691406" y1="450" x2="422.14381408691406" y2="466"></line><line class="terminal-branch" x1="543.8157043457031" y1="450" x2="543.8157043457031" y2="466"></line></g><g><text x="127.77753758430481" y="28" class="category">Clause</text><text x="53.869972229003906" y="74" class="relation">Subject:</text><text x="53.869972229003906" y="97" class="category">NP</text><text x="53.869972229003906" y="489" class="word">The gate</text><text x="201.6851029396057" y="74" class="relation">Head:</text><text x="201.6851029396057" y="97" class="category">VP</text><text x="132.7399444580078" y="143" class="relation">Head:</text><text x="132.7399444580078" y="166" class="category">V</text><text x="132.7399444580078" y="489" class="word">is</text><text x="270.6302614212036" y="143" class="relation">Predicative complement:</text><text x="270.6302614212036" y="166" class="category">AdjP</text><text x="200.2029266357422" y="212" class="relation">Head:</text><text x="200.2029266357422" y="235" class="category">Adj</text><text x="200.2029266357422" y="489" class="word">wider</text><text x="341.05759620666504" y="212" class="relation">Complement:</text><text x="341.05759620666504" y="235" class="category">PP</text><text x="268.00389099121094" y="281" class="relation">Head:</text><text x="268.00389099121094" y="304" class="category">P</text><text x="268.00389099121094" y="489" class="word">than</text><text x="414.11130142211914" y="281" class="relation">Complement:</text><text x="414.11130142211914" y="304" class="category">comparative clause</text><text x="345.2428436279297" y="350" class="relation">Subject:</text><text x="345.2428436279297" y="373" class="category">NP</text><text x="345.2428436279297" y="489" class="word">the path</text><text x="482.9797592163086" y="350" class="relation">Head:</text><text x="482.9797592163086" y="373" class="category">VP</text><text x="422.14381408691406" y="419" class="relation">Head:</text><text x="422.14381408691406" y="442" class="category">V</text><text x="422.14381408691406" y="489" class="word">is</text><text x="543.8157043457031" y="419" class="relation">Predicative complement:</text><text x="543.8157043457031" y="442" class="category">gap</text><text x="543.8157043457031" y="489" class="word">—</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The gate
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Head · Adj   wider
+      └─ Complement · PP
+         ├─ Head · P   than
+         └─ Complement · comparative clause
+            ├─ Subject · NP   the path
+            └─ Head · VP
+               ├─ Head · V   is
+               └─ Predicative complement · gap   —</code></pre></details>
+
+</div>
+<p><a class="ref" href="#ex-compare-2.1a">[2.1a]</a> gives the path directly as the standard. In <a class="ref" href="#ex-compare-2.1b">[2.1b]</a> the clause after <em>than</em> specifies the path’s width with a gap. Compare <em><span class="judgement star">*</span>The gate is wider than the path is wide</em> on the ordinary same-scale reading. Where two dimensions are compared, an adjective is possible. <em>The gate is wider than it is tall</em> compares the gate’s width with its height. The clause is reduced in the degree dimension while both dimensions are named.</p>
+<h3 id="short-standards-and-ambiguity">2.2 Short standards and ambiguity</h3>
+<p><em>Amy checks the latch more often than Dev</em> ordinarily compares two people’s checking frequency. <em>Amy trusts Chi more than Dev</em> can compare two people’s trust of Chi or Amy’s trust in the two people. <em>Than Dev does</em> gives the first interpretation. <em>Than she trusts Dev</em> gives the second. An NP alone after <em>than</em> leaves the relation to the earlier predicate partly to inference. The choice between <em>than me</em> and <em>than I am</em> illustrates how an NP and a clause can supply comparable standards.</p>
+<h3 id="comparative-gaps">2.3 What can be left implicit</h3>
+<p>In <a class="ref" href="#ex-compare-2.1b">[2.1b]</a>, the entire predicative complement in the comparative clause is understood. In <a class="ref" href="#ex-compare-2.2">[2.2]</a>, the two adjectives name different dimensions and the predicative complement is expressed, with its degree left implicit (<a href="https://doi.org/10.1017/9781316423530.014">Huddleston 2002, ch.&nbsp;13, §2.1</a>).</p>
+<details class="example has-diagram" id="ex-compare-2.2"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em>The courtyard is <span class="constituent-bracket">[</span>as wide as it is <span class="gap" role="img" aria-label="gap"></span> deep<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2"><ul><li>Clause<ul><li>Subject, NP: The courtyard</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP (comparative governor): as</li><li>Head, Adj: wide</li><li>Indirect complement, PP<ul><li>Head, P: as</li><li>Complement, comparative clause<ul><li>Subject, NP: it</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, gap: —</li><li>Head, Adj: deep</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="836" height="601" viewBox="0 0 836 601" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-2.2 diagram-desc-compare-2.2"><title id="diagram-title-compare-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-compare-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="188.41722470521927" y1="36" x2="76.91494750976562" y2="58"></line><line class="branch" x1="188.41722470521927" y1="36" x2="299.9195019006729" y2="58"></line><line class="terminal-branch" x1="76.91494750976562" y1="105" x2="76.91494750976562" y2="558"></line><line class="branch" x1="299.9195019006729" y1="105" x2="178.82989501953125" y2="127"></line><line class="branch" x1="299.9195019006729" y1="105" x2="421.0091087818146" y2="127"></line><line class="terminal-branch" x1="178.82989501953125" y1="174" x2="178.82989501953125" y2="558"></line><line class="branch" x1="421.0091087818146" y1="174" x2="296.38985443115234" y2="196"></line><line class="branch" x1="421.0091087818146" y1="174" x2="414.2437973022461" y2="196"></line><line class="branch" x1="421.0091087818146" y1="174" x2="545.6283631324768" y2="196"></line><line class="terminal-branch" x1="296.38985443115234" y1="266" x2="296.38985443115234" y2="558"></line><line class="terminal-branch" x1="414.2437973022461" y1="243" x2="414.2437973022461" y2="558"></line><line class="branch" x1="545.6283631324768" y1="243" x2="477.53778076171875" y2="288"></line><line class="branch" x1="545.6283631324768" y1="243" x2="613.7189455032349" y2="288"></line><line class="terminal-branch" x1="477.53778076171875" y1="335" x2="477.53778076171875" y2="558"></line><line class="branch" x1="613.7189455032349" y1="335" x2="547.3397445678711" y2="357"></line><line class="branch" x1="613.7189455032349" y1="335" x2="680.0981464385986" y2="357"></line><line class="terminal-branch" x1="547.3397445678711" y1="404" x2="547.3397445678711" y2="558"></line><line class="branch" x1="680.0981464385986" y1="404" x2="617.1417083740234" y2="426"></line><line class="branch" x1="680.0981464385986" y1="404" x2="743.0545845031738" y2="426"></line><line class="terminal-branch" x1="617.1417083740234" y1="473" x2="617.1417083740234" y2="558"></line><line class="branch" x1="743.0545845031738" y1="473" x2="707.3135986328125" y2="495"></line><line class="branch" x1="743.0545845031738" y1="473" x2="778.7955703735352" y2="495"></line><line class="terminal-branch" x1="707.3135986328125" y1="542" x2="707.3135986328125" y2="558"></line><line class="terminal-branch" x1="778.7955703735352" y1="542" x2="778.7955703735352" y2="558"></line></g><g><text x="188.41722470521927" y="28" class="category">Clause</text><text x="76.91494750976562" y="74" class="relation">Subject:</text><text x="76.91494750976562" y="97" class="category">NP</text><text x="76.91494750976562" y="581" class="word">The courtyard</text><text x="299.9195019006729" y="74" class="relation">Head:</text><text x="299.9195019006729" y="97" class="category">VP</text><text x="178.82989501953125" y="143" class="relation">Head:</text><text x="178.82989501953125" y="166" class="category">V</text><text x="178.82989501953125" y="581" class="word">is</text><text x="421.0091087818146" y="143" class="relation">Predicative complement:</text><text x="421.0091087818146" y="166" class="category">AdjP</text><text x="296.38985443115234" y="212" class="relation">Modifier:</text><text x="296.38985443115234" y="235" class="category">AdvP (comparative</text><text x="296.38985443115234" y="258" class="category">governor)</text><text x="296.38985443115234" y="581" class="word">as</text><text x="414.2437973022461" y="212" class="relation">Head:</text><text x="414.2437973022461" y="235" class="category">Adj</text><text x="414.2437973022461" y="581" class="word">wide</text><text x="545.6283631324768" y="212" class="relation">Indirect complement:</text><text x="545.6283631324768" y="235" class="category">PP</text><text x="477.53778076171875" y="304" class="relation">Head:</text><text x="477.53778076171875" y="327" class="category">P</text><text x="477.53778076171875" y="581" class="word">as</text><text x="613.7189455032349" y="304" class="relation">Complement:</text><text x="613.7189455032349" y="327" class="category">comparative clause</text><text x="547.3397445678711" y="373" class="relation">Subject:</text><text x="547.3397445678711" y="396" class="category">NP</text><text x="547.3397445678711" y="581" class="word">it</text><text x="680.0981464385986" y="373" class="relation">Head:</text><text x="680.0981464385986" y="396" class="category">VP</text><text x="617.1417083740234" y="442" class="relation">Head:</text><text x="617.1417083740234" y="465" class="category">V</text><text x="617.1417083740234" y="581" class="word">is</text><text x="743.0545845031738" y="442" class="relation">Predicative complement:</text><text x="743.0545845031738" y="465" class="category">AdjP</text><text x="707.3135986328125" y="511" class="relation">Modifier:</text><text x="707.3135986328125" y="534" class="category">gap</text><text x="707.3135986328125" y="581" class="word">—</text><text x="778.7955703735352" y="511" class="relation">Head:</text><text x="778.7955703735352" y="534" class="category">Adj</text><text x="778.7955703735352" y="581" class="word">deep</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The courtyard
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP (comparative governor)   as
+      ├─ Head · Adj   wide
+      └─ Indirect complement · PP
+         ├─ Head · P   as
+         └─ Complement · comparative clause
+            ├─ Subject · NP   it
+            └─ Head · VP
+               ├─ Head · V   is
+               └─ Predicative complement · AdjP
+                  ├─ Modifier · gap   —
+                  └─ Head · Adj   deep</code></pre></details>
+
+<p>Putting <em>very</em> or a measure like <em>six metres</em> in the gap cannot yield the same construction: <em><span class="judgement star">*</span>The courtyard is as wide as it is very deep</em>. The degree in each dimension is determined by the comparison. A small square courtyard can be as wide as it is deep even when nobody would describe it as a wide or a deep courtyard.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Form of the comparative clause</th>
+<th>Example</th>
+<th>What is recovered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Predicative complement gap</td>
+<td><em>The gate is wider than the path is <span class="gap" role="img" aria-label="gap"></span>.</em></td>
+<td>Width of the path.</td>
+</tr>
+<tr>
+<td>Gap in a different adjective’s degree</td>
+<td><em>The yard is as wide as it is <span class="gap" role="img" aria-label="gap"></span> deep.</em></td>
+<td>Depth of the yard.</td>
+</tr>
+<tr>
+<td>Gap inside an object containing a contrast</td>
+<td><em>Amy filed more invoices than Dev filed <span class="gap" role="img" aria-label="gap"></span> receipts.</em></td>
+<td>Number of receipts.</td>
+</tr>
+<tr>
+<td>Subject gap</td>
+<td><em>More copies arrived than <span class="gap" role="img" aria-label="gap"></span> were needed.</em></td>
+<td>Number of needed copies.</td>
+</tr>
+<tr>
+<td>Object gap</td>
+<td><em>Amy filed more reports than Dev read <span class="gap" role="img" aria-label="gap"></span>.</em></td>
+<td>Number of reports Dev read.</td>
+</tr>
+<tr>
+<td>Stranded auxiliary</td>
+<td><em>Chi trusts Amy more than Dev does <span class="gap" role="img" aria-label="gap"></span>.</em></td>
+<td>The predicate of trusting Amy and its degree.</td>
+</tr>
+</tbody>
+</table>
+<p><em>The side gate was stronger than I thought it would be <span class="gap" role="img" aria-label="gap"></span></em> leaves a gap several clauses down. There is no separate fronted interrogative or relative phrase in the comparative clause. The interpretation is supplied by the comparative construction. Ordinary restrictions on finding and interpreting the dependency still matter. <em><span class="judgement star">*</span>The side gate was stronger than I asked who thought it was <span class="gap" role="img" aria-label="gap"></span></em> attempts to find the requisite standard inside a subordinate interrogative and is degraded on that reading. <a href="relative-constructions.html">Chapter 12</a></p>
+<p>Certain reductions strand a form that can be used in auxiliary ellipsis. Compare <em>Chi trusted Amy more than Dev did</em> with <em><span class="judgement star">*</span>Chi trusted Amy more than Dev trusted</em>, on the reading where the object and the degree are both recovered. Overt lexical verbs can occur where there is a separate object gap, as in <em>Chi has more confidence in Amy than in Dev</em> or <em>Chi sent more reports than Dev read <span class="gap" role="img" aria-label="gap"></span></em>. In the latter, <em>read</em> is retained and the direct object position supplies the quantity under comparison. In <em>Chi trusts Amy more than Dev does</em>, the reduction also has lexical material such as <em>trust Amy</em> to recover. <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, anaphoric clauses</a></p>
+<h3 id="short-comparative-standards">2.4 Immediate phrases and reduction to one remnant</h3>
+<p><em>The gate is wider than a metre</em> has a measure NP after <em>than</em>. An expanded clause such as <em><span class="judgement star">*</span>than a metre is wide</em> fails as an account of its meaning. <em>The gate is wider than the path</em> has a natural expansion <em>than the path is <span class="gap" role="img" aria-label="gap"></span></em>. The availability of that clause shows how a listener can recover width as the relevant respect of comparison. It also supplies a rival analysis of the short form, with the NP as the surviving subject of a reduced clause.</p>
+<p>For many short standards the difference is difficult to diagnose. Pronoun case gives partial evidence. <em>Amy is taller than I am</em> has nominative <em>I</em> where the finite verb makes the subject position visible. <em>Amy is taller than me</em> is ordinary in conversation. <em>Amy is taller than I</em> belongs to a more formal style, and can be read as a reduced clause. Accusative <em>me</em> also occurs in fragments whose expanded clause would have nominative case (<em>Who wants a key? Me</em>). A case contrast therefore needs to be considered together with what the short construction licenses.</p>
+<p><em>Amy is more certain that the latch works than that the key fits</em> contains a declarative content clause after <em>than</em>. Both subordinate declaratives are of the kind <em>certain</em> licenses. This contrasts with <em><span class="judgement star">*</span>Amy is certain of that the key fits</em>, with a content clause after <em>of</em>. The material after <em>than</em> can inherit the shape of the earlier expression, even where the construction is analysed as subordinate. The effect resembles a requirement on corresponding coordinates. <em>Than</em> needs a comparative governor in this use, as the contrast with <em><span class="judgement star">*</span>Amy is certain that the latch works than that the key fits</em> shows. <a href="content-clauses.html">Chapter 11</a> · <a href="coordination-and-supplementation.html">Chapter 15</a></p>
+<h3 id="comparative-phrase-and-placement">2.5 The phrase containing the comparison and the position of its complement</h3>
+<div class="tree-comparison">
+<details class="example has-diagram" id="ex-compare-2.3a"><summary><span class="ex-num">[2.3a]</span><span class="ex-sentence"><em>Amy bought <span class="constituent-bracket">[</span>a lamp brighter than mine had been <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.3a"><ul><li>Clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: bought</li><li>Direct object, NP<ul><li>Determiner, DP: a</li><li>Head, Nom<ul><li>Head, N: lamp</li><li>Modifier, AdjP<ul><li>Head, Adj: brighter</li><li>Complement, PP<ul><li>Head, P: than</li><li>Complement, comparative clause<ul><li>Subject, NP: mine</li><li>Head, VP<ul><li>Head, V (perfect auxiliary): had</li><li>Complement, past-participial clause<ul><li>Head, VP<ul><li>Head, V: been</li><li>Predicative complement, gap: —</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.3a"><svg width="989" height="785" viewBox="0 0 989 785" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-2.3a diagram-desc-compare-2.3a"><title id="diagram-title-compare-2.3a">Constituent tree for example 2.3a</title><desc id="diagram-desc-compare-2.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="126.87277090549469" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="126.87277090549469" y1="36" x2="208.94357800483704" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="742"></line><line class="branch" x1="208.94357800483704" y1="105" x2="123.19190216064453" y2="127"></line><line class="branch" x1="208.94357800483704" y1="105" x2="294.69525384902954" y2="127"></line><line class="terminal-branch" x1="123.19190216064453" y1="174" x2="123.19190216064453" y2="742"></line><line class="branch" x1="294.69525384902954" y1="174" x2="212.2148208618164" y2="196"></line><line class="branch" x1="294.69525384902954" y1="174" x2="377.1756868362427" y2="196"></line><line class="terminal-branch" x1="212.2148208618164" y1="243" x2="212.2148208618164" y2="742"></line><line class="branch" x1="377.1756868362427" y1="243" x2="295.4847412109375" y2="265"></line><line class="branch" x1="377.1756868362427" y1="243" x2="458.86663246154785" y2="265"></line><line class="terminal-branch" x1="295.4847412109375" y1="312" x2="295.4847412109375" y2="742"></line><line class="branch" x1="458.86663246154785" y1="312" x2="375.4516906738281" y2="334"></line><line class="branch" x1="458.86663246154785" y1="312" x2="542.2815742492676" y2="334"></line><line class="terminal-branch" x1="375.4516906738281" y1="381" x2="375.4516906738281" y2="742"></line><line class="branch" x1="542.2815742492676" y1="381" x2="452.92164611816406" y2="403"></line><line class="branch" x1="542.2815742492676" y1="381" x2="631.6415023803711" y2="403"></line><line class="terminal-branch" x1="452.92164611816406" y1="450" x2="452.92164611816406" y2="742"></line><line class="branch" x1="631.6415023803711" y1="450" x2="523.0615921020508" y2="472"></line><line class="branch" x1="631.6415023803711" y1="450" x2="740.2214126586914" y2="472"></line><line class="terminal-branch" x1="523.0615921020508" y1="519" x2="523.0615921020508" y2="742"></line><line class="branch" x1="740.2214126586914" y1="519" x2="649.8234786987305" y2="541"></line><line class="branch" x1="740.2214126586914" y1="519" x2="830.6193466186523" y2="541"></line><line class="terminal-branch" x1="649.8234786987305" y1="588" x2="649.8234786987305" y2="742"></line><line class="branch" x1="830.6193466186523" y1="588" x2="830.6193466186523" y2="610"></line><line class="branch" x1="830.6193466186523" y1="657" x2="769.7834014892578" y2="679"></line><line class="branch" x1="830.6193466186523" y1="657" x2="891.4552917480469" y2="679"></line><line class="terminal-branch" x1="769.7834014892578" y1="726" x2="769.7834014892578" y2="742"></line><line class="terminal-branch" x1="891.4552917480469" y1="726" x2="891.4552917480469" y2="742"></line></g><g><text x="126.87277090549469" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="765" class="word">Amy</text><text x="208.94357800483704" y="74" class="relation">Head:</text><text x="208.94357800483704" y="97" class="category">VP</text><text x="123.19190216064453" y="143" class="relation">Head:</text><text x="123.19190216064453" y="166" class="category">V</text><text x="123.19190216064453" y="765" class="word">bought</text><text x="294.69525384902954" y="143" class="relation">Direct object:</text><text x="294.69525384902954" y="166" class="category">NP</text><text x="212.2148208618164" y="212" class="relation">Determiner:</text><text x="212.2148208618164" y="235" class="category">DP</text><text x="212.2148208618164" y="765" class="word">a</text><text x="377.1756868362427" y="212" class="relation">Head:</text><text x="377.1756868362427" y="235" class="category">Nom</text><text x="295.4847412109375" y="281" class="relation">Head:</text><text x="295.4847412109375" y="304" class="category">N</text><text x="295.4847412109375" y="765" class="word">lamp</text><text x="458.86663246154785" y="281" class="relation">Modifier:</text><text x="458.86663246154785" y="304" class="category">AdjP</text><text x="375.4516906738281" y="350" class="relation">Head:</text><text x="375.4516906738281" y="373" class="category">Adj</text><text x="375.4516906738281" y="765" class="word">brighter</text><text x="542.2815742492676" y="350" class="relation">Complement:</text><text x="542.2815742492676" y="373" class="category">PP</text><text x="452.92164611816406" y="419" class="relation">Head:</text><text x="452.92164611816406" y="442" class="category">P</text><text x="452.92164611816406" y="765" class="word">than</text><text x="631.6415023803711" y="419" class="relation">Complement:</text><text x="631.6415023803711" y="442" class="category">comparative clause</text><text x="523.0615921020508" y="488" class="relation">Subject:</text><text x="523.0615921020508" y="511" class="category">NP</text><text x="523.0615921020508" y="765" class="word">mine</text><text x="740.2214126586914" y="488" class="relation">Head:</text><text x="740.2214126586914" y="511" class="category">VP</text><text x="649.8234786987305" y="557" class="relation">Head:</text><text x="649.8234786987305" y="580" class="category">V (perfect auxiliary)</text><text x="649.8234786987305" y="765" class="word">had</text><text x="830.6193466186523" y="557" class="relation">Complement:</text><text x="830.6193466186523" y="580" class="category">past-participial clause</text><text x="830.6193466186523" y="626" class="relation">Head:</text><text x="830.6193466186523" y="649" class="category">VP</text><text x="769.7834014892578" y="695" class="relation">Head:</text><text x="769.7834014892578" y="718" class="category">V</text><text x="769.7834014892578" y="765" class="word">been</text><text x="891.4552917480469" y="695" class="relation">Predicative complement:</text><text x="891.4552917480469" y="718" class="category">gap</text><text x="891.4552917480469" y="765" class="word">—</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V   bought
+   └─ Direct object · NP
+      ├─ Determiner · DP   a
+      └─ Head · Nom
+         ├─ Head · N   lamp
+         └─ Modifier · AdjP
+            ├─ Head · Adj   brighter
+            └─ Complement · PP
+               ├─ Head · P   than
+               └─ Complement · comparative clause
+                  ├─ Subject · NP   mine
+                  └─ Head · VP
+                     ├─ Head · V (perfect auxiliary)   had
+                     └─ Complement · past-participial clause
+                        └─ Head · VP
+                           ├─ Head · V   been
+                           └─ Predicative complement · gap   —</code></pre></details>
+
+<details class="example has-diagram" id="ex-compare-2.3b"><summary><span class="ex-num">[2.3b]</span><span class="ex-sentence"><em>Amy bought <span class="constituent-bracket">[</span>a brighter lamp than I had bought <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.3b"><ul><li>Clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: bought</li><li>Direct object, NP<ul><li>Determiner, DP: a</li><li>Head, Nom<ul><li>Modifier, AdjP: brighter</li><li>Head, N: lamp</li><li>Indirect complement, PP<ul><li>Head, P: than</li><li>Complement, comparative clause<ul><li>Subject, NP: I</li><li>Head, VP<ul><li>Head, V (perfect auxiliary): had</li><li>Complement, past-participial clause<ul><li>Head, VP<ul><li>Head, V: bought</li><li>Direct object, gap: —</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.3b"><svg width="934" height="716" viewBox="0 0 934 716" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-2.3b diagram-desc-compare-2.3b"><title id="diagram-title-compare-2.3b">Constituent tree for example 2.3b</title><desc id="diagram-desc-compare-2.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="132.7525794506073" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="132.7525794506073" y1="36" x2="220.70319509506226" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="673"></line><line class="branch" x1="220.70319509506226" y1="105" x2="123.19190216064453" y2="127"></line><line class="branch" x1="220.70319509506226" y1="105" x2="318.21448802948" y2="127"></line><line class="terminal-branch" x1="123.19190216064453" y1="174" x2="123.19190216064453" y2="673"></line><line class="branch" x1="318.21448802948" y1="174" x2="212.2148208618164" y2="196"></line><line class="branch" x1="318.21448802948" y1="174" x2="424.21415519714355" y2="196"></line><line class="terminal-branch" x1="212.2148208618164" y1="243" x2="212.2148208618164" y2="673"></line><line class="branch" x1="424.21415519714355" y1="243" x2="306.78173828125" y2="265"></line><line class="branch" x1="424.21415519714355" y1="243" x2="386.7486877441406" y2="265"></line><line class="branch" x1="424.21415519714355" y1="243" x2="541.6465721130371" y2="265"></line><line class="terminal-branch" x1="306.78173828125" y1="312" x2="306.78173828125" y2="673"></line><line class="terminal-branch" x1="386.7486877441406" y1="312" x2="386.7486877441406" y2="673"></line><line class="branch" x1="541.6465721130371" y1="312" x2="452.92164611816406" y2="334"></line><line class="branch" x1="541.6465721130371" y1="312" x2="630.3714981079102" y2="334"></line><line class="terminal-branch" x1="452.92164611816406" y1="381" x2="452.92164611816406" y2="673"></line><line class="branch" x1="630.3714981079102" y1="381" x2="523.0615921020508" y2="403"></line><line class="branch" x1="630.3714981079102" y1="381" x2="737.6814041137695" y2="403"></line><line class="terminal-branch" x1="523.0615921020508" y1="450" x2="523.0615921020508" y2="673"></line><line class="branch" x1="737.6814041137695" y1="450" x2="649.8234786987305" y2="472"></line><line class="branch" x1="737.6814041137695" y1="450" x2="825.5393295288086" y2="472"></line><line class="terminal-branch" x1="649.8234786987305" y1="519" x2="649.8234786987305" y2="673"></line><line class="branch" x1="825.5393295288086" y1="519" x2="825.5393295288086" y2="541"></line><line class="branch" x1="825.5393295288086" y1="588" x2="778.3713760375977" y2="610"></line><line class="branch" x1="825.5393295288086" y1="588" x2="872.7072830200195" y2="610"></line><line class="terminal-branch" x1="778.3713760375977" y1="657" x2="778.3713760375977" y2="673"></line><line class="terminal-branch" x1="872.7072830200195" y1="657" x2="872.7072830200195" y2="673"></line></g><g><text x="132.7525794506073" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="696" class="word">Amy</text><text x="220.70319509506226" y="74" class="relation">Head:</text><text x="220.70319509506226" y="97" class="category">VP</text><text x="123.19190216064453" y="143" class="relation">Head:</text><text x="123.19190216064453" y="166" class="category">V</text><text x="123.19190216064453" y="696" class="word">bought</text><text x="318.21448802948" y="143" class="relation">Direct object:</text><text x="318.21448802948" y="166" class="category">NP</text><text x="212.2148208618164" y="212" class="relation">Determiner:</text><text x="212.2148208618164" y="235" class="category">DP</text><text x="212.2148208618164" y="696" class="word">a</text><text x="424.21415519714355" y="212" class="relation">Head:</text><text x="424.21415519714355" y="235" class="category">Nom</text><text x="306.78173828125" y="281" class="relation">Modifier:</text><text x="306.78173828125" y="304" class="category">AdjP</text><text x="306.78173828125" y="696" class="word">brighter</text><text x="386.7486877441406" y="281" class="relation">Head:</text><text x="386.7486877441406" y="304" class="category">N</text><text x="386.7486877441406" y="696" class="word">lamp</text><text x="541.6465721130371" y="281" class="relation">Indirect complement:</text><text x="541.6465721130371" y="304" class="category">PP</text><text x="452.92164611816406" y="350" class="relation">Head:</text><text x="452.92164611816406" y="373" class="category">P</text><text x="452.92164611816406" y="696" class="word">than</text><text x="630.3714981079102" y="350" class="relation">Complement:</text><text x="630.3714981079102" y="373" class="category">comparative clause</text><text x="523.0615921020508" y="419" class="relation">Subject:</text><text x="523.0615921020508" y="442" class="category">NP</text><text x="523.0615921020508" y="696" class="word">I</text><text x="737.6814041137695" y="419" class="relation">Head:</text><text x="737.6814041137695" y="442" class="category">VP</text><text x="649.8234786987305" y="488" class="relation">Head:</text><text x="649.8234786987305" y="511" class="category">V (perfect auxiliary)</text><text x="649.8234786987305" y="696" class="word">had</text><text x="825.5393295288086" y="488" class="relation">Complement:</text><text x="825.5393295288086" y="511" class="category">past-participial clause</text><text x="825.5393295288086" y="557" class="relation">Head:</text><text x="825.5393295288086" y="580" class="category">VP</text><text x="778.3713760375977" y="626" class="relation">Head:</text><text x="778.3713760375977" y="649" class="category">V</text><text x="778.3713760375977" y="696" class="word">bought</text><text x="872.7072830200195" y="626" class="relation">Direct object:</text><text x="872.7072830200195" y="649" class="category">gap</text><text x="872.7072830200195" y="696" class="word">—</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V   bought
+   └─ Direct object · NP
+      ├─ Determiner · DP   a
+      └─ Head · Nom
+         ├─ Modifier · AdjP   brighter
+         ├─ Head · N   lamp
+         └─ Indirect complement · PP
+            ├─ Head · P   than
+            └─ Complement · comparative clause
+               ├─ Subject · NP   I
+               └─ Head · VP
+                  ├─ Head · V (perfect auxiliary)   had
+                  └─ Complement · past-participial clause
+                     └─ Head · VP
+                        ├─ Head · V   bought
+                        └─ Direct object · gap   —</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-compare-2.3a">[2.3a]</a> the AdjP follows <em>lamp</em>. The comparative clause gives the brightness of an object that can be described independently. Replace <em>mine</em> with <em>my old torch</em>, and a comparison still follows easily. <a class="ref" href="#ex-compare-2.3b">[2.3b]</a> has attributive <em>brighter</em> inside a larger comparative expression. The comparative clause gives an object that has to fit the category supplied by that expression, here a lamp. <em>Amy bought a brighter lamp than I had bought</em> invites recovery of a lamp as what I bought. In contrast, <em><span class="judgement star">*</span>Amy bought a brighter lamp than my torch had been <span class="gap" role="img" aria-label="gap"></span></em> is degraded on the intended reading comparing brightness alone. The contrast is clearer still with substantially different kinds, such as the brightness of a lamp and that of a car’s dashboard.</p>
+<p>A comparative phrase can have its complement later in the clause. <em>More visitors signed up for tonight’s tour than anyone expected</em> divides the subject <em>more visitors</em> from the eventual standard. <em>Better than expected</em> can occur entirely before a noun, as in <em>a <span class="constituent-bracket">[</span>better than expected<span class="constituent-bracket">]</span> turnout</em>. This compact order is especially natural with short expressions such as <em>than usual</em>, <em>than necessary</em>, and <em>than expected</em>. In a relative, preposing can take the comparative P with its complement. <em>Dev, than whom nobody could be more careful <span class="gap" role="img" aria-label="gap"></span></em> illustrates a formal order. The gap is the ordinary position of the whole <em>than</em>-PP after <em>more careful</em>. <a href="relative-constructions.html">Chapter 12</a> · <a href="information-packaging.html">Chapter 16</a></p>
+<h3 id="comparative-illusions">2.6 When a comparison has no matching second quantity</h3>
+<p><em>More volunteers have checked the gate than I have</em> can sound plausible, especially if people check repeatedly. The first term counts volunteers. The second describes a single person’s checking. To compare occasions, use <em>The volunteers have checked the gate more often than I have</em>. To compare people, supply another count, as in <em>More volunteers have checked the gate than have checked the windows</em>. An expected number also works as the standard in <em>More volunteers have checked the gate than I expected</em>.</p>
+<p><a href="https://doi.org/10.1093/jos/ffy014">Wellwood et al.&nbsp;(2018, §§1, 3–4)</a> call cases like the first one <strong>comparative illusions</strong>. The effect was stronger in their studies when the wording made it easier to interpret events as what was being counted. An initial judgment can tell us how readily a familiar-looking comparison comes to mind. To check the comparison itself, identify what each term counts and ask whether the quantities are on the same scale. · <a href="description-and-evidence.html#interpretability-of-judgments">Chapter 1, judgments</a></p>
+<h2 data-example-prefix="compare-" id="equality-and-sets"><span class="secno">3 </span>Equality, difference and set comparisons</h2>
+<h3 id="equal-degree-and-identity">3.1 Equal degree and identity</h3>
+<details class="example has-diagram print-branching" id="ex-compare-3.1" style="--print-tree-width: 479.7px;"><summary><span class="ex-num">[3.1]</span><span class="ex-sentence"><em>The new latch is <span class="constituent-bracket">[</span>as stiff as the old one<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1"><ul><li>Clause<ul><li>Subject, NP: The new latch</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP: as</li><li>Head, Adj: stiff</li><li>Indirect complement, PP<ul><li>Head, P: as</li><li>Complement, NP: the old one</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1"><svg width="533" height="371" viewBox="0 0 533 371" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.1 diagram-desc-compare-3.1"><title id="diagram-title-compare-3.1">Constituent tree for example 3.1</title><desc id="diagram-desc-compare-3.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="166.78747987747192" y1="36" x2="76.11195373535156" y2="58"></line><line class="branch" x1="166.78747987747192" y1="36" x2="257.4630060195923" y2="58"></line><line class="terminal-branch" x1="76.11195373535156" y1="105" x2="76.11195373535156" y2="328"></line><line class="branch" x1="257.4630060195923" y1="105" x2="177.22390747070312" y2="127"></line><line class="branch" x1="257.4630060195923" y1="105" x2="337.70210456848145" y2="127"></line><line class="terminal-branch" x1="177.22390747070312" y1="174" x2="177.22390747070312" y2="328"></line><line class="branch" x1="337.70210456848145" y1="174" x2="248.70587921142578" y2="196"></line><line class="branch" x1="337.70210456848145" y1="174" x2="320.18785095214844" y2="196"></line><line class="branch" x1="337.70210456848145" y1="174" x2="426.6983299255371" y2="196"></line><line class="terminal-branch" x1="248.70587921142578" y1="243" x2="248.70587921142578" y2="328"></line><line class="terminal-branch" x1="320.18785095214844" y1="243" x2="320.18785095214844" y2="328"></line><line class="branch" x1="426.6983299255371" y1="243" x2="383.18785095214844" y2="265"></line><line class="branch" x1="426.6983299255371" y1="243" x2="470.2088088989258" y2="265"></line><line class="terminal-branch" x1="383.18785095214844" y1="312" x2="383.18785095214844" y2="328"></line><line class="terminal-branch" x1="470.2088088989258" y1="312" x2="470.2088088989258" y2="328"></line></g><g><text x="166.78747987747192" y="28" class="category">Clause</text><text x="76.11195373535156" y="74" class="relation">Subject:</text><text x="76.11195373535156" y="97" class="category">NP</text><text x="76.11195373535156" y="351" class="word">The new latch</text><text x="257.4630060195923" y="74" class="relation">Head:</text><text x="257.4630060195923" y="97" class="category">VP</text><text x="177.22390747070312" y="143" class="relation">Head:</text><text x="177.22390747070312" y="166" class="category">V</text><text x="177.22390747070312" y="351" class="word">is</text><text x="337.70210456848145" y="143" class="relation">Predicative complement:</text><text x="337.70210456848145" y="166" class="category">AdjP</text><text x="248.70587921142578" y="212" class="relation">Modifier:</text><text x="248.70587921142578" y="235" class="category">AdvP</text><text x="248.70587921142578" y="351" class="word">as</text><text x="320.18785095214844" y="212" class="relation">Head:</text><text x="320.18785095214844" y="235" class="category">Adj</text><text x="320.18785095214844" y="351" class="word">stiff</text><text x="426.6983299255371" y="212" class="relation">Indirect complement:</text><text x="426.6983299255371" y="235" class="category">PP</text><text x="383.18785095214844" y="281" class="relation">Head:</text><text x="383.18785095214844" y="304" class="category">P</text><text x="383.18785095214844" y="351" class="word">as</text><text x="470.2088088989258" y="281" class="relation">Complement:</text><text x="470.2088088989258" y="304" class="category">NP</text><text x="470.2088088989258" y="351" class="word">the old one</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The new latch
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP   as
+      ├─ Head · Adj   stiff
+      └─ Indirect complement · PP
+         ├─ Head · P   as
+         └─ Complement · NP   the old one</code></pre></details>
+
+<p>The first <em>as</em> modifies degree and licenses the expression of the standard. The second heads the PP. A positive equative can set a minimum, as in <em>It needs to be as wide as the old one, preferably wider</em>. A negative equative commonly conveys lower degree, as in <em>The path isn’t as wide as the gate</em>. <em>The same width as the gate</em> expresses equality through <em>same</em> with a noun.</p>
+<p><em>The same key as mine</em> can identify a shared key or the same kind of key. <em>Different from mine</em> supplies a contrast. <em>Similar to mine</em> invites comparison in relevant respects without asserting identity. <em>Like mine</em> can describe resemblance, and <em>as caretaker</em> can specify a role in <em>As caretaker, Dev opens the hall</em>. Resemblance and role are distinct readings with different constructions. <a href="preposition-phrases.html">Chapter 7</a></p>
+<h4 id="alternatives-to-the-first-as">3.1.1 Alternatives to the first <em>as</em></h4>
+<p><em>The new latch is at least as stiff as the old one</em> sets a lower bound explicitly. <em>Exactly as stiff</em> rules out a difference in either direction on the relevant measure. <em>Scarcely as stiff</em> suggests that the new latch reaches the comparison degree, if at all, only barely. The equative can also have a lower-degree interpretation under negation. <em>Amy isn’t as tall as Dev</em> normally says that Dev is taller. It takes Dev’s height as a degree that Amy’s height fails to reach.</p>
+<p>The first <em>as</em> can alternate with <em>so</em> in a restricted equative. <em>It isn’t so difficult as the old test</em> and <em>It isn’t as difficult as the old test</em> are available. Compare positive <em><span class="judgement star">*</span>It is so difficult as the old test</em> on the same equative reading. <em>It is so difficult that the crew have asked for more time</em> belongs to a result construction. The <em>that</em>-clause states a consequence. In <em>The first attempt wasn’t such a success as the second</em>, the NP contains a degree expression with an <em>as</em>-standard. <em>They repaired such instruments as clocks and watches</em> instead introduces examples of a class. <a href="adjuncts.html#degree-adjuncts">Chapter 8, degree</a> · <a href="negation.html#polarity-items">Chapter 9, polarity</a></p>
+<h3 id="superlatives-and-the-comparison-set">3.2 Superlatives and the comparison set</h3>
+<details class="example has-diagram print-branching" id="ex-compare-3.2" style="--print-tree-width: 498.6px;"><summary><span class="ex-num">[3.2]</span><span class="ex-sentence"><em>Dev chose <span class="constituent-bracket">[</span>the lightest of the three keys<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.2"><ul><li>Clause<ul><li>Subject, NP: Dev</li><li>Head, VP<ul><li>Head, V: chose</li><li>Direct object, NP<ul><li>Determiner, DP: the</li><li>Head, Nom<ul><li>Head, AdjP<ul><li>Head, Adj (superlative): lightest</li><li>Complement, PP: of the three keys</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.2"><svg width="554" height="440" viewBox="0 0 554 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.2 diagram-desc-compare-3.2"><title id="diagram-title-compare-3.2">Constituent tree for example 3.2</title><desc id="diagram-desc-compare-3.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="125.29326629638672" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="125.29326629638672" y1="36" x2="205.7845687866211" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="397"></line><line class="branch" x1="205.7845687866211" y1="105" x2="115.16190338134766" y2="127"></line><line class="branch" x1="205.7845687866211" y1="105" x2="296.40723419189453" y2="127"></line><line class="terminal-branch" x1="115.16190338134766" y1="174" x2="115.16190338134766" y2="397"></line><line class="branch" x1="296.40723419189453" y1="174" x2="196.15482330322266" y2="196"></line><line class="branch" x1="296.40723419189453" y1="174" x2="396.6596450805664" y2="196"></line><line class="terminal-branch" x1="196.15482330322266" y1="243" x2="196.15482330322266" y2="397"></line><line class="branch" x1="396.6596450805664" y1="243" x2="396.6596450805664" y2="265"></line><line class="branch" x1="396.6596450805664" y1="312" x2="321.0697021484375" y2="334"></line><line class="branch" x1="396.6596450805664" y1="312" x2="472.2495880126953" y2="334"></line><line class="terminal-branch" x1="321.0697021484375" y1="381" x2="321.0697021484375" y2="397"></line><line class="terminal-branch" x1="472.2495880126953" y1="381" x2="472.2495880126953" y2="397"></line></g><g><text x="125.29326629638672" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="420" class="word">Dev</text><text x="205.7845687866211" y="74" class="relation">Head:</text><text x="205.7845687866211" y="97" class="category">VP</text><text x="115.16190338134766" y="143" class="relation">Head:</text><text x="115.16190338134766" y="166" class="category">V</text><text x="115.16190338134766" y="420" class="word">chose</text><text x="296.40723419189453" y="143" class="relation">Direct object:</text><text x="296.40723419189453" y="166" class="category">NP</text><text x="196.15482330322266" y="212" class="relation">Determiner:</text><text x="196.15482330322266" y="235" class="category">DP</text><text x="196.15482330322266" y="420" class="word">the</text><text x="396.6596450805664" y="212" class="relation">Head:</text><text x="396.6596450805664" y="235" class="category">Nom</text><text x="396.6596450805664" y="281" class="relation">Head:</text><text x="396.6596450805664" y="304" class="category">AdjP</text><text x="321.0697021484375" y="350" class="relation">Head:</text><text x="321.0697021484375" y="373" class="category">Adj (superlative)</text><text x="321.0697021484375" y="420" class="word">lightest</text><text x="472.2495880126953" y="350" class="relation">Complement:</text><text x="472.2495880126953" y="373" class="category">PP</text><text x="472.2495880126953" y="420" class="word">of the three keys</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev
+└─ Head · VP
+   ├─ Head · V   chose
+   └─ Direct object · NP
+      ├─ Determiner · DP   the
+      └─ Head · Nom
+         └─ Head · AdjP
+            ├─ Head · Adj (superlative)   lightest
+            └─ Complement · PP   of the three keys</code></pre></details>
+
+<p>The standard is a set, here made explicit by the <em>of</em>-PP. <em>The lightest key on this ring</em> has a noun head and can restrict the set with a PP. <em>The lightest key I’ve ever used</em> gives a comparison class involving experience. <em>It was a most useful key</em> can instead intensify <em>useful</em> without ranking the key first. A claim such as <em>our safest route</em> can be compatible with all available routes involving a risk. A report can make the evaluation more transparent by specifying which routes and which kinds of risk entered the comparison.</p>
+<p>In <a class="ref" href="#ex-compare-3.2">[3.2]</a> the AdjP supplies Head within a nominal whose kind is recoverable. <em>The lightest</em> can serve in the same object position without naming the comparison set. The intended set still matters. If Dev was choosing a key to carry in a portable kit, <em>the lightest that would open the gate</em> can restrict the candidates to keys that work. <a href="noun-phrases.html#fused-heads">Chapter 5, independent heads</a></p>
+<h3 id="identity-likeness-instances-and-role">3.3 Identity, likeness, instances, and role</h3>
+<details class="example has-diagram print-branching" id="ex-compare-3.3" style="--print-tree-width: 509.40000000000003px;"><summary><span class="ex-num">[3.3]</span><span class="ex-sentence"><em>Amy used <span class="constituent-bracket">[</span>the same key as Dev<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.3"><ul><li>Clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: used</li><li>Direct object, NP<ul><li>Determiner, DP: the</li><li>Head, Nom<ul><li>Modifier, AdjP: same</li><li>Head, N: key</li><li>Indirect complement, PP<ul><li>Head, P: as</li><li>Complement, NP: Dev</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.3"><svg width="566" height="440" viewBox="0 0 566 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.3 diagram-desc-compare-3.3"><title id="diagram-title-compare-3.3">Constituent tree for example 3.3</title><desc id="diagram-desc-compare-3.3">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="122.027667760849" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="122.027667760849" y1="36" x2="199.25337171554565" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="397"></line><line class="branch" x1="199.25337171554565" y1="105" x2="114.60392761230469" y2="127"></line><line class="branch" x1="199.25337171554565" y1="105" x2="283.9028158187866" y2="127"></line><line class="terminal-branch" x1="114.60392761230469" y1="174" x2="114.60392761230469" y2="397"></line><line class="branch" x1="283.9028158187866" y1="174" x2="195.03887176513672" y2="196"></line><line class="branch" x1="283.9028158187866" y1="174" x2="372.7667598724365" y2="196"></line><line class="terminal-branch" x1="195.03887176513672" y1="243" x2="195.03887176513672" y2="397"></line><line class="branch" x1="372.7667598724365" y1="243" x2="283.9557876586914" y2="265"></line><line class="branch" x1="372.7667598724365" y1="243" x2="355.43775939941406" y2="265"></line><line class="branch" x1="372.7667598724365" y1="243" x2="461.57773208618164" y2="265"></line><line class="terminal-branch" x1="283.9557876586914" y1="312" x2="283.9557876586914" y2="397"></line><line class="terminal-branch" x1="355.43775939941406" y1="312" x2="355.43775939941406" y2="397"></line><line class="branch" x1="461.57773208618164" y1="312" x2="418.43775939941406" y2="334"></line><line class="branch" x1="461.57773208618164" y1="312" x2="504.7177047729492" y2="334"></line><line class="terminal-branch" x1="418.43775939941406" y1="381" x2="418.43775939941406" y2="397"></line><line class="terminal-branch" x1="504.7177047729492" y1="381" x2="504.7177047729492" y2="397"></line></g><g><text x="122.027667760849" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="420" class="word">Amy</text><text x="199.25337171554565" y="74" class="relation">Head:</text><text x="199.25337171554565" y="97" class="category">VP</text><text x="114.60392761230469" y="143" class="relation">Head:</text><text x="114.60392761230469" y="166" class="category">V</text><text x="114.60392761230469" y="420" class="word">used</text><text x="283.9028158187866" y="143" class="relation">Direct object:</text><text x="283.9028158187866" y="166" class="category">NP</text><text x="195.03887176513672" y="212" class="relation">Determiner:</text><text x="195.03887176513672" y="235" class="category">DP</text><text x="195.03887176513672" y="420" class="word">the</text><text x="372.7667598724365" y="212" class="relation">Head:</text><text x="372.7667598724365" y="235" class="category">Nom</text><text x="283.9557876586914" y="281" class="relation">Modifier:</text><text x="283.9557876586914" y="304" class="category">AdjP</text><text x="283.9557876586914" y="420" class="word">same</text><text x="355.43775939941406" y="281" class="relation">Head:</text><text x="355.43775939941406" y="304" class="category">N</text><text x="355.43775939941406" y="420" class="word">key</text><text x="461.57773208618164" y="281" class="relation">Indirect complement:</text><text x="461.57773208618164" y="304" class="category">PP</text><text x="418.43775939941406" y="350" class="relation">Head:</text><text x="418.43775939941406" y="373" class="category">P</text><text x="418.43775939941406" y="420" class="word">as</text><text x="504.7177047729492" y="350" class="relation">Complement:</text><text x="504.7177047729492" y="373" class="category">NP</text><text x="504.7177047729492" y="420" class="word">Dev</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V   used
+   └─ Direct object · NP
+      ├─ Determiner · DP   the
+      └─ Head · Nom
+         ├─ Modifier · AdjP   same
+         ├─ Head · N   key
+         └─ Indirect complement · PP
+            ├─ Head · P   as
+            └─ Complement · NP   Dev</code></pre></details>
+
+<p><a class="ref" href="#ex-compare-3.3">[3.3]</a> can concern a single key used by two people. It can also concern equivalent keys, as when both use copies made from the same blank. <em>Amy used the same key Dev had lent her</em> readily gives a relative clause with a missing object. <em>Amy used the same key as Dev had used <span class="gap" role="img" aria-label="gap"></span></em> gives a comparison whose complement can recover a distinct but equivalent object. The clauses after <em>as</em> and after <em>same key</em> have similar gaps and different relations to their hosts. Compare <em>any other key than mine</em> and <em>a key different from mine</em>. The first distinguishes alternatives from a specified key. The second allows the speaker to specify a respect in which keys differ. <em>Different from</em>, <em>different to</em>, and <em>different than</em> occur, with preferences that depend on variety and complement type. <em>Different than I had expected</em> provides a clause in varieties that license it.</p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-compare-3.4a" style="--print-tree-width: 547.2px;"><summary><span class="ex-num">[3.4a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>As the caretaker<span class="constituent-bracket">]</span>, Dev checks the latch every night.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.4a"><ul><li>Clause<ul><li>Adjunct, PP (role)<ul><li>Head, P: As</li><li>Complement, NP: the caretaker</li></ul></li><li>Subject, NP: Dev</li><li>Head, VP<ul><li>Head, V: checks</li><li>Direct object, NP: the latch</li><li>Adjunct, NP (frequency): every night</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.4a"><svg width="608" height="233" viewBox="0 0 608 233" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.4a diagram-desc-compare-3.4a"><title id="diagram-title-compare-3.4a">Constituent tree for example 3.4a</title><desc id="diagram-desc-compare-3.4a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="253.09159469604492" y1="36" x2="86.08647918701172" y2="58"></line><line class="branch" x1="253.09159469604492" y1="36" x2="237.14788055419922" y2="58"></line><line class="branch" x1="253.09159469604492" y1="36" x2="420.0967102050781" y2="58"></line><line class="branch" x1="86.08647918701172" y1="105" x2="38" y2="127"></line><line class="branch" x1="86.08647918701172" y1="105" x2="134.17295837402344" y2="127"></line><line class="terminal-branch" x1="38" y1="174" x2="38" y2="190"></line><line class="terminal-branch" x1="134.17295837402344" y1="174" x2="134.17295837402344" y2="190"></line><line class="terminal-branch" x1="237.14788055419922" y1="105" x2="237.14788055419922" y2="190"></line><line class="branch" x1="420.0967102050781" y1="105" x2="311.5558166503906" y2="127"></line><line class="branch" x1="420.0967102050781" y1="105" x2="401.9097213745117" y2="127"></line><line class="branch" x1="420.0967102050781" y1="105" x2="528.6376037597656" y2="127"></line><line class="terminal-branch" x1="311.5558166503906" y1="174" x2="311.5558166503906" y2="190"></line><line class="terminal-branch" x1="401.9097213745117" y1="174" x2="401.9097213745117" y2="190"></line><line class="terminal-branch" x1="528.6376037597656" y1="174" x2="528.6376037597656" y2="190"></line></g><g><text x="253.09159469604492" y="28" class="category">Clause</text><text x="86.08647918701172" y="74" class="relation">Adjunct:</text><text x="86.08647918701172" y="97" class="category">PP (role)</text><text x="38" y="143" class="relation">Head:</text><text x="38" y="166" class="category">P</text><text x="38" y="213" class="word">As</text><text x="134.17295837402344" y="143" class="relation">Complement:</text><text x="134.17295837402344" y="166" class="category">NP</text><text x="134.17295837402344" y="213" class="word">the caretaker</text><text x="237.14788055419922" y="74" class="relation">Subject:</text><text x="237.14788055419922" y="97" class="category">NP</text><text x="237.14788055419922" y="213" class="word">Dev</text><text x="420.0967102050781" y="74" class="relation">Head:</text><text x="420.0967102050781" y="97" class="category">VP</text><text x="311.5558166503906" y="143" class="relation">Head:</text><text x="311.5558166503906" y="166" class="category">V</text><text x="311.5558166503906" y="213" class="word">checks</text><text x="401.9097213745117" y="143" class="relation">Direct object:</text><text x="401.9097213745117" y="166" class="category">NP</text><text x="401.9097213745117" y="213" class="word">the latch</text><text x="528.6376037597656" y="143" class="relation">Adjunct:</text><text x="528.6376037597656" y="166" class="category">NP (frequency)</text><text x="528.6376037597656" y="213" class="word">every night</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Adjunct · PP (role)
+│  ├─ Head · P   As
+│  └─ Complement · NP   the caretaker
+├─ Subject · NP   Dev
+└─ Head · VP
+   ├─ Head · V   checks
+   ├─ Direct object · NP   the latch
+   └─ Adjunct · NP (frequency)   every night</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-compare-3.4b" style="--print-tree-width: 547.2px;"><summary><span class="ex-num">[3.4b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Like the caretaker<span class="constituent-bracket">]</span>, Dev checks the latch every night.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.4b"><ul><li>Clause<ul><li>Adjunct, PP (resemblance)<ul><li>Head, P: Like</li><li>Complement, NP: the caretaker</li></ul></li><li>Subject, NP: Dev</li><li>Head, VP<ul><li>Head, V: checks</li><li>Direct object, NP: the latch</li><li>Adjunct, NP (frequency): every night</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.4b"><svg width="608" height="233" viewBox="0 0 608 233" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.4b diagram-desc-compare-3.4b"><title id="diagram-title-compare-3.4b">Constituent tree for example 3.4b</title><desc id="diagram-desc-compare-3.4b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="253.09159469604492" y1="36" x2="86.08647918701172" y2="58"></line><line class="branch" x1="253.09159469604492" y1="36" x2="237.14788055419922" y2="58"></line><line class="branch" x1="253.09159469604492" y1="36" x2="420.0967102050781" y2="58"></line><line class="branch" x1="86.08647918701172" y1="105" x2="38" y2="127"></line><line class="branch" x1="86.08647918701172" y1="105" x2="134.17295837402344" y2="127"></line><line class="terminal-branch" x1="38" y1="174" x2="38" y2="190"></line><line class="terminal-branch" x1="134.17295837402344" y1="174" x2="134.17295837402344" y2="190"></line><line class="terminal-branch" x1="237.14788055419922" y1="105" x2="237.14788055419922" y2="190"></line><line class="branch" x1="420.0967102050781" y1="105" x2="311.5558166503906" y2="127"></line><line class="branch" x1="420.0967102050781" y1="105" x2="401.9097213745117" y2="127"></line><line class="branch" x1="420.0967102050781" y1="105" x2="528.6376037597656" y2="127"></line><line class="terminal-branch" x1="311.5558166503906" y1="174" x2="311.5558166503906" y2="190"></line><line class="terminal-branch" x1="401.9097213745117" y1="174" x2="401.9097213745117" y2="190"></line><line class="terminal-branch" x1="528.6376037597656" y1="174" x2="528.6376037597656" y2="190"></line></g><g><text x="253.09159469604492" y="28" class="category">Clause</text><text x="86.08647918701172" y="74" class="relation">Adjunct:</text><text x="86.08647918701172" y="97" class="category">PP (resemblance)</text><text x="38" y="143" class="relation">Head:</text><text x="38" y="166" class="category">P</text><text x="38" y="213" class="word">Like</text><text x="134.17295837402344" y="143" class="relation">Complement:</text><text x="134.17295837402344" y="166" class="category">NP</text><text x="134.17295837402344" y="213" class="word">the caretaker</text><text x="237.14788055419922" y="74" class="relation">Subject:</text><text x="237.14788055419922" y="97" class="category">NP</text><text x="237.14788055419922" y="213" class="word">Dev</text><text x="420.0967102050781" y="74" class="relation">Head:</text><text x="420.0967102050781" y="97" class="category">VP</text><text x="311.5558166503906" y="143" class="relation">Head:</text><text x="311.5558166503906" y="166" class="category">V</text><text x="311.5558166503906" y="213" class="word">checks</text><text x="401.9097213745117" y="143" class="relation">Direct object:</text><text x="401.9097213745117" y="166" class="category">NP</text><text x="401.9097213745117" y="213" class="word">the latch</text><text x="528.6376037597656" y="143" class="relation">Adjunct:</text><text x="528.6376037597656" y="166" class="category">NP (frequency)</text><text x="528.6376037597656" y="213" class="word">every night</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Adjunct · PP (resemblance)
+│  ├─ Head · P   Like
+│  └─ Complement · NP   the caretaker
+├─ Subject · NP   Dev
+└─ Head · VP
+   ├─ Head · V   checks
+   ├─ Direct object · NP   the latch
+   └─ Adjunct · NP (frequency)   every night</code></pre></details>
+
+</div>
+<p><a class="ref" href="#ex-compare-3.4a">[3.4a]</a> ascribes the role to Dev. <a class="ref" href="#ex-compare-3.4b">[3.4b]</a> compares Dev’s routine with the caretaker’s. The PPs are alike in category and function, with different semantic relations. <em>Dev secured the gate as Amy had shown him</em> gives conformity with a demonstrated procedure. <em>Dev secured the gate, as Amy expected</em> uses a supplement with scope over the outcome. <em>Dev secured the gate like Amy did</em> expresses similarity between the acts. Finite clausal complements within the VP headed by <em>like</em> are found in contemporary English, with distribution and stylistic preferences that differ from those of <em>as</em>. <em>It looks like rain</em>, <em>It looks like it will rain</em>, and <em>It looks as if it will rain</em> show that a complement need not express an established fact. A resemblance or inference environment can admit a possible state of affairs. <a href="preposition-phrases.html">Chapter 7</a></p>
+<h3 id="the-superlative-comparison-set">3.4 Comparing candidates, objects, and degrees</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Form</th>
+<th>Potential comparison set</th>
+<th>What the phrase picks out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>the cheapest of the two</em></td>
+<td>The two named or visible models</td>
+<td>The lower-priced member on the ordinary identifying reading.</td>
+</tr>
+<tr>
+<td><em>the cheapest model in the catalogue</em></td>
+<td>Models in the catalogue</td>
+<td>A model at the lowest price.</td>
+</tr>
+<tr>
+<td><em>Amy found the cheapest model</em></td>
+<td>Models found by people in a competition or search</td>
+<td>The model Amy found can be cheaper than the models other people found.</td>
+</tr>
+<tr>
+<td><em>Amy found the model most suitable for outdoors</em></td>
+<td>Relevant models</td>
+<td>A model at the highest degree of suitability for outdoors.</td>
+</tr>
+<tr>
+<td><em>Amy could hardly lift the lightest model</em></td>
+<td>Relevant models or the lowest weight imaginable in context</td>
+<td>An extreme can be used to calibrate the difficulty.</td>
+</tr>
+</tbody>
+</table>
+<p><em>The cheapest model</em> inside a sentence about a buying competition does not always mean the cheapest on the market. If four people submitted quotes, <em>Amy found the cheapest model</em> can be true even if none searched a second supplier with lower prices. The comparison set can come from the activity under discussion. Ask <em>Cheapest among whose entries?</em> or <em>Cheapest on which list?</em> when the distinction changes what the claim warrants.</p>
+<p>The idea that comparative grade always compares two and superlative grade always compares three or more is too simple. <em>The older of the two</em> conventionally orders two. <em>The oldest of the two</em> is also available for many speakers. <em>The older students</em> can identify students towards the older end of a set with many members. The determiner, set phrase, and lexical material matter. In a term comparison, <em>Amy is older than all the other volunteers</em> expresses an equivalent ranking to <em>Amy is the oldest volunteer</em> if the group is the same and no one is tied.</p>
+<h3 id="free-and-incorporated-superlatives">3.5 Superlatives inside NPs and elsewhere</h3>
+<div class="tree-comparison">
+<details class="example has-diagram" id="ex-compare-3.5a"><summary><span class="ex-num">[3.5a]</span><span class="ex-sentence"><em>Chi selected <span class="constituent-bracket">[</span>the two most reliable latches<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.5a"><ul><li>Clause<ul><li>Subject, NP: Chi</li><li>Head, VP<ul><li>Head, V: selected</li><li>Direct object, NP<ul><li>Determiner, DP: the</li><li>Head, Nom<ul><li>Modifier, DP (cardinal): two</li><li>Modifier, AdjP<ul><li>Modifier, AdvP (superlative): most</li><li>Head, Adj: reliable</li></ul></li><li>Head, N: latches</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.5a"><svg width="734" height="440" viewBox="0 0 734 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.5a diagram-desc-compare-3.5a"><title id="diagram-title-compare-3.5a">Constituent tree for example 3.5a</title><desc id="diagram-desc-compare-3.5a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="144.196195602417" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="144.196195602417" y1="36" x2="243.59042739868164" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="397"></line><line class="branch" x1="243.59042739868164" y1="105" x2="125.09490203857422" y2="127"></line><line class="branch" x1="243.59042739868164" y1="105" x2="362.08595275878906" y2="127"></line><line class="terminal-branch" x1="125.09490203857422" y1="174" x2="125.09490203857422" y2="397"></line><line class="branch" x1="362.08595275878906" y1="174" x2="216.02082061767578" y2="196"></line><line class="branch" x1="362.08595275878906" y1="174" x2="508.15108489990234" y2="196"></line><line class="terminal-branch" x1="216.02082061767578" y1="243" x2="216.02082061767578" y2="397"></line><line class="branch" x1="508.15108489990234" y1="243" x2="329.24571990966797" y2="265"></line><line class="branch" x1="508.15108489990234" y1="243" x2="540.6265602111816" y2="265"></line><line class="branch" x1="508.15108489990234" y1="243" x2="687.0564498901367" y2="265"></line><line class="terminal-branch" x1="329.24571990966797" y1="312" x2="329.24571990966797" y2="397"></line><line class="branch" x1="540.6265602111816" y1="312" x2="477.1556091308594" y2="334"></line><line class="branch" x1="540.6265602111816" y1="312" x2="604.0975112915039" y2="334"></line><line class="terminal-branch" x1="477.1556091308594" y1="381" x2="477.1556091308594" y2="397"></line><line class="terminal-branch" x1="604.0975112915039" y1="381" x2="604.0975112915039" y2="397"></line><line class="terminal-branch" x1="687.0564498901367" y1="312" x2="687.0564498901367" y2="397"></line></g><g><text x="144.196195602417" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="420" class="word">Chi</text><text x="243.59042739868164" y="74" class="relation">Head:</text><text x="243.59042739868164" y="97" class="category">VP</text><text x="125.09490203857422" y="143" class="relation">Head:</text><text x="125.09490203857422" y="166" class="category">V</text><text x="125.09490203857422" y="420" class="word">selected</text><text x="362.08595275878906" y="143" class="relation">Direct object:</text><text x="362.08595275878906" y="166" class="category">NP</text><text x="216.02082061767578" y="212" class="relation">Determiner:</text><text x="216.02082061767578" y="235" class="category">DP</text><text x="216.02082061767578" y="420" class="word">the</text><text x="508.15108489990234" y="212" class="relation">Head:</text><text x="508.15108489990234" y="235" class="category">Nom</text><text x="329.24571990966797" y="281" class="relation">Modifier:</text><text x="329.24571990966797" y="304" class="category">DP (cardinal)</text><text x="329.24571990966797" y="420" class="word">two</text><text x="540.6265602111816" y="281" class="relation">Modifier:</text><text x="540.6265602111816" y="304" class="category">AdjP</text><text x="477.1556091308594" y="350" class="relation">Modifier:</text><text x="477.1556091308594" y="373" class="category">AdvP (superlative)</text><text x="477.1556091308594" y="420" class="word">most</text><text x="604.0975112915039" y="350" class="relation">Head:</text><text x="604.0975112915039" y="373" class="category">Adj</text><text x="604.0975112915039" y="420" class="word">reliable</text><text x="687.0564498901367" y="281" class="relation">Head:</text><text x="687.0564498901367" y="304" class="category">N</text><text x="687.0564498901367" y="420" class="word">latches</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Chi
+└─ Head · VP
+   ├─ Head · V   selected
+   └─ Direct object · NP
+      ├─ Determiner · DP   the
+      └─ Head · Nom
+         ├─ Modifier · DP (cardinal)   two
+         ├─ Modifier · AdjP
+         │  ├─ Modifier · AdvP (superlative)   most
+         │  └─ Head · Adj   reliable
+         └─ Head · N   latches</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-compare-3.5b" style="--print-tree-width: 501.3px;"><summary><span class="ex-num">[3.5b]</span><span class="ex-sentence"><em>Chi worked <span class="constituent-bracket">[</span><span class="constituent-bracket">(</span>the<span class="constituent-bracket">)</span> most reliably<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.5b"><ul><li>Clause<ul><li>Subject, NP: Chi</li><li>Head, VP<ul><li>Head, V: worked</li><li>Adjunct, AdvP<ul><li>Modifier, AdvP (superlative marker): (the)</li><li>Modifier, AdvP (degree): most</li><li>Head, Adv: reliably</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.5b"><svg width="557" height="325" viewBox="0 0 557 325" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-3.5b diagram-desc-compare-3.5b"><title id="diagram-title-compare-3.5b">Constituent tree for example 3.5b</title><desc id="diagram-desc-compare-3.5b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="147.9903917312622" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="147.9903917312622" y1="36" x2="251.17881965637207" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="282"></line><line class="branch" x1="251.17881965637207" y1="105" x2="125.23790740966797" y2="127"></line><line class="branch" x1="251.17881965637207" y1="105" x2="377.1197319030762" y2="127"></line><line class="terminal-branch" x1="125.23790740966797" y1="174" x2="125.23790740966797" y2="282"></line><line class="branch" x1="377.1197319030762" y1="174" x2="247.84182739257812" y2="196"></line><line class="branch" x1="377.1197319030762" y1="174" x2="395.3417205810547" y2="196"></line><line class="branch" x1="377.1197319030762" y1="174" x2="506.3976364135742" y2="196"></line><line class="terminal-branch" x1="247.84182739257812" y1="266" x2="247.84182739257812" y2="282"></line><line class="terminal-branch" x1="395.3417205810547" y1="243" x2="395.3417205810547" y2="282"></line><line class="terminal-branch" x1="506.3976364135742" y1="243" x2="506.3976364135742" y2="282"></line></g><g><text x="147.9903917312622" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="305" class="word">Chi</text><text x="251.17881965637207" y="74" class="relation">Head:</text><text x="251.17881965637207" y="97" class="category">VP</text><text x="125.23790740966797" y="143" class="relation">Head:</text><text x="125.23790740966797" y="166" class="category">V</text><text x="125.23790740966797" y="305" class="word">worked</text><text x="377.1197319030762" y="143" class="relation">Adjunct:</text><text x="377.1197319030762" y="166" class="category">AdvP</text><text x="247.84182739257812" y="212" class="relation">Modifier:</text><text x="247.84182739257812" y="235" class="category">AdvP (superlative</text><text x="247.84182739257812" y="258" class="category">marker)</text><text x="247.84182739257812" y="305" class="word">(the)</text><text x="395.3417205810547" y="212" class="relation">Modifier:</text><text x="395.3417205810547" y="235" class="category">AdvP (degree)</text><text x="395.3417205810547" y="305" class="word">most</text><text x="506.3976364135742" y="212" class="relation">Head:</text><text x="506.3976364135742" y="235" class="category">Adv</text><text x="506.3976364135742" y="305" class="word">reliably</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Chi
+└─ Head · VP
+   ├─ Head · V   worked
+   └─ Adjunct · AdvP
+      ├─ Modifier · AdvP (superlative marker)   (the)
+      ├─ Modifier · AdvP (degree)   most
+      └─ Head · Adv   reliably</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-compare-3.5a">[3.5a]</a>, <em>the</em> is determiner within the object NP, and a numeral can separate it from the AdjP. Compare <em>her two most reliable latches</em>, with a genitive determiner. In <a class="ref" href="#ex-compare-3.5b">[3.5b]</a>, the optional <em>the</em> belongs to a superlative AdvP. It cannot be separated in the same way or replaced by a genitive. <em>Of all the volunteers, Chi worked most reliably</em> shows that the superlative AdvP can occur without the marker. <em>The most mistakes</em> provides a third analysis. Superlative <em>most</em> is a determinative there, and can often occur as <em>most</em> without <em>the</em> on the same ranking reading, as in <em>Which team made most mistakes?</em> In <em>Most mistakes were small</em>, <em>most</em> can instead quantify over a majority.</p>
+<p>A superlative can take a relative even outside ordinary nominal structure. In <em>The water is at its lowest level in years</em>, <em>in years</em> bounds an interval. <em>The water is the lowest it’s been in years</em> can express a similar limiting comparison within a predicative AdjP. Compare <em><span class="judgement star">*</span>The water is the lowest which it’s been in years</em>. The restricted form of the relative provides evidence for the special construction. <em>The slightest movement would set it off</em> can quantify over a lower limit with almost any movement sufficient. <em>The quietest movement won approval</em> more readily compares the movements actually made. <a href="relative-constructions.html">Chapter 12</a></p>
+<h3 id="non-scalar-governors-and-standards">3.6 The shape of the standard in non-scalar comparison</h3>
+<p><em>The key is identical to the one we lost</em> can concern two keys with the same relevant features. <em>It is the same key we lost</em> can identify one key through the relative clause. <em>The key was the same as before</em> can describe its condition or the model in use. The predicate and the position of the standard help identify which question the wording answers.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Governor or construction</th>
+<th>Standards</th>
+<th>What changes with the construction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>The same</em></td>
+<td><em>the same as mine</em>, <em>the same key we used before</em></td>
+<td>A PP with <em>as</em> gives a secondary term. A relative with a gap can identify the key through a prior event.</td>
+</tr>
+<tr>
+<td><em>Similar</em></td>
+<td><em>similar to mine</em>, <em>similar to what we expected</em></td>
+<td>The complement within the <em>to</em>-PP can give a physical object, a description or an expectation.</td>
+</tr>
+<tr>
+<td><em>Different</em></td>
+<td><em>different from mine</em>, <em>different to mine</em>, <em>different than we expected</em></td>
+<td>Choice of preposition varies with variety and complement form. A clause can make the expected outcome explicit.</td>
+</tr>
+<tr>
+<td><em>Other</em> and <em>else</em></td>
+<td><em>a route other than this one</em>, <em>anyone else</em></td>
+<td>A term can explicitly exclude a candidate. In <em>Anyone else can apply</em> the context supplies who is excluded.</td>
+</tr>
+<tr>
+<td><em>Such</em></td>
+<td><em>such tools as these</em>, <em>tools such as a wrench</em></td>
+<td>The first can identify items by comparison with an indicated kind. The second can introduce an example of the class.</td>
+</tr>
+<tr>
+<td><em>Like</em> and <em>unlike</em></td>
+<td><em>like Dev</em>, <em>like I remember it</em>, <em>unlike its predecessor</em></td>
+<td>The complement can supply a person, a situation or a prior version. A finite clause after <em>like</em> is especially familiar in conversation.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Amy spoke as chair</em> specifies her capacity. <em>Amy spoke like the chair</em> compares her manner with the chair’s. <em>Amy spoke as she had been asked to <span class="gap" role="img" aria-label="gap"></span></em> describes conformity with an earlier request. <em>As you know, Amy is chair</em> takes a proposition to be familiar to the listener and gives a supplement to the clause that follows. The four examples can be about the same event or person. Compare what relation each supplies and where the expression attaches. <a href="preposition-phrases.html#prepositional-predication">Chapter 7, prepositional predication</a> · <a href="coordination-and-supplementation.html#supplements">Chapter 15, supplements</a></p>
+<h2 data-example-prefix="compare-" id="special-comparatives"><span class="secno">4 </span>Comparative constructions with special uses</h2>
+<h3 id="correlated-change">4.1 Correlated change</h3>
+<details class="example has-diagram" id="ex-compare-4.1"><summary><span class="ex-num">[4.1]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The longer Amy waited <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>, <span class="constituent-bracket">[</span>the colder she got <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1"><ul><li>Clause (comparative correlative)<ul><li>Adjunct, content clause (fronted)<ul><li>Pre, AdvPᵢ: The longer</li><li>Nucleus, clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: waited</li><li>Adjunct, gap: —ᵢ</li></ul></li></ul></li></ul></li><li>Head, clause (comparative)<ul><li>Pre, AdjPⱼ: the colder</li><li>Nucleus, clause<ul><li>Subject, NP: she</li><li>Head, VP<ul><li>Head, V: got</li><li>Predicative complement, gap: —ⱼ</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1"><svg width="782" height="394" viewBox="0 0 782 394" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-4.1 diagram-desc-compare-4.1"><title id="diagram-title-compare-4.1">Constituent tree for example 4.1</title><desc id="diagram-desc-compare-4.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="310.4547781944275" y1="59" x2="139.58690929412842" y2="81"></line><line class="branch" x1="310.4547781944275" y1="59" x2="481.32264709472656" y2="81"></line><line class="branch" x1="139.58690929412842" y1="128" x2="62.76896667480469" y2="150"></line><line class="branch" x1="139.58690929412842" y1="128" x2="216.40485191345215" y2="150"></line><line class="terminal-branch" x1="62.76896667480469" y1="197" x2="62.76896667480469" y2="351"></line><line class="branch" x1="216.40485191345215" y1="197" x2="157.33989715576172" y2="219"></line><line class="branch" x1="216.40485191345215" y1="197" x2="275.4698066711426" y2="219"></line><line class="terminal-branch" x1="157.33989715576172" y1="266" x2="157.33989715576172" y2="351"></line><line class="branch" x1="275.4698066711426" y1="266" x2="236.04883575439453" y2="288"></line><line class="branch" x1="275.4698066711426" y1="266" x2="314.8907775878906" y2="288"></line><line class="terminal-branch" x1="236.04883575439453" y1="335" x2="236.04883575439453" y2="351"></line><line class="terminal-branch" x1="314.8907775878906" y1="335" x2="314.8907775878906" y2="351"></line><line class="branch" x1="481.32264709472656" y1="128" x2="404.11670684814453" y2="150"></line><line class="branch" x1="481.32264709472656" y1="128" x2="558.5285873413086" y2="150"></line><line class="terminal-branch" x1="404.11670684814453" y1="197" x2="404.11670684814453" y2="351"></line><line class="branch" x1="558.5285873413086" y1="197" x2="493.20963287353516" y2="219"></line><line class="branch" x1="558.5285873413086" y1="197" x2="623.847541809082" y2="219"></line><line class="terminal-branch" x1="493.20963287353516" y1="266" x2="493.20963287353516" y2="351"></line><line class="branch" x1="623.847541809082" y1="266" x2="563.0115966796875" y2="288"></line><line class="branch" x1="623.847541809082" y1="266" x2="684.6834869384766" y2="288"></line><line class="terminal-branch" x1="563.0115966796875" y1="335" x2="563.0115966796875" y2="351"></line><line class="terminal-branch" x1="684.6834869384766" y1="335" x2="684.6834869384766" y2="351"></line></g><g><text x="310.4547781944275" y="28" class="category">Clause (comparative</text><text x="310.4547781944275" y="51" class="category">correlative)</text><text x="139.58690929412842" y="97" class="relation">Adjunct:</text><text x="139.58690929412842" y="120" class="category">content clause (fronted)</text><text x="62.76896667480469" y="166" class="relation">Pre:</text><text x="62.76896667480469" y="189" class="category">AdvPᵢ</text><text x="62.76896667480469" y="374" class="word">The longer</text><text x="216.40485191345215" y="166" class="relation">Nucleus:</text><text x="216.40485191345215" y="189" class="category">clause</text><text x="157.33989715576172" y="235" class="relation">Subject:</text><text x="157.33989715576172" y="258" class="category">NP</text><text x="157.33989715576172" y="374" class="word">Amy</text><text x="275.4698066711426" y="235" class="relation">Head:</text><text x="275.4698066711426" y="258" class="category">VP</text><text x="236.04883575439453" y="304" class="relation">Head:</text><text x="236.04883575439453" y="327" class="category">V</text><text x="236.04883575439453" y="374" class="word">waited</text><text x="314.8907775878906" y="304" class="relation">Adjunct:</text><text x="314.8907775878906" y="327" class="category">gap</text><text x="314.8907775878906" y="374" class="word">—ᵢ</text><text x="481.32264709472656" y="97" class="relation">Head:</text><text x="481.32264709472656" y="120" class="category">clause (comparative)</text><text x="404.11670684814453" y="166" class="relation">Pre:</text><text x="404.11670684814453" y="189" class="category">AdjPⱼ</text><text x="404.11670684814453" y="374" class="word">the colder</text><text x="558.5285873413086" y="166" class="relation">Nucleus:</text><text x="558.5285873413086" y="189" class="category">clause</text><text x="493.20963287353516" y="235" class="relation">Subject:</text><text x="493.20963287353516" y="258" class="category">NP</text><text x="493.20963287353516" y="374" class="word">she</text><text x="623.847541809082" y="235" class="relation">Head:</text><text x="623.847541809082" y="258" class="category">VP</text><text x="563.0115966796875" y="304" class="relation">Head:</text><text x="563.0115966796875" y="327" class="category">V</text><text x="563.0115966796875" y="374" class="word">got</text><text x="684.6834869384766" y="304" class="relation">Predicative complement:</text><text x="684.6834869384766" y="327" class="category">gap</text><text x="684.6834869384766" y="374" class="word">—ⱼ</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (comparative correlative)
+├─ Adjunct · content clause (fronted)
+│  ├─ Pre · AdvPᵢ   The longer
+│  └─ Nucleus · clause
+│     ├─ Subject · NP   Amy
+│     └─ Head · VP
+│        ├─ Head · V   waited
+│        └─ Adjunct · gap   —ᵢ
+└─ Head · clause (comparative)
+   ├─ Pre · AdjPⱼ   the colder
+   └─ Nucleus · clause
+      ├─ Subject · NP   she
+      └─ Head · VP
+         ├─ Head · V   got
+         └─ Predicative complement · gap   —ⱼ</code></pre></details>
+
+<p>The first clause gives the scale of waiting time and the second the variation in cold. <em>Amy got colder the longer she waited</em> has the adjunct at the end and the matrix comparative in its ordinary position. <em>Did Amy get colder the longer she waited?</em> turns the matrix into a question and leaves the adjunct intact. The fronted comparative phrases take a degree modifier <em>the</em>. <em>The sooner, the better</em> reduces both units.</p>
+<p>The construction can invite a causal interpretation. It also works with <em>The higher the house number, the nearer the river</em>, where numbering may covary with distance without causing it. The comparative phrases in <a class="ref" href="#ex-compare-4.1">[4.1]</a> are linked to the duration and predicative positions shown in the tree. <a href="https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/">English Constructionary, comparative correlative</a></p>
+<h3 id="alternatives-in-wording-and-degree-idioms">4.2 Alternatives in wording and degree idioms</h3>
+<p><em>The proposal is more cautious than bold</em> can compare which description better fits. This metalinguistic use need not compare two independently measurable degrees. <em>The proposal was cautious rather than bold</em> chooses between descriptions with a related contrast. <em>The gate is no wider than the path</em> rules out greater width. <em>The gate is all the wider for the alteration</em> presents the alteration as the reason for a difference in degree. <em>It’s more than a delay</em> can reject a description as insufficient. The continued phrase <em>it’s a complete stoppage</em> supplies the alternative.</p>
+<h3 id="correlative-order">4.3 The two orders of the correlative</h3>
+<details class="example has-diagram print-branching" id="ex-compare-4.2" style="--print-tree-width: 594px;"><summary><span class="ex-num">[4.2]</span><span class="ex-sentence"><em>Amy got <span class="constituent-bracket">[</span>colder<span class="constituent-bracket">]</span> <span class="constituent-bracket">[</span>the longer she waited <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2"><ul><li>Clause (comparative correlative)<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: got</li><li>Predicative complement, AdjP: colder</li><li>Adjunct, content clause<ul><li>Pre, AdvPᵢ: the longer</li><li>Nucleus, clause<ul><li>Subject, NP: she</li><li>Head, VP<ul><li>Head, V: waited</li><li>Adjunct, gap: —ᵢ</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2"><svg width="673" height="463" viewBox="0 0 673 463" role="img" aria-hidden="true" aria-labelledby="diagram-title-compare-4.2 diagram-desc-compare-4.2"><title id="diagram-title-compare-4.2">Constituent tree for example 4.2</title><desc id="diagram-desc-compare-4.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="164.49186873435974" y1="59" x2="44.801963806152344" y2="81"></line><line class="branch" x1="164.49186873435974" y1="59" x2="284.18177366256714" y2="81"></line><line class="terminal-branch" x1="44.801963806152344" y1="128" x2="44.801963806152344" y2="420"></line><line class="branch" x1="284.18177366256714" y1="128" x2="114.60392761230469" y2="150"></line><line class="branch" x1="284.18177366256714" y1="128" x2="236.27581787109375" y2="150"></line><line class="branch" x1="284.18177366256714" y1="128" x2="453.7596197128296" y2="150"></line><line class="terminal-branch" x1="114.60392761230469" y1="197" x2="114.60392761230469" y2="420"></line><line class="terminal-branch" x1="236.27581787109375" y1="197" x2="236.27581787109375" y2="420"></line><line class="branch" x1="453.7596197128296" y1="197" x2="378.8666763305664" y2="219"></line><line class="branch" x1="453.7596197128296" y1="197" x2="528.6525630950928" y2="219"></line><line class="terminal-branch" x1="378.8666763305664" y1="266" x2="378.8666763305664" y2="420"></line><line class="branch" x1="528.6525630950928" y1="266" x2="469.58760833740234" y2="288"></line><line class="branch" x1="528.6525630950928" y1="266" x2="587.7175178527832" y2="288"></line><line class="terminal-branch" x1="469.58760833740234" y1="335" x2="469.58760833740234" y2="420"></line><line class="branch" x1="587.7175178527832" y1="335" x2="548.2965469360352" y2="357"></line><line class="branch" x1="587.7175178527832" y1="335" x2="627.1384887695312" y2="357"></line><line class="terminal-branch" x1="548.2965469360352" y1="404" x2="548.2965469360352" y2="420"></line><line class="terminal-branch" x1="627.1384887695312" y1="404" x2="627.1384887695312" y2="420"></line></g><g><text x="164.49186873435974" y="28" class="category">Clause (comparative</text><text x="164.49186873435974" y="51" class="category">correlative)</text><text x="44.801963806152344" y="97" class="relation">Subject:</text><text x="44.801963806152344" y="120" class="category">NP</text><text x="44.801963806152344" y="443" class="word">Amy</text><text x="284.18177366256714" y="97" class="relation">Head:</text><text x="284.18177366256714" y="120" class="category">VP</text><text x="114.60392761230469" y="166" class="relation">Head:</text><text x="114.60392761230469" y="189" class="category">V</text><text x="114.60392761230469" y="443" class="word">got</text><text x="236.27581787109375" y="166" class="relation">Predicative complement:</text><text x="236.27581787109375" y="189" class="category">AdjP</text><text x="236.27581787109375" y="443" class="word">colder</text><text x="453.7596197128296" y="166" class="relation">Adjunct:</text><text x="453.7596197128296" y="189" class="category">content clause</text><text x="378.8666763305664" y="235" class="relation">Pre:</text><text x="378.8666763305664" y="258" class="category">AdvPᵢ</text><text x="378.8666763305664" y="443" class="word">the longer</text><text x="528.6525630950928" y="235" class="relation">Nucleus:</text><text x="528.6525630950928" y="258" class="category">clause</text><text x="469.58760833740234" y="304" class="relation">Subject:</text><text x="469.58760833740234" y="327" class="category">NP</text><text x="469.58760833740234" y="443" class="word">she</text><text x="587.7175178527832" y="304" class="relation">Head:</text><text x="587.7175178527832" y="327" class="category">VP</text><text x="548.2965469360352" y="373" class="relation">Head:</text><text x="548.2965469360352" y="396" class="category">V</text><text x="548.2965469360352" y="443" class="word">waited</text><text x="627.1384887695312" y="373" class="relation">Adjunct:</text><text x="627.1384887695312" y="396" class="category">gap</text><text x="627.1384887695312" y="443" class="word">—ᵢ</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (comparative correlative)
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V   got
+   ├─ Predicative complement · AdjP   colder
+   └─ Adjunct · content clause
+      ├─ Pre · AdvPᵢ   the longer
+      └─ Nucleus · clause
+         ├─ Subject · NP   she
+         └─ Head · VP
+            ├─ Head · V   waited
+            └─ Adjunct · gap   —ᵢ</code></pre></details>
+
+<p>The end position allows the matrix clause to take ordinary basic interrogative order: <em>Did Amy get colder the longer she waited?</em> In the paired front construction of <a class="ref" href="#ex-compare-4.1">[4.1]</a>, both comparative phrases are fronted. <em>The longer did Amy wait, the colder she got</em> is unavailable on the intended first-clause reading. There is no question in the fronted adjunct. The <em>the</em> attached to the comparative forms is a degree marker in this construction. In <em>Amy took the longer route</em>, the determiner <em>the</em> belongs to the NP. The degree use also appears in <em>Amy felt all the better for the rest</em>, with a reason for the perceived difference.</p>
+<p>Reversing the two comparative clauses can reverse what is being presented as dependent. <em>The more people apply, the longer the panel spends on interviews</em> presents interview time as varying with applicant numbers. <em>The longer the panel spends on interviews, the more people apply</em> presents applicant numbers as varying with time spent. The latter is plausible with an established recruitment policy and future applicants who learn how thoroughly candidates are interviewed. The two orders do not by themselves establish mechanisms. They assign the two measurements to different roles in an explanation.</p>
+<h3 id="bounds-and-metalinguistic-comparison">4.4 Degree idioms, bounds, and disputed wording</h3>
+<p><em>The gate is no wider than the path</em> places an upper bound at the path’s width. <em>The gate is not much wider than the path</em> can allow some difference. <em>The gate is no less wide than the path</em> places a lower bound at that width. <em>No more than ten people arrived</em> gives ten as an upper bound and can present the turnout as disappointingly small. <em>At most ten people arrived</em> states the same numerical limit without necessarily presenting ten as small. In a safety requirement, the upper bound may be the sole point. In a meeting report, a writer can use the selection of scale and bound to suggest something about turnout.</p>
+<p><em>The repair more than paid for itself</em> can intensify a claim of value and pragmatically imply a net gain. There is no overt subject after <em>than</em>. <em>The repair cost more than it saved <span class="gap" role="img" aria-label="gap"></span></em> gives a separate clause specifying the other quantity. <em>The board did more than approve the work</em> can instead add some activity to the approval. A continuation such as <em>it also arranged for the builders to arrive the next day</em> makes that structure explicit.</p>
+<p><em>The notice is more threatening than informative</em> can assess which description applies better. <em>It was a warning rather than a promise</em> can replace an earlier characterisation with another. <em>Even more complicated than it looks <span class="gap" role="img" aria-label="gap"></span></em> explicitly compares complexity across two sources. The ordinary degree clause can express a response to appearance, and wording comparisons can express a response to another speaker’s choice of description. In reply to <em>It was a delay</em>, <em>It was more than a delay. The site was closed for the day</em> makes the practical consequences the reason for preferring stronger language. <a href="coordination-and-supplementation.html">Chapter 15</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="comparisons-across-a-passage">4.5 Reading a specification and a report</h3>
+<blockquote>
+<p>The side entrance must be at least as wide as the old one. The new latch should take no more force to open than the standard model. Of the designs that meet both requirements, the contractor will choose the cheapest.</p>
+</blockquote>
+<blockquote>
+<p>The contractor chose a cheaper latch. Opening it was harder than we had expected. The side entrance is nevertheless the widest on the site.</p>
+</blockquote>
+<p>The first sentence of the specification sets a minimum against a particular existing entrance. The second sets a maximum against a model, using <em>no more … than</em>. Under the third sentence the set to be ranked by price is limited to designs that have already passed both checks. A relative clause specifies that set. In the report <em>cheaper</em> may compare with the earlier proposal, a price estimate, or another available latch. The comparative clause after <em>harder</em> instead supplies an expectation as the standard. Neither standard is guaranteed to be the corresponding one in the specification. The final sentence ranks the entrance within a different set. <em>Widest on the site</em> can be true even if the new entrance fails the earlier requirement, for example if the wider old entrance has already been removed. A reader can audit the report’s conclusions by making its standards explicit.</p>
+<h4 id="comparison-basis-in-a-report">4.5.1 Keeping the same basis for a decision</h4>
+<p><em>The new gate was twenty centimetres wider and cost less to install</em> can combine a measurement between the jambs with a claim about installation labour. A following <em>It was therefore the better buy</em> ranks the designs under criteria the writer may not have supplied. A fuller version can name the alternative and the measured properties. <em>The installed opening is twenty centimetres wider than the opening in the old gate. Installation labour cost less than it did for the old gate.</em> A reader can still ask about materials and maintenance. The grammar shows where to find the terms and standards. The choice of which observations support the decision is a further question.</p>
+<p><em>The longer the gate stayed open, the greater the queue</em> relates two ordered quantities. The pattern can hold because the site was busier on both measures. To make a causal claim, a report needs evidence about what happens when opening duration changes, with demand taken into account. The choice of construction can help the reader see which part of the explanation needs support. <a href="description-and-evidence.html#grammatical-evidence">Chapter 1, evidence and interpretation</a> · <a href="grammar-and-rhetoric.html">Chapter 21, grammar and rhetoric</a></p>
+<p><strong>Sources.</strong> Numbered examples and passages are constructed. CGEL ch.&nbsp;13, §§1–6, provides the distinctions among comparative phrases, clause reduction, non-scalar comparison, and selection from a set. Chapter 12 accounts for the notation of gaps and the relative constructions that occur within comparatives. The comparison of initially plausible readings draws on Wellwood and colleagues (2018).</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();document.querySelectorAll("[data-grammatical-grouping]").forEach(function showGrammaticalGrouping(demo) {
+  const source = demo.querySelector('.grouping-examples');
+  if (!source) return;
+
+  const mode = demo.dataset.grammaticalGrouping;
+  const nominal = mode === 'nominal';
+  const custom = mode === 'custom';
+  const hasPolarity = !nominal && !custom;
+  const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
+    const [context, first, second, third, polarity] = row.cells;
+    const form = context?.querySelector('.grouping-form');
+    if (!form || !third) return null;
+    const dimensions = [first, second, third].map(cell => {
+      const group = cell.querySelector('.grouping-value');
+      const detail = cell.textContent.trim();
+      const value = group?.textContent.trim() || detail;
+      return {value, label: group?.dataset.label || value, detail};
+    });
+    return {
+      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      item: form.dataset.item === 'true',
+      question: hasPolarity && third.textContent.trim() === 'Interrogative',
+      offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
+    };
+  });
+  if (examples.length < 2 || examples.some(example => !example)) return;
+
+  const axisNames = Array.from(source.querySelectorAll('thead tr:first-child th'))
+    .slice(1, 4).map(heading => heading.textContent.trim());
+  if (custom && axisNames.length !== 3) return;
+  const axes = custom ? axisNames.map((name, axis) => {
+    const labels = new Map(examples.map(({dimensions}) => {
+      const {value, label} = dimensions[axis];
+      return [value, label];
+    }));
+    return {name, values: [...labels.keys()], labels: [...labels.values()]};
+  }) : nominal ? [
+    { name: 'Countability', values: ['Count', 'Non-count'], labels: ['Count', 'Non-count'] },
+    { name: 'Definiteness', values: ['Indefinite', 'Definite'], labels: ['Indefinite', 'Definite'] },
+    { name: 'Number', values: ['Singular', 'Plural'], labels: ['Singular', 'Plural'] }
+  ] : [
+    { name: 'Phrasal category', values: ['Noun phrase (NP)', 'Preposition phrase (PP)', 'Adverb phrase (AdvP)'], labels: ['NP', 'PP', 'AdvP'] },
+    { name: 'Syntactic function', values: ['Prenucleus in a clause', 'Direct object in a VP', 'Adjunct in a VP'], labels: ['Prenucleus', 'Direct object', 'Adjunct'] },
+    { name: 'Clause construction', values: ['Relative', 'Interrogative', 'Declarative'], labels: ['Relative', 'Interrogative', 'Declarative'] }
+  ];
+  const views = custom ? [[0, 1], [2, 0], [1, 2]].map(pair => ({
+    axes: pair, label: pair.map(axis => axes[axis].name).join(' × ')
+  })) : nominal ? [
+    { axes: [0, 1], label: 'Countability × definiteness' },
+    { axes: [2, 0], label: 'Number × countability' },
+    { axes: [1, 2], label: 'Definiteness × number' }
+  ] : [
+    { axes: [0, 1], label: 'Category × function' },
+    { axes: [2, 0], label: 'Construction × category' },
+    { axes: [1, 2], label: 'Function × construction' }
+  ];
+  const cellCounts = axes.map(axis => axis.values.length);
+  const largestAxis = Math.max(...cellCounts);
+  const cells = examples.map(example => axes.map(({values}, axis) => values.indexOf(example.dimensions[axis].value)));
+  if (cells.some(cell => cell.includes(-1))) return;
+  const cellCentre = (index, count) => (index + .5) / count - .5;
+  // Points that share a cell in any projection need different offsets within it.
+  // Give each point one offset along the diagonal, fixed throughout the rotation.
+  const lanes = [];
+  if (custom) {
+    cells.forEach((cell, index) => {
+      const occupied = new Set();
+      for (let prior = 0; prior < index; prior++) {
+        if (cell.filter((value, axis) => value === cells[prior][axis]).length >= 2) {
+          occupied.add(lanes[prior]);
+        }
+      }
+      let lane = 0;
+      while (occupied.has(lane)) lane++;
+      lanes.push(lane);
+    });
+  }
+  const laneCount = custom ? Math.max(...lanes) + 1 : 1;
+  const points = cells.map((cell, index) => cell.map((value, axis) => {
+    const offset = custom ? (laneCount > 1 ? .72 * (lanes[index] / (laneCount - 1) - .5) : 0)
+      : examples[index].offset[axis];
+    return cellCentre(value, cellCounts[axis]) + offset / cellCounts[axis];
+  }));
+  const verticalSpacing = [];
+  if (custom) {
+    for (const {axes: [horizontal, vertical]} of views) {
+      points.forEach((point, index) => {
+        for (let prior = 0; prior < index; prior++) {
+          if (cells[index][horizontal] !== cells[prior][horizontal]) continue;
+          const gap = point[vertical] - points[prior][vertical];
+          verticalSpacing.push({distance: Math.abs(gap), lower: gap > 0 ? index : prior});
+        }
+      });
+    }
+  }
+
+  function element(tag, className, parent, text) {
+    const node = document.createElement(tag);
+    node.className = className;
+    if (text !== undefined) node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+
+  const visual = document.createElement('div');
+  visual.className = 'grouping-visual';
+  source.before(visual);
+  const controls = element('div', 'grouping-controls', visual);
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  const scene = element('div', 'grouping-scene', visual);
+  scene.setAttribute('role', 'group');
+  scene.setAttribute('aria-label', 'Phrases in the selected perspective');
+  const canvas = element('canvas', '', scene);
+  canvas.setAttribute('aria-hidden', 'true');
+  const pen = canvas.getContext('2d');
+  if (!pen) {
+    visual.remove();
+    return;
+  }
+  const labels = element('div', 'grouping-axis-labels', scene);
+  labels.setAttribute('aria-hidden', 'true');
+  const legend = hasPolarity ? element('p', 'grouping-legend', visual) : null;
+  if (legend) {
+    element('span', '', legend, 'Polarity-sensitive use');
+    element('span', '', legend, 'Interrogative context');
+  }
+  const readout = element('div', 'grouping-readout', visual);
+  readout.setAttribute('aria-live', 'polite');
+  readout.setAttribute('aria-atomic', 'true');
+  const context = element('p', '', readout);
+  const membership = element('p', 'grouping-memberships', readout);
+
+  let selected = 0;
+  let view = 0;
+  let angle = 0;
+  let polarity = true;
+  let frame;
+  let layout;
+  const turn = 2 * Math.PI / 3;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const viewButtons = views.map(({ label }, index) => {
+    const button = element('button', '', controls, label);
+    button.type = 'button';
+    button.addEventListener('click', () => changeView(index));
+    return button;
+  });
+  const polarityButton = hasPolarity ? element('button', 'grouping-overlay', controls, 'Polarity') : null;
+  if (polarityButton) {
+    polarityButton.type = 'button';
+    polarityButton.addEventListener('click', () => {
+      polarity = !polarity;
+      showPolarity();
+    });
+  }
+  const buttons = examples.map((example, index) => {
+    const button = element('button', 'grouping-point', scene);
+    button.type = 'button';
+    const context = example.context.cloneNode(true);
+    for (const gap of context.querySelectorAll('.gap')) gap.replaceWith('[gap]');
+    const wording = context.textContent.replace(/\s+/g, ' ').trim();
+    button.setAttribute('aria-label', example.form.textContent.trim() + ' in ' + wording);
+    const excerpt = element('em', '', button);
+    const { before, after } = example.form.dataset;
+    if (before) element('span', 'grouping-context-fragment', excerpt, before + ' ');
+    element('strong', 'grouping-target', excerpt, example.form.textContent);
+    if (after) element('span', 'grouping-context-fragment', excerpt, after === '.' ? after : ' ' + after);
+    button.toggleAttribute('data-item', example.item);
+    button.toggleAttribute('data-question', example.question);
+    button.addEventListener('click', () => {
+      selected = index;
+      describe();
+    });
+    return button;
+  });
+
+  const corners = [];
+  const extremes = [-.5, .5];
+  for (const x of extremes) {
+    for (const y of extremes) {
+      for (const z of extremes) corners.push([x, y, z]);
+    }
+  }
+  const edges = corners.flatMap((a, i) => corners.slice(i + 1)
+    .filter(b => a.filter((coordinate, axis) => coordinate !== b[axis]).length === 1)
+    .map(b => [a, b]));
+
+  function describe() {
+    buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(selected === index)));
+    const example = examples[selected];
+    context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
+    const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
+    membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+  }
+
+  function showPolarity() {
+    if (!polarityButton) return;
+    polarityButton.setAttribute('aria-pressed', String(polarity));
+    scene.toggleAttribute('data-polarity', polarity);
+    legend.hidden = !polarity;
+  }
+
+  function showLabels() {
+    const { cx, cy, plotWidth, plotHeight, height, left } = layout;
+    const [horizontal, vertical] = views[view].axes.map(axis => axes[axis]);
+    labels.replaceChildren();
+    horizontal.labels.forEach((label, index) => {
+      const tick = element('span', 'grouping-tick grouping-horizontal', labels, label);
+      tick.style.cssText = 'left:' + (cx + cellCentre(index, horizontal.labels.length) * plotWidth) + 'px;top:' + (height - 42)
+        + 'px;width:' + (plotWidth / horizontal.labels.length + 6) + 'px';
+    });
+    vertical.labels.forEach((label, index) => {
+      const tick = element('span', 'grouping-tick grouping-vertical', labels, label);
+      tick.style.cssText = 'left:2px;top:' + (cy + cellCentre(index, vertical.labels.length) * plotHeight) + 'px;width:' + (left - 11) + 'px';
+    });
+    const xName = element('span', 'grouping-axis-name grouping-horizontal', labels, horizontal.name);
+    xName.style.cssText = 'left:' + cx + 'px;bottom:8px';
+    const yName = element('span', 'grouping-axis-name', labels, vertical.name);
+    yName.style.cssText = 'left:4px;top:7px';
+    if (custom) yName.style.width = (left - 9) + 'px';
+  }
+
+  function measure() {
+    const width = scene.getBoundingClientRect().width;
+    if (!width) return;
+    const left = width < 510 ? 73 : 109;
+    const plotWidth = width - left - 15;
+    buttons.forEach(button => { button.style.maxWidth = (plotWidth / largestAxis * .91) + 'px'; });
+    if (custom) {
+      const labelHeights = buttons.map(button => button.offsetHeight + 5);
+      const topRoom = points.map((point, index) => (labelHeights[index] - 39) / (Math.min(...point) + .5));
+      const betweenLabels = verticalSpacing.map(({distance, lower}) => labelHeights[lower] / distance);
+      const minimumPlotHeight = Math.max(0, ...topRoom, ...betweenLabels);
+      scene.style.setProperty('--grouping-min-height', Math.ceil(96 + minimumPlotHeight) + 'px');
+    }
+    const height = scene.getBoundingClientRect().height;
+    if (!height) return;
+    const ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    pen.scale(ratio, ratio);
+    const plotHeight = height - 96;
+    const palette = getComputedStyle(scene);
+    layout = {
+      width, height, left, cx: left + plotWidth / 2, cy: 39 + plotHeight / 2,
+      plotWidth, plotHeight,
+      line: palette.getPropertyValue('--line').trim(),
+      branch: palette.getPropertyValue('--branch').trim()
+    };
+    showLabels();
+    draw();
+  }
+
+  function draw() {
+    if (!layout) return;
+    const { width, height, cx, cy, plotWidth, plotHeight, line, branch } = layout;
+    const cosine = Math.cos(angle);
+    const sine = Math.sin(angle) / Math.sqrt(3);
+    // A rigid rotation about the cube diagonal cyclically brings each pair of axes into view.
+    function project([x, y, z]) {
+      const mean = (x + y + z) * (1 - cosine) / 3;
+      return [
+        cx + plotWidth * (x * cosine + (z - y) * sine + mean),
+        cy + plotHeight * (y * cosine + (x - z) * sine + mean),
+        z * cosine + (y - x) * sine + mean
+      ];
+    }
+
+    pen.clearRect(0, 0, width, height);
+    pen.lineWidth = 1;
+    pen.strokeStyle = line;
+    pen.beginPath();
+    const turning = scene.hasAttribute('data-turning');
+    const [horizontalAxis, verticalAxis] = views[view].axes;
+    const columnCount = cellCounts[horizontalAxis];
+    const rowCount = cellCounts[verticalAxis];
+    const columnWidth = plotWidth / columnCount;
+    if (turning) {
+      pen.strokeStyle = branch;
+      pen.globalAlpha = .46;
+      for (const [a, b] of edges) {
+        const [x1, y1] = project(a);
+        const [x2, y2] = project(b);
+        pen.moveTo(x1, y1);
+        pen.lineTo(x2, y2);
+      }
+    } else {
+      for (let index = 0; index <= columnCount; index++) {
+        const x = cx - plotWidth / 2 + index * columnWidth;
+        pen.moveTo(x, cy - plotHeight / 2);
+        pen.lineTo(x, cy + plotHeight / 2);
+      }
+      for (let index = 0; index <= rowCount; index++) {
+        const y = cy + (index / rowCount - .5) * plotHeight;
+        pen.moveTo(cx - plotWidth / 2, y);
+        pen.lineTo(cx + plotWidth / 2, y);
+      }
+    }
+    pen.stroke();
+    pen.globalAlpha = 1;
+    points.forEach((point, index) => {
+      const [x, y, depth] = project(point);
+      const button = buttons[index];
+      const halfWidth = button.offsetWidth / 2;
+      const labelHeight = button.offsetHeight + 3;
+      const cellMid = cx + cellCentre(cells[index][horizontalAxis], columnCount) * plotWidth;
+      const leftEdge = turning ? 0 : cellMid - columnWidth / 2;
+      const rightEdge = turning ? width : cellMid + columnWidth / 2;
+      const labelX = Math.max(leftEdge + halfWidth + 2, Math.min(rightEdge - halfWidth - 2, x));
+      button.style.left = labelX + 'px';
+      button.style.setProperty('--point-x', (halfWidth + x - labelX - 1) + 'px');
+      button.style.top = Math.max(labelHeight, Math.min(height - 6, y)) + 'px';
+      button.style.zIndex = String(6 + Math.round(depth * 3 * largestAxis));
+    });
+  }
+
+  function settle() {
+    angle = view * turn;
+    delete scene.dataset.turning;
+    if (layout) showLabels();
+    draw();
+    scene.setAttribute('aria-label', 'Phrases by ' + views[view].label.toLowerCase());
+  }
+
+  function changeView(next) {
+    cancelAnimationFrame(frame);
+    view = next;
+    viewButtons.forEach((button, index) => button.setAttribute('aria-pressed', String(index === view)));
+    const from = angle;
+    const delta = next * turn - from;
+    const distance = Math.atan2(Math.sin(delta), Math.cos(delta));
+    if (motion.matches || Math.abs(distance) < .001) {
+      settle();
+      return;
+    }
+    scene.dataset.turning = 'true';
+    const start = performance.now();
+    function advance(now) {
+      const t = Math.max(0, Math.min(1, (now - start) / 850));
+      angle = from + distance * t * t * (3 - 2 * t);
+      draw();
+      if (t < 1) frame = requestAnimationFrame(advance);
+      else settle();
+    }
+    frame = requestAnimationFrame(advance);
+  }
+
+  changeView(0);
+  showPolarity();
+  describe();
+  measure();
+  new ResizeObserver(measure).observe(scene);
+  new MutationObserver(measure).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', measure);
+  motion.addEventListener('change', () => { if (motion.matches) changeView(view); });
+  document.fonts.ready.then(measure);
+});},{once:true});</script></body></html>

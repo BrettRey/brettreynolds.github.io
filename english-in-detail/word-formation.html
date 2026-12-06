@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-size:1em;vertical-align:baseline}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 19 Lexical word formation — English in Detail</title><style>@page{@top-left{content:"Chapter 19 Lexical word formation"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/word-formation.html"></head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#word-structure">1 Bases, affixes and the size of the unit</a><details><summary aria-label="Subsections of 1 Bases, affixes and the size of the unit" title="Subsections of 1 Bases, affixes and the size of the unit"></summary><ol class="subsections"><li><a href="#lexemes-and-forms">1.1 Lexemes and forms</a></li><li><a href="#the-order-of-morphological-operations">1.2 The order of morphological operations</a></li><li><a href="#free-bound-and-combining-forms">1.3 Free, bound and combining forms</a></li><li><a href="#productivity-established-meaning-and-context">1.4 Productivity, established meaning and context</a></li><li><a href="#productivity-and-conventional-meaning">1.5 Recognising a pattern in a new word</a></li></ol></details></li><li class="has-subsections"><a href="#compounds">2 Compounds and noun modification</a><details><summary aria-label="Subsections of 2 Compounds and noun modification" title="Subsections of 2 Compounds and noun modification"></summary><ol class="subsections"><li><a href="#interpretation-and-headedness">2.1 Interpretation and headedness</a></li><li><a href="#more-than-one-diagnostic">2.2 More than one diagnostic</a></li><li><a href="#noun-compounds-with-an-internal-argument">2.3 Noun compounds with an internal argument</a></li><li><a href="#adjective-and-verb-compounds">2.4 Adjective and verb compounds</a></li><li><a href="#compound-reference-and-heads">2.5 The referent of a compound and the contribution of its bases</a></li><li><a href="#learned-combining-forms">2.6 Learned combining forms</a></li></ol></details></li><li class="has-subsections"><a href="#conversion">3 Conversion and the relations among lexemes</a><details><summary aria-label="Subsections of 3 Conversion and the relations among lexemes" title="Subsections of 3 Conversion and the relations among lexemes"></summary><ol class="subsections"><li><a href="#same-base-shape-different-grammatical-category">3.1 Same base shape, different grammatical category</a></li><li><a href="#what-changes-when-conversion-applies">3.2 What changes when conversion applies?</a></li><li><a href="#conversion-and-implicit-relations">3.3 Which relation can be recovered from the new use?</a></li></ol></details></li><li class="has-subsections"><a href="#derivation">4 Derivational constructions</a><details><summary aria-label="Subsections of 4 Derivational constructions" title="Subsections of 4 Derivational constructions"></summary><ol class="subsections"><li><a href="#some-recurrent-operations">4.1 Some recurrent operations</a></li><li><a href="#nominalisation-and-what-is-left-implicit">4.2 Nominalisation and what is left implicit</a></li><li><a href="#how-derivational-families-are-related">4.3 How derivational families are related</a></li><li><a href="#negative-reversative-and-opposed">4.4 Negative, reversative and opposed</a></li><li><a href="#nominalisation-with-and-without-an-event-interpretation">4.5 Nominalisation with and without an event interpretation</a></li><li><a href="#stress-and-base-shape-in-derivation">4.6 What can change when an affix is added</a></li><li><a href="#derived-adjectives-and-participles">4.7 Adjectives with a shape shared by a participle</a></li></ol></details></li><li class="has-subsections"><a href="#other-word-formation">5 Other routes to new words</a><details><summary aria-label="Subsections of 5 Other routes to new words" title="Subsections of 5 Other routes to new words"></summary><ol class="subsections"><li><a href="#shortening-recombination-and-changed-pronunciation">5.1 Shortening, recombination and changed pronunciation</a></li><li><a href="#numbers-names-and-multipliers">5.2 Numbers, names and multipliers</a></li><li><a href="#shortened-forms-in-the-grammar">5.3 When a shortened form enters the grammar</a></li></ol></details></li><li class="has-subsections"><a href="#word-formation-in-text">6 Word choice across a passage</a><details><summary aria-label="Subsections of 6 Word choice across a passage" title="Subsections of 6 Word choice across a passage"></summary><ol class="subsections"><li><a href="#introducing-a-compound-in-a-report">6.1 Naming a recurrent problem after describing it</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="word-formation">Chapter 19 Lexical word formation</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#word-structure">1 Bases, affixes and the size of the unit</a></li><li><a href="#compounds">2 Compounds and noun modification</a></li><li><a href="#conversion">3 Conversion and the relations among lexemes</a></li><li><a href="#derivation">4 Derivational constructions</a></li><li><a href="#other-word-formation">5 Other routes to new words</a></li><li><a href="#word-formation-in-text">6 Word choice across a passage</a></li></ol></nav>
+<p>A speaker hearing <em>relockable</em> for the first time can use a familiar pattern to identify its base and infer what it means. The conventional meaning of <em>blackbird</em> also requires knowing what kind the word names. A description of word formation accounts for what speakers can build now and how established words acquire more specific meanings.</p>
+<h2 data-example-prefix="formation-" id="word-structure"><span class="secno">1 </span>Bases, affixes and the size of the unit</h2>
+<h3 id="lexemes-and-forms">1.1 Lexemes and forms</h3>
+<p><em>Lock</em>, <em>locks</em>, <em>locked</em> and <em>locking</em> can realise forms of one verb lexeme. <em>Unlock</em>, <em>locker</em> and <em>lockable</em> are distinct lexemes built from related bases. <em>Lockers</em> includes derivation and inflection. The noun-forming <em>-er</em> creates the lexeme <em>locker</em>, and plural <em>-s</em> realises a form of that noun. The function of an affix and its position in the word can be described separately. <a href="inflection.html">Chapter 18</a></p>
+<h3 id="the-order-of-morphological-operations">1.2 The order of morphological operations</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-1.1a" style="--print-tree-width: 184.5px;"><summary><span class="ex-num">[1.1a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span><span class="constituent-bracket">[</span>unlock<span class="constituent-bracket">]</span>able<span class="constituent-bracket">]</span></em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1a"><ul><li>Adjective<ul><li>Base, V<ul><li>Prefix, affix: un-</li><li>Base, V: lock</li></ul></li><li>Suffix, affix: -able</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1a"><svg width="205" height="233" viewBox="0 0 205 233" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.1a diagram-desc-formation-1.1a"><title id="diagram-title-formation-1.1a">Constituent tree for example 1.1a</title><desc id="diagram-desc-formation-1.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="118.34395980834961" y1="36" x2="70.5469741821289" y2="58"></line><line class="branch" x1="118.34395980834961" y1="36" x2="166.1409454345703" y2="58"></line><line class="branch" x1="70.5469741821289" y1="105" x2="38.69798278808594" y2="127"></line><line class="branch" x1="70.5469741821289" y1="105" x2="102.39596557617188" y2="127"></line><line class="terminal-branch" x1="38.69798278808594" y1="174" x2="38.69798278808594" y2="190"></line><line class="terminal-branch" x1="102.39596557617188" y1="174" x2="102.39596557617188" y2="190"></line><line class="terminal-branch" x1="166.1409454345703" y1="105" x2="166.1409454345703" y2="190"></line></g><g><text x="118.34395980834961" y="28" class="category">Adjective</text><text x="70.5469741821289" y="74" class="relation">Base:</text><text x="70.5469741821289" y="97" class="category">V</text><text x="38.69798278808594" y="143" class="relation">Prefix:</text><text x="38.69798278808594" y="166" class="category">affix</text><text x="38.69798278808594" y="213" class="word">un-</text><text x="102.39596557617188" y="143" class="relation">Base:</text><text x="102.39596557617188" y="166" class="category">V</text><text x="102.39596557617188" y="213" class="word">lock</text><text x="166.1409454345703" y="74" class="relation">Suffix:</text><text x="166.1409454345703" y="97" class="category">affix</text><text x="166.1409454345703" y="213" class="word">-able</text></g></svg></div><pre class="text" aria-hidden="true"><code>Adjective
+├─ Base · V
+│  ├─ Prefix · affix   un-
+│  └─ Base · V   lock
+└─ Suffix · affix   -able</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-1.1b" style="--print-tree-width: 184.5px;"><summary><span class="ex-num">[1.1b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>un<span class="constituent-bracket">[</span>lockable<span class="constituent-bracket">]</span><span class="constituent-bracket">]</span></em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1b"><ul><li>Adjective<ul><li>Prefix, affix: un-</li><li>Base, Adj<ul><li>Base, V: lock</li><li>Suffix, affix: -able</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1b"><svg width="205" height="233" viewBox="0 0 205 233" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.1b diagram-desc-formation-1.1b"><title id="diagram-title-formation-1.1b">Constituent tree for example 1.1b</title><desc id="diagram-desc-formation-1.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="86.48321914672852" y1="36" x2="38.69798278808594" y2="58"></line><line class="branch" x1="86.48321914672852" y1="36" x2="134.2684555053711" y2="58"></line><line class="terminal-branch" x1="38.69798278808594" y1="105" x2="38.69798278808594" y2="190"></line><line class="branch" x1="134.2684555053711" y1="105" x2="102.39596557617188" y2="127"></line><line class="branch" x1="134.2684555053711" y1="105" x2="166.1409454345703" y2="127"></line><line class="terminal-branch" x1="102.39596557617188" y1="174" x2="102.39596557617188" y2="190"></line><line class="terminal-branch" x1="166.1409454345703" y1="174" x2="166.1409454345703" y2="190"></line></g><g><text x="86.48321914672852" y="28" class="category">Adjective</text><text x="38.69798278808594" y="74" class="relation">Prefix:</text><text x="38.69798278808594" y="97" class="category">affix</text><text x="38.69798278808594" y="213" class="word">un-</text><text x="134.2684555053711" y="74" class="relation">Base:</text><text x="134.2684555053711" y="97" class="category">Adj</text><text x="102.39596557617188" y="143" class="relation">Base:</text><text x="102.39596557617188" y="166" class="category">V</text><text x="102.39596557617188" y="213" class="word">lock</text><text x="166.1409454345703" y="143" class="relation">Suffix:</text><text x="166.1409454345703" y="166" class="category">affix</text><text x="166.1409454345703" y="213" class="word">-able</text></g></svg></div><pre class="text" aria-hidden="true"><code>Adjective
+├─ Prefix · affix   un-
+└─ Base · Adj
+   ├─ Base · V   lock
+   └─ Suffix · affix   -able</code></pre></details>
+
+</div>
+<p>The two readings of <em>unlockable</em> depend on which base <em>un-</em> takes. In <a class="ref" href="#ex-formation-1.1a">[1.1a]</a> it attaches to <em>lock</em> to form a verb, and <em>-able</em> derives the adjective meaning ‘can be unlocked’. In <a class="ref" href="#ex-formation-1.1b">[1.1b]</a> it attaches to the adjective <em>lockable</em>, giving ‘can’t be locked’. The spelling allows both structures. In instructions, those two paraphrases clarify what <em>These drawers are unlockable</em> is intended to say.</p>
+<p>A base can contain more than one identifiable part. <em>Resealability</em> contains a prefix attached to <em>seal</em> and an adjective-forming operation before the noun is formed. The surface choice of <em>-ability</em> illustrates the way a base changes when another affix is added. A sequence of letters that happens to match a familiar affix may have no such status. <em>Corner</em> cannot in its ordinary noun sense be built from <em>corn</em> by the productive agentive <em>-er</em> construction.</p>
+<h3 id="free-bound-and-combining-forms">1.3 Free, bound and combining forms</h3>
+<p>A <strong>free base</strong> can also occur as a word. Both bases in <em>bookshop</em> are free. The initial element in <em>biography</em> has a combining form <em>bio-</em> with connections across <em>biology</em>, <em>biodiversity</em> and other words. Some non-final elements later occur independently, or happen to coincide with a free word, so each pattern needs its own evidence. A <strong>bound base</strong> occurs only in larger words. The contrast between <em>durable</em> and <em>durability</em> supports a relation in the lexicon without providing a free word <em>dure</em> for most contemporary speakers. Historical segmentation can suggest a comparison, but evidence for a current analysis comes from how the parts recur and what speakers can make with them.</p>
+<p><em>Unfairness</em> can be parsed as <em>unfair</em> plus <em>-ness</em>. The verb <em>unfair</em> is unnecessary for that account. The adjective <em>unfair</em> is independently available, and <em>-ness</em> forms nouns from adjectives. A grouping <em>un-</em> plus <em>fairness</em> would need the relevant <em>un-</em> to combine with the resulting noun. <em>Injustice</em> has a different ordering: the contemporary adjective <em>unjust</em> and noun <em>justice</em> show that related ideas need not use the same affixes or constituent structure.</p>
+<details class="example has-diagram print-branching" id="ex-formation-1.2" style="--print-tree-width: 512.1px;"><summary><span class="ex-num">[1.2]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The unfairness of the decision<span class="constituent-bracket">]</span> troubled Chi.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.2"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The</li><li>Head, Nom<ul><li>Head, N (derivative)<ul><li>Base, Adj<ul><li>Prefix, affix: un-</li><li>Base, Adj: fair</li></ul></li><li>Suffix, affix: -ness</li></ul></li><li>Complement, PP: of the decision</li></ul></li></ul></li><li>Head, VP: troubled Chi</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2"><svg width="569" height="440" viewBox="0 0 569 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.2 diagram-desc-formation-1.2"><title id="diagram-title-formation-1.2">Constituent tree for example 1.2</title><desc id="diagram-desc-formation-1.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="335.5153889656067" y1="36" x2="172.95312595367432" y2="58"></line><line class="branch" x1="335.5153889656067" y1="36" x2="498.07765197753906" y2="58"></line><line class="branch" x1="172.95312595367432" y1="105" x2="55.43494415283203" y2="127"></line><line class="branch" x1="172.95312595367432" y1="105" x2="290.4713077545166" y2="127"></line><line class="terminal-branch" x1="55.43494415283203" y1="174" x2="55.43494415283203" y2="397"></line><line class="branch" x1="290.4713077545166" y1="174" x2="216.1378517150879" y2="196"></line><line class="branch" x1="290.4713077545166" y1="174" x2="364.8047637939453" y2="196"></line><line class="branch" x1="216.1378517150879" y1="243" x2="168.41686248779297" y2="265"></line><line class="branch" x1="216.1378517150879" y1="243" x2="263.8588409423828" y2="265"></line><line class="branch" x1="168.41686248779297" y1="312" x2="136.56787109375" y2="334"></line><line class="branch" x1="168.41686248779297" y1="312" x2="200.26585388183594" y2="334"></line><line class="terminal-branch" x1="136.56787109375" y1="381" x2="136.56787109375" y2="397"></line><line class="terminal-branch" x1="200.26585388183594" y1="381" x2="200.26585388183594" y2="397"></line><line class="terminal-branch" x1="263.8588409423828" y1="312" x2="263.8588409423828" y2="397"></line><line class="terminal-branch" x1="364.8047637939453" y1="243" x2="364.8047637939453" y2="397"></line><line class="terminal-branch" x1="498.07765197753906" y1="105" x2="498.07765197753906" y2="397"></line></g><g><text x="335.5153889656067" y="28" class="category">Clause</text><text x="172.95312595367432" y="74" class="relation">Subject:</text><text x="172.95312595367432" y="97" class="category">NP</text><text x="55.43494415283203" y="143" class="relation">Determiner:</text><text x="55.43494415283203" y="166" class="category">DP</text><text x="55.43494415283203" y="420" class="word">The</text><text x="290.4713077545166" y="143" class="relation">Head:</text><text x="290.4713077545166" y="166" class="category">Nom</text><text x="216.1378517150879" y="212" class="relation">Head:</text><text x="216.1378517150879" y="235" class="category">N (derivative)</text><text x="168.41686248779297" y="281" class="relation">Base:</text><text x="168.41686248779297" y="304" class="category">Adj</text><text x="136.56787109375" y="350" class="relation">Prefix:</text><text x="136.56787109375" y="373" class="category">affix</text><text x="136.56787109375" y="420" class="word">un-</text><text x="200.26585388183594" y="350" class="relation">Base:</text><text x="200.26585388183594" y="373" class="category">Adj</text><text x="200.26585388183594" y="420" class="word">fair</text><text x="263.8588409423828" y="281" class="relation">Suffix:</text><text x="263.8588409423828" y="304" class="category">affix</text><text x="263.8588409423828" y="420" class="word">-ness</text><text x="364.8047637939453" y="212" class="relation">Complement:</text><text x="364.8047637939453" y="235" class="category">PP</text><text x="364.8047637939453" y="420" class="word">of the decision</text><text x="498.07765197753906" y="74" class="relation">Head:</text><text x="498.07765197753906" y="97" class="category">VP</text><text x="498.07765197753906" y="420" class="word">troubled Chi</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The
+│  └─ Head · Nom
+│     ├─ Head · N (derivative)
+│     │  ├─ Base · Adj
+│     │  │  ├─ Prefix · affix   un-
+│     │  │  └─ Base · Adj   fair
+│     │  └─ Suffix · affix   -ness
+│     └─ Complement · PP   of the decision
+└─ Head · VP   troubled Chi</code></pre></details>
+
+<p>The tree separates the internal morphology of the word from the dependents it licenses as a noun. <em>Of the decision</em> is a complement within the nominal, licensed by the noun <em>unfairness</em>. It is absent from the word formation. The corresponding adjective can be predicative in <em>The decision was unfair</em>. Moving between constructions changes which dependents express the decision and the judgement about it.</p>
+<h3 id="productivity-established-meaning-and-context">1.4 Productivity, established meaning and context</h3>
+<p>A pattern is productive to the extent that speakers can use it with new eligible bases (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §1.3</a>). Someone fitting a temporary clasp can describe it as <em>reclaspable</em> even if the person has never used that word before. A conventional noun can keep pieces of a pattern that speakers can no longer extend straightforwardly. <em>Bishopric</em> and <em>kingdom</em> are established, while new territory names made on the first pattern are difficult to interpret as ordinary formations. A dictionary entry records some facts about established usage, including specialised senses. It gives limited evidence about how readily speakers can build with pieces of the same word.</p>
+<p>Context can make a new formation interpretable by identifying the problem it solves. At a bicycle repair station, <em>mud-proof</em> might have a clear reading as ‘resistant to splashes of mud’. The base describes what the equipment is protected against. The same reader can recognise <em>waterproof</em> as an established expression with familiar uses, which can be more specific than simply ‘protected from water’. If the first word is newly used in that setting, one example establishes the local interpretation. Extension to unfamiliar bases or other contexts calls for further evidence.</p>
+<h3 id="productivity-and-conventional-meaning">1.5 Recognising a pattern in a new word</h3>
+<p>Suppose a maintenance team starts putting coloured tags on keys. <em>Re-tag the rear-gate key</em> can be understood on first hearing as an instruction to tag it again. The pre-existing verb and a recurrent use of <em>re-</em> give the hearer a basis for the interpretation. <em>Return the rear-gate key</em> has an established meaning that involves giving it back or taking it to its prior place. There need not have been any earlier act described by the verb <em>turn</em>. The same sequence of letters can occur in a newly formed word and in a long-established one with a specialised meaning.</p>
+<p>Testing a pattern means varying the bases and specifying the interpretation. <em>A re-tagging issue</em> and <em>a re-numbering issue</em> can be understood in settings with tags and numbers already in place. <em>Re-open</em>, <em>re-fit</em> and <em>re-cover</em> show other kinds of operation that can be repeated or undone and done again. A set of similar new formations supports the analysis better than a very large count of one familiar word. The frequency of <em>return</em> is evidence about use of that word. It does not give an estimate of how often speakers coin a new verb with <em>re-</em>. <a href="description-and-evidence.html#counting-eligible-constructions">Chapter 1, counting eligible constructions</a></p>
+<h2 data-example-prefix="formation-" id="compounds"><span class="secno">2 </span>Compounds and noun modification</h2>
+<h3 id="interpretation-and-headedness">2.1 Interpretation and headedness</h3>
+<details class="example has-diagram print-branching" id="ex-formation-2.1" style="--print-tree-width: 441.90000000000003px;"><summary><span class="ex-num">[2.1]</span><span class="ex-sentence"><em>Dev found a <span class="constituent-bracket">[</span>key ring<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1"><ul><li>Clause<ul><li>Subject, NP: Dev</li><li>Head, VP<ul><li>Head, V: found</li><li>Direct object, NP<ul><li>Determiner, DP: a</li><li>Head, Nom<ul><li>Head, N (compound)<ul><li>Dependent base, N: key</li><li>Head base, N: ring</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1"><svg width="491" height="440" viewBox="0 0 491 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-2.1 diagram-desc-formation-2.1"><title id="diagram-title-formation-2.1">Constituent tree for example 2.1</title><desc id="diagram-desc-formation-2.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="125.54545879364014" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="125.54545879364014" y1="36" x2="206.28895378112793" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="397"></line><line class="branch" x1="206.28895378112793" y1="105" x2="120.22190856933594" y2="127"></line><line class="branch" x1="206.28895378112793" y1="105" x2="292.3559989929199" y2="127"></line><line class="terminal-branch" x1="120.22190856933594" y1="174" x2="120.22190856933594" y2="397"></line><line class="branch" x1="292.3559989929199" y1="174" x2="206.27483367919922" y2="196"></line><line class="branch" x1="292.3559989929199" y1="174" x2="378.4371643066406" y2="196"></line><line class="terminal-branch" x1="206.27483367919922" y1="243" x2="206.27483367919922" y2="397"></line><line class="branch" x1="378.4371643066406" y1="243" x2="378.4371643066406" y2="265"></line><line class="branch" x1="378.4371643066406" y1="312" x2="321.26671600341797" y2="334"></line><line class="branch" x1="378.4371643066406" y1="312" x2="435.6076126098633" y2="334"></line><line class="terminal-branch" x1="321.26671600341797" y1="381" x2="321.26671600341797" y2="397"></line><line class="terminal-branch" x1="435.6076126098633" y1="381" x2="435.6076126098633" y2="397"></line></g><g><text x="125.54545879364014" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="420" class="word">Dev</text><text x="206.28895378112793" y="74" class="relation">Head:</text><text x="206.28895378112793" y="97" class="category">VP</text><text x="120.22190856933594" y="143" class="relation">Head:</text><text x="120.22190856933594" y="166" class="category">V</text><text x="120.22190856933594" y="420" class="word">found</text><text x="292.3559989929199" y="143" class="relation">Direct object:</text><text x="292.3559989929199" y="166" class="category">NP</text><text x="206.27483367919922" y="212" class="relation">Determiner:</text><text x="206.27483367919922" y="235" class="category">DP</text><text x="206.27483367919922" y="420" class="word">a</text><text x="378.4371643066406" y="212" class="relation">Head:</text><text x="378.4371643066406" y="235" class="category">Nom</text><text x="378.4371643066406" y="281" class="relation">Head:</text><text x="378.4371643066406" y="304" class="category">N (compound)</text><text x="321.26671600341797" y="350" class="relation">Dependent base:</text><text x="321.26671600341797" y="373" class="category">N</text><text x="321.26671600341797" y="420" class="word">key</text><text x="435.6076126098633" y="350" class="relation">Head base:</text><text x="435.6076126098633" y="373" class="category">N</text><text x="435.6076126098633" y="420" class="word">ring</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev
+└─ Head · VP
+   ├─ Head · V   found
+   └─ Direct object · NP
+      ├─ Determiner · DP   a
+      └─ Head · Nom
+         └─ Head · N (compound)
+            ├─ Dependent base · N   key
+            └─ Head base · N   ring</code></pre></details>
+
+<p>A key ring is a kind of ring. The left element supplies an association with keys that speakers learn in the compound. Similar noun–noun combinations can express different relations (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.1</a>). A <em>coffee cup</em> is used for coffee, a <em>paper cup</em> is made of paper, and a <em>trophy cup</em> can be awarded as a trophy. Their interpretation depends on the components and the conventional use of the combination.</p>
+<p>Many compounds are headed, with the whole belonging to the same category as a constituent. <em>Red-hot</em> is an adjective and <em>snow-white</em> uses a noun base to specify the standard of comparison. <em>Pickpocket</em> names a person and lacks an internal noun designating that person. The whole compound determines number and syntactic distribution.</p>
+<h3 id="more-than-one-diagnostic">2.2 More than one diagnostic</h3>
+<p>Use several kinds of evidence to distinguish a compound from syntactic modification. Meaning gives one clue. <em>Blackbird</em> names a kind, and <em>black bird</em> can describe a bird by colour. Pronunciation and spelling can help, and a compound can contain a written space. Another clue is what can modify the first element. <em>A very heavy door</em> readily has ordinary adjective modification. <em>A very steel door</em> requires a special reading. The distribution, meaning, pronunciation and writing each bear on a different property of the expression. <a href="noun-phrases.html#np-dependents-and-case">Chapter 5</a> · <a href="punctuation.html#word-level-punctuation">Chapter 20</a></p>
+<h3 id="noun-compounds-with-an-internal-argument">2.3 Noun compounds with an internal argument</h3>
+<details class="example has-diagram print-branching" id="ex-formation-2.2" style="--print-tree-width: 458.1px;"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em>The <span class="constituent-bracket">[</span>window cleaner<span class="constituent-bracket">]</span> arrived at six.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The</li><li>Head, Nom<ul><li>Head, N (compound)<ul><li>Dependent base, N: window</li><li>Head base, N<ul><li>Base, V: clean</li><li>Suffix, affix: -er</li></ul></li></ul></li></ul></li></ul></li><li>Head, VP: arrived at six</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="509" height="440" viewBox="0 0 509 440" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-2.2 diagram-desc-formation-2.2"><title id="diagram-title-formation-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-formation-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="290.60630798339844" y1="36" x2="146.0559844970703" y2="58"></line><line class="branch" x1="290.60630798339844" y1="36" x2="435.15663146972656" y2="58"></line><line class="branch" x1="146.0559844970703" y1="105" x2="55.43494415283203" y2="127"></line><line class="branch" x1="146.0559844970703" y1="105" x2="236.6770248413086" y2="127"></line><line class="terminal-branch" x1="55.43494415283203" y1="174" x2="55.43494415283203" y2="397"></line><line class="branch" x1="236.6770248413086" y1="174" x2="236.6770248413086" y2="196"></line><line class="branch" x1="236.6770248413086" y1="243" x2="170.42682647705078" y2="265"></line><line class="branch" x1="236.6770248413086" y1="243" x2="302.9272232055664" y2="265"></line><line class="terminal-branch" x1="170.42682647705078" y1="312" x2="170.42682647705078" y2="397"></line><line class="branch" x1="302.9272232055664" y1="312" x2="270.0817413330078" y2="334"></line><line class="branch" x1="302.9272232055664" y1="312" x2="335.772705078125" y2="334"></line><line class="terminal-branch" x1="270.0817413330078" y1="381" x2="270.0817413330078" y2="397"></line><line class="terminal-branch" x1="335.772705078125" y1="381" x2="335.772705078125" y2="397"></line><line class="terminal-branch" x1="435.15663146972656" y1="105" x2="435.15663146972656" y2="397"></line></g><g><text x="290.60630798339844" y="28" class="category">Clause</text><text x="146.0559844970703" y="74" class="relation">Subject:</text><text x="146.0559844970703" y="97" class="category">NP</text><text x="55.43494415283203" y="143" class="relation">Determiner:</text><text x="55.43494415283203" y="166" class="category">DP</text><text x="55.43494415283203" y="420" class="word">The</text><text x="236.6770248413086" y="143" class="relation">Head:</text><text x="236.6770248413086" y="166" class="category">Nom</text><text x="236.6770248413086" y="212" class="relation">Head:</text><text x="236.6770248413086" y="235" class="category">N (compound)</text><text x="170.42682647705078" y="281" class="relation">Dependent base:</text><text x="170.42682647705078" y="304" class="category">N</text><text x="170.42682647705078" y="420" class="word">window</text><text x="302.9272232055664" y="281" class="relation">Head base:</text><text x="302.9272232055664" y="304" class="category">N</text><text x="270.0817413330078" y="350" class="relation">Base:</text><text x="270.0817413330078" y="373" class="category">V</text><text x="270.0817413330078" y="420" class="word">clean</text><text x="335.772705078125" y="350" class="relation">Suffix:</text><text x="335.772705078125" y="373" class="category">affix</text><text x="335.772705078125" y="420" class="word">-er</text><text x="435.15663146972656" y="74" class="relation">Head:</text><text x="435.15663146972656" y="97" class="category">VP</text><text x="435.15663146972656" y="420" class="word">arrived at six</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The
+│  └─ Head · Nom
+│     └─ Head · N (compound)
+│        ├─ Dependent base · N   window
+│        └─ Head base · N
+│           ├─ Base · V   clean
+│           └─ Suffix · affix   -er
+└─ Head · VP   arrived at six</code></pre></details>
+
+<p>The sense of <em>window</em> corresponds to an object within the VP headed by <em>clean</em> in <em>Someone cleans windows</em>. The compound packages the role in the first base and derives a category for the whole expression. A <em>window cleaner</em> can be a person or a substance. The arriving expression in <a class="ref" href="#ex-formation-2.2">[2.2]</a> favours a person, though an appropriate delivery context could make the product the one that arrived. Compare <em>a cleaner for windows</em>, in which the PP is a dependent in a nominal headed by the noun <em>cleaner</em>. In <em>office cleaner</em>, <em>office</em> can supply what is cleaned. In <em>office chair</em>, the relation might be location or purpose. The similarity of the two N + N strings gives little basis for assigning the same relation. <a href="/constructionary/linguist/synthetic-noun-compound-001/">Constructionary, synthetic noun compounds</a></p>
+<p>A related form in <em>window cleaning costs money</em> can denote an activity. <em>Cleaning the windows costs money</em> has a clause as subject, with <em>the windows</em> as direct object in the VP headed by the gerund-participle <em>cleaning</em>. <em>The cleaning of the windows costs money</em> is an NP with a nominal complement. Compound, clause and derived noun allow different dependents and patterns of modification. <a href="non-finite-clauses.html">Chapter 14, non-finite clauses</a> · <a href="/constructionary/linguist/deverbal-ing-nominal-001/">Constructionary, deverbal <em>-ing</em> nominals</a></p>
+<h3 id="adjective-and-verb-compounds">2.4 Adjective and verb compounds</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Examples</th>
+<th>Contributions of the bases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noun + adjective</td>
+<td><em>rust-resistant</em>, <em>sugar-free</em></td>
+<td>Specifies the resistance target or absent material</td>
+</tr>
+<tr>
+<td>Adjective + adjective</td>
+<td><em>pale-green</em>, <em>red-hot</em></td>
+<td>Qualifies the right base, by shade or intensity</td>
+</tr>
+<tr>
+<td>Noun + participial base</td>
+<td><em>wind-powered</em>, <em>hand-written</em></td>
+<td>Supplies the source or means of an action</td>
+</tr>
+<tr>
+<td>Measure + adjective or nominal base</td>
+<td><em>two metres wide</em>, <em>two-metre-wide</em>, <em>a two-year term</em></td>
+<td>Gives a measure in a syntactic phrase or a compound</td>
+</tr>
+<tr>
+<td>Adjective + verb</td>
+<td><em>dry-clean</em>, <em>deep-fry</em></td>
+<td>Forms a conventional verb of a procedure</td>
+</tr>
+<tr>
+<td>Noun + verb</td>
+<td><em>handwash</em>, <em>proofread</em></td>
+<td>Forms a verb with a conventional relation between its parts</td>
+</tr>
+</tbody>
+</table>
+<p>The spacing and hyphenation of the examples vary by style and position. <em>The pole is two metres long</em> has a measure NP before the adjective. <em>A two-metre-long pole</em> packages the measure inside an adjective compound, and <em>metre</em> is singular there. The inflectional contrast survives some variation in the written mark. <em>Amy dry-cleaned the jacket</em> inflects the compound verb. Compare <em>Amy cleaned the jacket dry</em>, with a possible resultative interpretation and a separate adjective phrase. In the compound, the sense concerns the procedure used. <a href="inflection.html">Chapter 18</a> · <a href="punctuation.html#word-level-punctuation">Chapter 20, word-level punctuation</a></p>
+<p>In some compounds the first base has a lineage in a phrasal expression. <em>Out-of-date information</em> admits a three-word sequence as the source of an attributive adjective, and <em>the information is out of date</em> can express the same property with a PP. Coordinative compounds such as <em>singer-songwriter</em> can ascribe both roles to the same person without one classification being semantically subordinate to the other. Compare the nominal coordination <em>singer and songwriter</em>, which permits an overt conjunction and can occur with separate referents in a suitable larger construction.</p>
+<h3 id="compound-reference-and-heads">2.5 The referent of a compound and the contribution of its bases</h3>
+<p><em>A key ring</em> is a kind of ring, and <em>a garden gate</em> is a kind of gate. The right-hand base gives a class that the compound further restricts. <em>Pickpocket</em> names a person. It is assembled from a verb and a noun, and the person named is neither an act of picking nor a kind of pocket. The term <strong>exocentric</strong> can be used for this relation between the referent of the compound and what its parts denote. The whole word has the distribution of a noun, including a regular plural <em>pickpockets</em>. Its external distribution and the semantic contributions of its bases are both relevant to the analysis.</p>
+<p>Some compound nouns describe people through one feature. <em>A redhead</em> normally designates a person with red hair. <em>Red hair</em> describes the property itself, and <em>a red-headed child</em> makes the class of person explicit. <em>A red head</em> can describe an actual head by colour and allows independent modification, as in <em>a bright red head against a dark background</em>. The context and distribution can support different structures for identical or similar sequences of sounds. A solid or divided spelling is a conventional cue. It is especially useful when the meanings might otherwise be confused. <a href="punctuation.html#compound-spelling-and-grouping">Chapter 20, compounds in writing</a></p>
+<h3 id="learned-combining-forms">2.6 Learned combining forms</h3>
+<p><em>Thermometer</em>, <em>thermostat</em> and <em>thermography</em> have a recurring base associated with heat. <em>Barometer</em> and <em>speedometer</em> extend the set of instrument names with a form based on <em>meter</em>. Some of these pieces can occur as independent words or have a related independent form. Others, such as <em>thermo-</em> in these examples, are normally bound. The linking vowel in a family such as <em>photograph</em>, <em>photomicrograph</em> and <em>photographic</em> is part of the established word-building pattern. The bases and affixes enter complete English lexemes with the syntax and inflection of their respective categories.</p>
+<p>A recognisable combination can acquire a narrower meaning than its bases predict. <em>Microphone</em> is a device for receiving sound. <em>Microscope</em> uses a related first element and is an instrument for viewing. A reader can recognise that the words belong to families without having to compute their established functions from the parts. In an unfamiliar technical term, a first occurrence can pair the word with a plain description. The word’s transparent parts can then help readers remember the term once the intended meaning is known.</p>
+<h2 data-example-prefix="formation-" id="conversion"><span class="secno">3 </span>Conversion and the relations among lexemes</h2>
+<h3 id="same-base-shape-different-grammatical-category">3.1 Same base shape, different grammatical category</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-3.1a" style="--print-tree-width: 298.8px;"><summary><span class="ex-num">[3.1a]</span><span class="ex-sentence"><em>Amy found a <span class="u1">bottle</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1a"><ul><li>Clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V: found</li><li>Direct object, NP<ul><li>Determiner, DP: a</li><li>Head, Nom: bottle (noun)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1a"><svg width="332" height="319" viewBox="0 0 332 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-3.1a diagram-desc-formation-3.1a"><title id="diagram-title-formation-3.1a">Constituent tree for example 3.1a</title><desc id="diagram-desc-formation-3.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="114.4820327758789" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="114.4820327758789" y1="36" x2="184.16210174560547" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="259"></line><line class="branch" x1="184.16210174560547" y1="105" x2="120.22190856933594" y2="127"></line><line class="branch" x1="184.16210174560547" y1="105" x2="248.102294921875" y2="127"></line><line class="terminal-branch" x1="120.22190856933594" y1="174" x2="120.22190856933594" y2="259"></line><line class="branch" x1="248.102294921875" y1="174" x2="206.27483367919922" y2="196"></line><line class="branch" x1="248.102294921875" y1="174" x2="289.9297561645508" y2="196"></line><line class="terminal-branch" x1="206.27483367919922" y1="243" x2="206.27483367919922" y2="259"></line><line class="terminal-branch" x1="289.9297561645508" y1="243" x2="289.9297561645508" y2="259"></line></g><g><text x="114.4820327758789" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="282" class="word">Amy</text><text x="184.16210174560547" y="74" class="relation">Head:</text><text x="184.16210174560547" y="97" class="category">VP</text><text x="120.22190856933594" y="143" class="relation">Head:</text><text x="120.22190856933594" y="166" class="category">V</text><text x="120.22190856933594" y="282" class="word">found</text><text x="248.102294921875" y="143" class="relation">Direct object:</text><text x="248.102294921875" y="166" class="category">NP</text><text x="206.27483367919922" y="212" class="relation">Determiner:</text><text x="206.27483367919922" y="235" class="category">DP</text><text x="206.27483367919922" y="282" class="word">a</text><text x="289.9297561645508" y="212" class="relation">Head:</text><text x="289.9297561645508" y="235" class="category">Nom</text><text x="289.9297561645508" y="282" class="word">bottle</text><text x="289.9297561645508" y="301" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V   found
+   └─ Direct object · NP
+      ├─ Determiner · DP   a
+      └─ Head · Nom   bottle (noun)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-3.1b" style="--print-tree-width: 286.2px;"><summary><span class="ex-num">[3.1b]</span><span class="ex-sentence"><em>Amy <span class="u1">bottled</span> the juice.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1b"><ul><li>Clause<ul><li>Subject, NP: Amy</li><li>Head, VP<ul><li>Head, V (preterite): bottled</li><li>Direct object, NP: the juice</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1b"><svg width="318" height="233" viewBox="0 0 318 233" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-3.1b diagram-desc-formation-3.1b"><title id="diagram-title-formation-3.1b">Constituent tree for example 3.1b</title><desc id="diagram-desc-formation-3.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="122.3798885345459" y1="36" x2="44.801963806152344" y2="58"></line><line class="branch" x1="122.3798885345459" y1="36" x2="199.95781326293945" y2="58"></line><line class="terminal-branch" x1="44.801963806152344" y1="105" x2="44.801963806152344" y2="190"></line><line class="branch" x1="199.95781326293945" y1="105" x2="142.9238739013672" y2="127"></line><line class="branch" x1="199.95781326293945" y1="105" x2="256.9917526245117" y2="127"></line><line class="terminal-branch" x1="142.9238739013672" y1="174" x2="142.9238739013672" y2="190"></line><line class="terminal-branch" x1="256.9917526245117" y1="174" x2="256.9917526245117" y2="190"></line></g><g><text x="122.3798885345459" y="28" class="category">Clause</text><text x="44.801963806152344" y="74" class="relation">Subject:</text><text x="44.801963806152344" y="97" class="category">NP</text><text x="44.801963806152344" y="213" class="word">Amy</text><text x="199.95781326293945" y="74" class="relation">Head:</text><text x="199.95781326293945" y="97" class="category">VP</text><text x="142.9238739013672" y="143" class="relation">Head:</text><text x="142.9238739013672" y="166" class="category">V (preterite)</text><text x="142.9238739013672" y="213" class="word">bottled</text><text x="256.9917526245117" y="143" class="relation">Direct object:</text><text x="256.9917526245117" y="166" class="category">NP</text><text x="256.9917526245117" y="213" class="word">the juice</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy
+└─ Head · VP
+   ├─ Head · V (preterite)   bottled
+   └─ Direct object · NP   the juice</code></pre></details>
+
+</div>
+<p><em>Bottle</em> gives the verb’s unfamiliar use a ready interpretation involving a container. The verb can take <em>-ed</em> and a direct object, whereas the noun can take a determiner and plural <em>-s</em>. Other noun-to-verb patterns involve removal (<em>skin the fruit</em>) or the use of an instrument (<em>brush the floor</em>). The direction of formation can be clear from the available meaning and historical evidence in some cases. For a pair such as noun and verb <em>answer</em>, the contemporary distributions establish two uses even when a claim about which came first requires a separate inquiry.</p>
+<h3 id="what-changes-when-conversion-applies">3.2 What changes when conversion applies?</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Source relation</th>
+<th>Example</th>
+<th>Evidence about the category in use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noun and verb, with a container reading</td>
+<td><em>a bottle / bottled the juice</em></td>
+<td>Count determination compared with verbal tense and object</td>
+</tr>
+<tr>
+<td>Noun and verb, with provision or removal</td>
+<td><em>a label / labelled the box</em>, <em>the skin / skinned the fruit</em></td>
+<td>The object gets a label or has a skin removed</td>
+</tr>
+<tr>
+<td>Verb and noun, with act, event or result</td>
+<td><em>to reply / two replies</em>, <em>to cut / a cut</em></td>
+<td>The event or result can be counted and modified as nominal</td>
+</tr>
+<tr>
+<td>Adjective and verb, with change of state</td>
+<td><em>a dry towel / dried the towel</em></td>
+<td>The adjective grades and modifies nouns, and the verb inflects for tense</td>
+</tr>
+<tr>
+<td>Adjective and noun, with conventional kind</td>
+<td><em>an orange dress / peeled an orange</em></td>
+<td>Category and interpretation are established in the respective phrases</td>
+</tr>
+</tbody>
+</table>
+<p><em>Empty</em> as verb can be transitive in <em>Amy emptied the tank</em> or intransitive in <em>The tank emptied</em>. The adjective can be predicative (<em>The tank was empty</em>) and can enter an ordinary degree contrast (<em>almost empty</em>). Making a verb available opens positions for dependents within a VP. A word newly used as a verb can have a restricted set of those positions and a context-dependent interpretation. <em>Shelve the books</em> has an obvious location reading. <em>Shelve the proposal</em> is interpreted conventionally as postponing or dropping the matter. An account of conversion needs both the lexical meanings and the syntax of the resulting word.</p>
+<p>Two forms can likewise look related without supporting the same direction of formation. <em>A run</em> has several meanings recoverable from running, including a journey or attempt. <em>A walk</em> can denote an itinerary as well as the act. A separate inquiry about which word was recorded first can illuminate the history. It cannot by itself resolve whether modern speakers interpret an unfamiliar token by relating the noun and verb.</p>
+<h3 id="conversion-and-implicit-relations">3.3 Which relation can be recovered from the new use?</h3>
+<p><em>To bottle juice</em> can mean putting juice in bottles. <em>To skin a peach</em> means removing its skin. <em>To email Eve</em> can mean sending Eve a message by a particular means, and <em>to referee a match</em> means acting in the capacity of a referee. The verbal constructions differ in what an object contributes. The noun base is compatible with several recurrent relations, so a putative conversion analysis should specify the one that works in the example. A new verb may be interpretable in a setting that makes one of those relations salient. In an unfamiliar setting the same use can leave the intended action open.</p>
+<p>One can also compare nouns with their related verbs. <em>A reply</em> can be an act or the message produced by replying. <em>A cut</em> can be an action, a mark or an injury that results from it. <em>A break</em> can be a period when an activity is interrupted. The plural and determiner give evidence for the noun category in <em>two replies</em> and <em>the break</em>. The noun and verb may both have several established senses. The direction in which one lexeme historically arose from another calls for different evidence from the analysis of what each word now licenses or denotes.</p>
+<h2 data-example-prefix="formation-" id="derivation"><span class="secno">4 </span>Derivational constructions</h2>
+<h3 id="some-recurrent-operations">4.1 Some recurrent operations</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Examples</th>
+<th>Possible contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person or instrument noun</td>
+<td><em>teacher, opener</em></td>
+<td>Does or enables the activity.</td>
+</tr>
+<tr>
+<td>Event or state nominalisation</td>
+<td><em>inspection, readiness</em></td>
+<td>Treats an event or state as nominal content.</td>
+</tr>
+<tr>
+<td>Adjective from verb</td>
+<td><em>washable, readable</em></td>
+<td>Gives a disposition or possibility concerning the verb’s action.</td>
+</tr>
+<tr>
+<td>Adjective from noun</td>
+<td><em>cloudy, childlike</em></td>
+<td>Describes a property or resemblance.</td>
+</tr>
+<tr>
+<td>Verb from adjective</td>
+<td><em>widen, modernise</em></td>
+<td>Describes a change or causing a change.</td>
+</tr>
+<tr>
+<td>Negative, reversal or removal</td>
+<td><em>unfair, untie, de-ice</em></td>
+<td>The kind of operation depends on the base and construction.</td>
+</tr>
+<tr>
+<td>Evaluation or size</td>
+<td><em>booklet, duckling</em></td>
+<td>Can specify small size, age or an evaluative association.</td>
+</tr>
+<tr>
+<td>Relation to name or place</td>
+<td><em>Canadian, Shakespearean</em></td>
+<td>Relates the expression to a place, person or associated tradition.</td>
+</tr>
+</tbody>
+</table>
+<p>An affix can have restrictions that a translation of its meaning does not predict. <em>Widen</em> and <em>shorten</em> are available, and English has <em>make narrow</em> beside <em>narrow</em> as a verb. The availability of one adjective–verb pair does not license every formation with <em>-en</em>. Conversely, speakers can assign a meaning to a new word in a productive pattern before it has a dictionary entry. An attestation establishes one use, and a range of independent coinages is better evidence about productivity.</p>
+<h3 id="nominalisation-and-what-is-left-implicit">4.2 Nominalisation and what is left implicit</h3>
+<details class="example has-diagram print-branching" id="ex-formation-4.1" style="--print-tree-width: 524.7px;"><summary><span class="ex-num">[4.1]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The closure of the side door<span class="constituent-bracket">]</span> interrupted the rehearsal.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The</li><li>Head, Nom<ul><li>Head, N: closure</li><li>Complement, PP: of the side door</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: interrupted</li><li>Direct object, NP: the rehearsal</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1"><svg width="583" height="302" viewBox="0 0 583 302" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.1 diagram-desc-formation-4.1"><title id="diagram-title-formation-4.1">Constituent tree for example 4.1</title><desc id="diagram-desc-formation-4.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="288.7928829193115" y1="36" x2="127.63262939453125" y2="58"></line><line class="branch" x1="288.7928829193115" y1="36" x2="449.9531364440918" y2="58"></line><line class="branch" x1="127.63262939453125" y1="105" x2="55.43494415283203" y2="127"></line><line class="branch" x1="127.63262939453125" y1="105" x2="199.83031463623047" y2="127"></line><line class="terminal-branch" x1="55.43494415283203" y1="174" x2="55.43494415283203" y2="259"></line><line class="branch" x1="199.83031463623047" y1="174" x2="143.8088607788086" y2="196"></line><line class="branch" x1="199.83031463623047" y1="174" x2="255.85176849365234" y2="196"></line><line class="terminal-branch" x1="143.8088607788086" y1="243" x2="143.8088607788086" y2="259"></line><line class="terminal-branch" x1="255.85176849365234" y1="243" x2="255.85176849365234" y2="259"></line><line class="branch" x1="449.9531364440918" y1="105" x2="388.02467346191406" y2="127"></line><line class="branch" x1="449.9531364440918" y1="105" x2="511.88159942626953" y2="127"></line><line class="terminal-branch" x1="388.02467346191406" y1="174" x2="388.02467346191406" y2="259"></line><line class="terminal-branch" x1="511.88159942626953" y1="174" x2="511.88159942626953" y2="259"></line></g><g><text x="288.7928829193115" y="28" class="category">Clause</text><text x="127.63262939453125" y="74" class="relation">Subject:</text><text x="127.63262939453125" y="97" class="category">NP</text><text x="55.43494415283203" y="143" class="relation">Determiner:</text><text x="55.43494415283203" y="166" class="category">DP</text><text x="55.43494415283203" y="282" class="word">The</text><text x="199.83031463623047" y="143" class="relation">Head:</text><text x="199.83031463623047" y="166" class="category">Nom</text><text x="143.8088607788086" y="212" class="relation">Head:</text><text x="143.8088607788086" y="235" class="category">N</text><text x="143.8088607788086" y="282" class="word">closure</text><text x="255.85176849365234" y="212" class="relation">Complement:</text><text x="255.85176849365234" y="235" class="category">PP</text><text x="255.85176849365234" y="282" class="word">of the side door</text><text x="449.9531364440918" y="74" class="relation">Head:</text><text x="449.9531364440918" y="97" class="category">VP</text><text x="388.02467346191406" y="143" class="relation">Head:</text><text x="388.02467346191406" y="166" class="category">V</text><text x="388.02467346191406" y="282" class="word">interrupted</text><text x="511.88159942626953" y="143" class="relation">Direct object:</text><text x="511.88159942626953" y="166" class="category">NP</text><text x="511.88159942626953" y="282" class="word">the rehearsal</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The
+│  └─ Head · Nom
+│     ├─ Head · N   closure
+│     └─ Complement · PP   of the side door
+└─ Head · VP
+   ├─ Head · V   interrupted
+   └─ Direct object · NP   the rehearsal</code></pre></details>
+
+<p>A previous clause can say <em>The crew closed the side door</em>. In <a class="ref" href="#ex-formation-4.1">[4.1]</a> the related noun permits the event to function as subject, and the door is expressed in an <em>of</em>-PP. The closer can be omitted. In a report about responsibility, <strong>who closed the door</strong> may need to be stated. In a schedule, naming the change can be enough. The option to make an event the topic of another clause is part of the rhetorical usefulness of nominalisation. <a href="noun-phrases.html">Chapter 5</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="how-derivational-families-are-related">4.3 How derivational families are related</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Function</th>
+<th>Recurrent choices</th>
+<th>Comparison worth making</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>State or property noun</td>
+<td><em>-ness</em> in <em>politeness</em>, <em>-ity</em> in <em>clarity</em></td>
+<td>Spelling, stress and eligibility of the base can differ</td>
+</tr>
+<tr>
+<td>Event or result noun</td>
+<td><em>-ment</em> in <em>arrangement</em>, <em>-ation</em> in <em>translation</em>, <em>-al</em> in <em>refusal</em>, <em>-ing</em> in <em>recording</em></td>
+<td>A noun can denote a process, its result or an object involved in it</td>
+</tr>
+<tr>
+<td>Participant, instrument or role</td>
+<td><em>-er</em> in <em>builder</em>, <em>-ee</em> in <em>employee</em>, <em>-ist</em> in <em>violinist</em></td>
+<td><em>-er</em> can make an instrument noun and <em>-ee</em> need not always mean recipient</td>
+</tr>
+<tr>
+<td>Property, resemblance or relation</td>
+<td><em>-ful</em>, <em>-less</em>, <em>-ish</em>, <em>-like</em>, <em>-al</em></td>
+<td><em>Childlike</em> and <em>childish</em> often differ evaluatively</td>
+</tr>
+<tr>
+<td>Manner or other adverbial relation</td>
+<td><em>-ly</em> in <em>carefully</em>, <em>-wise</em> in <em>clockwise</em></td>
+<td><em>Friendly</em> is itself an adjective, as in <em>a friendly visit</em></td>
+</tr>
+<tr>
+<td>Make or become</td>
+<td><em>-en</em> in <em>widen</em>, <em>-ise</em> in <em>modernise</em>, <em>-ify</em> in <em>simplify</em></td>
+<td>Each has lexical restrictions and the resulting verbs differ in valency</td>
+</tr>
+<tr>
+<td>Temporal, spatial or numerical modification</td>
+<td><em>pre-</em>, <em>post-</em>, <em>sub-</em>, <em>over-</em>, <em>multi-</em></td>
+<td><em>Over-</em> can locate, refer to excess or change the action’s extent</td>
+</tr>
+<tr>
+<td>Evaluation, category or status</td>
+<td><em>-let</em>, <em>micro-</em>, <em>ex-</em>, <em>-hood</em>, <em>-ship</em></td>
+<td>Small size, former status and collective or social relation are distinct readings</td>
+</tr>
+</tbody>
+</table>
+<p>The contrasts in the table concern families of constructions, with individual words subject to lexical restrictions. <em>Clarity</em> and <em>clearness</em> can be near synonyms, yet the nominaliser in <em>clarity</em> comes with a base change. Compare <em>productive/productivity</em>, where the stress shifts, and <em>fair/fairness</em>, with stable stress. Some affixes occur inside others and condition vowel and stress alternations. In <em>readability</em>, the <em>-able</em> and <em>-ability</em> relation is regular across many words. The family <em>permit/permission</em> has shared structure and meaning without a general operation that turns any ending <em>-mit</em> into a new noun in <em>-mission</em>. Spelling alternations can supply clues to family membership, and distribution across potential bases supplies separate evidence of productivity.</p>
+<h3 id="negative-reversative-and-opposed">4.4 Negative, reversative and opposed</h3>
+<p><em>Unfair</em> predicates a negative quality. <em>Unlock</em> describes reversal of a locking state, and <em>unpack</em> can remove things from their packing. <em>De-ice</em> names removal of ice. <em>Anti-theft</em> describes something intended to oppose theft. A blanket definition ‘adds not’ would miss these relations. The prefixes also differ in which categories they attach to and in how a formed word can be used. <em>An anti-theft device</em> supplies purpose or design. <em>A theft-free location</em> can make a claim about the absence of theft. In a notice, the two formulations make different commitments even if the policy behind the notice is the same.</p>
+<p>Degree, politeness and local evaluation can change the reading of a formation. <em>Childish</em> can negatively evaluate behaviour, and <em>childlike</em> can present a likeness without that judgement. <em>Reddish</em> can qualify category membership. In <em>I’ll be there at sixish</em>, a closely related formation presents an approximate time and has an informal distribution. <em>Booklet</em> contains a suffix associated with small size, with established kinds rather than a general rule for any small thing. Descriptions of people can likewise contain a gender-marking form, as with <em>actor</em> and <em>actress</em>. Different texts and speakers use the pair in different ways. The availability of marked and unmarked forms does not establish which is preferred in someone’s self-description.</p>
+<h3 id="nominalisation-with-and-without-an-event-interpretation">4.5 Nominalisation with and without an event interpretation</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-4.2a" style="--print-tree-width: 481.5px;"><summary><span class="ex-num">[4.2a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The recording of the announcement<span class="constituent-bracket">]</span> took an hour.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The</li><li>Head, Nom<ul><li>Head, N: recording</li><li>Complement, PP: of the announcement</li></ul></li></ul></li><li>Head, VP: took an hour</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2a"><svg width="535" height="302" viewBox="0 0 535 302" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.2a diagram-desc-formation-4.2a"><title id="diagram-title-formation-4.2a">Constituent tree for example 4.2a</title><desc id="diagram-desc-formation-4.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="303.4662437438965" y1="36" x2="142.55686950683594" y2="58"></line><line class="branch" x1="303.4662437438965" y1="36" x2="464.37561798095703" y2="58"></line><line class="branch" x1="142.55686950683594" y1="105" x2="55.43494415283203" y2="127"></line><line class="branch" x1="142.55686950683594" y1="105" x2="229.67879486083984" y2="127"></line><line class="terminal-branch" x1="55.43494415283203" y1="174" x2="55.43494415283203" y2="259"></line><line class="branch" x1="229.67879486083984" y1="174" x2="155.5238494873047" y2="196"></line><line class="branch" x1="229.67879486083984" y1="174" x2="303.833740234375" y2="196"></line><line class="terminal-branch" x1="155.5238494873047" y1="243" x2="155.5238494873047" y2="259"></line><line class="terminal-branch" x1="303.833740234375" y1="243" x2="303.833740234375" y2="259"></line><line class="terminal-branch" x1="464.37561798095703" y1="105" x2="464.37561798095703" y2="259"></line></g><g><text x="303.4662437438965" y="28" class="category">Clause</text><text x="142.55686950683594" y="74" class="relation">Subject:</text><text x="142.55686950683594" y="97" class="category">NP</text><text x="55.43494415283203" y="143" class="relation">Determiner:</text><text x="55.43494415283203" y="166" class="category">DP</text><text x="55.43494415283203" y="282" class="word">The</text><text x="229.67879486083984" y="143" class="relation">Head:</text><text x="229.67879486083984" y="166" class="category">Nom</text><text x="155.5238494873047" y="212" class="relation">Head:</text><text x="155.5238494873047" y="235" class="category">N</text><text x="155.5238494873047" y="282" class="word">recording</text><text x="303.833740234375" y="212" class="relation">Complement:</text><text x="303.833740234375" y="235" class="category">PP</text><text x="303.833740234375" y="282" class="word">of the announcement</text><text x="464.37561798095703" y="74" class="relation">Head:</text><text x="464.37561798095703" y="97" class="category">VP</text><text x="464.37561798095703" y="282" class="word">took an hour</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The
+│  └─ Head · Nom
+│     ├─ Head · N   recording
+│     └─ Complement · PP   of the announcement
+└─ Head · VP   took an hour</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-4.2b" style="--print-tree-width: 585.9px;"><summary><span class="ex-num">[4.2b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The recording of the announcement<span class="constituent-bracket">]</span> was inaudible.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The</li><li>Head, Nom<ul><li>Head, N: recording</li><li>Complement, PP: of the announcement</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: was</li><li>Predicative complement, AdjP: inaudible</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2b"><svg width="651" height="302" viewBox="0 0 651 302" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.2b diagram-desc-formation-4.2b"><title id="diagram-title-formation-4.2b">Constituent tree for example 4.2b</title><desc id="diagram-desc-formation-4.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="317.9412422180176" y1="36" x2="142.55686950683594" y2="58"></line><line class="branch" x1="317.9412422180176" y1="36" x2="493.3256149291992" y2="58"></line><line class="branch" x1="142.55686950683594" y1="105" x2="55.43494415283203" y2="127"></line><line class="branch" x1="142.55686950683594" y1="105" x2="229.67879486083984" y2="127"></line><line class="terminal-branch" x1="55.43494415283203" y1="174" x2="55.43494415283203" y2="259"></line><line class="branch" x1="229.67879486083984" y1="174" x2="155.5238494873047" y2="196"></line><line class="branch" x1="229.67879486083984" y1="174" x2="303.833740234375" y2="196"></line><line class="terminal-branch" x1="155.5238494873047" y1="243" x2="155.5238494873047" y2="259"></line><line class="terminal-branch" x1="303.833740234375" y1="243" x2="303.833740234375" y2="259"></line><line class="branch" x1="493.3256149291992" y1="105" x2="432.4896697998047" y2="127"></line><line class="branch" x1="493.3256149291992" y1="105" x2="554.1615600585938" y2="127"></line><line class="terminal-branch" x1="432.4896697998047" y1="174" x2="432.4896697998047" y2="259"></line><line class="terminal-branch" x1="554.1615600585938" y1="174" x2="554.1615600585938" y2="259"></line></g><g><text x="317.9412422180176" y="28" class="category">Clause</text><text x="142.55686950683594" y="74" class="relation">Subject:</text><text x="142.55686950683594" y="97" class="category">NP</text><text x="55.43494415283203" y="143" class="relation">Determiner:</text><text x="55.43494415283203" y="166" class="category">DP</text><text x="55.43494415283203" y="282" class="word">The</text><text x="229.67879486083984" y="143" class="relation">Head:</text><text x="229.67879486083984" y="166" class="category">Nom</text><text x="155.5238494873047" y="212" class="relation">Head:</text><text x="155.5238494873047" y="235" class="category">N</text><text x="155.5238494873047" y="282" class="word">recording</text><text x="303.833740234375" y="212" class="relation">Complement:</text><text x="303.833740234375" y="235" class="category">PP</text><text x="303.833740234375" y="282" class="word">of the announcement</text><text x="493.3256149291992" y="74" class="relation">Head:</text><text x="493.3256149291992" y="97" class="category">VP</text><text x="432.4896697998047" y="143" class="relation">Head:</text><text x="432.4896697998047" y="166" class="category">V</text><text x="432.4896697998047" y="282" class="word">was</text><text x="554.1615600585938" y="143" class="relation">Predicative complement:</text><text x="554.1615600585938" y="166" class="category">AdjP</text><text x="554.1615600585938" y="282" class="word">inaudible</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The
+│  └─ Head · Nom
+│     ├─ Head · N   recording
+│     └─ Complement · PP   of the announcement
+└─ Head · VP
+   ├─ Head · V   was
+   └─ Predicative complement · AdjP   inaudible</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-formation-4.2a">[4.2a]</a> the subject is an activity that can take time. In <a class="ref" href="#ex-formation-4.2b">[4.2b]</a> the subject is what one can play back and listen to. <em>Three recordings</em> usually counts products or separate events, while <em>recording continued throughout the day</em> makes available an activity without individuating events. The same surface form in <em>Recording the announcement took an hour</em> has verbal syntax, with an object directly after <em>recording</em>. The distinction is easier to see in <em>Recording it took an hour</em> than in a bare phrase such as <em>recording equipment</em>, where <em>recording</em> can participate in forming a compound. A nominalisation can share part of its lexical meaning with a clause while permitting different complements and referential uses.</p>
+<h3 id="stress-and-base-shape-in-derivation">4.6 What can change when an affix is added</h3>
+<p>In <em>teacher</em>, <em>carefulness</em> and <em>childlike</em>, the base can be readily recognised in both sound and spelling. Other derivational families can change stress or the pronunciation of the base. Compare the main stress in <em>photograph</em>, <em>photography</em> and <em>photographic</em>. In <em>electric</em> and <em>electricity</em> the end of the base is also pronounced differently. In <em>decide</em> and <em>decision</em> the consonants and vowels show a still less straightforward relationship. The choice of affix can be associated with a set of changes, some predictable within a family and others learned with individual words.</p>
+<p>Similar meanings can have different conventional forms. <em>Clarity</em> and <em>readiness</em> are property nouns with different affixes. Established <em>width</em> can make <em>wideness</em> a marked choice for the measurement of a door, while <em>the wideness of the view</em> can invite a more qualitative description. This is evidence about competition between expressions under a particular interpretation. The fact that a base plus suffix would be easy to pronounce does not settle how readily readers will use it for a familiar concept.</p>
+<h3 id="derived-adjectives-and-participles">4.7 Adjectives with a shape shared by a participle</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-4.3a" style="--print-tree-width: 326.7px;"><summary><span class="ex-num">[4.3a]</span><span class="ex-sentence"><em>The guide is <span class="u1">very engaging</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3a"><ul><li>Clause<ul><li>Subject, NP: The guide</li><li>Head, VP<ul><li>Head, V: is</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP: very</li><li>Head, Adj: engaging</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3a"><svg width="363" height="302" viewBox="0 0 363 302" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.3a diagram-desc-formation-4.3a"><title id="diagram-title-formation-4.3a">Constituent tree for example 4.3a</title><desc id="diagram-desc-formation-4.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="131.34092617034912" y1="36" x2="59.765968322753906" y2="58"></line><line class="branch" x1="131.34092617034912" y1="36" x2="202.91588401794434" y2="58"></line><line class="terminal-branch" x1="59.765968322753906" y1="105" x2="59.765968322753906" y2="259"></line><line class="branch" x1="202.91588401794434" y1="105" x2="144.5319366455078" y2="127"></line><line class="branch" x1="202.91588401794434" y1="105" x2="261.29983139038086" y2="127"></line><line class="terminal-branch" x1="144.5319366455078" y1="174" x2="144.5319366455078" y2="259"></line><line class="branch" x1="261.29983139038086" y1="174" x2="216.4138641357422" y2="196"></line><line class="branch" x1="261.29983139038086" y1="174" x2="306.18579864501953" y2="196"></line><line class="terminal-branch" x1="216.4138641357422" y1="243" x2="216.4138641357422" y2="259"></line><line class="terminal-branch" x1="306.18579864501953" y1="243" x2="306.18579864501953" y2="259"></line></g><g><text x="131.34092617034912" y="28" class="category">Clause</text><text x="59.765968322753906" y="74" class="relation">Subject:</text><text x="59.765968322753906" y="97" class="category">NP</text><text x="59.765968322753906" y="282" class="word">The guide</text><text x="202.91588401794434" y="74" class="relation">Head:</text><text x="202.91588401794434" y="97" class="category">VP</text><text x="144.5319366455078" y="143" class="relation">Head:</text><text x="144.5319366455078" y="166" class="category">V</text><text x="144.5319366455078" y="282" class="word">is</text><text x="261.29983139038086" y="143" class="relation">Predicative complement:</text><text x="261.29983139038086" y="166" class="category">AdjP</text><text x="216.4138641357422" y="212" class="relation">Modifier:</text><text x="216.4138641357422" y="235" class="category">AdvP</text><text x="216.4138641357422" y="282" class="word">very</text><text x="306.18579864501953" y="212" class="relation">Head:</text><text x="306.18579864501953" y="235" class="category">Adj</text><text x="306.18579864501953" y="282" class="word">engaging</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The guide
+└─ Head · VP
+   ├─ Head · V   is
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP   very
+      └─ Head · Adj   engaging</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-4.3b" style="--print-tree-width: 497.7px;"><summary><span class="ex-num">[4.3b]</span><span class="ex-sentence"><em>The guide is <span class="u1">engaging the audience</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3b"><ul><li>Clause<ul><li>Subject, NP: The guide</li><li>Head, VP<ul><li>Head, V (progressive auxiliary): is</li><li>Complement, gerund-participial clause<ul><li>Head, VP<ul><li>Head, V: engaging</li><li>Direct object, NP: the audience</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3b"><svg width="553" height="394" viewBox="0 0 553 394" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.3b diagram-desc-formation-4.3b"><title id="diagram-title-formation-4.3b">Constituent tree for example 4.3b</title><desc id="diagram-desc-formation-4.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="190.98173809051514" y1="36" x2="59.765968322753906" y2="58"></line><line class="branch" x1="190.98173809051514" y1="36" x2="322.19750785827637" y2="58"></line><line class="terminal-branch" x1="59.765968322753906" y1="105" x2="59.765968322753906" y2="351"></line><line class="branch" x1="322.19750785827637" y1="105" x2="217.13184356689453" y2="127"></line><line class="branch" x1="322.19750785827637" y1="105" x2="427.2631721496582" y2="127"></line><line class="terminal-branch" x1="217.13184356689453" y1="174" x2="217.13184356689453" y2="351"></line><line class="branch" x1="427.2631721496582" y1="197" x2="427.2631721496582" y2="219"></line><line class="branch" x1="427.2631721496582" y1="266" x2="371.02171325683594" y2="288"></line><line class="branch" x1="427.2631721496582" y1="266" x2="483.50463104248047" y2="288"></line><line class="terminal-branch" x1="371.02171325683594" y1="335" x2="371.02171325683594" y2="351"></line><line class="terminal-branch" x1="483.50463104248047" y1="335" x2="483.50463104248047" y2="351"></line></g><g><text x="190.98173809051514" y="28" class="category">Clause</text><text x="59.765968322753906" y="74" class="relation">Subject:</text><text x="59.765968322753906" y="97" class="category">NP</text><text x="59.765968322753906" y="374" class="word">The guide</text><text x="322.19750785827637" y="74" class="relation">Head:</text><text x="322.19750785827637" y="97" class="category">VP</text><text x="217.13184356689453" y="143" class="relation">Head:</text><text x="217.13184356689453" y="166" class="category">V (progressive auxiliary)</text><text x="217.13184356689453" y="374" class="word">is</text><text x="427.2631721496582" y="143" class="relation">Complement:</text><text x="427.2631721496582" y="166" class="category">gerund-participial</text><text x="427.2631721496582" y="189" class="category">clause</text><text x="427.2631721496582" y="235" class="relation">Head:</text><text x="427.2631721496582" y="258" class="category">VP</text><text x="371.02171325683594" y="304" class="relation">Head:</text><text x="371.02171325683594" y="327" class="category">V</text><text x="371.02171325683594" y="374" class="word">engaging</text><text x="483.50463104248047" y="304" class="relation">Direct object:</text><text x="483.50463104248047" y="327" class="category">NP</text><text x="483.50463104248047" y="374" class="word">the audience</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The guide
+└─ Head · VP
+   ├─ Head · V (progressive auxiliary)   is
+   └─ Complement · gerund-participial clause
+      └─ Head · VP
+         ├─ Head · V   engaging
+         └─ Direct object · NP   the audience</code></pre></details>
+
+</div>
+<p>The adjective in <a class="ref" href="#ex-formation-4.3a">[4.3a]</a> admits degree modification. The verb in <a class="ref" href="#ex-formation-4.3b">[4.3b]</a> licenses a direct object. Even when a guide is both engaging and engaging the audience, the two trees give different functions. A similarly spelled form can be ambiguous without the surrounding evidence. <em>The performance was exciting</em> readily ascribes a property, and <em>The performance was exciting the audience</em> describes a developing event. The adjective’s relation to the verb helps a hearer recover its meaning. Its category in the example follows from the construction. <a href="adjectives-and-adverbs.html#adjective-degree-diagnostics">Chapter 6, adjectives and verbs</a> · <a href="non-finite-clauses.html">Chapter 14, participial clauses</a></p>
+<p>Derivational affixes can also give ways of distinguishing related roles. <em>Performer</em> names a participant associated with performing, and its shape carries no gender distinction. <em>Actor</em> and <em>actress</em> have related uses, with <em>actor</em> also available in a gender-neutral use. <em>Host</em>, <em>hostess</em> and <em>co-host</em> illustrate different relationships between established role names and derived words. Their availability does not imply that every occupational noun can take the same suffix or that a present-day speaker must choose between two gender-marked forms. In particular, referent gender and the grammatical category of the word are separate questions. <a href="noun-phrases.html#pronoun-groups-and-personhood">Chapter 5, pronouns and personhood</a></p>
+<h2 data-example-prefix="formation-" id="other-word-formation"><span class="secno">5 </span>Other routes to new words</h2>
+<h3 id="shortening-recombination-and-changed-pronunciation">5.1 Shortening, recombination and changed pronunciation</h3>
+<p>A clipping shortens a base, as in <em>lab</em> from <em>laboratory</em>. An initialism represents initial letters, as in <em>BBC</em>, while an acronym such as <em>radar</em> is pronounced as a word. Blending combines parts of bases, as in <em>brunch</em> (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§2.2–2.5</a>). Back-formation uses an existing word as a model for a shorter form, as in <em>edit</em> in relation to <em>editor</em>. An account of the historical direction needs historical evidence. A present-day speaker can know the two words and their structural relation without knowing which entered English first.</p>
+<p>A clipping can enter ordinary inflection once it has become a word, as with <em>lab/labs</em>. A blend can retain only part of each source string. <em>Brunch</em> takes portions of <em>breakfast</em> and <em>lunch</em>, and conventionalises a particular meal. The initialism <em>BBC</em> is said with letter names, while <em>radar</em> permits the ordinary stress pattern of a word. Where two pronunciations coexist, the name of the process should reflect the pronunciation in question. A trade name or newly coined label can also arise from deliberate invention with no secure contemporary division into English morphemes.</p>
+<p>A change in consonant or stress can distinguish related words. <em>Belief</em> and <em>believe</em> end in different consonants. Noun and verb <em>record</em> often differ in stress. Compare an ordinary conversion pair such as <em>a call/to call</em>, where the two have the same phonological base shape. In each case the category difference can be established by the syntax of the resulting expression. The phonological contrast supplies a separate property of a particular morphological family.</p>
+<h3 id="numbers-names-and-multipliers">5.2 Numbers, names and multipliers</h3>
+<p>Numerical expressions show both word-level and syntactic combinations. <em>Fourteen</em> is an established complex cardinal. <em>Twenty-four</em> combines units in a recurrent pattern. <em>The twenty-fourth entry</em> expresses an ordinal, whereas <em>entry twenty-four</em> uses a number as an identifier. <em>A three-day permit</em> has a compound modifier containing singular <em>day</em>. <em>The permit lasts three days</em> uses a measure NP with plural <em>days</em>. This is one point where the difference between the internal structure of a word and a phrase has a visible effect on inflection.</p>
+<p>Place names and personal names can be bases for adjectives or further nouns. <em>Canadian</em> can be adjective in <em>a Canadian author</em> and noun in <em>three Canadians</em>. In <em>Shakespearean</em>, the interpretation can refer to authorship, period or literary resemblance. The difference between <em>a Shakespearean soliloquy</em> and <em>a Shakespearean quarrel</em> depends on whether the reader takes the modifier to identify a source or an analogy. Forms with <em>-ism</em> or <em>-ist</em> can identify doctrines and adherents or specialise in other ways. Name-based formations often rely on knowledge of the person or place beyond the internal morphology.</p>
+<h3 id="shortened-forms-in-the-grammar">5.3 When a shortened form enters the grammar</h3>
+<p>An abbreviation can stand in writing for a word that speakers pronounce in full. <em>Dr</em> in a title can be read aloud as <em>doctor</em>. Other shortenings have their own spoken forms. <em>Lab</em> is a word that can take a regular plural, and <em>radar</em> can serve as a base in <em>radar-based</em>. Initial-letter forms can also combine with ordinary grammar. In <em>an MP</em>, the article corresponds to the vowel at the start of the spoken letter name. <em>A URL</em> is appropriate with the ordinary English letter-name pronunciation beginning with /j/. The adjacent letters alone do not decide the article. The choice depends on how the intended form is said. <a href="inflection.html#the-next-sound-conditions-the-article">Chapter 18, the article before a vowel</a> · <a href="punctuation.html#apostrophes-reductions-and-abbreviations">Chapter 20, reductions and abbreviations</a></p>
+<p>Shortened forms can retain their relationship to the original and acquire a different range of uses. <em>Demo</em> can designate a demonstration or a demonstration version of a product. <em>Three demos</em> can count versions even where <em>three demonstrations</em> would more readily count events. With <em>The developer demoed the new version</em>, the form is available in a verbal construction too. Morphology, a recognisable source and what people use the shorter form to designate provide distinct pieces of evidence.</p>
+<h2 data-example-prefix="formation-" id="word-formation-in-text"><span class="secno">6 </span>Word choice across a passage</h2>
+<blockquote>
+<p>The crew delayed the closure of the main entrance while staff moved the desk.</p>
+<p>Staff moved the desk. This delayed closing the main entrance.</p>
+</blockquote>
+<p>Each can tell a reader what happened, but the dependency choices matter. <em>The closure</em> makes available a planned event as direct object within the VP headed by <em>delayed</em>. The <em>of</em>-PP tells the reader what was to close. The first subject assigns responsibility for delay to <em>the crew</em>. In the second version, <em>this</em> can make the movement of the desk the cause, and the closing is expressed with a gerund-participial clause and direct object. A report could then say <em>The delay lasted an hour</em>. That definite noun provides a way to resume the change to the schedule and make it the subject of a further claim.</p>
+<p>Readers can test what was left implicit by adding participants. <em>The crew’s closure of the entrance</em> supplies a genitive construction as well as the object-related <em>of</em>-PP. <em>The closure by the crew</em> can state agency with a PP. In referring to an event, a nominal often allows some arguments to be absent even when the corresponding verbal construction normally expresses them. Naming the event, assigning agent responsibility and giving a chronology are independently useful choices. <a href="deixis-and-anaphora.html">Chapter 17</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="introducing-a-compound-in-a-report">6.1 Naming a recurrent problem after describing it</h3>
+<p>An operations report can first say <em>Staff had to check each permit before visitors could enter. The checks delayed admission during the morning.</em> Once that activity is established, <em>Permit screening continued until noon</em> provides a short reference to it. Starting with <em>The permit-screening delay lasted all morning</em> asks the reader to recover both the relation between the permit and the screening and the relation between screening and delay. The compound can be efficient when those connections are already known.</p>
+<p>Replacing a nominal by a verb can also change what information the writer supplies. <em>The permits were validated</em> gives the result in a passive clause. <em>The front-desk staff validated the permits</em> states who did the work. <em>Permit validation took an hour</em> gives the duration of an event whose participants can be left implicit. If the report is about the time spent by a particular team, the last wording may need <em>by the front-desk staff</em> or a separate attribution earlier. <a href="noun-phrases.html#np-complement-licensing">Chapter 5, valency within the nominal</a> · <a href="grammar-and-rhetoric.html#reference-perspective-and-agency">Chapter 21, agency</a></p>
+<p><strong>Sources.</strong> The numbered examples and reports are constructed. CGEL ch.&nbsp;19 covers productivity, minor formation processes, conversion, compounding and derivational families. Historical examples in §5 follow the types documented there.</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();},{once:true});</script></body></html>

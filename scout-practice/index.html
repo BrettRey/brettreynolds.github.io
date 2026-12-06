@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scout practice</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+/* VOICE: calm, friendly classroom tool for B1 learners; plain words, big targets, short feedback.
+   IDEA: a scout's trail of checkpoints; each question is one stop on the trail.
+   PICTURE: the question card itself, with the trail above it; the drill is one big card and a timer.
+   COLOUR and TYPE: warm paper, the course burgundy, scout blue for right answers; Domine headings, Nunito Sans text.
+   LAYOUT: one column, 760px at most; the scout questions stay hidden in practice until the student has tried to recall them. */
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F6,#14181F);--paper:light-dark(#FFFDFC,#1C222C);--ink:light-dark(#16202E,#ECE7E3);--muted:light-dark(#4A5568,#AEB6C2);--rule:light-dark(#E3DCDF,#343C49);--accent:light-dark(#800020,#F08AA0);--scout:light-dark(#1D4E89,#8DB8EA);--scoutbg:light-dark(#E8EFF7,#1E2E44);--soldierbg:light-dark(#EFE8E4,#2E2724);--bad:light-dark(#9A2E14,#F2A48F);--badbg:light-dark(#FBEDE8,#3A231D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Nunito Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Domine,Georgia,serif;line-height:1.12;text-wrap:balance;margin:0}
+p{margin:0}
+button,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(14px,3.5vw,32px) max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+<style>
+.top{display:grid;gap:14px;padding-bottom:4px}
+.brand{display:flex;gap:14px;align-items:center}
+.brand svg{flex:none;width:54px;height:54px}
+.brand h1{font-size:clamp(28px,6vw,38px);color:var(--accent)}
+.brand p{margin-top:2px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.seg{display:inline-flex;border:2px solid var(--rule);border-radius:12px;overflow:hidden}
+.seg button{min-height:44px;padding:8px 14px;border:0;background:var(--paper);font-weight:700;font-size:15px}
+.seg button+button{border-left:2px solid var(--rule)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+.seg.levels button[aria-pressed=true]{background:var(--scout)}
+</style>
+<div class="brand">
+<svg viewBox="0 0 120 120" aria-hidden="true"><rect x="20" y="28" width="31" height="44" rx="9" fill="#1D4E89"/><rect x="69" y="28" width="31" height="44" rx="9" fill="#1D4E89"/><rect x="46" y="38" width="28" height="22" rx="6" fill="#16202E"/><circle cx="35" cy="83" r="22" fill="#1D4E89"/><circle cx="85" cy="83" r="22" fill="#1D4E89"/><circle cx="35" cy="83" r="13" fill="#E8EFF7"/><circle cx="85" cy="83" r="13" fill="#E8EFF7"/><circle cx="31" cy="78" r="4" fill="#FBF8F6"/><circle cx="81" cy="78" r="4" fill="#FBF8F6"/></svg>
+<div>
+<h1>Scout practice</h1>
+<p>A scout wants to know what’s actually there. A scout checks, then decides. <span id="last"></span></p>
+</div>
+</div>
+<div class="controls">
+<div class="seg" role="group" aria-label="Mode"><button type="button" id="mPractice" aria-pressed="true">Practice</button><button type="button" id="mDrill" aria-pressed="false">Partner drill</button></div>
+<div class="seg levels" role="group" aria-label="Which questions have you learned?"><button type="button" id="l3" aria-pressed="true">Questions 1–3</button><button type="button" id="l5" aria-pressed="false">All 5</button></div>
+</div>
+</header>
+
+<main class="wrap" id="practice" style="padding-top:6px">
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
+.trail{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--rule);display:grid;place-items:center;font-size:12px;font-weight:800;line-height:1}
+.dot.now{border-color:var(--accent);border-width:3px}
+.dot.ok{background:var(--scout);border-color:var(--scout);color:var(--paper)}
+.dot.no{background:var(--bad);border-color:var(--bad);color:var(--paper)}
+.count{margin-left:auto;font-size:15px;color:var(--muted);white-space:nowrap;min-width:max-content}
+.card{background:var(--paper);border:2px solid var(--rule);border-radius:22px;padding:clamp(18px,4.5vw,30px)}
+.kind{font-size:14px;font-weight:800;color:var(--accent);margin-bottom:6px}
+.ask{font-family:Domine,Georgia,serif;font-size:clamp(21px,4vw,26px);font-weight:700;margin-bottom:14px}
+.ask:focus{outline:none}
+.ctx{color:var(--muted);margin-bottom:12px}
+.bubble{border-radius:18px;padding:14px 18px;margin-bottom:18px;font-size:19px;line-height:1.45}
+.bubble.say{background:var(--scoutbg)}
+.bubble.ai{background:var(--bg);border:2px solid var(--rule)}
+.bubble.think,.bubble.soldier{background:var(--soldierbg)}
+.who{display:block;font-size:13px;font-weight:800;color:var(--muted);margin-bottom:2px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;align-items:center;min-height:54px;text-align:left;padding:12px 16px;border-radius:14px;border:2px solid var(--rule);background:var(--paper);font-size:17px;font-weight:600;line-height:1.35}
+.opts.two .opt{justify-content:center;text-align:center;font-size:19px;font-weight:800}
+.opt:hover:not([disabled]){border-color:var(--muted)}
+.opt.right{border-color:var(--scout);background:var(--scoutbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt[disabled]{cursor:default}
+.opt>span:first-child{flex:1 1 13em}
+.opts.two .opt>span:first-child{flex:0 1 auto}
+.mk{font-weight:800;white-space:nowrap;margin-left:auto}
+.mk:empty{display:none}
+.opts.two .mk{flex-basis:100%;text-align:center;margin-left:0;white-space:normal;font-size:16px}
+.write label{display:block;font-weight:800;margin-bottom:6px}
+.write textarea{width:100%;min-height:96px;padding:12px 14px;border-radius:14px;border:2px solid var(--rule);background:var(--bg);font-size:17px;line-height:1.45;resize:vertical}
+.hint{color:var(--muted);font-size:15px;margin-top:6px}
+.models{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.models li{background:var(--scoutbg);border-radius:12px;padding:10px 14px}
+.selfq{margin-top:14px;font-weight:800}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn{min-height:50px;border-radius:14px;padding:10px 18px;font-weight:800;font-size:17px;border:2px solid var(--accent);background:var(--paper);color:var(--accent)}
+.btn.main{background:var(--accent);color:var(--paper)}
+.fb{margin-top:16px;padding:14px 16px;border-radius:14px}
+.fb.good{background:var(--scoutbg)}.fb.bad{background:var(--badbg)}
+.fb b{font-size:18px}
+.next{margin-top:14px;width:100%;min-height:54px;border-radius:14px;border:0;background:var(--accent);color:var(--paper);font-weight:800;font-size:18px}
+</style>
+<div class="bar"><div class="trail" id="trail" aria-hidden="true"></div><p class="count" id="count"></p></div>
+<section class="card" id="qcard" aria-labelledby="ask">
+<p class="kind" id="kind"></p>
+<h2 class="ask" id="ask" tabindex="-1"></h2>
+<p class="ctx" id="ctx" hidden></p>
+<div id="bubble"></div>
+<div class="opts" id="opts"></div>
+<div class="write" id="write" hidden>
+<label for="mine">Your scout version</label>
+<textarea id="mine" autocomplete="off"></textarea>
+<p class="hint" id="writeHint">Write it first. Then compare.</p>
+<div class="row"><button type="button" class="btn main" id="compare">Compare</button></div>
+<div id="modelBox" hidden>
+<p class="selfq">Two good answers:</p>
+<ul class="models" id="models"></ul>
+<p class="selfq" id="selfq"></p>
+<div class="row"><button type="button" class="btn main" id="yes">Yes</button><button type="button" class="btn" id="notyet">Not yet</button></div>
+</div>
+</div>
+<div id="fb" class="fb" role="status" aria-live="polite" hidden></div>
+<button class="next" id="next" hidden>Next question</button>
+</section>
+
+<section class="card" id="done" hidden aria-labelledby="donet">
+<style>
+#done{display:grid;gap:16px}
+#done h2{font-size:clamp(24px,5vw,32px);color:var(--accent)}
+#done h3{font-size:22px;margin-top:6px}
+.score{font-size:20px;font-weight:700}
+.recall{margin:0;padding-left:28px;display:grid;gap:8px}
+.recall input{width:100%;min-height:46px;font-size:16px;padding:10px 12px;border-radius:12px;border:2px solid var(--rule);background:var(--bg)}
+.qlist{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:m}
+.qlist li{counter-increment:m;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;background:var(--scoutbg);border-radius:14px;padding:12px 14px;color:var(--scout);font-weight:700}
+.qlist li::before{content:counter(m);width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:800;display:grid;place-items:center}
+.qlist li.rule{grid-template-columns:1fr;color:var(--ink);background:var(--bg);border:2px solid var(--rule)}
+.qlist li.rule::before{display:none}
+.nums{display:flex;gap:6px;flex-wrap:wrap}
+.nums button{width:46px;height:46px;border-radius:50%;border:2px solid var(--rule);background:var(--paper);font-weight:800;font-size:18px}
+.nums button[aria-pressed=true]{background:var(--scout);border-color:var(--scout);color:var(--paper)}
+.tip{color:var(--muted)}
+.hist{margin:0;padding-left:20px;color:var(--muted)}
+</style>
+<h2 id="donet" tabindex="-1">Round complete</h2>
+<p class="score" id="score"></p>
+<p id="scoremsg"></p>
+<h3>Now from memory</h3>
+<p>Write the scout questions you could type to Copilot. Don’t look back. You can also write them on paper.</p>
+<ol class="recall" id="recall"></ol>
+<div><button class="btn" id="reveal">Show the scout questions</button></div>
+<div id="qBox" hidden style="display:grid;gap:14px">
+<ol class="qlist" id="qlist"></ol>
+<p><b>How many did you remember?</b></p>
+<div class="nums" id="nums"></div>
+<p class="tip" id="nexttime"></p>
+</div>
+<div><button class="btn main" id="again">Practise again (new questions)</button></div>
+<div id="histBox" hidden><h3>Your practice on this device</h3><ul class="hist" id="hist"></ul></div>
+</section>
+</main>
+
+<main class="wrap" id="drill" hidden style="padding-top:6px">
+<style>
+#drill .card{display:grid;gap:16px}
+.how{color:var(--muted)}
+.claim{font-family:Domine,Georgia,serif;font-size:clamp(22px,5vw,30px);line-height:1.3;font-weight:700}
+.claimwho{font-size:14px;font-weight:800;color:var(--accent)}
+.timer{height:14px;border-radius:7px;background:var(--rule);overflow:hidden}
+.timer i{display:block;height:100%;width:100%;background:var(--scout);transform-origin:left;transform:scaleX(1)}
+.secs{font-size:22px;font-weight:800;color:var(--scout)}
+.possible{background:var(--scoutbg);border-radius:14px;padding:12px 14px;color:var(--scout);font-weight:700}
+details{border-top:2px solid var(--rule);padding-top:12px}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+</style>
+<section class="card" aria-labelledby="drillt">
+<h2 id="drillt" style="font-size:clamp(22px,5vw,28px);color:var(--accent)">Partner drill</h2>
+<p class="how">Partner A reads the card aloud. Partner B answers with a scout question before the time ends. Then swap.</p>
+<p class="claimwho" id="dwho"></p>
+<p class="claim" id="dclaim" aria-live="polite"></p>
+<div class="timer" aria-hidden="true"><i id="dbar"></i></div>
+<p class="secs" id="dsecs" aria-live="off">10 seconds</p>
+<div class="row"><button type="button" class="btn main" id="dstart">Start 10 seconds</button><button type="button" class="btn" id="dnext">Next card</button></div>
+<div><button type="button" class="btn" id="dshow">Show a possible answer</button></div>
+<p class="possible" id="dposs" hidden></p>
+<details><summary>Need help? The scout questions</summary><ol class="qlist" id="dqlist" style="margin-top:10px"></ol></details>
+</section>
+</main>
+
+<footer class="wrap">
+<p style="font-size:14px;color:var(--muted)">GEAP 103. The scout idea is from Julia Galef, <i>The Scout Mindset</i> (2021). Your answers stay on this device. The AI answers in the questions are examples.</p>
+</footer>
+
+<script>
+{
+const QS = ["“What are 3 problems with this? Be honest.”", "“How can I check this?”", "“Which part are you least sure about, and why?”", "“What’s the best reason not to do this?”", "Ask yourself: “Would I accept this from someone else?”"];
+// m: the scout question an item practises (1 to 5), or 0 for "check, then decide" (keeping an answer after checking it)
+const A = [
+  {id:"a1", m:1, k:"say", x:"“My app is perfect, right?”", a:"soldier", why:"It asks the AI to agree."},
+  {id:"a2", m:1, k:"say", x:"“What are 3 problems with my slides? Be honest.”", a:"scout", why:"It asks for problems."},
+  {id:"a3", m:1, k:"think", x:"My partner found a bug. Good, now I can fix it.", a:"scout", why:"A problem you find is one you can fix."},
+  {id:"a4", m:2, k:"think", x:"I won’t test it. The agent said it works.", a:"soldier", why:"“It works” is a claim. Test it."},
+  {id:"a5", m:2, k:"say", x:"“How can I check this date on the college website?”", a:"scout", why:"It asks how to check."},
+  {id:"a6", m:2, k:"think", x:"The video has a million views, so it must be true.", a:"soldier", why:"Views aren’t evidence."},
+  {id:"a7", m:3, k:"think", x:"The AI is unsure about the date. I’ll check the college website before I share it.", a:"scout", why:"You know what to check and where to look."},
+  {id:"a8", m:3, k:"think", x:"It sounded very sure, so I didn’t check.", a:"soldier", why:"Sounding sure isn’t being right."},
+  {id:"a9", m:4, k:"say", x:"“Tell me why my plan will work.”", a:"soldier", why:"It asks for one side only."},
+  {id:"a10", m:4, k:"say", x:"“What’s the best reason not to use this source?”", a:"scout", why:"It asks for the other side."},
+  {id:"a11", m:5, k:"think", x:"The AI agreed with my partner, not me. It’s probably broken.", a:"soldier", why:"You only doubt it when it disagrees with you."},
+  {id:"a12", m:5, k:"think", x:"If my partner’s app had this problem, I’d tell her. So I’ll fix mine.", a:"scout", why:"The same rule for you and for others."},
+  {id:"a13", m:5, k:"think", x:"My partner’s source is weak. I didn’t check mine.", a:"soldier", why:"Use the same rule for both."},
+  {id:"a14", m:0, k:"think", x:"I tested the AI’s fix three times. It worked. I’ll keep it.", a:"scout", why:"You checked, then decided."},
+  {id:"a15", m:0, k:"think", x:"My test passed, but AI is often wrong, so I won’t use its fix.", a:"soldier", why:"Ignoring good evidence is soldier thinking too."},
+  {id:"a16", m:0, k:"think", x:"I checked the dictionary. The AI was right, so I’ll use its word.", a:"scout", why:"The check agreed. Use it."}
+];
+// Best next step: o[0] is the scout answer; the others carry their own feedback. Shown in random order.
+const B = [
+  {id:"b1", m:2, w:"Copilot agent", x:"“Done! I fixed the bug and pushed the change.”", o:[["“How can I check this? Which file did you change?”"],["“Are you sure it worked?”","It will probably just say yes. Look on GitHub yourself."],["“Great! Now add a timer.”","You moved on without checking."]]},
+  {id:"b2", m:1, w:"AI", x:"“Your app is excellent! Students will love it.”", o:[["“What are 3 problems a B1 learner might have with it?”"],["“Thanks! What should I add next?”","First find what doesn’t work."],["“Can you make it even better?”","Better how? Find the problems first."]]},
+  {id:"b3", m:1, w:"Copilot agent", x:"“I finished the new menu.”", o:[["“What are 3 problems a new user might have with the menu?”"],["“Perfect. Push it.”","Look for problems before you push."],["“Make the menu blue.”","First check what’s there."]]},
+  {id:"b4", m:4, w:"AI", x:"“Adding a timer will make your game more fun.”", o:[["“What’s the best reason not to add a timer?”"],["“Great, add it now.”","Hear the other side first."],["“How long should the timer be?”","That assumes the timer is a good idea."]]},
+  {id:"b5", m:0, c:"The agent said, “I changed ‘Chek’ to ‘Check’ on the button.” You opened GitHub. The commit is there, and the button says “Check”.", o:[["“Thanks. I checked, and it works. I’ll keep it.”"],["“Are you sure? Check it again.”","You already checked. It works."],["“I’ll undo it. AI makes mistakes.”","The evidence says it’s right."]]},
+  {id:"b6", m:3, w:"AI", x:"“The library closes at 6 p.m. on Saturdays.”", o:[["“Which part are you least sure about, and why?”"],["“OK, I’ll tell my group.”","College facts change. Check first."],["“Can you say that more clearly?”","Clearer isn’t truer."]]},
+  {id:"b7", m:2, w:"AI", x:"“You can drop a course until the last week of term.”", o:[["“How can I check this? Which college page says it?”"],["“Great, I’ll wait.”","A wrong date could cost you. Check."],["“Explain it again.”","Ask for the source, not the same words."]]},
+  {id:"b8", m:0, c:"The AI was unsure about the date. You checked the college website, and it gives the same date.", o:[["“The website agrees. I’ll use this date.”"],["“The AI was unsure, so I won’t use the date.”","You checked. The website is the evidence."],["“I’ll ask three more AIs.”","The official page already answered it."]]},
+  {id:"b9", m:3, w:"AI", x:"“‘Informations’ is correct English.”", o:[["“Which part are you least sure about, and why? Where can I check the word?”"],["“OK, I’ll use it in my essay.”","Check grammar facts before you use them."],["“Thanks, you’re always right.”","Nobody is always right."]]},
+  {id:"b10", m:0, c:"The AI said, “‘Information’ is uncountable.” You checked your dictionary, and it agrees.", o:[["“Thanks. I’ll write ‘information’.”"],["“Give me three more sources.”","A small fact needs a small check."],["“I’ll keep ‘informations’.”","The evidence says you were wrong."]]},
+  {id:"b11", m:2, w:"AI", x:"“I corrected your paragraph. It’s perfect now.”", o:[["“Show me each change, so I can check it.”"],["“Perfect, thanks!”","See what changed first."],["“Did you fix everything?”","It will probably just say yes."]]},
+  {id:"b12", m:2, w:"AI", x:"“The word ‘actually’ means ‘now’.”", o:[["“How can I check this in a dictionary?”"],["“OK, I’ll use it that way.”","Check word meanings first."],["“Give me another word.”","You didn’t check the first one."]]},
+  {id:"b13", m:2, w:"A friend’s post", x:"“Drinking coffee makes you taller. A study says so.”", o:[["“Which study? How can I check it?”"],["“Wow, I’ll share it.”","Check before you share."],["“That’s wrong. Coffee is bad.”","That’s an opinion. Ask for the evidence."]]},
+  {id:"b14", m:3, w:"AI summary", x:"“Most Canadians speak French at home.”", o:[["“Which part are you least sure about, and why? What source did you use for that claim?”"],["“Interesting! I’ll put it in my slides.”","Check numbers before you use them."],["“Make it shorter.”","Shorter isn’t truer."]]},
+  {id:"b15", m:4, w:"A video", x:"“Phones in class always hurt learning.”", o:[["“What’s the best reason to think this is wrong?”"],["“I agree, so it’s true.”","Agreeing isn’t evidence."],["“Send me more videos like this.”","That gives you only one side."]]},
+  {id:"b16", m:1, w:"Your partner", x:"“Your instructions are hard to understand.”", o:[["“Which part is hard? Can you show me?”"],["“The AI wrote them, so they’re fine.”","Your partner is evidence too."],["“OK, I’ll rewrite all of them.”","Find the hard part first."]]},
+  {id:"b17", m:5, c:"Your partner’s slides have no sources. You told her to add some. Your slides have no sources either.", o:[["“I’ll add sources to mine too.”"],["“Mine are different.”","Use the same rule for both."],["“She should fix hers first.”","The same rule applies to you now."]]},
+  {id:"b18", m:4, w:"A group member", x:"“Let’s use dark blue for everything.”", o:[["“What’s the best reason not to use dark blue?”"],["“OK, let’s do it.”","Hear the other side first."],["“I hate blue.”","Give a reason, not a feeling."]]},
+  {id:"b19", m:0, c:"Your partner tested your new button on her phone. She found no problems.", o:[["“Great. I’ll keep it and write that in my Decision Log.”"],["“Please test it ten more times.”","One good test is enough here."],["“I’ll change it anyway.”","Changing it with no evidence is guessing."]]},
+  {id:"b20", m:2, w:"AI", x:"“Here’s a quote from Dr. Smith (2021) for your essay.”", o:[["“How can I check this quote? Give me the link.”"],["“Great, I’ll copy it.”","AI can invent quotes. Check."],["“Give me two more quotes.”","Check the first one first."]]},
+  {id:"b21", m:4, w:"AI", x:"“Online classes are better than classes on campus.”", o:[["“What’s the best reason someone would disagree?”"],["“Good, that’s my opinion too.”","Agreeing isn’t evidence."],["“Write my essay with that.”","Hear the other side first."]]},
+  {id:"b22", m:1, w:"AI", x:"“Your essay outline is excellent.”", o:[["“What’s the weakest part? Why?”"],["“I agree. I’m finished.”","Ask what could be better."],["“Make it longer.”","Longer isn’t better."]]},
+  {id:"b23", m:3, w:"AI", x:"“This website is a reliable source.”", o:[["“Which part are you least sure about, and why?”"],["“OK, I’ll use it.”","Check a source before you trust it."],["“Find me a website like it.”","You haven’t checked this one yet."]]},
+  {id:"b24", m:5, c:"You check your partner’s sources carefully, but you never check your own.", o:[["“I’ll check mine the same way.”"],["“Mine are probably fine.”","Probably isn’t checked."],["“Her sources are worse.”","That’s a different question."]]},
+  {id:"b25", m:0, c:"The AI gave you a link for its quote. You opened it. The quote is there, word for word.", o:[["“Good. I’ll use it and cite the page.”"],["“AI quotes are always fake. Delete it.”","You checked. It’s real."],["“I’ll ask the AI again.”","The page is better evidence than the AI."]]},
+  {id:"b26", m:3, w:"Copilot agent", x:"“This code will work on every phone.”", o:[["“Which phones are you least sure about? How can I test the code on them?”"],["“Great!”","“Every” is a big claim. Check."],["“Make it work on watches too.”","Check the first claim first."]]}
+];
+// Rewrite: the student writes a scout version, then compares it with two good answers.
+const R = [
+  {id:"r1", m:1, c:"You finished your slides. You want the AI’s opinion.", x:"“My slides are great, right?”", models:["“What are 3 problems with my slides? Be honest.”","“What would confuse my classmates in these slides?”"], self:"Does yours ask for problems?"},
+  {id:"r2", m:2, c:"Copilot says, “I updated your word list.”", x:"“Thanks!”", models:["“How can I check this? Which file did you change?”","“Show me the commit, so I can check it.”"], self:"Does yours ask how to check, or what changed?"},
+  {id:"r3", m:3, c:"The AI says, “The exam is on Friday.”", x:"“OK.”", models:["“Which part are you least sure about, and why?”","“Are you unsure about the date? Where can I check it?”"], self:"Does yours ask what the AI is unsure about or where to check?"},
+  {id:"r4", m:4, c:"You plan to make your app only in English.", x:"“Tell me why this is a good idea.”", models:["“What’s the best reason not to do this?”","“Why might some users not like this?”"], self:"Does yours ask for the other side?"},
+  {id:"r5", m:5, c:"You told your partner, “Your app needs instructions.” Your app has none.", x:"Mine is fine.", think:true, models:["“Would I accept this from someone else?”","“My partner needs instructions, so I do too.”"], self:"Does yours use the same rule for both?"},
+  {id:"r6", m:1, c:"Your Decision Log entry is done.", x:"“Is my Decision Log good?”", models:["“What’s the weakest part of my Decision Log? Why?”","“What are 3 problems with my Decision Log?”"], self:"Does yours ask for problems?"},
+  {id:"r7", m:2, c:"A classmate says, “The project is due Monday.”", x:"“OK, thanks!”", models:["“How can I check this? Is it on Blackboard?”","“Where did you hear that?”"], self:"Does yours ask how to check?"},
+  {id:"r8", m:3, c:"The AI translates a sentence for your app.", x:"“Perfect.”", models:["“Which part of this translation are you least sure about, and why?”","“Which words were hardest to translate? How can I check them?”"], self:"Does yours ask what the AI is unsure about or how to check?"}
+];
+
+const $ = id => document.getElementById(id);
+const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get: (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const HKEY = "geap103-scout-practice-v1", SKEY = "geap103-scout-seen-v2", LKEY = "geap103-scout-level";
+const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const daysAgo = s => Math.round((parse(today()) - parse(s)) / 86400000);
+const nice = d => d.toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric" });
+
+let level = 3, mode = "practice", round = [], i = 0, results = [], saved = false;
+
+// Prefer items seen longest ago (never seen first), then vary the scout question within the round.
+function pick(pool, n, nAcc) {
+  const seen = store.get(SKEY, {});
+  const ok = pool.filter(q => q.m <= level);
+  const stale = arr => shuffle(arr).sort((p, q) => (seen[p.id] || 0) - (seen[q.id] || 0));
+  const out = stale(ok.filter(q => q.m === 0)).slice(0, nAcc);
+  const used = new Set(out.map(q => q.m));
+  let rest = stale(ok.filter(q => !out.includes(q)));
+  while (out.length < n && rest.length) {
+    const unseen = rest.filter(q => !seen[q.id]), from = unseen.length ? unseen : rest;
+    const fresh = from.find(q => !used.has(q.m)) || from.at(0);
+    out.push(fresh); used.add(fresh.m); rest = rest.filter(q => q !== fresh);
+  }
+  return out;
+}
+
+function build() {
+  const pools = { A: pick(A, 3, 1), B: pick(B, 5, 1), R: pick(R, 2, 0) };
+  const total = pools.A.length + pools.B.length + pools.R.length, out = []; let last = "";
+  while (out.length < total) {
+    const types = Object.keys(pools).filter(t => pools[t].length);
+    let choose = types.filter(t => t !== last); if (!choose.length) choose = types;
+    const weighted = []; choose.forEach(t => { for (let n = 0; n < pools[t].length; n++) weighted.push(t); });
+    const t = weighted[Math.floor(Math.random() * weighted.length)];
+    out.push(Object.assign({ t }, pools[t].pop())); last = t;
+  }
+  return out;
+}
+
+function trail() {
+  $("trail").innerHTML = round.map((q, n) => {
+    const r = results[n]; const cls = r === true ? "ok" : r === false ? "no" : n === i ? "now" : "";
+    return '<span class="dot ' + cls + '">' + (r === true ? "✓" : r === false ? "✗" : "") + "</span>";
+  }).join("");
+  $("count").textContent = "Question " + Math.min(i + 1, round.length) + " of " + round.length;
+}
+
+function bubble(cls, who, text) {
+  const b = document.createElement("div"); b.className = "bubble " + cls;
+  if (who) { const w = document.createElement("span"); w.className = "who"; w.textContent = who; b.appendChild(w); }
+  b.appendChild(document.createTextNode(text)); return b;
+}
+
+function optionButton(label, ok, why) {
+  const b = document.createElement("button"); b.className = "opt"; b.type = "button";
+  const s = document.createElement("span"); s.textContent = label; b.appendChild(s);
+  const m = document.createElement("span"); m.className = "mk"; b.appendChild(m);
+  b.dataset.ok = ok ? "1" : "0"; if (why) b.dataset.why = why;
+  b.addEventListener("click", () => answer(b)); return b;
+}
+
+function show(focus) {
+  const q = round[i]; trail();
+  $("fb").hidden = true; $("next").hidden = true; $("ctx").hidden = true; $("write").hidden = true; $("modelBox").hidden = true;
+  const bx = $("bubble"); bx.innerHTML = ""; const op = $("opts"); op.innerHTML = ""; op.className = "opts";
+  if (q.c) { $("ctx").textContent = q.c; $("ctx").hidden = false; }
+  if (q.t === "A") {
+    $("kind").textContent = "Scout or soldier?";
+    $("ask").textContent = q.k === "say" ? "You say this to the AI. Scout or soldier?" : "You think this. Scout or soldier?";
+    bx.appendChild(bubble(q.k === "say" ? "say" : "think", q.k === "say" ? "You, to the AI" : "You think", q.x));
+    op.className = "opts two";
+    op.appendChild(optionButton("Scout", q.a === "scout"));
+    op.appendChild(optionButton("Soldier", q.a === "soldier"));
+  } else if (q.t === "B") {
+    $("kind").textContent = "Best next step";
+    $("ask").textContent = "What’s the best thing to say or do next?";
+    if (q.x) bx.appendChild(bubble("ai", /AI|agent/.test(q.w) ? q.w + " · example" : q.w, q.x));
+    shuffle(q.o.map(([t, why], n) => [t, n === 0, why])).forEach(([t, ok, why]) => op.appendChild(optionButton(t, ok, why)));
+  } else {
+    $("kind").textContent = "Rewrite it";
+    $("ask").textContent = q.think ? "Change this thought into a scout thought." : "Rewrite this as a scout question.";
+    bx.appendChild(bubble("soldier", q.think ? "Soldier thought" : "Soldier version", q.x));
+    $("mine").value = ""; $("writeHint").textContent = "Write it first. Then compare."; $("write").hidden = false; $("compare").hidden = false;
+    $("models").innerHTML = ""; q.models.forEach(t => { const li = document.createElement("li"); li.textContent = t; $("models").appendChild(li); });
+    $("selfq").textContent = q.self;
+  }
+  if (focus) $("ask").focus({ preventScroll: true });
+}
+
+function feedback(ok, head, text) {
+  const fb = $("fb"); fb.className = "fb " + (ok ? "good" : "bad"); fb.innerHTML = "";
+  const h = document.createElement("b"); h.textContent = head; fb.appendChild(h);
+  if (text) fb.appendChild(document.createTextNode(" " + text));
+  fb.hidden = false;
+}
+
+function finishItem(ok) {
+  results[i] = ok;
+  const seen = store.get(SKEY, {}); seen[round[i].id] = Date.now(); store.set(SKEY, seen);
+  $("next").textContent = i === round.length - 1 ? "See my score" : "Next question";
+  $("next").hidden = false; trail(); $("next").focus({ preventScroll: true });
+}
+
+function answer(btn) {
+  const q = round[i], ok = btn.dataset.ok === "1";
+  [...$("opts").children].forEach(b => {
+    b.disabled = true;
+    if (b.dataset.ok === "1") { b.classList.add("right"); b.querySelector(".mk").textContent = "✓ right"; }
+    else if (b === btn) { b.classList.add("wrong"); b.querySelector(".mk").textContent = "✗ your answer"; }
+  });
+  if (q.t === "A") feedback(ok, ok ? "Yes." : "Not quite: it’s " + q.a + ".", q.why);
+  else feedback(ok, ok ? "Yes." : "Not quite.", ok ? "" : btn.dataset.why);
+  finishItem(ok);
+}
+
+$("compare").addEventListener("click", () => {
+  if ($("mine").value.trim().length < 5) { $("writeHint").textContent = "Write your version first. A short question is fine."; $("mine").focus(); return; }
+  $("modelBox").hidden = false; $("compare").hidden = true; $("yes").disabled = false; $("notyet").disabled = false;
+});
+$("yes").addEventListener("click", () => { $("yes").disabled = $("notyet").disabled = true; feedback(true, "Good.", "Say it aloud once."); finishItem(true); });
+$("notyet").addEventListener("click", () => { $("yes").disabled = $("notyet").disabled = true; feedback(false, "That’s OK.", "Say one of the good answers aloud."); finishItem(false); });
+
+function renderQList(el) {
+  el.innerHTML = "";
+  QS.slice(0, level).forEach(t => { const li = document.createElement("li"); li.textContent = t; el.appendChild(li); });
+  const r = document.createElement("li"); r.className = "rule"; r.textContent = "Then: check, then decide. Sometimes you keep the answer, sometimes you don’t."; el.appendChild(r);
+}
+
+function finish() {
+  $("qcard").hidden = true; $("trail").parentElement.hidden = true; $("done").hidden = false;
+  const s = results.filter(Boolean).length;
+  $("score").textContent = "You got " + s + " of " + round.length + ".";
+  $("scoremsg").textContent = s >= round.length - 1 ? "Excellent scouting." : s >= round.length - 3 ? "Good work. Practise again in 2 days." : "A good start. Practise again in 2 days: it gets easier.";
+  $("recall").innerHTML = Array.from({ length: level }, (_, n) => '<li><input aria-label="Question ' + (n + 1) + '" autocomplete="off"></li>').join("");
+  renderQList($("qlist"));
+  $("nums").innerHTML = Array.from({ length: level + 1 }, (_, n) => '<button type="button" aria-pressed="false">' + n + "</button>").join("");
+  [...$("nums").children].forEach((b, n) => b.addEventListener("click", () => selfScore(b, n)));
+  $("qBox").hidden = true; $("reveal").hidden = false; $("nexttime").textContent = ""; saved = false;
+  showHistory(); $("donet").focus();
+}
+
+function selfScore(b, n) {
+  [...$("nums").children].forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  const h = store.get(HKEY, []); const rec = { d: today(), s: results.filter(Boolean).length, n: round.length, r: n, lv: level };
+  if (saved) h[h.length - 1] = rec; else h.push(rec);
+  store.set(HKEY, h); saved = true;
+  const gap = h.length === 1 ? 2 : h.length === 2 ? 7 : 14; const d = parse(today()); d.setDate(d.getDate() + gap);
+  $("nexttime").textContent = (n < level ? "Read the questions again, close them, and say them aloud. " : "Great memory. ") + "Next practice: " + nice(d) + ".";
+  showHistory();
+}
+
+function showHistory() {
+  const h = store.get(HKEY, []); $("histBox").hidden = !h.length; $("hist").innerHTML = "";
+  h.slice(-6).reverse().forEach(r => {
+    const li = document.createElement("li");
+    li.textContent = nice(parse(r.d)) + ": " + r.s + " of " + r.n + " right, " + r.r + " of " + (r.lv || 5) + " questions remembered";
+    $("hist").appendChild(li);
+  });
+  const last = h.at(-1);
+  if (last) { const n = daysAgo(last.d); $("last").textContent = "Last practice: " + (n === 0 ? "today." : n === 1 ? "yesterday." : n + " days ago."); }
+}
+
+function start() {
+  round = build(); i = 0; results = [];
+  $("done").hidden = true; $("qcard").hidden = false; $("trail").parentElement.hidden = false;
+  show(false);
+}
+
+// Partner drill: claims from the best-next-step questions, at the chosen level.
+let cards = [], card = null, timer = null;
+function nextCard() {
+  stopTimer();
+  if (!cards.length) cards = shuffle(B.filter(q => q.x && q.m <= level));
+  card = cards.pop();
+  $("dwho").textContent = /AI|agent/.test(card.w) ? card.w + " says:" : card.w + ":";
+  $("dclaim").textContent = card.x; $("dposs").hidden = true; $("dposs").textContent = "One possible answer: " + card.o.at(0).at(0);
+  $("dsecs").textContent = "10 seconds"; $("dbar").style.transition = "none"; $("dbar").style.transform = "scaleX(1)";
+}
+function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+function startTimer() {
+  stopTimer(); let left = 10; const bar = $("dbar");
+  bar.style.transition = "none"; bar.style.transform = "scaleX(1)"; void bar.offsetWidth;
+  bar.style.transition = "transform 10s linear"; bar.style.transform = "scaleX(0)";
+  $("dsecs").textContent = "10 seconds";
+  timer = setInterval(() => { left--; $("dsecs").textContent = left > 0 ? left + " seconds" : "Time! Now swap."; if (left <= 0) stopTimer(); }, 1000);
+}
+$("dstart").addEventListener("click", startTimer);
+$("dnext").addEventListener("click", nextCard);
+$("dshow").addEventListener("click", () => { $("dposs").hidden = false; });
+
+// Mode and level, from the address (#practice-3, #practice-5, #drill-3, #drill-5) or the last choice on this device.
+function apply(m, lv, push) {
+  mode = m; level = lv; store.set(LKEY, lv);
+  $("mPractice").setAttribute("aria-pressed", String(m === "practice")); $("mDrill").setAttribute("aria-pressed", String(m === "drill"));
+  $("l3").setAttribute("aria-pressed", String(lv === 3)); $("l5").setAttribute("aria-pressed", String(lv === 5));
+  $("practice").hidden = m !== "practice"; $("drill").hidden = m !== "drill";
+  if (push) { try { history_replace("#" + m + "-" + lv); } catch (e) {} }
+  renderQList($("dqlist")); cards = [];
+  if (m === "practice") start(); else { stopTimer(); nextCard(); }
+}
+function history_replace(h) { if (location.hash !== h) window.history.replaceState(null, "", h); }
+function fromHash() {
+  const hm = (location.hash || "").match(/^#(practice|drill)-(3|5)$/);
+  if (hm) return [hm[1], Number(hm[2])];
+  return ["practice", store.get(LKEY, 3) === 5 ? 5 : 3];
+}
+$("mPractice").addEventListener("click", () => apply("practice", level, true));
+$("mDrill").addEventListener("click", () => apply("drill", level, true));
+$("l3").addEventListener("click", () => apply(mode, 3, true));
+$("l5").addEventListener("click", () => apply(mode, 5, true));
+$("next").addEventListener("click", () => { if (i < round.length - 1) { i++; show(true); } else finish(); });
+$("reveal").addEventListener("click", () => { $("qBox").hidden = false; $("reveal").hidden = true; $("qlist").scrollIntoView({ behavior: "smooth", block: "start" }); });
+$("again").addEventListener("click", () => { start(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+window.addEventListener("hashchange", () => { const [m, lv] = fromHash(); apply(m, lv, false); });
+showHistory();
+const [m0, lv0] = fromHash(); apply(m0, lv0, false);
+}
+</script>
+</body>
+</html>

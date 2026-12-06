@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -1054,6 +1055,7 @@ Examples and their classifications
          └─ Direct object · gap   —ᵢ</code></pre></details>
 
 <p>In <em>the report <span class="constituent-bracket">[</span>that Amy filed <span class="gap" role="img" aria-label="gap"></span> without reading <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the gap after <em>filed</em> is available independently. The gap after <em>reading</em> is inside an adjunct. It can alternate with an overt pronoun in <em>the report <span class="constituent-bracket">[</span>that Amy filed <span class="gap" role="img" aria-label="gap"></span> without reading it<span class="constituent-bracket">]</span></em>. On the reading where <em>reading</em> means reading this report, the extra gap is called <strong>parasitic</strong>. With an ordinary expressed object, <em>Amy filed the report without reading it</em> is possible. Without the pronoun, <em>Amy filed the report without reading</em> can simply mean she did no reading and gives much weaker grounds for a syntactic object gap.</p>
+<p>The position of the gaps matters. In Falk’s <em><span class="judgement star">*</span>Which articles <span class="gap" role="img" aria-label="gap"></span> got filed without you reading <span class="gap" role="img" aria-label="gap"></span>?</em>, the first gap is the subject within the interrogative nucleus. It fails to license an object gap within the following adjunct. An adjunct placed before the subject gap can contain a parasitic gap, as in <em>a man who, whenever I meet <span class="gap" role="img" aria-label="gap"></span>, <span class="gap" role="img" aria-label="gap"></span> looks old</em>. Here <em>who</em> links to the subject gap before <em>looks</em>, and the additional gap is the object within the VP headed by <em>meet</em>. <a href="https://typo.uni-konstanz.de/lfg-proceedings/LFGprocCSLI/LFG11/papers/lfg11falk.pdf">Falk 2011, §3.1, (9b) and (17)</a></p>
 <p>Two gaps can also have different antecedents. In <em>Which instrumentᵢ is this tuneⱼ easy <span class="constituent-bracket">[</span>to play <span class="gap" role="img" aria-label="gap"></span>ⱼ on <span class="gap" role="img" aria-label="gap"></span>ᵢ<span class="constituent-bracket">]</span>?</em>, <em>this tune</em> supplies the object within the VP headed by <em>play</em> within the hollow infinitival. The interrogative phrase <em>which instrument</em> is linked to the complement within the PP headed by <em>on</em>. The two links are nested. Reversing instrument and tune, as in <em><span class="judgement star">*</span>Which tuneᵢ is this instrumentⱼ easy <span class="constituent-bracket">[</span>to play <span class="gap" role="img" aria-label="gap"></span>ᵢ on <span class="gap" role="img" aria-label="gap"></span>ⱼ<span class="constituent-bracket">]</span>?</em>, crosses the links and degrades the example. <a href="https://doi.org/10.1017/9781316423530.013">Huddleston et al.&nbsp;2002, ch.&nbsp;12, §§7.4–7.5</a></p>
 <h3 id="parasitic-gap-diagnostics">6.5 Separating a second dependency from an omitted object</h3>
 <div class="tree-comparison">
@@ -1346,6 +1348,8 @@ Examples and their classifications
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -753,7 +754,7 @@ Examples and their classifications
             ├─ Modifier · AdjP (compound)   two-day
             └─ Head · N   permit</code></pre></details>
 
-<p><em>Two-day</em> includes singular <em>day</em>. <em>The permit lasts two days</em> has a measure NP, with plural <em>days</em>. The mark makes the intended construction visible in front of the noun. In digital text a <strong>soft hyphen</strong> or automatic line break may provide possible division of a word across two lines. A <strong>hard hyphen</strong> belongs to the displayed spelling even when the word stays on one line. At the end of a line they may look the same. A search or quotation that preserves the entered characters can retain a different distinction from a plain display. <a href="word-formation.html#compounds">Chapter 19, compounds</a></p>
+<p><em>Two-day</em> includes singular <em>day</em>. <em>The permit lasts two days</em> has a measure NP, with plural <em>days</em>. The mark makes the intended construction visible in front of the noun. In digital text a <strong>soft hyphen</strong> is an invisible character marking a possible break inside a word. A writer can insert one explicitly. A layout program can also find a break by applying its own hyphenation rules. <a href="https://www.unicode.org/reports/tr14/#Use_of_Soft_Hyphen">Unicode Standard Annex #14, use of soft hyphen</a> A <strong>hard hyphen</strong> belongs to the displayed spelling even when the word stays on one line. At the end of a line they may look the same. A search or quotation that preserves the entered characters can retain a different distinction from a plain display. <a href="word-formation.html#compounds">Chapter 19, compounds</a></p>
 <h3 id="apostrophes-reductions-and-abbreviations">5.4 Apostrophes, reductions and abbreviations</h3>
 <p>The sequence <em>Amy’s</em> can be genitive in <em>Amy’s keys</em>, copula plus subject in <em>Amy’s ready</em>, or perfect auxiliary plus subject in <em>Amy’s left</em>. Examine what follows and what kind of constituent is needed. In <em>The person next door’s key</em>, the genitive mark attaches graphically to the last word of a larger NP. The person provides the possessor, and the door does not. <em>The key’s</em> can also be an independent genitive, as in <em>My key’s handle curves and the other key’s doesn’t</em>. Compare <em>The key’s bent</em>, where the apostrophe is part of reduced auxiliary spelling. <a href="inflection.html#number-and-case">Chapter 18, case</a></p>
 <p>A period in an abbreviation can be adjacent to another punctuation mark if the latter serves a separate boundary, as in <em>Was Dr.&nbsp;Chi present?</em> At the end of <em>The office contacted Lee and Co.</em> the single dot closes the abbreviation and the sentence. Some styles omit abbreviation dots in such titles, and title spacing and capitalisation vary. In specialised texts symbols and abbreviations can have conventions of their own. <em>kg</em> is a unit symbol, whereas <em>Wed.</em> can abbreviate a calendar label. A slash can mark alternation, a ratio or a line division. Compare <em>two teams/day</em>, <em>yes/no</em> and a slash used to preserve lineation in a running quotation. Identifying the type of expression is more reliable than assigning one reading to the mark.</p>
@@ -968,6 +969,8 @@ Examples and their classifications
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

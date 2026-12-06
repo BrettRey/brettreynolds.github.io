@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -828,7 +829,7 @@ Here the branches give uses, including the marker function shared by two categor
 </div>
 </figure>
 <h3 id="bases-of-grouping">1.7 What groups can be based on</h3>
-<p>A label earns its place by telling us something about an expression. For instance, enough evidence to identify a phrase as an NP also tells us it can fill direct-object position within a VP. If it actually functions as subject in a clause, its number can help predict the verb form, as in <em>the gate opens</em> and <em>the gates open</em>. Other groupings can concern a lexeme, a form, a particular use, or a construction. To use any label, ask what it applies to, what the members share, and what else membership lets us infer.</p>
+<p>Identifying an expression’s category tells us which functions to consider. An NP is a possible realisation of direct-object function within a VP. The construction and the form of the NP also matter. Compare <em>Amy saw her</em> with <em><span class="judgement star">*</span>Amy saw she</em>. When an NP functions as subject in a clause, its number can help predict the verb form, as in <em>the gate opens</em> and <em>the gates open</em>. Other groupings can concern a lexeme, a form, a particular use, or a construction. To use any label, ask what it applies to, what the members share, and what else membership lets us infer.</p>
 <details class="chapter-table">
 <summary>
 Groupings of lexemes, forms, phrases and constructions
@@ -1134,7 +1135,7 @@ Long passive
 <h3 id="groupings-across-categories">1.9 Further groupings across categories</h3>
 <p><strong>Interrogative expressions.</strong> The pronoun <em>who</em>, the determinative <em>which</em> in <em>which key</em>, and the preposition <em>where</em> can each supply the interrogative element of a phrase. Look for the information that would settle the question. <em>Where did Amy wait?</em> calls for a location. In <em>the room where Amy waited</em>, the same preposition supplies a relative element, and <em>the room</em> identifies the location. <a href="clause-type.html#choosing-an-interrogative-word">Chapter 10</a></p>
 <p><strong>Negative expressions.</strong> <em>Not</em>, <em>never</em>, and <em>no</em> can each contribute negation. How far does its scope extend? Compare <em>Amy closed no gates, did she?</em> with <em>Amy closed the gate for no good reason, didn’t she?</em> In both, <em>no</em> is a determinative functioning as determiner within an NP. In the second, the negation is confined to the reason. The tags help distinguish the polarity of the two clauses. <a href="negation.html#subclausal-negation">Chapter 9</a></p>
-<p><strong>Anaphoric and deictic uses.</strong> In <em>Amy opened the gate, and Dev did so an hour later</em>, the AdvP <em>so</em> recovers a predication. In <em>Amy found the key and tested it</em>, the NP <em>it</em> picks out the key mentioned earlier. In <em>I’ll leave the key here tomorrow</em>, <em>I</em>, <em>here</em>, and <em>tomorrow</em> ask the reader to recover person, place, and day from the circumstances of utterance. One form can support both kinds of use. <em>There</em> may pick up a previously mentioned location or be interpreted from a pointing gesture. <a href="deixis-and-anaphora.html#deixis-and-reference">Chapter 17</a></p>
+<p><strong>Anaphoric and deictic uses.</strong> In <em>Amy opened the gate, and Dev did so an hour later</em>, the AdvP <em>so</em> recovers a predication. In <em>Amy found the key and tested it</em>, the NP <em>it</em> picks out the key mentioned earlier. In <em>I’ll leave the key here tomorrow</em>, the pronoun <em>I</em>, the preposition <em>here</em>, and the noun <em>tomorrow</em> identify person, place, and day from the circumstances of utterance. One form can support both kinds of use. <em>There</em> may pick up a previously mentioned location or be interpreted from a pointing gesture. <a href="noun-phrases.html#deictic-temporal-nouns">Chapter 5, deictic temporal nouns</a> · <a href="deixis-and-anaphora.html#deixis-and-reference">Chapter 17</a></p>
 <p><strong>Quantification.</strong> <em>Every</em> in <em>every key</em> ranges over individual keys. <em>Over 100</em> in <em>over 100 people</em> gives a lower bound on the count. The DP <em>every</em> and the PP <em>over 100</em> both function as determiner within an NP. An NP can also express quantity as a whole, as in <em>a number of keys</em>. The grouping leads us to ask what is being counted or measured and how the amount is specified. <a href="clause-patterns.html#what-can-function-as-subject">Chapter 4</a> · <a href="noun-phrases.html#quantificational-agreement">Chapter 5</a></p>
 <p><strong>Signals of contrast or concession.</strong> Amy checked the gate and Dev found it unlocked. A speaker can present the second event as contrary to expectation using <em>but</em>, <em>however</em>, or <em>although</em>. A check on the syntax is where each can go. <em>But</em> marks a coordinate, <em>however</em> can occur within the second clause as in <em>Dev, however, found it unlocked</em>, and <em>although</em> heads the concessive PP in <em>Although Amy checked the gate, Dev found it unlocked</em>. <a href="adjuncts.html#concessive-adjuncts">Chapter 8</a> · <a href="coordination-and-supplementation.html#coordinators">Chapter 15</a></p>
 <figure class="grammar-map" id="map-of-cross-category-groupings" aria-labelledby="caption-cross-category-groupings">
@@ -1193,13 +1194,13 @@ Expressions anchored to the situation
 </p>
 <ul class="map-branches" role="list">
 <li>
-<em>I</em> · NP identifying the speaker
+<em>I</em> · NP headed by a personal pronoun
 </li>
 <li>
 <em>here</em> · PP identifying a place
 </li>
 <li>
-<em>tomorrow</em> · NP identifying a day
+<em>tomorrow</em> · NP headed by a deictic temporal noun
 </li>
 </ul>
 </div>
@@ -1785,6 +1786,8 @@ All examples and their classifications
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -401,6 +402,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p><em>Smaller/smallest</em> are forms of <em>small</em>. <em>More reliable/most reliable</em> use a separate degree expression. <em>Better/best</em> are irregular forms associated with <em>good</em> or <em>well</em>. There is overlap for some adjectives, as with <em>simpler</em> and <em>more simple</em>. The analytic option can also help coordinate comparisons, as in <em>more compact and more reliable</em>.</p>
 <p>In <em>more keys</em>, <em>more</em> expresses quantity and can be contrasted with <em>fewer</em>. In <em>more reliable</em>, it modifies the adjective’s degree. Compare <em>more of the keys</em>, where the quantity expression can occur without a following head noun. <em>Most of the keys</em> can mean a majority. <em>The most reliable key</em> picks out a highest rank on a scale. <a href="noun-phrases.html">Chapter 5</a> · <a href="inflection.html#degree-inflection">Chapter 18</a></p>
 <p>In <em>more keys</em> the determinative heads a DP supplying the determiner within the NP. <em>More</em> is a comparative shape for both <em>many</em> and <em>much</em>. Compare <em>more keys</em> and <em>more time</em>, where what increases is a count or an amount. In <em>a more reliable key</em> the adverb heads an AdvP in modifier function within the AdjP <em>more reliable</em>. The determiner <em>a</em> still belongs to the NP, and the adjective supplies the scale. <em>Dev checks more carefully</em> has the adverb again, within a larger AdvP. <em>A slightly more reliable key</em> keeps the analytic comparison and grades the difference.</p>
+<p>The count and amount uses can take different degree modifiers. <em>Many more keys</em> and <em>many fewer keys</em> specify a large difference in counts. <em>Much more time</em> specifies a large difference in amount.</p>
 <p><em>Less time</em> and <em>the least time</em> can compare amounts. <em>Less reliable</em> and <em>least reliably</em> compare degrees of a property or manner. <em>A lesser risk</em> has an adjective with a restricted attributive distribution, alongside the freely predicative <em>The risk is lower</em>. <em>Lesser</em> cannot substitute for the analytic modifier in <em>less reliable</em>. Inspecting the whole phrase helps distinguish comparison in the nominal system from comparison within an adjective or adverb phrase. <a href="adjectives-and-adverbs.html#adjective-degree-diagnostics">Chapter 6, degree and category</a></p>
 <h3 id="terms-and-standards">1.3 The two terms, the scale, and the standard</h3>
 <table>
@@ -1209,6 +1211,8 @@ AdjP (second part)
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

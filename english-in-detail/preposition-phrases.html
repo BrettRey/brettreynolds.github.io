@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -685,7 +686,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 ├─ Head · P   in
 └─ Complement · AdjP   brief</code></pre></details>
 
-<p>The fixed phrase expresses brevity. Other combinations with adjective complements include <em>in full</em>, <em>in vain</em> and <em>for free</em>. In <em>Amy got the ticket for free</em>, <em>free</em> is predicated of the ticket. Compare <em>Amy tried in vain to get a ticket</em>, where <em>in vain</em> describes the unsuccessful attempt. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/prepositions-and-preposition-phrases/D221A6D4758C93725073F22AD00F0AB0">Pullum and Huddleston 2002, §3</a></p>
+<p>The fixed phrase expresses brevity. Other combinations with adjective complements include <em>in full</em>, <em>in vain</em> and <em>for free</em>. In <em>Amy got the ticket for free</em>, <em>free</em> can be understood of the ticket. In <em>Amy works for free</em>, the PP functions as an adjunct within the VP and means ‘without payment’. The activity is unpaid, and the adjective has no separate syntactic predicand. Compare <em>Amy tried in vain to get a ticket</em>, where <em>in vain</em> describes the unsuccessful attempt. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/prepositions-and-preposition-phrases/D221A6D4758C93725073F22AD00F0AB0">Pullum and Huddleston 2002, §3</a></p>
 <h2 id="preposition-position"><span class="secno">4 </span>The position of the complement</h2>
 <h3 id="preposition-stranding">4.1 Stranding and carrying the PP forward</h3>
 <p>Amy interviewed someone, and Dev wants the person’s name. He can ask either question below. The position of <em>to</em> is the main difference.</p>
@@ -1587,7 +1588,7 @@ Examples and their classifications
 
 </div>
 <p>In <a class="ref" href="#ex-7.6a">[7.6a]</a>, individual trees locate the space between them. In <a class="ref" href="#ex-7.6b">[7.6b]</a>, the trees as a group mark out the area where the tent is to be found. If two birches stand close to either side of the tent in a larger grove, both descriptions can apply. With three named landmarks, <em>between the library, the fountain and the clock tower</em> can locate something inside the area they delimit. The number of landmarks therefore doesn’t supply a rule for choosing the preposition.</p>
-<p>A singular collective NP is possible with <em>among</em>, as in <em>among the crowd</em>. It identifies a group without listing its members. The singular in <em>between each visit</em> is different. It is understood to identify successive pairs of visits, so an interval can be located between the members of each pair. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/prepositions-and-preposition-phrases/D221A6D4758C93725073F22AD00F0AB0">Pullum and Huddleston 2002, §5.1(a)</a></p>
+<p>A singular collective NP is possible with <em>among</em>, as in <em>among the crowd</em>. It identifies a group without listing its members. <em>Between</em> also allows some collective NPs when the relation concerns their members individually. In <em>a disagreement between the couple</em>, the two people stand on different sides of the disagreement. The singular in <em>between each visit</em> is different. It is understood to identify successive pairs of visits, so an interval can be located between the members of each pair. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/prepositions-and-preposition-phrases/D221A6D4758C93725073F22AD00F0AB0">Pullum and Huddleston 2002, §5.1(a)</a></p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
@@ -1768,6 +1769,8 @@ Examples and their classifications
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

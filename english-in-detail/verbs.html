@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -603,7 +604,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </colgroup>
 <thead>
 <tr>
-<th>Available slot</th>
+<th>Auxiliary</th>
 <th>Selects</th>
 <th>What can immediately follow</th>
 </tr>
@@ -631,7 +632,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </tr>
 </tbody>
 </table>
-<p>The slots can be left empty. <em>The totals may have been being recalculated</em> fills all four. It demands several auxiliary decisions before the listener reaches <em>recalculated</em>. <em>They may still have been recalculating the totals</em> gives much the same conjecture with an active VP and the actor available as subject. A heavy sequence can be difficult to process even when each selection is licensed.</p>
+<p>The four auxiliaries occur in this order when all are present. Each selects the form of the verb that follows it. <em>The totals may have been being recalculated</em> contains all four. <em>They may still have been recalculating the totals</em> makes much the same conjecture with an active VP, three auxiliaries, and a subject that identifies the actor.</p>
 <p>Supportive <em>do</em> appears with a lexical verb when the construction requires a primary auxiliary. In <em>Did Dev check?</em>, the preterite is on <em>did</em>, leaving <em>check</em> plain. <em><span class="judgement star">*</span>Did Dev checked?</em> attempts to use a preterite in the complement within the VP headed by <em>do</em>. With an available primary auxiliary, inversion uses that auxiliary: <em>Has Dev checked?</em>, <em><span class="judgement star">*</span>Does Dev have checked?</em> Negative imperatives differ. In <em>Don’t be checking the latch while they’re painting it</em>, <em>do</em> co-occurs with progressive <em>be</em> in the lower clause. <a href="negation.html#verbal-negation">Chapter 9, verbal negation</a> · <a href="clause-type.html">Chapter 10, clause type</a></p>
 <p>The auxiliary may remain when its complement is recovered from preceding text. <em>Amy hadn’t checked the rear gate, but Dev had</em> places the polarity difference on the auxiliaries. The repeated material need not be pronounced. Compare the lexical <em>do</em> of <em>Dev did the paperwork</em>, which takes an NP, and supportive <em>do</em> in <em>Amy checked the rear gate, but Dev didn’t</em>. <a href="deixis-and-anaphora.html">Chapter 17</a></p>
 <h3 id="marginal-auxiliaries">2.5 Lexical uses, marginal auxiliaries and variation</h3>
@@ -658,6 +659,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 </div>
 <p>Both versions allow staying. Only <a class="ref" href="#ex-verb-2.4a">[2.4a]</a> has auxiliary <em>need</em>. The question <em>Need I leave?</em> displays the same auxiliary use in a non-affirmative environment. An ordinary affirmative assertion uses lexical <em>need</em> with <em>to</em>, as in <em>Amy needs to leave</em>. Auxiliary <em>dare</em> also occurs in questions and negatives. Compare <em>Dare Amy object?</em> and <em>Does Amy dare <span class="constituent-bracket">(</span>to<span class="constituent-bracket">)</span> object?</em> The option without <em>to</em> in the second example still has supportive <em>do</em>.</p>
+<p>Two restricted affirmative uses are <em>I dare say you’re right</em> and <em>All you need do is ask</em>. In both, the verb following <em>dare</em> or <em>need</em> is plain and occurs without <em>to</em>. Compare ordinary affirmative <em>Amy needs to ask</em>, with a lexical verb and an infinitival with <em>to</em>.</p>
 <table>
 <colgroup>
 <col style="width: 50%">
@@ -1611,6 +1613,8 @@ Look up a verb construction
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

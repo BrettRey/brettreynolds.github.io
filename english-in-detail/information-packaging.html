@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -986,7 +987,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
          ├─ Head · V   needed
          └─ Direct object · gap   —ᵢ</code></pre></details>
 
-<p>The <strong>it-cleft</strong> splits the material of <em>Chi needed a key</em> across two clauses. The NP <em>a key</em> is the predicative complement within a specifying VP in the clause with subject <em>it</em>. There is a gap in the direct-object position after <em>needed</em> in the relative. Together the two parts identify the value of a variable. For “Chi needed x”, the value is a key. The relative is attached outside the nucleus, the part of the clause containing <em>it was a key</em>. The subordinator <em>that</em> marks the relative and has no object function. An object gap also allows <em>It was a key Chi needed</em>, with no marker.</p>
+<p>The <strong>it-cleft</strong> in <a class="ref" href="#ex-8.1">[8.1]</a> has a specifying clause as its nucleus and a relative clause as its postnucleus. In the specifying clause, <em>it</em> is subject and the NP <em>a key</em> is predicative complement within the VP. The relative has a direct-object gap in the VP headed by <em>needed</em>. The relative identifies what is at issue, ‘Chi needed x’, and the specifying clause gives the value for x, <em>a key</em>. The subordinator <em>that</em> marks the relative and has no object function. An object gap also allows <em>It was a key Chi needed</em>, with no marker.</p>
 <p>Bob takes it for granted that Chi needed something. This is the <strong>presupposition</strong> of the cleft. It ordinarily survives negation. <em>It wasn’t a key that Chi needed</em> leaves us expecting an alternative. <em>Chi didn’t need a key</em> could perfectly well continue <em>In fact she had everything she needed</em>. A positive cleft will often be understood as giving the whole answer to the question at issue. The speaker can make the limit explicit (<em>It was only a key that she needed</em>) or allow a further item (<em>It wasn’t only a key that she needed</em>).</p>
 <h3 id="what-the-cleft-foregrounds">8.2 What the cleft foregrounds and what the listener learns</h3>
 <p>The expression occupying the place of <em>a key</em> is the <strong>foregrounded element</strong>. It can have functions other than object in the corresponding ordinary clause. In <em>It was Chi who needed a key</em>, Chi corresponds to the subject in the clause headed by <em>needed</em>. In <a class="ref" href="#ex-8.2">[8.2]</a> a PP corresponds to a locative adjunct in the VP headed by <em>sank</em>.</p>
@@ -1050,6 +1051,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                   └─ Direct object · gap   —ᵢ</code></pre></details>
 
 <p>The single underline follows the value and the double underline the description that makes a value recoverable. The description in a pseudo-cleft ordinarily takes up a matter already in play. At a locked door, with a map in hand, the question of what Chi needs is readily inferred. The participants need never have put that question into words. The guide in <a class="ref" href="#ex-8.2">[8.2]</a> has greater freedom to introduce an episode nobody was thinking of.</p>
+<p>The reversed order can also introduce a matter the reader has yet to consider. An article can open <em>Persistence is what separates successful founders from the rest</em>. The fused relative introduces the question of what distinguishes those founders, and the value is already supplied by the subject <em>persistence</em>.</p>
 <p>The two kinds of cleft also differ in what they readily foreground. <em>What worries Amy is that both pumps have failed</em> supplies a whole declarative clause as the value. <em>What Amy did was phone Dev</em> gives an action as the value, with <em>do</em> standing for the activity in the relative. These are ordinary uses of a pseudo-cleft. A speaker who wanted to foreground <em>when</em> Amy phoned, on the other hand, could readily use the PP in <em>It was after lunch that Amy phoned Dev</em>.</p>
 <h3 id="a-relative-an-interrogative-or-an-ascription">8.4 A relative, an interrogative, or an ascription?</h3>
 <p>Three small changes bring out three different analyses. In <em>Eve lent Chi what she needed</em>, Eve lent her something, and the fused relative NP names it. In <em>Eve wondered what Chi needed</em>, what occupied Eve’s mind was a question. The complement within the VP headed by <em>wonder</em> is an interrogative content clause. Both include a direct-object gap after <em>needed</em>. The choice of matrix verb helps us identify the category and function of the expression containing it. <a href="clause-type.html#interrogative-clauses-as-complements">Chapter 10, §6.2</a></p>
@@ -1638,6 +1640,8 @@ Constructions, their identifying features and a context for each
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

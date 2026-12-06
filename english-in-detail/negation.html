@@ -197,6 +197,7 @@ table{font-variant-numeric:lining-nums tabular-nums}
 .grouping-demo { margin: 1em 0; }
 .grouping-visual { container-type: inline-size; }
 .grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
 .grouping-controls button, .grouping-point {
   background: var(--paper); color: var(--ink); border: 1px solid var(--line);
   border-radius: .26rem; cursor: pointer;
@@ -554,6 +555,7 @@ Polarity tests and what they show
 
 </div>
 <p><em>Few</em> is compatible with zero: <em>Few volunteers, if any, had used the key</em>. <em>A few</em> says that there were some. The contrast extends to <em>little time</em> and <em>a little time</em>. A report can deem the supply inadequate with <em>little time remains</em>, while <em>a little time remains</em> readily offers that time as a resource. The estimate could be the same. <a class="ref" href="#ex-neg-1.6a">[1.6a]</a> licenses the temporal <em>ever</em> and readily takes the tag <em>had they?</em> <a class="ref" href="#ex-neg-1.6b">[1.6b]</a> can take <em>hadn’t they?</em>, and <em>A few volunteers had ever used the key</em> is degraded in a plain assertion without a further licensor.</p>
+<p><em>A few</em> can include a count of two. In a 2013 writing update, the author reports <em>a few <span class="constituent-bracket">(</span>two, actually<span class="constituent-bracket">)</span> chapters left</em>. The parenthesis specifies the positive small number. The contrast with bare <em>few</em> concerns the possibility of zero. The sequence <em>a few</em> can also be expanded, as in <em>a scant few minutes</em>. <a href="https://anamcara.com/what-im-into-july-2013/">Anam Cara, July 2013</a> · <a href="https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&amp;seqNo=8285#page=5"><em>State v. Nienhardt</em>, 1995, p.&nbsp;5</a></p>
 <p>The adverbs <em>rarely</em> and <em>seldom</em> locate frequency near the low end of a scale. <em>Hardly</em>, <em>scarcely</em> and <em>barely</em> can place an amount or degree near a lower boundary. Their interpretations depend on the construction. <em>Amy hardly moved</em> can describe little or no perceptible movement. <em>Amy had barely stepped inside when the lights went out</em> presents her as having stepped inside just before the outage. In that construction the temporal relation makes the first event part of what happened. Compare <em>She visits rarely</em> with <em>She never visits</em>, where the latter denies all visits.</p>
 <p>The tests can give different results depending on the attachment of an approximate negator. <em>Hardly anyone called</em> readily has the confirming tag <em>did they?</em> In <em>Amy had a barely audible voice</em>, the degree modifier is inside the object NP and the tag is <em>didn’t she?</em> The polarity-sensitive use of <em>anyone</em> in the first is evidence about its local environment. It is not a definition of the polarity of any containing clause.</p>
 <h2 data-example-prefix="neg-" id="verbal-negation"><span class="secno">2 </span>Verbal negation</h2>
@@ -875,7 +877,7 @@ What different quantity negatives commit a speaker to
    └─ Complement · infinitival clause without to   leave</code></pre></details>
 
 </div>
-<p>In a directive reading, <a class="ref" href="#ex-neg-3.3a">[3.3a]</a> requires Amy to stay. <a class="ref" href="#ex-neg-3.3b">[3.3b]</a> removes a requirement to go. The location of <em>not</em> is the same, including its association with the primary auxiliary. Compare <em>mustn’t</em> and <em>needn’t</em>, and the positive confirming tags <em>must she?</em> and <em>need she?</em> The interpretations reverse the scope of the modal relation and the negative. A clear instruction needs to preserve this difference. Someone told <em>You needn’t leave</em> may leave.</p>
+<p>In a directive reading, <a class="ref" href="#ex-neg-3.3a">[3.3a]</a> requires Amy to stay. <a class="ref" href="#ex-neg-3.3b">[3.3b]</a> removes a requirement to go. Parentheses show the difference, as they do for the order of operations in arithmetic. <a class="ref" href="#ex-neg-3.3a">[3.3a]</a> means <code>require(not leave)</code>, with the negation inside the requirement. <a class="ref" href="#ex-neg-3.3b">[3.3b]</a> means <code>not(require(leave))</code>, with the requirement inside the negation. In the wording, <em>not</em> follows the primary auxiliary in both clauses. Compare <em>mustn’t</em> and <em>needn’t</em>, and the positive confirming tags <em>must she?</em> and <em>need she?</em> Someone told <em>You needn’t leave</em> may leave.</p>
 <table>
 <colgroup>
 <col style="width: 33%">
@@ -1475,6 +1477,8 @@ Examples and their classifications
   const controls = element('div', 'grouping-controls', visual);
   controls.setAttribute('role', 'group');
   controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
   const scene = element('div', 'grouping-scene', visual);
   scene.setAttribute('role', 'group');
   scene.setAttribute('aria-label', 'Phrases in the selected perspective');

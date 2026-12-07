@@ -1,10 +1,10 @@
 # Sound system
 
-Wilhelm von Humboldt · developing English translation
+Wilhelm von Humboldt · English translation by AI language models, in progress
 
 English-reading review completed; German fidelity remains provisional.
 
-Edition snapshot: d0debb81d8d4bfc8670d36271ef3050ce1cace55
+Edition snapshot: 92295a8175612f79f863e79a53213dd24003f8d3
 
 Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-translation
 

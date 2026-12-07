@@ -1,0 +1,49 @@
+{
+  "id": "CG-8674",
+  "topic": "Orthographic word definition leaves edge apostrophes and abbreviation stops outside",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "1.4",
+    "page": 1729
+  },
+  "claim": "CGEL defines an orthographic word as a minimal unit of writing flanked by spaces that are either immediately adjacent to it or separated from it by punctuation marks.",
+  "finding": "In <i>boys’</i> the apostrophe stands between <i>boys</i> and the following space, so the definition places it outside the word. The same holds for the initial apostrophe of <i>’tis</i> and the full stop of <i>Col.</i> Yet p. 1724 calls the apostrophe normally word-internal, and [10ii] uses the apostrophe of <i>boys’</i> to mark the word as genitive.",
+  "proposed_wording": "Specify that the intervening punctuation marks are higher-level ones, so apostrophes and abbreviation full stops at a word's edge belong to the word.",
+  "related": "p. 1729 §1.4 definition of orthographic word; p. 1724 §1.1; p. 1729 [10ii]",
+  "semantic_inference": false,
+  "condition": "Sufficient",
+  "internal_tension": true,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1724",
+      "example": "“There are two punctuation marks, however, that are normally word-internal: the apostrophe and the hyphen.”",
+      "establishes": "The apostrophe is treated as part of the word.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1729 [10ii]",
+      "example": "“The boys’ behaviour was hardly likely to make her change her mind!”",
+      "establishes": "A word-final apostrophe marks the word itself as genitive.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1726",
+      "example": "“Col. Blimp”",
+      "establishes": "The abbreviation full stop is word-final and would fall outside the word under the definition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8674/"
+}

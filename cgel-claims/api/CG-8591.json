@@ -1,0 +1,40 @@
+{
+  "id": "CG-8591",
+  "topic": "Hyponymy needs a proper subset, not a subset",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "4.1",
+    "page": 1645
+  },
+  "claim": "CGEL says noun X is a hyponym of noun Y when X denotes a subset of what Y denotes.",
+  "finding": "Every set is a subset of itself, so the definition makes synonyms such as <i>sofa</i> and <i>settee</i> hyponyms of each other. The entailment examples that follow show one-way entailment, which requires a proper subset.",
+  "proposed_wording": "Read “when X denotes a proper subset of what is denoted by Y”, or add that the entailment must not hold in reverse.",
+  "related": "p. 1645 §4.1, Hyponymy, first paragraph",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1645 §4.1, Hyponymy",
+      "example": "“This is a wall-flower entails This is a flower, but This is a flower does not entail This is a wall-flower.”",
+      "establishes": "The test CGEL applies requires entailment in one direction only.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "synonym pair",
+      "example": "<i>This is a sofa.</i> ~ <i>This is a settee.</i>",
+      "establishes": "Mutual entailment satisfies the subset definition but not the intended one-way relation.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8591/"
+}

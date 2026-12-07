@@ -1,0 +1,40 @@
+{
+  "id": "CG-7171",
+  "topic": "The directness condition on causer misfires on indirect causers that are arguments",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 4,
+    "section": "2.2",
+    "page": 230
+  },
+  "claim": "CGEL limits the causer role to direct or immediate causation. It motivates the qualification with <i>Pat made Kim sign the letter</i>, where Kim is the direct causer and Pat an indirect one.",
+  "finding": "The example doesn't need the qualification, since the text itself says Pat isn't an argument of <i>sign</i> and so has no role relative to it. The condition only matters for indirect causers that are arguments, and there it gives the wrong result. In <i>The king built a palace</i> the king normally caused the building through others, yet he is the subject argument and presumably the causer.",
+  "proposed_wording": "Drop <i>direct or immediate</i>, or say how roles are assigned when the causation expressed by the verb itself is mediated, as with <i>build</i> in <i>The king built a palace</i>.",
+  "related": "p. 230 §2.2(a), causer",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "The clause: complements",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 230 §2.2(a)",
+      "example": "“Here Pat is not an argument of sign, and hence has no role relative to it”",
+      "establishes": "Pat is already excluded from the causer role without the directness condition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>The king built a palace.</i>",
+      "establishes": "An indirect causer can be the subject argument of the verb.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7171/"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "CG-7752",
+  "topic": "Polarity diagnostics presuppose a declarative anchor clause",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 9,
+    "section": "1.1",
+    "page": 786
+  },
+  "claim": "§1.1 presents four tests “for determining the syntactic polarity of a clause”. All the examples in [1] are declaratives.",
+  "finding": "Tests [1i–iii] don't apply to interrogatives. A negative interrogative like <i>Didn't Ed read it?</i> takes no reversed-polarity tag (<i>*Didn't Ed read it, did he?</i>), and continuations with <i>not even</i> or <i>neither did I</i> are odd after it, yet the chapter counts such clauses as negative. NPI licensing won't settle it either, since positive <i>Did Ed read anything?</i> also licenses <i>any</i>.",
+  "proposed_wording": "State that the tests apply to declarative clauses. Say that the polarity of interrogatives and other clause types follows that of their declarative counterparts.",
+  "related": "p. 786 §1.1 [1] and introductory paragraph",
+  "semantic_inference": false,
+  "condition": "Diagnostic only",
+  "internal_tension": false,
+  "family": "Negation and polarity",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 786 [1iii]",
+      "example": "<i>*Didn't Ed read it, did he?</i>",
+      "establishes": "The tag test can't be run on an interrogative anchor.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 786 [1ii]",
+      "example": "<i>Did Ed read anything?</i>",
+      "establishes": "NPI licensing doesn't separate negative from positive interrogatives.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7752/"
+}

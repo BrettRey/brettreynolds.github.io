@@ -1,0 +1,48 @@
+{
+  "id": "CG-8724",
+  "topic": "<i>Megabyte</i> often means 2^20 bytes, not a million",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.2.2",
+    "page": 1679
+  },
+  "claim": "CGEL says mega· in scientific usage means “a million”, as in <i>megabyte</i>, <i>megaton(ne)</i>, <i>megahertz</i>.",
+  "finding": "In computing, <i>megabyte</i> is widely used for 1,048,576 (2^20) bytes as well as for a million bytes, and the binary prefix <i>mebi·</i> was introduced in 1998 to keep the two apart. <i>Megahertz</i> and <i>megaton(ne)</i> illustrate “a million” cleanly, but <i>megabyte</i> doesn't.",
+  "proposed_wording": "Drop <i>megabyte</i> from the illustration of “a million”, or note that in computing it can mean 2^20 bytes.",
+  "related": "p. 1679 §5.2.2 mega·",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1679 §5.2.2 mega·",
+      "example": "<i>megahertz</i>",
+      "establishes": "The same list already has an example where mega· means exactly a million.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1679 §5.2.2 mega·",
+      "example": "or in scientific usage “a million”, as in <i>megabyte</i>, <i>megaton(ne)</i>, <i>megahertz</i>.",
+      "establishes": "CGEL gives <i>megabyte</i> as an example of mega· meaning “a million”.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "NIST, Prefixes for binary multiples",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "locator": "main text",
+      "example": "“most manufacturers use <i>megabyte</i> to mean 2^20 = 1 048 576 bytes”",
+      "establishes": "<i>Megabyte</i> commonly means 2^20 bytes. The page also says the IEC approved binary prefixes such as mebi· in December 1998."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8724/"
+}

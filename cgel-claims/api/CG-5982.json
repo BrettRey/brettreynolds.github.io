@@ -1,6 +1,6 @@
 {
   "id": "CG-5982",
-  "topic": "Perception observe takes an NP and a clause in one sense",
+  "topic": "Some verbs in the p. 1022 list take an NP in the same sense as the clause",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,12 +8,12 @@
     "section": "8.3",
     "page": 1022
   },
-  "claim": "CGEL lists <i>observe</i> among verbs whose content clause complements can't be replaced by NPs or PPs without a change in the verb's meaning.",
-  "finding": "That holds for <i>observe</i> meaning remark. In its perception sense, <i>observe</i> takes both complements with the same meaning: <i>We observed that his behaviour had changed</i>; <i>We observed a change in his behaviour</i>.",
-  "proposed_wording": "Specify the remark sense of <i>observe</i> in the list, or replace <i>observe</i> with a verb that has no sense shared by its NP and clausal complements.",
-  "related": "p. 1022 §8.3 Conclusion paragraph, list of verbs",
+  "claim": "CGEL lists <i>conclude</i>, <i>contend</i>, <i>observe</i>, <i>reason</i>, <i>reflect</i> and <i>reply</i> among verbs whose content clause complements can't be replaced by NPs or PPs without a change in the verb's meaning.",
+  "finding": "That holds for <i>observe</i> meaning remark. In its perception sense, <i>observe</i> takes both complements with the same meaning: <i>We observed that his behaviour had changed</i>; <i>We observed a change in his behaviour</i>. Several of these take interrogative or pronominal NPs in the same sense as with the clause: <i>What did she reply?</i>, <i>What did you conclude?</i>, <i>They contend the opposite</i>. The claim holds for NPs with lexical content, not for these.",
+  "proposed_wording": "Specify the “remark” sense of <i>observe</i> in the list. Restrict the claim to NPs other than <i>what</i> and pro-forms such as <i>the opposite</i>, which can stand in for the content clause with the same sense of the verb.",
+  "related": "p. 1022 §8.3 Conclusion paragraph, list of verbs; p. 1022 §8.3, Conclusion: content clause complements must be analysed independently of NPs",
   "semantic_inference": true,
-  "condition": "None",
+  "condition": "Distributional restriction",
   "internal_tension": false,
   "family": "Content clauses and reported speech",
   "evidence": [
@@ -23,6 +23,15 @@
       "url": null,
       "example": "<i>We observed that his behaviour had changed.</i> / <i>We observed a change in his behaviour.</i>",
       "establishes": "The perception sense of <i>observe</i> is the same with a clause and with an NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1022 §8.3, Conclusion",
+      "example": "<i>What did she reply? They contend the opposite.</i>",
+      "establishes": "Reply and contend take NP complements in their content-clause sense.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

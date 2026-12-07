@@ -1,0 +1,39 @@
+{
+  "id": "CG-7915",
+  "topic": "<i>At least</i> and <i>at most</i> add a speaker-ignorance inference",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "5.2",
+    "page": 363
+  },
+  "claim": "CGEL says adding <i>at least</i> cancels the upper-bound implicature, so <i>Max has at least four children</i> allows that he may have more. It says <i>at most</i> turns the upper bound into an entailment and removes the lower-bound entailment.",
+  "finding": "<i>At least</i> doesn't just lift the upper bound. It conveys that the speaker can't give the exact number, so <i>Max has at least four children</i> is odd from someone who knows he has exactly four, and <i>at most</i> behaves the same way (Geurts and Nouwen 2007).",
+  "proposed_wording": "Add that <i>at least</i> and <i>at most</i> convey that the speaker can't be more precise, which is why they aren't used in place of the bare numeral when the exact number is known.",
+  "related": "p. 363 §5.2, discussion following [17]",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "variant of p. 363 example",
+      "example": "<i>#I know exactly how many children Max has: he has at least four.</i>",
+      "establishes": "At least is odd when the speaker knows the exact number.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Research source",
+      "source": "Elizabeth Coppock and Thomas Brochhagen, 2013, “Raising and resolving issues with scalar modifiers”, Semantics & Pragmatics 6(3): 1–57",
+      "url": "https://doi.org/10.3765/sp.6.3",
+      "locator": "p. 3:3, ex. (7)",
+      "example": "“superlative modifiers typically give rise to an ignorance implicature while comparative modifiers do not”",
+      "establishes": "<i>At least</i> and <i>at most</i> convey speaker ignorance (Geurts and Nouwen 2007): <i>#A hexagon has at least five sides</i> is odd."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7915/"
+}

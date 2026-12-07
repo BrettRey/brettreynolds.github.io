@@ -1,0 +1,31 @@
+{
+  "id": "CG-8417",
+  "topic": "Coordinated NPs need a person resolution rule",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 17,
+    "section": "2.1",
+    "page": 1464
+  },
+  "claim": "CGEL says any NP not explicitly marked as 1st person by <i>I</i> or <i>we</i>, or as 2nd person by <i>you</i>, is 3rd person.",
+  "finding": "The definition doesn't cover coordinations, which can contain markers of different persons. <i>Kim and I enjoyed ourselves</i> is 1st person, <i>You and Kim must behave yourselves</i> is 2nd person, and <i>You and I</i> is 1st person. So 1st person outranks 2nd, and 2nd outranks 3rd.",
+  "proposed_wording": "Add that a coordination containing a 1st person coordinate is 1st person. Otherwise it's 2nd person if it contains a 2nd person coordinate, and 3rd person if it contains neither.",
+  "related": "p. 1464 §2.1, opening paragraph",
+  "semantic_inference": false,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Deixis and anaphora",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1464 §2.1",
+      "example": "<i>Kim and I enjoyed ourselves.</i> / <i>You and Kim must behave yourselves.</i> / <i>You and I should help ourselves.</i>",
+      "establishes": "The person of a coordination is resolved by a hierarchy, 1st over 2nd over 3rd.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8417/"
+}

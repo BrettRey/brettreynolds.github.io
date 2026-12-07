@@ -1,0 +1,40 @@
+{
+  "id": "CG-7033",
+  "topic": "Compound status reflects only top-level clause coordination",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 2,
+    "section": "1",
+    "page": 45
+  },
+  "claim": "Footnote 1 says the traditional simple/complex/compound scheme conflates embedding with coordination. It proposes non-compound (clausal) vs compound for the coordination dimension.",
+  "finding": "Compound picks out sentences that have the form of a clause-coordination, not sentences that contain coordination. The footnote's own example is ambiguous, because but can join the two clauses inside the complement of think. On that reading the sentence has the form of a clause and is non-compound, though it contains clause coordination. Kim and Pat left is likewise non-compound but contains an NP-coordination.",
+  "proposed_wording": "Say that compound vs non-compound concerns whether the sentence as a whole is a clause-coordination. Specify that the footnote example is meant on the reading where but joins the two main clauses.",
+  "related": "p. 45 §1 fn 1",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Syntactic overview",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 45 fn 1",
+      "example": "<i>I think Jill seems quite friendly, but her husband is extremely shy</i>",
+      "establishes": "This is the example the footnote cites as having both embedding and coordination.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "low-coordination reading",
+      "example": "<i>I think [Jill seems quite friendly, but her husband is extremely shy].</i>",
+      "establishes": "On this parse the sentence has the form of a clause, so it is non-compound despite containing coordination.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7033/"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CG-8592",
+  "topic": "The non-entailment test for dvandvas depends on the predicate",
+  "assessment": "Argument gap",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "4.2.1",
+    "page": 1648
+  },
+  "claim": "CGEL separates dvandvas from compounds like <i>secretary-treasurer</i> by entailment. <i>She was born in Alsace-Lorraine</i> doesn't entail that she was born in Alsace and in Lorraine.",
+  "finding": "The failure comes from <i>born in</i>, which locates a single event at one place. With a distributive predicate the dvandva does distribute: <i>Alsace-Lorraine lies west of the Rhine</i> entails the same of Alsace and of Lorraine. The test also compares predicative <i>secretary-treasurer</i> with referential <i>Alsace-Lorraine</i>, so it isn't a minimal contrast between the two compound types.",
+  "proposed_wording": "Base the contrast on what the compound denotes, a union of referents versus one entity of both kinds, and use the same syntactic function and a distributive predicate for both types.",
+  "related": "p. 1648 §4.2.1 [7] and discussion",
+  "semantic_inference": true,
+  "condition": "Diagnostic only",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1648, discussion of [7iii]",
+      "example": "“She is secretary-treasurer of the society entails She is secretary of the society and she is treasurer of the society”",
+      "establishes": "The positive case for the non-dvandva type uses the compound predicatively.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>Alsace-Lorraine lies west of the Rhine.</i>",
+      "establishes": "With a distributive predicate the dvandva entails the same of each component.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>She was born in Alsace and Lorraine.</i>",
+      "establishes": "A syntactic coordination with this predicate shows the same non-entailment, so the result doesn't come from the compound.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8592/"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "CG-7785",
+  "topic": "Most is upward entailing only in its predicate argument",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 9,
+    "section": "3.3",
+    "page": 818
+  },
+  "claim": "CGEL asks whether a quantifier's entailments work downward, “as with negative no”, or upward, “as with positive most”. It calls the quantified NP in [37] upward entailing.",
+  "finding": "The tests in [37] and [38] vary only material in the predicate, so they show the direction of entailment in that argument alone. In its restrictor, <i>most</i> is neither upward nor downward entailing: <i>Most horses are calm</i> and <i>Most animals are calm</i> entail neither way. So calling <i>most</i> itself upward entailing is incomplete, while <i>no</i> is downward entailing in both arguments.",
+  "proposed_wording": "State that the direction of entailment is assessed on the predicate the quantified NP combines with. Note that <i>most</i> isn't monotone in its restrictor.",
+  "related": "p. 818 §3.3 [37], [38] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Negation and polarity",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 818 [37iii]",
+      "example": "<i>Most people can afford to keep a horse.</i>",
+      "establishes": "The scale in [37] varies an NP inside the VP, not the restrictor of most.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "restrictor of most",
+      "example": "<i>Most horses are calm</i> / <i>Most animals are calm</i>",
+      "establishes": "Neither sentence entails the other, so most is non-monotone in its restrictor.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7785/"
+}

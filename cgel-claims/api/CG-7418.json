@@ -1,0 +1,39 @@
+{
+  "id": "CG-7418",
+  "topic": "Patient subject-determiners with by obliques need an affected patient",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "16.5.3",
+    "page": 476
+  },
+  "claim": "CGEL says event nominalisations corresponding to transitive clauses typically allow three alignments, including [57ii] <i>Persia’s conquest by Alexander the Great</i>, with the patient as subject-determiner.",
+  "finding": "The [57ii] pattern is restricted to nouns whose patient is affected. <i>The city’s destruction by the enemy</i> is fine, but <i>∗the problem’s avoidance by the committee</i> is not, though <i>the avoidance of the problem by the committee</i> is. The text doesn't state this condition.",
+  "proposed_wording": "Add that the patient can be subject-determiner only when it's affected by the event, as with <i>conquest</i> and <i>destruction</i> but not <i>avoidance</i>.",
+  "related": "p. 476 §16.5.3 [57] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Genitives, nominal arguments and subjecthood",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 476 [57ii]",
+      "example": "<i>Persia’s conquest by Alexander the Great</i>",
+      "establishes": "The patient genitive is fine with an affected patient.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "∗<i>the problem’s avoidance by the committee</i> / <i>the avoidance of the problem by the committee</i>",
+      "establishes": "With an unaffected patient, the double-oblique pattern is fine but the patient genitive is not.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7418/"
+}

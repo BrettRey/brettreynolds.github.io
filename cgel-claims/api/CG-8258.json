@@ -1,0 +1,40 @@
+{
+  "id": "CG-8258",
+  "topic": "And under no one isn't equivalent to disjoined negatives",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 15,
+    "section": "2.2.2",
+    "page": 1298
+  },
+  "claim": "CGEL says that when a subclausal and-coordination falls within the scope of a negative it is equivalent to an or-coordination of negative clauses, as in [22].",
+  "finding": "This holds for clausal <i>not</i> but fails with <i>no one</i>. <i>No one had seen both Kim and Pat</i> is true if some saw only Kim and others only Pat, but <i>No one had seen Kim or no one had seen Pat</i> is false then. The same page uses <i>no one</i> as a negative for which the or-equivalence works, so the two directions differ.",
+  "proposed_wording": "Restrict the equivalence in [22] to plain clausal negation, and note that with <i>no one</i> only the or-equivalence of [21] holds.",
+  "related": "p. 1298 §2.2.2 [22] and discussion",
+  "semantic_inference": true,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Coordination and supplementation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1298 [22]",
+      "example": "<i>He isn’t both treasurer and secretary.</i>",
+      "establishes": "The equivalence is illustrated only with clausal <i>not</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1298 [22]",
+      "example": "<i>No one had seen both Kim and Pat.</i>",
+      "establishes": "Not equivalent to <i>No one had seen Kim or no one had seen Pat</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8258/"
+}

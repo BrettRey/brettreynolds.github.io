@@ -1,0 +1,39 @@
+{
+  "id": "CG-8665",
+  "topic": "The restrictions in [67] don't exclude *two thousand twelve hundred",
+  "assessment": "Correction",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 19,
+    "section": "5.10.1",
+    "page": "1717–1718"
+  },
+  "claim": "CGEL says the restrictions in [67] govern the embedding of one numeral in another: a subordinate head must be lower than the matrix head, and <i>hundred</i> can't take <i>ten</i> or a ·ty multiplier.",
+  "finding": "<i>*Two thousand twelve hundred</i> meets both restrictions. The addition's head <i>hundred</i> is lower than <i>thousand</i>, and <i>twelve</i> is allowed before <i>hundred</i>, as in [69]. The same holds for <i>*two million fifteen hundred thousand</i>. Both are ill-formed because the addition's value equals or exceeds the matrix head's value.",
+  "proposed_wording": "Add a restriction that the value of the addition must be less than the value of the matrix head.",
+  "related": "p. 1717 [67] and p. 1718 [68]–[69]",
+  "semantic_inference": false,
+  "condition": "Sufficient",
+  "internal_tension": false,
+  "family": "Lexical word-formation",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1718 [69iii]",
+      "example": "<i>nineteen hundred and ten</i>",
+      "establishes": "Multipliers like twelve before hundred are allowed.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "*<i>two thousand twelve hundred</i>",
+      "establishes": "An ill-formed numeral that [67] doesn't exclude.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8665/"
+}

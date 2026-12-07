@@ -1,18 +1,18 @@
 {
   "id": "CG-5035",
-  "topic": "The harm example changes the verb as well as the noun",
-  "assessment": "Argument gap",
+  "topic": "Count <i>injustices</i> and <i>harms</i> behave alike, on a type reading",
+  "assessment": "Correction",
   "reviewed": false,
   "cgel": {
     "chapter": 5,
     "section": "3.1",
     "page": 337
   },
-  "claim": "[11] sets count <i>injustices</i> against <i>*Two serious harms were done to the project's prospects</i> to show that <i>harm</i> lacks a countable event sense.",
-  "finding": "The pair isn't minimal. [11iia] has <i>were revealed</i> and [11iib] has <i>were done</i>, and in [11iib] <i>harm</i> sits in the verb–noun collocation <i>do harm</i>. A version that keeps the verb constant, <i>Two serious harms were revealed during the enquiry</i>, would show whether the asterisk is due to the noun.",
-  "proposed_wording": "Hold the verb constant across [11iia] and [11iib], for example with <i>were revealed during the enquiry</i> in both.",
-  "related": "p. 337 §3.1(d) [11] and discussion",
-  "semantic_inference": false,
+  "claim": "[11] sets count <i>Two fundamental injustices were revealed during the enquiry</i> [iia] against <i>*Two serious harms were done to the project's prospects</i> [iib]. CGEL says <i>injustice</i> has a secondary count sense “denoting an event which constitutes an instance of the abstract concept”, and that “events in which harm is instantiated are not” countable.",
+  "finding": "The two nouns behave alike. Neither occurs after a cardinal numeral in COCA or NOW, with or without <i>serious</i>, so usage gives the contrast no support. Counted, both suggest a type reading: two injustices are two kinds of injustice, not two instances of one injustice, and likewise for <i>harms</i>. That is the reading CGEL gives count <i>cheeses</i> on p. 336, “kind/variety of cheese”.",
+  "proposed_wording": "Drop the contrast in [11ii]. Treat count <i>injustices</i> and <i>harms</i> alike, with a type reading like that of [9ii], not an event reading.",
+  "related": "p. 337 §3.1(d) [11] and discussion; p. 336 §3.1(b) [9]",
+  "semantic_inference": true,
   "condition": "Diagnostic only",
   "internal_tension": false,
   "family": "Count syntax and individuation",
@@ -21,17 +21,33 @@
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 337 [11iia]",
-      "example": "<i>Two fundamental injustices were revealed during the enquiry.</i>",
-      "establishes": "The count example uses <i>revealed</i>, not <i>done</i>.",
+      "locator": "p. 337 [11]",
+      "example": "<i>Two fundamental injustices were revealed during the enquiry.</i> / <i>*Two serious harms were done to the project's prospects.</i>",
+      "establishes": "CGEL's contrast, and its analysis of count <i>injustice</i> as an event instantiating the abstract concept.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "example": "<i>Two serious harms were revealed during the enquiry.</i>",
-      "establishes": "This is the minimal counterpart that tests the noun alone.",
+      "locator": "p. 336 [9ii]",
+      "example": "<i>These are two of my favourite cheeses.</i>",
+      "establishes": "CGEL already recognises a count sense “kind/variety of”, the reading counted <i>injustices</i> and <i>harms</i> take.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "Corpus of Contemporary American English (COCA) and News on the Web (NOW), searches by Brett Reynolds, 6 December 2026",
+      "url": "https://www.english-corpora.org/coca/",
+      "locator": "[mc] harms/injustices; [mc] serious harms/injustices; two injustices",
+      "establishes": "No hits in either corpus, so neither noun is attested after a cardinal numeral, and usage doesn't separate them."
+    },
+    {
+      "role": "Judgment evidence",
+      "source": "Brett Reynolds, judgment, 6 December 2026",
+      "url": null,
+      "example": "<i>Two serious injustices were done to her.</i> / <i>Two serious harms were done to her.</i>",
+      "establishes": "The two are equivalent, and both suggest a type reading. It is implausible that two harms or two injustices are two instances of the same harm or injustice.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

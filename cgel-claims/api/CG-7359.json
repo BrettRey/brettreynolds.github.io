@@ -1,0 +1,39 @@
+{
+  "id": "CG-7359",
+  "topic": "Repeated and serial multiple situations leave out unspecified counts",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 5,
+    "section": "8.3",
+    "page": 406
+  },
+  "claim": "CGEL defines a repeated multiple situation as one where a specific indication is given of the number of occurrences, as with <i>three times</i> in [13i]. A serial one has a number of occurrences that is in principle unlimited.",
+  "finding": "<i>The president has been assassinated several times</i> gives a bounded number of occurrences but doesn't specify it, so it fits neither definition as stated. It still patterns with [13i] in forcing the non-referential reading of <i>the president</i>.",
+  "proposed_wording": "Define the repeated type by a bounded number of occurrences, whether specified or not, or add a type for vague counts such as <i>several times</i> and <i>a few times</i>.",
+  "related": "p. 406 §8.3(h) [13i–ii] and discussion",
+  "semantic_inference": true,
+  "condition": "Necessary",
+  "internal_tension": false,
+  "family": "Quantification and alternatives",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 406 [13i]",
+      "example": "<i>The president has been assassinated three times.</i>",
+      "establishes": "CGEL's repeated type is illustrated only with an exact count.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>The president has been assassinated several times.</i>",
+      "establishes": "A bounded but unspecified count also forces the non-referential reading of the president.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7359/"
+}

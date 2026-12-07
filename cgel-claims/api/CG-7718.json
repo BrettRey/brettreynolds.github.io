@@ -1,0 +1,39 @@
+{
+  "id": "CG-7718",
+  "topic": "Exhaustive conditionals can be restrictive under negation",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 8,
+    "section": "14.6",
+    "page": 761
+  },
+  "claim": "CGEL says the exhaustive conditional adjunct is semantically non-restrictive: it can be dropped without affecting the truth of the proposition, so [71ia/b] both entail <i>I'm buying it</i>.",
+  "finding": "That holds only when the adjunct has scope over the rest of the clause. Inside the scope of negation it restricts. <i>It's not the case that we'll go ahead whatever the weather; if it storms, we'll cancel</i> doesn't entail <i>It's not the case that we'll go ahead</i>.",
+  "proposed_wording": "Limit the non-restrictiveness claim to adjuncts with scope over the matrix. Note that inside the scope of negation the adjunct contributes to the truth conditions.",
+  "related": "p. 761 §14.6 [71] and discussion",
+  "semantic_inference": true,
+  "condition": "None",
+  "internal_tension": false,
+  "family": "Purpose, reason, concession and condition",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 761 [71ia]",
+      "example": "<i>I'm buying it regardless of whether we can really afford it (or not).</i>",
+      "establishes": "The entailment CGEL draws holds for an adjunct with scope over the matrix.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "example": "<i>It's not the case that we'll go ahead whatever the weather; if it storms, we'll cancel.</i>",
+      "establishes": "Under negation, dropping the adjunct changes the truth of what is said.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-7718/"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "CG-8750",
+  "topic": "Line-division constraints omit short fragments, figures and abbreviations",
+  "assessment": "Extension",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 20,
+    "section": "8.2.1",
+    "page": 1760
+  },
+  "claim": "CGEL says divisions aren't normally permitted within monosyllables or within components that have or could have a hard hyphen at a boundary. It adds that they tend to be disallowed where a fragment would spell an unrelated word.",
+  "finding": "Printers' rules state further constraints just as generally. Very short words aren't divided, very short fragments aren't split off, and figures, initials and abbreviations such as <i>a.m.</i> aren't broken. Divisions like <i>a-bout</i> and <i>read-y</i> aren't excluded by any constraint CGEL states.",
+  "proposed_wording": "Divisions are also avoided in very short words, where they would split off a very short fragment, and within figures, initials and abbreviations such as <i>a.m.</i>",
+  "related": "p. 1760 §8.2.1, The soft hyphen, final paragraph",
+  "semantic_inference": false,
+  "condition": "Distributional restriction",
+  "internal_tension": false,
+  "family": "Punctuation",
+  "evidence": [
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "single-letter fragments",
+      "example": "<i>a-bout</i>, <i>read-y</i>",
+      "establishes": "These divisions are excluded by none of the constraints CGEL states.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Reference",
+      "source": "Frederick W. Hamilton, 1918, Division of Words (Typographic Technical Series for Apprentices, United Typothetae of America; Project Gutenberg ebook 17016)",
+      "url": "https://www.gutenberg.org/cache/epub/17016/pg17016.txt",
+      "locator": "Rules XVI, XVIII, XXII, XXIV",
+      "example": "“Do not divide an amount stated in figures. … Do not divide initials or such combinations as a.m., B.C.”",
+      "establishes": "Printers' rules bar breaks within figures, initials and abbreviations. Rules XVI and XVIII also bar very short words and two-letter end fragments."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8750/"
+}

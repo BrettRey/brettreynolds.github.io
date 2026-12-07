@@ -1,0 +1,40 @@
+{
+  "id": "CG-8383",
+  "topic": "The definition of bare passive admits the concealed passive",
+  "assessment": "Textual mismatch",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 16,
+    "section": "10.1.1",
+    "page": "1429–1430"
+  },
+  "claim": "CGEL defines bare passives as passives containing neither <i>be</i> nor <i>get</i>. It then says such clauses are non-finite because their verb is a past participle, and that <i>be</i>- and <i>get</i>-passives are expanded from a bare passive.",
+  "finding": "The concealed passive in [8], <i>checking carefully by the editor</i>, has neither <i>be</i> nor <i>get</i>, so it counts as bare under the definition. But its verb is a gerund-participle, not a past participle, and it can't be expanded with <i>be</i>: <i>*This draft needs being checked carefully by the editor</i>. So the claims that follow the definition don't hold of every clause it covers.",
+  "proposed_wording": "Define bare passives as passive clauses headed by a past participle without <i>be</i> or <i>get</i>, and set the concealed passive of [8] aside as a separate type.",
+  "related": "p. 1430 §10.1.1 [10]–[11] and discussion; p. 1429 [8]",
+  "semantic_inference": false,
+  "condition": "None",
+  "internal_tension": true,
+  "family": "Information packaging",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1429 [8]",
+      "example": "“This draft needs checking carefully by the editor.”",
+      "establishes": "A passive with neither be nor get whose verb is a gerund-participle.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1430 expanded passives",
+      "example": "<i>*This draft needs being checked carefully by the editor.</i>",
+      "establishes": "The concealed passive can't be expanded by be, unlike the bare passives the definition is meant for.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8383/"
+}

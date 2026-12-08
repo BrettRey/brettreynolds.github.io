@@ -4,7 +4,7 @@
   "url": "https://brettreynolds.ca/cgel-claims/",
   "snapshot": {
     "date": "2026-12-07",
-    "commit": "e9adf9f",
+    "commit": "90af688",
     "dirty_data": false
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
@@ -333833,6 +333833,133 @@
         }
       ],
       "url": "https://brettreynolds.ca/cgel-claims/CG-8756/"
+    },
+    {
+      "id": "CG-8757",
+      "topic": "<i>Picture</i> also takes a simple gerund-participial, though Class 3 is complex only",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 14,
+        "section": "5.4",
+        "page": 1238
+      },
+      "claim": "Class 3 contains “catenative verbs appearing only in the complex construction”, and 3Cii, “no genitive (<i>I caught them/∗their smoking</i>)”, lists <i>picture</i> in [49]. CGEL says <i>depict</i>, <i>picture</i>, <i>portray</i> and <i>show</i> take ordinary objects, with a progressive interpretation of the gerund-participial. The index gives <i>picture</i> no other class.",
+      "finding": "<i>Picture</i> also takes a gerund-participial with no object, its subject being understood as the subject of the gerund-participial: <i>picturing drowning my baby in the bathtub</i> (AMALGUM, an interview), where the speaker is the one drowning. In this use <i>picture</i> means much what <i>imagine1</i> and <i>envisage</i> mean, and CGEL puts those in Class 2Ci, whose simple construction has control by subject (p. 1232). MegaAcceptability’s raters put <i>Someone was picturing doing something</i> at the 91st percentile of the verbs rated in that frame. Corpus support is thin: a search of AMALGUM, GUM, OANC and a DepCC sample found only the one case above. Moving <i>picture</i> to 2Ci would also commit it to a genitive, which 3Cii excludes, so a note fits better than a move.",
+      "proposed_wording": "Note under [49] that <i>picture</i> also takes the simple construction, with control by the subject (<i>I can picture living there</i>), as <i>imagine1</i> and <i>envisage</i> do in 2Ci.",
+      "related": "p. 1238 §5.4 Class 3Cii [49] and discussion; p. 1232 §5.3 Class 2Ci [31]; cf. CG-3410, CG-3411",
+      "semantic_inference": true,
+      "condition": "Distributional restriction",
+      "internal_tension": true,
+      "family": "Non-finite and verbless clauses",
+      "evidence": [
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 1238 §5.4 [49]",
+          "example": "<i>catch</i> <i>discover2</i> <i>depict</i> … <i>picture</i> <i>portray</i>",
+          "establishes": "<i>Picture</i> is listed only among the verbs that appear in the complex construction; the index has <i>picture 3 Cii</i> and nothing else.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 1232 §5.3 [31]",
+          "example": "<i>envisage</i> … <i>imagine1</i>",
+          "establishes": "Verbs with the same sense are in Class 2Ci, which allows the simple construction with control by subject.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Corpus evidence",
+          "source": "AMALGUM, interview genre, searched in the MegaAcceptability pilot, 7 December 2026",
+          "url": "https://github.com/gucorpling/amalgum",
+          "locator": "picture + gerund-participial, no object: one case",
+          "example": "<i>picturing drowning my baby in the bathtub</i>",
+          "establishes": "The simple construction with control by the subject is attested. It is the only case in AMALGUM, GUM, OANC and the DepCC sample."
+        },
+        {
+          "role": "Judgment evidence",
+          "source": "Aaron Steven White and Kyle Rawlins (2020), Frequency, acceptability, and selection: A case study of clause-embedding, Glossa 5(1); MegaAcceptability v2 ratings",
+          "url": "https://doi.org/10.5334/gjgl.1001",
+          "locator": "v2, progressive; v1, past",
+          "example": "<i>Someone was picturing doing something.</i>",
+          "establishes": "Rated at the 91st percentile of the verbs in this frame (mean 6.3 of 7, 10 raters), and at the 97th in the past-tense ratings."
+        },
+        {
+          "role": "Judgment evidence",
+          "source": "Brett Reynolds, judgment, 7 December 2026",
+          "url": null,
+          "example": "<i>Someone was picturing doing something.</i>",
+          "establishes": "Acceptable.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-8757/"
+    },
+    {
+      "id": "CG-8758",
+      "topic": "For some speakers <i>confess</i> takes a simple to-infinitival, which Class 2Biv excludes",
+      "assessment": "Qualification",
+      "reviewed": false,
+      "cgel": {
+        "chapter": 14,
+        "section": "5.3",
+        "page": 1232
+      },
+      "claim": "Class 2Biv, “to-infinitival plain-complex, gerund-participial simple (<i>He admits it to have been a mistake</i>; <i>He admits breaking it</i>)”, lists <i>confess</i> in [28]. On this classification <i>confess</i> takes a to-infinitival only after an intervening NP, a raised object. The index gives it no other class.",
+      "finding": "Some speakers use <i>confess</i> with a to-infinitival and no object: <i>tearfully confessed to have resisted loving his severely disabled daughter</i> (Associated Press, 2011); <i>confess to be an interested party</i> (<i>National Parks</i>, 1991). A COCA search for <i>confess</i> followed by <i>to be</i> or <i>to have</i> returned 31 lines; 21 have no object, and they come from every section of the corpus. The other 10 are the complex construction with the object extracted or passivised. The verb after <i>to</i> is a plain form, not the gerund-participial that the preposition of <i>confess to</i> takes (<i>confessed to having resisted</i>), so these are infinitivals. Not every speaker accepts them, hence %.",
+      "proposed_wording": "Note under [28] that for some speakers <i>confess</i> also takes a simple to-infinitival (%<i>confessed to have caused the storms</i>).",
+      "related": "p. 1232 §5.3 Class 2Biv [28]",
+      "semantic_inference": false,
+      "condition": "Distributional restriction",
+      "internal_tension": false,
+      "family": "Non-finite and verbless clauses",
+      "evidence": [
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 1232 §5.3 [28]",
+          "example": "<i>He admits it to have been a mistake</i> / <i>He admits breaking it</i>; [28] <i>ackowledge</i> <i>admit</i> <i>confess</i> <i>deny</i>",
+          "establishes": "The class allows the to-infinitival only in the complex construction, with a raised object.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Corpus evidence",
+          "source": "Corpus of Contemporary American English (COCA), search by Brett Reynolds, 7 December 2026",
+          "url": "https://www.english-corpora.org/coca/",
+          "locator": "confess, all forms, + to be / to have: 31 lines",
+          "example": "<i>tearfully confessed to have resisted loving his severely disabled daughter</i> (Associated Press, 2011); <i>confessed to have listened to more than “100 hours”</i> (<i>Vanderbilt Law Review</i>, 2017)",
+          "establishes": "21 of the 31 lines have no object (14 with <i>to be</i>, 7 with <i>to have</i>), across the news, academic, magazine, spoken, fiction, TV, film, blog and web sections."
+        },
+        {
+          "role": "Corpus evidence",
+          "source": "AMALGUM, biography genre, searched in the MegaAcceptability pilot, 7 December 2026",
+          "url": "https://github.com/gucorpling/amalgum",
+          "locator": "confess + to + plain form: two cases",
+          "example": "<i>confessed to have caused the storms</i>; <i>confessed to have a compact with the devil</i>",
+          "establishes": "Two more cases, both in biographies dealing with witchcraft trials."
+        },
+        {
+          "role": "Judgment evidence",
+          "source": "Aaron Steven White and Kyle Rawlins (2020), Frequency, acceptability, and selection: A case study of clause-embedding, Glossa 5(1); MegaAcceptability v2 ratings",
+          "url": "https://doi.org/10.5334/gjgl.1001",
+          "locator": "v2, progressive",
+          "example": "<i>Someone was confessing to have something.</i>",
+          "establishes": "Rated at the 88th percentile of the verbs in this frame (mean 5.8 of 7, 10 raters)."
+        },
+        {
+          "role": "Judgment evidence",
+          "source": "Brett Reynolds, judgment, 7 December 2026",
+          "url": null,
+          "example": "<i>confessed to have resisted</i>",
+          "establishes": "Rejected in this judgment, though clearly in use: “I don’t like them personally, but they seem to be out there.” Hence the % marking.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        }
+      ],
+      "url": "https://brettreynolds.ca/cgel-claims/CG-8758/"
     }
   ]
 }

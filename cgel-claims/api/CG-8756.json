@@ -1,0 +1,99 @@
+{
+  "id": "CG-8756",
+  "topic": "<i>Volunteer</i> often has an object naming what is given (<i>volunteer one’s time to</i> V), which Class 1Bi doesn’t provide for",
+  "assessment": "Qualification",
+  "reviewed": false,
+  "cgel": {
+    "chapter": 14,
+    "section": "5.2",
+    "page": 1227
+  },
+  "claim": "Class 1 contains “catenative verbs appearing only in the simple construction”, and 1Bi, “ordinary subject (<i>Kim decided to leave</i>)”, lists <i>volunteer</i> in [7]. The index gives it no other class (p. 1240).",
+  "finding": "<i>Volunteer</i> often has an object naming what is given, with the subject still controlling the infinitival: <i>She volunteered her time to set up the wiki</i>, <i>lawyers who are volunteering their services to bring free legal aid</i>. Dropping the object leaves the meaning of the verb and the infinitival unchanged (<i>She volunteered to set up the wiki</i>), an uncontroversial 1Bi complement, so the infinitival is a complement here too, not a purpose adjunct. Such an object shouldn’t count as an intervening NP. Read strictly, CGEL’s definition counts any NP complement between the two verbs (p. 1177), which would make this the complex construction with control by subject, the pattern of <i>promise</i> that CGEL says no other verb shares (p. 1230). But CGEL calls the price NP of <i>pay</i> “irrelevant to the issue of control” (<i>They paid ($100) to see it</i>, p. 1230), and an NP naming what is given, unlike the recipient in <i>promised me</i>, names nothing that could control the infinitival. A census of verb + object + <i>to</i> + verb in AMALGUM, GUM, OANC and a sample of DepCC found 18 such hits (<i>time</i>, <i>services</i>, <i>efforts</i>, <i>hours</i>): 16 from DepCC’s web pages and one each from AMALGUM and OANC. One more hit has an object naming people put forward, who control the infinitival (<i>volunteering your family to drink out of</i> …), the pattern of <i>pledge</i> in [18b]; it reads as somewhat odd.",
+  "proposed_wording": "Note under [7] that <i>volunteer</i> may take an object naming what is given, with control still by the subject (<i>volunteered her time to set up the wiki</i>). As with the price NP of <i>pay</i>, such an object doesn’t make the construction complex, and the definition of the intervening NP (p. 1177) could say so.",
+  "related": "p. 1227 §5.2 Class 1Bi [7]; p. 1229–1230 §5.3 Class 2Ai [14]–[18]; p. 1177 §1.2 [18]; p. 1240 §5.5; cf. CG-8189 (<i>pay</i>), CG-6219 (<i>offer</i>)",
+  "semantic_inference": true,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
+  "family": "Non-finite and verbless clauses",
+  "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1227 §5.2 [7]",
+      "example": "<i>try1</i> <i>undertake</i> <i>venture</i> <i>volunteer</i> <i>vow</i>",
+      "establishes": "<i>Volunteer</i> is in Class 1, “catenative verbs appearing only in the simple construction”. The index (p. 1240) has <i>volunteer 1 Bi</i> and nothing else.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1177 §1.2 [18]",
+      "example": "<i>I hope to finish soon.</i> [simple] / <i>I advise you to sell it.</i> [complex]",
+      "establishes": "The complex construction contains “an intervening NP, i.e. an NP positioned between matrix and subordinate verbs and functioning as complement of one or other of them”.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 1229–1230 §5.3 [15ii]",
+      "example": "<i>Liz promised to phone at six.</i> / <i>Liz promised me to phone at six.</i>",
+      "establishes": "If the object counted as an intervening NP, <i>volunteer</i> would have the pattern of <i>promise</i>, which CGEL says no other verb has.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1230 [17]",
+      "example": "<i>They paid her $100 to see her dance naked.</i> [control by subject]",
+      "establishes": "CGEL treats an NP naming what is given as irrelevant to control. Its parenthesis in <i>They paid ($100) to see it</i> suggests that such an NP leaves the construction simple.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1230 [18b]",
+      "example": "<i>She pledged herself to support us.</i>",
+      "establishes": "With <i>pledge</i> the intervening NP controls the infinitival, the pattern of the one object-control hit with <i>volunteer</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "DepCC (dependency-parsed Common Crawl web text), eight-shard sample, read in the catenative widening, 7 December 2026",
+      "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/resources/data/depcc.html",
+      "locator": "object + to-infinitival: 16 hits with control by subject",
+      "example": "<i>She volunteered her time to set up the wiki</i>; <i>volunteered 105,729 hours to help</i>; <i>volunteered their time to make the Day a success</i>",
+      "establishes": "An object naming time, services or effort is frequent before the infinitival, and the subject is the one who does the work."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "Open American National Corpus (OANC), written, government; read in the catenative widening, 7 December 2026",
+      "url": "https://www.anc.org/OANC/index.html",
+      "locator": "one hit",
+      "example": "<i>lawyers who are volunteering their services to bring free legal aid to</i> …",
+      "establishes": "The pattern isn’t confined to web copy."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "DepCC (dependency-parsed Common Crawl web text), eight-shard sample, read in the catenative widening, 7 December 2026",
+      "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/resources/data/depcc.html",
+      "locator": "object control: one hit",
+      "example": "<i>Are you volunteering your family to drink out of the plastic</i> …",
+      "establishes": "An object naming people put forward controls the infinitival. This is the only such hit, and it reads as somewhat odd."
+    },
+    {
+      "role": "Audit note",
+      "source": "Catenative widening, 7 December 2026",
+      "url": null,
+      "locator": "the time-and-services type as a whole",
+      "establishes": "All 18 subject-control hits were read as complements: the infinitival gives the work volunteered, as in <i>volunteer to</i> V.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    }
+  ],
+  "url": "https://brettreynolds.ca/cgel-claims/CG-8756/"
+}

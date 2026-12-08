@@ -372,6 +372,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h3 id="boundaries-of-content-clauses">1.3 Content clause, relative or non-finite complement</h3>
 <p>Look inside the clause to tell a relative from a content clause after a noun. In <em>the notice <span class="constituent-bracket">[</span>that Chi posted <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the bracketed clause modifies within the nominal. <em>Notice</em> supplies the interpretation of the direct-object gap in the VP. In <em>the notice <span class="constituent-bracket">[</span>that the west door was closed<span class="constituent-bracket">]</span></em>, the clause gives the content and has its own complete subject and predicate. Both clauses start with the marker <em>that</em>. The different relations to <em>notice</em> decide the analysis. <a href="relative-constructions.html#relative-marker-and-antecedent">Chapter 12, §1.2</a></p>
 <p>The principal patterns here are finite. An interrogative complement can also be infinitival, as in <em>Chi asked <span class="constituent-bracket">[</span>which door to unlock <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>. The question concerns an action to take. Other infinitival complements, such as <em>Chi promised <span class="constituent-bracket">[</span>to unlock the door<span class="constituent-bracket">]</span></em>, have their own licensing patterns and are treated with non-finite clauses. <a href="non-finite-clauses.html">Chapter 14</a></p>
+<p>In <em>the fact that dry cleaners are highly competitive</em>, the content clause functions as complement within the nominal headed by <em>fact</em>. It specifies what the writer is treating as a fact. The clause <em>dry cleaners are highly competitive</em> is internally complete, and <em>that</em> marks its boundary. <a href="corpus/treebank-evidence.tsv">Treebank examples 11.1</a></p>
 <h3 id="standalone-content-clauses">1.4 Subordinate form in an utterance of its own</h3>
 <p>In <em>Amy knows the gate is open</em>, the clause <em>the gate is open</em> is subordinate by virtue of its function as internal complement. In <em>The gate is open</em>, words of the same form make up the main clause of an independent assertion. A marker can make subordinate form visible even in an utterance with no expressed matrix clause. If Dev asks what Amy required, a reply can begin directly with the required action.</p>
 <div class="tree-comparison">
@@ -472,7 +473,55 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p><em>How</em> can introduce a report without asking about manner or degree, as in <em>Dev told me how the whole neighbourhood had lost power</em>. In one reading, the report gives the fact of the outage. In another, it explains how it happened. Where the first reading is available, informal <em>how</em> is close to a declarative marker. The same wording can still contain an ordinary constituent interrogative in the second reading.</p>
 <h3 id="choosing-overt-that">2.3 Why an available option can be favoured</h3>
 <p>When both forms are available, the licensing head and the kind of text matter. <em>I think</em> and <em>she said</em> commonly introduce bare complements in conversation. A writer can keep <em>that</em> to mark the beginning of a complement whose subject is delayed. Read <em>The inspector reported <span class="constituent-bracket">[</span>that after the test the light went out<span class="constituent-bracket">]</span></em> and then try it with <em>that</em> omitted. The boundary before <em>after the test</em> is easier to recognise with the marker. Without it, a reader can first attach <em>after the test</em> to <em>reported</em>, timing the report instead of the outage.</p>
-<p>The corpus study <em>When to Say that</em> compares <strong>available choices</strong> among finite declarative complements in the Open American National Corpus. It groups candidate clauses by licensing head and register and tracks their length, position and intervening words. A study of this kind can ask whether writers keep <em>that</em> more often after one verb than another in comparable contexts. Ordinary clausal subjects belong to a different denominator because the bare form is unavailable there. The draft estimates come from an automated extraction, so its token counts need a check against the constructions being compared before they can support a reference table.</p>
+<p>In a treebank sample of four common verbs, overt <em>that</em> was less frequent with <em>think</em> than with <em>say</em> in all three source corpora. With all four verbs, overt <em>that</em> was less frequent in the pooled sample when the embedded subject was a personal pronoun. For example, after <em>say</em>, <em>that</em> appeared with 42 of 244 personal-pronoun subjects (17%) and 130 of 332 other subjects (39%). This is a difference in use within a frame where both variants are ordinarily available.</p>
+<details class="frequency-table">
+<summary>
+Overt <i>that</i> in the CGEL treebank snapshot of 7 December 2026
+</summary>
+<table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr>
+<th>Verb</th>
+<th style="text-align: right;">Embedded subject is a personal pronoun</th>
+<th style="text-align: right;">Other embedded subject</th>
+<th style="text-align: right;">All embedded subjects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>say</em></td>
+<td style="text-align: right;">42/244 (17%)</td>
+<td style="text-align: right;">130/332 (39%)</td>
+<td style="text-align: right;">172/576 (30%)</td>
+</tr>
+<tr>
+<td><em>think</em></td>
+<td style="text-align: right;">24/239 (10%)</td>
+<td style="text-align: right;">50/188 (27%)</td>
+<td style="text-align: right;">74/427 (17%)</td>
+</tr>
+<tr>
+<td><em>know</em></td>
+<td style="text-align: right;">39/105 (37%)</td>
+<td style="text-align: right;">53/76 (70%)</td>
+<td style="text-align: right;">92/181 (51%)</td>
+</tr>
+<tr>
+<td><em>believe</em></td>
+<td style="text-align: right;">14/47 (30%)</td>
+<td style="text-align: right;">74/126 (59%)</td>
+<td style="text-align: right;">88/173 (51%)</td>
+</tr>
+</tbody>
+</table>
+<p>Each cell gives clauses with overt <em>that</em> out of the retrieved finite declarative complements beginning immediately after the verb and containing an overt subject. The sample comes from 51,053 model-annotated trees from the Open American National Corpus, UD English Web Treebank and Georgetown University Multilayer Corpus. Subject form, text type and other properties of the complement can vary together. The table describes the distribution in the sample.</p>
+</details>
 <p>A boundary cue and a frequency contrast answer different questions. The example with <em>after the test</em> lets a reader try two attachments. Corpus work asks whether speakers actually prefer one version when relevant circumstances recur. Research on spontaneous speech has also tested the relation between an overt marker and how predictable the next material is. Those comparisons can help explain a preference among licensed forms. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2896231/">Jaeger 2010</a></p>
 <h2 data-example-prefix="content-" id="declarative-content-clause-functions"><span class="secno">3 </span>Where declarative content clauses occur</h2>
 <h3 id="subject-and-extraposition">3.1 Subject, extraposed subject and internal complement</h3>
@@ -678,6 +727,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p><em>Whether</em> has the wider distribution. For example, <em><span class="judgement star">*</span>She wondered <span class="constituent-bracket">[</span>if to open it<span class="constituent-bracket">]</span></em> is excluded in the ordinary infinitival construction. In <em>Tell me if Chi calls</em> the words can ask for the answer to a question or request notification in the event of a call. With <em>whether</em>, the request is to find out which answer is true. With an explicit conditional frame, as in <em>If Chi calls, tell me</em>, the instruction applies on the positive condition. A deadline can turn this difference into a practical one. <a href="preposition-phrases.html#prepositions-and-markers">Chapter 7, prepositions and markers</a></p>
 <p><em>Whether</em> is the usual form after specifying <em>be</em>, but Canadian parliamentary testimony also has <em>The question … is if there is a penalty that’s involved</em>. The clause after <em>is</em> gives the question the speaker wants answered. It has no separate consequence clause. Interrogative <em>if</em> is also attested after <em>on</em> in a court opinion, where two alternatives specify what the outcome depends on. These attestations establish the constructions in those settings. <a href="https://www.ourcommons.ca/Content/Committee/451/OGGO/Evidence/EV13575230/OGGOEV01-E.PDF#page=12">House of Commons, 19 June 2025, p.&nbsp;10</a> · <a href="https://www.mdcourts.gov/sites/default/files/unreported-opinions/2618s18.pdf#page=12">Stokes opinion, p.&nbsp;11</a></p>
 <p>In positions where both forms are ordinary, speakers can favour one for the occasion. <em>Amy asked if they’d like to wait inside</em> is a natural report of an invitation. In a formal record, <em>The committee considered whether the invitation should be renewed</em> is a natural account of deliberation. To compare the stylistic preference, try both markers in each setting with the same speaker and wording.</p>
+<p>A guide to a card game uses <em>deciding whether to bet on the player or the bank</em>. The complement inside the VP headed by <em>deciding</em> is an infinitival interrogative. <em>Whether</em> introduces the choice, and the two coordinated NPs identify the alternatives within the <em>on</em>-PP. <a href="corpus/treebank-evidence.tsv">Treebank examples 11.2</a></p>
 <h3 id="question-and-answer-orientation">4.3 The question, the answer and the selecting expression</h3>
 <p>Chapter 10 separates the expression that is questioned from the construction that selects a question. Here the key distinction is between a head that presents an <strong>issue</strong> and one that presents its <strong>answer</strong>. <em>Ask</em> and <em>wonder</em> are usually question-oriented. <em>Know</em>, <em>discover</em> and <em>remember</em> are often answer-oriented. <em>Amy asked <span class="constituent-bracket">[</span>who <span class="gap" role="img" aria-label="gap"></span> had the key<span class="constituent-bracket">]</span></em> leaves the answer open. <em>Amy discovered <span class="constituent-bracket">[</span>who <span class="gap" role="img" aria-label="gap"></span> had the key<span class="constituent-bracket">]</span></em> reports a discovery whose content answers the question. Saying <em>Ask Dev. He knows whether the west door is open</em> makes a polar complement within the VP headed by <em>know</em> natural without disclosing which answer he knows.</p>
 <table>

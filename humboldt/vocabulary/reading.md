@@ -4,7 +4,7 @@ Wilhelm von Humboldt · English translation by AI language models, in progress
 
 English-reading review completed; German fidelity remains provisional.
 
-Edition snapshot: 92295a8175612f79f863e79a53213dd24003f8d3
+Edition snapshot: e9d0cc172f2e451c74bef90d16d3b2c2706819e1
 
 Source: GS V, Leitzmann 1906. https://github.com/BrettRey/humboldt-grundzuege-translation
 

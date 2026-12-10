@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -393,7 +397,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
-</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#constituents-categories-functions">1 Constituents, categories and functions</a><details><summary aria-label="Subsections of 1 Constituents, categories and functions" title="Subsections of 1 Constituents, categories and functions"></summary><ol class="subsections"><li><a href="#what-groups-together">1.1 Identifying constituents</a></li><li><a href="#category-is-distinct-from-function">1.2 Category and function</a></li><li><a href="#heads-complements-and-adjuncts">1.3 Heads, complements and adjuncts</a></li><li><a href="#the-same-category-in-different-jobs">1.4 The same category in different functions</a></li><li><a href="#functions-at-different-levels">1.5 Functions within nested constituents</a></li><li><a href="#lexemes-word-forms-and-phrases">1.6 Lexemes, word forms and phrases</a></li><li><a href="#bases-of-grouping">1.7 What grammatical and other groupings track</a></li><li><a href="#relative-words-as-a-group">1.8 Relative words and relative phrases</a></li><li><a href="#groupings-across-categories">1.9 Further groupings across categories</a></li><li><a href="#views-of-grammatical-grouping">1.10 Comparing category, function and other group memberships</a></li></ol></details></li><li class="has-subsections"><a href="#sentences-and-clauses">2 Sentences, clauses and dependencies</a><details><summary aria-label="Subsections of 2 Sentences, clauses and dependencies" title="Subsections of 2 Sentences, clauses and dependencies"></summary><ol class="subsections"><li><a href="#a-clause-inside-another-clause">2.1 A clause inside another clause</a></li><li><a href="#canonical-and-other-clause-constructions">2.2 Canonical and other clause constructions</a></li><li><a href="#a-dependency-can-reach-into-a-clause">2.3 Dependencies across clause boundaries</a></li><li><a href="#main-clauses-subordinate-clauses-and-supplements">2.4 Main clauses, subordinate clauses and supplements</a></li><li><a href="#coordination-ellipsis-and-linking">2.5 Coordination, ellipsis and linking</a></li></ol></details></li><li class="has-subsections"><a href="#constructions-and-inheritance">3 Constructions and inheritance</a><details><summary aria-label="Subsections of 3 Constructions and inheritance" title="Subsections of 3 Constructions and inheritance"></summary><ol class="subsections"><li><a href="#general-and-more-specific-patterns">3.1 How specific constructions inherit general patterns</a></li><li><a href="#more-than-one-construction-in-one-clause">3.2 More than one construction in one clause</a></li><li><a href="#shape-and-lexical-selection">3.3 Constructional form and lexical selection</a></li></ol></details></li><li><a href="#rhetoric-and-grammatical-choice">4 Rhetoric and grammatical choice</a></li><li class="has-subsections"><a href="#grammar-lookup">5 Where to look for an analysis</a><details><summary aria-label="Subsections of 5 Where to look for an analysis" title="Subsections of 5 Where to look for an analysis"></summary><ol class="subsections"><li><a href="#using-the-grammar">5.1 Using the grammar</a></li><li><a href="#words-and-phrase-structure">5.2 Words and phrase structure</a></li><li><a href="#clauses-and-their-dependents">5.3 Clauses and their dependents</a></li><li><a href="#reference-and-the-organisation-of-a-passage">5.4 Reference and the organisation of a passage</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="grammatical-overview">Chapter 2 Grammatical overview</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#constituents-categories-functions">1 Constituents, categories and functions</a></li><li><a href="#sentences-and-clauses">2 Sentences, clauses and dependencies</a></li><li><a href="#constructions-and-inheritance">3 Constructions and inheritance</a></li><li><a href="#rhetoric-and-grammatical-choice">4 Rhetoric and grammatical choice</a></li><li><a href="#grammar-lookup">5 Where to look for an analysis</a></li></ol></nav>
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents</a><a href="description-and-evidence.html#using-example-annotations">Evidence and example notation</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#constituents-categories-functions">1 Constituents, categories and functions</a><details><summary aria-label="Subsections of 1 Constituents, categories and functions" title="Subsections of 1 Constituents, categories and functions"></summary><ol class="subsections"><li><a href="#what-groups-together">1.1 Identifying constituents</a></li><li><a href="#category-is-distinct-from-function">1.2 Category and function</a></li><li><a href="#heads-complements-and-adjuncts">1.3 Heads, complements and adjuncts</a></li><li><a href="#the-same-category-in-different-jobs">1.4 The same category in different functions</a></li><li><a href="#functions-at-different-levels">1.5 Functions within nested constituents</a></li><li><a href="#lexemes-word-forms-and-phrases">1.6 Lexemes, word forms and phrases</a></li><li><a href="#bases-of-grouping">1.7 What grammatical and other groupings track</a></li><li><a href="#relative-words-as-a-group">1.8 Relative words and relative phrases</a></li><li><a href="#groupings-across-categories">1.9 Further groupings across categories</a></li><li><a href="#views-of-grammatical-grouping">1.10 Comparing category, function and other group memberships</a></li></ol></details></li><li class="has-subsections"><a href="#sentences-and-clauses">2 Sentences, clauses and dependencies</a><details><summary aria-label="Subsections of 2 Sentences, clauses and dependencies" title="Subsections of 2 Sentences, clauses and dependencies"></summary><ol class="subsections"><li><a href="#a-clause-inside-another-clause">2.1 A clause inside another clause</a></li><li><a href="#canonical-and-other-clause-constructions">2.2 Canonical and other clause constructions</a></li><li><a href="#a-dependency-can-reach-into-a-clause">2.3 Dependencies across clause boundaries</a></li><li><a href="#main-clauses-subordinate-clauses-and-supplements">2.4 Main clauses, subordinate clauses and supplements</a></li><li><a href="#coordination-ellipsis-and-linking">2.5 Coordination, ellipsis and linking</a></li></ol></details></li><li class="has-subsections"><a href="#constructions-and-inheritance">3 Constructions and inheritance</a><details><summary aria-label="Subsections of 3 Constructions and inheritance" title="Subsections of 3 Constructions and inheritance"></summary><ol class="subsections"><li><a href="#general-and-more-specific-patterns">3.1 How specific constructions inherit general patterns</a></li><li><a href="#more-than-one-construction-in-one-clause">3.2 More than one construction in one clause</a></li><li><a href="#shape-and-lexical-selection">3.3 Constructional form and lexical selection</a></li></ol></details></li><li><a href="#rhetoric-and-grammatical-choice">4 Rhetoric and grammatical choice</a></li><li class="has-subsections"><a href="#grammar-lookup">5 Where to look for an analysis</a><details><summary aria-label="Subsections of 5 Where to look for an analysis" title="Subsections of 5 Where to look for an analysis"></summary><ol class="subsections"><li><a href="#using-the-grammar">5.1 Using the grammar</a></li><li><a href="#words-and-phrase-structure">5.2 Words and phrase structure</a></li><li><a href="#clauses-and-their-dependents">5.3 Clauses and their dependents</a></li><li><a href="#reference-and-the-organisation-of-a-passage">5.4 Reference and the organisation of a passage</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="grammatical-overview">Chapter 2 Grammatical overview</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#constituents-categories-functions">1 Constituents, categories and functions</a></li><li><a href="#sentences-and-clauses">2 Sentences, clauses and dependencies</a></li><li><a href="#constructions-and-inheritance">3 Constructions and inheritance</a></li><li><a href="#rhetoric-and-grammatical-choice">4 Rhetoric and grammatical choice</a></li><li><a href="#grammar-lookup">5 Where to look for an analysis</a></li></ol></nav>
 <p>The sentence <em>The gate opened.</em> contains one clause. In that clause the NP <em>the gate</em> functions as subject and the VP <em>opened</em> functions as head. Add <em>when the wind picked up</em> before the full stop and the same written sentence now contains two clauses. Throughout this grammar, <strong>sentence</strong> names a punctuational unit of written text. The relations among the words and phrases determine the clause structure.</p>
 <h2 data-example-prefix="overview-" id="constituents-categories-functions"><span class="secno">1 </span>Constituents, categories and functions</h2>
 <h3 id="what-groups-together">1.1 Identifying constituents</h3>
@@ -1266,13 +1270,14 @@ Signals of contrast or concession
 <summary>
 All examples and their classifications
 </summary>
-<table>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
@@ -1281,6 +1286,7 @@ All examples and their classifications
 <th>Syntactic function</th>
 <th>Clause construction</th>
 <th>Polarity</th>
+<th>Analysis</th>
 </tr>
 </thead>
 <tbody>
@@ -1290,12 +1296,14 @@ All examples and their classifications
 <td>Prenucleus in a clause</td>
 <td>Relative</td>
 <td></td>
+<td><a href="relative-constructions.html#inventory-of-relative-words">Relative <em>whose</em></a></td>
 </tr>
 <tr>
 <td><em>the room <span class="grouping-form" data-before="the room" data-after="Amy left …" data-offset="0,-.36,.21">where</span> Amy left the key <span class="gap" role="img" aria-label="gap"></span></em></td>
 <td>Preposition phrase (PP)</td>
 <td>Prenucleus in a clause</td>
 <td>Relative</td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1304,6 +1312,7 @@ All examples and their classifications
 <td>Prenucleus in a clause</td>
 <td>Interrogative</td>
 <td>Interrogative context</td>
+<td><a href="clause-type.html#choosing-an-interrogative-word">Interrogative phrases</a></td>
 </tr>
 <tr>
 <td><em><span class="grouping-form" data-after="did Amy leave …?" data-offset="-.17,0,0">Where</span> did Amy leave the key <span class="gap" role="img" aria-label="gap"></span>?</em></td>
@@ -1311,6 +1320,7 @@ All examples and their classifications
 <td>Prenucleus in a clause</td>
 <td>Interrogative</td>
 <td>Interrogative context</td>
+<td></td>
 </tr>
 <tr>
 <td><em>I don’t know <span class="grouping-form" data-before="don’t know" data-item="true" data-offset=".24,.40,.40">where on earth</span> Amy left the key <span class="gap" role="img" aria-label="gap"></span>.</em></td>
@@ -1318,6 +1328,7 @@ All examples and their classifications
 <td>Prenucleus in a clause</td>
 <td>Interrogative</td>
 <td>Polarity-sensitive emphatic phrase in an embedded interrogative under negated <em>know</em></td>
+<td></td>
 </tr>
 <tr>
 <td><em>Amy didn’t find <span class="grouping-form" data-before="Amy didn’t find" data-after="." data-item="true" data-offset="0,0,-.25">any keys</span>.</em></td>
@@ -1325,6 +1336,7 @@ All examples and their classifications
 <td>Direct object in a VP</td>
 <td>Declarative</td>
 <td>Existential <em>any</em>, licensed by negation</td>
+<td><a href="negation.html#polarity-licensing">Polarity licensing</a></td>
 </tr>
 <tr>
 <td><em>Which key has Amy <span class="grouping-form" data-before="Which key …" data-after="used …?" data-item="true" data-offset="-.13,-.18,0">ever</span> used <span class="gap" role="img" aria-label="gap"></span>?</em></td>
@@ -1332,6 +1344,7 @@ All examples and their classifications
 <td>Adjunct in a VP</td>
 <td>Interrogative</td>
 <td>Temporal <em>ever</em>, licensed in a question</td>
+<td></td>
 </tr>
 <tr>
 <td><em>Few volunteers had <span class="grouping-form" data-before="Few volunteers had" data-after="…" data-item="true" data-offset=".13,.22,.22">ever</span> used the key.</em></td>
@@ -1339,6 +1352,7 @@ All examples and their classifications
 <td>Adjunct in a VP</td>
 <td>Declarative</td>
 <td>Temporal <em>ever</em>, licensed by <em>few</em></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -1661,6 +1675,23 @@ All examples and their classifications
 </table>
 <p><strong>Sources.</strong> The numbered examples are constructed. CGEL ch.&nbsp;2 gives a compact comparison of canonical and non-canonical clauses and their relation to the rest of the syntax.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {
@@ -1739,7 +1770,7 @@ All examples and their classifications
   const custom = mode === 'custom';
   const hasPolarity = !nominal && !custom;
   const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
-    const [context, first, second, third, polarity] = row.cells;
+    const [context, first, second, third, polarity, analysis] = row.cells;
     const form = context?.querySelector('.grouping-form');
     if (!form || !third) return null;
     const dimensions = [first, second, third].map(cell => {
@@ -1749,7 +1780,7 @@ All examples and their classifications
       return {value, label: group?.dataset.label || value, detail};
     });
     return {
-      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      context, form, dimensions, polarity: polarity?.textContent.trim(), analysis: analysis?.querySelector('a'),
       item: form.dataset.item === 'true',
       question: hasPolarity && third.textContent.trim() === 'Interrogative',
       offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
@@ -1864,6 +1895,8 @@ All examples and their classifications
   readout.setAttribute('aria-atomic', 'true');
   const context = element('p', '', readout);
   const membership = element('p', 'grouping-memberships', readout);
+  const analysis = examples.some(example => example.analysis)
+    ? element('p', 'grouping-analysis', readout) : null;
 
   let selected = 0;
   let view = 0;
@@ -1925,6 +1958,10 @@ All examples and their classifications
     context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
     const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
     membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+    if (analysis) {
+      analysis.hidden = !example.analysis;
+      analysis.replaceChildren(...(example.analysis ? [example.analysis.cloneNode(true)] : []));
+    }
   }
 
   function showPolarity() {

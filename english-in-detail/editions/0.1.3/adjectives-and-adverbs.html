@@ -1,0 +1,1140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="site-theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-family:var(--serif);font-size:1.7em;line-height:0;vertical-align:-.315em;font-feature-settings:"sups" 1}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 6 Adjectives and adverbs — English in Detail</title><style>@page{@top-left{content:"Chapter 6 Adjectives and adverbs"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/editions/0.1.3/adjectives-and-adverbs.html">
+<link rel="icon" href="brand/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#1a1214">
+<meta property="og:title" content="Chapter 6 Adjectives and adverbs — English in Detail">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettreynolds.ca/english-in-detail/editions/0.1.3/adjectives-and-adverbs.html">
+<meta property="og:image" content="https://brettreynolds.ca/english-in-detail/editions/0.1.3/brand/social/EiD-social-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents · 0.1.3</a><a href="description-and-evidence.html#using-example-annotations">Evidence and example notation</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#adjective-adverb-diagnostics">1 Identifying adjectives and adverbs</a><details><summary aria-label="Subsections of 1 Identifying adjectives and adverbs" title="Subsections of 1 Identifying adjectives and adverbs"></summary><ol class="subsections"><li><a href="#distribution-and-grade">1.1 Distribution and grade</a></li><li><a href="#adjective-noun-verb-or-determinative">1.2 Distinguishing adjectives from nouns, verbs and determinatives</a></li><li><a href="#adjective-degree-diagnostics">1.3 Gradable and non-gradable adjectives</a></li></ol></details></li><li class="has-subsections"><a href="#adjp-structure">2 Adjective phrase structure</a><details><summary aria-label="Subsections of 2 Adjective phrase structure" title="Subsections of 2 Adjective phrase structure"></summary><ol class="subsections"><li><a href="#complements-of-the-adjective">2.1 Complements licensed by adjectives</a></li><li><a href="#degree-and-sufficiency">2.2 The degree complements licensed by too and enough</a></li><li><a href="#adjective-complement-inventory">2.3 Direct and indirect complementation</a></li><li><a href="#adjective-modifier-hierarchy">2.4 Modifiers and their hierarchy</a></li><li class="subentry"><a href="#adjective-scales-and-standards">2.4.1 Scale, standard and precision</a></li><li><a href="#adjective-infinitival-contrasts">2.5 Subject interpretation and gaps in infinitival complements</a></li></ol></details></li><li class="has-subsections"><a href="#position-and-interpretation">3 Adjective position and interpretation</a><details><summary aria-label="Subsections of 3 Adjective position and interpretation" title="Subsections of 3 Adjective position and interpretation"></summary><ol class="subsections"><li><a href="#attributive-postpositive-and-predicative">3.1 Attributive, postpositive and predicative</a></li><li><a href="#use-outside-the-nominal">3.2 Predicative complements, adjuncts and supplements</a></li><li><a href="#adjective-position-restrictions">3.3 Restricted positions and changes in reading</a></li><li class="subentry"><a href="#adjective-noun-inferences">3.3.1 Attributive readings and their entailments</a></li><li><a href="#degree-and-attribute-order">3.4 Degree before the indefinite article</a></li><li><a href="#adjective-order-and-predication">3.5 Modifier order and separate predication</a></li></ol></details></li><li class="has-subsections"><a href="#adverb-phrases">4 Adverb phrases and what they modify</a><details><summary aria-label="Subsections of 4 Adverb phrases and what they modify" title="Subsections of 4 Adverb phrases and what they modify"></summary><ol class="subsections"><li><a href="#form-and-internal-structure">4.1 Form and internal structure</a></li><li><a href="#focus-and-placement">4.2 Focus and placement</a></li><li><a href="#adverb-boundaries">4.3 Distinguishing adverbs from other expressions in adjunct function</a></li><li><a href="#advp-complementation">4.4 Complements and indirect complements in AdvPs</a></li><li><a href="#adverb-position-and-scope">4.5 Position in and around a clause</a></li><li class="subentry"><a href="#adverb-event-readings">4.5.1 Manner, evaluation of the act and the participant’s state</a></li><li class="subentry"><a href="#adverb-evidence-and-confidence">4.5.2 Source of information and confidence</a></li><li><a href="#adverb-focus-in-context">4.6 Syntactic host and focus in a passage</a></li></ol></details></li><li class="has-subsections"><a href="#adjectives-and-adverbs-in-a-passage">5 Reporting a finding and evaluating it</a><details><summary aria-label="Subsections of 5 Reporting a finding and evaluating it" title="Subsections of 5 Reporting a finding and evaluating it"></summary><ol class="subsections"><li><a href="#where-the-evaluation-attaches">5.1 Where the evaluation attaches</a></li><li><a href="#what-a-shortened-notice-changes">5.2 The scope of accessibility and urgency in a report</a></li><li><a href="#adjective-adverb-stance">5.3 Reporting a source and expressing a reaction</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="adjectives-and-adverbs">Chapter 6 Adjectives and adverbs</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#adjective-adverb-diagnostics">1 Identifying adjectives and adverbs</a></li><li><a href="#adjp-structure">2 Adjective phrase structure</a></li><li><a href="#position-and-interpretation">3 Adjective position and interpretation</a></li><li><a href="#adverb-phrases">4 Adverb phrases and what they modify</a></li><li><a href="#adjectives-and-adverbs-in-a-passage">5 Reporting a finding and evaluating it</a></li></ol></nav>
+<p><em>Remarkably quiet</em> has the same internal structure in <em>a remarkably quiet room</em> and <em>the room was remarkably quiet</em>. The AdvP <em>remarkably</em> modifies within the AdjP in both examples. The function of the whole AdjP changes. In the first it modifies within the nominal. In the second it is a predicative complement within the VP.</p>
+<p>An expression’s interpretation can change even when its category stays the same. In <em>an old friend</em>, <em>old</em> can concern the friendship’s duration or the friend’s age. In <em>Amy finished quickly</em>, <em>quickly</em> can concern the time taken, while <em>Quickly, what happened?</em> urges a prompt answer. To tell the uses apart, ask what the description is about and what follows from it. <a href="grammatical-overview.html#constituents-categories-functions">Chapter 2, category and function</a></p>
+<h2 data-example-prefix="adj-" id="adjective-adverb-diagnostics"><span class="secno">1 </span>Identifying adjectives and adverbs</h2>
+<h3 id="distribution-and-grade">1.1 Distribution and grade</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-1.1a" style="--print-tree-width: 569.7px;"><summary><span class="ex-num">[1.1a]</span><span class="ex-sentence"><em>A <span class="u1">remarkably quiet</span> room was available.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: A (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP<ul><li>Modifier, AdvP: remarkably (adverb)</li><li>Head, Adj: quiet (adjective)</li></ul></li><li>Head, N: room (noun)</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, AdjP: available (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1a"><svg width="633" height="388" viewBox="0 0 633 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-1.1a diagram-desc-adj-1.1a"><title id="diagram-title-adj-1.1a">Constituent tree for example 1.1a</title><desc id="diagram-desc-adj-1.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="324.3974280357361" y1="36" x2="173.62922954559326" y2="58"></line><line class="branch" x1="324.3974280357361" y1="36" x2="475.1656265258789" y2="58"></line><line class="branch" x1="173.62922954559326" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="173.62922954559326" y1="105" x2="287.12650871276855" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="328"></line><line class="branch" x1="287.12650871276855" y1="174" x2="225.1313133239746" y2="196"></line><line class="branch" x1="287.12650871276855" y1="174" x2="349.1217041015625" y2="196"></line><line class="branch" x1="225.1313133239746" y1="243" x2="174.71885681152344" y2="265"></line><line class="branch" x1="225.1313133239746" y1="243" x2="275.5437698364258" y2="265"></line><line class="terminal-branch" x1="174.71885681152344" y1="312" x2="174.71885681152344" y2="328"></line><line class="terminal-branch" x1="275.5437698364258" y1="312" x2="275.5437698364258" y2="328"></line><line class="terminal-branch" x1="349.1217041015625" y1="243" x2="349.1217041015625" y2="328"></line><line class="branch" x1="475.1656265258789" y1="105" x2="414.3296813964844" y2="127"></line><line class="branch" x1="475.1656265258789" y1="105" x2="536.0015716552734" y2="127"></line><line class="terminal-branch" x1="414.3296813964844" y1="174" x2="414.3296813964844" y2="328"></line><line class="terminal-branch" x1="536.0015716552734" y1="174" x2="536.0015716552734" y2="328"></line></g><g><text x="324.3974280357361" y="28" class="category">Clause</text><text x="173.62922954559326" y="74" class="relation">Subject:</text><text x="173.62922954559326" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="351" class="word">A</text><text x="60.13195037841797" y="370" class="lex">(determinative)</text><text x="287.12650871276855" y="143" class="relation">Head:</text><text x="287.12650871276855" y="166" class="category">Nom</text><text x="225.1313133239746" y="212" class="relation">Modifier:</text><text x="225.1313133239746" y="235" class="category">AdjP</text><text x="174.71885681152344" y="281" class="relation">Modifier:</text><text x="174.71885681152344" y="304" class="category">AdvP</text><text x="174.71885681152344" y="351" class="word">remarkably</text><text x="174.71885681152344" y="370" class="lex">(adverb)</text><text x="275.5437698364258" y="281" class="relation">Head:</text><text x="275.5437698364258" y="304" class="category">Adj</text><text x="275.5437698364258" y="351" class="word">quiet</text><text x="275.5437698364258" y="370" class="lex">(adjective)</text><text x="349.1217041015625" y="212" class="relation">Head:</text><text x="349.1217041015625" y="235" class="category">N</text><text x="349.1217041015625" y="351" class="word">room</text><text x="349.1217041015625" y="370" class="lex">(noun)</text><text x="475.1656265258789" y="74" class="relation">Head:</text><text x="475.1656265258789" y="97" class="category">VP</text><text x="414.3296813964844" y="143" class="relation">Head:</text><text x="414.3296813964844" y="166" class="category">V</text><text x="414.3296813964844" y="351" class="word">was</text><text x="414.3296813964844" y="370" class="lex">(verb)</text><text x="536.0015716552734" y="143" class="relation">Predicative complement:</text><text x="536.0015716552734" y="166" class="category">AdjP</text><text x="536.0015716552734" y="351" class="word">available</text><text x="536.0015716552734" y="370" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   A (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP
+│     │  ├─ Modifier · AdvP   remarkably (adverb)
+│     │  └─ Head · Adj   quiet (adjective)
+│     └─ Head · N   room (noun)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · AdjP   available (adjective)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-1.1b" style="--print-tree-width: 343.8px;"><summary><span class="ex-num">[1.1b]</span><span class="ex-sentence"><em>The room was <span class="u1">remarkably quiet</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1b"><ul><li>Clause<ul><li>Subject, NP: The room (NP)</li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP: remarkably (adverb)</li><li>Head, Adj: quiet (adjective)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1b"><svg width="382" height="319" viewBox="0 0 382 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-1.1b diagram-desc-adj-1.1b"><title id="diagram-title-adj-1.1b">Constituent tree for example 1.1b</title><desc id="diagram-desc-adj-1.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="135.77030086517334" y1="36" x2="58.36896514892578" y2="58"></line><line class="branch" x1="135.77030086517334" y1="36" x2="213.1716365814209" y2="58"></line><line class="terminal-branch" x1="58.36896514892578" y1="105" x2="58.36896514892578" y2="259"></line><line class="branch" x1="213.1716365814209" y1="105" x2="141.73793029785156" y2="127"></line><line class="branch" x1="213.1716365814209" y1="105" x2="284.60534286499023" y2="127"></line><line class="terminal-branch" x1="141.73793029785156" y1="174" x2="141.73793029785156" y2="259"></line><line class="branch" x1="284.60534286499023" y1="174" x2="234.19288635253906" y2="196"></line><line class="branch" x1="284.60534286499023" y1="174" x2="335.0177993774414" y2="196"></line><line class="terminal-branch" x1="234.19288635253906" y1="243" x2="234.19288635253906" y2="259"></line><line class="terminal-branch" x1="335.0177993774414" y1="243" x2="335.0177993774414" y2="259"></line></g><g><text x="135.77030086517334" y="28" class="category">Clause</text><text x="58.36896514892578" y="74" class="relation">Subject:</text><text x="58.36896514892578" y="97" class="category">NP</text><text x="58.36896514892578" y="282" class="word">The room</text><text x="58.36896514892578" y="301" class="lex">(NP)</text><text x="213.1716365814209" y="74" class="relation">Head:</text><text x="213.1716365814209" y="97" class="category">VP</text><text x="141.73793029785156" y="143" class="relation">Head:</text><text x="141.73793029785156" y="166" class="category">V</text><text x="141.73793029785156" y="282" class="word">was</text><text x="141.73793029785156" y="301" class="lex">(verb)</text><text x="284.60534286499023" y="143" class="relation">Predicative complement:</text><text x="284.60534286499023" y="166" class="category">AdjP</text><text x="234.19288635253906" y="212" class="relation">Modifier:</text><text x="234.19288635253906" y="235" class="category">AdvP</text><text x="234.19288635253906" y="282" class="word">remarkably</text><text x="234.19288635253906" y="301" class="lex">(adverb)</text><text x="335.0177993774414" y="212" class="relation">Head:</text><text x="335.0177993774414" y="235" class="category">Adj</text><text x="335.0177993774414" y="282" class="word">quiet</text><text x="335.0177993774414" y="301" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The room (NP)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP   remarkably (adverb)
+      └─ Head · Adj   quiet (adjective)</code></pre></details>
+
+</div>
+<p><em>Quiet</em> has the two characteristic uses of an adjective and is gradable. It can be modified by <em>very</em> and has comparative <em>quieter</em>. A word need only show some relevant properties. <em>Asleep</em> resists attributive placement in <em><span class="judgement star">*</span>an asleep child</em>. <em>Mere</em> has an attributive use in <em>a mere delay</em> and resists predicative use in <em><span class="judgement star">*</span>the delay was mere</em>. <a href="#position-and-interpretation">§3</a> gives further restrictions.</p>
+<h3 id="adjective-noun-verb-or-determinative">1.2 Distinguishing adjectives from nouns, verbs and determinatives</h3>
+<p>The modifier within <em>steel door</em> is a nominal headed by the noun <em>steel</em>. Its position alone could suggest an adjective. Ordinary uses of <em>steel</em> allow a non-count reading as an NP head in <em>Steel was expensive</em>. They lack degree modification on the material reading in <em><span class="judgement star">*</span>a very steel door</em>. Compare <em>a very heavy door</em>. With <em>a retired teacher</em> and <em>a recently retired teacher</em>, the category of <em>retired</em> depends on how the phrase is construed. A clausal use is clearer in <em>a teacher who retired last year</em>, where <em>retired</em> is a tensed verb. The adjective reading is clearer in the job-status contrast <em>fully retired and no longer practising</em>.</p>
+<p>Degree words can have distributions of their own. <em>Many books</em> allows a plural count nominal and <em>much work</em> a non-count nominal. Those words participate in determination. <em>Numerous books</em> has an AdjP modifying a plural nominal. In <em>the numerous books</em> the ordinary determiner is still <em>the</em>. Distinct categories can make much the same contribution to quantity. <a href="noun-phrases.html#determination-and-reference">Chapter 5</a></p>
+<h3 id="adjective-degree-diagnostics">1.3 Gradable and non-gradable adjectives</h3>
+<p>Gradability is a useful test for central adjectives. <em>Very quiet</em>, <em>quieter</em> and <em>quiet enough</em> vary the degree. A classificatory adjective such as <em>wooden</em> commonly picks out a material. <em><span class="judgement star">*</span>A very wooden shelf</em> is excluded on that material reading. The same form has an evaluative sense in <em>a very wooden delivery</em>. Conversely, some expressions outside the adjective category can take degree modifiers: <em>very quickly</em>, <em>much work</em> and <em>almost outside</em>. Use degree together with distribution and the form of the dependents.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Starting expression</th>
+<th>Change to try</th>
+<th>What the change distinguishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>a wooden shelf</em></td>
+<td><em>The shelf is wooden</em></td>
+<td>Predicative use supports an adjectival analysis despite the limited degree uses.</td>
+</tr>
+<tr>
+<td><em>a local newspaper</em></td>
+<td><em>very local news</em>, <em>two locals</em></td>
+<td>The first has gradable <em>local</em>; the second has a noun showing plural inflection.</td>
+</tr>
+<tr>
+<td><em>a brass fitting</em></td>
+<td><em>Brass is expensive</em>, <em><span class="judgement star">*</span>very brass</em> on the material reading</td>
+<td><em>Brass</em> is available as a non-count noun, and its attributive occurrence alone supplies no reason to posit an adjective.</td>
+</tr>
+<tr>
+<td><em>fewer keys</em></td>
+<td><em>fewer of the keys</em>, <em>the scarce keys</em></td>
+<td>The DP headed by <em>fewer</em> serves as determiner within <em>fewer keys</em> and as head within the nominal in <em>fewer of the keys</em>. <em>Scarce</em> heads an AdjP serving as modifier within the nominal in <em>the scarce keys</em>. <a href="noun-phrases.html#fused-heads">Chapter 5, independent heads</a></td>
+</tr>
+<tr>
+<td><em>a lively discussion</em></td>
+<td><em>a very lively discussion</em></td>
+<td>Adjective <em>lively</em> happens to end in <em>-ly</em>. Compare the unrelated adverb in <em>they spoke animatedly</em>.</td>
+</tr>
+</tbody>
+</table>
+<p>The form of an adjective can resemble that of a participle. To probe the difference, try a clearly verbal dependent, such as a direct object after <em>-ing</em>, or a clearly adjectival setting, such as degree <em>very</em>. <em>They are entertaining guests</em> has a verbal analysis, ‘they are entertaining some guests’, and a predicative one, ‘they are guests who entertain’. In <em>very entertaining guests</em>, <em>very</em> modifies the adjective and <em>guests</em> is the nominal head. The example <em>are very entertaining</em> also allows adjectival predication. <a href="verbs.html#verb-forms">Chapter 3, verb forms</a> · <a href="information-packaging.html#participial-verbs-and-adjectives">Chapter 16, participial verbs and adjectives</a></p>
+<h2 data-example-prefix="adj-" id="adjp-structure"><span class="secno">2 </span>Adjective phrase structure</h2>
+<h3 id="complements-of-the-adjective">2.1 Complements licensed by adjectives</h3>
+<details class="example has-diagram print-branching" id="ex-adj-2.1" style="--print-tree-width: 520.2px;"><summary><span class="ex-num">[2.1]</span><span class="ex-sentence"><em>Amy was <span class="constituent-bracket">[</span>very fond of her neighbours<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP: very (adverb)</li><li>Head, Adj: fond (adjective)</li><li>Complement, PP<ul><li>Head, P: of (preposition)</li><li>Complement, NP: her neighbours (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1"><svg width="578" height="388" viewBox="0 0 578 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.1 diagram-desc-adj-2.1"><title id="diagram-title-adj-2.1">Constituent tree for example 2.1</title><desc id="diagram-desc-adj-2.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="145.03126668930054" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="145.03126668930054" y1="36" x2="232.56958293914795" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="328"></line><line class="branch" x1="232.56958293914795" y1="105" x2="139.98590087890625" y2="127"></line><line class="branch" x1="232.56958293914795" y1="105" x2="325.15326499938965" y2="127"></line><line class="terminal-branch" x1="139.98590087890625" y1="174" x2="139.98590087890625" y2="328"></line><line class="branch" x1="325.15326499938965" y1="174" x2="211.4678726196289" y2="196"></line><line class="branch" x1="325.15326499938965" y1="174" x2="291.3198013305664" y2="196"></line><line class="branch" x1="325.15326499938965" y1="174" x2="438.8386573791504" y2="196"></line><line class="terminal-branch" x1="211.4678726196289" y1="243" x2="211.4678726196289" y2="328"></line><line class="terminal-branch" x1="291.3198013305664" y1="243" x2="291.3198013305664" y2="328"></line><line class="branch" x1="438.8386573791504" y1="243" x2="378.9487075805664" y2="265"></line><line class="branch" x1="438.8386573791504" y1="243" x2="498.7286071777344" y2="265"></line><line class="terminal-branch" x1="378.9487075805664" y1="312" x2="378.9487075805664" y2="328"></line><line class="terminal-branch" x1="498.7286071777344" y1="312" x2="498.7286071777344" y2="328"></line></g><g><text x="145.03126668930054" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="351" class="word">Amy</text><text x="57.492950439453125" y="370" class="lex">(proper noun)</text><text x="232.56958293914795" y="74" class="relation">Head:</text><text x="232.56958293914795" y="97" class="category">VP</text><text x="139.98590087890625" y="143" class="relation">Head:</text><text x="139.98590087890625" y="166" class="category">V</text><text x="139.98590087890625" y="351" class="word">was</text><text x="139.98590087890625" y="370" class="lex">(verb)</text><text x="325.15326499938965" y="143" class="relation">Predicative complement:</text><text x="325.15326499938965" y="166" class="category">AdjP</text><text x="211.4678726196289" y="212" class="relation">Modifier:</text><text x="211.4678726196289" y="235" class="category">AdvP</text><text x="211.4678726196289" y="351" class="word">very</text><text x="211.4678726196289" y="370" class="lex">(adverb)</text><text x="291.3198013305664" y="212" class="relation">Head:</text><text x="291.3198013305664" y="235" class="category">Adj</text><text x="291.3198013305664" y="351" class="word">fond</text><text x="291.3198013305664" y="370" class="lex">(adjective)</text><text x="438.8386573791504" y="212" class="relation">Complement:</text><text x="438.8386573791504" y="235" class="category">PP</text><text x="378.9487075805664" y="281" class="relation">Head:</text><text x="378.9487075805664" y="304" class="category">P</text><text x="378.9487075805664" y="351" class="word">of</text><text x="378.9487075805664" y="370" class="lex">(preposition)</text><text x="498.7286071777344" y="281" class="relation">Complement:</text><text x="498.7286071777344" y="304" class="category">NP</text><text x="498.7286071777344" y="351" class="word">her neighbours</text><text x="498.7286071777344" y="370" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP   very (adverb)
+      ├─ Head · Adj   fond (adjective)
+      └─ Complement · PP
+         ├─ Head · P   of (preposition)
+         └─ Complement · NP   her neighbours (NP)</code></pre></details>
+
+<p><em>Fond</em> selects the preposition <em>of</em>. <em>Proud</em> also takes <em>of</em>, <em>good</em> can take <em>at</em>, and <em>ready</em> can take a <em>for</em>-PP or an infinitival (<a href="https://doi.org/10.1017/9781316423530.007">Pullum and Huddleston 2002, ch.&nbsp;6, §3.1</a>). <em>Certain</em> licenses a declarative content clause in <em>certain <span class="constituent-bracket">[</span><span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> the latch works<span class="constituent-bracket">]</span></em>. Adjectives such as <em>worth</em> allow a complement of another kind, as in <em>worth <span class="constituent-bracket">[</span>the effort<span class="constituent-bracket">]</span></em> and <em>worth <span class="constituent-bracket">[</span>trying again<span class="constituent-bracket">]</span></em>. These patterns belong in the description of the adjective and its uses. A time expression may attach outside the AdjP, as in <em>Amy was ready <span class="constituent-bracket">[</span>by noon<span class="constituent-bracket">]</span></em>. The timing concerns when the predication applied.</p>
+<h3 id="degree-and-sufficiency">2.2 The degree complements licensed by <em>too</em> and <em>enough</em></h3>
+<details class="example has-diagram print-branching" id="ex-adj-2.2" style="--print-tree-width: 470.7px;"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em>The latch was <span class="constituent-bracket">[</span>stiff enough to need oil<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2"><ul><li>Clause<ul><li>Subject, NP: The latch (NP)</li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, AdjP<ul><li>Head, Adj: stiff (adjective)</li><li>Modifier, DP: enough (determinative)</li><li>Indirect complement, infinitival clause: to need oil (infinitival clause)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="523" height="319" viewBox="0 0 523 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.2 diagram-desc-adj-2.2"><title id="diagram-title-adj-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-adj-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="144.84677982330322" y1="36" x2="57.510963439941406" y2="58"></line><line class="branch" x1="144.84677982330322" y1="36" x2="232.18259620666504" y2="58"></line><line class="terminal-branch" x1="57.510963439941406" y1="105" x2="57.510963439941406" y2="259"></line><line class="branch" x1="232.18259620666504" y1="105" x2="140.0219268798828" y2="127"></line><line class="branch" x1="232.18259620666504" y1="105" x2="324.34326553344727" y2="127"></line><line class="terminal-branch" x1="140.0219268798828" y1="174" x2="140.0219268798828" y2="259"></line><line class="branch" x1="324.34326553344727" y1="174" x2="211.39188385009766" y2="196"></line><line class="branch" x1="324.34326553344727" y1="174" x2="304.89379119873047" y2="196"></line><line class="branch" x1="324.34326553344727" y1="174" x2="437.2946472167969" y2="196"></line><line class="terminal-branch" x1="211.39188385009766" y1="243" x2="211.39188385009766" y2="259"></line><line class="terminal-branch" x1="304.89379119873047" y1="243" x2="304.89379119873047" y2="259"></line><line class="terminal-branch" x1="437.2946472167969" y1="243" x2="437.2946472167969" y2="259"></line></g><g><text x="144.84677982330322" y="28" class="category">Clause</text><text x="57.510963439941406" y="74" class="relation">Subject:</text><text x="57.510963439941406" y="97" class="category">NP</text><text x="57.510963439941406" y="282" class="word">The latch</text><text x="57.510963439941406" y="301" class="lex">(NP)</text><text x="232.18259620666504" y="74" class="relation">Head:</text><text x="232.18259620666504" y="97" class="category">VP</text><text x="140.0219268798828" y="143" class="relation">Head:</text><text x="140.0219268798828" y="166" class="category">V</text><text x="140.0219268798828" y="282" class="word">was</text><text x="140.0219268798828" y="301" class="lex">(verb)</text><text x="324.34326553344727" y="143" class="relation">Predicative complement:</text><text x="324.34326553344727" y="166" class="category">AdjP</text><text x="211.39188385009766" y="212" class="relation">Head:</text><text x="211.39188385009766" y="235" class="category">Adj</text><text x="211.39188385009766" y="282" class="word">stiff</text><text x="211.39188385009766" y="301" class="lex">(adjective)</text><text x="304.89379119873047" y="212" class="relation">Modifier:</text><text x="304.89379119873047" y="235" class="category">DP</text><text x="304.89379119873047" y="282" class="word">enough</text><text x="304.89379119873047" y="301" class="lex">(determinative)</text><text x="437.2946472167969" y="212" class="relation">Indirect complement:</text><text x="437.2946472167969" y="235" class="category">infinitival clause</text><text x="437.2946472167969" y="282" class="word">to need oil</text><text x="437.2946472167969" y="301" class="lex">(infinitival clause)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The latch (NP)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · AdjP
+      ├─ Head · Adj   stiff (adjective)
+      ├─ Modifier · DP   enough (determinative)
+      └─ Indirect complement · infinitival clause   to need oil (infinitival clause)</code></pre></details>
+
+<p><em>Enough</em> follows the adjective in <em>stiff enough</em> and can license an infinitival giving the criterion. In <em>too stiff for Amy to turn</em>, the degree exceeds the relevant limit. <em>Very stiff</em> intensifies without supplying a limit or licensing that complement. In <em>too stiff to turn <span class="gap" role="img" aria-label="gap"></span></em> the latch is what cannot readily be turned. The gap in direct object function within the lower VP distinguishes the construction from <em>stiff enough to need oil</em>, where the direct object within the lower VP is expressed. <a href="comparative-constructions.html">Chapter 13</a> · <a href="non-finite-clauses.html">Chapter 14</a></p>
+<h3 id="adjective-complement-inventory">2.3 Direct and indirect complementation</h3>
+<details class="chapter-table">
+<summary>
+Some complement frames and the source of their licensing
+</summary>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Licensor</th>
+<th>Construction</th>
+<th>Contrast</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>fond</em>, <em>proud</em>, <em>aware</em></td>
+<td><em>fond of music</em>, <em>proud of the result</em>, <em>aware of the problem</em></td>
+<td>The adjective can select <em>of</em>. A phrase such as <em>fond on the weekend</em> can supply time only if an appropriate fondness is already expressed or understood.</td>
+</tr>
+<tr>
+<td><em>similar</em>, <em>relevant</em>, <em>opposed</em></td>
+<td><em>similar to that design</em>, <em>relevant to the inquiry</em>, <em>opposed to the change</em></td>
+<td>The P complement remains possible whether or not a degree modifier is present.</td>
+</tr>
+<tr>
+<td><em>good</em>, <em>skilled</em>, <em>interested</em></td>
+<td><em>good at repair work</em>, <em>skilled at opening old locks</em>, <em>interested in how the lock works</em></td>
+<td>The NP or clause functions as complement within the PP headed by <em>at</em> or <em>in</em>.</td>
+</tr>
+<tr>
+<td><em>sure</em>, <em>glad</em>, <em>uncertain</em></td>
+<td><em>sure <span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> it works</em>, <em>glad <span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> you came</em>, <em>uncertain whether it works</em></td>
+<td>Complement clause type is selected. An open question is available after <em>uncertain</em> as in <em>uncertain how it works</em>.</td>
+</tr>
+<tr>
+<td><em>eager</em>, <em>reluctant</em>, <em>ready</em>, <em>likely</em></td>
+<td><em>eager to go</em>, <em>reluctant to go</em>, <em>ready to go</em>, <em>likely to go</em></td>
+<td>These differ in their relation to the matrix subject. See <a href="#adjective-infinitival-contrasts">§2.5</a>.</td>
+</tr>
+<tr>
+<td><em>worth</em></td>
+<td><em>worth the effort</em>, <em>worth doing</em></td>
+<td>An NP or gerund-participial can directly follow <em>worth</em>. <em>The work was worth doing <span class="gap" role="img" aria-label="gap"></span></em> links the subject within the main clause to the direct object gap within the lower VP.</td>
+</tr>
+<tr>
+<td>Degree <em>so</em>, <em>too</em>, <em>enough</em>, <em>as</em></td>
+<td><em>so small we missed it</em>, <em>too small to see</em>, <em>big enough to sit in</em>, <em>as wide as the old door</em></td>
+<td>The degree expression licenses a lower phrase or clause even where the adjective alone does not.</td>
+</tr>
+<tr>
+<td>Comparative form or marker</td>
+<td><em>wider than we thought</em>, <em>more serviceable than the first version</em></td>
+<td>The comparative construction licenses the <em>than</em>-phrase.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>Length and optionality alone give little evidence about complement status. <em>Eve is proud</em> can stand alone with the object of pride understood. <em>Proud of the result</em> gives the optional complement. <em>Proud of the result on Friday</em> allows a time reading for the pride or for the result. In the former analysis the adjunct belongs higher than the <em>of</em>-PP. Identify the relation licensed by the adjective before asking where a separate time expression attaches.</p>
+<p><em>Prouder of the result than she expected</em> contains a direct <em>of</em>-PP associated with <em>proud</em> and a comparison associated with <em>prouder</em>. Removing the comparison leaves the <em>of</em>-PP. Removing comparative morphology makes <em>than she expected</em> unavailable in this construction. Other degree markers shift the role of the lower clause. <em>The room was so quiet <span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> we heard the clock</em> states what occurred. <em>The room was quiet enough for us to hear the clock</em> says that the degree met a threshold. Whether anyone actually heard the clock can remain open. <a href="comparative-constructions.html">Chapter 13</a> · <a href="non-finite-clauses.html">Chapter 14</a></p>
+<p>In <em>virtually identical to today’s Andalucía</em>, the AdjP contains two dependents with different functions. <em>Virtually</em> modifies the degree of identity, and the <em>to</em>-PP is a complement identifying what the region is being compared with. <a href="corpus/treebank-evidence.tsv">Treebank examples 6.2</a></p>
+<h3 id="adjective-modifier-hierarchy">2.4 Modifiers and their hierarchy</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-2.3a" style="--print-tree-width: 513px;"><summary><span class="ex-num">[2.3a]</span><span class="ex-sentence"><em>The <span class="constituent-bracket">[</span>sometimes very noisy<span class="constituent-bracket">]</span> entrance is closed.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.3a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP<ul><li>Modifier, AdvP: sometimes (adverb)</li><li>Head, AdjP<ul><li>Modifier, AdvP: very (adverb)</li><li>Head, Adj: noisy (adjective)</li></ul></li></ul></li><li>Head, N: entrance (noun)</li></ul></li></ul></li><li>Head, VP: is closed (VP)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.3a"><svg width="570" height="457" viewBox="0 0 570 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.3a diagram-desc-adj-2.3a"><title id="diagram-title-adj-2.3a">Constituent tree for example 2.3a</title><desc id="diagram-desc-adj-2.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="357.49764585494995" y1="36" x2="195.76771450042725" y2="58"></line><line class="branch" x1="357.49764585494995" y1="36" x2="519.2275772094727" y2="58"></line><line class="branch" x1="195.76771450042725" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="195.76771450042725" y1="105" x2="331.4034786224365" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="397"></line><line class="branch" x1="331.4034786224365" y1="174" x2="234.55730819702148" y2="196"></line><line class="branch" x1="331.4034786224365" y1="174" x2="428.24964904785156" y2="196"></line><line class="branch" x1="234.55730819702148" y1="243" x2="167.6568603515625" y2="265"></line><line class="branch" x1="234.55730819702148" y1="243" x2="301.45775604248047" y2="265"></line><line class="terminal-branch" x1="167.6568603515625" y1="312" x2="167.6568603515625" y2="397"></line><line class="branch" x1="301.45775604248047" y1="312" x2="261.5317916870117" y2="334"></line><line class="branch" x1="301.45775604248047" y1="312" x2="341.3837203979492" y2="334"></line><line class="terminal-branch" x1="261.5317916870117" y1="381" x2="261.5317916870117" y2="397"></line><line class="terminal-branch" x1="341.3837203979492" y1="381" x2="341.3837203979492" y2="397"></line><line class="terminal-branch" x1="428.24964904785156" y1="243" x2="428.24964904785156" y2="397"></line><line class="terminal-branch" x1="519.2275772094727" y1="105" x2="519.2275772094727" y2="397"></line></g><g><text x="357.49764585494995" y="28" class="category">Clause</text><text x="195.76771450042725" y="74" class="relation">Subject:</text><text x="195.76771450042725" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="420" class="word">The</text><text x="60.13195037841797" y="439" class="lex">(determinative)</text><text x="331.4034786224365" y="143" class="relation">Head:</text><text x="331.4034786224365" y="166" class="category">Nom</text><text x="234.55730819702148" y="212" class="relation">Modifier:</text><text x="234.55730819702148" y="235" class="category">AdjP</text><text x="167.6568603515625" y="281" class="relation">Modifier:</text><text x="167.6568603515625" y="304" class="category">AdvP</text><text x="167.6568603515625" y="420" class="word">sometimes</text><text x="167.6568603515625" y="439" class="lex">(adverb)</text><text x="301.45775604248047" y="281" class="relation">Head:</text><text x="301.45775604248047" y="304" class="category">AdjP</text><text x="261.5317916870117" y="350" class="relation">Modifier:</text><text x="261.5317916870117" y="373" class="category">AdvP</text><text x="261.5317916870117" y="420" class="word">very</text><text x="261.5317916870117" y="439" class="lex">(adverb)</text><text x="341.3837203979492" y="350" class="relation">Head:</text><text x="341.3837203979492" y="373" class="category">Adj</text><text x="341.3837203979492" y="420" class="word">noisy</text><text x="341.3837203979492" y="439" class="lex">(adjective)</text><text x="428.24964904785156" y="212" class="relation">Head:</text><text x="428.24964904785156" y="235" class="category">N</text><text x="428.24964904785156" y="420" class="word">entrance</text><text x="428.24964904785156" y="439" class="lex">(noun)</text><text x="519.2275772094727" y="74" class="relation">Head:</text><text x="519.2275772094727" y="97" class="category">VP</text><text x="519.2275772094727" y="420" class="word">is closed</text><text x="519.2275772094727" y="439" class="lex">(VP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP
+│     │  ├─ Modifier · AdvP   sometimes (adverb)
+│     │  └─ Head · AdjP
+│     │     ├─ Modifier · AdvP   very (adverb)
+│     │     └─ Head · Adj   noisy (adjective)
+│     └─ Head · N   entrance (noun)
+└─ Head · VP   is closed (VP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-2.3b" style="--print-tree-width: 522px;"><summary><span class="ex-num">[2.3b]</span><span class="ex-sentence"><em>The <span class="constituent-bracket">[</span>almost unbearably noisy<span class="constituent-bracket">]</span> entrance is closed.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.3b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP<ul><li>Modifier, AdvP<ul><li>Modifier, AdvP: almost (adverb)</li><li>Head, Adv: unbearably (adverb)</li></ul></li><li>Head, Adj: noisy (adjective)</li></ul></li><li>Head, N: entrance (noun)</li></ul></li></ul></li><li>Head, VP: is closed (VP)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.3b"><svg width="580" height="457" viewBox="0 0 580 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.3b diagram-desc-adj-2.3b"><title id="diagram-title-adj-2.3b">Constituent tree for example 2.3b</title><desc id="diagram-desc-adj-2.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="368.6932590007782" y1="36" x2="208.72095251083374" y2="58"></line><line class="branch" x1="368.6932590007782" y1="36" x2="528.6655654907227" y2="58"></line><line class="branch" x1="208.72095251083374" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="208.72095251083374" y1="105" x2="357.3099546432495" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="397"></line><line class="branch" x1="357.3099546432495" y1="174" x2="276.93227195739746" y2="196"></line><line class="branch" x1="357.3099546432495" y1="174" x2="437.68763732910156" y2="196"></line><line class="branch" x1="276.93227195739746" y1="243" x2="203.0428352355957" y2="265"></line><line class="branch" x1="276.93227195739746" y1="243" x2="350.8217086791992" y2="265"></line><line class="branch" x1="203.0428352355957" y1="312" x2="153.7458724975586" y2="334"></line><line class="branch" x1="203.0428352355957" y1="312" x2="252.3397979736328" y2="334"></line><line class="terminal-branch" x1="153.7458724975586" y1="381" x2="153.7458724975586" y2="397"></line><line class="terminal-branch" x1="252.3397979736328" y1="381" x2="252.3397979736328" y2="397"></line><line class="terminal-branch" x1="350.8217086791992" y1="312" x2="350.8217086791992" y2="397"></line><line class="terminal-branch" x1="437.68763732910156" y1="243" x2="437.68763732910156" y2="397"></line><line class="terminal-branch" x1="528.6655654907227" y1="105" x2="528.6655654907227" y2="397"></line></g><g><text x="368.6932590007782" y="28" class="category">Clause</text><text x="208.72095251083374" y="74" class="relation">Subject:</text><text x="208.72095251083374" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="420" class="word">The</text><text x="60.13195037841797" y="439" class="lex">(determinative)</text><text x="357.3099546432495" y="143" class="relation">Head:</text><text x="357.3099546432495" y="166" class="category">Nom</text><text x="276.93227195739746" y="212" class="relation">Modifier:</text><text x="276.93227195739746" y="235" class="category">AdjP</text><text x="203.0428352355957" y="281" class="relation">Modifier:</text><text x="203.0428352355957" y="304" class="category">AdvP</text><text x="153.7458724975586" y="350" class="relation">Modifier:</text><text x="153.7458724975586" y="373" class="category">AdvP</text><text x="153.7458724975586" y="420" class="word">almost</text><text x="153.7458724975586" y="439" class="lex">(adverb)</text><text x="252.3397979736328" y="350" class="relation">Head:</text><text x="252.3397979736328" y="373" class="category">Adv</text><text x="252.3397979736328" y="420" class="word">unbearably</text><text x="252.3397979736328" y="439" class="lex">(adverb)</text><text x="350.8217086791992" y="281" class="relation">Head:</text><text x="350.8217086791992" y="304" class="category">Adj</text><text x="350.8217086791992" y="420" class="word">noisy</text><text x="350.8217086791992" y="439" class="lex">(adjective)</text><text x="437.68763732910156" y="212" class="relation">Head:</text><text x="437.68763732910156" y="235" class="category">N</text><text x="437.68763732910156" y="420" class="word">entrance</text><text x="437.68763732910156" y="439" class="lex">(noun)</text><text x="528.6655654907227" y="74" class="relation">Head:</text><text x="528.6655654907227" y="97" class="category">VP</text><text x="528.6655654907227" y="420" class="word">is closed</text><text x="528.6655654907227" y="439" class="lex">(VP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP
+│     │  ├─ Modifier · AdvP
+│     │  │  ├─ Modifier · AdvP   almost (adverb)
+│     │  │  └─ Head · Adv   unbearably (adverb)
+│     │  └─ Head · Adj   noisy (adjective)
+│     └─ Head · N   entrance (noun)
+└─ Head · VP   is closed (VP)</code></pre></details>
+
+</div>
+<p><a class="ref" href="#ex-adj-2.3a">[2.3a]</a> describes occasions when the entrance is very noisy. <em>Sometimes</em> modifies the AdjP with <em>very noisy</em> as its head. In <a class="ref" href="#ex-adj-2.3b">[2.3b]</a>, <em>almost</em> modifies <em>unbearably</em> to assess proximity to the limit of what people can bear. Word order alone does not determine the hierarchy. <em>Only slightly cold</em> can place a bound on the small degree of cold, while <em>occasionally slightly cold</em> gives the frequency with which the small degree applies.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Modifier type</th>
+<th>Example</th>
+<th>Contribution and placement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Degree adverb</td>
+<td><em>extremely cold</em>, <em>fairly quiet</em>, <em>quite good</em></td>
+<td>Usually before the adjective. The strength of <em>quite</em> depends in part on the adjective, variety and prosody.</td>
+</tr>
+<tr>
+<td>Degree determinative</td>
+<td><em>that loud</em>, <em>loud enough</em>, <em>much louder</em></td>
+<td><em>Enough</em> follows an adjective head, and <em>much</em> often marks the difference with comparatives.</td>
+</tr>
+<tr>
+<td>Measure NP</td>
+<td><em>three metres wide</em>, <em>two days old</em></td>
+<td>Supplies a measure of the relevant dimension. The inventory is restricted: <em><span class="judgement star">*</span>three units pleasant</em> has no ordinary measure use.</td>
+</tr>
+<tr>
+<td>Comparison or degree PP</td>
+<td><em>red beyond belief</em>, <em>tall for her age</em></td>
+<td><em>For her age</em> can set a comparison class, with the same height judged differently against another group.</td>
+</tr>
+<tr>
+<td>Evaluative or evidential AdvP</td>
+<td><em>unfortunately slow</em>, <em>apparently intact</em></td>
+<td>The adverb can convey an evaluation of the slowness or qualify the basis for describing something as intact. A detached adverb can concern the broader claim.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="adjective-scales-and-standards">2.4.1 Scale, standard and precision</h4>
+<p>Amy is 160 cm tall. If she is ten, <em>Amy is tall for her age</em> may be true even in a setting in which she counts as short among the participants. The measurement stays fixed. The comparison class can change the <strong>standard</strong>, the degree that counts as tall in that context. A comparative such as <em>Amy is taller than Bob</em> can still be settled by measuring both people even if speakers disagree over whether either counts as tall.</p>
+<p>The scale itself can have a bound. <em>Slightly open</em> and <em>fully open</em> describe different degrees on the same scale. A door ajar ordinarily counts as <em>open</em> even though it falls short of fully open. A nearly full tank may fall short of what counts as <em>full</em>. With the plain adjective, <em>open</em> typically requires some departure from the lower bound, while <em>full</em> sets its standard at or near the upper bound. Compare <em>slightly wet</em> and <em>completely dry</em>. These differences help predict which degree modifiers are informative and how the unmodified adjective will be understood. A reading such as <em>completely tall</em> has no corresponding height endpoint in ordinary use.</p>
+<p>The precision required also depends on the task. A surface called <em>flat</em> for setting down a tray can have a dip that matters when installing a sensitive instrument. <em>The surface is flat, though it dips by a millimetre here</em> can be coherent when that amount is negligible for the work at hand. Experiments that separate judgments of truth from what a speaker conveys find different patterns across adjectives. Accounts differ on how much to attribute to the conventional standard and how much to the tolerance of ordinary speech. Endpoints, standards and the degree of precision are useful distinctions under either account. <a href="https://www.cambridge.org/core/journals/language/article/abs/scale-structure-degree-modification-and-the-semantics-of-gradable-predicates/4DA798EA8B5D5D06F586412EBD8B0CD3">Kennedy and McNally (2005)</a> · <a href="https://semprag.org/index.php/sp/article/view/sp.15.9">Xiang et al.&nbsp;(2022)</a> · <a href="https://doi.org/10.1007/s10988-023-09399-w">Dinges (2024)</a> · <a href="comparative-constructions.html#comparison-standards">Chapter 13, scales and standards</a></p>
+<h3 id="adjective-infinitival-contrasts">2.5 Subject interpretation and gaps in infinitival complements</h3>
+<div class="tree-comparison">
+<details class="example has-diagram" id="ex-adj-2.4a"><summary><span class="ex-num">[2.4a]</span><span class="ex-sentence"><em>The porter is <span class="constituent-bracket">[</span>eager to help Amy<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.4a"><ul><li>Clause<ul><li>Subject, NPᵢ: The porter (NP)</li><li>Head, VP<ul><li>Head, V: is (verb)</li><li>Predicative complement, AdjP<ul><li>Head, Adj: eager (adjective)</li><li>Complement, infinitival clause<ul><li>Head, VP<ul><li>Head, V (auxiliary): to (verb)</li><li>Complement, plain-form non-finite clause<ul><li>Head, VP<ul><li>Head, V: help (verb)</li><li>Direct object, NP: Amy (proper noun)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.4a"><svg width="574" height="618" viewBox="0 0 574 618" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.4a diagram-desc-adj-2.4a"><title id="diagram-title-adj-2.4a">Constituent tree for example 2.4a</title><desc id="diagram-desc-adj-2.4a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="143.93867802619934" y1="36" x2="61.470970153808594" y2="58"></line><line class="branch" x1="143.93867802619934" y1="36" x2="226.4063858985901" y2="58"></line><line class="terminal-branch" x1="61.470970153808594" y1="105" x2="61.470970153808594" y2="558"></line><line class="branch" x1="226.4063858985901" y1="105" x2="147.9419403076172" y2="127"></line><line class="branch" x1="226.4063858985901" y1="105" x2="304.870831489563" y2="127"></line><line class="terminal-branch" x1="147.9419403076172" y1="174" x2="147.9419403076172" y2="558"></line><line class="branch" x1="304.870831489563" y1="174" x2="219.31189727783203" y2="196"></line><line class="branch" x1="304.870831489563" y1="174" x2="390.42976570129395" y2="196"></line><line class="terminal-branch" x1="219.31189727783203" y1="243" x2="219.31189727783203" y2="558"></line><line class="branch" x1="390.42976570129395" y1="243" x2="390.42976570129395" y2="265"></line><line class="branch" x1="390.42976570129395" y1="312" x2="319.2718048095703" y2="334"></line><line class="branch" x1="390.42976570129395" y1="312" x2="461.5877265930176" y2="334"></line><line class="terminal-branch" x1="319.2718048095703" y1="381" x2="319.2718048095703" y2="558"></line><line class="branch" x1="461.5877265930176" y1="404" x2="461.5877265930176" y2="426"></line><line class="branch" x1="461.5877265930176" y1="473" x2="418.71376037597656" y2="495"></line><line class="branch" x1="461.5877265930176" y1="473" x2="504.4616928100586" y2="495"></line><line class="terminal-branch" x1="418.71376037597656" y1="542" x2="418.71376037597656" y2="558"></line><line class="terminal-branch" x1="504.4616928100586" y1="542" x2="504.4616928100586" y2="558"></line></g><g><text x="143.93867802619934" y="28" class="category">Clause</text><text x="61.470970153808594" y="74" class="relation">Subject:</text><text x="61.470970153808594" y="97" class="category">NPᵢ</text><text x="61.470970153808594" y="581" class="word">The porter</text><text x="61.470970153808594" y="600" class="lex">(NP)</text><text x="226.4063858985901" y="74" class="relation">Head:</text><text x="226.4063858985901" y="97" class="category">VP</text><text x="147.9419403076172" y="143" class="relation">Head:</text><text x="147.9419403076172" y="166" class="category">V</text><text x="147.9419403076172" y="581" class="word">is</text><text x="147.9419403076172" y="600" class="lex">(verb)</text><text x="304.870831489563" y="143" class="relation">Predicative complement:</text><text x="304.870831489563" y="166" class="category">AdjP</text><text x="219.31189727783203" y="212" class="relation">Head:</text><text x="219.31189727783203" y="235" class="category">Adj</text><text x="219.31189727783203" y="581" class="word">eager</text><text x="219.31189727783203" y="600" class="lex">(adjective)</text><text x="390.42976570129395" y="212" class="relation">Complement:</text><text x="390.42976570129395" y="235" class="category">infinitival clause</text><text x="390.42976570129395" y="281" class="relation">Head:</text><text x="390.42976570129395" y="304" class="category">VP</text><text x="319.2718048095703" y="350" class="relation">Head:</text><text x="319.2718048095703" y="373" class="category">V (auxiliary)</text><text x="319.2718048095703" y="581" class="word">to</text><text x="319.2718048095703" y="600" class="lex">(verb)</text><text x="461.5877265930176" y="350" class="relation">Complement:</text><text x="461.5877265930176" y="373" class="category">plain-form non-finite</text><text x="461.5877265930176" y="396" class="category">clause</text><text x="461.5877265930176" y="442" class="relation">Head:</text><text x="461.5877265930176" y="465" class="category">VP</text><text x="418.71376037597656" y="511" class="relation">Head:</text><text x="418.71376037597656" y="534" class="category">V</text><text x="418.71376037597656" y="581" class="word">help</text><text x="418.71376037597656" y="600" class="lex">(verb)</text><text x="504.4616928100586" y="511" class="relation">Direct object:</text><text x="504.4616928100586" y="534" class="category">NP</text><text x="504.4616928100586" y="581" class="word">Amy</text><text x="504.4616928100586" y="600" class="lex">(proper noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NPᵢ   The porter (NP)
+└─ Head · VP
+   ├─ Head · V   is (verb)
+   └─ Predicative complement · AdjP
+      ├─ Head · Adj   eager (adjective)
+      └─ Complement · infinitival clause
+         └─ Head · VP
+            ├─ Head · V (auxiliary)   to (verb)
+            └─ Complement · plain-form non-finite clause
+               └─ Head · VP
+                  ├─ Head · V   help (verb)
+                  └─ Direct object · NP   Amy (proper noun)</code></pre></details>
+
+<details class="example has-diagram" id="ex-adj-2.4b"><summary><span class="ex-num">[2.4b]</span><span class="ex-sentence"><em>The porter is <span class="constituent-bracket">[</span>easy to help <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.4b"><ul><li>Clause<ul><li>Subject, NPᵢ: The porter (NP)</li><li>Head, VP<ul><li>Head, V: is (verb)</li><li>Predicative complement, AdjP<ul><li>Head, Adj: easy (adjective)</li><li>Complement, infinitival clause<ul><li>Head, VP<ul><li>Head, V (auxiliary): to (verb)</li><li>Complement, plain-form non-finite clause<ul><li>Head, VP<ul><li>Head, V: help (verb)</li><li>Direct object, gap: —ᵢ</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.4b"><svg width="574" height="618" viewBox="0 0 574 618" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-2.4b diagram-desc-adj-2.4b"><title id="diagram-title-adj-2.4b">Constituent tree for example 2.4b</title><desc id="diagram-desc-adj-2.4b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="143.93867802619934" y1="36" x2="61.470970153808594" y2="58"></line><line class="branch" x1="143.93867802619934" y1="36" x2="226.4063858985901" y2="58"></line><line class="terminal-branch" x1="61.470970153808594" y1="105" x2="61.470970153808594" y2="558"></line><line class="branch" x1="226.4063858985901" y1="105" x2="147.9419403076172" y2="127"></line><line class="branch" x1="226.4063858985901" y1="105" x2="304.870831489563" y2="127"></line><line class="terminal-branch" x1="147.9419403076172" y1="174" x2="147.9419403076172" y2="558"></line><line class="branch" x1="304.870831489563" y1="174" x2="219.31189727783203" y2="196"></line><line class="branch" x1="304.870831489563" y1="174" x2="390.42976570129395" y2="196"></line><line class="terminal-branch" x1="219.31189727783203" y1="243" x2="219.31189727783203" y2="558"></line><line class="branch" x1="390.42976570129395" y1="243" x2="390.42976570129395" y2="265"></line><line class="branch" x1="390.42976570129395" y1="312" x2="319.2718048095703" y2="334"></line><line class="branch" x1="390.42976570129395" y1="312" x2="461.5877265930176" y2="334"></line><line class="terminal-branch" x1="319.2718048095703" y1="381" x2="319.2718048095703" y2="558"></line><line class="branch" x1="461.5877265930176" y1="404" x2="461.5877265930176" y2="426"></line><line class="branch" x1="461.5877265930176" y1="473" x2="418.71376037597656" y2="495"></line><line class="branch" x1="461.5877265930176" y1="473" x2="504.4616928100586" y2="495"></line><line class="terminal-branch" x1="418.71376037597656" y1="542" x2="418.71376037597656" y2="558"></line><line class="terminal-branch" x1="504.4616928100586" y1="542" x2="504.4616928100586" y2="558"></line></g><g><text x="143.93867802619934" y="28" class="category">Clause</text><text x="61.470970153808594" y="74" class="relation">Subject:</text><text x="61.470970153808594" y="97" class="category">NPᵢ</text><text x="61.470970153808594" y="581" class="word">The porter</text><text x="61.470970153808594" y="600" class="lex">(NP)</text><text x="226.4063858985901" y="74" class="relation">Head:</text><text x="226.4063858985901" y="97" class="category">VP</text><text x="147.9419403076172" y="143" class="relation">Head:</text><text x="147.9419403076172" y="166" class="category">V</text><text x="147.9419403076172" y="581" class="word">is</text><text x="147.9419403076172" y="600" class="lex">(verb)</text><text x="304.870831489563" y="143" class="relation">Predicative complement:</text><text x="304.870831489563" y="166" class="category">AdjP</text><text x="219.31189727783203" y="212" class="relation">Head:</text><text x="219.31189727783203" y="235" class="category">Adj</text><text x="219.31189727783203" y="581" class="word">easy</text><text x="219.31189727783203" y="600" class="lex">(adjective)</text><text x="390.42976570129395" y="212" class="relation">Complement:</text><text x="390.42976570129395" y="235" class="category">infinitival clause</text><text x="390.42976570129395" y="281" class="relation">Head:</text><text x="390.42976570129395" y="304" class="category">VP</text><text x="319.2718048095703" y="350" class="relation">Head:</text><text x="319.2718048095703" y="373" class="category">V (auxiliary)</text><text x="319.2718048095703" y="581" class="word">to</text><text x="319.2718048095703" y="600" class="lex">(verb)</text><text x="461.5877265930176" y="350" class="relation">Complement:</text><text x="461.5877265930176" y="373" class="category">plain-form non-finite</text><text x="461.5877265930176" y="396" class="category">clause</text><text x="461.5877265930176" y="442" class="relation">Head:</text><text x="461.5877265930176" y="465" class="category">VP</text><text x="418.71376037597656" y="511" class="relation">Head:</text><text x="418.71376037597656" y="534" class="category">V</text><text x="418.71376037597656" y="581" class="word">help</text><text x="418.71376037597656" y="600" class="lex">(verb)</text><text x="504.4616928100586" y="511" class="relation">Direct object:</text><text x="504.4616928100586" y="534" class="category">gap</text><text x="504.4616928100586" y="581" class="word">—ᵢ</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NPᵢ   The porter (NP)
+└─ Head · VP
+   ├─ Head · V   is (verb)
+   └─ Predicative complement · AdjP
+      ├─ Head · Adj   easy (adjective)
+      └─ Complement · infinitival clause
+         └─ Head · VP
+            ├─ Head · V (auxiliary)   to (verb)
+            └─ Complement · plain-form non-finite clause
+               └─ Head · VP
+                  ├─ Head · V   help (verb)
+                  └─ Direct object · gap   —ᵢ</code></pre></details>
+
+</div>
+<p>The porter is the understood helper in <a class="ref" href="#ex-adj-2.4a">[2.4a]</a>, and the person who receives help in <a class="ref" href="#ex-adj-2.4b">[2.4b]</a>. The first gives the porter the experiencer role associated with <em>eager</em>. The second evaluates the action of helping the porter. Compare <em>The porter is easy for Amy to help <span class="gap" role="img" aria-label="gap"></span></em>, which adds an overt lower subject. In <em>The porter is likely to help Amy</em>, the likelihood concerns the helping. An existential with <em>there</em> can realise the clause under assessment: <em>There is likely to be a replacement</em>. <em><span class="judgement star">*</span>There is eager to be a replacement</em> lacks an experiencer for <em>eager</em>. The contrasts matter even when each AdjP starts <em>ADJECTIVE to VERB</em>. <a href="https://brettreynolds.ca/constructionary/linguist/adjective-hollow-infinitival-001/">English Constructionary, adjective with a hollow infinitival</a> · <a href="https://brettreynolds.ca/constructionary/linguist/adjectival-raising-001/">English Constructionary, adjectival raising</a></p>
+<h2 data-example-prefix="adj-" id="position-and-interpretation"><span class="secno">3 </span>Adjective position and interpretation</h2>
+<h3 id="attributive-postpositive-and-predicative">3.1 Attributive, postpositive and predicative</h3>
+<p>Moving an AdjP can change how it identifies someone. <em>The responsible person</em> can pick out a conscientious person. <em>The person responsible</em> readily picks out whoever is accountable in the current matter. The phrase’s internal structure also matters. A complement favours the later position in <em>the person responsible for the booking</em> and <em>a person afraid of storms</em>. Compare <em><span class="judgement star">*</span>an afraid of storms person</em>. Following the head is the regular position in <em>something useful</em>, <em>anyone available</em> and <em>nothing unusual</em>. The same adjective can precede a noun in a construction such as <em>a useful thing</em>.</p>
+<p>Some adjectives occupy the later position with ordinary noun heads in particular frames. In <em>every effort possible</em>, <em>possible</em> restricts the set of efforts to those that can be made. A superlative can also occur in this construction, as in <em>the greatest effort possible</em>. <em>Available</em> occurs with a further dependent in <em>the money available elsewhere</em> and can stand alone after the noun in <em>the money available</em>. <a href="https://www.govinfo.gov/content/pkg/CREC-1998-04-24/pdf/CREC-1998-04-24.pdf#page=33"><em>Congressional Record</em>, 24 April 1998</a> · <a href="https://doi.org/10.1017/9781316423530.006">Payne and Huddleston 2002, §14.1</a></p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-3.1a" style="--print-tree-width: 332.1px;"><summary><span class="ex-num">[3.1a]</span><span class="ex-sentence"><em>The <span class="u1">present</span> members voted.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP: present (adjective)</li><li>Head, N: members (noun)</li></ul></li></ul></li><li>Head, VP: voted (verb)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1a"><svg width="369" height="319" viewBox="0 0 369 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-3.1a diagram-desc-adj-3.1a"><title id="diagram-title-adj-3.1a">Constituent tree for example 3.1a</title><desc id="diagram-desc-adj-3.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="229.15172481536865" y1="36" x2="130.05265617370605" y2="58"></line><line class="branch" x1="229.15172481536865" y1="36" x2="328.25079345703125" y2="58"></line><line class="branch" x1="130.05265617370605" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="130.05265617370605" y1="105" x2="199.97336196899414" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="199.97336196899414" y1="174" x2="154.8088836669922" y2="196"></line><line class="branch" x1="199.97336196899414" y1="174" x2="245.1378402709961" y2="196"></line><line class="terminal-branch" x1="154.8088836669922" y1="243" x2="154.8088836669922" y2="259"></line><line class="terminal-branch" x1="245.1378402709961" y1="243" x2="245.1378402709961" y2="259"></line><line class="terminal-branch" x1="328.25079345703125" y1="105" x2="328.25079345703125" y2="259"></line></g><g><text x="229.15172481536865" y="28" class="category">Clause</text><text x="130.05265617370605" y="74" class="relation">Subject:</text><text x="130.05265617370605" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="199.97336196899414" y="143" class="relation">Head:</text><text x="199.97336196899414" y="166" class="category">Nom</text><text x="154.8088836669922" y="212" class="relation">Modifier:</text><text x="154.8088836669922" y="235" class="category">AdjP</text><text x="154.8088836669922" y="282" class="word">present</text><text x="154.8088836669922" y="301" class="lex">(adjective)</text><text x="245.1378402709961" y="212" class="relation">Head:</text><text x="245.1378402709961" y="235" class="category">N</text><text x="245.1378402709961" y="282" class="word">members</text><text x="245.1378402709961" y="301" class="lex">(noun)</text><text x="328.25079345703125" y="74" class="relation">Head:</text><text x="328.25079345703125" y="97" class="category">VP</text><text x="328.25079345703125" y="282" class="word">voted</text><text x="328.25079345703125" y="301" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP   present (adjective)
+│     └─ Head · N   members (noun)
+└─ Head · VP   voted (verb)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-3.1b" style="--print-tree-width: 332.1px;"><summary><span class="ex-num">[3.1b]</span><span class="ex-sentence"><em>The members <span class="u1">present</span> voted.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N: members (noun)</li><li>Modifier, AdjP: present (adjective)</li></ul></li></ul></li><li>Head, VP: voted (verb)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1b"><svg width="369" height="319" viewBox="0 0 369 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-3.1b diagram-desc-adj-3.1b"><title id="diagram-title-adj-3.1b">Constituent tree for example 3.1b</title><desc id="diagram-desc-adj-3.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="231.2114725112915" y1="36" x2="134.17215156555176" y2="58"></line><line class="branch" x1="231.2114725112915" y1="36" x2="328.25079345703125" y2="58"></line><line class="branch" x1="134.17215156555176" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="134.17215156555176" y1="105" x2="208.21235275268555" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="208.21235275268555" y1="174" x2="163.0478744506836" y2="196"></line><line class="branch" x1="208.21235275268555" y1="174" x2="253.3768310546875" y2="196"></line><line class="terminal-branch" x1="163.0478744506836" y1="243" x2="163.0478744506836" y2="259"></line><line class="terminal-branch" x1="253.3768310546875" y1="243" x2="253.3768310546875" y2="259"></line><line class="terminal-branch" x1="328.25079345703125" y1="105" x2="328.25079345703125" y2="259"></line></g><g><text x="231.2114725112915" y="28" class="category">Clause</text><text x="134.17215156555176" y="74" class="relation">Subject:</text><text x="134.17215156555176" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="208.21235275268555" y="143" class="relation">Head:</text><text x="208.21235275268555" y="166" class="category">Nom</text><text x="163.0478744506836" y="212" class="relation">Head:</text><text x="163.0478744506836" y="235" class="category">N</text><text x="163.0478744506836" y="282" class="word">members</text><text x="163.0478744506836" y="301" class="lex">(noun)</text><text x="253.3768310546875" y="212" class="relation">Modifier:</text><text x="253.3768310546875" y="235" class="category">AdjP</text><text x="253.3768310546875" y="282" class="word">present</text><text x="253.3768310546875" y="301" class="lex">(adjective)</text><text x="328.25079345703125" y="74" class="relation">Head:</text><text x="328.25079345703125" y="97" class="category">VP</text><text x="328.25079345703125" y="282" class="word">voted</text><text x="328.25079345703125" y="301" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Head · N   members (noun)
+│     └─ Modifier · AdjP   present (adjective)
+└─ Head · VP   voted (verb)</code></pre></details>
+
+</div>
+<p><a class="ref" href="#ex-adj-3.1a">[3.1a]</a> can contrast current members with past members. <a class="ref" href="#ex-adj-3.1b">[3.1b]</a> restricts the group to those in attendance. The difference matters in minutes. The writer of <a class="ref" href="#ex-adj-3.1b">[3.1b]</a> can go on to say <em>Three members were absent</em>. The construction affects which people the report commits the writer to including in the vote.</p>
+<p>The textbook example <em>Let’s do something similar with diagrams of spacetime</em> places <em>similar</em> after <em>something</em>. The AdjP modifies the indefinite pronoun inside the NP <em>something similar</em>. <em>With diagrams of spacetime</em> tells us what the proposed demonstration would use. <a href="corpus/treebank-evidence.tsv">Treebank examples 6.1</a></p>
+<p>The treebank helps identify exceptions to the tendency for an AdjP with a complement to follow the nominal head. Of 46 apparent prenominal cases with a coded complement, many turned out to be compounds such as <em>time dependent</em> or phrases with another structure. Five clear cases contain a comparative with <em>than</em>, such as <em>higher than average prices</em>. One contains an infinitival in compact prenominal use, <em>easy to clean flooring</em>. There are also quoted phrases used as units before a noun, such as <em>“subject to recall” language</em>. Ordinary postpositive AdjPs with lexically selected complements occur in <em>bands similar to those detected in the rat</em> and <em>people so fiercely proud of their identity</em>. The comparison brings out why the type of complement and the construction containing the AdjP both matter. <a href="corpus/structural-studies-51587.tsv">Treebank counts</a></p>
+<h3 id="use-outside-the-nominal">3.2 Predicative complements, adjuncts and supplements</h3>
+<p>A predicative complement may describe the subject, as in <em>The latch felt hot</em>, or the object, as in <em>Amy found the latch hot</em>. In <em>Amy painted the latch red</em>, the AdjP describes a result. In <em>Amy carried the latch home loose</em>, <em>loose</em> can instead describe its state during transport. A supplement such as <em>exhausted after the climb</em> may have a more detached relation to the clause.</p>
+<p><span id="adjp-plus"></span>An AdjP can also head a supplement with its own external complement. In <em>Amy crept downstairs, <span class="constituent-bracket">[</span>both children asleep<span class="constituent-bracket">]</span></em>, the AdjP <em>asleep</em> heads the supplement, and the NP <em>both children</em> is the expression it describes. The whole supplement is an <strong>AdjP⁺</strong>. Compare <em>both children were asleep</em>, where the VP <em>were asleep</em> heads a clause. <a href="glossary.html#plus-phrase">Glossary</a> · <a href="non-finite-clauses.html#clause-and-adjective-phrase">Chapter 14, §9.1</a></p>
+<h3 id="adjective-position-restrictions">3.3 Restricted positions and changes in reading</h3>
+<details class="chapter-table">
+<summary>
+Diagnostic contrasts in adjective position
+</summary>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Contrast</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attributive-only reading</td>
+<td><em>a former manager</em>, <em><span class="judgement star">*</span>the manager was former</em></td>
+<td><em>Former</em> changes when the person is a manager. The phrase can refer to someone who no longer is one.</td>
+</tr>
+<tr>
+<td>Attributive intensification</td>
+<td><em>a perfect fool</em>, <em>the fool was perfect</em></td>
+<td>Predicative <em>perfect</em> would ascribe a quality of the person, with a different reading from the intensifier.</td>
+</tr>
+<tr>
+<td>Predicative or postpositive</td>
+<td><em>the child was asleep</em>, <em>the child asleep upstairs</em>, <em><span class="judgement star">*</span>the asleep child</em></td>
+<td><em>Asleep</em> favours positions where it can predicate a state.</td>
+</tr>
+<tr>
+<td>Postpositive in a fixed frame</td>
+<td><em>the city proper</em>, <em>the president elect</em></td>
+<td>The position and interpretation belong to the construction, and <em>the proper city</em> has a different reading.</td>
+</tr>
+<tr>
+<td>Sense depends on position</td>
+<td><em>an old friend</em>, <em>a friend who is old</em></td>
+<td>The first can date the friendship and the second can describe the person’s age.</td>
+</tr>
+<tr>
+<td>Complement affects position</td>
+<td><em>a man inclined to agree</em>, <em><span class="judgement star">*</span>an inclined to agree man</em></td>
+<td>A multiword AdjP headed by <em>inclined</em> is natural after the noun on the intended reading.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>The apparent restriction can change under modification or in an established expression. <em>An ill child</em> varies by speaker and register. <em>A seriously ill child</em> readily places the larger AdjP in attributive position. Fixed examples such as <em>an ill wind</em> have a different adjective sense. Examples should state the reading on which an attributive or predicative placement is marked.</p>
+<h4 id="adjective-noun-inferences">3.3.1 Attributive readings and their entailments</h4>
+<p>Suppose Amy describes someone as <em>a skilful surgeon</em>. Chi can infer that the person is a surgeon, and that the person is skilful as a surgeon. To decide whether <em>a skilful surgeon</em> has the same meaning as the two separate claims <em>a surgeon</em> and <em>skilful</em>, ask whether Amy’s description could hold even if the person was conspicuously unskilful in other activities. The context that determines the kind of skill matters. The related predicative clause <em>That surgeon is skilful</em> can itself inherit the surgical reading from the subject.</p>
+<details class="chapter-table">
+<summary>
+Two tests for an adjective with a noun
+</summary>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Nominal in its ordinary reading</th>
+<th>Does the noun still apply?</th>
+<th>What would a separate predication preserve?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>a blue badge</em></td>
+<td>It is a badge.</td>
+<td><em>It is blue</em> can preserve the colour description under the same way of judging colour.</td>
+</tr>
+<tr>
+<td><em>a skilful surgeon</em></td>
+<td>The person is a surgeon.</td>
+<td><em>They are skilful as a surgeon</em> preserves the role along which skill is assessed.</td>
+</tr>
+<tr>
+<td><em>a medical textbook</em></td>
+<td>It is a textbook.</td>
+<td><em>It is about medicine</em> recovers the classification. Bare <em>It is medical</em> is unusual as a way of saying this about a book.</td>
+</tr>
+<tr>
+<td><em>an alleged culprit</em></td>
+<td>The description leaves it open whether the person is the culprit.</td>
+<td><em>It has been alleged that they are the culprit</em> keeps the source of the classification in view.</td>
+</tr>
+<tr>
+<td><em>a former manager</em></td>
+<td>The person was a manager at an earlier time.</td>
+<td><em>They were a manager</em> recovers that part of the meaning. <em><span class="judgement star">*</span>They are former</em> cannot express it.</td>
+</tr>
+<tr>
+<td><em>a counterfeit dollar</em></td>
+<td>On the reading involving a forged bill, it lacks the status of a genuine dollar.</td>
+<td><em>It is counterfeit</em> can preserve the claim about authenticity when the type of object is known.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>An <strong>intersective</strong> reading licenses both a noun inference and an independent property inference, as <em>blue badge</em> ordinarily does. A <strong>subsective</strong> reading retains the noun classification. Intersective readings are one kind of subsective reading. With <em>skilful surgeon</em> on the role-specific reading, the property inference needs the role recovered. A <strong>privative</strong> reading excludes the ordinary class denoted by the noun. Leaving the classification open, as <em>alleged</em> does, is a separate possibility. All these descriptions apply to an interpretation of the combination. Even the property predicated by a colour adjective can depend on the object. For ordinary <em>red apple</em> and <em>red grapefruit</em>, the relevant colour is typically that of the skin and the flesh respectively.</p>
+<p>To test whether <em>fake</em> itself always cancels the noun inference, keep <em>fake concert</em> fixed and vary the circumstances. A staged fundraiser with a band and live music can still count as a concert. An invented concert listed on a tax return with no performance at all cannot. Ross and colleagues collected judgments for nearly 800 adjective–noun combinations. For a set of those combinations, supplying different contexts shifted judgments about whether the noun still applied. Some combinations were much more stable. <em>Counterfeit dollar</em> resisted the contextual manipulation in this experiment. A grammatical description can state which readings the construction supports while allowing individual combinations to differ in how readily those readings are available. <a href="https://doi.org/10.3765/elm.3.5813">Ross, Kim and Davidson (2025), §§3–4</a></p>
+<h3 id="degree-and-attribute-order">3.4 Degree before the indefinite article</h3>
+<details class="example has-diagram print-branching" id="ex-adj-3.2" style="--print-tree-width: 463.5px;"><summary><span class="ex-num">[3.2]</span><span class="ex-sentence"><em>It was <span class="constituent-bracket">[</span>too narrow <span class="constituent-bracket">[</span>a bridge<span class="constituent-bracket">]</span><span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.2"><ul><li>Clause<ul><li>Subject, NP: It (pronoun)</li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, NP<ul><li>Predeterminer modifier, AdjP<ul><li>Modifier, AdvP: too (adverb)</li><li>Head, Adj: narrow (adjective)</li></ul></li><li>Head, NP<ul><li>Determiner, DP: a (determinative)</li><li>Head, Nom: bridge (noun)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.2"><svg width="515" height="388" viewBox="0 0 515 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-3.2 diagram-desc-adj-3.2"><title id="diagram-title-adj-3.2">Constituent tree for example 3.2</title><desc id="diagram-desc-adj-3.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="136.00833797454834" y1="36" x2="47.3919677734375" y2="58"></line><line class="branch" x1="136.00833797454834" y1="36" x2="224.62470817565918" y2="58"></line><line class="terminal-branch" x1="47.3919677734375" y1="105" x2="47.3919677734375" y2="328"></line><line class="branch" x1="224.62470817565918" y1="105" x2="119.783935546875" y2="127"></line><line class="branch" x1="224.62470817565918" y1="105" x2="329.46548080444336" y2="127"></line><line class="terminal-branch" x1="119.783935546875" y1="174" x2="119.783935546875" y2="328"></line><line class="branch" x1="329.46548080444336" y1="174" x2="235.86432647705078" y2="196"></line><line class="branch" x1="329.46548080444336" y1="174" x2="423.06663513183594" y2="196"></line><line class="branch" x1="235.86432647705078" y1="243" x2="194.4488525390625" y2="265"></line><line class="branch" x1="235.86432647705078" y1="243" x2="277.27980041503906" y2="265"></line><line class="terminal-branch" x1="194.4488525390625" y1="312" x2="194.4488525390625" y2="328"></line><line class="terminal-branch" x1="277.27980041503906" y1="312" x2="277.27980041503906" y2="328"></line><line class="branch" x1="423.06663513183594" y1="243" x2="376.9436721801758" y2="265"></line><line class="branch" x1="423.06663513183594" y1="243" x2="469.1895980834961" y2="265"></line><line class="terminal-branch" x1="376.9436721801758" y1="312" x2="376.9436721801758" y2="328"></line><line class="terminal-branch" x1="469.1895980834961" y1="312" x2="469.1895980834961" y2="328"></line></g><g><text x="136.00833797454834" y="28" class="category">Clause</text><text x="47.3919677734375" y="74" class="relation">Subject:</text><text x="47.3919677734375" y="97" class="category">NP</text><text x="47.3919677734375" y="351" class="word">It</text><text x="47.3919677734375" y="370" class="lex">(pronoun)</text><text x="224.62470817565918" y="74" class="relation">Head:</text><text x="224.62470817565918" y="97" class="category">VP</text><text x="119.783935546875" y="143" class="relation">Head:</text><text x="119.783935546875" y="166" class="category">V</text><text x="119.783935546875" y="351" class="word">was</text><text x="119.783935546875" y="370" class="lex">(verb)</text><text x="329.46548080444336" y="143" class="relation">Predicative complement:</text><text x="329.46548080444336" y="166" class="category">NP</text><text x="235.86432647705078" y="212" class="relation">Predeterminer modifier:</text><text x="235.86432647705078" y="235" class="category">AdjP</text><text x="194.4488525390625" y="281" class="relation">Modifier:</text><text x="194.4488525390625" y="304" class="category">AdvP</text><text x="194.4488525390625" y="351" class="word">too</text><text x="194.4488525390625" y="370" class="lex">(adverb)</text><text x="277.27980041503906" y="281" class="relation">Head:</text><text x="277.27980041503906" y="304" class="category">Adj</text><text x="277.27980041503906" y="351" class="word">narrow</text><text x="277.27980041503906" y="370" class="lex">(adjective)</text><text x="423.06663513183594" y="212" class="relation">Head:</text><text x="423.06663513183594" y="235" class="category">NP</text><text x="376.9436721801758" y="281" class="relation">Determiner:</text><text x="376.9436721801758" y="304" class="category">DP</text><text x="376.9436721801758" y="351" class="word">a</text><text x="376.9436721801758" y="370" class="lex">(determinative)</text><text x="469.1895980834961" y="281" class="relation">Head:</text><text x="469.1895980834961" y="304" class="category">Nom</text><text x="469.1895980834961" y="351" class="word">bridge</text><text x="469.1895980834961" y="370" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   It (pronoun)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · NP
+      ├─ Predeterminer modifier · AdjP
+      │  ├─ Modifier · AdvP   too (adverb)
+      │  └─ Head · Adj   narrow (adjective)
+      └─ Head · NP
+         ├─ Determiner · DP   a (determinative)
+         └─ Head · Nom   bridge (noun)</code></pre></details>
+
+<p>In <a class="ref" href="#ex-adj-3.2">[3.2]</a> the degree AdjP precedes <em>a</em>. An ordinary attributive adjective follows the article: <em>a narrow bridge</em>. <em>How narrow a bridge was it?</em> and <em>It wasn’t that narrow a bridge</em> use related forms. Compare <em><span class="judgement star">*</span>It was very narrow a bridge</em> in the shared construction. Some varieties, particularly in North America, allow an intervening <em>of</em> in forms such as <em>that big of a problem</em>. The degree expression, the determiner and the variety affect the distribution. <a href="noun-phrases.html#np-dependent-levels">Chapter 5, levels of dependence</a> · <a href="https://brettreynolds.ca/constructionary/linguist/degree-adjective-indefinite-001/">English Constructionary, degree before the indefinite article</a></p>
+<p>There are also restrictions on what can appear inside a prenominal AdjP. <em>The proposals are a great deal better</em> contains the NP <em>a great deal</em> as a degree modifier within the predicative AdjP. Compare <em>some much better proposals</em> with <em><span class="judgement star">*</span>some a great deal better proposals</em>. Here the determinative <em>much</em> supplies a degree modifier permitted within a prenominal AdjP. Likewise, <em>three years old</em> can be a predicative AdjP with a measure NP. The prenominal <em>three-year-old</em> in <em>a three-year-old child</em> is a compound adjective, with singular <em>year</em>. <a href="https://doi.org/10.1017/9781316423530.007">Pullum and Huddleston 2002, ch.&nbsp;6, §3.3</a> · <a href="word-formation.html#compounds">Chapter 19</a></p>
+<h3 id="adjective-order-and-predication">3.5 Modifier order and separate predication</h3>
+<p>In a neutral description, <em>a fancy Italian restaurant</em> generally sounds more natural than <em>an Italian fancy restaurant</em>. Judgments about fanciness are more open to disagreement than judgments about cuisine. Separate ratings of this kind of subjectivity predict how speakers order uncoordinated attributes, with the less subjective one usually closer to the noun. The preference weakens in coordination. Compare <em>a slow and expensive repair</em> and <em>an expensive and slow repair</em>. Both orders are available, while speakers may still have a preference for one. A corpus comparison found a stronger contribution from subjectivity in juxtaposed attributes than in coordinated attributes or coordinated predicatives. <a href="https://doi.org/10.1162/opmi_a_00005">Scontras, Degen and Goodman (2017)</a> · <a href="https://doi.org/10.1515/cllt-2025-0128">Berg and Lohmann (2026)</a></p>
+<p>The comparison also depends on what the first adjective combines with. <em>A small wooden box</em> can evaluate size relative to wooden boxes. <em>A grey small wooden box</em> is easier to use when <em>grey</em> distinguishes a candidate among small wooden boxes. Repetition in <em>a long, long delay</em> can intensify degree. The phrase <em>the final final draft</em> can instead distinguish the one that really is final from earlier attempts.</p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-3.3a" style="--print-tree-width: 457.2px;"><summary><span class="ex-num">[3.3a]</span><span class="ex-sentence"><em>The <span class="u1">red</span> dress is <span class="u2">cute</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.3a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP: red (adjective)</li><li>Head, N: dress (noun)</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: is (verb)</li><li>Predicative complement, AdjP: cute (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.3a"><svg width="508" height="319" viewBox="0 0 508 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-3.3a diagram-desc-adj-3.3a"><title id="diagram-title-adj-3.3a">Constituent tree for example 3.3a</title><desc id="diagram-desc-adj-3.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="237.68807888031006" y1="36" x2="124.97640037536621" y2="58"></line><line class="branch" x1="237.68807888031006" y1="36" x2="350.3997573852539" y2="58"></line><line class="branch" x1="124.97640037536621" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="124.97640037536621" y1="105" x2="189.82085037231445" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="189.82085037231445" y1="174" x2="153.7458724975586" y2="196"></line><line class="branch" x1="189.82085037231445" y1="174" x2="225.8958282470703" y2="196"></line><line class="terminal-branch" x1="153.7458724975586" y1="243" x2="153.7458724975586" y2="259"></line><line class="terminal-branch" x1="225.8958282470703" y1="243" x2="225.8958282470703" y2="259"></line><line class="branch" x1="350.3997573852539" y1="105" x2="289.5638122558594" y2="127"></line><line class="branch" x1="350.3997573852539" y1="105" x2="411.23570251464844" y2="127"></line><line class="terminal-branch" x1="289.5638122558594" y1="174" x2="289.5638122558594" y2="259"></line><line class="terminal-branch" x1="411.23570251464844" y1="174" x2="411.23570251464844" y2="259"></line></g><g><text x="237.68807888031006" y="28" class="category">Clause</text><text x="124.97640037536621" y="74" class="relation">Subject:</text><text x="124.97640037536621" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="189.82085037231445" y="143" class="relation">Head:</text><text x="189.82085037231445" y="166" class="category">Nom</text><text x="153.7458724975586" y="212" class="relation">Modifier:</text><text x="153.7458724975586" y="235" class="category">AdjP</text><text x="153.7458724975586" y="282" class="word">red</text><text x="153.7458724975586" y="301" class="lex">(adjective)</text><text x="225.8958282470703" y="212" class="relation">Head:</text><text x="225.8958282470703" y="235" class="category">N</text><text x="225.8958282470703" y="282" class="word">dress</text><text x="225.8958282470703" y="301" class="lex">(noun)</text><text x="350.3997573852539" y="74" class="relation">Head:</text><text x="350.3997573852539" y="97" class="category">VP</text><text x="289.5638122558594" y="143" class="relation">Head:</text><text x="289.5638122558594" y="166" class="category">V</text><text x="289.5638122558594" y="282" class="word">is</text><text x="289.5638122558594" y="301" class="lex">(verb)</text><text x="411.23570251464844" y="143" class="relation">Predicative complement:</text><text x="411.23570251464844" y="166" class="category">AdjP</text><text x="411.23570251464844" y="282" class="word">cute</text><text x="411.23570251464844" y="301" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP   red (adjective)
+│     └─ Head · N   dress (noun)
+└─ Head · VP
+   ├─ Head · V   is (verb)
+   └─ Predicative complement · AdjP   cute (adjective)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-3.3b" style="--print-tree-width: 457.2px;"><summary><span class="ex-num">[3.3b]</span><span class="ex-sentence"><em>The <span class="u1">cute</span> dress is <span class="u2">red</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.3b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP: cute (adjective)</li><li>Head, N: dress (noun)</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: is (verb)</li><li>Predicative complement, AdjP: red (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.3b"><svg width="508" height="319" viewBox="0 0 508 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-3.3b diagram-desc-adj-3.3b"><title id="diagram-title-adj-3.3b">Constituent tree for example 3.3b</title><desc id="diagram-desc-adj-3.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="237.68807888031006" y1="36" x2="124.97640037536621" y2="58"></line><line class="branch" x1="237.68807888031006" y1="36" x2="350.3997573852539" y2="58"></line><line class="branch" x1="124.97640037536621" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="124.97640037536621" y1="105" x2="189.82085037231445" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="189.82085037231445" y1="174" x2="153.7458724975586" y2="196"></line><line class="branch" x1="189.82085037231445" y1="174" x2="225.8958282470703" y2="196"></line><line class="terminal-branch" x1="153.7458724975586" y1="243" x2="153.7458724975586" y2="259"></line><line class="terminal-branch" x1="225.8958282470703" y1="243" x2="225.8958282470703" y2="259"></line><line class="branch" x1="350.3997573852539" y1="105" x2="289.5638122558594" y2="127"></line><line class="branch" x1="350.3997573852539" y1="105" x2="411.23570251464844" y2="127"></line><line class="terminal-branch" x1="289.5638122558594" y1="174" x2="289.5638122558594" y2="259"></line><line class="terminal-branch" x1="411.23570251464844" y1="174" x2="411.23570251464844" y2="259"></line></g><g><text x="237.68807888031006" y="28" class="category">Clause</text><text x="124.97640037536621" y="74" class="relation">Subject:</text><text x="124.97640037536621" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="189.82085037231445" y="143" class="relation">Head:</text><text x="189.82085037231445" y="166" class="category">Nom</text><text x="153.7458724975586" y="212" class="relation">Modifier:</text><text x="153.7458724975586" y="235" class="category">AdjP</text><text x="153.7458724975586" y="282" class="word">cute</text><text x="153.7458724975586" y="301" class="lex">(adjective)</text><text x="225.8958282470703" y="212" class="relation">Head:</text><text x="225.8958282470703" y="235" class="category">N</text><text x="225.8958282470703" y="282" class="word">dress</text><text x="225.8958282470703" y="301" class="lex">(noun)</text><text x="350.3997573852539" y="74" class="relation">Head:</text><text x="350.3997573852539" y="97" class="category">VP</text><text x="289.5638122558594" y="143" class="relation">Head:</text><text x="289.5638122558594" y="166" class="category">V</text><text x="289.5638122558594" y="282" class="word">is</text><text x="289.5638122558594" y="301" class="lex">(verb)</text><text x="411.23570251464844" y="143" class="relation">Predicative complement:</text><text x="411.23570251464844" y="166" class="category">AdjP</text><text x="411.23570251464844" y="282" class="word">red</text><text x="411.23570251464844" y="301" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Modifier · AdjP   cute (adjective)
+│     └─ Head · N   dress (noun)
+└─ Head · VP
+   ├─ Head · V   is (verb)
+   └─ Predicative complement · AdjP   red (adjective)</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-adj-3.3a">[3.3a]</a>, redness can help identify the dress and cuteness is put forward for discussion. In <a class="ref" href="#ex-adj-3.3b">[3.3b]</a>, <em>cute</em> can use an assessment already shared by the speakers, and colour becomes the point of the clause. <a href="https://doi.org/10.1515/cllt-2024-0044">Glass (2025)</a> found that more subjective adjectives occurred more often in predicative use in her corpus data. A contrast between image descriptions and image captions did not yield a corresponding increase in predicative uses when colours were new to the audience. Newness, availability for reference, and willingness to take an evaluation for granted can therefore pull apart. The contrast in [3.3] concerns an information choice across two constructions.</p>
+<h2 data-example-prefix="adj-" id="adverb-phrases"><span class="secno">4 </span>Adverb phrases and what they modify</h2>
+<h3 id="form-and-internal-structure">4.1 Form and internal structure</h3>
+<p>Adverbs include <em>often</em>, <em>very</em>, <em>too</em>, <em>fast</em> and many words in <em>-ly</em>. <em>Friendly</em> is an adjective in <em>a friendly reply</em>. <em>Fast</em> has an adjective use in <em>a fast train</em> and an adverb use in <em>it travels fast</em>. <em>Hard</em> and <em>hardly</em> are both adverbs in suitable contexts, with different meanings. <em>Amy worked hard</em> describes effort. <em>Amy hardly worked</em> makes the extent low and has a near-negative interpretation.</p>
+<details class="example has-diagram print-branching" id="ex-adj-4.1" style="--print-tree-width: 381.6px;"><summary><span class="ex-num">[4.1]</span><span class="ex-sentence"><em>Chi answered <span class="constituent-bracket">[</span>surprisingly quickly<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1"><ul><li>Clause<ul><li>Subject, NP: Chi (proper noun)</li><li>Head, VP<ul><li>Head, V: answered (verb)</li><li>Adjunct, AdvP<ul><li>Modifier, AdvP: surprisingly (adverb)</li><li>Head, Adv: quickly (adverb)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1"><svg width="424" height="319" viewBox="0 0 424 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.1 diagram-desc-adj-4.1"><title id="diagram-title-adj-4.1">Constituent tree for example 4.1</title><desc id="diagram-desc-adj-4.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="149.22950744628906" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="149.22950744628906" y1="36" x2="240.966064453125" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="259"></line><line class="branch" x1="240.966064453125" y1="105" x2="159.1998748779297" y2="127"></line><line class="branch" x1="240.966064453125" y1="105" x2="322.7322540283203" y2="127"></line><line class="terminal-branch" x1="159.1998748779297" y1="174" x2="159.1998748779297" y2="259"></line><line class="branch" x1="322.7322540283203" y1="174" x2="271.07779693603516" y2="196"></line><line class="branch" x1="322.7322540283203" y1="174" x2="374.38671112060547" y2="196"></line><line class="terminal-branch" x1="271.07779693603516" y1="243" x2="271.07779693603516" y2="259"></line><line class="terminal-branch" x1="374.38671112060547" y1="243" x2="374.38671112060547" y2="259"></line></g><g><text x="149.22950744628906" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="282" class="word">Chi</text><text x="57.492950439453125" y="301" class="lex">(proper noun)</text><text x="240.966064453125" y="74" class="relation">Head:</text><text x="240.966064453125" y="97" class="category">VP</text><text x="159.1998748779297" y="143" class="relation">Head:</text><text x="159.1998748779297" y="166" class="category">V</text><text x="159.1998748779297" y="282" class="word">answered</text><text x="159.1998748779297" y="301" class="lex">(verb)</text><text x="322.7322540283203" y="143" class="relation">Adjunct:</text><text x="322.7322540283203" y="166" class="category">AdvP</text><text x="271.07779693603516" y="212" class="relation">Modifier:</text><text x="271.07779693603516" y="235" class="category">AdvP</text><text x="271.07779693603516" y="282" class="word">surprisingly</text><text x="271.07779693603516" y="301" class="lex">(adverb)</text><text x="374.38671112060547" y="212" class="relation">Head:</text><text x="374.38671112060547" y="235" class="category">Adv</text><text x="374.38671112060547" y="282" class="word">quickly</text><text x="374.38671112060547" y="301" class="lex">(adverb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Chi (proper noun)
+└─ Head · VP
+   ├─ Head · V   answered (verb)
+   └─ Adjunct · AdvP
+      ├─ Modifier · AdvP   surprisingly (adverb)
+      └─ Head · Adv   quickly (adverb)</code></pre></details>
+
+<p>In <a class="ref" href="#ex-adj-4.1">[4.1]</a> the speed is surprising. <em>Surprisingly, Chi answered quickly</em> can instead present the entire answer event as surprising. Adverbs may select dependents. <em>Of the chair</em> functions as complement within the AdvP <em>independently of the chair</em>. <em>So quickly <span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> nobody could check</em> contains a result clause licensed by the degree construction. Some adverbs head phrases consisting of one word, as in <em>always</em> in <em>Chi always answers</em>. <a href="adjuncts.html">Chapter 8</a></p>
+<h3 id="focus-and-placement">4.2 Focus and placement</h3>
+<p><em>Only Amy checked the latch</em> excludes others from checking. <em>Amy checked only the latch</em> excludes other things from what she checked. <em>Amy only checked the LATCH</em> can express the second reading with focus on the noun. It can also contrast checking with repairing if the focus falls on <em>checked</em>. Linear position and contrastive prominence together can specify the alternatives. In an instruction, <em>Only check the latch</em> can restrict what the addressee may do. In a report it matters what the writer says is outside the scope of the claim. <a href="#adverb-focus-in-context">§4.6</a> compares focusing expressions that exclude, add or rank alternatives. <a href="negation.html#negation-scope">Chapter 9, scope and focus</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="adverb-boundaries">4.3 Distinguishing adverbs from other expressions in adjunct function</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Expression in context</th>
+<th>Category or phrase</th>
+<th>What the example shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>finished recently</em></td>
+<td>AdvP</td>
+<td>The expression modifies a VP and supplies time.</td>
+</tr>
+<tr>
+<td><em>finished yesterday</em></td>
+<td>NP</td>
+<td>The head is a deictic temporal noun. The NP can function as subject in <em>Yesterday was quiet</em>. <a href="noun-phrases.html#deictic-temporal-nouns">Chapter 5</a></td>
+</tr>
+<tr>
+<td><em>waited outside</em></td>
+<td>PP</td>
+<td>The same P has a complement in <em>outside the hall</em>. It can also occur without one in ordinary location uses.</td>
+</tr>
+<tr>
+<td><em>worked from home</em></td>
+<td>PP</td>
+<td>A phrase can give an adjunct meaning and still be headed by a preposition taking a complement.</td>
+</tr>
+<tr>
+<td><em>almost all the volunteers</em></td>
+<td>AdvP inside the DP <em>almost all</em></td>
+<td>An adverb can modify a determinative, with a DP as a constituent of a larger NP.</td>
+</tr>
+<tr>
+<td><em>only these keys</em></td>
+<td>AdvP modifying an NP</td>
+<td>The modifier has scope over the NP. In <em>these small keys</em>, the modifier belongs within the nominal.</td>
+</tr>
+</tbody>
+</table>
+<p>Position and meaning each provide limited evidence. <em>Outside</em> and <em>quietly</em> can both function as adjuncts within the VP headed by <em>waited</em>. <em>Outside</em> is possible with an NP complement or with a locative predication (<em>The queue was outside</em>). <em>Quietly</em> does not normally take that NP complement, and the predicative adjective is <em>quiet</em>. Traditional <em>adverbial</em> names a role a phrase can have, and does not identify its category. <a href="preposition-phrases.html">Chapter 7</a> · <a href="adjuncts.html">Chapter 8</a></p>
+<p>The ending <em>-ly</em> is common among adverbs, with pairs such as <em>careful/carefully</em> and <em>uneven/unevenly</em>. Compare <em>friendly</em>, <em>lively</em> and <em>costly</em> as adjectives. Some adjective–adverb pairs have identical shapes: <em>a fast train</em> versus <em>the train travels fast</em>. Others show a difference in meaning: <em>They arrived late</em> describes arrival time, and <em>They have been arriving late lately</em> adds a recent interval. Regional and informal <em>real good</em> or <em>work slow</em> can show distributions different from <em>really good</em> and <em>work slowly</em>. The comparison should keep the use and variety fixed.</p>
+<h3 id="advp-complementation">4.4 Complements and indirect complements in AdvPs</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-4.2a" style="--print-tree-width: 516.6px;"><summary><span class="ex-num">[4.2a]</span><span class="ex-sentence"><em>Dev worked <span class="constituent-bracket">[</span>independently of the committee<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2a"><ul><li>Clause<ul><li>Subject, NP: Dev (proper noun)</li><li>Head, VP<ul><li>Head, V: worked (verb)</li><li>Adjunct, AdvP<ul><li>Head, Adv: independently (adverb)</li><li>Complement, PP<ul><li>Head, P: of (preposition)</li><li>Complement, NP: the committee (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2a"><svg width="574" height="388" viewBox="0 0 574 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.2a diagram-desc-adj-4.2a"><title id="diagram-title-adj-4.2a">Constituent tree for example 4.2a</title><desc id="diagram-desc-adj-4.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="154.45025539398193" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="154.45025539398193" y1="36" x2="251.40756034851074" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="328"></line><line class="branch" x1="251.40756034851074" y1="105" x2="150.61988067626953" y2="127"></line><line class="branch" x1="251.40756034851074" y1="105" x2="352.19524002075195" y2="127"></line><line class="terminal-branch" x1="150.61988067626953" y1="174" x2="150.61988067626953" y2="328"></line><line class="branch" x1="352.19524002075195" y1="174" x2="263.7408142089844" y2="196"></line><line class="branch" x1="352.19524002075195" y1="174" x2="440.64966583251953" y2="196"></line><line class="terminal-branch" x1="263.7408142089844" y1="243" x2="263.7408142089844" y2="328"></line><line class="branch" x1="440.64966583251953" y1="243" x2="382.4867172241211" y2="265"></line><line class="branch" x1="440.64966583251953" y1="243" x2="498.81261444091797" y2="265"></line><line class="terminal-branch" x1="382.4867172241211" y1="312" x2="382.4867172241211" y2="328"></line><line class="terminal-branch" x1="498.81261444091797" y1="312" x2="498.81261444091797" y2="328"></line></g><g><text x="154.45025539398193" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="351" class="word">Dev</text><text x="57.492950439453125" y="370" class="lex">(proper noun)</text><text x="251.40756034851074" y="74" class="relation">Head:</text><text x="251.40756034851074" y="97" class="category">VP</text><text x="150.61988067626953" y="143" class="relation">Head:</text><text x="150.61988067626953" y="166" class="category">V</text><text x="150.61988067626953" y="351" class="word">worked</text><text x="150.61988067626953" y="370" class="lex">(verb)</text><text x="352.19524002075195" y="143" class="relation">Adjunct:</text><text x="352.19524002075195" y="166" class="category">AdvP</text><text x="263.7408142089844" y="212" class="relation">Head:</text><text x="263.7408142089844" y="235" class="category">Adv</text><text x="263.7408142089844" y="351" class="word">independently</text><text x="263.7408142089844" y="370" class="lex">(adverb)</text><text x="440.64966583251953" y="212" class="relation">Complement:</text><text x="440.64966583251953" y="235" class="category">PP</text><text x="382.4867172241211" y="281" class="relation">Head:</text><text x="382.4867172241211" y="304" class="category">P</text><text x="382.4867172241211" y="351" class="word">of</text><text x="382.4867172241211" y="370" class="lex">(preposition)</text><text x="498.81261444091797" y="281" class="relation">Complement:</text><text x="498.81261444091797" y="304" class="category">NP</text><text x="498.81261444091797" y="351" class="word">the committee</text><text x="498.81261444091797" y="370" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev (proper noun)
+└─ Head · VP
+   ├─ Head · V   worked (verb)
+   └─ Adjunct · AdvP
+      ├─ Head · Adv   independently (adverb)
+      └─ Complement · PP
+         ├─ Head · P   of (preposition)
+         └─ Complement · NP   the committee (NP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-4.2b" style="--print-tree-width: 476.1px;"><summary><span class="ex-num">[4.2b]</span><span class="ex-sentence"><em>Dev dissented <span class="constituent-bracket">[</span>quietly<span class="constituent-bracket">]</span> <span class="constituent-bracket">[</span>from the committee<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2b"><ul><li>Clause<ul><li>Subject, NP: Dev (proper noun)</li><li>Head, VP<ul><li>Head, V: dissented (verb)</li><li>Adjunct, AdvP: quietly (adverb)</li><li>Complement, PP<ul><li>Head, P: from (preposition)</li><li>Complement, NP: the committee (NP)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2b"><svg width="529" height="319" viewBox="0 0 529 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.2b diagram-desc-adj-4.2b"><title id="diagram-title-adj-4.2b">Constituent tree for example 4.2b</title><desc id="diagram-desc-adj-4.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="167.0516128540039" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="167.0516128540039" y1="36" x2="276.6102752685547" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="259"></line><line class="branch" x1="276.6102752685547" y1="105" x2="158.15486907958984" y2="127"></line><line class="branch" x1="276.6102752685547" y1="105" x2="248.4838104248047" y2="127"></line><line class="branch" x1="276.6102752685547" y1="105" x2="395.06568145751953" y2="127"></line><line class="terminal-branch" x1="158.15486907958984" y1="174" x2="158.15486907958984" y2="259"></line><line class="terminal-branch" x1="248.4838104248047" y1="174" x2="248.4838104248047" y2="259"></line><line class="branch" x1="395.06568145751953" y1="174" x2="336.9027328491211" y2="196"></line><line class="branch" x1="395.06568145751953" y1="174" x2="453.22863006591797" y2="196"></line><line class="terminal-branch" x1="336.9027328491211" y1="243" x2="336.9027328491211" y2="259"></line><line class="terminal-branch" x1="453.22863006591797" y1="243" x2="453.22863006591797" y2="259"></line></g><g><text x="167.0516128540039" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="282" class="word">Dev</text><text x="57.492950439453125" y="301" class="lex">(proper noun)</text><text x="276.6102752685547" y="74" class="relation">Head:</text><text x="276.6102752685547" y="97" class="category">VP</text><text x="158.15486907958984" y="143" class="relation">Head:</text><text x="158.15486907958984" y="166" class="category">V</text><text x="158.15486907958984" y="282" class="word">dissented</text><text x="158.15486907958984" y="301" class="lex">(verb)</text><text x="248.4838104248047" y="143" class="relation">Adjunct:</text><text x="248.4838104248047" y="166" class="category">AdvP</text><text x="248.4838104248047" y="282" class="word">quietly</text><text x="248.4838104248047" y="301" class="lex">(adverb)</text><text x="395.06568145751953" y="143" class="relation">Complement:</text><text x="395.06568145751953" y="166" class="category">PP</text><text x="336.9027328491211" y="212" class="relation">Head:</text><text x="336.9027328491211" y="235" class="category">P</text><text x="336.9027328491211" y="282" class="word">from</text><text x="336.9027328491211" y="301" class="lex">(preposition)</text><text x="453.22863006591797" y="212" class="relation">Complement:</text><text x="453.22863006591797" y="235" class="category">NP</text><text x="453.22863006591797" y="282" class="word">the committee</text><text x="453.22863006591797" y="301" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev (proper noun)
+└─ Head · VP
+   ├─ Head · V   dissented (verb)
+   ├─ Adjunct · AdvP   quietly (adverb)
+   └─ Complement · PP
+      ├─ Head · P   from (preposition)
+      └─ Complement · NP   the committee (NP)</code></pre></details>
+
+</div>
+<p><em>Worked</em> has no construction with this selected <em>of</em>-PP. <em>Independently</em> does, as its adjective counterpart does in <em>independent of the committee</em>. In <a class="ref" href="#ex-adj-4.2b">[4.2b]</a> the verb <em>dissented</em> licenses <em>from the committee</em>. <em>Quietly</em> adds manner. It can move before the verb, and it can be dropped with the <em>from</em>-PP retained. The fact that a PP follows an adverb in both sentences gives no decision about which head licenses it.</p>
+<p>Other adverbs with PP complements include <em>separately from</em>, <em>similarly to</em>, <em>consistently with</em> and <em>fortunately for</em> in a phrase such as <em>fortunately for the visitors</em>. The patterns do not automatically carry over across derivations. <em>Eager to start</em> licenses the infinitival as a complement. <em>Dev worked eagerly to finish before six</em> readily gives the infinitival a purpose reading with <em>worked</em>. The relation is visible if <em>eagerly</em> is removed. Indirect complementation parallels adjective constructions: <em>too slowly to finish on time</em>, <em>as quickly as he could</em> and <em>more quietly than before</em>. The degree or comparative expression does the licensing.</p>
+<p>A degree word can impose restrictions on its host. <em>Very</em> modifies a plain-grade adjective or adverb in <em>very warm</em> and <em>very quickly</em>. <em>Much warmer</em> combines a measure of difference with a comparative. Compare <em><span class="judgement star">*</span>very warmer</em> and <em><span class="judgement star">*</span>far warm</em> in the intended ordinary uses. Certain words can express degree in one setting and manner in another. <em>The room is fairly quiet</em> rates the degree of quiet. <em>The chair treated them fairly</em> describes just treatment. Placing <em>fairly</em> with a verb does not preserve the degree reading automatically.</p>
+<p>Approximation, completeness and sufficiency pick out different parts of a scale. <em>Almost full</em> describes a degree near fullness without reaching it. <em>Completely full</em> presents fullness as attained. <em>Full enough</em> compares the amount with a practical threshold. <em>Quite empty</em> readily means completely empty. With <em>quite warm</em>, degree, prominence and variety can give other readings. Testing several adjectives with the same modifier is more informative than giving the modifier one paraphrase.</p>
+<p>The position of <em>enough</em> depends on its function. The determinative normally precedes the nominal in <em>enough time</em>. As a degree modifier, the same determinative follows the head within <em>clear enough</em> and <em>clearly enough</em>. Contrast <em><span class="judgement star">*</span>enough clear</em> and <em><span class="judgement star">*</span>enough clearly</em>. It can also follow a verb in <em>Amy didn’t prepare enough</em>. Literary <em>time enough</em> is a further nominal pattern. <a href="https://doi.org/10.1017/9781316423530.007">Pullum and Huddleston 2002, ch.&nbsp;6, §2.2</a></p>
+<h3 id="adverb-position-and-scope">4.5 Position in and around a clause</h3>
+<details class="chapter-table">
+<summary>
+Typical placements by construction and interpretation
+</summary>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Placement</th>
+<th>Example</th>
+<th>What can vary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial</td>
+<td><em>Usually, Dev waits by the gate</em></td>
+<td>The frequency can set a frame before the listener hears the predication.</td>
+</tr>
+<tr>
+<td>Before a lexical verb</td>
+<td><em>Dev usually waits by the gate</em></td>
+<td>The adverb is integrated into the clause while qualifying the recurring event.</td>
+</tr>
+<tr>
+<td>Among auxiliaries</td>
+<td><em>Dev may already have left</em></td>
+<td>Scope and rhythm can favour different positions. Compare <em>Dev may have already left</em>.</td>
+</tr>
+<tr>
+<td>After the complement within the VP</td>
+<td><em>Dev closed the gate carefully</em></td>
+<td>End position can suit a manner adjunct, especially with a short object.</td>
+</tr>
+<tr>
+<td>Before the verb rather than between it and a short object</td>
+<td><em>Dev carefully closed it</em>, <em><span class="judgement star">*</span>Dev closed carefully it</em></td>
+<td>A short pronominal object resists postposing. Longer nominal dependents can allow other orders.</td>
+</tr>
+<tr>
+<td>Within an infinitival construction</td>
+<td><em>hopes to fully restore service</em>, <em>hopes fully to restore service</em></td>
+<td>The position after auxiliary <em>to</em> places the adverb inside the selected clause. Grammar permits it even where a style guide prefers another order.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-4.3a" style="--print-tree-width: 557.1px;"><summary><span class="ex-num">[4.3a]</span><span class="ex-sentence"><em>Amy <span class="u1">deliberately</span> didn’t lock the gate.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Adjunct, AdvP: deliberately (adverb)</li><li>Head, VP<ul><li>Head, V (negative supportive auxiliary): didn’t (verb)</li><li>Complement, plain-form non-finite clause<ul><li>Head, VP<ul><li>Head, V: lock (verb)</li><li>Direct object, NP: the gate (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3a"><svg width="619" height="480" viewBox="0 0 619 480" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.3a diagram-desc-adj-4.3a"><title id="diagram-title-adj-4.3a">Constituent tree for example 4.3a</title><desc id="diagram-desc-adj-4.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="175.0296082496643" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="175.0296082496643" y1="36" x2="292.5662660598755" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="420"></line><line class="branch" x1="292.5662660598755" y1="105" x2="168.3518524169922" y2="127"></line><line class="branch" x1="292.5662660598755" y1="105" x2="416.7806797027588" y2="127"></line><line class="terminal-branch" x1="168.3518524169922" y1="174" x2="168.3518524169922" y2="420"></line><line class="branch" x1="416.7806797027588" y1="174" x2="326.5177307128906" y2="196"></line><line class="branch" x1="416.7806797027588" y1="174" x2="507.04362869262695" y2="196"></line><line class="terminal-branch" x1="326.5177307128906" y1="266" x2="326.5177307128906" y2="420"></line><line class="branch" x1="507.04362869262695" y1="266" x2="507.04362869262695" y2="288"></line><line class="branch" x1="507.04362869262695" y1="335" x2="464.16966247558594" y2="357"></line><line class="branch" x1="507.04362869262695" y1="335" x2="549.917594909668" y2="357"></line><line class="terminal-branch" x1="464.16966247558594" y1="404" x2="464.16966247558594" y2="420"></line><line class="terminal-branch" x1="549.917594909668" y1="404" x2="549.917594909668" y2="420"></line></g><g><text x="175.0296082496643" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="443" class="word">Amy</text><text x="57.492950439453125" y="462" class="lex">(proper noun)</text><text x="292.5662660598755" y="74" class="relation">Head:</text><text x="292.5662660598755" y="97" class="category">VP</text><text x="168.3518524169922" y="143" class="relation">Adjunct:</text><text x="168.3518524169922" y="166" class="category">AdvP</text><text x="168.3518524169922" y="443" class="word">deliberately</text><text x="168.3518524169922" y="462" class="lex">(adverb)</text><text x="416.7806797027588" y="143" class="relation">Head:</text><text x="416.7806797027588" y="166" class="category">VP</text><text x="326.5177307128906" y="212" class="relation">Head:</text><text x="326.5177307128906" y="235" class="category">V (negative supportive</text><text x="326.5177307128906" y="258" class="category">auxiliary)</text><text x="326.5177307128906" y="443" class="word">didn’t</text><text x="326.5177307128906" y="462" class="lex">(verb)</text><text x="507.04362869262695" y="212" class="relation">Complement:</text><text x="507.04362869262695" y="235" class="category">plain-form non-finite</text><text x="507.04362869262695" y="258" class="category">clause</text><text x="507.04362869262695" y="304" class="relation">Head:</text><text x="507.04362869262695" y="327" class="category">VP</text><text x="464.16966247558594" y="373" class="relation">Head:</text><text x="464.16966247558594" y="396" class="category">V</text><text x="464.16966247558594" y="443" class="word">lock</text><text x="464.16966247558594" y="462" class="lex">(verb)</text><text x="549.917594909668" y="373" class="relation">Direct object:</text><text x="549.917594909668" y="396" class="category">NP</text><text x="549.917594909668" y="443" class="word">the gate</text><text x="549.917594909668" y="462" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Adjunct · AdvP   deliberately (adverb)
+   └─ Head · VP
+      ├─ Head · V (negative supportive auxiliary)   didn’t (verb)
+      └─ Complement · plain-form non-finite clause
+         └─ Head · VP
+            ├─ Head · V   lock (verb)
+            └─ Direct object · NP   the gate (NP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-4.3b" style="--print-tree-width: 542.7px;"><summary><span class="ex-num">[4.3b]</span><span class="ex-sentence"><em>Amy didn’t <span class="u1">deliberately</span> lock the gate.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (negative supportive auxiliary): didn’t (verb)</li><li>Complement, plain-form non-finite clause<ul><li>Head, VP<ul><li>Adjunct, AdvP: deliberately (adverb)</li><li>Head, VP<ul><li>Head, V: lock (verb)</li><li>Direct object, NP: the gate (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3b"><svg width="603" height="480" viewBox="0 0 603 480" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.3b diagram-desc-adj-4.3b"><title id="diagram-title-adj-4.3b">Constituent tree for example 4.3b</title><desc id="diagram-desc-adj-4.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="188.46084833145142" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="188.46084833145142" y1="36" x2="319.4287462234497" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="420"></line><line class="branch" x1="319.4287462234497" y1="105" x2="206.78582763671875" y2="127"></line><line class="branch" x1="319.4287462234497" y1="105" x2="432.07166481018066" y2="127"></line><line class="terminal-branch" x1="206.78582763671875" y1="197" x2="206.78582763671875" y2="420"></line><line class="branch" x1="432.07166481018066" y1="197" x2="432.07166481018066" y2="219"></line><line class="branch" x1="432.07166481018066" y1="266" x2="364.9517059326172" y2="288"></line><line class="branch" x1="432.07166481018066" y1="266" x2="499.19162368774414" y2="288"></line><line class="terminal-branch" x1="364.9517059326172" y1="335" x2="364.9517059326172" y2="420"></line><line class="branch" x1="499.19162368774414" y1="335" x2="456.3176574707031" y2="357"></line><line class="branch" x1="499.19162368774414" y1="335" x2="542.0655899047852" y2="357"></line><line class="terminal-branch" x1="456.3176574707031" y1="404" x2="456.3176574707031" y2="420"></line><line class="terminal-branch" x1="542.0655899047852" y1="404" x2="542.0655899047852" y2="420"></line></g><g><text x="188.46084833145142" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="443" class="word">Amy</text><text x="57.492950439453125" y="462" class="lex">(proper noun)</text><text x="319.4287462234497" y="74" class="relation">Head:</text><text x="319.4287462234497" y="97" class="category">VP</text><text x="206.78582763671875" y="143" class="relation">Head:</text><text x="206.78582763671875" y="166" class="category">V (negative supportive</text><text x="206.78582763671875" y="189" class="category">auxiliary)</text><text x="206.78582763671875" y="443" class="word">didn’t</text><text x="206.78582763671875" y="462" class="lex">(verb)</text><text x="432.07166481018066" y="143" class="relation">Complement:</text><text x="432.07166481018066" y="166" class="category">plain-form non-finite</text><text x="432.07166481018066" y="189" class="category">clause</text><text x="432.07166481018066" y="235" class="relation">Head:</text><text x="432.07166481018066" y="258" class="category">VP</text><text x="364.9517059326172" y="304" class="relation">Adjunct:</text><text x="364.9517059326172" y="327" class="category">AdvP</text><text x="364.9517059326172" y="443" class="word">deliberately</text><text x="364.9517059326172" y="462" class="lex">(adverb)</text><text x="499.19162368774414" y="304" class="relation">Head:</text><text x="499.19162368774414" y="327" class="category">VP</text><text x="456.3176574707031" y="373" class="relation">Head:</text><text x="456.3176574707031" y="396" class="category">V</text><text x="456.3176574707031" y="443" class="word">lock</text><text x="456.3176574707031" y="462" class="lex">(verb)</text><text x="542.0655899047852" y="373" class="relation">Direct object:</text><text x="542.0655899047852" y="396" class="category">NP</text><text x="542.0655899047852" y="443" class="word">the gate</text><text x="542.0655899047852" y="462" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (negative supportive auxiliary)   didn’t (verb)
+   └─ Complement · plain-form non-finite clause
+      └─ Head · VP
+         ├─ Adjunct · AdvP   deliberately (adverb)
+         └─ Head · VP
+            ├─ Head · V   lock (verb)
+            └─ Direct object · NP   the gate (NP)</code></pre></details>
+
+</div>
+<p><a class="ref" href="#ex-adj-4.3a">[4.3a]</a> makes the absence of locking a deliberate choice. <a class="ref" href="#ex-adj-4.3b">[4.3b]</a> can deny that any locking was deliberate, leaving room for <em>It happened when she pushed it shut</em>. The two placements favour different scope relations. Different adverbs have different ranges. <em>Amy probably didn’t lock it</em> assesses the negative proposition as likely. <em>Amy didn’t usually lock it</em> concerns the lack of a usual practice. The trees illustrate readings in which the attachment of <em>deliberately</em> is clear. Stress, discourse and lexical meaning can affect the interpretation of other orders. <a href="negation.html#negation-scope">Chapter 9, negation and polarity</a></p>
+<h4 id="adverb-event-readings">4.5.1 Manner, evaluation of the act and the participant’s state</h4>
+<p><em>Amy cleverly answered the questions</em> can praise Amy for choosing to answer even if the answers themselves were clumsy. <em>Amy answered the questions cleverly</em> favours a reading about how she answered. On that reading it might have been unwise to answer at all. The two continuations help distinguish an evaluation of the action from a description of its manner. The availability of both readings is a property of this use of <em>cleverly</em>. <em>Loudly</em> readily describes how the answers were given, while <em>possibly</em> can assess whether Amy answered them. Neither has the two readings illustrated with <em>cleverly</em>. <a href="https://doi.org/10.1017/CBO9780511486258.002">Ernst (2002), ch.&nbsp;2</a> · <a href="adjuncts.html#manner-place-and-extent">Chapter 8, manner and act evaluation</a></p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-4.4a" style="--print-tree-width: 255.6px;"><summary><span class="ex-num">[4.4a]</span><span class="ex-sentence"><em>Dev walked <span class="u1">quickly</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.4a"><ul><li>Clause<ul><li>Subject, NP: Dev (proper noun)</li><li>Head, VP<ul><li>Head, V: walked (verb)</li><li>Adjunct, AdvP: quickly (adverb)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.4a"><svg width="284" height="250" viewBox="0 0 284 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.4a diagram-desc-adj-4.4a"><title id="diagram-title-adj-4.4a">Constituent tree for example 4.4a</title><desc id="diagram-desc-adj-4.4a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="124.98589897155762" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="124.98589897155762" y1="36" x2="192.4788475036621" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="190"></line><line class="branch" x1="192.4788475036621" y1="105" x2="150.43287658691406" y2="127"></line><line class="branch" x1="192.4788475036621" y1="105" x2="234.52481842041016" y2="127"></line><line class="terminal-branch" x1="150.43287658691406" y1="174" x2="150.43287658691406" y2="190"></line><line class="terminal-branch" x1="234.52481842041016" y1="174" x2="234.52481842041016" y2="190"></line></g><g><text x="124.98589897155762" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="213" class="word">Dev</text><text x="57.492950439453125" y="232" class="lex">(proper noun)</text><text x="192.4788475036621" y="74" class="relation">Head:</text><text x="192.4788475036621" y="97" class="category">VP</text><text x="150.43287658691406" y="143" class="relation">Head:</text><text x="150.43287658691406" y="166" class="category">V</text><text x="150.43287658691406" y="213" class="word">walked</text><text x="150.43287658691406" y="232" class="lex">(verb)</text><text x="234.52481842041016" y="143" class="relation">Adjunct:</text><text x="234.52481842041016" y="166" class="category">AdvP</text><text x="234.52481842041016" y="213" class="word">quickly</text><text x="234.52481842041016" y="232" class="lex">(adverb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev (proper noun)
+└─ Head · VP
+   ├─ Head · V   walked (verb)
+   └─ Adjunct · AdvP   quickly (adverb)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-4.4b" style="--print-tree-width: 359.1px;"><summary><span class="ex-num">[4.4b]</span><span class="ex-sentence"><em>Dev finished the form <span class="u1">quickly</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.4b"><ul><li>Clause<ul><li>Subject, NP: Dev (proper noun)</li><li>Head, VP<ul><li>Head, V: finished (verb)</li><li>Direct object, NP: the form (NP)</li><li>Adjunct, AdvP: quickly (adverb)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.4b"><svg width="399" height="250" viewBox="0 0 399 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-4.4b diagram-desc-adj-4.4b"><title id="diagram-title-adj-4.4b">Constituent tree for example 4.4b</title><desc id="diagram-desc-adj-4.4b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="154.51886367797852" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="154.51886367797852" y1="36" x2="251.5447769165039" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="190"></line><line class="branch" x1="251.5447769165039" y1="105" x2="153.6448745727539" y2="127"></line><line class="branch" x1="251.5447769165039" y1="105" x2="253.0517807006836" y2="127"></line><line class="branch" x1="251.5447769165039" y1="105" x2="349.4446792602539" y2="127"></line><line class="terminal-branch" x1="153.6448745727539" y1="174" x2="153.6448745727539" y2="190"></line><line class="terminal-branch" x1="253.0517807006836" y1="174" x2="253.0517807006836" y2="190"></line><line class="terminal-branch" x1="349.4446792602539" y1="174" x2="349.4446792602539" y2="190"></line></g><g><text x="154.51886367797852" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="213" class="word">Dev</text><text x="57.492950439453125" y="232" class="lex">(proper noun)</text><text x="251.5447769165039" y="74" class="relation">Head:</text><text x="251.5447769165039" y="97" class="category">VP</text><text x="153.6448745727539" y="143" class="relation">Head:</text><text x="153.6448745727539" y="166" class="category">V</text><text x="153.6448745727539" y="213" class="word">finished</text><text x="153.6448745727539" y="232" class="lex">(verb)</text><text x="253.0517807006836" y="143" class="relation">Direct object:</text><text x="253.0517807006836" y="166" class="category">NP</text><text x="253.0517807006836" y="213" class="word">the form</text><text x="253.0517807006836" y="232" class="lex">(NP)</text><text x="349.4446792602539" y="143" class="relation">Adjunct:</text><text x="349.4446792602539" y="166" class="category">AdvP</text><text x="349.4446792602539" y="213" class="word">quickly</text><text x="349.4446792602539" y="232" class="lex">(adverb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev (proper noun)
+└─ Head · VP
+   ├─ Head · V   finished (verb)
+   ├─ Direct object · NP   the form (NP)
+   └─ Adjunct · AdvP   quickly (adverb)</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-adj-4.4a">[4.4a]</a> the AdvP is an adjunct within the VP and measures the rate of walking. A long walk can still be quick in that sense. In <a class="ref" href="#ex-adj-4.4b">[4.4b]</a> the AdvP has the same grammatical function and can say that completing the form took little time. A short form may take little time even if Dev writes slowly. Now supply a definite starting point outside the activity. In <em>The alarm rang and Dev quickly noticed the smoke</em>, a short interval separates the alarm from noticing. Finally, <em>Quickly, whose phone is that?</em> can request a prompt reply. The adverb concerns the interval from question to answer and leaves the rate of speaking open.</p>
+<p>Substitutions bring out limits on the group. <em>Dev walked slowly</em> has the opposite rate reading to <a class="ref" href="#ex-adj-4.4a">[4.4a]</a>. In the alarm example, <em>slowly noticed</em> can suggest becoming aware by degrees and does not ordinarily mean a sudden realization after a long delay. <em>Dev immediately walked to the gate</em> readily puts the start of the walk just after a relevant event and leaves walking speed open. <em>Quickly</em> has a wider range than either alternative. There can also be overlap between time to completion and delay after a previously mentioned event. Context can resolve the ambiguity by supplying when the activity began and how long it took. <a href="https://doi.org/10.1007/s11049-025-09661-9">Koev (2025), §§2, 5</a></p>
+<h4 id="adverb-evidence-and-confidence">4.5.2 Source of information and confidence</h4>
+<p><em>Reportedly, the valve failed</em> attributes information to a report. <em>The valve probably failed</em> presents the event as likely and leaves the source of that assessment open. Compare <em>Reportedly, the valve failed, but we doubt that it did</em> with <em>The valve probably failed, but we doubt that it did</em>. The first can straightforwardly distinguish what someone reported from the current speaker’s view. The second calls for a shift of perspective or a revision of the assessment. The continuation shows which kind of commitment the two readings allow.</p>
+<p>Compare <em>Presumably, the valve failed</em> with <em>Given the fractured stem, the valve clearly failed</em>. In one context the presumption can come from knowledge of how that model usually behaves, while the second conclusion is drawn from particular evidence. Perceptual evidence may also concern the event as it presents itself, as in <em>The valve visibly shook</em>. Kemp uses contextual contrasts and judgments from speakers in south-east England to distinguish reporting, inference from what is known, deduction from particular evidence, and event perception. The same form can span uses. <em>Clearly, Amy explained the fault</em> can say that the evidence shows she gave an explanation. <em>Amy explained the fault clearly</em> can describe how intelligible she made it. A claim can convey both confidence and a source of evidence. An adverb’s position and its semantic contribution each supply clues, and either can vary across uses. <a href="https://doi.org/10.1075/fol.24040.kem">Kemp (2024)</a> · <a href="adjuncts.html#adjunct-scope-and-position">Chapter 8, scope and position</a></p>
+<h3 id="adverb-focus-in-context">4.6 Syntactic host and focus in a passage</h3>
+<p>A notice saying <em>Only permit holders may use this gate</em> puts the restriction on the eligible people. <em>Permit holders may use only this gate</em> puts it on their choice of gate. <em>Permit holders may only use this gate</em> can give the latter interpretation too, especially if the contrast is between <em>this gate</em> and the others. In speech it can instead restrict which activity is authorised there if <em>use</em> contrasts with <em>repair</em>, <em>remove</em> or another action. <em>Only</em> can be syntactically in the VP while taking its focus from one constituent within that VP.</p>
+<p>In <em>Dev also inspected the rear gate</em>, context can supply someone else who inspected it, another gate Dev inspected, or another task Dev did. After <em>Amy inspected the rear gate</em>, the likely focus is the added inspector. After <em>Dev inspected the front gate</em>, the likely focus is the added gate. To compare what the adverbs do, keep the front and rear gates as the relevant alternatives and put contrastive prominence on <em>rear</em>.</p>
+<details class="chapter-table">
+<summary>
+Three contributions with the same focus alternatives
+</summary>
+<table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Wording</th>
+<th>What it contributes about the alternatives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Dev inspected only the rear gate.</em></td>
+<td>Given these alternatives, Dev did not inspect the front gate.</td>
+</tr>
+<tr>
+<td><em>Dev inspected the rear gate too.</em></td>
+<td>Dev’s inspection of the front gate is taken for granted.</td>
+</tr>
+<tr>
+<td><em>Dev inspected even the rear gate.</em></td>
+<td>His inspecting the rear gate is presented as the less expected outcome.</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>The additive alternative can be recoverable from the situation. <em>That kitten has feelings too</em> can correct someone who handles the animal roughly, without anyone first saying that people have feelings. <em>Dev checked the rear gate too</em> is harder to use at the start of a conversation if there is no clue which other gate or activity is in view. The focusing use can depend on what is salient even when the AdvP occupies the same position. The kitten example comes from Ruys and is discussed by Donáti and Sudo. <a href="https://doi.org/10.1162/ling_a_00184">Ruys (2015), p.&nbsp;359</a> · <a href="https://doi.org/10.1007/s11050-025-09233-y">Donáti and Sudo (2025), §§3–4, 6</a></p>
+<h2 data-example-prefix="adj-" id="adjectives-and-adverbs-in-a-passage"><span class="secno">5 </span>Reporting a finding and evaluating it</h2>
+<h3 id="where-the-evaluation-attaches">5.1 Where the evaluation attaches</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-adj-5.1a" style="--print-tree-width: 495.90000000000003px;"><summary><span class="ex-num">[5.1a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Frankly<span class="constituent-bracket">]</span>, Amy concluded that the repair won’t last.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 5.1a"><ul><li>Utterance<ul><li>Supplement, AdvP: Frankly (adverb)</li><li>Anchor, clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: concluded (verb)</li><li>Internal complement, declarative content clause: that the repair won’t last (declarative content clause)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 5.1a"><svg width="551" height="342" viewBox="0 0 551 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-5.1a diagram-desc-adj-5.1a"><title id="diagram-title-adj-5.1a">Constituent tree for example 5.1a</title><desc id="diagram-desc-adj-5.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="157.04010772705078" y1="36" x2="58.815948486328125" y2="58"></line><line class="branch" x1="157.04010772705078" y1="36" x2="255.26426696777344" y2="58"></line><line class="terminal-branch" x1="58.815948486328125" y1="105" x2="58.815948486328125" y2="282"></line><line class="branch" x1="255.26426696777344" y1="105" x2="162.12484741210938" y2="127"></line><line class="branch" x1="255.26426696777344" y1="105" x2="348.4036865234375" y2="127"></line><line class="terminal-branch" x1="162.12484741210938" y1="174" x2="162.12484741210938" y2="282"></line><line class="branch" x1="348.4036865234375" y1="174" x2="265.7237548828125" y2="196"></line><line class="branch" x1="348.4036865234375" y1="174" x2="431.0836181640625" y2="196"></line><line class="terminal-branch" x1="265.7237548828125" y1="243" x2="265.7237548828125" y2="282"></line><line class="terminal-branch" x1="431.0836181640625" y1="266" x2="431.0836181640625" y2="282"></line></g><g><text x="157.04010772705078" y="28" class="category">Utterance</text><text x="58.815948486328125" y="74" class="relation">Supplement:</text><text x="58.815948486328125" y="97" class="category">AdvP</text><text x="58.815948486328125" y="305" class="word">Frankly</text><text x="58.815948486328125" y="324" class="lex">(adverb)</text><text x="255.26426696777344" y="74" class="relation">Anchor:</text><text x="255.26426696777344" y="97" class="category">clause</text><text x="162.12484741210938" y="143" class="relation">Subject:</text><text x="162.12484741210938" y="166" class="category">NP</text><text x="162.12484741210938" y="305" class="word">Amy</text><text x="162.12484741210938" y="324" class="lex">(proper noun)</text><text x="348.4036865234375" y="143" class="relation">Head:</text><text x="348.4036865234375" y="166" class="category">VP</text><text x="265.7237548828125" y="212" class="relation">Head:</text><text x="265.7237548828125" y="235" class="category">V</text><text x="265.7237548828125" y="305" class="word">concluded</text><text x="265.7237548828125" y="324" class="lex">(verb)</text><text x="431.0836181640625" y="212" class="relation">Internal complement:</text><text x="431.0836181640625" y="235" class="category">declarative content</text><text x="431.0836181640625" y="258" class="category">clause</text><text x="431.0836181640625" y="305" class="word">that the repair won’t last</text><text x="431.0836181640625" y="324" class="lex">(declarative content clause)</text></g></svg></div><pre class="text" aria-hidden="true" style="--tree-size: 9.94pt;"><code>Utterance
+├─ Supplement · AdvP   Frankly (adverb)
+└─ Anchor · clause
+   ├─ Subject · NP   Amy (proper noun)
+   └─ Head · VP
+      ├─ Head · V   concluded (verb)
+      └─ Internal complement · declarative content clause   that the repair won’t last (declarative content clause)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-adj-5.1b" style="--print-tree-width: 539.1px;"><summary><span class="ex-num">[5.1b]</span><span class="ex-sentence"><em>Amy told Dev <span class="constituent-bracket">[</span>frankly<span class="constituent-bracket">]</span> that the repair won’t last.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 5.1b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: told (verb)</li><li>Direct object, NP: Dev (proper noun)</li><li>Adjunct, AdvP: frankly (adverb)</li><li>Internal complement, declarative content clause: that the repair won’t last (declarative content clause)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 5.1b"><svg width="599" height="273" viewBox="0 0 599 273" role="img" aria-hidden="true" aria-labelledby="diagram-title-adj-5.1b diagram-desc-adj-5.1b"><title id="diagram-title-adj-5.1b">Constituent tree for example 5.1b</title><desc id="diagram-desc-adj-5.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="183.48885345458984" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="183.48885345458984" y1="36" x2="309.48475646972656" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="213"></line><line class="branch" x1="309.48475646972656" y1="105" x2="139.98590087890625" y2="127"></line><line class="branch" x1="309.48475646972656" y1="105" x2="225.73383331298828" y2="127"></line><line class="branch" x1="309.48475646972656" y1="105" x2="323.1057357788086" y2="127"></line><line class="branch" x1="309.48475646972656" y1="105" x2="478.9836120605469" y2="127"></line><line class="terminal-branch" x1="139.98590087890625" y1="174" x2="139.98590087890625" y2="213"></line><line class="terminal-branch" x1="225.73383331298828" y1="174" x2="225.73383331298828" y2="213"></line><line class="terminal-branch" x1="323.1057357788086" y1="174" x2="323.1057357788086" y2="213"></line><line class="terminal-branch" x1="478.9836120605469" y1="197" x2="478.9836120605469" y2="213"></line></g><g><text x="183.48885345458984" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="236" class="word">Amy</text><text x="57.492950439453125" y="255" class="lex">(proper noun)</text><text x="309.48475646972656" y="74" class="relation">Head:</text><text x="309.48475646972656" y="97" class="category">VP</text><text x="139.98590087890625" y="143" class="relation">Head:</text><text x="139.98590087890625" y="166" class="category">V</text><text x="139.98590087890625" y="236" class="word">told</text><text x="139.98590087890625" y="255" class="lex">(verb)</text><text x="225.73383331298828" y="143" class="relation">Direct object:</text><text x="225.73383331298828" y="166" class="category">NP</text><text x="225.73383331298828" y="236" class="word">Dev</text><text x="225.73383331298828" y="255" class="lex">(proper noun)</text><text x="323.1057357788086" y="143" class="relation">Adjunct:</text><text x="323.1057357788086" y="166" class="category">AdvP</text><text x="323.1057357788086" y="236" class="word">frankly</text><text x="323.1057357788086" y="255" class="lex">(adverb)</text><text x="478.9836120605469" y="143" class="relation">Internal complement:</text><text x="478.9836120605469" y="166" class="category">declarative content</text><text x="478.9836120605469" y="189" class="category">clause</text><text x="478.9836120605469" y="236" class="word">that the repair won’t last</text><text x="478.9836120605469" y="255" class="lex">(declarative content clause)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   told (verb)
+   ├─ Direct object · NP   Dev (proper noun)
+   ├─ Adjunct · AdvP   frankly (adverb)
+   └─ Internal complement · declarative content clause   that the repair won’t last (declarative content clause)</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-adj-5.1a">[5.1a]</a>, an unquoted narrator can characterise their own utterance as frank. In <a class="ref" href="#ex-adj-5.1b">[5.1b]</a>, <em>frankly</em> characterises how Amy delivered the message. The same word can therefore attribute directness to different speakers depending on its attachment. In a report with a quotation, quotation marks and placement help distinguish the reporter’s own stance from somebody else’s. <a href="https://brettreynolds.ca/constructionary/linguist/speech-act-adverbial-001/">English Constructionary, speech-act adverbial</a> · <a href="grammar-and-rhetoric.html#questions-stance-and-attribution">Chapter 21, stance and attribution</a></p>
+<h3 id="what-a-shortened-notice-changes">5.2 The scope of accessibility and urgency in a report</h3>
+<p>Compare two constructed reports. <em>The committee found defects in five accessible exits. It ordered an urgent repair.</em> <em>The committee found defects in five exits, all accessible. It urgently ordered a repair.</em> The first counts defective exits within the accessible set and leaves the number of defective inaccessible exits open. The second gives a count of defective exits and adds that all five were accessible. Someone checking the second report can accept the count of five and dispute the supplement.</p>
+<p>The next sentence shifts a different assessment. <em>An urgent repair</em> presents the work itself as urgent. <em>Urgently ordered</em> puts the urgency on the act of ordering. A report can care about the condition of the exits, the urgency of the repairs, and how the committee responded. These are separate claims. If the text is a notice for people leaving the building, a further question takes priority. Which exit should they use?</p>
+<h3 id="adjective-adverb-stance">5.3 Reporting a source and expressing a reaction</h3>
+<p>Consider a report written after a contractor calls. <em>Reportedly, the valve failed during the test. The investigator has yet to examine it.</em> The initial AdvP lets the writer pass on the claim without committing to the failure. <em>The valve probably failed during the test</em> presents an assessment by the writer in this context. <em>Unfortunately, the valve failed during the test</em> ordinarily presents the failure as actual and evaluates it. Separating the source from the assessment makes room for <em>The contractor reported a failure, but the investigator found a loose wire</em>. The two statements can coexist without the writer having to endorse the contractor’s diagnosis. <a href="#adverb-evidence-and-confidence">§4.5.2</a> · <a href="grammar-and-rhetoric.html#who-advances-a-claim">Chapter 21, stance and attribution</a></p>
+<p>An expressive inside a nominal can bring a different kind of evaluation to a report. <em>Dev broke the spare latch</em> describes which latch Dev broke. <em>Dev broke the damn latch</em> conveys an attitude whose target could be the latch, Dev, or the breakage. If the latch had jammed twice already, frustration with it is plausible. If Dev broke it intentionally, he is a more likely target. In <a href="https://doi.org/10.1017/langcog.2024.56">Glauch’s (2024) experiment</a>, readers selected the person who acted more often as the target when the action was described as intentional than when it was described as accidental. The location of the expression within the object NP can stay fixed across these readings. The two reports can thus call attention to different things even when the broken latch is the same.</p>
+<details class="chapter-table">
+<summary>
+Look up an adjective or adverb construction
+</summary>
+<table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>If the question is about…</th>
+<th>See</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Whether a noun modifier is actually an adjective</td>
+<td><a href="#adjective-adverb-diagnostics">§1</a></td>
+</tr>
+<tr>
+<td>What licenses an adjective’s PP or infinitival</td>
+<td><a href="#adjective-complement-inventory">§2.3</a></td>
+</tr>
+<tr>
+<td>What counts as <em>open</em>, <em>full</em> or <em>tall</em></td>
+<td><a href="#adjective-scales-and-standards">§2.4.1</a></td>
+</tr>
+<tr>
+<td>The different roles of the subject in <em>eager to help</em> and <em>easy to help</em></td>
+<td><a href="#adjective-infinitival-contrasts">§2.5</a></td>
+</tr>
+<tr>
+<td>Why <em>a former manager</em> and <em>The manager was former</em> pattern differently</td>
+<td><a href="#adjective-position-restrictions">§3.3</a></td>
+</tr>
+<tr>
+<td>Whether a <em>fake concert</em> is a concert</td>
+<td><a href="#adjective-noun-inferences">§3.3.1</a></td>
+</tr>
+<tr>
+<td>Why <em>fancy Italian</em> is usually preferred to <em>Italian fancy</em></td>
+<td><a href="#adjective-order-and-predication">§3.5</a></td>
+</tr>
+<tr>
+<td>Whether <em>outside</em> or <em>yesterday</em> is an adverb</td>
+<td><a href="#adverb-boundaries">§4.3</a></td>
+</tr>
+<tr>
+<td>How changing adverb position alters a negative clause</td>
+<td><a href="#adverb-position-and-scope">§4.5</a></td>
+</tr>
+<tr>
+<td>Whether <em>quickly</em> measures a rate, duration or interval</td>
+<td><a href="#adverb-event-readings">§4.5.1</a></td>
+</tr>
+<tr>
+<td>What <em>reportedly</em> and <em>probably</em> commit the writer to</td>
+<td><a href="#adverb-evidence-and-confidence">§4.5.2</a></td>
+</tr>
+<tr>
+<td>Where <em>only</em> attaches and which alternatives it excludes</td>
+<td><a href="#adverb-focus-in-context">§4.6</a></td>
+</tr>
+</tbody>
+</table>
+</details>
+<p><strong>Sources.</strong> The examples illustrate the analysis. They are constructed or adapted from the comparisons in the studies cited in the relevant sections. The <em>fancy Italian restaurant</em> example comes from Berg and Lohmann. The dress contrast adapts Glass’s examples. The scenarios for <em>fake concert</em> paraphrase Ross, Kim and Davidson’s experiment. CGEL ch.&nbsp;6, §§1–4, treats adjective diagnostics, AdjP structure and restrictions on adjective position. §§5–7 treat the limits of the adverb category, AdvP complementation and modification, linear position, degree and focusing. The linked English Constructionary entries supply additional comparisons.</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();},{once:true});</script></body></html>

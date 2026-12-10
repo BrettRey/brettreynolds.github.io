@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-family:var(--serif);font-size:1.7em;line-height:0;vertical-align:-.315em;font-feature-settings:"sups" 1}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Glossary — English in Detail</title><style>@page{@top-left{content:"Glossary"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/glossary.html">
+<link rel="icon" href="brand/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#1a1214">
+<meta property="og:title" content="Glossary — English in Detail">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettreynolds.ca/english-in-detail/glossary.html">
+<meta property="og:image" content="https://brettreynolds.ca/english-in-detail/brand/social/EiD-social-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Glossary contents"><a class="book-contents" href="index.html">Book contents</a><a href="description-and-evidence.html#using-example-annotations">Evidence and example notation</a><div class="nav-heading"><p class="navtitle">Glossary contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#letter-a">A</a><details><summary aria-label="Subsections of A" title="Subsections of A"></summary><ol class="subsections"><li><a href="#acceptability-judgment">Acceptability judgment</a></li><li><a href="#adjective">Adjective</a></li><li><a href="#adjunct">Adjunct</a></li><li><a href="#adverb">Adverb</a></li><li><a href="#agreement">Agreement</a></li><li><a href="#anaphora">Anaphora</a></li><li><a href="#antecedent">Antecedent</a></li><li><a href="#aspect">Aspect</a></li><li><a href="#attachment">Attachment</a></li><li><a href="#auxiliary-to">Auxiliary to</a></li><li><a href="#auxiliary-verb">Auxiliary verb</a></li></ol></details></li><li class="has-subsections"><a href="#letter-b">B</a><details><summary aria-label="Subsections of B" title="Subsections of B"></summary><ol class="subsections"><li><a href="#bare-infinitival">Bare infinitival</a></li><li><a href="#bare-infinitive">Bare infinitive</a></li></ol></details></li><li class="has-subsections"><a href="#letter-c">C</a><details><summary aria-label="Subsections of C" title="Subsections of C"></summary><ol class="subsections"><li><a href="#case">Case</a></li><li><a href="#category">Category</a></li><li><a href="#catenative-construction">Catenative construction</a></li><li><a href="#clause">Clause</a></li><li><a href="#comparative">Comparative</a></li><li><a href="#complement">Complement</a></li><li><a href="#compound">Compound</a></li><li><a href="#constituent">Constituent</a></li><li><a href="#construction">Construction</a></li><li><a href="#content-clause">Content clause</a></li><li><a href="#control">Control</a></li><li><a href="#conversion">Conversion</a></li><li><a href="#coordination">Coordination</a></li><li><a href="#count-use">Count use</a></li></ol></details></li><li class="has-subsections"><a href="#letter-d">D</a><details><summary aria-label="Subsections of D" title="Subsections of D"></summary><ol class="subsections"><li><a href="#definiteness">Definiteness</a></li><li><a href="#deixis">Deixis</a></li><li><a href="#derivation">Derivation</a></li><li><a href="#determinative">Determinative</a></li><li><a href="#determiner">Determiner</a></li><li><a href="#diagnostic">Diagnostic</a></li><li><a href="#direct-object">Direct object</a></li><li><a href="#do-support">Do-support</a></li></ol></details></li><li class="has-subsections"><a href="#letter-e">E</a><details><summary aria-label="Subsections of E" title="Subsections of E"></summary><ol class="subsections"><li><a href="#ellipsis">Ellipsis</a></li><li><a href="#entailment">Entailment</a></li><li><a href="#exclamative">Exclamative</a></li><li><a href="#extraposition">Extraposition</a></li></ol></details></li><li class="has-subsections"><a href="#letter-f">F</a><details><summary aria-label="Subsections of F" title="Subsections of F"></summary><ol class="subsections"><li><a href="#finite-clause">Finite clause</a></li><li><a href="#function">Function</a></li><li><a href="#fused-relative">Fused relative</a></li></ol></details></li><li class="has-subsections"><a href="#letter-g">G</a><details><summary aria-label="Subsections of G" title="Subsections of G"></summary><ol class="subsections"><li><a href="#gap">Gap</a></li><li><a href="#gapping">Gapping</a></li><li><a href="#gerund-participial-clause">Gerund-participial clause</a></li></ol></details></li><li class="has-subsections"><a href="#letter-h">H</a><details><summary aria-label="Subsections of H" title="Subsections of H"></summary><ol class="subsections"><li><a href="#head">Head</a></li><li><a href="#hollow-clause">Hollow clause</a></li></ol></details></li><li class="has-subsections"><a href="#letter-i">I</a><details><summary aria-label="Subsections of I" title="Subsections of I"></summary><ol class="subsections"><li><a href="#imperative">Imperative</a></li><li><a href="#infinitival">Infinitival</a></li><li><a href="#inflection">Inflection</a></li><li><a href="#interrogative">Interrogative</a></li><li><a href="#irrealis-were">Irrealis were</a></li></ol></details></li><li class="has-subsections"><a href="#letter-j">J</a><details><summary aria-label="Subsections of J" title="Subsections of J"></summary><ol class="subsections"><li><a href="#judgment-marks">Judgment marks</a></li></ol></details></li><li class="has-subsections"><a href="#letter-l">L</a><details><summary aria-label="Subsections of L" title="Subsections of L"></summary><ol class="subsections"><li><a href="#lexeme">Lexeme</a></li><li><a href="#lexical-category">Lexical category</a></li><li><a href="#licensing">Licensing</a></li></ol></details></li><li class="has-subsections"><a href="#letter-m">M</a><details><summary aria-label="Subsections of M" title="Subsections of M"></summary><ol class="subsections"><li><a href="#matrix-clause">Matrix clause</a></li><li><a href="#modal-auxiliary">Modal auxiliary</a></li><li><a href="#modifier">Modifier</a></li></ol></details></li><li class="has-subsections"><a href="#letter-n">N</a><details><summary aria-label="Subsections of N" title="Subsections of N"></summary><ol class="subsections"><li><a href="#negative-concord">Negative concord</a></li><li><a href="#nominal">Nominal</a></li><li><a href="#non-finite-clause">Non-finite clause</a></li><li><a href="#noun">Noun</a></li><li><a href="#noun-phrase">Noun phrase</a></li><li><a href="#nucleus">Nucleus</a></li></ol></details></li><li class="has-subsections"><a href="#letter-p">P</a><details><summary aria-label="Subsections of P" title="Subsections of P"></summary><ol class="subsections"><li><a href="#parallelism">Parallelism</a></li><li><a href="#passive">Passive</a></li><li><a href="#past-participial-clause">Past-participial clause</a></li><li><a href="#perfect">Perfect</a></li><li><a href="#plain-form">Plain form</a></li><li><a href="#plain-form-non-finite-clause">Plain-form non-finite clause</a></li><li><a href="#plus-phrase">Plus phrase</a></li><li><a href="#polarity-sensitive-item">Polarity-sensitive item</a></li><li><a href="#predeterminer-modifier">Predeterminer modifier</a></li><li><a href="#predicand">Predicand</a></li><li><a href="#predication">Predication</a></li><li><a href="#predicative-complement">Predicative complement</a></li><li><a href="#prenucleus">Prenucleus</a></li><li><a href="#preposition">Preposition</a></li><li><a href="#preposition-phrase">Preposition phrase</a></li><li><a href="#preterite">Preterite</a></li><li><a href="#pro-form">Pro-form</a></li><li><a href="#progressive">Progressive</a></li><li><a href="#pronoun">Pronoun</a></li><li><a href="#purpose-adjunct">Purpose adjunct</a></li></ol></details></li><li class="has-subsections"><a href="#letter-r">R</a><details><summary aria-label="Subsections of R" title="Subsections of R"></summary><ol class="subsections"><li><a href="#raising">Raising</a></li><li><a href="#reflexive-pronoun">Reflexive pronoun</a></li><li><a href="#relative-clause">Relative clause</a></li><li><a href="#relative-phrase">Relative phrase</a></li></ol></details></li><li class="has-subsections"><a href="#letter-s">S</a><details><summary aria-label="Subsections of S" title="Subsections of S"></summary><ol class="subsections"><li><a href="#scope">Scope</a></li><li><a href="#sentence">Sentence</a></li><li><a href="#speech-act">Speech act</a></li><li><a href="#subject">Subject</a></li><li><a href="#subject-auxiliary-inversion">Subject–auxiliary inversion</a></li><li><a href="#subjunctive">Subjunctive</a></li><li><a href="#subordinator">Subordinator</a></li><li><a href="#supplement">Supplement</a></li><li><a href="#syncretism">Syncretism</a></li></ol></details></li><li class="has-subsections"><a href="#letter-t">T</a><details><summary aria-label="Subsections of T" title="Subsections of T"></summary><ol class="subsections"><li><a href="#tense">Tense</a></li><li><a href="#to-infinitival">To-infinitival</a></li><li><a href="#topic">Topic</a></li></ol></details></li><li class="has-subsections"><a href="#letter-v">V</a><details><summary aria-label="Subsections of V" title="Subsections of V"></summary><ol class="subsections"><li><a href="#verb">Verb</a></li><li><a href="#verb-phrase">Verb phrase</a></li><li><a href="#verbless-clause">Verbless clause</a></li></ol></details></li><li><a href="#abbreviations">Abbreviations</a></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 data-contents-label="Glossary contents" id="glossary">Glossary</h1><nav class="printnav" aria-label="Glossary contents for print"><ol><li><a href="#letter-a">A</a></li><li><a href="#letter-b">B</a></li><li><a href="#letter-c">C</a></li><li><a href="#letter-d">D</a></li><li><a href="#letter-e">E</a></li><li><a href="#letter-f">F</a></li><li><a href="#letter-g">G</a></li><li><a href="#letter-h">H</a></li><li><a href="#letter-i">I</a></li><li><a href="#letter-j">J</a></li><li><a href="#letter-l">L</a></li><li><a href="#letter-m">M</a></li><li><a href="#letter-n">N</a></li><li><a href="#letter-p">P</a></li><li><a href="#letter-r">R</a></li><li><a href="#letter-s">S</a></li><li><a href="#letter-t">T</a></li><li><a href="#letter-v">V</a></li><li><a href="#abbreviations">Abbreviations</a></li></ol></nav>
+<p>The category entries describe properties that tend to go together. Seeing one can give you reason to expect another in a different construction. For example, <em>quiet</em> can occur before a noun and as a predicative complement, and it also allows degree modification. <em>Asleep</em> and <em>mere</em> have more restricted distributions. This approach follows <em>Words That Won’t Hold Still</em> in treating such properties as patterns to investigate.</p>
+<p>An entry for a function identifies a relation within a construction. Some functions have several cues that can come apart, as agreement and position do for <a href="#subject">subject</a>. Construction and notation entries explain the pattern or convention in use. For a question about a particular example, see <a href="grammatical-overview.html#grammar-lookup">Where to look for an analysis</a>.</p>
+<p><a href="#letter-a">A</a> · <a href="#letter-b">B</a> · <a href="#letter-c">C</a> · <a href="#letter-d">D</a> · <a href="#letter-e">E</a> · <a href="#letter-f">F</a> · <a href="#letter-g">G</a> · <a href="#letter-h">H</a> · <a href="#letter-i">I</a> · <a href="#letter-j">J</a> · <a href="#letter-l">L</a> · <a href="#letter-m">M</a> · <a href="#letter-n">N</a> · <a href="#letter-p">P</a> · <a href="#letter-r">R</a> · <a href="#letter-s">S</a> · <a href="#letter-t">T</a> · <a href="#letter-v">V</a> · <a href="#abbreviations">Abbreviations</a></p>
+<h2 id="letter-a">A</h2>
+<h3 id="acceptability-judgment">Acceptability judgment</h3>
+<p>A judgment about how an expression works on a given reading and in a particular setting. In a setting where the writer of a note is unknown, compare <em>Did Amy write the note?</em> and <em><span class="judgement star">*</span>Did Amy wrote the note?</em> The task stays the same while the lower verb form changes. The setting can also change what a speaker needs to express. The question <em>What did you put in each drawer?</em> makes <em>In the first one, the key</em> usable as a short answer. <a href="#diagnostic">See also diagnostic</a> · <a href="description-and-evidence.html#interpretability-of-judgments">Chapter 1, §2.5</a></p>
+<h3 id="adjective">Adjective</h3>
+<p>A lexical category exemplified by <em>quiet</em>. The adjective phrase <em>remarkably quiet</em> serves as modifier in <em>a remarkably quiet room</em> and as predicative complement in <em>the room was remarkably quiet</em>. Another property to check is degree. The same word allows <em>very quiet</em> and has the comparative <em>quieter</em>. These properties can come apart. <em>Asleep</em> occurs predicatively with <em>be</em> and resists placement before a noun, while <em>mere</em> shows the opposite pattern. A noun can occur before a noun too, as <em>steel</em> does in <em>steel door</em>. Its non-count use in <em>Steel was expensive</em> gives separate evidence about its category. <a href="#noun">See also noun</a> · <a href="adjectives-and-adverbs.html#adjective-adverb-diagnostics">Chapter 6, §§1.1–1.3</a></p>
+<h3 id="adjunct">Adjunct</h3>
+<p>A dependent with relatively free attachment. In <em>Chi put her bike in the van at the depot and Amy did so at the station</em>, the second loading keeps the goal <em>in the van</em> and takes a different location. That supports adjunct function for <em>at the depot</em>. The comparison works best with actions. In <em>spray the window with water</em>, a <em>do so</em> continuation also permits a change to the PP, but preposition selection and alternation with an object support the book’s complement analysis. <a href="#complement">See also complement</a> · <a href="clause-patterns.html#the-evidence-at-a-boundary">Chapter 4, §2.3</a></p>
+<h3 id="adverb">Adverb</h3>
+<p>A lexical category whose members head adverb phrases. An adverb phrase can modify a VP, as <em>fast</em> does in <em>it travels fast</em>, or an adjective, as <em>very</em> does in <em>very quiet</em>. Some adverbs have the suffix <em>-ly</em>. The adjective <em>friendly</em> has the same ending, and <em>fast</em> can also be an adjective, as in <em>a fast train</em>. Position, dependents and the word’s contribution help identify the use. <a href="#adjective">See also adjective</a> · <a href="adjectives-and-adverbs.html#adverb-phrases">Chapter 6, §4</a></p>
+<h3 id="agreement">Agreement</h3>
+<p>A grammatical dependency between features in one position and the form in another. In <em>The key to those drawers fits</em>, the subject NP is singular and the verb has the corresponding form <em>fits</em>. A nearer plural noun inside that NP does not determine the verb form. In existential clauses, agreement can follow the displaced subject. <a href="#subject">See also subject</a> · <a href="clause-patterns.html#identifying-the-subject">Chapter 4, §§1.2 and 8.5.1</a></p>
+<h3 id="anaphora">Anaphora</h3>
+<p>Interpretation that depends on material made available by the discourse. In <em>Amy didn’t find a key. Dev can borrow it</em>, a reader ordinarily needs a different key already available in the context. The phrase <em>a key</em> in the negative sentence cannot normally supply a particular key for the later pronoun. The grammatical setting of a possible antecedent matters. <a href="#antecedent">See also antecedent</a> · <a href="#deixis">See also deixis</a> · <a href="deixis-and-anaphora.html#deixis-and-reference">Chapter 17, §1</a></p>
+<h3 id="antecedent">Antecedent</h3>
+<p>An expression that supplies an interpretation for a dependent expression or position. In <em>the key which Eve found</em>, the nominal <em>key</em> is the external antecedent of <em>which</em>. The relative phrase links to the direct-object gap after <em>found</em>. <a href="#relative-clause">See also relative clause</a> · <a href="relative-constructions.html#relative-clause-and-antecedent">Chapter 12, §§1 and 6</a></p>
+<h3 id="aspect">Aspect</h3>
+<p>Grammatical presentation of a situation in relation to its temporal extent or development. Compare an ordinary completed reading of <em>Dev painted the gate</em> with a reading of <em>Dev was painting the gate</em> that presents a time within the work. The progressive in the second leaves completion open. <a href="#progressive">See also progressive</a> · <a href="verbs.html#the-progressive-and-completion">Chapter 3, §4.1</a></p>
+<h3 id="attachment">Attachment</h3>
+<p>The relation that places a dependent in a containing unit. In <em>Amy found the key under the mat</em>, the PP can locate the finding or identify the key within the object NP. Grouping it with the VP or with the nominal gives different interpretations. <a href="#constituent">See also constituent</a> · <a href="adjuncts.html#adjunct-attachment">Chapter 8, §1</a></p>
+<h3 id="auxiliary-to">Auxiliary <em>to</em></h3>
+<p>The verb that heads the VP of an <a href="#infinitival">infinitival</a> in this grammar’s analysis. Its only form is the secondary <em>to</em> form. It takes a <a href="#plain-form-non-finite-clause">plain-form non-finite clause</a> as its complement. In <em>Amy hasn’t arrived, but she seems to</em>, the lower clause is understood and <em>to</em> remains, as <em>will</em> does in <em>Amy hasn’t arrived yet, but she will</em>. The chapter compares this analysis with the treatment of <em>to</em> as a marker in <em>The Cambridge Grammar of the English Language</em> (CGEL). <a href="non-finite-clauses.html#where-infinitival-to-occurs">Chapter 14, §1.2</a> · <a href="non-finite-clauses.html#evidence-for-auxiliary-to">Chapter 14, §1.4</a></p>
+<h3 id="auxiliary-verb">Auxiliary verb</h3>
+<p>A verb in a group whose characteristic properties include preceding the subject in a basic interrogative, taking clausal <em>not</em> directly and allowing its complement to be left unexpressed when recoverable. Compare <em>Has she called?</em>, <em>She has not called</em> and <em>She has</em>. Those tests concern auxiliaries in primary verb position. Non-finite <em>to</em> shares the ellipsis behaviour, with its own distribution and complement restrictions. <a href="#auxiliary-to">See also auxiliary <em>to</em></a> · <a href="#modal-auxiliary">See also modal auxiliary</a> · <a href="verbs.html#negation-inversion-ellipsis-and-emphasis">Chapter 3, §2.1</a></p>
+<h2 id="letter-b">B</h2>
+<h3 id="bare-infinitival">Bare infinitival</h3>
+<p>See <a href="#plain-form-non-finite-clause">plain-form non-finite clause</a>.</p>
+<h3 id="bare-infinitive">Bare infinitive</h3>
+<p>This term can refer to a verb form or a clause. In <em>Chi might be ready</em>, <em>be</em> is the verb’s <a href="#plain-form">plain form</a> and <em>be ready</em> is the <a href="#plain-form-non-finite-clause">plain-form non-finite clause</a>, traditionally called a <em>bare infinitival</em>. <a href="non-finite-clauses.html#types-of-non-finite-clause">Chapter 14, §1.1</a></p>
+<h2 id="letter-c">C</h2>
+<h3 id="case">Case</h3>
+<p>A grammatical contrast in word form associated with syntactic uses. The grammar distinguishes nominative, accusative and genitive forms of personal pronouns. The nominative–accusative distinction is visible in <em>I miss them</em> and <em>They miss me</em>. Nominative <em>I</em> and <em>they</em> appear as subjects in these ordinary clauses, and accusative <em>me</em> and <em>them</em> appear as objects. Forms such as <em>you</em> can be the same in both positions. <a href="#syncretism">See also syncretism</a> · <a href="clause-patterns.html#identifying-the-subject">Chapter 4, §1.2</a> · <a href="inflection.html#genitive-and-pronoun-case">Chapter 18, §3.2</a></p>
+<h3 id="category">Category</h3>
+<p>A grammatical grouping whose members show a recurring pattern of forms or combinations. When those properties cluster, evidence from one construction helps us anticipate behaviour in another. Finding <em>pedicab</em> in <em>two pedicabs</em> gives reason to expect <em>this pedicab</em> in a count use. Noun covers a wider range of uses, including non-count nouns, proper nouns and pronouns, so the same expectation about count forms does not carry over to each of them. <a href="#noun">See also noun</a> · <a href="#function">See also function</a> · <a href="grammatical-overview.html#lexemes-word-forms-and-phrases">Chapter 2, §1.6</a></p>
+<h3 id="catenative-construction">Catenative construction</h3>
+<p>A construction in which one verb licenses a non-finite complement containing another verb. In <em>Chi hoped to arrive by six</em>, <em>hoped</em> takes the infinitival as complement. Different catenative verbs allow different patterns. <em>Persuaded</em> can occur with an object and an infinitival, and <em>arranged</em> can license an infinitival with an expressed subject after <em>for</em>. <a href="#control">See also control</a> · <a href="non-finite-clauses.html#non-finite-catenative-complements">Chapter 14, §5</a></p>
+<h3 id="clause">Clause</h3>
+<p>A grammatical unit headed by a verb phrase in this grammar. In <em>The gate opened</em>, <em>the gate</em> functions as subject and the one-word verb phrase <em>opened</em> functions as head. A clause can contain a subordinate clause, including one within its VP. A VP-headed clause can also occur without an overt subject, as <em>arrive by six</em> does in <em>Chi hoped to arrive by six</em>. <a href="#sentence">See also sentence</a> · <a href="#non-finite-clause">See also non-finite clause</a> · <a href="grammatical-overview.html#sentences-and-clauses">Chapter 2, §2</a></p>
+<h3 id="comparative">Comparative</h3>
+<p>A form or construction used to compare degrees, amounts or positions on a scale. In <em>heavier than the other gate</em>, comparative <em>heavier</em> licenses a phrase giving the standard. The difference can be modified, as in <em>much heavier</em>, and the standard can be understood from context, as in <em>This one is smaller</em>. <a href="comparative-constructions.html#comparison-standards">Chapter 13, §1</a></p>
+<h3 id="complement">Complement</h3>
+<p>A dependent licensed by a head or by a particular construction. In <em>The decision depends on the forecast</em>, the verb <em>depends</em> licenses the PP <em>on the forecast</em>. Within that PP, <em>on</em> licenses the NP <em>the forecast</em>. A selected preposition such as <em>on</em> or <em>upon</em> with <em>rely</em> can help identify a complement. A complement can sometimes be left unexpressed, as with the direct object in <em>Amy ate</em>. <a href="#adjunct">See also adjunct</a> · <a href="grammatical-overview.html#heads-complements-and-adjuncts">Chapter 2, §§1.3–1.5</a> · <a href="clause-patterns.html#the-evidence-at-a-boundary">Chapter 4, §2.3</a></p>
+<h3 id="compound">Compound</h3>
+<p>A word formed from two or more bases. A <em>key ring</em> is a kind of ring associated with keys. A compound can be written with a space. Compare <em>blackbird</em>, which names a kind, with <em>black bird</em>, which can describe a bird by colour. Interpretation, pronunciation, spelling and the modifiers the first element allows can all help distinguish compounds from syntactic combinations. <a href="#derivation">See also derivation</a> · <a href="word-formation.html#compounds">Chapter 19, §§2.1–2.2</a></p>
+<h3 id="constituent">Constituent</h3>
+<p>A unit within a larger grammatical structure. In <em>The gate opened slowly</em>, <em>the gate</em> can be replaced by <em>it</em> while leaving the VP in place. Substitution helps identify what groups together. A constituent can contain one word or several, and other contrasts can be needed to choose between competing groupings. <a href="#attachment">See also attachment</a> · <a href="grammatical-overview.html#what-groups-together">Chapter 2, §1.1</a></p>
+<h3 id="construction">Construction</h3>
+<p>A conventional pairing of grammatical form with meaning or use. A single clause can instantiate several constructions. <em>Amy opened the gate</em> and <em>Amy remembered the gate</em> share a pattern with a subject and a direct object, even though the verbs have different meanings. More specific constructions can impose additional restrictions. <a href="grammatical-overview.html#constructions-and-inheritance">Chapter 2, §3</a></p>
+<h3 id="content-clause">Content clause</h3>
+<p>A subordinate clause that can express the content of a report, thought, requirement or question. In <em>Chi thinks that the west door is open</em>, the declarative complement can begin with subordinator <em>that</em> or with its own subject. Content clauses include embedded interrogatives and exclamatives as well as declaratives. The form and function of the clause guide the analysis. <a href="#subordinator">See also subordinator</a> · <a href="content-clauses.html#content-clause-forms">Chapter 11, §§1–2</a></p>
+<h3 id="control">Control</h3>
+<p>A relation in which an expression in the larger construction supplies the interpretation of an understood subject. In <em>Eve hoped to be alone</em>, Eve is the person who hopes and supplies the understood subject of <em>be alone</em>. With <em>seem</em>, the higher subject has no corresponding role such as the hoper. That difference motivates the distinction between control and raising. <a href="#raising">See also raising</a> · <a href="clause-patterns.html#subject-control-and-subject-raising">Chapter 4, §7.5</a></p>
+<h3 id="conversion">Conversion</h3>
+<p>A relation between differently categorized lexemes whose forms correspond without an added affix. <em>Run</em> in <em>a run</em> can be understood in relation to the verb <em>run</em>. Which use was attested first bears on the history. Evidence about contemporary interpretation bears on how speakers relate the uses now. <a href="#lexeme">See also lexeme</a> · <a href="word-formation.html#conversion">Chapter 19, §3</a></p>
+<h3 id="coordination">Coordination</h3>
+<p>A construction that combines units as coordinates, often with <em>and</em>, <em>or</em> or <em>but</em>. The resulting unit can have a single function in the larger construction. <em>Amy and Dev</em> functions as a whole subject in <em>Amy and Dev each carried a key</em>. A clause can also be a coordinate, including one with material omitted under gapping. <a href="#gapping">See also gapping</a> · <a href="coordination-and-supplementation.html#coordinate-structure">Chapter 15, §1</a></p>
+<h3 id="count-use">Count use</h3>
+<p>A use in which a nominal describes units that can be counted. A low cardinal gives a strong ordinary test, as in <em>three chairs</em>. In a singular count use, a noun in ordinary argument position generally takes a determiner. A single lexeme can support different uses. <em>Some chocolate melted</em> presents material, and <em>Two chocolates melted</em> counts sweets. <a href="#noun">See also noun</a> · <a href="noun-phrases.html#count-and-non-count-uses">Chapter 5, §§3.1–3.2</a></p>
+<h2 id="letter-d">D</h2>
+<h3 id="definiteness">Definiteness</h3>
+<p>A grammatical contrast associated with how a referent is presented as identifiable. In the grammar’s comparison, a neutral existential readily introduces <em>a key</em>. Using <em>the key</em> in the same setting is harder on the introductory reading. Definite forms can also have generic or weak readings, so the identifiability of an individual referent is only part of the evidence. <a href="noun-phrases.html#definiteness-diagnostics">Chapter 5, §§4.1–4.2</a></p>
+<h3 id="deixis">Deixis</h3>
+<p>Interpretation anchored to a time, place or participant in the situation of use or to a perspective adopted in a passage. A deictic <em>yesterday</em> identifies a day relative to the relevant time. In the chapter’s narrative examples, a character’s perspective can supply the point of reference. <a href="#anaphora">See also anaphora</a> · <a href="deixis-and-anaphora.html#deictic-centre">Chapter 17, §6</a></p>
+<h3 id="derivation">Derivation</h3>
+<p>Formation of a lexeme from a base. The suffix <em>-en</em> yields verbs in <em>widen</em> and <em>shorten</em>, but its availability depends on the base. In <em>unlockable</em>, the two readings come from different combinations of bases and affixes. <a href="#conversion">See also conversion</a> · <a href="#inflection">See also inflection</a> · <a href="word-formation.html#derivation">Chapter 19, §§1 and 4</a></p>
+<h3 id="determinative">Determinative</h3>
+<p>A lexical category whose members commonly participate in determination. Number and countability restrictions are characteristic, as in <em>many books</em> and <em>much work</em>. Some determinative phrases also head a nominal without a separate noun, as in <em>Some escaped</em>. That possibility varies even among forms with similar distributions as determiners. <em>Every</em> and the articles lack the independent use illustrated by <em>some</em>. A genitive NP such as <em>Amy’s</em> can fill the determiner function too. <a href="#determiner">See also determiner</a> · <a href="grammatical-overview.html#category-is-distinct-from-function">Chapter 2, §1.2</a> · <a href="noun-phrases.html#lexical-diagnostics-for-np-constructions">Chapter 5, §2.6</a></p>
+<h3 id="determiner">Determiner</h3>
+<p>A function within a noun phrase. A determiner can contribute to definiteness or specify a quantity. In <em>almost every attempt</em>, the determiner is the determinative phrase (DP) <em>almost every</em>. In <em>Amy’s attempt</em>, it is the genitive NP <em>Amy’s</em>. In <em>over 100 people</em>, it is the preposition phrase <em>over 100</em>. In the last case, <em>over</em> heads the PP and the numeral DP <em>100</em> functions as its complement. <a href="#determinative">See also determinative</a> · <a href="noun-phrases.html#ex-noun-1.2">Chapter 5, example 1.2</a></p>
+<h3 id="diagnostic">Diagnostic</h3>
+<p>A comparison that supplies evidence about an analysis. <em>Amy relied on Dev</em> has a complement whose preposition is selected by <em>rely</em>. A location PP can recur with many unrelated verbs, as the comparison in Chapter 1 shows. Calibrate a diagnostic before using it on a disputed case. Agreement distinguishes <em>the gate opens</em> from <em>the gates open</em>, but <em>opened</em> has the same form with either subject. <a href="#acceptability-judgment">See also acceptability judgment</a> · <a href="description-and-evidence.html#finding-out-what-a-contrast-tests">Chapter 1, §2.3</a></p>
+<h3 id="direct-object">Direct object</h3>
+<p>A complement function in a VP, commonly realised by an NP. An expression that functions as direct object in an active clause can often be subject in the corresponding passive. The test can also support a PP analysis. Compare <em>Amy spent over a week in Toronto</em> and <em>Over a week was spent in Toronto</em>. Some direct objects lack a corresponding passive, so failure of the test leaves the analysis open. <a href="#complement">See also complement</a> · <a href="#predicative-complement">See also predicative complement</a> · <a href="preposition-phrases.html#quantificational-and-object-pps">Chapter 7, §5.2</a> · <a href="clause-patterns.html#the-office-holder-and-the-office">Chapter 4, §3.1</a></p>
+<h3 id="do-support">Do-support</h3>
+<p>The use of auxiliary <em>do</em> when a construction requires a primary auxiliary and no eligible one is present. In <em>Did she call?</em> and <em>She did not call</em>, preterite <em>did</em> carries tense and <em>call</em> is in the <a href="#plain-form">plain form</a>. Compare lexical <em>do</em> in <em>Dev did the paperwork</em>, where <em>the paperwork</em> is an NP complement. <a href="#subject-auxiliary-inversion">See also subject–auxiliary inversion</a> · <a href="verbs.html#negation-inversion-ellipsis-and-emphasis">Chapter 3, §2.1</a> · <a href="verbs.html#auxiliary-position-do-support">Chapter 3, §2.4</a></p>
+<h2 id="letter-e">E</h2>
+<h3 id="ellipsis">Ellipsis</h3>
+<p>A construction in which material left unexpressed is recoverable from the surrounding discourse. In <em>Dev did too</em>, a preceding clause can supply the interpretation of the complement of <em>did</em>. In <em>I think so</em>, <em>so</em> is an expressed <a href="#pro-form">pro-form</a>. A relative <a href="#gap">gap</a> is interpreted through a grammatical link to a relative phrase or antecedent. <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, §5</a> · <a href="relative-constructions.html#relative-phrases-and-markers">Chapter 12, §2</a></p>
+<h3 id="entailment">Entailment</h3>
+<p>A relation between claims such that the first cannot be true while the second is false. <em>Amy repaired both latches</em> entails that she repaired at least one. <em>Amy repaired one latch</em> can suggest she repaired only one, an inference that the continuation <em>possibly both</em> can cancel. <a href="description-and-evidence.html#what-a-sentence-commits-a-speaker-to">Chapter 1, §3.1</a></p>
+<h3 id="exclamative">Exclamative</h3>
+<p>A clause type with a characteristic <em>what</em> or <em>how</em> phrase. <em>How wide the gate is!</em> presents the width as remarkable. <em>How wide is the gate?</em> has the same initial phrase, but inversion marks it as an interrogative. <a href="#speech-act">See also speech act</a> · <a href="clause-type.html#exclamative-clauses">Chapter 10, §5</a></p>
+<h3 id="extraposition">Extraposition</h3>
+<p>A construction in which a clause is presented late and dummy <em>it</em> occupies a syntactic position earlier. In <em>It was odd that the bridge shook</em>, <em>it</em> functions as subject and the following content clause is extraposed subject. Compare <em>That the bridge shook was odd</em>. <a href="#subject">See also subject</a> · <a href="clause-patterns.html#a-subject-with-little-of-its-own-to-say">Chapter 4, §8.3</a> · <a href="information-packaging.html#presenting-a-clause-late-with-extraposition">Chapter 16, §9</a></p>
+<h2 id="letter-f">F</h2>
+<h3 id="finite-clause">Finite clause</h3>
+<p>A member of the English clause group comprising tensed clauses, clauses with <a href="#irrealis-were">irrealis <em>were</em></a>, subjunctives and imperatives. Compare <em>Be ready</em>, <em>They suggested that Amy be ready</em>, and <em>Amy must be ready</em>. The first is an <a href="#imperative">imperative</a>, the second contains the <a href="#subjunctive">subjunctive</a> <em>that Amy be ready</em>, and the third contains the <a href="#plain-form-non-finite-clause">plain-form non-finite clause</a> <em>be ready</em> after <em>must</em>. The three uses of <em>be</em> share a verb form. The clause type depends on the construction. <a href="verbs.html#primary-and-secondary-verb-forms">Chapter 3, §1.4</a> · <a href="non-finite-clauses.html#finiteness-as-a-classification-of-constructions">Chapter 14, §1</a></p>
+<h3 id="function">Function</h3>
+<p>The relation an expression has to the construction that contains it. In <em>Amy returned the following day</em>, the NP <em>the following day</em> functions as a time adjunct within the VP. In <em>The following day was a holiday</em>, the same NP functions as subject in the clause. Inversion and agreement offer evidence for subject function where the construction makes those tests available. <a href="#category">See also category</a> · <a href="grammatical-overview.html#category-is-distinct-from-function">Chapter 2, §1.2</a></p>
+<h3 id="fused-relative">Fused relative</h3>
+<p>A construction in which the same material provides the head inside an NP and the relative phrase inside a clause. In <em>Amy bought what Chi needed</em>, the whole fused relative is an NP functioning as direct object of <em>bought</em>. <em>What</em> also supplies the relative phrase linked to the direct-object gap after <em>needed</em>. <a href="#relative-clause">See also relative clause</a> · <a href="relative-constructions.html#fused-relatives">Chapter 12, §5</a></p>
+<h2 id="letter-g">G</h2>
+<h3 id="gap">Gap</h3>
+<p>An unexpressed syntactic position linked to another expression or interpreted through the containing construction. In <em>the key <span class="constituent-bracket">[</span>which Eve found <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the relative phrase <em>which</em> links to the direct-object position after <em>found</em>. The short rule marks that position. Compare <em>Amy ate</em>, where the interpretation can include something eaten as part of the ordinary interpretation of the verb. The example has no relative or other dependency identifying a gap. <a href="#ellipsis">See also ellipsis</a> · <a href="#hollow-clause">See also hollow clause</a> · <a href="description-and-evidence.html#using-example-annotations">Chapter 1, §4.3</a> · <a href="grammatical-overview.html#functions-at-different-levels">Chapter 2, §1.5</a></p>
+<h3 id="gapping">Gapping</h3>
+<p>A construction in which a coordinate leaves out a verb recoverable from another coordinate and retains its own dependents. In <em>Amy opened the front gate and Dev the side door</em>, the second coordinate retains its subject and direct object. It shares the interpretation of <em>opened</em>. <a href="#coordination">See also coordination</a> · <a href="#ellipsis">See also ellipsis</a> · <a href="coordination-and-supplementation.html#reduction-and-sharing">Chapter 15, §4</a></p>
+<h3 id="gerund-participial-clause">Gerund-participial clause</h3>
+<p>A non-finite clause whose VP is headed by an <em>-ing</em> verb. In <em>my initially running the program</em>, <em>my</em> functions as the clause’s subject and <em>the program</em> as the direct object of <em>running</em>. In <em>my initial running of the program</em>, <em>my</em> functions as determiner of the NP and the noun <em>running</em> takes an <em>of</em>-PP within the nominal. <a href="#non-finite-clause">See also non-finite clause</a> · <a href="non-finite-clauses.html#types-of-non-finite-clause">Chapter 14, §1.1</a> · <a href="noun-phrases.html#clauses-and-nominalisations">Chapter 5, §1.7.3</a></p>
+<h2 id="letter-h">H</h2>
+<h3 id="head">Head</h3>
+<p>A function within a grammatical unit. The head contributes many of the unit’s grammatical properties, including what can combine with it. In <em>depends on the forecast</em>, <em>depends</em> heads the VP. In <em>on the forecast</em>, <em>on</em> heads the PP. Inside a larger phrase the immediately contained head can itself have a head, as when <em>small brass key</em> heads an NP and <em>key</em> is the ultimate head. <a href="#nominal">See also nominal</a> · <a href="grammatical-overview.html#heads-complements-and-adjuncts">Chapter 2, §1.3</a></p>
+<h3 id="hollow-clause">Hollow clause</h3>
+<p>A non-finite clause with a non-subject <a href="#gap">gap</a> whose interpretation depends on the containing construction, independently of relativisation or questioning. In <em>Amy is easy <span class="constituent-bracket">[</span>for Chi to please <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, <em>Chi</em> is the expressed subject of the infinitival and <em>Amy</em> supplies the interpretation of the object gap after <em>please</em>. In <em>Amy is eager <span class="constituent-bracket">[</span>to please Chi<span class="constituent-bracket">]</span></em>, <em>Amy</em> supplies the understood subject by <a href="#control">control</a>, and <em>Chi</em> is the expressed object. <a href="#relative-clause">See also relative clause</a> · <a href="non-finite-clauses.html#hollow-non-finite-clauses">Chapter 14, §4</a></p>
+<h2 id="letter-i">I</h2>
+<h3 id="imperative">Imperative</h3>
+<p>A clause construction whose VP is headed by a plain-form verb and that commonly serves to direct someone to act. In <em>Be ready by six</em>, the addressee supplies the understood subject. English also allows imperatives with expressed subjects. A direction can be conveyed by another clause type, as when an interrogative serves as a request. <a href="#finite-clause">See also finite clause</a> · <a href="#speech-act">See also speech act</a> · <a href="clause-type.html#imperative-clauses">Chapter 10, §4</a></p>
+<h3 id="infinitival">Infinitival</h3>
+<p>A non-finite clause whose VP is headed by auxiliary <em>to</em>, as in <em>to arrive by six</em> in <em>Chi hoped to arrive by six</em>. In the analysis used here, <em>arrive by six</em> is itself a plain-form non-finite clause inside the infinitival. This is the construction traditionally called a <em>to-infinitival</em>. <a href="#auxiliary-to">See also auxiliary <em>to</em></a> · <a href="#plain-form-non-finite-clause">See also plain-form non-finite clause</a> · <a href="non-finite-clauses.html#types-of-non-finite-clause">Chapter 14, §1.1</a></p>
+<h3 id="inflection">Inflection</h3>
+<p>The system of grammatical forms of a lexeme. In the paradigm of <em>write</em>, <em>wrote</em> is the <a href="#preterite">preterite</a> and <em>written</em> is licensed after perfect <em>have</em>. The corresponding slots can share a form, as they do with <em>opened</em>. The grammar distinguishes them by their uses. <a href="#derivation">See also derivation</a> · <a href="#syncretism">See also syncretism</a> · <a href="inflection.html#inflectional-paradigms">Chapter 18, §1</a></p>
+<h3 id="interrogative">Interrogative</h3>
+<p>A clause type characteristically used to ask or embed a question. In the basic main-clause interrogative <em>Has she called?</em>, the auxiliary precedes the subject. In an embedded interrogative such as <em>whether the light went out</em>, the subject precedes the verb. Look at the clause’s structure and distinguish it from what the utterance does. <a href="#speech-act">See also speech act</a> · <a href="#subject-auxiliary-inversion">See also subject–auxiliary inversion</a> · <a href="clause-type.html#the-grammar-of-interrogative-main-clauses">Chapter 10, §§2 and 6</a></p>
+<h3 id="irrealis-were">Irrealis <em>were</em></h3>
+<p>A primary form of <em>be</em> used in remote constructions, as in <em>If Amy were there, she would know</em>. Many speakers also use <em>was</em> in this setting. Compare preterite <em>were</em> in <em>We were there yesterday</em> and plain-form <em>be</em> in <em>Eve insisted that Amy be there by six</em>. <a href="#finite-clause">See also finite clause</a> · <a href="verbs.html#primary-and-secondary-verb-forms">Chapter 3, §1.4</a> · <a href="verbs.html#plain-subjunctive-and-irrealis">Chapter 3, §5.2</a></p>
+<h2 id="letter-j">J</h2>
+<h3 id="judgment-marks">Judgment marks</h3>
+<p>The marks before an example indicate how it is judged on the intended reading and in the relevant variety. Chapter 1 shows the marks in <em><span class="judgement star">*</span>Amy does calls</em> for unacceptability, <em><span class="judgement">?</span>a doubtful example</em> for uncertainty or marginality, and <em><span class="judgement">%</span>a variable example</em> for variation in acceptance. <a href="#acceptability-judgment">See also acceptability judgment</a> · <a href="#gap">See also gap</a> · <a href="description-and-evidence.html#using-example-annotations">Chapter 1, §4.3</a></p>
+<h2 id="letter-l">L</h2>
+<h3 id="lexeme">Lexeme</h3>
+<p>A vocabulary item whose forms occur in different constructions. <em>Write</em>, <em>writes</em>, <em>wrote</em>, <em>written</em> and <em>writing</em> can belong to one verb lexeme. <em>Writer</em> is a related noun lexeme with forms of its own. <a href="#inflection">See also inflection</a> · <a href="grammatical-overview.html#lexemes-word-forms-and-phrases">Chapter 2, §1.6</a></p>
+<h3 id="lexical-category">Lexical category</h3>
+<p>A category of words, such as noun, verb or adjective. It helps a reader anticipate what phrases a word can head, how it can inflect and what can combine with it. A phrasal category describes a larger unit. In <em>the small brass key</em>, <em>key</em> is a noun and the whole expression is a noun phrase. <a href="#category">See also category</a> · <a href="#lexeme">See also lexeme</a> · <a href="grammatical-overview.html#lexemes-word-forms-and-phrases">Chapter 2, §1.6</a></p>
+<h3 id="licensing">Licensing</h3>
+<p>The grammatical permission for a form or dependent in a given structure. In <em>The decision depends on the forecast</em>, <em>depends</em> licenses the PP and the preposition <em>on</em> licenses the NP within it. A particular choice of verb or construction can change which dependents are possible. <a href="#complement">See also complement</a> · <a href="grammatical-overview.html#functions-at-different-levels">Chapter 2, §1.5</a></p>
+<h2 id="letter-m">M</h2>
+<h3 id="matrix-clause">Matrix clause</h3>
+<p>The clause that contains a subordinate clause. In <em>Eve said Amy thought it had opened</em>, the clause <em>Amy thought it had opened</em> is subordinate to the clause with <em>said</em>. It is also the matrix for <em>it had opened</em>. <a href="#clause">See also clause</a> · <a href="grammatical-overview.html#main-clauses-subordinate-clauses-and-supplements">Chapter 2, §2.4</a></p>
+<h3 id="modal-auxiliary">Modal auxiliary</h3>
+<p>A member of a verbal group whose central members include <em>can</em>, <em>may</em> and <em>must</em>. Central modals invert with the subject, take plain-form non-finite complements and lack non-finite forms of their own. In <em>I can</em>, <em>Amy can</em> and <em>they can</em>, the same form serves across persons and numbers. Modality can also be expressed by words or constructions outside this group. <a href="#auxiliary-verb">See also auxiliary verb</a> · <a href="verbs.html#central-and-defective-auxiliaries">Chapter 3, §2.3</a> · <a href="verbs.html#other-ways-of-expressing-modality">Chapter 3, §5.8</a></p>
+<h3 id="modifier">Modifier</h3>
+<p>A dependent that qualifies or delimits another unit. In <em>the small brass key</em>, <em>small</em> modifies <em>brass key</em> inside the larger nominal. In <em>very small</em>, <em>very</em> modifies the adjective inside an adjective phrase. Specify the containing unit when the same words allow more than one attachment. <a href="#attachment">See also attachment</a> · <a href="grammatical-overview.html#functions-at-different-levels">Chapter 2, §1.5</a> · <a href="noun-phrases.html#noun-nominal-and-np">Chapter 5, §1.1</a></p>
+<h2 id="letter-n">N</h2>
+<h3 id="negative-concord">Negative concord</h3>
+<p>A construction in which more than one negative expression contributes to a single negation. In a concord system, <em>Amy didn’t see nobody</em> can give the single denial ‘Amy saw nobody’. A superficially similar sequence can have an emphatic corrective reading, so the interpretation and the variety matter. <a href="negation.html#multiple-negatives-and-responses">Chapter 9, §5</a></p>
+<h3 id="nominal">Nominal</h3>
+<p>A unit inside an NP that can take modifiers and complements. In <em>the small brass key</em>, <em>small brass key</em> is the nominal and <em>the</em> is the determiner. The noun <em>key</em> is the nominal’s ultimate head. A nominal can also have a determinative phrase as head in an independent construction. <a href="#noun">See also noun</a> · <a href="#noun-phrase">See also noun phrase</a> · <a href="noun-phrases.html#noun-nominal-and-np">Chapter 5, §1.1</a> · <a href="noun-phrases.html#determinatives-standing-alone">Chapter 5, §5.2</a></p>
+<h3 id="non-finite-clause">Non-finite clause</h3>
+<p>A clause in one of four English constructions distinguished by the form of the verb heading the VP. The forms are the <em>to</em> form of auxiliary <em>to</em>, the <a href="#plain-form">plain form</a>, the gerund-participle and the past participle. They head the VP of an <a href="#infinitival">infinitival</a>, a <a href="#plain-form-non-finite-clause">plain-form non-finite clause</a>, a <a href="#gerund-participial-clause">gerund-participial clause</a> and a <a href="#past-participial-clause">past-participial clause</a>, respectively. The plain form also appears in finite imperatives and subjunctives. <a href="#finite-clause">See also finite clause</a> · <a href="non-finite-clauses.html#types-of-non-finite-clause">Chapter 14, §1.1</a></p>
+<h3 id="noun">Noun</h3>
+<p>A lexical category whose members head nominals or noun phrases. The forms and dependents that help identify nouns vary by use. The article and adjective in <em>the temporary repair of the lock</em> are evidence for a noun-headed structure. In the same count sense, <em>repair</em> also has the plural seen in <em>the temporary repairs</em>. Non-count <em>equipment</em> can head a bare NP in <em>Equipment was missing</em>. The pronoun <em>she</em> can fill the same clause position with a much narrower range of dependents, and its alternation with <em>her</em> supplies evidence of a different kind. <a href="#category">See also category</a> · <a href="#pronoun">See also pronoun</a> · <a href="noun-phrases.html#noun-and-np-diagnostics">Chapter 5, §§1.4 and 2.6</a></p>
+<h3 id="noun-phrase">Noun phrase</h3>
+<p>A phrasal category typically headed by a nominal. The whole phrase <em>the small brass key</em> can function as subject, while <em>small brass key</em> heads the NP and <em>key</em> is its ultimate noun head. An NP can also consist of one word, as in <em>She arrived</em>. The category of the phrase and the category of its ultimate head describe different parts of the analysis. <a href="#nominal">See also nominal</a> · <a href="#noun">See also noun</a> · <a href="noun-phrases.html#noun-nominal-and-np">Chapter 5, §1.1</a></p>
+<h3 id="nucleus">Nucleus</h3>
+<p>The clause to which a <a href="#prenucleus">prenucleus</a> is attached. In <em>the key <span class="constituent-bracket">[</span>which Chi borrowed <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, <em>which</em> supplies the prenucleus and <em>Chi borrowed</em> with its object gap supplies the nucleus. The gap is inside the nucleus and can be embedded within it. <a href="relative-constructions.html#wh-that-and-bare-relatives">Chapter 12, §2.1</a> · <a href="relative-constructions.html#unbounded-dependencies">Chapter 12, §6</a></p>
+<h2 id="letter-p">P</h2>
+<h3 id="parallelism">Parallelism</h3>
+<p>A correspondence in grammatical arrangement across parts of a passage. It can make a comparison easier to follow by giving the corresponding expressions similar positions. The book’s examples distinguish repetition of words from repetition of structure. <a href="grammar-and-rhetoric.html#parallelism-repetition-and-reversal">Chapter 21, §2</a></p>
+<h3 id="passive">Passive</h3>
+<p>A family of clause constructions with a characteristic correspondence to active clauses. In the ordinary <em>be</em>-passive, the participant expressed as direct object in the active can be subject. The passive uses <em>be</em> with a past-participial clause and can include a <em>by</em>-phrase for the active subject’s participant. The chapter also treats prepositional passives, which have a different correspondence. <a href="#direct-object">See also direct object</a> · <a href="clause-patterns.html#which-participant-is-the-subject">Chapter 4, §§8.1–8.2</a></p>
+<h3 id="past-participial-clause">Past-participial clause</h3>
+<p>A non-finite clause whose VP is headed by a past participle. In <em>Amy has written a note</em>, perfect <em>has</em> takes the clause <em>written a note</em>, whose VP is headed by <em>written</em>. A past participle and <a href="#preterite">preterite</a> can share a form, as with <em>opened</em>, and some participial forms also have adjectival uses. <a href="#syncretism">See also syncretism</a> · <a href="non-finite-clauses.html#types-of-non-finite-clause">Chapter 14, §1.1</a> · <a href="verbs.html#participles-and-adjectives">Chapter 3, §1.2</a></p>
+<h3 id="perfect">Perfect</h3>
+<p>A secondary <a href="#tense">tense</a> in this grammar. Perfect <em>have</em> takes a past-participial complement and relates the situation to a reference time. It can place the situation before that time or present it as beginning earlier and continuing up to it. In <em>By noon, Amy will have checked both latches</em>, <em>by noon</em> sets a future reference time, and the forecast is that both checks will already be complete then. <a href="#aspect">See also aspect</a> · <a href="verbs.html#the-perfect">Chapter 3, §3.2</a></p>
+<h3 id="plain-form">Plain form</h3>
+<p>A secondary verb form used in several clause constructions. Plain <em>be</em> occurs in <em>Be ready</em>, <em>They suggested that Amy be ready</em> and <em>Amy must be ready</em>. The form can coincide with a present-tense form. Compare <em>They go</em> with <em>Dev goes</em>, then <em>They can go</em> with <em>Dev can go</em>. The modal licenses the plain form with both subjects. <a href="#finite-clause">See also finite clause</a> · <a href="#bare-infinitive">See also bare infinitive</a> · <a href="verbs.html#primary-and-secondary-verb-forms">Chapter 3, §1.4</a></p>
+<h3 id="plain-form-non-finite-clause">Plain-form non-finite clause</h3>
+<p>A non-finite clause whose VP is headed by a plain-form verb. Central modal auxiliaries license clauses of this type, as in <em>might leave</em>. The plain form also occurs in imperatives and subjunctives. Look at the construction containing the VP to tell these uses apart. This is the construction traditionally called a <em>bare infinitival</em>. <a href="#infinitival">See also infinitival</a> · <a href="non-finite-clauses.html#infinitivals-without-to">Chapter 14, §1.3</a></p>
+<h3 id="plus-phrase">Plus phrase</h3>
+<p>A phrase in which an expression functions as complement outside the phrase that describes it. The complement is external to that smaller phrase and inside the whole plus phrase. In <em>both children asleep</em>, <em>asleep</em> is the adjective phrase and <em>both children</em> is the external complement in the grammar’s AdjP⁺ analysis. The chapter compares this analysis with the traditional verbless-clause treatment. <a href="#predicand">See also predicand</a> · <a href="non-finite-clauses.html#non-clausal-predication">Chapter 14, §9</a></p>
+<h3 id="polarity-sensitive-item">Polarity-sensitive item</h3>
+<p>An expression whose distribution depends on polarity and related properties of the construction. Existential <em>anyone</em> is licensed in <em>Amy didn’t see anyone</em> and in questions. In <em>Anyone may apply</em>, <em>anyone</em> has a free-choice reading. An item’s available readings and licensing environments both matter. <a href="#licensing">See also licensing</a> · <a href="negation.html#polarity-licensing">Chapter 9, §4.1</a></p>
+<h3 id="predeterminer-modifier">Predeterminer modifier</h3>
+<p>A modifier function within an NP, outside its head NP. In <em>both those damaged keys</em>, <em>both</em> modifies the whole NP <em>those damaged keys</em>, which has <em>those</em> as its determiner. In <em>both damaged keys</em>, <em>both</em> itself functions as determiner. <a href="#determiner">See also determiner</a> · <a href="noun-phrases.html#np-dependent-levels">Chapter 5, §1.3</a></p>
+<h3 id="predicand">Predicand</h3>
+<p>The person, thing or situation a description applies to. In <em>Amy remained treasurer</em>, Amy is the predicand of <em>treasurer</em> and the NP <em>Amy</em> functions as subject. In <em>They appointed Amy treasurer</em>, Amy is still the predicand and the NP functions as direct object. <a href="#predication">See also predication</a> · <a href="clause-patterns.html#the-office-holder-and-the-office">Chapter 4, §3.1</a> · <a href="non-finite-clauses.html#non-clausal-predication">Chapter 14, §9</a></p>
+<h3 id="predication">Predication</h3>
+<p>The application of a description to a <a href="#predicand">predicand</a>, the person, thing or situation described. In <em>Amy crept downstairs, both children asleep</em>, <em>asleep</em> describes <em>both children</em>. The phrase is an instance of non-clausal predication in this grammar. A predication can also occur within a clause. <a href="#predicative-complement">See also predicative complement</a> · <a href="non-finite-clauses.html#non-clausal-predication">Chapter 14, §9</a></p>
+<h3 id="predicative-complement">Predicative complement</h3>
+<p>A complement function that provides a description of a <a href="#predicand">predicand</a>, such as a property, role or identity. In <em>Amy remained treasurer</em>, <em>treasurer</em> gives the office that Amy continued to hold. In <em>Amy interviewed the treasurer</em>, <em>the treasurer</em> functions as direct object and can become the subject of the passive <em>The treasurer was interviewed by Amy</em>. <em>Amy remained treasurer</em> lacks a corresponding passive that preserves the predication. Some objects also lack a passive, so this test is most informative when the passive is available. <a href="#direct-object">See also direct object</a> · <a href="clause-patterns.html#the-office-holder-and-the-office">Chapter 4, §3.1</a></p>
+<h3 id="prenucleus">Prenucleus</h3>
+<p>The function of a constituent placed before the <a href="#nucleus">nucleus</a>. In <em>the key <span class="constituent-bracket">[</span>which Chi borrowed <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, <em>which</em> is the prenucleus and <em>Chi borrowed</em> with its object gap is the nucleus. The trees abbreviate the function as <em>Pre</em>. Interrogatives and exclamatives can also have a prenucleus, as <em>how wide</em> in <em>How wide the gate is!</em> <a href="#relative-phrase">See also relative phrase</a> · <a href="relative-constructions.html#wh-that-and-bare-relatives">Chapter 12, §2.1</a> · <a href="clause-type.html#exclamative-clauses">Chapter 10, §5</a></p>
+<h3 id="preposition">Preposition</h3>
+<p>A lexical category whose members head preposition phrases. Many take NP complements, and some also accept clauses, other phrases or no expressed complement. The chapter compares the complement patterns of <em>before</em>. It also distinguishes directional <em>home</em> in <em>Amy went home</em>, which allows <em>straight home</em>, from noun <em>home</em> in <em>a new home</em>, with determination and plural <em>homes</em>. <a href="#preposition-phrase">See also preposition phrase</a> · <a href="preposition-phrases.html#one-head-different-complements">Chapter 7, §1.1</a> · <a href="preposition-phrases.html#preposition-adverb-noun">Chapter 7, §2.1</a></p>
+<h3 id="preposition-phrase">Preposition phrase</h3>
+<p>A phrase headed by a preposition. In <em>under the mat</em>, <em>under</em> is the head and <em>the mat</em> its complement. The same PP can function as subject in <em>Under the mat would be too obvious</em> and as a complement within the VP in <em>Dev left the key under the mat</em>. <a href="#preposition">See also preposition</a> · <a href="grammatical-overview.html#the-same-category-in-different-jobs">Chapter 2, §1.4</a></p>
+<h3 id="preterite">Preterite</h3>
+<p>The primary past-tense form, as in <em>wrote</em> in <em>Amy wrote a note</em>. Compare <em>written</em> in <em>Amy has written a note</em>. A preterite can also express remoteness in a conditional. <a href="#irrealis-were">See also irrealis <em>were</em></a> · <a href="#syncretism">See also syncretism</a> · <a href="verbs.html#primary-and-secondary-verb-forms">Chapter 3, §1.4</a> · <a href="verbs.html#tense-and-time">Chapter 3, §3</a></p>
+<h3 id="pro-form">Pro-form</h3>
+<p>An expressed form that stands for material recoverable in context. In <em>I think so</em>, <em>so</em> stands for a proposition. The term describes what a form does in a use and applies across lexical categories. <a href="#anaphora">See also anaphora</a> · <a href="#ellipsis">See also ellipsis</a> · <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, §5</a></p>
+<h3 id="progressive">Progressive</h3>
+<p>A construction with progressive <em>be</em> and a gerund-participial complement. <em>Dev was painting the gate</em> presents a time within the work. The work may have continued or stopped before completion. <a href="#aspect">See also aspect</a> · <a href="verbs.html#the-progressive-and-completion">Chapter 3, §4.1</a></p>
+<h3 id="pronoun">Pronoun</h3>
+<p>A subclass of noun in this grammar. Many pronouns can supply a whole noun phrase and show case contrasts, as in <em>She arrived</em> and <em>Dev greeted her</em>. Their dependents are more restricted than those of a common noun such as <em>caretaker</em>. The semantic label <a href="#pro-form">pro-form</a> also applies to expressions outside this subclass, such as <em>so</em> in <em>I think so</em>. <a href="#case">See also case</a> · <a href="noun-phrases.html#three-noun-subclasses">Chapter 5, §2.1</a></p>
+<h3 id="purpose-adjunct">Purpose adjunct</h3>
+<p>An adjunct that expresses what an action is meant to achieve. In <em>Amy checked the latch to prevent another accident</em>, the infinitival gives the purpose of checking. In <em>Amy held the gate so that Dev could pass</em>, the adjunct is a PP containing the finite clause <em>that Dev could pass</em>. <a href="#adjunct">See also adjunct</a> · <a href="adjuncts.html#purpose-and-result">Chapter 8, §4.3</a></p>
+<h2 id="letter-r">R</h2>
+<h3 id="raising">Raising</h3>
+<p>A construction in which an expression in a higher clause supplies the interpretation of a lower subject without bearing a participant role assigned by the higher verb. The person in <em>Eve seemed to be alone</em> is the one understood to be alone. With <em>hoped</em>, the higher subject also identifies the person with the hope. <a href="#control">See also control</a> · <a href="clause-patterns.html#subject-control-and-subject-raising">Chapter 4, §7.5</a></p>
+<h3 id="reflexive-pronoun">Reflexive pronoun</h3>
+<p>A pronoun of the <em>myself</em>, <em>himself</em> or <em>themselves</em> type. In <em>Amy said that Dev photographed himself</em>, <em>himself</em> normally has the local antecedent <em>Dev</em>. The chapter also describes less local interpretations and emphatic uses, for which a local argument relation is a poor guide. <a href="#anaphora">See also anaphora</a> · <a href="deixis-and-anaphora.html#reflexives-and-reciprocals">Chapter 17, §§3.1–3.3</a></p>
+<h3 id="relative-clause">Relative clause</h3>
+<p>A clause construction with a relative dependency. In <em>the key <span class="constituent-bracket">[</span>which Eve found <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the relative clause modifies the nominal headed by <em>key</em>. The <a href="#relative-phrase">relative phrase</a> <em>which</em> links to the direct-object gap after <em>found</em>. In <em>the key <span class="constituent-bracket">[</span>that Chi lent Amy <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the antecedent <em>key</em> supplies the interpretation of the gap directly. <a href="#fused-relative">See also fused relative</a> · <a href="#hollow-clause">See also hollow clause</a> · <a href="relative-constructions.html#relative-clause-and-antecedent">Chapter 12, §1</a> · <a href="relative-constructions.html#wh-that-and-bare-relatives">Chapter 12, §2.1</a></p>
+<h3 id="relative-phrase">Relative phrase</h3>
+<p>The overt phrase that links to a gap in a relative clause. In <em>the key <span class="constituent-bracket">[</span>which Chi borrowed <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the one-word NP <em>which</em> is the relative phrase. In <em>the neighbour <span class="constituent-bracket">[</span>whose key Amy borrowed <span class="gap" role="img" aria-label="gap"></span><span class="constituent-bracket">]</span></em>, the whole NP <em>whose key</em> is the relative phrase and <em>whose</em> is its determiner. <a href="#prenucleus">See also prenucleus</a> · <a href="relative-constructions.html#relative-phrases-and-markers">Chapter 12, §2</a></p>
+<h2 id="letter-s">S</h2>
+<h3 id="scope">Scope</h3>
+<p>The part of an interpretation over which an expression has its effect. <em>Amy didn’t call every volunteer</em> leaves room for some calls. <em>Amy called no volunteers</em> rules them out. The chapter compares the corresponding positions of negation and tests the readings with possible continuations. <a href="negation.html#negation-scope">Chapter 9, §3</a></p>
+<h3 id="sentence">Sentence</h3>
+<p>A unit of writing delimited by punctuation in this grammar’s terminology. A sentence can contain several clauses or stand as a notice without expressing a full clause. In <em>Amy asked whether the light went out.</em>, the subordinate interrogative sits inside a written sentence with a declarative main clause. <a href="#clause">See also clause</a> · <a href="punctuation.html#written-and-grammatical-units">Chapter 20, §1</a></p>
+<h3 id="speech-act">Speech act</h3>
+<p>What a person does in making an utterance, such as asserting something, asking a question or requesting action. Clause form provides evidence for the act. An interrogative may serve as a request, and the setting can affect how the words are understood. <a href="#interrogative">See also interrogative</a> · <a href="clause-type.html#from-the-words-to-the-act">Chapter 10, §1.1</a></p>
+<h3 id="subject">Subject</h3>
+<p>A function in the clause, usually identified by converging evidence from position, agreement and, where it varies, pronoun case. In <em>The key to those drawers fits</em>, the whole NP occupies subject position and <em>fits</em> agrees with singular <em>key</em>. In <em>There were cracks</em>, agreement and position point to different expressions. The question <em>Were there cracks?</em> places <em>there</em> after the inverted auxiliary. The grammar treats <em>there</em> as subject and <em>cracks</em> as displaced subject, which supplies plural agreement. <a href="#function">See also function</a> · <a href="clause-patterns.html#identifying-the-subject">Chapter 4, §1.2</a> · <a href="clause-patterns.html#when-the-subject-tests-divide">Chapter 4, §8.5.1</a></p>
+<h3 id="subject-auxiliary-inversion">Subject–auxiliary inversion</h3>
+<p>A construction in which the auxiliary in primary position precedes the subject. Compare <em>Amy can open the gate</em> with <em>Can Amy open the gate?</em> In <em>Might Amy have opened it?</em>, <em>might</em> precedes the subject and perfect <em>have</em> stays in the lower VP. With no eligible auxiliary, a clause can use <a href="#do-support">supportive <em>do</em></a>. <a href="#interrogative">See also interrogative</a> · <a href="clause-type.html#inversion-and-do">Chapter 10, §2.2</a></p>
+<h3 id="subjunctive">Subjunctive</h3>
+<p>A <a href="#finite-clause">finite clause</a> construction with a <a href="#plain-form">plain-form</a> head verb. A characteristic use is in a complement expressing a requirement, as in <em>It is essential that Chi be ready by six</em>. With an overt pronoun subject the subjunctive allows nominative <em>he</em>, as in <em>that he be ready</em>. Compare the independent imperative <em>Be ready by six</em> and the infinitival <em>for him to be ready</em>. All three contain plain-form <em>be</em>. They differ in where the clause can occur and what forms of subject and marking it allows. <a href="#irrealis-were">See also irrealis <em>were</em></a> · <a href="verbs.html#plain-subjunctive-and-irrealis">Chapter 3, §5.2</a> · <a href="non-finite-clauses.html#finiteness-as-a-classification-of-constructions">Chapter 14, §1</a></p>
+<h3 id="subordinator">Subordinator</h3>
+<p>A lexical category whose members serve as markers of particular subordinate clause constructions. In <em>Chi thinks that the west door is open</em>, <em>that</em> precedes <em>the west door</em>, the subject of the subordinate clause. This declarative content clause can also occur without <em>that</em>. <a href="#content-clause">See also content clause</a> · <a href="content-clauses.html#declarative-that">Chapter 11, §2.1</a></p>
+<h3 id="supplement">Supplement</h3>
+<p>An addition that can supply a separate description, proposition or comment on an utterance. In <em>The room, unusually cold, was empty</em>, the adjective phrase describes the room and is set off from the surrounding clause. Some supplements comment on the whole utterance, as <em>frankly</em> can do. <a href="#adjunct">See also adjunct</a> · <a href="coordination-and-supplementation.html#supplements">Chapter 15, §5</a> · <a href="punctuation.html#punctuation-and-attachment">Chapter 20, §3</a></p>
+<h3 id="syncretism">Syncretism</h3>
+<p>The sharing of one form by different slots in an inflectional paradigm. In <em>Amy opened the gate</em> and <em>Amy has opened the gate</em>, the same spelling and pronunciation serve as preterite and past participle respectively. Compare <em>wrote</em> and <em>written</em>, which occupy the corresponding slots for <em>write</em>. <a href="#inflection">See also inflection</a> · <a href="inflection.html#a-slot-can-share-its-shape-with-another-slot">Chapter 18, §1.1</a></p>
+<h2 id="letter-t">T</h2>
+<h3 id="tense">Tense</h3>
+<p>A grammatical system that relates a situation or reference time to a temporal standpoint. English has present and <a href="#preterite">preterite</a> forms in its primary tense system. Their usual time contrasts admit contextual extensions, such as the present used for a scheduled future event. The <a href="#perfect">perfect</a> supplies secondary tense and can occur with an untensed form of <em>have</em>. <a href="#aspect">See also aspect</a> · <a href="verbs.html#tense-and-time">Chapter 3, §§3 and 6</a></p>
+<h3 id="to-infinitival">To-infinitival</h3>
+<p>See <a href="#infinitival">infinitival</a>.</p>
+<h3 id="topic">Topic</h3>
+<p>A discourse role for what a stretch of talk or writing is about. The choice of subject can help keep a topic across clauses, as when a passive presents the participant already under discussion as subject. Syntactic subject and discourse topic can also be assigned to different expressions. <a href="#subject">See also subject</a> · <a href="information-packaging.html#topic-and-focus">Chapter 16, §1</a></p>
+<h2 id="letter-v">V</h2>
+<h3 id="verb">Verb</h3>
+<p>A lexical category whose members head verb phrases. Verb forms and the combinations they license provide evidence for the category. Compare tensed <em>repaired</em> with plain <em>repair</em> after <em>will</em> in <em>Dev will repair the lock</em>. The noun <em>repair</em> can describe the same work and instead allows the determination and adjectival modification of <em>the temporary repair</em>. An auxiliary such as <em>can</em> has a much smaller set of forms than <em>repair</em>. <a href="#auxiliary-verb">See also auxiliary verb</a> · <a href="verbs.html#verb-forms">Chapter 3, §§1–2</a> · <a href="noun-phrases.html#noun-and-np-diagnostics">Chapter 5, §1.4</a></p>
+<h3 id="verb-phrase">Verb phrase</h3>
+<p>A phrase headed by a verb. In <em>Dev repaired the lock</em>, <em>repaired</em> is head of the VP and <em>the lock</em> its direct object. In <em>The gate opened</em>, the VP consists of <em>opened</em>. A clause can have a VP as head, and the larger clause can have a subject of its own. <a href="#clause">See also clause</a> · <a href="#verb">See also verb</a> · <a href="grammatical-overview.html#constituents-categories-functions">Chapter 2, §§1.1–1.3</a></p>
+<h3 id="verbless-clause">Verbless clause</h3>
+<p>For the analysis of expressions such as <em>both children asleep</em> and its relation to the traditional term, see <a href="#plus-phrase">plus phrase</a>.</p>
+<h2 id="abbreviations">Abbreviations</h2>
+<table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adj, AdjP</td>
+<td><a href="#adjective">Adjective</a>, adjective phrase</td>
+</tr>
+<tr>
+<td>AdjP⁺, NP⁺, PP⁺</td>
+<td><a href="adjectives-and-adverbs.html#adjp-plus">Adjective phrase</a>, <a href="noun-phrases.html#np-plus">noun phrase</a> or <a href="preposition-phrases.html#pp-plus">preposition phrase</a> with an external complement. See <a href="#plus-phrase">plus phrase</a>.</td>
+</tr>
+<tr>
+<td>Adv, AdvP</td>
+<td><a href="#adverb">Adverb</a>, adverb phrase</td>
+</tr>
+<tr>
+<td>D, DP</td>
+<td><a href="#determinative">Determinative</a>, determinative phrase</td>
+</tr>
+<tr>
+<td>N, Nom, NP</td>
+<td><a href="#noun">Noun</a>, <a href="#nominal">nominal</a>, <a href="#noun-phrase">noun phrase</a></td>
+</tr>
+<tr>
+<td>P, PP</td>
+<td><a href="#preposition">Preposition</a>, <a href="#preposition-phrase">preposition phrase</a></td>
+</tr>
+<tr>
+<td>Pre</td>
+<td><a href="#prenucleus">Prenucleus</a></td>
+</tr>
+<tr>
+<td>V, VP</td>
+<td><a href="#verb">Verb</a>, <a href="#verb-phrase">verb phrase</a></td>
+</tr>
+<tr>
+<td>∗, ?, %</td>
+<td><a href="#judgment-marks">Judgment marks</a></td>
+</tr>
+<tr>
+<td>Short underline rule</td>
+<td><a href="#gap">Gap</a></td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="grammatical-overview.html#category-is-distinct-from-function">Chapter 2, §1.2</a> for phrase labels and <a href="description-and-evidence.html#using-example-annotations">Chapter 1, §4.3</a> for the notation in examples.</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();},{once:true});</script></body></html>

@@ -1,0 +1,1570 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="site-theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-family:var(--serif);font-size:1.7em;line-height:0;vertical-align:-.315em;font-feature-settings:"sups" 1}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+
+.grouping-demo { margin: 1em 0; }
+.grouping-visual { container-type: inline-size; }
+.grouping-controls { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: .55rem; }
+.grouping-caption { margin: 0 0 .55rem; font: .77rem/1.38 var(--sans); color: var(--sub); }
+.grouping-controls button, .grouping-point {
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+  border-radius: .26rem; cursor: pointer;
+}
+.grouping-controls button { padding: .4rem .53rem; font: .77rem/1.3 var(--sans); }
+.grouping-controls button[aria-pressed="true"], .grouping-point[aria-pressed="true"] {
+  background: var(--pressed); border-color: var(--accent); color: var(--accent);
+}
+.grouping-controls button:hover, .grouping-point:hover { border-color: var(--accent); }
+.grouping-controls .grouping-overlay { margin-inline-start: auto; }
+.grouping-scene {
+  position: relative; isolation: isolate; height: clamp(510px, 68cqi, 570px);
+  border-block: 1px solid var(--line); background: var(--tools);
+}
+.grouping-scene canvas, .grouping-axis-labels {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.grouping-axis-labels { transition: opacity .16s ease; }
+.grouping-scene[data-turning] .grouping-axis-labels { opacity: 0; }
+.grouping-tick, .grouping-axis-name {
+  position: absolute; margin: 0; font: .72rem/1.18 var(--sans); color: var(--sub);
+}
+.grouping-axis-name { font-weight: 600; color: var(--ink); }
+.grouping-horizontal { text-align: center; transform: translateX(-50%); }
+.grouping-vertical { text-align: end; transform: translateY(-50%); }
+.grouping-point {
+  position: absolute; transform: translate(-50%, -100%); width: max-content; min-width: 2rem;
+  padding: .18rem .32rem; font: italic clamp(.85rem, 2.5cqi, 1.08rem)/1.16 var(--serif);
+}
+.grouping-point em { font: inherit; }
+.grouping-point .grouping-target { font-weight: 600; }
+.grouping-point .grouping-context-fragment { color: var(--sub); }
+.grouping-scene[data-turning] .grouping-context-fragment { display: none; }
+.grouping-demo:is([data-grammatical-grouping="nominal"], [data-grammatical-grouping="custom"]) .grouping-context-fragment { display: inline; }
+.grouping-demo[data-grammatical-grouping="custom"] .grouping-scene { min-height: var(--grouping-min-height, 0px); }
+.grouping-demo[data-grammatical-grouping="custom"] :is(.grouping-point, .grouping-tick) { overflow-wrap: anywhere; }
+.grouping-point[aria-pressed="true"], .grouping-point:focus-visible { z-index: 20 !important; }
+.grouping-point:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grouping-point::before {
+  content: ""; position: absolute; left: var(--point-x, 50%); bottom: 0;
+  transform: translate(-50%, 50%); width: .24rem; height: .24rem;
+  border-radius: 50%; background: var(--branch); pointer-events: none;
+}
+.grouping-scene[data-polarity] .grouping-point[data-item]::before {
+  width: .38rem; height: .38rem; background: var(--accent);
+}
+.grouping-scene[data-polarity] .grouping-point[data-question]::after {
+  content: ""; position: absolute; left: var(--point-x, 50%); bottom: 0;
+  transform: translate(-50%, 50%); width: .58rem; height: .58rem;
+  border: 1px solid var(--accent); border-radius: 50%; pointer-events: none;
+}
+.grouping-legend {
+  display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .52rem 0;
+  color: var(--sub); font: .73rem/1.28 var(--sans);
+}
+.grouping-legend[hidden] { display: none; }
+.grouping-legend span::before {
+  content: ""; display: inline-block; width: .42rem; height: .42rem;
+  margin-inline-end: .26rem; border-radius: 50%; border: 1px solid var(--accent);
+}
+.grouping-legend span:first-child::before { background: var(--accent); }
+.grouping-readout {
+  margin: .62rem 0; padding: .39rem .62rem .46rem;
+  border-inline-start: 2px solid var(--accent); background: var(--wash);
+}
+.grouping-readout p { margin: 0; }
+.grouping-readout .grouping-memberships { font: .77rem/1.38 var(--sans); color: var(--sub); }
+.grouping-form { font-weight: 600; }
+.grouping-readout .grouping-form { color: var(--accent); }
+.grouping-examples table th:first-child, .grouping-examples table td:first-child { width: 34%; }
+@container (width < 40rem) { .grouping-scene { height: 610px; } }
+@container (width < 32rem) {
+  .grouping-controls button { font-size: .69rem; padding-inline: .43rem; }
+  .grouping-controls .grouping-overlay { margin-inline-start: 0; }
+  .grouping-tick, .grouping-axis-name { font-size: .63rem; }
+  .grouping-scene { height: 690px; }
+  .grouping-point { padding-inline: .23rem; }
+}
+@media (max-width: 520px) {
+  .grouping-examples table { table-layout: fixed; overflow-wrap: anywhere; }
+  .grouping-examples table :is(th, td) { padding-inline: .24em; }
+}
+@media (prefers-reduced-motion: reduce) { .grouping-axis-labels { transition: none; } }
+@media print {
+  .grouping-visual, .grouping-examples summary { display: none; }
+  .grouping-examples::details-content { content-visibility: visible; }
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 18 Inflection, clitics and weak forms — English in Detail</title><style>@page{@top-left{content:"Chapter 18 Inflection, clitics and weak forms"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/editions/0.1.2/inflection.html">
+<link rel="icon" href="brand/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#1a1214">
+<meta property="og:title" content="Chapter 18 Inflection, clitics and weak forms — English in Detail">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettreynolds.ca/english-in-detail/editions/0.1.2/inflection.html">
+<meta property="og:image" content="https://brettreynolds.ca/english-in-detail/editions/0.1.2/brand/social/EiD-social-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents · 0.1.2</a><a href="description-and-evidence.html#using-example-annotations">Evidence and example notation</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#inflectional-paradigms">1 Paradigms, bases and alternations</a><details><summary aria-label="Subsections of 1 Paradigms, bases and alternations" title="Subsections of 1 Paradigms, bases and alternations"></summary><ol class="subsections"><li><a href="#a-slot-can-share-its-shape-with-another-slot">1.1 Syncretism across paradigm cells</a></li><li><a href="#inflection-can-affect-a-base">1.2 Alternation and suppletion in the base</a></li><li><a href="#what-the-inflection-identifies">1.3 Gaps in a paradigm and separate expressions that fill the need</a></li><li><a href="#three-questions-about-a-form">1.4 Identifying the cell, its form and its use</a></li></ol></details></li><li class="has-subsections"><a href="#regular-endings">2 Regular endings in speech and writing</a><details><summary aria-label="Subsections of 2 Regular endings in speech and writing" title="Subsections of 2 Regular endings in speech and writing"></summary><ol class="subsections"><li><a href="#the-sound-of-an-ending">2.1 The sound of an ending</a></li><li><a href="#spelling-adjustments">2.2 Spelling adjustments</a></li><li><a href="#the-ending-follows-sounds-more-closely-than-letters">2.3 The sound of the base and the pronunciation of the ending</a></li><li><a href="#when-the-spelling-preserves-a-distinction">2.4 Spelling distinctions and variants</a></li><li><a href="#shared-s-ending">2.5 One phonological rule shared by different inflections</a></li></ol></details></li><li class="has-subsections"><a href="#number-and-case">3 Noun number and case</a><details><summary aria-label="Subsections of 3 Noun number and case" title="Subsections of 3 Noun number and case"></summary><ol class="subsections"><li><a href="#classes-of-plural-formation">3.1 Classes of plural formation</a></li><li><a href="#genitive-and-pronoun-case">3.2 Genitive and pronoun case</a></li><li><a href="#inherited-and-specialist-forms">3.3 Irregular and specialist plurals</a></li><li><a href="#where-a-compound-takes-its-plural">3.4 Where a compound takes its plural</a></li><li><a href="#who-has-the-genitive-ending">3.5 Where genitive marking occurs</a></li><li><a href="#number-in-names-and-genitives">3.6 Plural forms of names and number in genitives</a></li></ol></details></li><li class="has-subsections"><a href="#verbal-inflection">4 Verbal paradigms and reduced auxiliaries</a><details><summary aria-label="Subsections of 4 Verbal paradigms and reduced auxiliaries" title="Subsections of 4 Verbal paradigms and reduced auxiliaries"></summary><ol class="subsections"><li><a href="#irregular-groups">4.1 Irregular verb paradigms</a></li><li class="subentry"><a href="#auxiliary-paradigms">4.1.1 The paradigms of be, have and do</a></li><li><a href="#auxiliary-reductions">4.2 Negative forms and contracted auxiliaries</a></li><li><a href="#two-ways-to-reduce-an-auxiliary-sequence">4.3 Two ways to reduce an auxiliary sequence</a></li><li><a href="#special-present-and-negative-forms">4.4 Irregular third-person and negative auxiliary forms</a></li></ol></details></li><li class="has-subsections"><a href="#degree-inflection">5 Grade</a><details><summary aria-label="Subsections of 5 Grade" title="Subsections of 5 Grade"></summary><ol class="subsections"><li><a href="#lexical-fit-and-comparison">5.1 Irregular and competing forms of comparison</a></li></ol></details></li><li class="has-subsections"><a href="#connected-speech">6 Weak forms and connected speech</a><details><summary aria-label="Subsections of 6 Weak forms and connected speech" title="Subsections of 6 Weak forms and connected speech"></summary><ol class="subsections"><li><a href="#full-weak-and-clitic-forms">6.1 Full, weak and clitic forms</a></li><li><a href="#reductions-with-infinitival-to">6.2 Reductions with infinitival to</a></li><li><a href="#the-next-sound-conditions-the-article">6.3 Sound-conditioned forms of the article and linking /r/</a></li><li><a href="#reduction-across-word-boundaries">6.4 Separating phonological reduction from written abbreviation</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="inflection">Chapter 18 Inflection, clitics and weak forms</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#inflectional-paradigms">1 Paradigms, bases and alternations</a></li><li><a href="#regular-endings">2 Regular endings in speech and writing</a></li><li><a href="#number-and-case">3 Noun number and case</a></li><li><a href="#verbal-inflection">4 Verbal paradigms and reduced auxiliaries</a></li><li><a href="#degree-inflection">5 Grade</a></li><li><a href="#connected-speech">6 Weak forms and connected speech</a></li></ol></nav>
+<p>What belongs in a paradigm with <em>write</em>? <em>Writes</em>, <em>wrote</em>, <em>writing</em> and <em>written</em> supply forms of the same lexeme in different grammatical environments. <em>Writer</em> is a separate noun lexeme, with its own contrast between <em>writer</em> and <em>writers</em>. The syntactic environment helps identify which form is present, even when spelling or pronunciation is shared. The same test helps distinguish reduced auxiliary forms.</p>
+<h2 data-example-prefix="infl-" id="inflectional-paradigms"><span class="secno">1 </span>Paradigms, bases and alternations</h2>
+<h3 id="a-slot-can-share-its-shape-with-another-slot">1.1 Syncretism across paradigm cells</h3>
+<details class="example has-diagram print-branching" id="ex-infl-1.1" style="--print-tree-width: 492.3px;"><summary><span class="ex-num">[1.1]</span><span class="ex-sentence"><em>Amy has <span class="u1">written</span> the letter.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (present perfect auxiliary): has (verb)</li><li>Complement, past-participial clause<ul><li>Head, VP<ul><li>Head, V (past participle): written (verb)</li><li>Direct object, NP: the letter (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1"><svg width="547" height="411" viewBox="0 0 547 411" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-1.1 diagram-desc-infl-1.1"><title id="diagram-title-infl-1.1">Constituent tree for example 1.1</title><desc id="diagram-desc-infl-1.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="180.55034351348877" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="180.55034351348877" y1="36" x2="303.6077365875244" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="351"></line><line class="branch" x1="303.6077365875244" y1="105" x2="189.2058334350586" y2="127"></line><line class="branch" x1="303.6077365875244" y1="105" x2="418.00963973999023" y2="127"></line><line class="terminal-branch" x1="189.2058334350586" y1="197" x2="189.2058334350586" y2="351"></line><line class="branch" x1="418.00963973999023" y1="174" x2="418.00963973999023" y2="219"></line><line class="branch" x1="418.00963973999023" y1="266" x2="350.5657043457031" y2="288"></line><line class="branch" x1="418.00963973999023" y1="266" x2="485.45357513427734" y2="288"></line><line class="terminal-branch" x1="350.5657043457031" y1="335" x2="350.5657043457031" y2="351"></line><line class="terminal-branch" x1="485.45357513427734" y1="335" x2="485.45357513427734" y2="351"></line></g><g><text x="180.55034351348877" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="374" class="word">Amy</text><text x="57.492950439453125" y="393" class="lex">(proper noun)</text><text x="303.6077365875244" y="74" class="relation">Head:</text><text x="303.6077365875244" y="97" class="category">VP</text><text x="189.2058334350586" y="143" class="relation">Head:</text><text x="189.2058334350586" y="166" class="category">V (present perfect</text><text x="189.2058334350586" y="189" class="category">auxiliary)</text><text x="189.2058334350586" y="374" class="word">has</text><text x="189.2058334350586" y="393" class="lex">(verb)</text><text x="418.00963973999023" y="143" class="relation">Complement:</text><text x="418.00963973999023" y="166" class="category">past-participial clause</text><text x="418.00963973999023" y="235" class="relation">Head:</text><text x="418.00963973999023" y="258" class="category">VP</text><text x="350.5657043457031" y="304" class="relation">Head:</text><text x="350.5657043457031" y="327" class="category">V (past participle)</text><text x="350.5657043457031" y="374" class="word">written</text><text x="350.5657043457031" y="393" class="lex">(verb)</text><text x="485.45357513427734" y="304" class="relation">Direct object:</text><text x="485.45357513427734" y="327" class="category">NP</text><text x="485.45357513427734" y="374" class="word">the letter</text><text x="485.45357513427734" y="393" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (present perfect auxiliary)   has (verb)
+   └─ Complement · past-participial clause
+      └─ Head · VP
+         ├─ Head · V (past participle)   written (verb)
+         └─ Direct object · NP   the letter (NP)</code></pre></details>
+
+<p>Perfect <em>has</em> licenses the past participle, <em>written</em>. In <em>Amy wrote the letter</em>, the verb is the preterite <em>wrote</em>. In the paradigm of <em>open</em>, the preterite and past participle are both <em>opened</em>. The two forms differ in their syntactic licensing even when their pronunciation and spelling coincide. This sharing of form is <strong>syncretism</strong> (<a href="https://doi.org/10.1017/9781316423530.004">Huddleston 2002, ch.&nbsp;3, §1.2</a>). A paradigm lists the distinctions that the grammar makes, including distinctions visible only in other members of the same lexical category. <a href="verbs.html#verb-forms">Chapter 3</a></p>
+<h3 id="inflection-can-affect-a-base">1.2 Alternation and suppletion in the base</h3>
+<p>The regular plural can be described as an operation on a base, as in <em>key</em> and <em>keys</em>. <em>Tooth</em> and <em>teeth</em> instead differ in the vowel of the base. <em>Go</em> and <em>went</em> are suppletive, with distinct bases in parts of the paradigm. <em>Cut</em> has the same shape in the plain form, the preterite and the past participle. A description of formation must allow all of these outcomes.</p>
+<p>A morphological distinction can also have both an inflected and an analytic expression. <em>Calmer</em> has inflectional comparative marking. <em>More cautious</em> expresses comparative degree with a separate word. A unified account of the syntax of comparison need not assign the two expressions the same word structure. <a href="comparative-constructions.html">Chapter 13</a></p>
+<h3 id="what-the-inflection-identifies">1.3 Gaps in a paradigm and separate expressions that fill the need</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Category or group</th>
+<th>Choices with inflectional consequences</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nouns</td>
+<td>Singular and plural, with lexical restrictions</td>
+<td><em>child/children</em>, <em>news</em>, <em>scissors</em></td>
+</tr>
+<tr>
+<td>Personal pronouns</td>
+<td>Case contrasts and contrasts among forms for grammatical person, number and gender</td>
+<td><em>I/me</em>, <em>we/us</em>, <em>she/he/it</em>, <em>they/them</em></td>
+</tr>
+<tr>
+<td>Verbs</td>
+<td>Primary tense and agreement, participles and plain form; negative forms of auxiliaries</td>
+<td><em>takes/took/taking/taken/take</em>, <em>does/doesn’t</em></td>
+</tr>
+<tr>
+<td>Gradable adjectives and certain adverbs</td>
+<td>Plain, comparative and superlative grades where inflection is available</td>
+<td><em>small/smaller/smallest</em>, <em>soon/sooner/soonest</em></td>
+</tr>
+<tr>
+<td>A few other words</td>
+<td>Lexically restricted alternations</td>
+<td><em>this/these</em>, <em>many/more/most</em></td>
+</tr>
+</tbody>
+</table>
+<p>A cell can be inactive for a particular lexeme. Modal <em>must</em> has no ordinary participles. The separate expression <em>have to</em> can take some of the forms needed to express obligation in other constructions, as in <em>has had to leave</em>. It belongs to a different paradigm. Conversely, when nouns such as <em>scissors</em> lack an ordinary singular, <em>a pair of scissors</em> supplies one countable unit through the singular noun <em>pair</em>. A gap in a paradigm is distinct from a gap in what speakers can express. <a href="verbs.html#verb-forms">Chapter 3, forms</a> · <a href="noun-phrases.html#number-and-countability">Chapter 5, number</a> · <a href="deixis-and-anaphora.html#pro-form-gender">Chapter 17, gender across pro-forms</a></p>
+<h3 id="three-questions-about-a-form">1.4 Identifying the cell, its form and its use</h3>
+<p>First determine which cell the syntax selects. After perfect <em>have</em>, compare <em>has written</em> and <em><span class="judgement star">*</span>has wrote</em> in the reference variety. Then ask which shape belongs to that cell in this lexeme, and how that shape is represented in speech or writing. In <em>has opened</em>, the preterite has the same shape as the participle, so the correct form alone would not have diagnosed the construction. The auxiliary does.</p>
+<details class="example has-diagram print-branching" id="ex-infl-1.2" style="--print-tree-width: 354.6px;"><summary><span class="ex-num">[1.2]</span><span class="ex-sentence"><em>The gate <span class="u1">opens</span> at six.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.2"><ul><li>Clause<ul><li>Subject, NP: The gate (NP)</li><li>Head, VP<ul><li>Head, VP<ul><li>Head, V (third-person singular present): opens (verb)</li></ul></li><li>Adjunct, PP: at six (PP)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2"><svg width="394" height="342" viewBox="0 0 394 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-1.2 diagram-desc-infl-1.2"><title id="diagram-title-infl-1.2">Constituent tree for example 1.2</title><desc id="diagram-desc-infl-1.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="165.50114059448242" y1="36" x2="53.869972229003906" y2="58"></line><line class="branch" x1="165.50114059448242" y1="36" x2="277.13230895996094" y2="58"></line><line class="terminal-branch" x1="53.869972229003906" y1="105" x2="53.869972229003906" y2="282"></line><line class="branch" x1="277.13230895996094" y1="105" x2="205.6898651123047" y2="127"></line><line class="branch" x1="277.13230895996094" y1="105" x2="348.5747528076172" y2="127"></line><line class="branch" x1="205.6898651123047" y1="174" x2="205.6898651123047" y2="196"></line><line class="terminal-branch" x1="205.6898651123047" y1="266" x2="205.6898651123047" y2="282"></line><line class="terminal-branch" x1="348.5747528076172" y1="174" x2="348.5747528076172" y2="282"></line></g><g><text x="165.50114059448242" y="28" class="category">Clause</text><text x="53.869972229003906" y="74" class="relation">Subject:</text><text x="53.869972229003906" y="97" class="category">NP</text><text x="53.869972229003906" y="305" class="word">The gate</text><text x="53.869972229003906" y="324" class="lex">(NP)</text><text x="277.13230895996094" y="74" class="relation">Head:</text><text x="277.13230895996094" y="97" class="category">VP</text><text x="205.6898651123047" y="143" class="relation">Head:</text><text x="205.6898651123047" y="166" class="category">VP</text><text x="205.6898651123047" y="212" class="relation">Head:</text><text x="205.6898651123047" y="235" class="category">V (third-person singular</text><text x="205.6898651123047" y="258" class="category">present)</text><text x="205.6898651123047" y="305" class="word">opens</text><text x="205.6898651123047" y="324" class="lex">(verb)</text><text x="348.5747528076172" y="143" class="relation">Adjunct:</text><text x="348.5747528076172" y="166" class="category">PP</text><text x="348.5747528076172" y="305" class="word">at six</text><text x="348.5747528076172" y="324" class="lex">(PP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The gate (NP)
+└─ Head · VP
+   ├─ Head · VP
+   │  └─ Head · V (third-person singular present)   opens (verb)
+   └─ Adjunct · PP   at six (PP)</code></pre></details>
+
+<p>The noun in <a class="ref" href="#ex-infl-1.2">[1.2]</a> is singular and the first verb bears agreement. In <em>The gates open at six</em>, <em>gates</em> has plural marking and <em>open</em> has plain present form. <em>The gate may open at six</em> has <em>may</em> as its primary verb. The plain-form non-finite clause <em>open at six</em> is the complement within the VP headed by <em>may</em>. The last contrast distinguishes syntactically the plain and plain present forms, which have the same written and spoken shape for most verbs. <em>Be</em> exposes the distinction directly in <em>they may be late</em> against <em>they are late</em>. <a href="non-finite-clauses.html#where-infinitival-to-occurs">Chapter 14, infinitivals</a></p>
+<h2 data-example-prefix="infl-" id="regular-endings"><span class="secno">2 </span>Regular endings in speech and writing</h2>
+<h3 id="the-sound-of-an-ending">2.1 The sound of an ending</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Environment at the end of the base</th>
+<th>Plural or third-person singular</th>
+<th>Regular preterite or past participle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A sibilant such as /s/ for the first ending, /t/ or /d/ for the second</td>
+<td><em>buses</em> adds a syllable, /ɪz/</td>
+<td><em>waited</em>, <em>needed</em> add a syllable, /ɪd/</td>
+</tr>
+<tr>
+<td>A voiceless segment outside that environment</td>
+<td><em>cups</em> ends in /s/</td>
+<td><em>walked</em> ends in /t/</td>
+</tr>
+<tr>
+<td>A voiced segment or vowel outside that environment</td>
+<td><em>bags</em>, <em>keys</em> end in /z/</td>
+<td><em>called</em>, <em>played</em> end in /d/</td>
+</tr>
+</tbody>
+</table>
+<p>The exact vowel in the syllabic variants depends on the accent and transcription. These regular alternations explain why the same written ending can have several spoken forms. The sound at the end of the base predicts the choice in regular formations. It also explains parallel outcomes in <em>the bus’s door</em>, <em>the cup’s handle</em> and <em>the key’s shape</em>, where the ending has a genitive function.</p>
+<h3 id="spelling-adjustments">2.2 Spelling adjustments</h3>
+<p>Compare <em>hop/hopping</em> with <em>hope/hoping</em>. In suffixation, the spelling distinguishes the two bases by doubling the final consonant in the first and losing final silent <em>e</em> in the second. Stress and the structure of the last syllable condition many cases of doubling. <em>Prefer/preferred</em> contrasts with <em>offer/offered</em>. Some regional spelling conventions differ, as in <em>travelled</em> and <em>traveled</em>.</p>
+<p>Consonant plus <em>y</em> often changes to <em>i</em> before <em>-es</em>, <em>-ed</em> or <em>-er</em>, as in <em>tries</em>, <em>tried</em> and <em>happier</em>. In <em>trying</em> the <em>y</em> remains. Compare <em>plays</em>, with a vowel letter before <em>y</em>. The choice of spelling can make a regular inflection look unusual on the page even when its pronunciation follows the expected pattern.</p>
+<h3 id="the-ending-follows-sounds-more-closely-than-letters">2.3 The sound of the base and the pronunciation of the ending</h3>
+<p>The base of <em>rakes</em> ends in /k/ despite the final written <em>e</em> in <em>rake</em>. The inflection is /s/. <em>Judges</em> has a base ending in an affricate /dʒ/, one of the sibilants, so its regular suffix has its own syllable. The same rule applies to <em>sandwiches</em>, despite the different spelling of the base. <em>Sandwich</em> can end in /dʒ/ or /tʃ/, both sibilants. <a href="https://dictionary.cambridge.org/pronunciation/english/sandwich">Cambridge Dictionary, pronunciation of <em>sandwich</em></a> The usual set for this purpose is /s z ʃ ʒ tʃ dʒ/. With regular past tense, compare <em>judged</em>, whose ending is /d/ without an extra syllable. The conditioning environment of the past ending is different from the sibilant environment of the plural or present ending. Conversely <em>lifted</em> has an extra syllable because <em>lift</em> ends in /t/.</p>
+<p>In <em>rattle</em> a speaker can pronounce the final <em>l</em> as the nucleus of a syllable, or with a preceding schwa. Before the vowel-initial <em>-ing</em>, <em>rattling</em> can instead have the <em>l</em> onset the following syllable, with no extra vowel between the consonants of the base. The inflection also interacts with accent in <em>marred/marring</em>. In an accent with linking /r/, <em>marring</em> can have /r/ before the suffix vowel while <em>marred</em> has none before /d/. Variation in how speakers realise the whole word belongs to the pronunciation of the paradigm. The syntactic distribution of its slots can remain the same.</p>
+<h3 id="when-the-spelling-preserves-a-distinction">2.4 Spelling distinctions and variants</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Adjustment</th>
+<th>Usual example</th>
+<th>Contrast to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double a final consonant letter before a vowel suffix</td>
+<td><em>hop/hopped</em>, <em>prefer/preferring</em></td>
+<td><em>hope/hoped</em>, <em>offer/offering</em></td>
+</tr>
+<tr>
+<td>Under the relevant regional convention, allow doubling of final <em>l</em> with unstressed syllable</td>
+<td><em>travel/travelled</em></td>
+<td><em>travel/traveled</em></td>
+</tr>
+<tr>
+<td>Retain <em>e</em> where it helps avoid another reading</td>
+<td><em>singe/singeing</em></td>
+<td><em>sing/singing</em></td>
+</tr>
+<tr>
+<td>Add <em>k</em> after final <em>c</em> before the vowel suffix</td>
+<td><em>panic/panicking</em></td>
+<td><em>panics</em>, where no <em>k</em> is added</td>
+</tr>
+<tr>
+<td>Replace consonant + <em>y</em> with <em>i</em> before appropriate endings</td>
+<td><em>try/tries/tried</em></td>
+<td><em>play/plays/played</em>, <em>try/trying</em></td>
+</tr>
+<tr>
+<td>Use <em>-es</em> in many sibilant environments</td>
+<td><em>fox/foxes</em>, <em>watch/watches</em></td>
+<td><em>judge/judges</em>, where the base already ends in written <em>e</em></td>
+</tr>
+</tbody>
+</table>
+<p>Some spellings have established exceptions or alternatives. <em>Focus</em> has <em>focused/focussed</em>. <em>Panic</em> needs a written <em>k</em> in <em>panicking</em> even though no new consonant sound is added beyond the base’s /k/. <em>Hoping</em> and <em>hopping</em> are particularly useful controls because the inflectional ending is identical and the graphic difference preserves two distinct bases. A spelling rule should be tested with both a contrasting base and other cells in the same paradigm.</p>
+<h3 id="shared-s-ending">2.5 One phonological rule shared by different inflections</h3>
+<p>The same conditioning applies to plural <em>-s</em>, to regular third-person singular present <em>-s</em>, and to an overt regular genitive ending. <em>Clips</em> in <em>two clips</em>, <em>clips</em> in <em>Amy clips the cable</em>, and <em>clip’s</em> in <em>the clip’s position</em> all add /s/ after /p/. None of those uses affects the conditioning environment. To identify what the suffix is doing, look to the construction. To predict how it sounds, listen to the end of the base. The series below uses /ɪz/ for the syllabic form. The vowel varies by accent.</p>
+<div id="s-ending-views" class="grouping-demo" data-grammatical-grouping="custom">
+<details class="chapter-table grouping-examples">
+<summary>
+One set of endings in three grammatical settings
+</summary>
+<table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th>Form in context</th>
+<th>Form expressed</th>
+<th>Final sound of base</th>
+<th>Ending</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two <span class="grouping-form" data-before="Two" data-after="fell out.">clips</span> fell out.</td>
+<td>Plural</td>
+<td><span class="grouping-value" data-label="Voiceless">Voiceless non-sibilant</span></td>
+<td>/s/</td>
+</tr>
+<tr>
+<td>Amy <span class="grouping-form" data-before="Amy" data-after="the cable.">clips</span> the cable.</td>
+<td>Present</td>
+<td><span class="grouping-value" data-label="Voiceless">Voiceless non-sibilant</span></td>
+<td>/s/</td>
+</tr>
+<tr>
+<td>The <span class="grouping-form" data-before="The" data-after="position">clip’s</span> position is marked.</td>
+<td>Genitive</td>
+<td><span class="grouping-value" data-label="Voiceless">Voiceless non-sibilant</span></td>
+<td>/s/</td>
+</tr>
+<tr>
+<td>Two <span class="grouping-form" data-before="Two" data-after="are missing.">keys</span> are missing.</td>
+<td>Plural</td>
+<td><span class="grouping-value" data-label="Voiced">Vowel or voiced non-sibilant</span></td>
+<td>/z/</td>
+</tr>
+<tr>
+<td>Dev <span class="grouping-form" data-before="Dev" data-after="the meter.">reads</span> the meter.</td>
+<td>Present</td>
+<td><span class="grouping-value" data-label="Voiced">Vowel or voiced non-sibilant</span></td>
+<td>/z/</td>
+</tr>
+<tr>
+<td>The <span class="grouping-form" data-before="The" data-after="tip bent.">key’s</span> tip bent.</td>
+<td>Genitive</td>
+<td><span class="grouping-value" data-label="Voiced">Vowel or voiced non-sibilant</span></td>
+<td>/z/</td>
+</tr>
+<tr>
+<td>Three <span class="grouping-form" data-before="Three" data-after="fell.">boxes</span> fell.</td>
+<td>Plural</td>
+<td>Sibilant</td>
+<td>/ɪz/</td>
+</tr>
+<tr>
+<td>Chi <span class="grouping-form" data-before="Chi" data-after="the gate.">watches</span> the gate.</td>
+<td>Present</td>
+<td>Sibilant</td>
+<td>/ɪz/</td>
+</tr>
+<tr>
+<td>The <span class="grouping-form" data-before="The" data-after="lid cracked.">box’s</span> lid cracked.</td>
+<td>Genitive</td>
+<td>Sibilant</td>
+<td>/ɪz/</td>
+</tr>
+</tbody>
+</table>
+</details>
+</div>
+<p>The comparable division for regular past forms is conditioned by the alveolar stops /t, d/. <em>Waited</em> and <em>needed</em> have a syllabic ending. <em>Laughed</em> and <em>saved</em> ordinarily have a consonantal ending. The final letters of <em>laugh</em> happen to give little indication of the base-final /f/. With an ordinary regular stem, the phonological alternation follows from the final sound. In <em>kept</em>, the special shape of the base and the ending are associated with the individual lexeme. Compare <em>heaped</em>, where written <em>-ed</em> gives /t/ after /p/ and the base vowel stays the same.</p>
+<h2 data-example-prefix="infl-" id="number-and-case"><span class="secno">3 </span>Noun number and case</h2>
+<p>Compare <em>its index of economic freedom</em> with <em>indices of functional disability, pain, and general health</em>. In both cases the nominal head denotes a measure. The singular <em>index</em> contrasts with plural <em>indices</em>, which involves a change in the shape of the base as well as the number distinction. <a href="corpus/treebank-evidence.tsv">Treebank examples 18.2</a></p>
+<h3 id="classes-of-plural-formation">3.1 Classes of plural formation</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Examples</th>
+<th>Issue to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regular ending</td>
+<td><em>lamps, keys, villages</em></td>
+<td>The last sound of the base conditions the ending.</td>
+</tr>
+<tr>
+<td>Ending with a change to the base</td>
+<td><em>wives, leaves</em></td>
+<td>Compare regular <em>roofs</em> and the verb <em>leaves</em>, whose base is <em>leave</em>.</td>
+</tr>
+<tr>
+<td>Same base in singular and plural</td>
+<td><em>one sheep, two sheep</em></td>
+<td>A determiner or agreement can establish number.</td>
+</tr>
+<tr>
+<td>Vowel change</td>
+<td><em>mice, feet, teeth</em></td>
+<td>The changed vowel belongs to the plural form.</td>
+</tr>
+<tr>
+<td>Other inherited forms</td>
+<td><em>children, oxen</em></td>
+<td>These forms have individually learned shapes.</td>
+</tr>
+<tr>
+<td>Competing forms</td>
+<td><em>formulas, formulae</em></td>
+<td>A subject area or variety can favour one.</td>
+</tr>
+<tr>
+<td>Compound forms</td>
+<td><em>grown-ups, passers-by</em></td>
+<td>The plural can be at the end of the whole compound or on an internal element.</td>
+</tr>
+</tbody>
+</table>
+<details class="example has-diagram print-branching" id="ex-infl-3.1" style="--print-tree-width: 537.3000000000001px;"><summary><span class="ex-num">[3.1]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Two sheep<span class="constituent-bracket">]</span> <span class="u1">were</span> missing.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: Two (determinative)</li><li>Head, Nom (plural): sheep (noun)</li></ul></li><li>Head, VP<ul><li>Head, V (plural preterite): were (verb)</li><li>Predicative complement, AdjP: missing (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1"><svg width="597" height="250" viewBox="0 0 597 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-3.1 diagram-desc-infl-3.1"><title id="diagram-title-infl-3.1">Constituent tree for example 3.1</title><desc id="diagram-desc-infl-3.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="265.95626640319824" y1="36" x2="118.89290237426758" y2="58"></line><line class="branch" x1="265.95626640319824" y1="36" x2="413.0196304321289" y2="58"></line><line class="branch" x1="118.89290237426758" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="118.89290237426758" y1="105" x2="177.6538543701172" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="190"></line><line class="terminal-branch" x1="177.6538543701172" y1="174" x2="177.6538543701172" y2="190"></line><line class="branch" x1="413.0196304321289" y1="105" x2="325.80372619628906" y2="127"></line><line class="branch" x1="413.0196304321289" y1="105" x2="500.23553466796875" y2="127"></line><line class="terminal-branch" x1="325.80372619628906" y1="174" x2="325.80372619628906" y2="190"></line><line class="terminal-branch" x1="500.23553466796875" y1="174" x2="500.23553466796875" y2="190"></line></g><g><text x="265.95626640319824" y="28" class="category">Clause</text><text x="118.89290237426758" y="74" class="relation">Subject:</text><text x="118.89290237426758" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="213" class="word">Two</text><text x="60.13195037841797" y="232" class="lex">(determinative)</text><text x="177.6538543701172" y="143" class="relation">Head:</text><text x="177.6538543701172" y="166" class="category">Nom (plural)</text><text x="177.6538543701172" y="213" class="word">sheep</text><text x="177.6538543701172" y="232" class="lex">(noun)</text><text x="413.0196304321289" y="74" class="relation">Head:</text><text x="413.0196304321289" y="97" class="category">VP</text><text x="325.80372619628906" y="143" class="relation">Head:</text><text x="325.80372619628906" y="166" class="category">V (plural preterite)</text><text x="325.80372619628906" y="213" class="word">were</text><text x="325.80372619628906" y="232" class="lex">(verb)</text><text x="500.23553466796875" y="143" class="relation">Predicative complement:</text><text x="500.23553466796875" y="166" class="category">AdjP</text><text x="500.23553466796875" y="213" class="word">missing</text><text x="500.23553466796875" y="232" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   Two (determinative)
+│  └─ Head · Nom (plural)   sheep (noun)
+└─ Head · VP
+   ├─ Head · V (plural preterite)   were (verb)
+   └─ Predicative complement · AdjP   missing (adjective)</code></pre></details>
+
+<p>In <a class="ref" href="#ex-infl-3.1">[3.1]</a> the bare shape <em>sheep</em> realises the plural. <em>One sheep was missing</em> shows the corresponding singular syntax. In <em>The news was unexpected</em> the final written <em>s</em> does not make the noun plural. Plural agreement, a number contrast and the shape of the noun offer different sources of evidence. <a href="noun-phrases.html#number-and-countability">Chapter 5</a></p>
+<h3 id="genitive-and-pronoun-case">3.2 Genitive and pronoun case</h3>
+<p><em>Child’s</em>, <em>children’s</em> and <em>parents’</em> have different written genitives. A regular plural already ending in <em>s</em> has the apostrophe after the plural marker and ordinarily adds no extra syllable in speech. Irregular plural <em>children</em> takes the genitive ending just as singular <em>child</em> does. The marker can appear at the edge of an NP, as in <em>the woman next door’s bicycle</em>. That placement extends beyond a change to the head noun. <em>My</em> and <em>mine</em> contrast dependent and independent uses of a genitive pronoun. <a href="noun-phrases.html#np-dependents-and-case">Chapter 5, case</a> · <a href="punctuation.html#word-level-punctuation">Chapter 20</a></p>
+<h3 id="inherited-and-specialist-forms">3.3 Irregular and specialist plurals</h3>
+<p>Plural formation can combine a familiar ending with a special base. The base of <em>wives</em> ends in /v/, while <em>wife</em> ends in /f/. The plural suffix is /z/ after the voiced /v/, as the regular sound pattern predicts. Compare <em>roofs</em>, with /f/ followed by /s/. The change is lexically restricted even among words spelled with final <em>-f</em> or <em>-fe</em>. The plural of <em>child</em> makes a larger change. <em>Children</em> patterns with <em>the children were</em>, and its genitive is <em>the children’s</em>, with a suffix added to an already irregular plural form. A regular plural ending in /s/ or /z/ has a different genitive pattern.</p>
+<p>The same-written-form group includes <em>sheep</em> and many uses of <em>deer</em>. For some animal nouns, the base and an overt plural are both possible in at least some uses. <em>Fish</em> is common when counting individuals, and <em>fishes</em> is available, especially for kinds in technical use. Imported and regular forms can coexist, as in <em>appendices/appendixes</em>. To establish which predominates in a specialised context requires usage evidence from that context. Spelling alone does identify plurality in pairs such as <em>criterion/criteria</em>. It is ordinary to use <em>the criteria are clear</em> where several grounds of decision are involved.</p>
+<h3 id="where-a-compound-takes-its-plural">3.4 Where a compound takes its plural</h3>
+<details class="example has-diagram print-branching" id="ex-infl-3.2" style="--print-tree-width: 409.5px;"><summary><span class="ex-num">[3.2]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Two passers-by<span class="constituent-bracket">]</span> offered to help.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.2"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: Two (determinative)</li><li>Head, Nom: passers-by (plural noun)</li></ul></li><li>Head, VP<ul><li>Head, V: offered (verb)</li><li>Complement, infinitival clause: to help (infinitival clause)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.2"><svg width="455" height="250" viewBox="0 0 455 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-3.2 diagram-desc-infl-3.2"><title id="diagram-title-infl-3.2">Constituent tree for example 3.2</title><desc id="diagram-desc-infl-3.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="214.61908721923828" y1="36" x2="112.99790573120117" y2="58"></line><line class="branch" x1="214.61908721923828" y1="36" x2="316.2402687072754" y2="58"></line><line class="branch" x1="112.99790573120117" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="112.99790573120117" y1="105" x2="165.86386108398438" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="190"></line><line class="terminal-branch" x1="165.86386108398438" y1="174" x2="165.86386108398438" y2="190"></line><line class="branch" x1="316.2402687072754" y1="105" x2="258.7448043823242" y2="127"></line><line class="branch" x1="316.2402687072754" y1="105" x2="373.73573303222656" y2="127"></line><line class="terminal-branch" x1="258.7448043823242" y1="174" x2="258.7448043823242" y2="190"></line><line class="terminal-branch" x1="373.73573303222656" y1="174" x2="373.73573303222656" y2="190"></line></g><g><text x="214.61908721923828" y="28" class="category">Clause</text><text x="112.99790573120117" y="74" class="relation">Subject:</text><text x="112.99790573120117" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="213" class="word">Two</text><text x="60.13195037841797" y="232" class="lex">(determinative)</text><text x="165.86386108398438" y="143" class="relation">Head:</text><text x="165.86386108398438" y="166" class="category">Nom</text><text x="165.86386108398438" y="213" class="word">passers-by</text><text x="165.86386108398438" y="232" class="lex">(plural noun)</text><text x="316.2402687072754" y="74" class="relation">Head:</text><text x="316.2402687072754" y="97" class="category">VP</text><text x="258.7448043823242" y="143" class="relation">Head:</text><text x="258.7448043823242" y="166" class="category">V</text><text x="258.7448043823242" y="213" class="word">offered</text><text x="258.7448043823242" y="232" class="lex">(verb)</text><text x="373.73573303222656" y="143" class="relation">Complement:</text><text x="373.73573303222656" y="166" class="category">infinitival clause</text><text x="373.73573303222656" y="213" class="word">to help</text><text x="373.73573303222656" y="232" class="lex">(infinitival clause)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   Two (determinative)
+│  └─ Head · Nom   passers-by (plural noun)
+└─ Head · VP
+   ├─ Head · V   offered (verb)
+   └─ Complement · infinitival clause   to help (infinitival clause)</code></pre></details>
+
+<p>In <a class="ref" href="#ex-infl-3.2">[3.2]</a> the noun base carries the plural within the compound, <em>passer</em> → <em>passers</em>. In <em>grown-ups</em>, the suffix instead follows the whole compound. <em>Courts martial</em> traditionally places the plural on <em>court</em>, while <em>court martials</em> is also used. The two patterns should be recorded separately. The number normally affects agreement of the whole NP irrespective of where the plural marking is visible. With names, <em>How many Sams are in the class?</em> uses an ordinary count plural. <em>The Joneses have arrived</em> adds <em>-es</em> to the family name.</p>
+<h3 id="who-has-the-genitive-ending">3.5 Where genitive marking occurs</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-infl-3.3a" style="--print-tree-width: 315.90000000000003px;"><summary><span class="ex-num">[3.3a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Amy and Dev’s<span class="constituent-bracket">]</span> keys fit.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.3a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, genitive coordination of NPs: Amy and Dev’s (genitive coordination of NPs)</li><li>Head, Nom: keys (noun)</li></ul></li><li>Head, VP: fit (verb)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.3a"><svg width="351" height="290" viewBox="0 0 351 290" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-3.3a diagram-desc-infl-3.3a"><title id="diagram-title-infl-3.3a">Constituent tree for example 3.3a</title><desc id="diagram-desc-infl-3.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="245.58238983154297" y1="36" x2="178.9849090576172" y2="58"></line><line class="branch" x1="245.58238983154297" y1="36" x2="312.17987060546875" y2="58"></line><line class="branch" x1="178.9849090576172" y1="105" x2="110.43994140625" y2="127"></line><line class="branch" x1="178.9849090576172" y1="105" x2="247.52987670898438" y2="127"></line><line class="terminal-branch" x1="110.43994140625" y1="197" x2="110.43994140625" y2="213"></line><line class="terminal-branch" x1="247.52987670898438" y1="174" x2="247.52987670898438" y2="213"></line><line class="terminal-branch" x1="312.17987060546875" y1="105" x2="312.17987060546875" y2="213"></line></g><g><text x="245.58238983154297" y="28" class="category">Clause</text><text x="178.9849090576172" y="74" class="relation">Subject:</text><text x="178.9849090576172" y="97" class="category">NP</text><text x="110.43994140625" y="143" class="relation">Determiner:</text><text x="110.43994140625" y="166" class="category">genitive coordination of</text><text x="110.43994140625" y="189" class="category">NPs</text><text x="110.43994140625" y="236" class="word">Amy and Dev’s</text><text x="110.43994140625" y="255" class="lex">(genitive coordination of</text><text x="110.43994140625" y="272" class="lex">NPs)</text><text x="247.52987670898438" y="143" class="relation">Head:</text><text x="247.52987670898438" y="166" class="category">Nom</text><text x="247.52987670898438" y="236" class="word">keys</text><text x="247.52987670898438" y="255" class="lex">(noun)</text><text x="312.17987060546875" y="74" class="relation">Head:</text><text x="312.17987060546875" y="97" class="category">VP</text><text x="312.17987060546875" y="236" class="word">fit</text><text x="312.17987060546875" y="255" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · genitive coordination of NPs   Amy and Dev’s (genitive coordination of NPs)
+│  └─ Head · Nom   keys (noun)
+└─ Head · VP   fit (verb)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-infl-3.3b" style="--print-tree-width: 315.90000000000003px;"><summary><span class="ex-num">[3.3b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Amy’s<span class="constituent-bracket">]</span> and <span class="constituent-bracket">[</span>Dev’s<span class="constituent-bracket">]</span> keys fit.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.3b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, coordination of genitive NPs: Amy’s and Dev’s (coordination of genitive NPs)</li><li>Head, Nom: keys (noun)</li></ul></li><li>Head, VP: fit (verb)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.3b"><svg width="351" height="290" viewBox="0 0 351 290" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-3.3b diagram-desc-infl-3.3b"><title id="diagram-title-infl-3.3b">Constituent tree for example 3.3b</title><desc id="diagram-desc-infl-3.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="245.58238983154297" y1="36" x2="178.9849090576172" y2="58"></line><line class="branch" x1="245.58238983154297" y1="36" x2="312.17987060546875" y2="58"></line><line class="branch" x1="178.9849090576172" y1="105" x2="110.43994140625" y2="127"></line><line class="branch" x1="178.9849090576172" y1="105" x2="247.52987670898438" y2="127"></line><line class="terminal-branch" x1="110.43994140625" y1="197" x2="110.43994140625" y2="213"></line><line class="terminal-branch" x1="247.52987670898438" y1="174" x2="247.52987670898438" y2="213"></line><line class="terminal-branch" x1="312.17987060546875" y1="105" x2="312.17987060546875" y2="213"></line></g><g><text x="245.58238983154297" y="28" class="category">Clause</text><text x="178.9849090576172" y="74" class="relation">Subject:</text><text x="178.9849090576172" y="97" class="category">NP</text><text x="110.43994140625" y="143" class="relation">Determiner:</text><text x="110.43994140625" y="166" class="category">coordination of genitive</text><text x="110.43994140625" y="189" class="category">NPs</text><text x="110.43994140625" y="236" class="word">Amy’s and Dev’s</text><text x="110.43994140625" y="255" class="lex">(coordination of genitive</text><text x="110.43994140625" y="272" class="lex">NPs)</text><text x="247.52987670898438" y="143" class="relation">Head:</text><text x="247.52987670898438" y="166" class="category">Nom</text><text x="247.52987670898438" y="236" class="word">keys</text><text x="247.52987670898438" y="255" class="lex">(noun)</text><text x="312.17987060546875" y="74" class="relation">Head:</text><text x="312.17987060546875" y="97" class="category">VP</text><text x="312.17987060546875" y="236" class="word">fit</text><text x="312.17987060546875" y="255" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · coordination of genitive NPs   Amy’s and Dev’s (coordination of genitive NPs)
+│  └─ Head · Nom   keys (noun)
+└─ Head · VP   fit (verb)</code></pre></details>
+
+</div>
+<p>One reading of <a class="ref" href="#ex-infl-3.3a">[3.3a]</a> treats the owners jointly. The position of the genitive marker is at the right edge of the coordination. <a class="ref" href="#ex-infl-3.3b">[3.3b]</a> marks both coordinates, providing a natural form for distinguishing the sets held by Amy and Dev. The tree gives the shared-head analysis of <a class="ref" href="#ex-infl-3.3b">[3.3b]</a>. In an alternative with recovery of the head after <em>Amy’s</em>, the subject coordinates the two sets of keys. Neither the written apostrophe nor its position alone decides that attachment.</p>
+<h3 id="number-in-names-and-genitives">3.6 Plural forms of names and number in genitives</h3>
+<p>Ordinary names do not need plural marking when they designate a single bearer. <em>Two Amys</em> uses the name as a basis for counting people who bear it. Names ending in written <em>y</em> can retain that letter, as in <em>Amys</em>, beside <em>families</em> from <em>family</em>. A family name ending in a sibilant can have a syllabic plural, as in <em>the Joneses</em>. The spelling of the name matters as well as its pronunciation. The plural family name can then be used as the base for a genitive, <em>the Joneses’ front door</em>. Compare the singular genitive of a person called Jones, written <em>Jones’s</em> in a style that adds written <em>’s</em> to the singular. Other styles permit <em>Jones’</em> in particular cases. <a href="noun-phrases.html#descriptive-uses-of-names">Chapter 5, names in descriptions</a> · <a href="punctuation.html#apostrophe-at-the-boundary">Chapter 20, apostrophes</a></p>
+<p>The written forms <em>the judge’s notes</em>, <em>the judges’ notes</em> and <em>the judges</em> can contain the same syllabic ending from <em>judge</em>. In speech the number of judges contributing notes may be recoverable only from context or other dependents. <em>The two judges’ notes</em> settles the number. In <em>the two children’s notes</em>, plural <em>children</em> has no final regular plural suffix and adds the genitive /z/. <em>The woman at the desk’s notes</em> puts the genitive at the edge of a larger NP. Which item supplies the final sound can differ from which noun is the head inside the genitive. <a href="noun-phrases.html#case-and-the-genitive-construction">Chapter 5, the genitive at the edge of a phrase</a></p>
+<h2 data-example-prefix="infl-" id="verbal-inflection"><span class="secno">4 </span>Verbal paradigms and reduced auxiliaries</h2>
+<h3 id="irregular-groups">4.1 Irregular verb paradigms</h3>
+<table>
+<thead>
+<tr>
+<th>Plain</th>
+<th>Preterite</th>
+<th>Past participle</th>
+<th>Relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>call</em></td>
+<td><em>called</em></td>
+<td><em>called</em></td>
+<td>Regular</td>
+</tr>
+<tr>
+<td><em>keep</em></td>
+<td><em>kept</em></td>
+<td><em>kept</em></td>
+<td>Vowel change and final /t/</td>
+</tr>
+<tr>
+<td><em>cut</em></td>
+<td><em>cut</em></td>
+<td><em>cut</em></td>
+<td>Same shape in all three</td>
+</tr>
+<tr>
+<td><em>sing</em></td>
+<td><em>sang</em></td>
+<td><em>sung</em></td>
+<td>Vowels distinguish all three</td>
+</tr>
+<tr>
+<td><em>come</em></td>
+<td><em>came</em></td>
+<td><em>come</em></td>
+<td>Plain and participle share a shape</td>
+</tr>
+<tr>
+<td><em>take</em></td>
+<td><em>took</em></td>
+<td><em>taken</em></td>
+<td>Vowel change and participial ending</td>
+</tr>
+<tr>
+<td><em>go</em></td>
+<td><em>went</em></td>
+<td><em>gone</em></td>
+<td>Suppletive preterite</td>
+</tr>
+</tbody>
+</table>
+<p>Related verbs do not always copy their visible base. <em>Rewrite</em> patterns with <em>write</em> in <em>rewrote</em> and <em>rewritten</em>. <em>Welcome</em> has regular <em>welcomed</em>. A newly adopted lexeme can use the regular pattern even with a familiar irregular verb as a spelling neighbour.</p>
+<p>Principal parts show which forms a verb can share and where a change in shape distinguishes them. <em>Cut</em> shares one shape across three slots. <em>Sing</em>, <em>sang</em> and <em>sung</em> distinguish those slots by vowel. Compare verbs with similar patterns to see what one form lets us predict about another, then check for exceptions associated with the individual lexeme.</p>
+<p>Auxiliary <em>to</em> has a one-form paradigm. The <strong><em>to</em> form</strong> is distinct from the plain form by its distribution. In <em>Chi seems <span class="constituent-bracket">[</span>to <span class="constituent-bracket">[</span>know<span class="constituent-bracket">]</span><span class="constituent-bracket">]</span></em>, <em>seem</em> selects the infinitival <em>to know</em>, and <em>to</em> selects the plain-form non-finite clause <em>know</em>. <a href="non-finite-clauses.html#where-infinitival-to-occurs">Chapter 14, where <em>to</em> occurs</a></p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Principal parts</th>
+<th>Examples</th>
+<th>Diagnostic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Irregular alveolar ending in both past forms</td>
+<td><em>sleep/slept/slept</em>, <em>lose/lost/lost</em></td>
+<td>The vowel or final consonant may change as well as having /t/</td>
+</tr>
+<tr>
+<td>Vowel change, preterite and participle alike</td>
+<td><em>find/found/found</em>, <em>sit/sat/sat</em></td>
+<td>No regular <em>-ed</em> ending</td>
+</tr>
+<tr>
+<td>Three distinct vowel shapes</td>
+<td><em>drink/drank/drunk</em>, <em>begin/began/begun</em></td>
+<td>The perfect environment distinguishes the third part from the second</td>
+</tr>
+<tr>
+<td>Past participle with <em>-en</em></td>
+<td><em>break/broke/broken</em>, <em>give/gave/given</em></td>
+<td>The participle may combine a base alternation and suffix</td>
+</tr>
+<tr>
+<td>Special present singular</td>
+<td><em>have/has</em>, <em>do/does</em>, <em>say/says</em></td>
+<td>The spelling can disguise a difference in pronunciation</td>
+</tr>
+<tr>
+<td>Lexically or regionally conditioned alternants</td>
+<td><em>burned/burnt</em>, <em>learned/learnt</em></td>
+<td>Check both whether the form is available and which slot it occupies</td>
+</tr>
+<tr>
+<td>Suppletion</td>
+<td><em>go/went/gone</em>, the several forms of <em>be</em></td>
+<td>Different bases enter a single contemporary paradigm</td>
+</tr>
+</tbody>
+</table>
+<p><em>The roof was burnt</em> can describe a resulting condition or a passive event. Where lexical contrasts develop, inflection may be associated with a particular sense. <em>The picture was hung on a hook</em> uses one form of <em>hang</em>, and <em>hanged</em> is used for execution by hanging. A derivative with an apparently familiar second part can inherit an irregular paradigm (<em>redo/redid/redone</em>), while a homographic sequence can behave regularly in a different lexeme. <em>Welcome/welcomed</em> illustrates why written resemblance is insufficient. <a href="/constructionary/linguist/irregular-ablaut-verb-001/">Constructionary, vowel alternations in verb paradigms</a></p>
+<p>The treebank has <em>I wrote MULES AND MEN</em> and <em>he has written several books</em>. <em>Wrote</em> heads a finite preterite VP. <em>Written</em> heads a past-participial VP inside the complement of perfect <em>has</em>. The corpus examples put the two forms of <em>write</em> in different grammatical environments. <a href="corpus/treebank-evidence.tsv">Treebank examples 18.1</a></p>
+<h4 id="auxiliary-paradigms">4.1.1 The paradigms of <em>be</em>, <em>have</em> and <em>do</em></h4>
+<p><em>Be</em> distinguishes more agreement forms than other verbs, and its irrealis form coincides in shape with one of its preterite forms. The subject column shows where the distinctions are visible in the reference variety. Negative inflection is available in primary constructions. <a href="https://doi.org/10.1017/9781316423530.004">Huddleston (2002), ch.&nbsp;3, §§1.1, 1.7 and 1.9</a></p>
+<p><span id="be-paradigm"></span></p>
+<table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th>Form of <em>be</em></th>
+<th>Subject or construction</th>
+<th>Affirmative</th>
+<th>Inflected negative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Present, first-person singular</td>
+<td><em>I</em></td>
+<td><em>am</em></td>
+<td><em>amn’t</em> in some varieties, <em>aren’t</em> in inverted <em>Aren’t I?</em></td>
+</tr>
+<tr>
+<td>Present, third-person singular</td>
+<td><em>she, he, it, the gate</em></td>
+<td><em>is</em></td>
+<td><em>isn’t</em></td>
+</tr>
+<tr>
+<td>Present, elsewhere</td>
+<td><em>you, we, they, the gates</em></td>
+<td><em>are</em></td>
+<td><em>aren’t</em></td>
+</tr>
+<tr>
+<td>Preterite, first- or third-person singular</td>
+<td><em>I, she, he, it, the gate</em></td>
+<td><em>was</em></td>
+<td><em>wasn’t</em></td>
+</tr>
+<tr>
+<td>Preterite, elsewhere</td>
+<td><em>you, we, they, the gates</em></td>
+<td><em>were</em></td>
+<td><em>weren’t</em></td>
+</tr>
+<tr>
+<td>Irrealis</td>
+<td>Distinct from <em>was</em> with <em>I</em> or a third-person singular subject</td>
+<td><em>were</em></td>
+<td><em>weren’t</em></td>
+</tr>
+<tr>
+<td>Plain</td>
+<td><em>Be ready</em>, <em>that Chi be ready</em>, <em>might be ready</em></td>
+<td><em>be</em></td>
+<td></td>
+</tr>
+<tr>
+<td>Gerund-participle</td>
+<td><em>is being repaired</em></td>
+<td><em>being</em></td>
+<td></td>
+</tr>
+<tr>
+<td>Past participle</td>
+<td><em>has been repaired</em></td>
+<td><em>been</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Compare <em>The gate was open yesterday</em> with <em>If the gate were open now, we could leave</em>. The former uses a preterite for time and the latter uses irrealis <em>were</em> for remoteness. With a subject such as <em>they</em>, preterite <em>were</em> already has the same shape. <em>I am not</em> and <em>I’m not</em> use a separate negative word. In <em>Don’t be late</em>, the negative form belongs to <em>do</em>, and <em>be</em> retains its plain form. <a href="verbs.html#plain-subjunctive-and-irrealis">Chapter 3, subjunctive and irrealis</a> · <a href="negation.html#verbal-negation">Chapter 9, verbal negation</a></p>
+<p><em>Have</em> and <em>do</em> have the ordinary affirmative verb forms and also have negative inflection. Supportive <em>do</em> occurs in tensed clauses and imperatives. In <em>Amy is doing the paperwork</em> and <em>Amy has done the paperwork</em>, <em>doing</em> and <em>done</em> are lexical verbs with an NP object. <a href="verbs.html#auxiliary-position-do-support">Chapter 3, auxiliary position and the limits of <em>do</em></a></p>
+<table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr>
+<th>Form</th>
+<th><em>Have</em></th>
+<th>Negative <em>have</em></th>
+<th><em>Do</em></th>
+<th>Negative <em>do</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Third-person singular present</td>
+<td><em>has</em></td>
+<td><em>hasn’t</em></td>
+<td><em>does</em></td>
+<td><em>doesn’t</em></td>
+</tr>
+<tr>
+<td>Plain present</td>
+<td><em>have</em></td>
+<td><em>haven’t</em></td>
+<td><em>do</em></td>
+<td><em>don’t</em></td>
+</tr>
+<tr>
+<td>Preterite</td>
+<td><em>had</em></td>
+<td><em>hadn’t</em></td>
+<td><em>did</em></td>
+<td><em>didn’t</em></td>
+</tr>
+<tr>
+<td>Plain</td>
+<td><em>have</em></td>
+<td></td>
+<td><em>do</em></td>
+<td><em>don’t</em> in the negative imperative</td>
+</tr>
+<tr>
+<td>Gerund-participle</td>
+<td><em>having</em></td>
+<td></td>
+<td><em>doing</em></td>
+<td></td>
+</tr>
+<tr>
+<td>Past participle</td>
+<td><em>had</em></td>
+<td></td>
+<td><em>done</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>For the central modals and their negative forms, see <a href="verbs.html#central-modal-forms">Chapter 3</a>.</p>
+<h3 id="auxiliary-reductions">4.2 Negative forms and contracted auxiliaries</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-infl-4.1a" style="--print-tree-width: 436.5px;"><summary><span class="ex-num">[4.1a]</span><span class="ex-sentence"><em>Amy’s <span class="u1">finished</span> the inspection.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (reduced perfect auxiliary): ’s (verb)</li><li>Complement, past-participial clause: finished the inspection (past-participial clause)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1a"><svg width="485" height="273" viewBox="0 0 485 273" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.1a diagram-desc-infl-4.1a"><title id="diagram-title-infl-4.1a">Constituent tree for example 4.1a</title><desc id="diagram-desc-infl-4.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="170.64385986328125" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="170.64385986328125" y1="36" x2="283.7947692871094" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="213"></line><line class="branch" x1="283.7947692871094" y1="105" x2="191.42584228515625" y2="127"></line><line class="branch" x1="283.7947692871094" y1="105" x2="376.1636962890625" y2="127"></line><line class="terminal-branch" x1="191.42584228515625" y1="197" x2="191.42584228515625" y2="213"></line><line class="terminal-branch" x1="376.1636962890625" y1="174" x2="376.1636962890625" y2="213"></line></g><g><text x="170.64385986328125" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="236" class="word">Amy</text><text x="57.492950439453125" y="255" class="lex">(proper noun)</text><text x="283.7947692871094" y="74" class="relation">Head:</text><text x="283.7947692871094" y="97" class="category">VP</text><text x="191.42584228515625" y="143" class="relation">Head:</text><text x="191.42584228515625" y="166" class="category">V (reduced perfect</text><text x="191.42584228515625" y="189" class="category">auxiliary)</text><text x="191.42584228515625" y="236" class="word">’s</text><text x="191.42584228515625" y="255" class="lex">(verb)</text><text x="376.1636962890625" y="143" class="relation">Complement:</text><text x="376.1636962890625" y="166" class="category">past-participial clause</text><text x="376.1636962890625" y="236" class="word">finished the inspection</text><text x="376.1636962890625" y="255" class="lex">(past-participial clause)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (reduced perfect auxiliary)   ’s (verb)
+   └─ Complement · past-participial clause   finished the inspection (past-participial clause)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-infl-4.1b" style="--print-tree-width: 467.1px;"><summary><span class="ex-num">[4.1b]</span><span class="ex-sentence"><em>Amy’s <span class="u1">checking</span> the inspection record.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (reduced progressive auxiliary): ’s (verb)</li><li>Complement, gerund-participial clause: checking the inspection record (gerund-participial clause)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1b"><svg width="519" height="298" viewBox="0 0 519 298" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.1b diagram-desc-infl-4.1b"><title id="diagram-title-infl-4.1b">Constituent tree for example 4.1b</title><desc id="diagram-desc-infl-4.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="182.7093448638916" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="182.7093448638916" y1="36" x2="307.9257392883301" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="213"></line><line class="branch" x1="307.9257392883301" y1="105" x2="207.06582641601562" y2="127"></line><line class="branch" x1="307.9257392883301" y1="105" x2="408.78565216064453" y2="127"></line><line class="terminal-branch" x1="207.06582641601562" y1="197" x2="207.06582641601562" y2="213"></line><line class="terminal-branch" x1="408.78565216064453" y1="197" x2="408.78565216064453" y2="213"></line></g><g><text x="182.7093448638916" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="236" class="word">Amy</text><text x="57.492950439453125" y="255" class="lex">(proper noun)</text><text x="307.9257392883301" y="74" class="relation">Head:</text><text x="307.9257392883301" y="97" class="category">VP</text><text x="207.06582641601562" y="143" class="relation">Head:</text><text x="207.06582641601562" y="166" class="category">V (reduced progressive</text><text x="207.06582641601562" y="189" class="category">auxiliary)</text><text x="207.06582641601562" y="236" class="word">’s</text><text x="207.06582641601562" y="255" class="lex">(verb)</text><text x="408.78565216064453" y="143" class="relation">Complement:</text><text x="408.78565216064453" y="166" class="category">gerund-participial</text><text x="408.78565216064453" y="189" class="category">clause</text><text x="408.78565216064453" y="236" class="word">checking the inspection</text><text x="408.78565216064453" y="261" class="word">record</text><text x="408.78565216064453" y="280" class="lex">(gerund-participial clause)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (reduced progressive auxiliary)   ’s (verb)
+   └─ Complement · gerund-participial clause   checking the inspection record (gerund-participial clause)</code></pre></details>
+
+</div>
+<p>The reduced form <em>’s</em> can realise <em>has</em> or <em>is</em>. The complement distinguishes them in [4.1]. A separate positive auxiliary can bear stress or survive omission of its complement, as in <em>Yes, she has</em>. The reduced positive form is unavailable on its own in <em><span class="judgement star">*</span>Yes, she’s</em> in that use. Negative <em>hasn’t</em> can both be stranded (<em>No, she hasn’t</em>) and appear before the subject in a question. Negative auxiliaries include irregular forms such as <em>won’t</em> and varieties differ in their negative forms of <em>am</em>. <a href="negation.html#verbal-negation">Chapter 9</a></p>
+<h3 id="two-ways-to-reduce-an-auxiliary-sequence">4.3 Two ways to reduce an auxiliary sequence</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-infl-4.2a" style="--print-tree-width: 423.90000000000003px;"><summary><span class="ex-num">[4.2a]</span><span class="ex-sentence"><em>Amy <span class="u1">hasn’t</span> arrived.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (negative perfect auxiliary): hasn’t (verb)</li><li>Complement, past-participial clause: arrived (verb)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2a"><svg width="471" height="273" viewBox="0 0 471 273" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.2a diagram-desc-infl-4.2a"><title id="diagram-title-infl-4.2a">Constituent tree for example 4.2a</title><desc id="diagram-desc-infl-4.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="169.37686157226562" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="169.37686157226562" y1="36" x2="281.2607727050781" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="213"></line><line class="branch" x1="281.2607727050781" y1="105" x2="192.36583709716797" y2="127"></line><line class="branch" x1="281.2607727050781" y1="105" x2="370.1557083129883" y2="127"></line><line class="terminal-branch" x1="192.36583709716797" y1="197" x2="192.36583709716797" y2="213"></line><line class="terminal-branch" x1="370.1557083129883" y1="174" x2="370.1557083129883" y2="213"></line></g><g><text x="169.37686157226562" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="236" class="word">Amy</text><text x="57.492950439453125" y="255" class="lex">(proper noun)</text><text x="281.2607727050781" y="74" class="relation">Head:</text><text x="281.2607727050781" y="97" class="category">VP</text><text x="192.36583709716797" y="143" class="relation">Head:</text><text x="192.36583709716797" y="166" class="category">V (negative perfect</text><text x="192.36583709716797" y="189" class="category">auxiliary)</text><text x="192.36583709716797" y="236" class="word">hasn’t</text><text x="192.36583709716797" y="255" class="lex">(verb)</text><text x="370.1557083129883" y="143" class="relation">Complement:</text><text x="370.1557083129883" y="166" class="category">past-participial clause</text><text x="370.1557083129883" y="236" class="word">arrived</text><text x="370.1557083129883" y="255" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (negative perfect auxiliary)   hasn’t (verb)
+   └─ Complement · past-participial clause   arrived (verb)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-infl-4.2b" style="--print-tree-width: 558.9px;"><summary><span class="ex-num">[4.2b]</span><span class="ex-sentence"><em>Amy<span class="u1">’s</span> not arrived.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (reduced perfect auxiliary): ’s (verb)</li><li>Adjunct, AdvP (negation): not (adverb)</li><li>Complement, past-participial clause: arrived (verb)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2b"><svg width="621" height="273" viewBox="0 0 621 273" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.2b diagram-desc-infl-4.2b"><title id="diagram-title-infl-4.2b">Constituent tree for example 4.2b</title><desc id="diagram-desc-infl-4.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="206.6818447113037" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="206.6818447113037" y1="36" x2="355.8707389831543" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="213"></line><line class="branch" x1="355.8707389831543" y1="105" x2="191.42584228515625" y2="127"></line><line class="branch" x1="355.8707389831543" y1="105" x2="350.3857421875" y2="127"></line><line class="branch" x1="355.8707389831543" y1="105" x2="520.3156356811523" y2="127"></line><line class="terminal-branch" x1="191.42584228515625" y1="197" x2="191.42584228515625" y2="213"></line><line class="terminal-branch" x1="350.3857421875" y1="174" x2="350.3857421875" y2="213"></line><line class="terminal-branch" x1="520.3156356811523" y1="174" x2="520.3156356811523" y2="213"></line></g><g><text x="206.6818447113037" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="236" class="word">Amy</text><text x="57.492950439453125" y="255" class="lex">(proper noun)</text><text x="355.8707389831543" y="74" class="relation">Head:</text><text x="355.8707389831543" y="97" class="category">VP</text><text x="191.42584228515625" y="143" class="relation">Head:</text><text x="191.42584228515625" y="166" class="category">V (reduced perfect</text><text x="191.42584228515625" y="189" class="category">auxiliary)</text><text x="191.42584228515625" y="236" class="word">’s</text><text x="191.42584228515625" y="255" class="lex">(verb)</text><text x="350.3857421875" y="143" class="relation">Adjunct:</text><text x="350.3857421875" y="166" class="category">AdvP (negation)</text><text x="350.3857421875" y="236" class="word">not</text><text x="350.3857421875" y="255" class="lex">(adverb)</text><text x="520.3156356811523" y="143" class="relation">Complement:</text><text x="520.3156356811523" y="166" class="category">past-participial clause</text><text x="520.3156356811523" y="236" class="word">arrived</text><text x="520.3156356811523" y="255" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (reduced perfect auxiliary)   ’s (verb)
+   ├─ Adjunct · AdvP (negation)   not (adverb)
+   └─ Complement · past-participial clause   arrived (verb)</code></pre></details>
+
+</div>
+<p>The verb in <a class="ref" href="#ex-infl-4.2a">[4.2a]</a> has an inflected negative form. <a class="ref" href="#ex-infl-4.2b">[4.2b]</a> has the positive auxiliary clitic and a separate negative adverb. <em>Hasn’t Amy arrived?</em> takes the negative form with the auxiliary into initial position. <em>Has Amy not arrived?</em> keeps the separate negative after the subject. <em>No, she hasn’t</em> has a stranded negative auxiliary. Compare <em>Yes, she has</em> and <em><span class="judgement star">*</span>Yes, she’s</em> with the same unexpressed participial complement. The contrasts distinguish the inflected negative from the positive clitic. Analytic <em>am not</em> can alternate with <em>I’m not</em>, and <em>aren’t I?</em> supplies an inverted form for many speakers. <em>Ain’t</em> has a wider range of uses in some varieties than any single negative form of <em>be</em> or <em>have</em> in the reference pattern. <a href="negation.html#verbal-negation">Chapter 9, verbal negation</a></p>
+<p>The reduced positive forms <em>’m, ’re, ’ve, ’ll, ’s, ’d</em> differ in where they can occur. <em>’d</em> can represent perfect <em>had</em> or modal <em>would</em> in <em>Amy’d gone</em> and <em>Amy’d go</em>. The choice of following clause makes the distinction. In an ordinary declarative <em>Amy and I are ready</em> the immediate phonological neighbour of <em>are</em> is <em>I</em>, but <em>I</em> alone is not the subject. Reduced forms vary in their tolerance of such configurations. The more mobile <em>’s</em> can occur after a phrase or after an interrogative word, as in <em>Why’s that?</em> A spelling convention may render a reduction more or less freely than the habitual pronunciation of a particular speaker.</p>
+<h3 id="special-present-and-negative-forms">4.4 Irregular third-person and negative auxiliary forms</h3>
+<p><em>Does</em> and <em>says</em> have vowels different from those of <em>do</em> and <em>say</em> in their ordinary full forms. Written <em>-es</em> or <em>-s</em> alone gives little guidance to the difference. <em>Has</em> corresponds to <em>have</em>, with a difference in the base visible in the spelling. The forms of <em>be</em> distinguish first-person singular <em>am</em>, third-person singular <em>is</em>, and <em>are</em> elsewhere in the present tense. Plain <em>be</em> is available in constructions such as <em>Be ready</em> and <em>Amy should be ready</em>. In <em>Amy may be ready</em>, <em>may</em> has the same form with other persons and numbers. The availability of agreement marking depends on which verb is in the primary position. <a href="verbs.html#primary-and-secondary-verb-forms">Chapter 3, forms</a></p>
+<p>With many auxiliaries, the negative form can be recognised as the base with <em>-n’t</em>. <em>Won’t</em> has a shape different enough from <em>will</em> to be learned separately, and <em>don’t</em> shows a vowel distinction from full positive <em>do</em>. <em>She doesn’t know</em> and <em>They don’t know</em> distinguish two present forms. Negative <em>don’t</em> in <em>Don’t be late</em> also appears in the negative imperative. <em>Aren’t I late?</em> is widely available in the inverted first-person singular construction. <em>I’m not late</em> gives a more general non-inverted option, and <em>amn’t</em> is used in some varieties, notably in Ireland and Scotland. The contrasts concern the distribution of the forms in whole constructions. <a href="negation.html#verbal-negation">Chapter 9, verbal negation</a> · <a href="clause-type.html#imperative-clauses">Chapter 10, negative imperatives</a></p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-infl-4.3a" style="--print-tree-width: 443.7px;"><summary><span class="ex-num">[4.3a]</span><span class="ex-sentence"><em><span class="u1">Aren’t</span> I <span class="gap" role="img" aria-label="gap"></span> late?</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3a"><ul><li>Clause (basic interrogative)<ul><li>Pre, V: Aren’tᵢ (verb, negative auxiliary)</li><li>Nucleus, clause<ul><li>Subject, NP: I (pronoun)</li><li>Head, VP<ul><li>Head, gap: —ᵢ</li><li>Predicative complement, AdjP: late (adjective)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3a"><svg width="493" height="342" viewBox="0 0 493 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.3a diagram-desc-infl-4.3a"><title id="diagram-title-infl-4.3a">Constituent tree for example 4.3a</title><desc id="diagram-desc-infl-4.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="176.21179008483887" y1="59" x2="83.8058853149414" y2="81"></line><line class="branch" x1="176.21179008483887" y1="59" x2="268.6176948547363" y2="81"></line><line class="terminal-branch" x1="83.8058853149414" y1="128" x2="83.8058853149414" y2="282"></line><line class="branch" x1="268.6176948547363" y1="128" x2="202.0037384033203" y2="150"></line><line class="branch" x1="268.6176948547363" y1="128" x2="335.23165130615234" y2="150"></line><line class="terminal-branch" x1="202.0037384033203" y1="197" x2="202.0037384033203" y2="282"></line><line class="branch" x1="335.23165130615234" y1="197" x2="274.3957061767578" y2="219"></line><line class="branch" x1="335.23165130615234" y1="197" x2="396.0675964355469" y2="219"></line><line class="terminal-branch" x1="274.3957061767578" y1="266" x2="274.3957061767578" y2="282"></line><line class="terminal-branch" x1="396.0675964355469" y1="266" x2="396.0675964355469" y2="282"></line></g><g><text x="176.21179008483887" y="28" class="category">Clause (basic</text><text x="176.21179008483887" y="51" class="category">interrogative)</text><text x="83.8058853149414" y="97" class="relation">Pre:</text><text x="83.8058853149414" y="120" class="category">V</text><text x="83.8058853149414" y="305" class="word">Aren’tᵢ</text><text x="83.8058853149414" y="324" class="lex">(verb, negative auxiliary)</text><text x="268.6176948547363" y="97" class="relation">Nucleus:</text><text x="268.6176948547363" y="120" class="category">clause</text><text x="202.0037384033203" y="166" class="relation">Subject:</text><text x="202.0037384033203" y="189" class="category">NP</text><text x="202.0037384033203" y="305" class="word">I</text><text x="202.0037384033203" y="324" class="lex">(pronoun)</text><text x="335.23165130615234" y="166" class="relation">Head:</text><text x="335.23165130615234" y="189" class="category">VP</text><text x="274.3957061767578" y="235" class="relation">Head:</text><text x="274.3957061767578" y="258" class="category">gap</text><text x="274.3957061767578" y="305" class="word">—ᵢ</text><text x="396.0675964355469" y="235" class="relation">Predicative complement:</text><text x="396.0675964355469" y="258" class="category">AdjP</text><text x="396.0675964355469" y="305" class="word">late</text><text x="396.0675964355469" y="324" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (basic interrogative)
+├─ Pre · V   Aren’tᵢ (verb, negative auxiliary)
+└─ Nucleus · clause
+   ├─ Subject · NP   I (pronoun)
+   └─ Head · VP
+      ├─ Head · gap   —ᵢ
+      └─ Predicative complement · AdjP   late (adjective)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-infl-4.3b" style="--print-tree-width: 430.2px;"><summary><span class="ex-num">[4.3b]</span><span class="ex-sentence"><em><span class="u1">Am</span> I <span class="gap" role="img" aria-label="gap"></span> not late?</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3b"><ul><li>Clause (basic interrogative)<ul><li>Pre, V: Amᵢ (verb)</li><li>Nucleus, clause<ul><li>Subject, NP: I (pronoun)</li><li>Head, VP<ul><li>Head, gap: —ᵢ</li><li>Adjunct, AdvP: not (adverb)</li><li>Predicative complement, AdjP: late (adjective)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3b"><svg width="478" height="342" viewBox="0 0 478 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-4.3b diagram-desc-infl-4.3b"><title id="diagram-title-infl-4.3b">Constituent tree for example 4.3b</title><desc id="diagram-desc-infl-4.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="117.11170387268066" y1="59" x2="38" y2="81"></line><line class="branch" x1="117.11170387268066" y1="59" x2="196.22340774536133" y2="81"></line><line class="terminal-branch" x1="38" y1="128" x2="38" y2="282"></line><line class="branch" x1="196.22340774536133" y1="128" x2="110.3919677734375" y2="150"></line><line class="branch" x1="196.22340774536133" y1="128" x2="282.05484771728516" y2="150"></line><line class="terminal-branch" x1="110.3919677734375" y1="197" x2="110.3919677734375" y2="282"></line><line class="branch" x1="282.05484771728516" y1="197" x2="182.783935546875" y2="219"></line><line class="branch" x1="282.05484771728516" y1="197" x2="252.71890258789062" y2="219"></line><line class="branch" x1="282.05484771728516" y1="197" x2="381.3257598876953" y2="219"></line><line class="terminal-branch" x1="182.783935546875" y1="266" x2="182.783935546875" y2="282"></line><line class="terminal-branch" x1="252.71890258789062" y1="266" x2="252.71890258789062" y2="282"></line><line class="terminal-branch" x1="381.3257598876953" y1="266" x2="381.3257598876953" y2="282"></line></g><g><text x="117.11170387268066" y="28" class="category">Clause (basic</text><text x="117.11170387268066" y="51" class="category">interrogative)</text><text x="38" y="97" class="relation">Pre:</text><text x="38" y="120" class="category">V</text><text x="38" y="305" class="word">Amᵢ</text><text x="38" y="324" class="lex">(verb)</text><text x="196.22340774536133" y="97" class="relation">Nucleus:</text><text x="196.22340774536133" y="120" class="category">clause</text><text x="110.3919677734375" y="166" class="relation">Subject:</text><text x="110.3919677734375" y="189" class="category">NP</text><text x="110.3919677734375" y="305" class="word">I</text><text x="110.3919677734375" y="324" class="lex">(pronoun)</text><text x="282.05484771728516" y="166" class="relation">Head:</text><text x="282.05484771728516" y="189" class="category">VP</text><text x="182.783935546875" y="235" class="relation">Head:</text><text x="182.783935546875" y="258" class="category">gap</text><text x="182.783935546875" y="305" class="word">—ᵢ</text><text x="252.71890258789062" y="235" class="relation">Adjunct:</text><text x="252.71890258789062" y="258" class="category">AdvP</text><text x="252.71890258789062" y="305" class="word">not</text><text x="252.71890258789062" y="324" class="lex">(adverb)</text><text x="381.3257598876953" y="235" class="relation">Predicative complement:</text><text x="381.3257598876953" y="258" class="category">AdjP</text><text x="381.3257598876953" y="305" class="word">late</text><text x="381.3257598876953" y="324" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (basic interrogative)
+├─ Pre · V   Amᵢ (verb)
+└─ Nucleus · clause
+   ├─ Subject · NP   I (pronoun)
+   └─ Head · VP
+      ├─ Head · gap   —ᵢ
+      ├─ Adjunct · AdvP   not (adverb)
+      └─ Predicative complement · AdjP   late (adjective)</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-infl-4.3a">[4.3a]</a> the initial negative auxiliary has the special form compatible with subject <em>I</em> in a question or tag. In <a class="ref" href="#ex-infl-4.3b">[4.3b]</a> ordinary <em>am</em> precedes the subject, and separate <em>not</em> stays in the VP within the nucleus. Both ask a negative question. The difference in where the negative material appears is evidence that the first is a negative verb form and the second a construction with a separate word.</p>
+<h2 data-example-prefix="infl-" id="degree-inflection"><span class="secno">5 </span>Grade</h2>
+<p><em>Tall/taller/tallest</em> show the common inflectional pattern. <em>Happy/happier/happiest</em> show the spelling adjustment after consonant plus <em>y</em>. <em>Good/better/best</em> are irregular. Inflection is most readily available with short adjectives, but individual lexemes and constructions matter. <em>More polite</em> and <em>politer</em> are both available to many speakers. The shape of a comparative can also be recruited for a special construction. <em>The sooner, the better</em> uses inflected forms in a correlative. <a href="adjectives-and-adverbs.html">Chapter 6</a> · <a href="comparative-constructions.html">Chapter 13</a></p>
+<h3 id="lexical-fit-and-comparison">5.1 Irregular and competing forms of comparison</h3>
+<p><em>Fine/finer/finest</em> omits the final <em>e</em> of the base before <em>-er</em> and <em>-est</em> in the written forms. <em>Big/bigger/biggest</em> doubles the consonant. Other comparisons use forms whose shape cannot be predicted from the plain form. The table includes grade in adjectives and adverbs and quantity comparisons with determinatives. <a href="https://doi.org/10.1017/9781316423530.019">Palmer, Huddleston and Pullum (2002), ch.&nbsp;18, §3.1</a></p>
+<p><span id="irregular-grade"></span></p>
+<table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th>Plain</th>
+<th>Comparative</th>
+<th>Superlative</th>
+<th>Distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>good</em>, <em>well</em></td>
+<td><em>better</em></td>
+<td><em>best</em></td>
+<td>Adjective in <em>a better rope</em> or <em>Amy is better now</em>. Adverb in <em>Dev sang better</em>.</td>
+</tr>
+<tr>
+<td><em>bad</em>, <em>badly</em></td>
+<td><em>worse</em></td>
+<td><em>worst</em></td>
+<td>Adjective in <em>a worse fault</em>. Adverb in <em>Dev sang worse</em>. Health adjective <em>ill</em> can also have <em>worse</em> as its comparative.</td>
+</tr>
+<tr>
+<td><em>far</em></td>
+<td><em>farther</em>, <em>further</em></td>
+<td><em>farthest</em>, <em>furthest</em></td>
+<td>Both series occur with distance. <em>Further</em> also expresses extension in <em>further information</em>.</td>
+</tr>
+<tr>
+<td><em>old</em></td>
+<td><em>older</em>, <em>elder</em></td>
+<td><em>oldest</em>, <em>eldest</em></td>
+<td>The forms with <em>e</em> are restricted. Compare <em>her elder sister</em> with <em>her sister is older than Chi</em>.</td>
+</tr>
+<tr>
+<td><em>much</em>, <em>many</em></td>
+<td><em>more</em></td>
+<td><em>most</em></td>
+<td><em>Much water</em> and <em>many keys</em> both yield <em>more</em> and <em>most</em>.</td>
+</tr>
+<tr>
+<td><em>little</em> (quantity)</td>
+<td><em>less</em></td>
+<td><em>least</em></td>
+<td>Compare amount in <em>little water</em> and size in <em>a little gate</em>, where <em>smaller</em> is an ordinary way to express the comparative.</td>
+</tr>
+</tbody>
+</table>
+<p>The form in the comparative can leave the category of the plain counterpart unresolved. In <em>She sang better</em>, distribution establishes an AdvP in adjunct function within the VP. In <em>the better rope</em>, it establishes an AdjP modifying the nominal. For comparison with a count, see <a href="comparative-constructions.html#comparison-measures">Chapter 13, comparing numbers and amounts</a>.</p>
+<p><em>More polite</em> and <em>politer</em> are both available to many speakers, and <em>more careful</em> is ordinary where <em><span class="judgement star">*</span>carefuller</em> is excluded in the reference pattern. Syllable count is a guide, with lexical and phonological exceptions. The analytic option can be useful even with a short adjective, particularly when the expression lets a speaker contrast two qualities. <em>The chord is more loud than clear</em> compares descriptions differently from ordinary <em>The second chord is louder than the first</em>. In the neutral standard construction <em><span class="judgement star">*</span>more louder</em> stacks two expressions of the same grade. Stacking can be conventional in other varieties and should be assessed in the appropriate variety.</p>
+<h2 data-example-prefix="infl-" id="connected-speech"><span class="secno">6 </span>Weak forms and connected speech</h2>
+<h3 id="full-weak-and-clitic-forms">6.1 Full, weak and clitic forms</h3>
+<p>Compare <em>Look <span class="constituent-bracket">[</span>at the latch<span class="constituent-bracket">]</span></em> with <em>What are you looking at?</em> The preposition commonly has a weak form with a reduced vowel before its NP complement and a strong form in final position. Other words with strong and weak forms include <em>can</em>, <em>and</em> and <em>of</em> (<a href="https://doi.org/10.1017/9781316423530.019">Palmer et al.&nbsp;2002, ch.&nbsp;18, §6.1</a>). Stress, position and pace help determine the pronunciation. The alternation gives no new inflectional category.</p>
+<p>An overt complement can license the weak form even in an unhurried delivery. In <em>Amy intends to stay</em>, the vowel in infinitival <em>to</em> is normally reduced. In <em>They want Amy to leave, but she doesn’t intend to</em>, the complement of the last <em>to</em> is unexpressed and <em>to</em> has its strong form. The same contrast appears with a modal in <em>She can stay</em> and <em>Let her stay if she can</em>. The grammar of the complement helps determine the form even when the speaker places no special emphasis on the auxiliary. <a href="https://doi.org/10.1017/9781316423530.019">Palmer, Huddleston and Pullum 2002, ch.&nbsp;18, §6.1</a> · <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, ellipsis</a></p>
+<h3 id="reductions-with-infinitival-to">6.2 Reductions with infinitival <em>to</em></h3>
+<p>The sequences written informally as <em>wanna</em> and <em>gonna</em> can represent reductions of <em>want to</em> and <em>going to</em>. Reduction depends on structure. <em>Who do you want to help?</em> can ask which person should receive help or which person should do the helping. <em>Who do you wanna help?</em> readily has the first reading. On the second analysis the question concerns the subject of the lower clause. The contrast shows why phonological reduction needs a description of the accompanying grammar. <a href="relative-constructions.html">Chapter 12</a> · <a href="non-finite-clauses.html">Chapter 14</a></p>
+<p>Compare <em>I’m going to write a letter</em>, with a projected action, and <em>I’m going to the post office</em>, with a destination. The informal spelling <em>gonna</em> illustrates the projected-action construction in <em>I’m gonna write</em>. In <em><span class="judgement star">*</span>I’m gonna the post office</em>, the place NP cannot follow the form in the same way that it follows separate preposition <em>to</em>. Some reduced forms can become conventional within a particular construction, as shown by restrictions on their distribution. That evidence is separate from the observation that words can run together in rapid speech.</p>
+<h3 id="the-next-sound-conditions-the-article">6.3 Sound-conditioned forms of the article and linking /r/</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-infl-6.1a" style="--print-tree-width: 391.5px;"><summary><span class="ex-num">[6.1a]</span><span class="ex-sentence"><em>Amy wrote <span class="constituent-bracket">[</span>a useful note<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 6.1a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: wrote (verb)</li><li>Direct object, NP<ul><li>Determiner, DP: a (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP: useful (adjective)</li><li>Head, N: note (noun)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 6.1a"><svg width="435" height="388" viewBox="0 0 435 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-6.1a diagram-desc-infl-6.1a"><title id="diagram-title-infl-6.1a">Constituent tree for example 6.1a</title><desc id="diagram-desc-infl-6.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="138.56551599502563" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="138.56551599502563" y1="36" x2="219.63808155059814" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="328"></line><line class="branch" x1="219.63808155059814" y1="105" x2="143.15088653564453" y2="127"></line><line class="branch" x1="219.63808155059814" y1="105" x2="296.12527656555176" y2="127"></line><line class="terminal-branch" x1="143.15088653564453" y1="174" x2="143.15088653564453" y2="328"></line><line class="branch" x1="296.12527656555176" y1="174" x2="231.44782257080078" y2="196"></line><line class="branch" x1="296.12527656555176" y1="174" x2="360.80273056030273" y2="196"></line><line class="terminal-branch" x1="231.44782257080078" y1="243" x2="231.44782257080078" y2="328"></line><line class="branch" x1="360.80273056030273" y1="243" x2="325.0617446899414" y2="265"></line><line class="branch" x1="360.80273056030273" y1="243" x2="396.54371643066406" y2="265"></line><line class="terminal-branch" x1="325.0617446899414" y1="312" x2="325.0617446899414" y2="328"></line><line class="terminal-branch" x1="396.54371643066406" y1="312" x2="396.54371643066406" y2="328"></line></g><g><text x="138.56551599502563" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="351" class="word">Amy</text><text x="57.492950439453125" y="370" class="lex">(proper noun)</text><text x="219.63808155059814" y="74" class="relation">Head:</text><text x="219.63808155059814" y="97" class="category">VP</text><text x="143.15088653564453" y="143" class="relation">Head:</text><text x="143.15088653564453" y="166" class="category">V</text><text x="143.15088653564453" y="351" class="word">wrote</text><text x="143.15088653564453" y="370" class="lex">(verb)</text><text x="296.12527656555176" y="143" class="relation">Direct object:</text><text x="296.12527656555176" y="166" class="category">NP</text><text x="231.44782257080078" y="212" class="relation">Determiner:</text><text x="231.44782257080078" y="235" class="category">DP</text><text x="231.44782257080078" y="351" class="word">a</text><text x="231.44782257080078" y="370" class="lex">(determinative)</text><text x="360.80273056030273" y="212" class="relation">Head:</text><text x="360.80273056030273" y="235" class="category">Nom</text><text x="325.0617446899414" y="281" class="relation">Modifier:</text><text x="325.0617446899414" y="304" class="category">AdjP</text><text x="325.0617446899414" y="351" class="word">useful</text><text x="325.0617446899414" y="370" class="lex">(adjective)</text><text x="396.54371643066406" y="281" class="relation">Head:</text><text x="396.54371643066406" y="304" class="category">N</text><text x="396.54371643066406" y="351" class="word">note</text><text x="396.54371643066406" y="370" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   wrote (verb)
+   └─ Direct object · NP
+      ├─ Determiner · DP   a (determinative)
+      └─ Head · Nom
+         ├─ Modifier · AdjP   useful (adjective)
+         └─ Head · N   note (noun)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-infl-6.1b" style="--print-tree-width: 487.8px;"><summary><span class="ex-num">[6.1b]</span><span class="ex-sentence"><em>Amy wrote <span class="constituent-bracket">[</span>an unusually useful note<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 6.1b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: wrote (verb)</li><li>Direct object, NP<ul><li>Determiner, DP: an (determinative)</li><li>Head, Nom<ul><li>Modifier, AdjP<ul><li>Modifier, AdvP: unusually (adverb)</li><li>Head, Adj: useful (adjective)</li></ul></li><li>Head, N: note (noun)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 6.1b"><svg width="542" height="457" viewBox="0 0 542 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-infl-6.1b diagram-desc-infl-6.1b"><title id="diagram-title-infl-6.1b">Constituent tree for example 6.1b</title><desc id="diagram-desc-infl-6.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="149.0515697002411" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="149.0515697002411" y1="36" x2="240.61018896102905" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="397"></line><line class="branch" x1="240.61018896102905" y1="105" x2="143.15088653564453" y2="127"></line><line class="branch" x1="240.61018896102905" y1="105" x2="338.0694913864136" y2="127"></line><line class="terminal-branch" x1="143.15088653564453" y1="174" x2="143.15088653564453" y2="397"></line><line class="branch" x1="338.0694913864136" y1="174" x2="231.44782257080078" y2="196"></line><line class="branch" x1="338.0694913864136" y1="174" x2="444.69116020202637" y2="196"></line><line class="terminal-branch" x1="231.44782257080078" y1="243" x2="231.44782257080078" y2="397"></line><line class="branch" x1="444.69116020202637" y1="243" x2="385.6067008972168" y2="265"></line><line class="branch" x1="444.69116020202637" y1="243" x2="503.77561950683594" y2="265"></line><line class="branch" x1="385.6067008972168" y1="312" x2="338.8077392578125" y2="334"></line><line class="branch" x1="385.6067008972168" y1="312" x2="432.4056625366211" y2="334"></line><line class="terminal-branch" x1="338.8077392578125" y1="381" x2="338.8077392578125" y2="397"></line><line class="terminal-branch" x1="432.4056625366211" y1="381" x2="432.4056625366211" y2="397"></line><line class="terminal-branch" x1="503.77561950683594" y1="312" x2="503.77561950683594" y2="397"></line></g><g><text x="149.0515697002411" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="420" class="word">Amy</text><text x="57.492950439453125" y="439" class="lex">(proper noun)</text><text x="240.61018896102905" y="74" class="relation">Head:</text><text x="240.61018896102905" y="97" class="category">VP</text><text x="143.15088653564453" y="143" class="relation">Head:</text><text x="143.15088653564453" y="166" class="category">V</text><text x="143.15088653564453" y="420" class="word">wrote</text><text x="143.15088653564453" y="439" class="lex">(verb)</text><text x="338.0694913864136" y="143" class="relation">Direct object:</text><text x="338.0694913864136" y="166" class="category">NP</text><text x="231.44782257080078" y="212" class="relation">Determiner:</text><text x="231.44782257080078" y="235" class="category">DP</text><text x="231.44782257080078" y="420" class="word">an</text><text x="231.44782257080078" y="439" class="lex">(determinative)</text><text x="444.69116020202637" y="212" class="relation">Head:</text><text x="444.69116020202637" y="235" class="category">Nom</text><text x="385.6067008972168" y="281" class="relation">Modifier:</text><text x="385.6067008972168" y="304" class="category">AdjP</text><text x="338.8077392578125" y="350" class="relation">Modifier:</text><text x="338.8077392578125" y="373" class="category">AdvP</text><text x="338.8077392578125" y="420" class="word">unusually</text><text x="338.8077392578125" y="439" class="lex">(adverb)</text><text x="432.4056625366211" y="350" class="relation">Head:</text><text x="432.4056625366211" y="373" class="category">Adj</text><text x="432.4056625366211" y="420" class="word">useful</text><text x="432.4056625366211" y="439" class="lex">(adjective)</text><text x="503.77561950683594" y="281" class="relation">Head:</text><text x="503.77561950683594" y="304" class="category">N</text><text x="503.77561950683594" y="420" class="word">note</text><text x="503.77561950683594" y="439" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   wrote (verb)
+   └─ Direct object · NP
+      ├─ Determiner · DP   an (determinative)
+      └─ Head · Nom
+         ├─ Modifier · AdjP
+         │  ├─ Modifier · AdvP   unusually (adverb)
+         │  └─ Head · Adj   useful (adjective)
+         └─ Head · N   note (noun)</code></pre></details>
+
+</div>
+<p><em>Useful</em> starts with consonantal /j/. The following word in <a class="ref" href="#ex-infl-6.1b">[6.1b]</a> starts with a vowel, and the article has the <em>an</em> form even though the head noun remains <em>note</em>. Compare <em>a European map</em> and <em>an hour</em>, where the first letter gives the wrong prediction. An initialism follows its pronunciation too (<em>an MRI</em>, with vowel-initial <em>em</em>). The licensed environment of the article consists of the next spoken segment, which can be in a modifier inside the head nominal. The two forms perform the same determiner function. <a href="noun-phrases.html">Chapter 5</a></p>
+<p>A further alternation concerns linking /r/ in non-rhotic accents, as in <em>far away</em> but <em>far back</em>. In such an accent the consonant can link a word to the following vowel, as it can link a base to a suffix. Conventions differ among speakers, so a writer comparing pronunciations needs to specify the accent and the phonological environment. The spelling of <em>far</em> is constant across the two utterances.</p>
+<h3 id="reduction-across-word-boundaries">6.4 Separating phonological reduction from written abbreviation</h3>
+<p>In <em>Amy has to go</em>, the close sequence can have /s/ before the initially voiceless <em>to</em>. Similarly, <em>have to</em> is often pronounced with /f/ in the first word. The expressions can still vary in tense and agreement (<em>had to</em>, <em>has to</em>, <em>have to</em>) and appear with supportive <em>do</em> in <em>Does Amy have to go?</em>. A pronunciation written colloquially as <em>hafta</em> draws attention to the sequence. It gives no reason by itself to assign the construction the same distribution as a central modal such as <em>must</em>. <a href="verbs.html#other-ways-of-expressing-modality">Chapter 3, other ways of expressing modality</a></p>
+<p>The choice of a full form can matter in an exchange. In a straightforward direction, <em>Visitors can use the side entrance</em> can have a weak <em>can</em>. After someone says visitors cannot use it, a speaker can stress <em>can</em> to mark the correction while keeping the rest of the wording. In a transcript the spelling <em>can</em> represents either pronunciation. The preceding turn and the recording supply different kinds of evidence for the reading. <a href="negation.html#negation-in-an-exchange">Chapter 9, correction in an exchange</a></p>
+<p>The apostrophe in <em>she’ll</em> conventionalises one reduction. Ordinary connected speech can have reduced vowels in words such as <em>to</em>, <em>at</em> and <em>of</em> with no special spelling at all. And <em>Dr</em> may be read aloud as <em>doctor</em> although the written form is shorter. To interpret an apostrophe, shortened spelling or recorded pronunciation, ask what the speaker said, what the written convention marks and what the syntax permits in that position. <a href="punctuation.html#apostrophes-reductions-and-abbreviations">Chapter 20, abbreviations</a></p>
+<p><strong>Sources.</strong> The numbered examples are constructed. The paradigms and pronunciation patterns can be compared with CGEL ch.&nbsp;18, especially §§2–6. Chapter 3 discusses the syntactic distribution of the forms.</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();document.querySelectorAll("[data-grammatical-grouping]").forEach(function showGrammaticalGrouping(demo) {
+  const source = demo.querySelector('.grouping-examples');
+  if (!source) return;
+
+  const mode = demo.dataset.grammaticalGrouping;
+  const nominal = mode === 'nominal';
+  const custom = mode === 'custom';
+  const hasPolarity = !nominal && !custom;
+  const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
+    const [context, first, second, third, polarity] = row.cells;
+    const form = context?.querySelector('.grouping-form');
+    if (!form || !third) return null;
+    const dimensions = [first, second, third].map(cell => {
+      const group = cell.querySelector('.grouping-value');
+      const detail = cell.textContent.trim();
+      const value = group?.textContent.trim() || detail;
+      return {value, label: group?.dataset.label || value, detail};
+    });
+    return {
+      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      item: form.dataset.item === 'true',
+      question: hasPolarity && third.textContent.trim() === 'Interrogative',
+      offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
+    };
+  });
+  if (examples.length < 2 || examples.some(example => !example)) return;
+
+  const axisNames = Array.from(source.querySelectorAll('thead tr:first-child th'))
+    .slice(1, 4).map(heading => heading.textContent.trim());
+  if (custom && axisNames.length !== 3) return;
+  const axes = custom ? axisNames.map((name, axis) => {
+    const labels = new Map(examples.map(({dimensions}) => {
+      const {value, label} = dimensions[axis];
+      return [value, label];
+    }));
+    return {name, values: [...labels.keys()], labels: [...labels.values()]};
+  }) : nominal ? [
+    { name: 'Countability', values: ['Count', 'Non-count'], labels: ['Count', 'Non-count'] },
+    { name: 'Definiteness', values: ['Indefinite', 'Definite'], labels: ['Indefinite', 'Definite'] },
+    { name: 'Number', values: ['Singular', 'Plural'], labels: ['Singular', 'Plural'] }
+  ] : [
+    { name: 'Phrasal category', values: ['Noun phrase (NP)', 'Preposition phrase (PP)', 'Adverb phrase (AdvP)'], labels: ['NP', 'PP', 'AdvP'] },
+    { name: 'Syntactic function', values: ['Prenucleus in a clause', 'Direct object in a VP', 'Adjunct in a VP'], labels: ['Prenucleus', 'Direct object', 'Adjunct'] },
+    { name: 'Clause construction', values: ['Relative', 'Interrogative', 'Declarative'], labels: ['Relative', 'Interrogative', 'Declarative'] }
+  ];
+  const views = custom ? [[0, 1], [2, 0], [1, 2]].map(pair => ({
+    axes: pair, label: pair.map(axis => axes[axis].name).join(' × ')
+  })) : nominal ? [
+    { axes: [0, 1], label: 'Countability × definiteness' },
+    { axes: [2, 0], label: 'Number × countability' },
+    { axes: [1, 2], label: 'Definiteness × number' }
+  ] : [
+    { axes: [0, 1], label: 'Category × function' },
+    { axes: [2, 0], label: 'Construction × category' },
+    { axes: [1, 2], label: 'Function × construction' }
+  ];
+  const cellCounts = axes.map(axis => axis.values.length);
+  const largestAxis = Math.max(...cellCounts);
+  const cells = examples.map(example => axes.map(({values}, axis) => values.indexOf(example.dimensions[axis].value)));
+  if (cells.some(cell => cell.includes(-1))) return;
+  const cellCentre = (index, count) => (index + .5) / count - .5;
+  // Points that share a cell in any projection need different offsets within it.
+  // Give each point one offset along the diagonal, fixed throughout the rotation.
+  const lanes = [];
+  if (custom) {
+    cells.forEach((cell, index) => {
+      const occupied = new Set();
+      for (let prior = 0; prior < index; prior++) {
+        if (cell.filter((value, axis) => value === cells[prior][axis]).length >= 2) {
+          occupied.add(lanes[prior]);
+        }
+      }
+      let lane = 0;
+      while (occupied.has(lane)) lane++;
+      lanes.push(lane);
+    });
+  }
+  const laneCount = custom ? Math.max(...lanes) + 1 : 1;
+  const points = cells.map((cell, index) => cell.map((value, axis) => {
+    const offset = custom ? (laneCount > 1 ? .72 * (lanes[index] / (laneCount - 1) - .5) : 0)
+      : examples[index].offset[axis];
+    return cellCentre(value, cellCounts[axis]) + offset / cellCounts[axis];
+  }));
+  const verticalSpacing = [];
+  if (custom) {
+    for (const {axes: [horizontal, vertical]} of views) {
+      points.forEach((point, index) => {
+        for (let prior = 0; prior < index; prior++) {
+          if (cells[index][horizontal] !== cells[prior][horizontal]) continue;
+          const gap = point[vertical] - points[prior][vertical];
+          verticalSpacing.push({distance: Math.abs(gap), lower: gap > 0 ? index : prior});
+        }
+      });
+    }
+  }
+
+  function element(tag, className, parent, text) {
+    const node = document.createElement(tag);
+    node.className = className;
+    if (text !== undefined) node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+
+  const visual = document.createElement('div');
+  visual.className = 'grouping-visual';
+  source.before(visual);
+  const controls = element('div', 'grouping-controls', visual);
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', hasPolarity ? 'Perspective and polarity' : 'Perspective');
+  element('p', 'grouping-caption', visual,
+    'Cells group the examples by the two labels. An empty cell has no example in this view. Spacing within cells is for legibility.');
+  const scene = element('div', 'grouping-scene', visual);
+  scene.setAttribute('role', 'group');
+  scene.setAttribute('aria-label', 'Phrases in the selected perspective');
+  const canvas = element('canvas', '', scene);
+  canvas.setAttribute('aria-hidden', 'true');
+  const pen = canvas.getContext('2d');
+  if (!pen) {
+    visual.remove();
+    return;
+  }
+  const labels = element('div', 'grouping-axis-labels', scene);
+  labels.setAttribute('aria-hidden', 'true');
+  const legend = hasPolarity ? element('p', 'grouping-legend', visual) : null;
+  if (legend) {
+    element('span', '', legend, 'Polarity-sensitive use');
+    element('span', '', legend, 'Interrogative context');
+  }
+  const readout = element('div', 'grouping-readout', visual);
+  readout.setAttribute('aria-live', 'polite');
+  readout.setAttribute('aria-atomic', 'true');
+  const context = element('p', '', readout);
+  const membership = element('p', 'grouping-memberships', readout);
+
+  let selected = 0;
+  let view = 0;
+  let angle = 0;
+  let polarity = true;
+  let frame;
+  let layout;
+  const turn = 2 * Math.PI / 3;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const viewButtons = views.map(({ label }, index) => {
+    const button = element('button', '', controls, label);
+    button.type = 'button';
+    button.addEventListener('click', () => changeView(index));
+    return button;
+  });
+  const polarityButton = hasPolarity ? element('button', 'grouping-overlay', controls, 'Polarity') : null;
+  if (polarityButton) {
+    polarityButton.type = 'button';
+    polarityButton.addEventListener('click', () => {
+      polarity = !polarity;
+      showPolarity();
+    });
+  }
+  const buttons = examples.map((example, index) => {
+    const button = element('button', 'grouping-point', scene);
+    button.type = 'button';
+    const context = example.context.cloneNode(true);
+    for (const gap of context.querySelectorAll('.gap')) gap.replaceWith('[gap]');
+    const wording = context.textContent.replace(/\s+/g, ' ').trim();
+    button.setAttribute('aria-label', example.form.textContent.trim() + ' in ' + wording);
+    const excerpt = element('em', '', button);
+    const { before, after } = example.form.dataset;
+    if (before) element('span', 'grouping-context-fragment', excerpt, before + ' ');
+    element('strong', 'grouping-target', excerpt, example.form.textContent);
+    if (after) element('span', 'grouping-context-fragment', excerpt, after === '.' ? after : ' ' + after);
+    button.toggleAttribute('data-item', example.item);
+    button.toggleAttribute('data-question', example.question);
+    button.addEventListener('click', () => {
+      selected = index;
+      describe();
+    });
+    return button;
+  });
+
+  const corners = [];
+  const extremes = [-.5, .5];
+  for (const x of extremes) {
+    for (const y of extremes) {
+      for (const z of extremes) corners.push([x, y, z]);
+    }
+  }
+  const edges = corners.flatMap((a, i) => corners.slice(i + 1)
+    .filter(b => a.filter((coordinate, axis) => coordinate !== b[axis]).length === 1)
+    .map(b => [a, b]));
+
+  function describe() {
+    buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(selected === index)));
+    const example = examples[selected];
+    context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
+    const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
+    membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+  }
+
+  function showPolarity() {
+    if (!polarityButton) return;
+    polarityButton.setAttribute('aria-pressed', String(polarity));
+    scene.toggleAttribute('data-polarity', polarity);
+    legend.hidden = !polarity;
+  }
+
+  function showLabels() {
+    const { cx, cy, plotWidth, plotHeight, height, left } = layout;
+    const [horizontal, vertical] = views[view].axes.map(axis => axes[axis]);
+    labels.replaceChildren();
+    horizontal.labels.forEach((label, index) => {
+      const tick = element('span', 'grouping-tick grouping-horizontal', labels, label);
+      tick.style.cssText = 'left:' + (cx + cellCentre(index, horizontal.labels.length) * plotWidth) + 'px;top:' + (height - 42)
+        + 'px;width:' + (plotWidth / horizontal.labels.length + 6) + 'px';
+    });
+    vertical.labels.forEach((label, index) => {
+      const tick = element('span', 'grouping-tick grouping-vertical', labels, label);
+      tick.style.cssText = 'left:2px;top:' + (cy + cellCentre(index, vertical.labels.length) * plotHeight) + 'px;width:' + (left - 11) + 'px';
+    });
+    const xName = element('span', 'grouping-axis-name grouping-horizontal', labels, horizontal.name);
+    xName.style.cssText = 'left:' + cx + 'px;bottom:8px';
+    const yName = element('span', 'grouping-axis-name', labels, vertical.name);
+    yName.style.cssText = 'left:4px;top:7px';
+    if (custom) yName.style.width = (left - 9) + 'px';
+  }
+
+  function measure() {
+    const width = scene.getBoundingClientRect().width;
+    if (!width) return;
+    const left = width < 510 ? 73 : 109;
+    const plotWidth = width - left - 15;
+    buttons.forEach(button => { button.style.maxWidth = (plotWidth / largestAxis * .91) + 'px'; });
+    if (custom) {
+      const labelHeights = buttons.map(button => button.offsetHeight + 5);
+      const topRoom = points.map((point, index) => (labelHeights[index] - 39) / (Math.min(...point) + .5));
+      const betweenLabels = verticalSpacing.map(({distance, lower}) => labelHeights[lower] / distance);
+      const minimumPlotHeight = Math.max(0, ...topRoom, ...betweenLabels);
+      scene.style.setProperty('--grouping-min-height', Math.ceil(96 + minimumPlotHeight) + 'px');
+    }
+    const height = scene.getBoundingClientRect().height;
+    if (!height) return;
+    const ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    pen.scale(ratio, ratio);
+    const plotHeight = height - 96;
+    const palette = getComputedStyle(scene);
+    layout = {
+      width, height, left, cx: left + plotWidth / 2, cy: 39 + plotHeight / 2,
+      plotWidth, plotHeight,
+      line: palette.getPropertyValue('--line').trim(),
+      branch: palette.getPropertyValue('--branch').trim()
+    };
+    showLabels();
+    draw();
+  }
+
+  function draw() {
+    if (!layout) return;
+    const { width, height, cx, cy, plotWidth, plotHeight, line, branch } = layout;
+    const cosine = Math.cos(angle);
+    const sine = Math.sin(angle) / Math.sqrt(3);
+    // A rigid rotation about the cube diagonal cyclically brings each pair of axes into view.
+    function project([x, y, z]) {
+      const mean = (x + y + z) * (1 - cosine) / 3;
+      return [
+        cx + plotWidth * (x * cosine + (z - y) * sine + mean),
+        cy + plotHeight * (y * cosine + (x - z) * sine + mean),
+        z * cosine + (y - x) * sine + mean
+      ];
+    }
+
+    pen.clearRect(0, 0, width, height);
+    pen.lineWidth = 1;
+    pen.strokeStyle = line;
+    pen.beginPath();
+    const turning = scene.hasAttribute('data-turning');
+    const [horizontalAxis, verticalAxis] = views[view].axes;
+    const columnCount = cellCounts[horizontalAxis];
+    const rowCount = cellCounts[verticalAxis];
+    const columnWidth = plotWidth / columnCount;
+    if (turning) {
+      pen.strokeStyle = branch;
+      pen.globalAlpha = .46;
+      for (const [a, b] of edges) {
+        const [x1, y1] = project(a);
+        const [x2, y2] = project(b);
+        pen.moveTo(x1, y1);
+        pen.lineTo(x2, y2);
+      }
+    } else {
+      for (let index = 0; index <= columnCount; index++) {
+        const x = cx - plotWidth / 2 + index * columnWidth;
+        pen.moveTo(x, cy - plotHeight / 2);
+        pen.lineTo(x, cy + plotHeight / 2);
+      }
+      for (let index = 0; index <= rowCount; index++) {
+        const y = cy + (index / rowCount - .5) * plotHeight;
+        pen.moveTo(cx - plotWidth / 2, y);
+        pen.lineTo(cx + plotWidth / 2, y);
+      }
+    }
+    pen.stroke();
+    pen.globalAlpha = 1;
+    points.forEach((point, index) => {
+      const [x, y, depth] = project(point);
+      const button = buttons[index];
+      const halfWidth = button.offsetWidth / 2;
+      const labelHeight = button.offsetHeight + 3;
+      const cellMid = cx + cellCentre(cells[index][horizontalAxis], columnCount) * plotWidth;
+      const leftEdge = turning ? 0 : cellMid - columnWidth / 2;
+      const rightEdge = turning ? width : cellMid + columnWidth / 2;
+      const labelX = Math.max(leftEdge + halfWidth + 2, Math.min(rightEdge - halfWidth - 2, x));
+      button.style.left = labelX + 'px';
+      button.style.setProperty('--point-x', (halfWidth + x - labelX - 1) + 'px');
+      button.style.top = Math.max(labelHeight, Math.min(height - 6, y)) + 'px';
+      button.style.zIndex = String(6 + Math.round(depth * 3 * largestAxis));
+    });
+  }
+
+  function settle() {
+    angle = view * turn;
+    delete scene.dataset.turning;
+    if (layout) showLabels();
+    draw();
+    scene.setAttribute('aria-label', 'Phrases by ' + views[view].label.toLowerCase());
+  }
+
+  function changeView(next) {
+    cancelAnimationFrame(frame);
+    view = next;
+    viewButtons.forEach((button, index) => button.setAttribute('aria-pressed', String(index === view)));
+    const from = angle;
+    const delta = next * turn - from;
+    const distance = Math.atan2(Math.sin(delta), Math.cos(delta));
+    if (motion.matches || Math.abs(distance) < .001) {
+      settle();
+      return;
+    }
+    scene.dataset.turning = 'true';
+    const start = performance.now();
+    function advance(now) {
+      const t = Math.max(0, Math.min(1, (now - start) / 850));
+      angle = from + distance * t * t * (3 - 2 * t);
+      draw();
+      if (t < 1) frame = requestAnimationFrame(advance);
+      else settle();
+    }
+    frame = requestAnimationFrame(advance);
+  }
+
+  changeView(0);
+  showPolarity();
+  describe();
+  measure();
+  new ResizeObserver(measure).observe(scene);
+  new MutationObserver(measure).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', measure);
+  motion.addEventListener('change', () => { if (motion.matches) changeView(view); });
+  document.fonts.ready.then(measure);
+});},{once:true});</script></body></html>

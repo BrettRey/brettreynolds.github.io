@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="site-theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-family:var(--serif);font-size:1.7em;line-height:0;vertical-align:-.315em;font-feature-settings:"sups" 1}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 1 Description and evidence — English in Detail</title><style>@page{@top-left{content:"Chapter 1 Description and evidence"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/editions/0.1/description-and-evidence.html">
+<link rel="icon" href="brand/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#1a1214">
+<meta property="og:title" content="Chapter 1 Description and evidence — English in Detail">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettreynolds.ca/english-in-detail/editions/0.1/description-and-evidence.html">
+<meta property="og:image" content="https://brettreynolds.ca/english-in-detail/editions/0.1/brand/social/EiD-social-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents · 0.1</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#scope-and-varieties">1 The English described here</a><details><summary aria-label="Subsections of 1 The English described here" title="Subsections of 1 The English described here"></summary><ol class="subsections"><li><a href="#a-reference-grammar">1.1 A reference grammar</a></li><li><a href="#variation-within-and-across-varieties">1.2 Variation within and across varieties</a></li><li><a href="#grammar-across-settings">1.3 Grammar across settings</a></li><li><a href="#shared-usage-and-editorial-conventions">1.4 Shared usage and editorial conventions</a></li><li><a href="#variety-and-register-controls">1.5 Comparing varieties and registers</a></li></ol></details></li><li class="has-subsections"><a href="#grammatical-evidence">2 What counts as evidence</a><details><summary aria-label="Subsections of 2 What counts as evidence" title="Subsections of 2 What counts as evidence"></summary><ol class="subsections"><li><a href="#attested-examples-and-controlled-contrasts">2.1 Attested examples and controlled contrasts</a></li><li><a href="#judgments-counts-and-interpretations">2.2 Judgments, counts and interpretations</a></li><li><a href="#finding-out-what-a-contrast-tests">2.3 What a grammatical diagnostic tests</a></li><li><a href="#what-the-data-support">2.4 What each kind of evidence can establish</a></li><li><a href="#interpretability-of-judgments">2.5 Context and interpretation in acceptability judgments</a></li><li><a href="#counting-eligible-constructions">2.6 From search hits to a claim about distribution</a></li></ol></details></li><li class="has-subsections"><a href="#form-meaning-use">3 Form, meaning and use</a><details><summary aria-label="Subsections of 3 Form, meaning and use" title="Subsections of 3 Form, meaning and use"></summary><ol class="subsections"><li><a href="#what-a-sentence-commits-a-speaker-to">3.1 Entailment, implicature and presupposition</a></li><li><a href="#what-an-utterance-does">3.2 What an utterance does</a></li><li><a href="#when-commitment-extends-beyond-one-clause">3.3 When commitment extends beyond one clause</a></li></ol></details></li><li class="has-subsections"><a href="#working-with-an-analysis">4 Reading and checking grammatical analyses</a><details><summary aria-label="Subsections of 4 Reading and checking grammatical analyses" title="Subsections of 4 Reading and checking grammatical analyses"></summary><ol class="subsections"><li><a href="#reading-and-checking-a-tree">4.1 Reading and checking a tree</a></li><li><a href="#a-worked-analysis-with-put">4.2 A worked analysis with put</a></li><li><a href="#using-example-annotations">4.3 Using example annotations</a></li><li><a href="#testing-two-trees-for-one-string">4.4 Distinguishing reduced is from reduced has</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="description-and-evidence">Chapter 1 Description and evidence</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#scope-and-varieties">1 The English described here</a></li><li><a href="#grammatical-evidence">2 What counts as evidence</a></li><li><a href="#form-meaning-use">3 Form, meaning and use</a></li><li><a href="#working-with-an-analysis">4 Reading and checking grammatical analyses</a></li></ol></nav>
+<p>A notice at a village hall can say <em>The side door is open</em>, <em>Use the side door</em>, or simply <em>Side door open</em>. All three can help visitors decide where to go. They do so with different structures. The first describes a state in a full clause. The second gives an instruction. The last gives the state without a verb. On that reading, <em>side door</em> is the NP to which the description <em>open</em> applies. The expression can be a sentence on the sign. The grammar treats this as <a href="non-finite-clauses.html#non-clausal-predication">non-clausal predication</a>.</p>
+<h2 data-example-prefix="evidence-" id="scope-and-varieties"><span class="secno">1 </span>The English described here</h2>
+<h3 id="a-reference-grammar">1.1 A reference grammar</h3>
+<p>The subject of this book is contemporary English. Its starting point is the range of forms that recur in broadly shared spoken and written usage. It also describes constructions associated with a particular region, register or setting where the evidence allows that restriction to be stated. A style guide answers a further question about what to choose in a particular kind of text (<a href="https://doi.org/10.1017/9781316423530.002">Pullum and Huddleston 2002, ch.&nbsp;1, §2.1</a>). A legal editor and the writer of a sign may make different choices with good reason.</p>
+<p>To look up a form such as <em>whose</em> with no following noun, start with the <a href="grammatical-overview.html#grammar-lookup">lookup guide</a>. To ask why a writer changes to the passive halfway through a report, follow the <a href="information-packaging.html#two-reports-of-a-closure">two versions of a bridge closure</a> or start with one of the <a href="grammar-and-rhetoric.html#two-sustained-readings">attested passages</a>. The notation for the first trees is explained in <a href="#reading-and-checking-a-tree">§4.1</a> and <a href="#using-example-annotations">§4.3</a>. Chapter 2 introduces <a href="grammatical-overview.html#category-is-distinct-from-function">categories and functions</a>.</p>
+<h3 id="variation-within-and-across-varieties">1.2 Variation within and across varieties</h3>
+<p>A single speaker can alternate between <em>The door is open</em> and <em>The door’s open</em>. A different contrast is <em>The committee has decided</em> and <em>The committee have decided</em>. Plural agreement with a singular collective noun is available to many speakers, particularly in British English, and varies with the noun and how the group is conceived. The second clause still has the singular noun <em>committee</em>. Usage differs at more than one level, so an inference about a variety should specify which form, construction and circumstances are at issue.</p>
+<p>An accent concerns pronunciation. Rhotic and non-rhotic speakers may assign the same structure to <em>the car park</em> while pronouncing the words differently (<a href="https://doi.org/10.1017/9781316423530.002">Pullum and Huddleston 2002, ch.&nbsp;1, §3.1.1</a>). Spelling is another dimension. <em>Colour</em> and <em>color</em> can represent the same lexeme and occur in the same NP positions. Neither adjustment requires a new syntactic analysis. <a href="inflection.html">Chapter 18, inflection</a> · <a href="punctuation.html">Chapter 20, punctuation</a></p>
+<h3 id="grammar-across-settings">1.3 Grammar across settings</h3>
+<p>The following two openings could occur on the same day. One is a notice on the inner door. The other is the first line of a report.</p>
+<blockquote>
+<p>Main entrance closed. Please use the side door.</p>
+<p>The main entrance was closed for inspection on Tuesday. Visitors used the side door.</p>
+</blockquote>
+<p>The notice presents the state of the entrance as relevant now. Its first written sentence can be understood without an overt auxiliary or a determiner. The imperative gives an action. The report uses past tense, supplies a time and states what visitors did. The choice of form reflects what a reader needs from the text. A report can also quote the notice, in which case the notice keeps its own wording inside a fuller sentence. <a href="content-clauses.html#direct-and-indirect-reports">Chapter 11, direct quotation</a> · <a href="punctuation.html">Chapter 20</a></p>
+<p>Speech can supply information through intonation and pace. A voice reading <em>The hall is open?</em> can make it a question with declarative order. On a page the question mark gives a reader a way to recover that use. A comma can mark the boundaries of a supplementary relative, as in <em>the main entrance, which has a ramp, …</em>. In speech the same boundary can be marked by an independent intonation unit. The syntax, the way it is heard or written, and the action it serves need individual descriptions. <a href="clause-type.html">Chapter 10</a> · <a href="relative-constructions.html#integrated-and-supplementary-relatives">Chapter 12, supplementary relatives</a></p>
+<h3 id="shared-usage-and-editorial-conventions">1.4 Shared usage and editorial conventions</h3>
+<p>An institution can require an option that its authors would not always use elsewhere. A journal may prefer <em>the reviewer to whom I wrote</em> to <em>the reviewer I wrote to</em>. Both are available English relative constructions. The first puts the preposition with its complement at the front of the relative clause. The second leaves it in the position licensed by <em>wrote</em>. The operation has limits. <em>The reviewer I relied on</em> and <em>the reviewer on whom I relied</em> keep the preposition selected by that use of <em>rely</em> in either position. <em><span class="judgement star">*</span>The reviewer whom I relied</em> removes a complement the verb needs on the intended reading. Editorial choices operate within those grammatical possibilities. <a href="preposition-phrases.html">Chapter 7</a> · <a href="relative-constructions.html#prepositions-in-relatives">Chapter 12, prepositions in relatives</a></p>
+<p>A statement about a variety is relative to evidence about the speakers and settings represented. An absence in the formal writing of one institution cannot settle whether speakers use a construction in conversation. When a pattern has a known distribution, the description identifies it as specifically as the sources allow. Current and historical facts can also differ. For instance, the present-day relation between noun <em>editor</em> and verb <em>edit</em> can be described even by someone who doesn’t know which came first. <a href="word-formation.html">Chapter 19</a></p>
+<h3 id="variety-and-register-controls">1.5 Comparing varieties and registers</h3>
+<p>Calling one wording more formal than another calls for a comparison across settings. <em>To whom did you speak?</em> and <em>Who did you speak to?</em> share an interpretation while differing in the position of the preposition and in the pronoun form. They are close enough to compare in a report and in conversation. By contrast, <em>Whom spoke to you?</em> would put the accusative form in subject function in the clause. Its difficulty in the shared pattern concerns the syntactic position. It gives little evidence about how formal <em>whom</em> sounds in the positions in which it is ordinary. <a href="clause-type.html">Chapter 10, questions</a> · <a href="noun-phrases.html#np-case-distribution">Chapter 5, pronoun case</a></p>
+<p>Variation by setting can coexist with variation among speakers. In <em>Have you a key?</em>, possessive <em>have</em> is available before the subject to some speakers. <em>Do you have a key?</em> uses a different construction for the same question. A particular speaker may recognise both and use just one. A sample of formal writing can tell us what its authors chose there. Contrasting the two in an ordinary spoken interaction gives a different test. Both facts can belong in a reference grammar if the source and setting are stated.</p>
+<h2 data-example-prefix="evidence-" id="grammatical-evidence"><span class="secno">2 </span>What counts as evidence</h2>
+<h3 id="attested-examples-and-controlled-contrasts">2.1 Attested examples and controlled contrasts</h3>
+<p>An attested example establishes that a form occurred on a particular occasion. The surrounding text often determines which reading is relevant. A constructed contrast can hold most of the wording fixed while varying one diagnostic. In [2.1], compare the ability to insert <em>not</em> after the first verb and to move that verb before the subject in a question. The conjunction of tests identifies an auxiliary use of <em>have</em> in <a class="ref" href="#ex-evidence-2.1a">[2.1a]</a>. The possession use in <a class="ref" href="#ex-evidence-2.1b">[2.1b]</a> takes supportive <em>do</em> in a question for many speakers. Some varieties also allow inversion with possessive <em>have</em>. <a href="verbs.html#auxiliary-verbs">Chapter 3, auxiliaries</a></p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-evidence-2.1a" style="--print-tree-width: 437.40000000000003px;"><summary><span class="ex-num">[2.1a]</span><span class="ex-sentence"><em>Amy <span class="u1">has</span> checked the gate.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (perfect auxiliary): has (verb)</li><li>Complement, past-participial clause<ul><li>Head, VP<ul><li>Head, V: checked (verb)</li><li>Direct object, NP: the gate (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1a"><svg width="486" height="388" viewBox="0 0 486 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-2.1a diagram-desc-evidence-2.1a"><title id="diagram-title-evidence-2.1a">Constituent tree for example 2.1a</title><desc id="diagram-desc-evidence-2.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="172.0517234802246" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="172.0517234802246" y1="36" x2="286.6104965209961" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="328"></line><line class="branch" x1="286.6104965209961" y1="105" x2="196.9458236694336" y2="127"></line><line class="branch" x1="286.6104965209961" y1="105" x2="376.2751693725586" y2="127"></line><line class="terminal-branch" x1="196.9458236694336" y1="174" x2="196.9458236694336" y2="328"></line><line class="branch" x1="376.2751693725586" y1="174" x2="376.2751693725586" y2="196"></line><line class="branch" x1="376.2751693725586" y1="243" x2="327.90271759033203" y2="265"></line><line class="branch" x1="376.2751693725586" y1="243" x2="424.64762115478516" y2="265"></line><line class="terminal-branch" x1="327.90271759033203" y1="312" x2="327.90271759033203" y2="328"></line><line class="terminal-branch" x1="424.64762115478516" y1="312" x2="424.64762115478516" y2="328"></line></g><g><text x="172.0517234802246" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="351" class="word">Amy</text><text x="57.492950439453125" y="370" class="lex">(proper noun)</text><text x="286.6104965209961" y="74" class="relation">Head:</text><text x="286.6104965209961" y="97" class="category">VP</text><text x="196.9458236694336" y="143" class="relation">Head:</text><text x="196.9458236694336" y="166" class="category">V (perfect auxiliary)</text><text x="196.9458236694336" y="351" class="word">has</text><text x="196.9458236694336" y="370" class="lex">(verb)</text><text x="376.2751693725586" y="143" class="relation">Complement:</text><text x="376.2751693725586" y="166" class="category">past-participial clause</text><text x="376.2751693725586" y="212" class="relation">Head:</text><text x="376.2751693725586" y="235" class="category">VP</text><text x="327.90271759033203" y="281" class="relation">Head:</text><text x="327.90271759033203" y="304" class="category">V</text><text x="327.90271759033203" y="351" class="word">checked</text><text x="327.90271759033203" y="370" class="lex">(verb)</text><text x="424.64762115478516" y="281" class="relation">Direct object:</text><text x="424.64762115478516" y="304" class="category">NP</text><text x="424.64762115478516" y="351" class="word">the gate</text><text x="424.64762115478516" y="370" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (perfect auxiliary)   has (verb)
+   └─ Complement · past-participial clause
+      └─ Head · VP
+         ├─ Head · V   checked (verb)
+         └─ Direct object · NP   the gate (NP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-evidence-2.1b" style="--print-tree-width: 322.2px;"><summary><span class="ex-num">[2.1b]</span><span class="ex-sentence"><em>Amy <span class="u1">has</span> the key.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (possession): has (verb)</li><li>Direct object, NP: the key (NP)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1b"><svg width="358" height="250" viewBox="0 0 358 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-2.1b diagram-desc-evidence-2.1b"><title id="diagram-title-evidence-2.1b">Constituent tree for example 2.1b</title><desc id="diagram-desc-evidence-2.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="146.92136573791504" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="146.92136573791504" y1="36" x2="236.34978103637695" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="190"></line><line class="branch" x1="236.34978103637695" y1="105" x2="175.64584350585938" y2="127"></line><line class="branch" x1="236.34978103637695" y1="105" x2="297.05371856689453" y2="127"></line><line class="terminal-branch" x1="175.64584350585938" y1="174" x2="175.64584350585938" y2="190"></line><line class="terminal-branch" x1="297.05371856689453" y1="174" x2="297.05371856689453" y2="190"></line></g><g><text x="146.92136573791504" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="213" class="word">Amy</text><text x="57.492950439453125" y="232" class="lex">(proper noun)</text><text x="236.34978103637695" y="74" class="relation">Head:</text><text x="236.34978103637695" y="97" class="category">VP</text><text x="175.64584350585938" y="143" class="relation">Head:</text><text x="175.64584350585938" y="166" class="category">V (possession)</text><text x="175.64584350585938" y="213" class="word">has</text><text x="175.64584350585938" y="232" class="lex">(verb)</text><text x="297.05371856689453" y="143" class="relation">Direct object:</text><text x="297.05371856689453" y="166" class="category">NP</text><text x="297.05371856689453" y="213" class="word">the key</text><text x="297.05371856689453" y="232" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (possession)   has (verb)
+   └─ Direct object · NP   the key (NP)</code></pre></details>
+
+</div>
+<h3 id="judgments-counts-and-interpretations">2.2 Judgments, counts and interpretations</h3>
+<p>An asterisk marks a form that is unacceptable on the intended analysis in the variety under discussion. A question mark marks a doubtful case, and a percent sign flags variation in acceptance. A form can be unusual because the setting is unusual. <em>Was a new latch fitted?</em> is ordinary as a question even if the speaker should already know the answer. A disagreement about when to ask it is a different matter from a disagreement about its structure.</p>
+<p>A corpus count requires a denominator. Counting tokens of <em>that</em> after <em>think</em> cannot by itself give the proportion of declarative complements with an overt marker. The search has to identify eligible bare complements as well. Similar care is needed when <em>that</em> can be a demonstrative or a relative marker. The result estimates usage in the material sampled. A claim about speakers in another setting needs evidence that the comparison generalises. <a href="content-clauses.html#choosing-overt-that">Chapter 11, choosing overt <em>that</em></a></p>
+<p>The treebank searches reported here use 51,053 model-annotated trees from the 7 December 2026 snapshot, drawn from the Open American National Corpus, the UD English Web Treebank and the Georgetown University Multilayer Corpus. The draft tree for <em>I don’t know what happened</em> made the complement look like a candidate for a bare declarative after <em>know</em>. The complement is interrogative. It specifies the question the speaker is unable to answer. Review set nineteen such <em>know</em> cases aside before calculating the rate of overt <em>that</em>. <a href="content-clauses.html#choosing-overt-that">Chapter 11, §2.3</a> · <a href="corpus/treebank-evidence.tsv">Treebank example 1.1</a></p>
+<h3 id="finding-out-what-a-contrast-tests">2.3 What a grammatical diagnostic tests</h3>
+<p>Consider <em>Amy read the letter slowly</em> and <em>Amy read the letter yesterday</em>. Both additions can modify what Amy did. Replace <em>read the letter</em> by <em>started work</em>, and both can still occur. Compare <em>Amy relied on Dev</em> and <em>Amy relied on the railing</em>. Each PP headed by <em>on</em> supplies the entity relied on. The same <em>on</em>-PP could supply a location with a different verb, as in <em>Amy rested her hand on the railing</em>. A test using the replacement of the verb needs to check that the relation stays the same. A loose paraphrase can keep the overall event while changing which word licenses a phrase.</p>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-evidence-2.2a" style="--print-tree-width: 353.7px;"><summary><span class="ex-num">[2.2a]</span><span class="ex-sentence"><em>Amy relied <span class="constituent-bracket">[</span>on the railing<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: relied (verb)</li><li>Complement, PP<ul><li>Head, P: on (preposition)</li><li>Complement, NP: the railing (NP)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2a"><svg width="393" height="319" viewBox="0 0 393 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-2.2a diagram-desc-evidence-2.2a"><title id="diagram-title-evidence-2.2a">Constituent tree for example 2.2a</title><desc id="diagram-desc-evidence-2.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="134.60513496398926" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="134.60513496398926" y1="36" x2="211.7173194885254" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="259"></line><line class="branch" x1="211.7173194885254" y1="105" x2="144.21788024902344" y2="127"></line><line class="branch" x1="211.7173194885254" y1="105" x2="279.21675872802734" y2="127"></line><line class="terminal-branch" x1="144.21788024902344" y1="174" x2="144.21788024902344" y2="259"></line><line class="branch" x1="279.21675872802734" y1="174" x2="227.70880889892578" y2="196"></line><line class="branch" x1="279.21675872802734" y1="174" x2="330.7247085571289" y2="196"></line><line class="terminal-branch" x1="227.70880889892578" y1="243" x2="227.70880889892578" y2="259"></line><line class="terminal-branch" x1="330.7247085571289" y1="243" x2="330.7247085571289" y2="259"></line></g><g><text x="134.60513496398926" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="282" class="word">Amy</text><text x="57.492950439453125" y="301" class="lex">(proper noun)</text><text x="211.7173194885254" y="74" class="relation">Head:</text><text x="211.7173194885254" y="97" class="category">VP</text><text x="144.21788024902344" y="143" class="relation">Head:</text><text x="144.21788024902344" y="166" class="category">V</text><text x="144.21788024902344" y="282" class="word">relied</text><text x="144.21788024902344" y="301" class="lex">(verb)</text><text x="279.21675872802734" y="143" class="relation">Complement:</text><text x="279.21675872802734" y="166" class="category">PP</text><text x="227.70880889892578" y="212" class="relation">Head:</text><text x="227.70880889892578" y="235" class="category">P</text><text x="227.70880889892578" y="282" class="word">on</text><text x="227.70880889892578" y="301" class="lex">(preposition)</text><text x="330.7247085571289" y="212" class="relation">Complement:</text><text x="330.7247085571289" y="235" class="category">NP</text><text x="330.7247085571289" y="282" class="word">the railing</text><text x="330.7247085571289" y="301" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   relied (verb)
+   └─ Complement · PP
+      ├─ Head · P   on (preposition)
+      └─ Complement · NP   the railing (NP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-evidence-2.2b" style="--print-tree-width: 354.6px;"><summary><span class="ex-num">[2.2b]</span><span class="ex-sentence"><em>Amy sang <span class="constituent-bracket">[</span>on the landing<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: sang (verb)</li><li>Adjunct, PP<ul><li>Head, P: on (preposition)</li><li>Complement, NP: the landing (NP)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2b"><svg width="394" height="319" viewBox="0 0 394 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-2.2b diagram-desc-evidence-2.2b"><title id="diagram-title-evidence-2.2b">Constituent tree for example 2.2b</title><desc id="diagram-desc-evidence-2.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="132.02927589416504" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="132.02927589416504" y1="36" x2="206.56560134887695" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="259"></line><line class="branch" x1="206.56560134887695" y1="105" x2="139.98590087890625" y2="127"></line><line class="branch" x1="206.56560134887695" y1="105" x2="273.14530181884766" y2="127"></line><line class="terminal-branch" x1="139.98590087890625" y1="174" x2="139.98590087890625" y2="259"></line><line class="branch" x1="273.14530181884766" y1="174" x2="219.2448501586914" y2="196"></line><line class="branch" x1="273.14530181884766" y1="174" x2="327.0457534790039" y2="196"></line><line class="terminal-branch" x1="219.2448501586914" y1="243" x2="219.2448501586914" y2="259"></line><line class="terminal-branch" x1="327.0457534790039" y1="243" x2="327.0457534790039" y2="259"></line></g><g><text x="132.02927589416504" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="282" class="word">Amy</text><text x="57.492950439453125" y="301" class="lex">(proper noun)</text><text x="206.56560134887695" y="74" class="relation">Head:</text><text x="206.56560134887695" y="97" class="category">VP</text><text x="139.98590087890625" y="143" class="relation">Head:</text><text x="139.98590087890625" y="166" class="category">V</text><text x="139.98590087890625" y="282" class="word">sang</text><text x="139.98590087890625" y="301" class="lex">(verb)</text><text x="273.14530181884766" y="143" class="relation">Adjunct:</text><text x="273.14530181884766" y="166" class="category">PP</text><text x="219.2448501586914" y="212" class="relation">Head:</text><text x="219.2448501586914" y="235" class="category">P</text><text x="219.2448501586914" y="282" class="word">on</text><text x="219.2448501586914" y="301" class="lex">(preposition)</text><text x="327.0457534790039" y="212" class="relation">Complement:</text><text x="327.0457534790039" y="235" class="category">NP</text><text x="327.0457534790039" y="282" class="word">the landing</text><text x="327.0457534790039" y="301" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   sang (verb)
+   └─ Adjunct · PP
+      ├─ Head · P   on (preposition)
+      └─ Complement · NP   the landing (NP)</code></pre></details>
+
+</div>
+<p>The lexical complement and the location adjunct are both PPs. <em>Amy sang in the hall</em> preserves the relation while changing the preposition. <em><span class="judgement star">*</span>Amy relied in Dev</em> does not preserve the dependence reading. The two trees make the proposed distribution easy to test under a change of wording. A description of every possible meaning of <em>on</em> would answer a different question. <a href="clause-patterns.html">Chapter 4, complements and adjuncts</a> · <a href="adjuncts.html">Chapter 8</a></p>
+<p>Calibrate a diagnostic as you would an instrument. Check what it distinguishes in a clear case before relying on it in a disputed one. In <em>the gate opens</em> and <em>the gates open</em>, the verb form distinguishes singular and plural subjects. In <em>the gate opened</em> and <em>the gates opened</em>, the verb has the same form. If you use agreement to identify the subject, choose a verb form that can show the contrast. <a href="clause-patterns.html#identifying-the-subject">Chapter 4, identifying the subject</a></p>
+<p>Diagnostics can be more useful in combination. <em>The lock was broken</em> can describe a state or be a passive report of an event. An agentive <em>by Dev</em> strongly favours the event reading. <em>It remained broken</em> favours a state adjective. A test that counts auxiliary <em>be</em> followed by a word ending in <em>-en</em> could find relevant candidates. By itself it cannot classify the cases. Tracking the two readings in context can also expose examples where both are possible. <a href="adjectives-and-adverbs.html">Chapter 6</a> · <a href="information-packaging.html">Chapter 16</a></p>
+<h3 id="what-the-data-support">2.4 What each kind of evidence can establish</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>What it can establish</th>
+<th>What else a broader inference needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A recorded utterance or published sentence</td>
+<td>An occurrence with identifiable wording, date and context</td>
+<td>Comparison with other speakers or situations for a distribution claim</td>
+</tr>
+<tr>
+<td>A matched contrast with an account of the reading</td>
+<td>How a proposed change affects a particular construction</td>
+<td>Independent judgments or attestations for a claim about a population</td>
+</tr>
+<tr>
+<td>A set of concordance lines checked for analysis</td>
+<td>Which retrieved examples fall under the construction</td>
+<td>A denominator and coverage check for a frequency estimate</td>
+</tr>
+<tr>
+<td>A response, correction or action after an utterance</td>
+<td>How that participant publicly took the utterance on that occasion</td>
+<td>Evidence of other responses for a claim about an audience</td>
+</tr>
+<tr>
+<td>A written usage rule</td>
+<td>A convention an editor or institution asks writers to follow</td>
+<td>Observations of actual practice or judgments for a grammatical claim</td>
+</tr>
+</tbody>
+</table>
+<p>An unattested combination can be rare because the relevant circumstances are rare. To check whether a noun can head a plural NP, a grammarian can compare uses with small numerals and in positions where agreement is overt. If the corpus contains hundreds of mentions of a word but few occasions to count multiple referents, its raw frequency says little about plural availability. A failed search can still be informative if its conditions and coverage are stated. It is stronger when a closely matched control turns up as expected.</p>
+<h3 id="interpretability-of-judgments">2.5 Context and interpretation in acceptability judgments</h3>
+<p>A judgment depends on the reading and the setting. If someone is showing a visitor what went where, <em>I put the key</em> sounds unfinished, while <em>I took the key</em> is ordinarily complete. The question <em>What did you put in each drawer?</em> makes a short answer such as <em>In the first one, the key</em> possible. The question supplies material that the answer can leave unexpressed. Test a full assertion in a setting where it must stand on its own. <a href="clause-patterns.html">Chapter 4, complementation</a> · <a href="deixis-and-anaphora.html">Chapter 17, reduced questions and answers</a></p>
+<p>A matched contrast should change what the analysis says matters. <em>Did Amy write the note?</em> and <em><span class="judgement star">*</span>Did Amy wrote the note?</em> differ in the form of the lower verb. Both can be evaluated in the same setting, with a completed note and an open question about authorship. To test the contrast more widely, try verbs whose plain and preterite forms are distinct. <em>Did Amy cut the tape?</em> is compatible with a plain-form analysis, but the shape <em>cut</em> also happens to realise the preterite. One diagnostic example establishes more if the alternative would produce audibly different wording. <a href="verbs.html#verb-forms">Chapter 3, verb forms</a></p>
+<p>A judgment can be about initial ease, acceptability on a specified reading, or whether the speaker can actually draw a particular inference afterwards. A question such as “Could you say this here to mean that?” differs from “Does this sound familiar?”. In their sample of published English contrasts, <a href="https://doi.org/10.1016/j.lingua.2013.07.002">Sprouse, Schütze and Almeida (2013)</a> found substantial agreement between the original informal judgments and formal tasks. That comparison concerns the sampled contrasts and methods. It does not tell us whether each individual construction will behave the same with a different context, speaker population or task.</p>
+<p><em>More volunteers have checked the gate than I have</em> can sound natural at first. A paraphrase that names what is counted in each term exposes the difficulty. The first term counts people. Reading the second as a count of checking occasions leaves the two terms on different scales. <a href="comparative-constructions.html#comparative-illusions">Chapter 13, §2.6</a></p>
+<h3 id="counting-eligible-constructions">2.6 From search hits to a claim about distribution</h3>
+<p>Suppose a reader asks whether writers prefer the preterite or the present perfect with <em>just</em>. Searching for <em>has just</em> retrieves only some potential instances of the perfect. It misses other subjects and forms of <em>have</em>, and retains hits such as <em>has just two keys</em>, with lexical <em>has</em>. A search for <em>just called</em> retrieves both <em>Amy just called</em> and <em>Amy has just called</em>. It also misses the many other verbs the question is meant to cover. Each search has a purpose. A broad search can find candidates, while the proportion has to be calculated over examples that qualify for the comparison. <a href="verbs.html#the-perfect">Chapter 3, the perfect</a></p>
+<table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Question</th>
+<th>What an example has to show</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is either wording available?</td>
+<td>An identifiable example in the relevant reading, or a matched judgment that distinguishes the constructions.</td>
+</tr>
+<tr>
+<td>How often is each wording chosen?</td>
+<td>A count of both options in comparable contexts, with enough surrounding text to identify which option each hit instantiates.</td>
+</tr>
+<tr>
+<td>Does the choice differ in the materials being compared?</td>
+<td>The same eligibility rules for each sample, with attention to genre, speaker and the verbs involved.</td>
+</tr>
+<tr>
+<td>Is there a constraint on the construction?</td>
+<td>A comparison that shows the missed pattern in the contexts where it should be available if the constraint were absent.</td>
+</tr>
+</tbody>
+</table>
+<p>Frequency also depends on who produced the tokens. Ten copies of the same notice tell us about circulation of one wording. They contribute less evidence about independent choices than ten notices written for comparable situations. A construction abundant with one verb can still be rare with others. When frequency is relevant, record what was counted, what was eligible and what supplied the evidence for generalising beyond the sample. The grammatical description can then distinguish a recurrent preference from a construction that speakers reliably disallow.</p>
+<p>Here is what it costs to change a denominator. The treebank search found fronted PPs in 411 of 418 integrated relatives with an overt nominal relative phrase and a preposition in the dependency. Bringing in integrated relatives with <em>that</em> or no marker raises the denominator to 670, while the numerator stays at 411. These are two different questions about preposition placement. <a href="preposition-phrases.html#preposition-stranding">Chapter 7, §4.1</a></p>
+<h2 data-example-prefix="evidence-" id="form-meaning-use"><span class="secno">3 </span>Form, meaning and use</h2>
+<h3 id="what-a-sentence-commits-a-speaker-to">3.1 Entailment, implicature and presupposition</h3>
+<p><em>Amy repaired both latches</em> entails that she repaired at least one latch. There is no situation in which the first claim is true and the second false. In context, <em>Amy repaired one latch</em> may suggest that she repaired only one. The continuation <em>possibly both</em> can cancel that suggestion. The logical relation between claims and the inferences drawn from a choice of wording therefore need separate treatment.</p>
+<p>A presupposition characteristically survives some changes to the surrounding clause. The earlier condition that the latch rattled is normally backgrounded in <em>The latch stopped rattling</em>, <em>The latch didn’t stop rattling</em>, and <em>Did the latch stop rattling?</em> An explicit context can restrict what a speaker takes for granted. The scope and commitment tests in Chapters <a href="negation.html">9</a> and <a href="content-clauses.html">11</a> give further examples.</p>
+<h3 id="what-an-utterance-does">3.2 What an utterance does</h3>
+<details class="example has-diagram print-branching" id="ex-evidence-3.1" style="--print-tree-width: 442.8px;"><summary><span class="ex-num">[3.1]</span><span class="ex-sentence"><em>Can you <span class="gap" role="img" aria-label="gap"></span> close the side door?</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1"><ul><li>Clause (basic interrogative)<ul><li>Pre, V: Canᵢ (verb, modal auxiliary)</li><li>Nucleus, clause<ul><li>Subject, NP: you (pronoun)</li><li>Head, VP<ul><li>Head, gap: —ᵢ</li><li>Complement, plain-form non-finite clause<ul><li>Head, VP<ul><li>Head, V: close (verb)</li><li>Direct object, NP: the side door (NP)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1"><svg width="492" height="503" viewBox="0 0 492 503" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-3.1 diagram-desc-evidence-3.1"><title id="diagram-title-evidence-3.1">Constituent tree for example 3.1</title><desc id="diagram-desc-evidence-3.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="167.45688343048096" y1="59" x2="78.93389892578125" y2="81"></line><line class="branch" x1="167.45688343048096" y1="59" x2="255.97986793518066" y2="81"></line><line class="terminal-branch" x1="78.93389892578125" y1="128" x2="78.93389892578125" y2="443"></line><line class="branch" x1="255.97986793518066" y1="128" x2="192.259765625" y2="150"></line><line class="branch" x1="255.97986793518066" y1="128" x2="319.6999702453613" y2="150"></line><line class="terminal-branch" x1="192.259765625" y1="197" x2="192.259765625" y2="443"></line><line class="branch" x1="319.6999702453613" y1="197" x2="264.6517333984375" y2="219"></line><line class="branch" x1="319.6999702453613" y1="197" x2="374.74820709228516" y2="219"></line><line class="terminal-branch" x1="264.6517333984375" y1="266" x2="264.6517333984375" y2="443"></line><line class="branch" x1="374.74820709228516" y1="289" x2="374.74820709228516" y2="311"></line><line class="branch" x1="374.74820709228516" y1="358" x2="327.6517333984375" y2="380"></line><line class="branch" x1="374.74820709228516" y1="358" x2="421.8446807861328" y2="380"></line><line class="terminal-branch" x1="327.6517333984375" y1="427" x2="327.6517333984375" y2="443"></line><line class="terminal-branch" x1="421.8446807861328" y1="427" x2="421.8446807861328" y2="443"></line></g><g><text x="167.45688343048096" y="28" class="category">Clause (basic</text><text x="167.45688343048096" y="51" class="category">interrogative)</text><text x="78.93389892578125" y="97" class="relation">Pre:</text><text x="78.93389892578125" y="120" class="category">V</text><text x="78.93389892578125" y="466" class="word">Canᵢ</text><text x="78.93389892578125" y="485" class="lex">(verb, modal auxiliary)</text><text x="255.97986793518066" y="97" class="relation">Nucleus:</text><text x="255.97986793518066" y="120" class="category">clause</text><text x="192.259765625" y="166" class="relation">Subject:</text><text x="192.259765625" y="189" class="category">NP</text><text x="192.259765625" y="466" class="word">you</text><text x="192.259765625" y="485" class="lex">(pronoun)</text><text x="319.6999702453613" y="166" class="relation">Head:</text><text x="319.6999702453613" y="189" class="category">VP</text><text x="264.6517333984375" y="235" class="relation">Head:</text><text x="264.6517333984375" y="258" class="category">gap</text><text x="264.6517333984375" y="466" class="word">—ᵢ</text><text x="374.74820709228516" y="235" class="relation">Complement:</text><text x="374.74820709228516" y="258" class="category">plain-form non-finite</text><text x="374.74820709228516" y="281" class="category">clause</text><text x="374.74820709228516" y="327" class="relation">Head:</text><text x="374.74820709228516" y="350" class="category">VP</text><text x="327.6517333984375" y="396" class="relation">Head:</text><text x="327.6517333984375" y="419" class="category">V</text><text x="327.6517333984375" y="466" class="word">close</text><text x="327.6517333984375" y="485" class="lex">(verb)</text><text x="421.8446807861328" y="396" class="relation">Direct object:</text><text x="421.8446807861328" y="419" class="category">NP</text><text x="421.8446807861328" y="466" class="word">the side door</text><text x="421.8446807861328" y="485" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (basic interrogative)
+├─ Pre · V   Canᵢ (verb, modal auxiliary)
+└─ Nucleus · clause
+   ├─ Subject · NP   you (pronoun)
+   └─ Head · VP
+      ├─ Head · gap   —ᵢ
+      └─ Complement · plain-form non-finite clause
+         └─ Head · VP
+            ├─ Head · V   close (verb)
+            └─ Direct object · NP   the side door (NP)</code></pre></details>
+
+<p>The clause in <a class="ref" href="#ex-evidence-3.1">[3.1]</a> has the order of a basic interrogative. In a discussion of wheelchair access it can ask about ability. As the wind blows a stack of papers off a desk, it can serve as a request. The wording and the circumstances together support the inference about the speaker’s purpose. Treating every request as an imperative would lose the grammatical contrast with <em>Close the side door</em>. <a href="clause-type.html">Chapter 10</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="when-commitment-extends-beyond-one-clause">3.3 When commitment extends beyond one clause</h3>
+<blockquote>
+<p><strong>Amy</strong> The latch has stopped rattling.</p>
+<p><strong>Chi</strong> I didn’t know that it had been rattling.</p>
+<p><strong>Dev</strong> I heard something too, but I think it was the chain.</p>
+</blockquote>
+<p>Amy presents an earlier rattling as background. Chi’s response shows that it was news to her, though the response accepts it for the moment. Dev questions how the earlier sound was identified. To go further, someone could check whether the sound came from the latch. The grammar describes how the previous state is presented. The conversation shows how these particular interlocutors take it up. The state of the latch itself requires a different observation.</p>
+<p>Compare the report <em>Amy said the latch had stopped rattling</em>. It attributes a claim. The reporter need not have heard the noise or even agree about its source. <em>Amy confirmed the latch had stopped rattling</em> can present the same proposition as resolving a question and invites a stronger interpretation of the reporter’s commitment. <em>Amy claimed the latch had stopped rattling</em> can keep a disputed claim in view. Choice of reporting verb matters to how the next sentence can attribute responsibility. <a href="content-clauses.html#factivity-and-commitment">Chapter 11, factivity and commitment</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h2 data-example-prefix="evidence-" id="working-with-an-analysis"><span class="secno">4 </span>Reading and checking grammatical analyses</h2>
+<h3 id="reading-and-checking-a-tree">4.1 Reading and checking a tree</h3>
+<p>Read a tree from the top down to identify the constituents and from the leaves up to see how the words combine. A label of the form <em>Subject · NP</em> pairs a function with a category. Below an individual word, a label in parentheses gives its lexical category or a subtype, such as <em><span class="constituent-bracket">(</span>proper noun<span class="constituent-bracket">)</span></em>. An abbreviated phrase has its category below the phrase as a whole. In the examples above the trees, brackets delimit a unit, underlining directs attention to the expression being compared, a baseline rule marks a gap, and upright parentheses enclose optional material. A phrase functioning as adjunct can itself contain an obligatory complement.</p>
+<p>A grammatical analysis proposes a way to account for a pattern. A test is strongest when rival analyses give different predictions in a case that can be checked. If the question is whether <em>away</em> and <em>there</em> have the same function in <em>I put his coat away there</em>, compare what <em>put</em> requires, what can recur with different verbs, and how the two expressions combine. A single plausible paraphrase will leave much of that evidence untouched. <a href="clause-patterns.html">Chapter 4</a> · <a href="preposition-phrases.html">Chapter 7</a></p>
+<h3 id="a-worked-analysis-with-put">4.2 A worked analysis with <em>put</em></h3>
+<details class="example has-diagram print-branching" id="ex-evidence-4.1" style="--print-tree-width: 490.5px;"><summary><span class="ex-num">[4.1]</span><span class="ex-sentence"><em>I put his coat <span class="u1">away</span> <span class="u2">there</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1"><ul><li>Clause<ul><li>Subject, NP: I (pronoun)</li><li>Head, VP<ul><li>Head, VP<ul><li>Head, V: put (verb)</li><li>Direct object, NP: his coat (NP)</li><li>Complement, PP (goal): away (preposition)</li></ul></li><li>Adjunct, PP (location of the putting away): there (preposition)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1"><svg width="545" height="342" viewBox="0 0 545 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-4.1 diagram-desc-evidence-4.1"><title id="diagram-title-evidence-4.1">Constituent tree for example 4.1</title><desc id="diagram-desc-evidence-4.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="191.34635257720947" y1="36" x2="47.3919677734375" y2="58"></line><line class="branch" x1="191.34635257720947" y1="36" x2="335.30073738098145" y2="58"></line><line class="terminal-branch" x1="47.3919677734375" y1="105" x2="47.3919677734375" y2="282"></line><line class="branch" x1="335.30073738098145" y1="105" x2="217.1718406677246" y2="127"></line><line class="branch" x1="335.30073738098145" y1="105" x2="453.4296340942383" y2="127"></line><line class="branch" x1="217.1718406677246" y1="174" x2="119.783935546875" y2="219"></line><line class="branch" x1="217.1718406677246" y1="174" x2="205.53186798095703" y2="219"></line><line class="branch" x1="217.1718406677246" y1="174" x2="314.5597457885742" y2="219"></line><line class="terminal-branch" x1="119.783935546875" y1="266" x2="119.783935546875" y2="282"></line><line class="terminal-branch" x1="205.53186798095703" y1="266" x2="205.53186798095703" y2="282"></line><line class="terminal-branch" x1="314.5597457885742" y1="266" x2="314.5597457885742" y2="282"></line><line class="terminal-branch" x1="453.4296340942383" y1="197" x2="453.4296340942383" y2="282"></line></g><g><text x="191.34635257720947" y="28" class="category">Clause</text><text x="47.3919677734375" y="74" class="relation">Subject:</text><text x="47.3919677734375" y="97" class="category">NP</text><text x="47.3919677734375" y="305" class="word">I</text><text x="47.3919677734375" y="324" class="lex">(pronoun)</text><text x="335.30073738098145" y="74" class="relation">Head:</text><text x="335.30073738098145" y="97" class="category">VP</text><text x="217.1718406677246" y="143" class="relation">Head:</text><text x="217.1718406677246" y="166" class="category">VP</text><text x="119.783935546875" y="235" class="relation">Head:</text><text x="119.783935546875" y="258" class="category">V</text><text x="119.783935546875" y="305" class="word">put</text><text x="119.783935546875" y="324" class="lex">(verb)</text><text x="205.53186798095703" y="235" class="relation">Direct object:</text><text x="205.53186798095703" y="258" class="category">NP</text><text x="205.53186798095703" y="305" class="word">his coat</text><text x="205.53186798095703" y="324" class="lex">(NP)</text><text x="314.5597457885742" y="235" class="relation">Complement:</text><text x="314.5597457885742" y="258" class="category">PP (goal)</text><text x="314.5597457885742" y="305" class="word">away</text><text x="314.5597457885742" y="324" class="lex">(preposition)</text><text x="453.4296340942383" y="143" class="relation">Adjunct:</text><text x="453.4296340942383" y="166" class="category">PP (location of the</text><text x="453.4296340942383" y="189" class="category">putting away)</text><text x="453.4296340942383" y="305" class="word">there</text><text x="453.4296340942383" y="324" class="lex">(preposition)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   I (pronoun)
+└─ Head · VP
+   ├─ Head · VP
+   │  ├─ Head · V   put (verb)
+   │  ├─ Direct object · NP   his coat (NP)
+   │  └─ Complement · PP (goal)   away (preposition)
+   └─ Adjunct · PP (location of the putting away)   there (preposition)</code></pre></details>
+
+<p>In the reading shown in <a class="ref" href="#ex-evidence-4.1">[4.1]</a>, <em>away</em> gives the outcome of the placement and <em>there</em> locates the act. Suppose the speaker is pointing to the area where they worked, with the exact cupboard left unstated. Removing <em>there</em> leaves the complete placement clause <em>I put his coat away</em>. Removing <em>away</em> gives <em>I put his coat there</em>, where <em>there</em> now supplies the goal. In both cases <em>there</em> heads a PP. The change in what the verb needs explains the change in the PP’s function within the VP.</p>
+<p>A sequence of two PPs alone leaves open more than one analysis. In <em>I put the coat <span class="constituent-bracket">[</span>downstairs in the cupboard<span class="constituent-bracket">]</span></em>, the second PP can narrow the location in the first. Chapter 7 tests this possibility with fronted PPs. The grammar includes the possibility of PP-internal modification and the possibility of two separate dependents in the VP. A reader can compare them by constructing a setting where putting the coat away and locating that activity make different contributions. <a href="preposition-phrases.html#modifying-a-preposition-phrase">Chapter 7, internal PP modification</a></p>
+<h3 id="using-example-annotations">4.3 Using example annotations</h3>
+<table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Marking</th>
+<th>How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em><span class="constituent-bracket">[</span>the whole phrase<span class="constituent-bracket">]</span></em></td>
+<td>Brackets give the extent of a constituent or expression under discussion.</td>
+</tr>
+<tr>
+<td><em><span class="u1">a phrase</span></em> and <em><span class="u2">another phrase</span></em></td>
+<td>Underlines single out the expressions whose functions or forms are compared.</td>
+</tr>
+<tr>
+<td><em><span class="constituent-bracket">[</span><span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> the key fit<span class="constituent-bracket">]</span></em></td>
+<td>Either the form with the parenthesised material or the form without it is available in that example.</td>
+</tr>
+<tr>
+<td><em>the key Amy used <span class="gap" role="img" aria-label="gap"></span></em></td>
+<td>The gap is in direct-object position within the VP headed by <em>used</em>. Its interpretation is linked to the antecedent.</td>
+</tr>
+<tr>
+<td><em><span class="judgement star">*</span>Amy does calls</em></td>
+<td>The intended analysis is unacceptable in the variety described.</td>
+</tr>
+<tr>
+<td><em><span class="judgement">?</span>a doubtful example</em> or <em><span class="judgement">%</span>a variable example</em></td>
+<td>The first marks uncertainty or marginality, and the second flags variation in acceptance.</td>
+</tr>
+</tbody>
+</table>
+<p>A tree may leave internal structure unstated when the point lies elsewhere. The NP <em>his coat</em> in <a class="ref" href="#ex-evidence-4.1">[4.1]</a> is shown as a single leaf with its function. Its determiner and nominal are analysed in Chapter 5. The diagrams distinguish focused parts of the example from the whole string. An underlined expression may contain several constituents, and two alternative trees can give the same words different groupings. <a href="grammatical-overview.html">Chapter 2</a> · <a href="noun-phrases.html">Chapter 5</a> · <a href="relative-constructions.html">Chapter 12</a></p>
+<h3 id="testing-two-trees-for-one-string">4.4 Distinguishing reduced <em>is</em> from reduced <em>has</em></h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-evidence-4.2a" style="--print-tree-width: 413.1px;"><summary><span class="ex-num">[4.2a]</span><span class="ex-sentence"><em>The gate<span class="u1">’s</span> <span class="u2">closed</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2a"><ul><li>Clause<ul><li>Subject, NP: The gate (NP)</li><li>Head, VP<ul><li>Head, V (reduced copula): ’s (verb)</li><li>Predicative complement, AdjP: closed (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2a"><svg width="459" height="250" viewBox="0 0 459 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-4.2a diagram-desc-evidence-4.2a"><title id="diagram-title-evidence-4.2a">Constituent tree for example 4.2a</title><desc id="diagram-desc-evidence-4.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="164.14039039611816" y1="36" x2="53.869972229003906" y2="58"></line><line class="branch" x1="164.14039039611816" y1="36" x2="274.4108085632324" y2="58"></line><line class="terminal-branch" x1="53.869972229003906" y1="105" x2="53.869972229003906" y2="190"></line><line class="branch" x1="274.4108085632324" y1="105" x2="186.62989044189453" y2="127"></line><line class="branch" x1="274.4108085632324" y1="105" x2="362.1917266845703" y2="127"></line><line class="terminal-branch" x1="186.62989044189453" y1="174" x2="186.62989044189453" y2="190"></line><line class="terminal-branch" x1="362.1917266845703" y1="174" x2="362.1917266845703" y2="190"></line></g><g><text x="164.14039039611816" y="28" class="category">Clause</text><text x="53.869972229003906" y="74" class="relation">Subject:</text><text x="53.869972229003906" y="97" class="category">NP</text><text x="53.869972229003906" y="213" class="word">The gate</text><text x="53.869972229003906" y="232" class="lex">(NP)</text><text x="274.4108085632324" y="74" class="relation">Head:</text><text x="274.4108085632324" y="97" class="category">VP</text><text x="186.62989044189453" y="143" class="relation">Head:</text><text x="186.62989044189453" y="166" class="category">V (reduced copula)</text><text x="186.62989044189453" y="213" class="word">’s</text><text x="186.62989044189453" y="232" class="lex">(verb)</text><text x="362.1917266845703" y="143" class="relation">Predicative complement:</text><text x="362.1917266845703" y="166" class="category">AdjP</text><text x="362.1917266845703" y="213" class="word">closed</text><text x="362.1917266845703" y="232" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The gate (NP)
+└─ Head · VP
+   ├─ Head · V (reduced copula)   ’s (verb)
+   └─ Predicative complement · AdjP   closed (adjective)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-evidence-4.2b" style="--print-tree-width: 415.8px;"><summary><span class="ex-num">[4.2b]</span><span class="ex-sentence"><em>The gate<span class="u1">’s</span> <span class="u2">closed</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2b"><ul><li>Clause<ul><li>Subject, NP: The gate (NP)</li><li>Head, VP<ul><li>Head, V (reduced perfect auxiliary): ’s (verb)</li><li>Complement, past-participial clause<ul><li>Head, VP: closed (verb)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2b"><svg width="462" height="342" viewBox="0 0 462 342" role="img" aria-hidden="true" aria-labelledby="diagram-title-evidence-4.2b diagram-desc-evidence-4.2b"><title id="diagram-title-evidence-4.2b">Constituent tree for example 4.2b</title><desc id="diagram-desc-evidence-4.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="163.237398147583" y1="36" x2="53.869972229003906" y2="58"></line><line class="branch" x1="163.237398147583" y1="36" x2="272.6048240661621" y2="58"></line><line class="terminal-branch" x1="53.869972229003906" y1="105" x2="53.869972229003906" y2="282"></line><line class="branch" x1="272.6048240661621" y1="105" x2="184.1798858642578" y2="127"></line><line class="branch" x1="272.6048240661621" y1="105" x2="361.0297622680664" y2="127"></line><line class="terminal-branch" x1="184.1798858642578" y1="197" x2="184.1798858642578" y2="282"></line><line class="branch" x1="361.0297622680664" y1="174" x2="361.0297622680664" y2="219"></line><line class="terminal-branch" x1="361.0297622680664" y1="266" x2="361.0297622680664" y2="282"></line></g><g><text x="163.237398147583" y="28" class="category">Clause</text><text x="53.869972229003906" y="74" class="relation">Subject:</text><text x="53.869972229003906" y="97" class="category">NP</text><text x="53.869972229003906" y="305" class="word">The gate</text><text x="53.869972229003906" y="324" class="lex">(NP)</text><text x="272.6048240661621" y="74" class="relation">Head:</text><text x="272.6048240661621" y="97" class="category">VP</text><text x="184.1798858642578" y="143" class="relation">Head:</text><text x="184.1798858642578" y="166" class="category">V (reduced perfect</text><text x="184.1798858642578" y="189" class="category">auxiliary)</text><text x="184.1798858642578" y="305" class="word">’s</text><text x="184.1798858642578" y="324" class="lex">(verb)</text><text x="361.0297622680664" y="143" class="relation">Complement:</text><text x="361.0297622680664" y="166" class="category">past-participial clause</text><text x="361.0297622680664" y="235" class="relation">Head:</text><text x="361.0297622680664" y="258" class="category">VP</text><text x="361.0297622680664" y="305" class="word">closed</text><text x="361.0297622680664" y="324" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The gate (NP)
+└─ Head · VP
+   ├─ Head · V (reduced perfect auxiliary)   ’s (verb)
+   └─ Complement · past-participial clause
+      └─ Head · VP   closed (verb)</code></pre></details>
+
+</div>
+<p>The first tree fits a report that the gate is in a closed state. The second fits a report that the gate has just swung shut. Both can be true on the same occasion. The trees give different predictions when the speaker repeats the auxiliary alone. A reply to <em>Is it closed?</em> can be <em>Yes, it is</em>. A reply to <em>Has it closed?</em> can be <em>Yes, it has</em>. The reduced form alone cannot tell a reader which verb is present. A third reading is possible with passive <em>be</em> in a report of a closing by someone. <em>The gate’s closed by the caretaker each evening</em> supplies a setting for that analysis. <a href="inflection.html#auxiliary-reductions">Chapter 18, auxiliary reductions</a> · <a href="information-packaging.html">Chapter 16, passive clauses</a></p>
+<p>Here the alternative expansions are evidence about the verb that appears in each construction. The observed state of the gate could support more than one paraphrase. The continuation of a conversation, whether an agent is supplied, and what substitutes for <em>closed</em> can help the reader identify the analysis. An inspection record that needs to distinguish an automatic closing from a deliberate one can give the agent or mechanism in the wording. No amount of detail in the tree can supply that information when the record omits it.</p>
+<p><strong>Sources.</strong> The numbered examples are constructed. CGEL ch.&nbsp;1 covers the descriptive scope, speech and writing, and the distinctions among entailment, implicature and presupposition.</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();},{once:true});</script></body></html>

@@ -67,7 +67,7 @@
       grid-template-columns: 1.25fr 1fr;
       align-items: center;
       gap: 2.3rem;
-      padding-block: clamp(2.5rem, 6.5vw, 5rem);
+      padding-block: clamp(2.5rem, 6.5vw, 5rem) clamp(1.4rem, 3vw, 2.4rem);
     }
     h1, h2, p, ol { margin: 0; }
     .brand-lockup { display: block; width: 100%; max-width: 27rem; height: auto; }
@@ -111,6 +111,14 @@
       text-decoration: underline;
       text-underline-offset: .2em;
     }
+    .edition-note {
+      max-width: 45rem;
+      margin-block-end: 2rem;
+      font-size: 1.12rem;
+    }
+    .edition-note p + p { margin-block-start: .55rem; }
+    .edition-note-label { font-variant-caps: small-caps; }
+    .edition-note .edition-version { margin-block-end: .75rem; color: var(--muted); font-size: 1.05rem; }
     #contents {
       display: flex;
       align-items: baseline;
@@ -183,7 +191,7 @@
       .description { grid-column: 2; }
     }
     @media (max-width: 34rem) {
-      .hero { display: block; padding-block: 2.3rem; }
+      .hero { display: block; padding-block: 2.3rem 1.4rem; }
       .subtitle { margin-top: .65rem; }
       .entry-points { max-width: none; margin-top: 1.6rem; }
       .book-toc > ol > li { grid-template-columns: minmax(0,1fr); }
@@ -227,6 +235,11 @@
             <li><a href="grammar-and-rhetoric.html#reading-a-passage-grammatically">Read a worked analysis</a></li>
           </ul>
         </nav>
+      </div>
+      <div class="edition-note">
+        <!-- edition-version --><p class="edition-version">Latest numbered edition <a href="editions/0.1/">0.1</a> · <time datetime="2026-12-10">10 December 2026</time> · <a href="editions/">Edition history</a></p><!-- /edition-version -->
+        <p>This book is in flux. I’d be grateful for <a href="mailto:brett.reynolds@humber.ca?subject=English%20in%20Detail%20correction">reports of errors</a>.</p>
+        <p><span class="edition-note-label">AI use.</span> Large language models, including GPT (OpenAI), Claude (Anthropic), Gemini (Google), and Muse Wonder Full (Meta), served as drafting, editing, and review aids throughout the preparation of this book. I am responsible for all theoretical claims, arguments, errors, and interpretive choices.</p>
       </div>
     </header>
     <nav class="book-toc" aria-labelledby="contents">

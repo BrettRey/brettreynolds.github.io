@@ -4,7 +4,7 @@
 - pattern: NP[Pron]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -74,9 +74,9 @@ Dummy *it* and *there* occupy grammatical positions without identifying entities
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Words that stand in for a noun phrase
+### Curious reader: Noun phrases headed by pronouns
 
-A pronoun like *he*, *they* or *it* can take the place of a whole noun phrase and still work as the subject or object.
+A pronoun can form a whole noun phrase by itself. In *They saw him*, *they* is the subject and *him* is the object.
 
 In *John arrived. He looked tired*, the word *he* points back to John. In *Before he entered the room, John switched off his phone*, *he* can point forward to John. Said about someone who isn't there, *He's late again* points to a person the speakers both know about.
 

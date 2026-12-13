@@ -4,7 +4,7 @@
 - pattern: N[verb base + derivational -ing] with nominal dependents
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deverbal-ing-nominal-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -30,14 +30,14 @@ Names an activity, result, or product using nominal syntax.
 
 ### Curious reader: Activity nouns ending in *-ing*
 
-Some words in *-ing* name an activity or its result and behave like nouns, taking words like *careful* and *of*.
+The noun *sorting* and the verb *sorting* look the same. The words around them help you tell them apart.
 
-In *The careful sorting of the files took hours*, *sorting* names an activity, but it acts like a noun. It takes the adjective *careful* in front of it, and *the files* comes after *of*.
+In *The careful sorting of the files took hours*, *sorting* is a noun. The adjective *careful* describes the sorting, and *of the files* tells us what was sorted.
 
-The same idea can be said another way. *Carefully sorting the files* uses the adverb *carefully*, and *the files* follows the verb directly. Here the *-ing* word acts like a verb. This dictionary treats the two patterns as different, and the first as a noun pattern.
+In *Carefully sorting the files took hours*, *sorting* is a verb. The adverb *carefully* tells us how someone sorted the files, and *the files* is the object of the verb.
 
 ### Teacher
 
-Helps contrast an *-ing* noun with its nominal dependents against the verb-like -ing form.
+Compare the noun in *the careful sorting of the files* with the verb in *carefully sorting the files*.
 
 A deverbal noun in *-ing* names an activity, result or product using nominal syntax. In *The careful sorting of the files took hours*, *careful* modifies the noun and *of* introduces what was formerly the object. A gerund-participial can say the same thing with *carefully* and take *the files* as a direct object. This dictionary’s confidence in this analysis is marked medium.

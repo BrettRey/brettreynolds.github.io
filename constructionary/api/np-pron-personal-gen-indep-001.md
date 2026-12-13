@@ -4,11 +4,11 @@
 - pattern: mine/yours/his/hers/ours/theirs
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-personal-gen-indep-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
-Independent personal genitive pronoun functioning as an NP
+Independent personal genitive pronoun heading an NP
 
 - *The red one is [mine].*: Independent personal genitive
 - *Those seats are [theirs].*: Independent personal genitive
@@ -39,7 +39,7 @@ Compare *my*. It goes before a noun, as in *my book*. The word *his* is the same
 
 Teaches the stand-alone forms *mine*, *yours*, *his*, *hers*, *ours*, *theirs* and how they differ from *my*, *your* and *their* before a noun.
 
-An independent personal genitive pronoun is one of *mine*, *yours*, *his*, *hers*, *ours* or *theirs*, functioning as an NP. A form such as *mine* can occupy an NP slot without an overt noun, as in *Mine fell*. The dependent counterpart, such as *my*, requires a nominal. *His* is formally shared across the two slots. The dictionary lists independent and dependent forms and shows their different distributions. It marks this account as provisional.
+An independent personal genitive pronoun is one of *mine*, *yours*, *his*, *hers*, *ours* or *theirs*. A pronoun such as *mine* can head an NP on its own, as in *Mine fell*. The dependent counterpart, such as *my*, requires a nominal. *His* is formally shared across the two slots. The dictionary lists independent and dependent forms and shows their different distributions. It marks this account as provisional.
 
 ### Child
 

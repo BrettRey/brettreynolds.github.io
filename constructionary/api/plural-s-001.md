@@ -4,7 +4,7 @@
 - pattern: Common noun + -s/-es
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/plural-s-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -54,7 +54,7 @@ The same ending does other jobs. *Wines* counts types of wine. *I get headaches*
 
 Covers regular plural *-s*/*-es*, its pronunciation, and its extensions to types, recurring instances and family names.
 
-Plural *-s* or *-es* attaches to a common-noun stem and realizes plural number. In regular formation the final sound of the stem predicts the pronunciation of the suffix: /s/ in *cats*, /z/ in *dogs*, /ɪz/ in *horses*. The same suffix realizes plural number in several uses: non-singular (*cats*), types or varieties of a substance (*wines*), recurring instances (*I get headaches*), and groups formed from proper names (*the Kennedys*, meaning Kennedy family or dynasty members). A variety reading depends on the noun being used as a count noun. This dictionary marks this as provisional, with medium confidence.
+Plural *-s* or *-es* attaches to a common-noun stem and realizes plural number. In regular formation the final sound of the stem predicts the pronunciation of the suffix: /s/ in *cats*, /z/ in *dogs*, /ɪz/ in *horses*. The same suffix realizes plural number in several uses: non-singular (*cats*), types or varieties of a substance (*wines*), recurring instances (*I get headaches*), and groups formed from proper names (*the Kennedys*, meaning Kennedy family or dynasty members). A variety reading depends on a count interpretation of the noun. This dictionary marks this as provisional, with medium confidence.
 
 ### Child
 

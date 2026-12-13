@@ -4,7 +4,7 @@
 - pattern: NP[non-nominal constituent in fused-head function]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-head-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -43,7 +43,7 @@ The contrast between *some left* and *the poor left* is not merely the same omit
 
 ### Curious reader: Noun phrases with no noun
 
-Some phrases work as a full noun phrase even though the main word isn't a noun.
+A noun phrase can have an adjective or a determinative as its head.
 
 A noun phrase is a phrase that can name people or things. In *Everybody left early* and *The rich were taxed more heavily*, the phrases work that way, yet neither has a noun in it. *Rich* is a describing word, and the phrase has no separate noun after it.
 

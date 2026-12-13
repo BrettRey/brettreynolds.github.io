@@ -4,7 +4,7 @@
 - pattern: NP[absolute negator determinative as fused head]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/absolute-negator-determinative-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -41,7 +41,7 @@ CGEL (Ch. 9, §3.2) treats *no* and *none* as dependent and independent forms of
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Negative words that stand in for a noun phrase
+### Curious reader: Negative noun phrases with *nobody*, *nothing* and *none*
 
 Words like *nobody*, *nothing* and *none* can make a whole sentence negative without a separate *not*.
 

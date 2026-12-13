@@ -4,11 +4,11 @@
 - pattern: VP[do + so]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/lexical-do-so-anaphor-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
-Uses an anaphoric expression as a VP in its own right.
+The VP *do so* refers back to an action.
 
 - *Kai tied the bundle, and [did so] again the next day.*: Constructed illustration.
 
@@ -41,4 +41,4 @@ This works as a phrase in its own right, so it can appear in different forms. In
 
 Helps explain *do so* as a stand-in for an earlier action phrase, and how it differs from stranded auxiliary *do*.
 
-*Do so* is an anaphoric expression that functions as a VP in its own right. It refers back to an earlier action, so in *Kai tied the bundle, and did so again the next day*, *did so* picks up *tied the bundle*. Because it's a VP, it can be infinitival, as in *promised to do so*. Its ordinary use favours an action antecedent. Stranded auxiliary *do*, the pattern in *Jo did too*, has a wider range of antecedents. This analysis is provisional.
+*Do so* is an anaphoric VP. It refers back to an earlier action, so in *Kai tied the bundle, and did so again the next day*, *did so* picks up *tied the bundle*. Because it's a VP, it can be infinitival, as in *promised to do so*. Its ordinary use favours an action antecedent. Stranded auxiliary *do*, the pattern in *Jo did too*, has a wider range of antecedents. This analysis is provisional.

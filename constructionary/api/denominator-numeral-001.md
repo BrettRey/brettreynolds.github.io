@@ -4,7 +4,7 @@
 - pattern: Det + N[cardinal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/denominator-numeral-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -16,7 +16,7 @@ Cardinal noun denotes a token numeral (score, written symbol, etc.)
 
 ## Constraints
 
-- (syntactic) Behaves as count noun; takes determiners and plural morphology.
+- (syntactic) The cardinal noun is countable and takes determiners and plural marking.
 - (semantic) Denotes a token or instance of a numeral, not an abstract number.
 
 ## Related constructions
@@ -38,17 +38,17 @@ Cardinal noun denotes a token numeral (score, written symbol, etc.)
 
 ### Curious reader: *A ten*, *three tens*
 
-A number word can work like an ordinary noun, naming an instance of a number such as a score.
+In *I rolled a ten*, the noun *ten* names a score.
 
-In *I rolled a ten*, the word *ten* isn't counting anything. It names a score of ten. It behaves like an ordinary noun: it has a determiner, *a*, and it can be plural, as in *She drew three tens*.
+You can roll *a ten* more than once. If you do it three times, you can say *I rolled three tens*. The noun *ten* has the plural form *tens*.
 
 *Three tens* means three instances of the value ten, not ten objects. The same works for ratings, as in *That's a perfect ten*. This dictionary treats the analysis as provisional.
 
 ### Teacher
 
-Helps explain number words used as count nouns, such as *a ten* and *three tens*.
+Cardinal nouns can name scores, labels or written symbols.
 
-In this use, a cardinal functions as a noun denoting a token or instance of a numeral (a score, a label, a written symbol), not an abstract number. It behaves as a count noun: it takes determiners and plural morphology. *I rolled three tens* describes three tokens of the value ten, not a count of ten objects. The noun takes its own plural marking and appears under a separate cardinal determinative, as in *three tens*. The analysis is provisional.
+In *I rolled three tens*, the plural count noun *tens* heads the object NP. The determinative *three* functions as determiner and counts the scores. Each score has the value ten. The analysis is provisional.
 
 ### Child
 

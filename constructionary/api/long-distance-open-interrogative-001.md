@@ -4,7 +4,7 @@
 - pattern: fronted interrogative XPᵢ + clause containing a subordinate clause with gapᵢ
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/long-distance-open-interrogative-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 

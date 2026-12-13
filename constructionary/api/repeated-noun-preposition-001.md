@@ -4,7 +4,7 @@
 - pattern: Nᵢ + P + Nᵢ, with bare noun forms and a choice of preposition tied to the reading
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/repeated-noun-preposition-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -44,7 +44,7 @@ Repeating a noun around a small word, as in *day after day*, shows a series of s
 
 Say a noun, put *after* in the middle, say the noun again, and you get a long stretch made of one thing following another: *day after day*, *flight after flight of stairs*. The little word matters. With *by* the sense changes to a task done in steps, as in *mouthful by mouthful*.
 
-The pattern lets a phrase work in more than one role. *Flight after flight of stairs* acts like a noun phrase, while others work as add-ons to a sentence. Which little word fits depends on which of the two meanings you want. This dictionary marks the analysis as provisional.
+In *We climbed flight after flight of stairs*, the whole phrase *flight after flight of stairs* is the object of *climbed*. In *We climbed day after day*, *day after day* tells us when. Which little word fits depends on which of the two meanings you want. This dictionary marks the analysis as provisional.
 
 ### Teacher
 

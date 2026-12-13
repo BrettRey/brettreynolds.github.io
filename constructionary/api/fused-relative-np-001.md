@@ -4,7 +4,7 @@
 - pattern: NP[relative expressionᵢ + ... linked gapᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -35,9 +35,9 @@ Identical-looking subordinate strings can differ in agreement and complement dis
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: A *what* phrase that acts as a noun phrase
+### Curious reader: Noun phrases beginning with *what*
 
-A phrase like *what she wrote* names the thing that was written, much as a noun phrase would.
+In *I liked what she wrote*, the noun phrase *what she wrote* is the object of *liked*.
 
 In *I really liked what she wrote*, the phrase *what she wrote* names the thing that was written. The word *what* does two jobs: it supplies the thing referred to, and it fills the place after *wrote* where that thing would go.
 

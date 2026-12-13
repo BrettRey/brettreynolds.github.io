@@ -4,7 +4,7 @@
 - pattern: Det[ten]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-ten-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -35,10 +35,10 @@ Specifies a cardinality of ten
 
 *Ten* is a single word that specifies the amount ten. It can stand in front of a plural noun, as in *ten chapters*, and it's the base that the *-teen* and *-ty* numbers are formed from.
 
-*Ten* can also be counted. In *two tens*, the number two counts two portions of the value ten, and *tens* takes a plural ending. This dictionary says that *ten* used on its own doesn't force either analysis in every context.
+In *two tens*, *tens* is a plural noun. When you see *ten* on its own, you need the context to tell whether it names a number or tells you how many.
 
 ### Teacher
 
 Explains *ten* as a basic numerative and how it differs from the noun use in *two tens*.
 
-*Ten* is a monomorphemic lexeme specifying a cardinality of ten. It occurs in all basic numerative positions, including determiner and factor, and is the morphological base for *-teen* and *-ty*. *Ten chapters* uses *ten* directly with a plural nominal. In *two tens*, the separate cardinal *two* quantifies two realizations of the value and *tens* inflects, as a noun would. This dictionary doesn't force either analysis for an independent use of *ten* across contexts. It is provisional.
+*Ten* is a monomorphemic lexeme specifying a cardinality of ten. It occurs in all basic numerative positions, including determiner and factor, and is the morphological base for *-teen* and *-ty*. *Ten chapters* uses *ten* directly with a plural nominal. In *two tens*, the separate cardinal *two* quantifies two realizations of the value and *tens* is the plural of the noun *ten*. This dictionary doesn't force either analysis for an independent use of *ten* across contexts. It is provisional.

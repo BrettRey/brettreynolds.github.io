@@ -4,7 +4,7 @@
 - pattern: Cardinal base → fractional noun (-th or suppletive)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-fractional-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -37,9 +37,9 @@ Fractional noun denoting a denominator; used in fraction NPs with a numeral dete
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Fraction words as nouns
+### Curious reader: Fractional nouns
 
-In a fraction like *one fifth*, the word *fifth* names the size of the pieces and behaves like a noun.
+In *one fifth*, the noun *fifth* names one of five equal parts.
 
 In *one fifth*, the word *fifth* names the size of the pieces, and the number in front counts them. Because it's a noun, it takes a plural ending when there's more than one: *one third*, but *two thirds*.
 

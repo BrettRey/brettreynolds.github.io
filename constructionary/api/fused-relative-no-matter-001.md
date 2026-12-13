@@ -4,7 +4,7 @@
 - pattern: NP[relative wh-ever + dependent clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-no-matter-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -27,13 +27,13 @@ In a generic or future context the identity can be left open. The whole phrase o
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: *Whoever* and *whatever* as noun phrases
+### Curious reader: Noun phrases beginning with *whoever* or *whatever*
 
 A word like *whoever* starts a phrase that picks out someone eligible, without saying who.
 
 In *Whoever is on duty can sign it*, the speaker picks out a person by a condition rather than by name. The speaker doesn't need to know who that is.
 
-The whole phrase, *whoever is on duty*, fills a noun's place in the sentence. In a general or future situation the identity can stay open. In a suitable one-off situation it can also point to one specific person the speaker doesn't know.
+The whole phrase, *whoever is on duty*, is the subject of *can sign it*. In a general or future situation the identity can stay open. In a suitable one-off situation it can also point to one specific person the speaker doesn't know.
 
 ### Teacher
 

@@ -4,7 +4,7 @@
 - pattern: Not to mention followed by added material, including an NP or gerund-participial clause in the checked examples.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-to-mention-addition-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 

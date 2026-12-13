@@ -4,13 +4,13 @@
 - pattern: NP[Determiner + Nominal based on a proper name, optionally plural or modified]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/proper-name-secondary-use-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
 Counts or distinguishes bearers of the same name.
 
-In *two Kims*, two individuals satisfy the description ‘has the name Kim’. A modifier can select one Kim from that group. This use can be created even if *Kim* has never previously been used as an ordinary count noun in that community.
+In *two Kims*, two individuals satisfy the description ‘has the name Kim’. A modifier can select one Kim from that group. This use can be created even if *Kim* has no established count use in that community.
 
 - *There are [two Kims] on the committee.*: Constructed name-bearer example.
 
@@ -51,7 +51,7 @@ Numeral and plural marking can count bearers, and an indefinite NP can describe 
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Names used like ordinary nouns
+### Curious reader: What do *two Kims* and *another Einstein* mean?
 
 A name can be counted, compared with, or used to mean something connected to the named person or place.
 
@@ -61,9 +61,9 @@ A name can also pick out a version of something, a product or a copy: *They boug
 
 ### Teacher
 
-Explains how names can behave like count nouns with number, determiners and modifiers.
+A descriptive noun phrase can count people with the same name or describe someone by comparison with a famous person.
 
-The pattern is a NP with a determiner and a nominal based on a proper name, optionally plural or modified. This dictionary distinguishes readings: counting or distinguishing bearers of the same name (*two Kims*, where a modifier can select one Kim), resemblance (*another Einstein*, where the person needn't have that name), and a manifestation, product or copy associated with the named entity (*a Rembrandt*, *some Beethoven*, *the Paris of her youth*). Numeral and plural marking can count bearers, and an indefinite NP can describe resemblance. Product uses admit count and non-count construals. This dictionary leaves open how many constructions there are. It's marked provisional.
+The pattern is an NP with a determiner and a nominal based on a proper name, optionally plural or modified. This dictionary distinguishes readings: counting or distinguishing bearers of the same name (*two Kims*, where a modifier can select one Kim), resemblance (*another Einstein*, where the person needn't have that name), and a manifestation, product or copy associated with the named entity (*a Rembrandt*, *some Beethoven*, *the Paris of her youth*). Numeral and plural marking can count bearers, and an indefinite NP can describe resemblance. Product uses admit count and non-count construals. This dictionary leaves open how many constructions there are. It's marked provisional.
 
 ### Child
 

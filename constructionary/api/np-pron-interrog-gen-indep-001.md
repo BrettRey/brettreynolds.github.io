@@ -4,11 +4,11 @@
 - pattern: whose
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-interrog-gen-indep-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
-Interrogative independent genitive pronoun functioning as an NP
+Interrogative independent genitive pronoun heading an NP
 
 - *Whose is this?*: Asks for the possessor
 
@@ -39,7 +39,7 @@ In *Whose is this?*, the word *whose* asks who the owner is, and it stands alone
 
 Covers *whose* used as a freestanding NP in a question, and how it differs from *whose* before a noun.
 
-The independent interrogative genitive pronoun is a form of *whose* that functions as an NP with no following noun. It asks for the possessor, as in *Whose is this?* The dictionary distinguishes three slots for *whose*: a clause-level complement (*Whose is this?*), an interrogative fused head (*Whose did you borrow?*), and a dependent use with a separate nominal (*Whose key is this?*). In the independent use, the nominal interpretation is recovered from context. The dictionary marks this account as provisional.
+The independent genitive pronoun *whose* heads an NP on its own. It asks for the possessor, as in *Whose is this?* The dictionary distinguishes three slots for *whose*: a clause-level complement (*Whose is this?*), an interrogative fused head (*Whose did you borrow?*), and a dependent use with a separate nominal (*Whose key is this?*). In the independent use, the nominal interpretation is recovered from context. The dictionary marks this account as provisional.
 
 ### Child
 

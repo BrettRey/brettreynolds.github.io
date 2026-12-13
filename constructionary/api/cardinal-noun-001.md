@@ -4,11 +4,11 @@
 - pattern: N[cardinal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/cardinal-noun-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
-Cardinal numerative used as a noun to denote a number entity or quantity concept
+A noun that names a number or denotes a quantity, a numerical label or an instance of a number.
 
 - *[Ten] is even.*: Proper-noun use (abstract numeral)
 - *a ten*: Common-noun use (denominator/token)
@@ -17,7 +17,7 @@ Cardinal numerative used as a noun to denote a number entity or quantity concept
 
 ## Constraints
 
-- (semantic) Denotes a number entity or quantity concept, not a determiner function.
+- (semantic) The noun can denote a number itself, a quantity, a label or a numerical token.
 - (syntactic) Proper-noun uses head bare NPs; common-noun uses take determiners and plural.
 
 ## Related constructions
@@ -42,16 +42,16 @@ A quantifying or token use can take number inflection and another determiner, as
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Number words that act as nouns
+### Curious reader: Cardinal nouns
 
-A number word can name a number, label one thing or stand for a quantity, behaving like an ordinary noun.
+In *Ten is even*, *ten* is a noun. It names the number itself.
 
-A number word can come before a noun, as in *ten cards*. But it can also be a noun in its own right. In *Ten is even*, *ten* names a number and doesn't count anything. In *Room 101*, the number labels one particular room.
+Compare *ten cards* and *two tens*. In the first phrase, the noun is *cards* and *ten* tells us how many cards there are. In the second, the noun is *tens* and *two* tells us how many tens there are.
 
-Other uses count or measure. You can say *a ten*, and in *hundreds of people* the number gives a large quantity. In these uses the number word can take a plural ending and another word before it, as in *two tens*. The naming use and the use before a noun, as in *ten cards*, don't work that way.
+A cardinal noun can also name a number, as in *Ten is even*, or label a particular thing, as in *Room 101*. In *hundreds of people*, the plural noun *hundreds* gives a rough idea of how many people there are.
 
 ### Teacher
 
-Helps explain why a number word sometimes behaves like a noun, with its own plural and determiner, and sometimes doesn't.
+Compare the cardinal noun in *two tens* with the cardinal determinative in *ten cards*.
 
-A cardinal noun is a number word used as a noun. Proper-noun uses head bare noun phrases: *Ten is even* (the number itself) and *Room 101* (a numerical label). Common-noun uses take determiners and plural forms: *a ten*, *two tens*, *hundreds of people*. They denote number entities, quantities, labels or numerical tokens, and they are not determiners. Contrast *ten cards*, where *ten* is a determinative and the noun is *cards*.
+In *ten cards*, *ten* is a determinative functioning as determiner. In *two tens*, *tens* is a plural common noun heading the phrase. Its determiner is *two*. Other common nouns of this kind occur in *a ten* and *hundreds of people*. The cardinal nouns in *Ten is even* and *Room 101* are proper nouns. One names a number and the other labels a room.

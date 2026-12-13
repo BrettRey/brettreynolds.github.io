@@ -4,7 +4,7 @@
 - pattern: gerund-participial[Subject:genitive NP + V-ing VP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/genitive-ing-subject-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -34,7 +34,7 @@ The verb can retain adverbial modification and take a direct object. The genitiv
 
 A word like *their* can sit in front of a verb ending in *-ing* to say who is doing the action.
 
-In *I disliked their arriving so late*, the word *their* says who arrived. What follows is still verb-like: *arriving* keeps its own add-on, *so late*. The word *their* marks the one who does the action, rather than turning *arriving* into an ordinary noun.
+In *I disliked their arriving so late*, *their* tells us who arrived. The verb *arriving* has its own subject, *their*, and *so late* tells us when they arrived.
 
 The same job can be done by a different form. *We objected to their blocking the exit* and *We objected to them blocking the exit* both fit. This dictionary notes that which form is available depends on the larger pattern and on the variety of English.
 

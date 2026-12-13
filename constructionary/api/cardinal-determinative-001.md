@@ -4,7 +4,7 @@
 - pattern: Det[cardinal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/cardinal-determinative-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
 
 ## Meaning 1
 
@@ -46,7 +46,7 @@ A number word such as *three* or *twenty-six* can come before a noun and say how
 
 In *I saw three cats*, the word *three* tells us how many cats. Longer numbers work the same way: *twenty-six students*, or *one thousand twenty-four rooms*. The number comes at the front of the noun phrase and supplies a value.
 
-A number word can also stand in for the whole noun phrase when the noun is understood, as in *I bought three*. And whether a number means exactly that many or at least that many depends on the context.
+In *I bought three*, *three* still tells us how many. It also heads the noun phrase because the listener knows what was bought. And whether a number means exactly that many or at least that many depends on the context.
 
 ### Teacher
 

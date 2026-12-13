@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -491,7 +495,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 <p>Compare <em><span class="constituent-bracket">[</span>Given the keys by Dev<span class="constituent-bracket">]</span>, Amy opened the gate</em>. In this second example <em>given</em> heads a passive participial clause. Amy received the keys, and <em>by Dev</em> expresses the giver in the passive VP. In <a class="ref" href="#ex-2.2">[2.2]</a>, the weather supplies a reason for the prediction, and nobody receives it. The predicand test from <a class="ref" href="#ex-2.1">[2.1]</a> separates the two. The participial clause needs Amy as its understood subject. The PP in <a class="ref" href="#ex-2.2">[2.2]</a> occurs with dummy <em>there</em> and needs no predicand. The prepositional use also has only the one form. The verb’s other forms are unavailable, as in <em><span class="judgement star">*</span>Having been given the weather, there may be delays</em>. The prepositional use belongs with <em>considering the weather</em> and <em>despite the weather</em>. Section 7.1 lists other prepositions that share their form with a verb, such as <em>barring</em>, <em>failing</em> and <em>granted</em>. <a href="non-finite-clauses.html#non-finite-clausal-supplements">Chapter 14, participial supplements</a></p>
 <h3 id="prepositions-and-markers">2.3 Prepositions and subordinators</h3>
-<p>Words such as <em>after</em>, <em>because</em>, <em>although</em> and conditional <em>if</em> are often called <strong>subordinating conjunctions</strong>. In this book they are prepositions that take a clause complement. The evidence is in [1.1–3]. <em>Before</em> has the same meaning whether it takes an NP, a clause or no complement, and the resulting PP has the same function in each case. <em>After</em>, <em>since</em> and <em>until</em> behave the same way. <em>Because</em> takes a clause, or an NP with <em>of</em>. <em>Although</em> takes a clause or an AdjP, as in <em>although tired</em>, but not an NP. Its PP functions like the PP headed by <em>despite</em>. A reader using a course or dictionary with the traditional label can map it onto this chapter’s clause-taking prepositions. The structural description is the same under either name.</p>
+<p>Words such as <em>after</em>, <em>because</em>, <em>although</em> and conditional <em>if</em> are often called <strong>subordinating conjunctions</strong>. In this book they are prepositions that take a clause complement. The evidence is in [1.1–3]. <em>Before</em> has the same meaning whether it takes an NP, a clause or no complement, and the resulting PP has the same function in each case. <em>After</em>, <em>since</em> and <em>until</em> behave the same way. <em>Because</em> takes a clause, or an NP with <em>of</em>. <em>Although</em> takes a clause, an AdjP, as in <em>although tired</em>, or an NP, as in <em>although a novice</em>. The AdjP or NP is predicative, and the main clause supplies its predicand: in <em>Although a novice, Amy repaired the clock</em>, Amy is the novice (<a href="non-finite-clauses.html#predication-with-a-predicand-supplied-elsewhere">Chapter 14, predicands supplied by the main clause</a>). A PP headed by <em>although</em> functions like one headed by <em>despite</em>. A reader using a course or dictionary with the traditional label can map it onto this chapter’s clause-taking prepositions. The structural description is the same under either name.</p>
 <p>The book keeps the term <strong>subordinator</strong> for a few words that mark a clause as subordinate, and in some cases as interrogative, without contributing a relation of their own. These are declarative <em>that</em>, interrogative <em>whether</em> and <em>if</em>, and <em>for</em> before an infinitival subject. The preposition <em>if</em> in <em><span class="constituent-bracket">[</span>If the gate is locked<span class="constituent-bracket">]</span>, call Amy</em> heads a conditional adjunct. The subordinator <em>if</em> in <em>I wondered <span class="constituent-bracket">[</span>if the gate was locked<span class="constituent-bracket">]</span></em> introduces an interrogative complement and alternates with <em>whether</em>. The verb <em>wonder</em> licenses an interrogative complement, and there <em>whether</em> can replace <em>if</em> without changing the meaning. <a href="clause-type.html#interrogative-clauses-as-complements">Chapter 10, interrogative complements</a></p>
 <p><em>For</em> heads a PP in <em>Amy bought the ticket <span class="constituent-bracket">[</span>for Chi<span class="constituent-bracket">]</span></em>. In <em><span class="constituent-bracket">[</span>For Chi to miss the train<span class="constituent-bracket">]</span> would be unusual</em>, the bracketed expression functions as subject in the larger clause. Chapter 14 explains why its <em>for</em> is analysed as a subordinator, with <em>Chi</em> as the subject of the infinitival. Infinitival <em>to</em> in that example is an auxiliary. The preposition <em>to</em> has its own distributions, as in <em>to Chi</em> and <em>looking forward to leaving</em>. <a href="non-finite-clauses.html#subjects-in-to-infinitivals">Chapter 14, infinitival subjects</a></p>
 <h2 id="structure-inside-a-preposition-phrase"><span class="secno">3 </span>Complements and modifiers inside the PP</h2>
@@ -1696,6 +1700,23 @@ Major attachment and function labels for <i>with</i>-PPs in the treebank
 <p>In <a class="ref" href="#ex-7.6a">[7.6a]</a>, individual trees locate the space between them. In <a class="ref" href="#ex-7.6b">[7.6b]</a>, the trees as a group mark out the area where the tent is to be found. If two birches stand close to either side of the tent in a larger grove, both descriptions can apply. With three named landmarks, <em>between the library, the fountain and the clock tower</em> can locate something inside the area they delimit. The number of landmarks therefore doesn’t supply a rule for choosing the preposition.</p>
 <p>A singular collective NP is possible with <em>among</em>, as in <em>among the crowd</em>. It identifies a group without listing its members. <em>Between</em> also allows some collective NPs when the relation concerns their members individually. In <em>a disagreement between the couple</em>, the two people stand on different sides of the disagreement. The singular in <em>between each visit</em> is different. It is understood to identify successive pairs of visits, so an interval can be located between the members of each pair. <a href="https://www.cambridge.org/core/books/abs/cambridge-grammar-of-the-english-language/prepositions-and-preposition-phrases/D221A6D4758C93725073F22AD00F0AB0">Pullum and Huddleston 2002, §5.1(a)</a></p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {
@@ -1774,7 +1795,7 @@ Major attachment and function labels for <i>with</i>-PPs in the treebank
   const custom = mode === 'custom';
   const hasPolarity = !nominal && !custom;
   const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
-    const [context, first, second, third, polarity] = row.cells;
+    const [context, first, second, third, polarity, analysis] = row.cells;
     const form = context?.querySelector('.grouping-form');
     if (!form || !third) return null;
     const dimensions = [first, second, third].map(cell => {
@@ -1784,7 +1805,7 @@ Major attachment and function labels for <i>with</i>-PPs in the treebank
       return {value, label: group?.dataset.label || value, detail};
     });
     return {
-      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      context, form, dimensions, polarity: polarity?.textContent.trim(), analysis: analysis?.querySelector('a'),
       item: form.dataset.item === 'true',
       question: hasPolarity && third.textContent.trim() === 'Interrogative',
       offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
@@ -1899,6 +1920,8 @@ Major attachment and function labels for <i>with</i>-PPs in the treebank
   readout.setAttribute('aria-atomic', 'true');
   const context = element('p', '', readout);
   const membership = element('p', 'grouping-memberships', readout);
+  const analysis = examples.some(example => example.analysis)
+    ? element('p', 'grouping-analysis', readout) : null;
 
   let selected = 0;
   let view = 0;
@@ -1960,6 +1983,10 @@ Major attachment and function labels for <i>with</i>-PPs in the treebank
     context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
     const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
     membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+    if (analysis) {
+      analysis.hidden = !example.analysis;
+      analysis.replaceChildren(...(example.analysis ? [example.analysis.cloneNode(true)] : []));
+    }
   }
 
   function showPolarity() {

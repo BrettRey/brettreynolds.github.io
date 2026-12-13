@@ -4,7 +4,7 @@
 - pattern: mine/yours/his/hers/ours/theirs
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-personal-gen-indep-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 

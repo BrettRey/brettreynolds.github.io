@@ -4,7 +4,7 @@
 - pattern: how about + NP, gerund-participial or licensed clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/how-about-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -14,9 +14,11 @@ Offers an item or course of action for consideration.
 
 ## Related constructions
 
+- Compare: Endorsement with *be all for X* (`be-all-for-endorsement-001`)
 - Compare: Question (`question-001`)
-- Compare: Topic Proposal with *what about* (`what-about-topic-001`): *How about a short break?* and *What about a short break?* can both propose a break. *What about the budget?* can also take up an outstanding topic.
+- Compare: *What about X?* (`what-about-topic-001`): *How about a short break?* and *What about a short break?* can both propose a break. *What about the budget?* can also take up an outstanding topic.
 - Compare: Deliberative *why not* with a Bare Infinitival (`why-not-proposal-001`): *How about taking a break?* proposes an option with a gerund-participial. *Why not take a break?* puts forward a proposal using a plain verbal predicate.
+- Compare: Proposal with *what do you say* (`what-do-you-say-proposal-001`)
 
 ## Sources
 

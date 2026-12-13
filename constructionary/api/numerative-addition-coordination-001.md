@@ -4,7 +4,7 @@
 - pattern: [DP magnitude] + and + [DP/NP addition]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-addition-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -27,6 +27,7 @@ Additive numerative formed by coordinating magnitude units and additions
 - Compare: Complex Numerative (Phrasal >99) (`numerative-complex-001`)
 - Compare: Magnitude Head Numerative (`numerative-magnitude-head-001`)
 - Part of: Complex Numerative (Phrasal >99) (`numerative-complex-001`)
+- Compare: Coordination of Word-Parts (`word-part-coordination-001`)
 
 ## Sources
 

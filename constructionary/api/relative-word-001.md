@@ -4,7 +4,7 @@
 - pattern: who/whom/whose/which/where/when/why (relative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/relative-word-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -13,12 +13,13 @@ The indeterminate's variable is identified with the relativized element
 Membership differs from the interrogative packaging: *what* and *how* are excluded from integrated relatives (**the thing what he said* in standard English); *why* is limited (*the reason why*). Relative *that* is a subordinator in CGEL, not a member of this series. Fused relatives (*what she saw*; *whatever you choose*) supply their own head; on the deitality inventory, ignorance-reading fused relatives pattern deitally while free-choice readings are mixed.
 
 - *the woman [who] called*: Integrated relative, person sort
+- *the book [which] fell*: Compare *the student who fell*.
 - *the reason [why] she left*: Limited reason-sort relative
 - *I'll take [whatever] you're offering.*: Fused relative, *-ever* series
 
 ## Constraints
 
-- (syntactic) Integrated-relative membership excludes *what* and *how*; fused relatives have their own syntax and may deserve a separate entry as coverage grows.
+- (syntactic) Integrated-relative membership excludes *what* and *how*; the fused relative NP supplies its own nominal head.
 
 ## Related constructions
 
@@ -29,11 +30,13 @@ Membership differs from the interrogative packaging: *what* and *how* are exclud
 - Part of: Genitive *whose* Relative (`possessive-relative-whose-001`)
 - A kind of: Indeterminate Word (`indeterminate-word-001`)
 - See also: Deitality (`deitality-001`): Ignorance-reading fused relatives are deital; free-choice readings mixed (Reynolds, deitality inventory)
+- Compare: Interrogative Use of Indeterminates (`interrogative-word-001`): Relative *which* contrasts with personal *who* in ordinary headed relatives. Interrogative *which* can select people as well as things. Both uses are determinative.
 - Compare: Genitive *whose* Relative (`possessive-relative-whose-001`)
 - Part of: Supplementary Relative (`supplementary-relative-001`)
 
 ## Sources
 
+- Reynolds, Brett. Manuscript on personhood and pro-form gender in Modern English, §4.3., §4.3, relative which and interrogative what (discusses): The personal contrast depends on the alternatives in each construction. The account leaves independent fused-relative what open.
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 12 §§3.2–3.5, 6 (discusses; bears on projection)
 
 ## Projection

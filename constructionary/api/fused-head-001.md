@@ -4,7 +4,7 @@
 - pattern: NP[non-nominal constituent in fused-head function]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-head-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ This family covers fused determiner-head uses and fused modifier-head uses. The 
 
 ## Related constructions
 
+- Compare: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - Kinds of this: Anaphoric Adjective in a Fused-Head NP (`fused-adjective-anaphoric-001`)
 - Kinds of this: Fused Determiner-Head Construction (`fused-determiner-head-001`)
 - A kind of: Noun Phrase (`np-001`): The fused constituent realizes a complete NP without a separate nominal head.

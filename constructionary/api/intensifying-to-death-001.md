@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + (Od:NP) + to death]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/intensifying-to-death-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ In *the dog scared me to death*, *to death* conventionally expresses extreme fri
 
 ## Related constructions
 
+- Compare: Intensifying *V the hell out of X* (`intensifying-taboo-out-of-001`)
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): The literal construction presents death as an achieved result.
 - Compare: Degree (`degree-001`): The figurative use locates the experience high on an intensity scale.
 

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:dummy it + VP[... + extraposed content clause or infinitival]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-extraposition-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -22,10 +22,13 @@ A *that*-clause, an interrogative clause, or an infinitival may occur in the lat
 - Compare: Evaluative Adjective with *of* and an Infinitival (`evaluation-of-person-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: *it*-Cleft (`it-cleft-001`)
+- Compare: *No wonder (that) P* (`no-wonder-reaction-001`)
 - Compare: Pronominal Noun Phrase (`np-pron-001`)
 - Compare: Right Dislocation with a Pronoun (`right-dislocation-001`)
 - A kind of: Clause (`clause-001`): The matrix clause has its own subject and predicate.
 - Compare: Object *it* with an Extraposed Content Clause (`complement-it-extraposition-001`): In *It surprised me that Jo left*, dummy *it* is subject. In *I find it surprising that Jo left*, *it* is object and the content clause follows the predicative.
+- Compare: *To think that P!* (`to-think-exclamation-001`)
+- Compare: *Would it kill X to Y?* Reproach (`would-it-kill-001`)
 
 ## Sources
 

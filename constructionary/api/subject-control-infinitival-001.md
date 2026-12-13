@@ -4,7 +4,7 @@
 - pattern: Clause[Subject NPᵢ + V + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-control-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Interprets the matrix subject as undertaking, intending, or experiencing the sub
 
 - A kind of: Clause (`clause-001`)
 - Compare: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`): *Jo promised to return* assigns Jo a role in the promising. *There seems to be a leak* allows dummy *there* because the subject is selected through the infinitival.
+- Compare: Absence *without* with a Gerund-Participial (`without-gerund-adjunct-001`)
 
 ## Sources
 

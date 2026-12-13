@@ -4,7 +4,7 @@
 - pattern: Host:SyntacticExpression => Meaning:Question[set of logically possible answers]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/question-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -30,6 +30,7 @@ Question is not a clause type and is not identified with the pragmatic act of ma
 - Kinds of this: Declarative Question (`declarative-question-001`)
 - Kinds of this: Echo Question (`echo-question-001`)
 - Compare: Proposal with *how about* (`how-about-proposal-001`)
+- Compare: *How’s that for X?* (`hows-that-for-assessment-001`)
 - Interacts with: Interrogative Use of Indeterminates (`interrogative-word-001`)
 - Interacts with: Clause (`clause-001`): Many questions have a Clause host, which remains independently defined as (Subject +) Head:VP
 - Interacts with: Closed Interrogative Clause (`closed-interrogative-clause-001`): Closed interrogatives are the characteristic syntactic host of closed questions, but clause type and Question meaning are distinct
@@ -38,8 +39,10 @@ Question is not a clause type and is not identified with the pragmatic act of ma
 - Interacts with: Coordination (`coordination-001`): A coordination of Clauses may jointly present one alternative question while remaining a non-headed coordination
 - Interacts with: Clause-Analogue Construction (`clause-analogue-001`): Constructionally licensed non-headed expressions may carry Question meaning without becoming Clauses
 - Kinds of this: Tag Question (`tag-question-001`)
-- Compare: Topic Proposal with *what about* (`what-about-topic-001`)
+- Compare: *What about X?* (`what-about-topic-001`)
 - Compare: Deliberative *what if* (`what-if-scenario-001`)
+- Compare: Parenthetical *what* before an Estimate (`what-parenthetical-estimate-001`)
+- Compare: Conversational Repair with *What?* (`what-repair-001`)
 
 ## Sources
 

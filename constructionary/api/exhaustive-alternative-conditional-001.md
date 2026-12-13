@@ -4,7 +4,7 @@
 - pattern: adjunct[whether + alternatives linked by or]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exhaustive-alternative-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ States that the outcome holds whichever of the presented alternatives obtains.
 
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): *I asked whether Jo stayed or left* seeks the answer. *Whether Jo stayed or left, the lights stayed on* puts both alternatives in the adjunct and asserts the same consequence across them.
+- Compare: Outcome Independence with *regardless of* (`regardless-of-unconditional-001`)
 - Compare: Open Exhaustive Conditional (`unconditional-wh-adjunct-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: VP[have + NP + bare infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/causative-have-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Presents an event as arranged, instructed or brought about by the subject.
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Perfect *have* + V-en (`perfect-have-001`)
 - Compare: *have* with a Past-Participial Predication (`affected-have-participial-001`): *Had Kai replace the roof* makes Kai the understood replacer. *Had the roof replaced* presents the roof as affected and can describe an arrangement. *Had his phone stolen* can describe an unwanted experience.
+- Compare: Assertive *I’ll have you know* (`have-you-know-emphasis-001`)
 
 ## Sources
 

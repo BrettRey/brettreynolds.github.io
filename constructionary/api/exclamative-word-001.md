@@ -1,18 +1,18 @@
 # Exclamative Use of Indeterminates
 
 - id: `exclamative-word-001`
-- pattern: what:Adj / how:Adv (exclamative packaging)
+- pattern: what:D / how:Adv (exclamative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamative-word-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 Expresses evaluation of the variable's value against a contextual standard or expectation
 
-Membership is the tightest of the three packagings: *what* and *how* only. Exclamative *how* is adverbial, modifying an adjective, degree determinative, adverb, or verb. Exclamative *what* is an adjective functioning as external or internal modifier in NP structure; this contrasts with interrogative *what*, which is a determinative in determiner use but a pronoun when it heads an NP (CGEL pp. 397–98, 918–20). Exclamative uses pattern non-deitally on the deitality inventory; *such (a)* and *so many/much* pattern with them in exclamatory NPs without being indeterminates.
+Membership is the tightest of the three packagings: *what* and *how* only. Exclamative *how* is adverbial, modifying an adjective, degree determinative, adverb, or verb. *What* is a determinative in all its uses. In exclamatives it functions as an external or internal modifier in NP structure; in interrogatives it can function as a determiner or occur independently in an NP. This category assignment differs from CGEL, which treats exclamative *what* as an adjective and independent interrogative *what* as a pronoun. Exclamative uses pattern non-deitally on the deitality inventory; *such (a)* and *so many/much* pattern with them in exclamatory NPs without being indeterminates.
 
-- *[what] children*: Adjective in modifier function; notable children evaluated against a norm
+- *[what] children*: Determinative in modifier function; notable children evaluated against a norm
 - *[how] fast*: Adverb modifying an adjective; remarkable speed
 - *[What a] day it's been!*: Exclamative NP with singular count noun
 
@@ -31,7 +31,8 @@ Membership is the tightest of the three packagings: *what* and *how* only. Excla
 
 ## Sources
 
-- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, pp. 918-20 (cites; bears on category-assignment): Exclamative *what* is an adjective; interrogative *what* a determinative
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, pp. 918-20 (cites; bears on category-assignment): CGEL assigns exclamative *what* to adjective; this dictionary assigns it to determinative, following Brett’s 2026-12-13 ruling.
+- Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-12-13 (adjudicates; bears on category-assignment): *What* is a determinative in all its uses, including the exclamative use.
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 10 §§8.1.1–8.1.4; Ch. 11 §6 (discusses; bears on projection)
 
 ## Projection
@@ -50,6 +51,6 @@ In *What a day it's been!* and *How fast she ran!*, the words *what* and *how* a
 
 ### Teacher
 
-For advanced classes: exclamative *what* and *how*, and how exclamative *what* differs in word class from question *what*.
+For advanced classes: exclamative *what* and *how*, and how the functions of *what* differ across uses.
 
-Exclamative use is the tightest packaging of the indeterminate series: only *what* and *how*, and the open variable is evaluated against a contextual norm. Exclamative *what* is an adjective functioning as an external or internal modifier in NP structure (*what children*, *what a day*). Exclamative *how* is adverbial and modifies an adjective, degree determinative, adverb or verb. Interrogative *what* is different: a determinative in determiner use and a pronoun when it heads an NP. In a singular count case, an independent *What a mess!* uses *a*, while *What awful weather!* does not. *Such (a)* and *so many/much* pattern with exclamative *what* in exclamatory NPs without belonging to the series.
+Exclamative use is the tightest packaging of the indeterminate series: only *what* and *how*, and the open variable is evaluated against a contextual norm. *What* is a determinative in every use. In exclamatives it functions as an external or internal modifier in NP structure (*what children*, *what a day*). Exclamative *how* is adverbial and modifies an adjective, degree determinative, adverb or verb. Interrogative *what* is also a determinative: it can occur with a noun or independently in an NP. In a singular count case, an independent *What a mess!* uses *a*, while *What awful weather!* does not. *Such (a)* and *so many/much* pattern with exclamative *what* in exclamatory NPs without belonging to the series.

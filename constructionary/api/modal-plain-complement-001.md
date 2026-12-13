@@ -4,7 +4,7 @@
 - pattern: VP[central modal + plain-form VP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-plain-complement-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -14,11 +14,14 @@ Combines central modal marking with a plain-form verbal complement.
 
 ## Related constructions
 
+- Compare: Ability with *be able to* (`ability-be-able-to-001`)
 - Part of: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - Compare: Directive *had better* (`directive-had-better-001`)
 - Kinds of this: Epistemic Modal over Perfect (`epistemic-perfect-modal-001`)
+- Compare: Modal *ought to* (`modal-ought-to-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Perfect *have* + V-en (`perfect-have-001`)
+- Compare: Necessity *have to* (`necessity-have-to-001`)
 
 ## Sources
 

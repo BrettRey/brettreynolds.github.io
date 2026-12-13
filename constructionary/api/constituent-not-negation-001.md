@@ -4,7 +4,7 @@
 - pattern: not + XP (predicative)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/constituent-not-negation-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ Negates a non-verbal predicate or constituent within a clause
 - Compare: Corrective *not X but Y* (`corrective-but-coordination-001`)
 - Compare: Finite Auxiliary with *not* (`primary-auxiliary-negation-001`): *Jo ordered tea, not coffee* targets a constituent. *Jo didn’t order coffee* puts the negation with the finite auxiliary.
 - Compare: Metalinguistic Negation and Correction (`metalinguistic-negation-001`)
+- Compare: *Not that P* (`not-that-denial-001`)
 - Compare: Secondary Verbal Negation (`secondary-verbal-negation-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: nonfinite supplement[V-ing or V-en + dependents] anchored to main clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/participial-clause-supplement-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Adds a circumstance whose understood subject is normally recovered from the anch
 ## Related constructions
 
 - Compare: Absolute Supplement (`absolute-supplement-001`)
+- Compare: *Speaking of X* (`speaking-of-topic-001`)
 - Compare: Speech-Act Adverbial (`speech-act-adverbial-001`)
 
 ## Sources

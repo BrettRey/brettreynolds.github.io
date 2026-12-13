@@ -1,25 +1,26 @@
 # Comparative Correlative
 
 - id: `comparative-correlative-001`
-- pattern: the + fronted comparative in first unit, the + fronted comparative in second unit; also matrix comparative + final the-comparative unit
+- pattern: A dependent the-comparative unit, or a coordination of such units, plus a head unit with a fronted the-comparative; also matrix comparative plus final dependent the-comparative unit
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 Makes variation on one scale contingent on the value on another.
 
-*The more we pay them, the harder they work* makes effort vary with pay. Reversing the order can make pay vary with effort, which licenses different inferences. The second comparative can stay in its ordinary position when the dependent unit comes last. Fronted pairs also allow reductions such as *the sooner, the better*. The comparative marker *the* also occurs before comparative AdjPs and AdvPs in this pattern.
+*The more we pay them, the harder they work* makes effort vary with pay. Reversing the order can make pay vary with effort, which licenses different inferences. The second comparative can stay in its ordinary position when the dependent unit comes last. Fronted pairs also allow reductions such as *the sooner, the better*. More than one dependent unit can be coordinated as a single adjunct to a head unit. The comparative marker *the* also occurs before comparative AdjPs and AdvPs in this pattern.
 
 - *[The more we pay them, the harder they work.]*: Pay supplies the scale from which variation in effort is projected.
 - *[He becomes more cynical the older he gets.]*: The dependent comparative comes last.
 - *[The sooner, the better.]*: Both units are reduced.
+- *[The finer the thread, and the more complex the pattern, the more expensive the piece.]*: Two dependent comparative units coordinate as a single adjunct to the third unit, the Head of an expanded clause analogue. Each individual unit has two Members and no Head; the treebank analysis is Brett’s Q0905 judgment.
 
 ## Related constructions
 
 - Compare: Comparative *-er* (`comparative-er-001`): An inflected comparative is one possible realization of each degree phrase.
-- Overlaps with: Clause-Analogue Construction (`clause-analogue-001`): Fully reduced pairs can express the relation with no overt VP.
+- Overlaps with: Clause-Analogue Construction (`clause-analogue-001`): A reduced comparative unit can be an internally headless clause analogue. The larger configuration can have a clause-analogue Head and a coordinated adjunct.
 
 ## Sources
 

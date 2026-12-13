@@ -1,0 +1,29 @@
+# Changed Circumstance with *now that*
+
+- id: `now-that-changed-circumstance-001`
+- pattern: now that + finite clause as adjunct
+- status: provisional analysis; evidence level: unassessed
+- linguist edition: https://brettreynolds.ca/constructionary/linguist/now-that-changed-circumstance-001/
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+
+## Meaning 1
+
+Presents a newly relevant state of affairs as the time or reason for the matrix situation.
+
+The change can be relative to the time of a past narrative. The present frame can also motivate a decision.
+
+- *[Now that the rain has stopped], we can eat outside.*: Constructed illustration.
+- *Pat relaxed [now that the children were home].*: Constructed comparison.
+
+## Related constructions
+
+- Compare: Content-Level *because* Adjunct (`content-because-adjunct-001`): Because introduces a reason across a wider range of contexts. Now that makes a transition to a new circumstance salient.
+
+## Sources
+
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 17 §10.1.1, now with a content clause following [2] (discusses; bears on projection): Identifies the causal interpretation of now with a content clause.
+- English Wiktionary. Entries at the revisions linked in the evidence locators., https://en.wiktionary.org/w/index.php?oldid=92531954 (English entry) (discusses; bears on projection)
+
+## Projection
+
+The following clause identifies the change that licenses the result or evaluation. A past narrative can shift the reference point away from the time of utterance.

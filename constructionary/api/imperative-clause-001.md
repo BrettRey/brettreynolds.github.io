@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[plain-form imperative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -26,6 +26,7 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 
 ## Related constructions
 
+- Overlaps with: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - Compare: Imperative Plus *and* with Conditional Force (`imperative-and-conditional-001`)
 - A kind of: Clause (`clause-001`)
 - See also: Clause-Analogue Construction (`clause-analogue-001`): Non-finite and non-headed directives can convey directive meaning without being imperative Clauses
@@ -33,6 +34,7 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 - Kinds of this: Inclusive *let’s* Imperative (`lets-inclusive-001`)
 - Compare: Modal Interrogative Request (`modal-interrogative-request-001`)
 - Kinds of this: Open *let* Imperative (`open-let-imperative-001`)
+- Compare: *Talk about X!* (`talk-about-exclamation-001`)
 - Compare: Vocative Construction (`vocative-001`)
 
 ## Sources

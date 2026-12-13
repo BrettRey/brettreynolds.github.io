@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, source]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/source-complement-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -27,6 +27,7 @@ Source is a semantic role, while locative complement is the CGEL syntactic funct
 ## Related constructions
 
 - Compare: Caused-Motion Construction (`caused-motion-001`)
+- Compare: Perspective with *where X is coming from* (`coming-from-perspective-001`)
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)

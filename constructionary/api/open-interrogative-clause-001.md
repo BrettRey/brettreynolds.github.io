@@ -4,7 +4,7 @@
 - pattern: Clause: Interrogative:XP[non-subject] + (Subject:XP +) Head:VP / Subject:XP[interrogative] + Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -32,14 +32,21 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - Compare: *God knows* with an Indeterminate Expression (`god-knows-indeterminate-001`)
 - Compare: Explanatory *how come* (`how-come-explanation-001`)
+- Compare: *How dare S VP!* (`how-dare-rebuke-001`)
 - Kinds of this: Incongruity *what is X doing Y?* (`incongruity-whats-doing-001`)
 - Kinds of this: Infinitival Open Interrogative (`infinitival-open-interrogative-001`)
+- Compare: Emotive *the hell* and *on earth* in Interrogatives (`interrogative-emotive-modifier-001`)
 - Compare: Interrogative Sluicing (`interrogative-sluicing-001`)
 - Interacts with: Interrogative Use of Indeterminates (`interrogative-word-001`)
 - Kinds of this: Long-Distance Open Interrogative (`long-distance-open-interrogative-001`)
 - A kind of: Clause (`clause-001`)
 - See also: Clause-Analogue Construction (`clause-analogue-001`): Phrase-only open-question expressions are interpreted clausally without being headed Clauses
 - Interacts with: Question (`question-001`)
+- Compare: *Since when?* Challenge (`since-when-001`)
+- Kinds of this: Dismissive *What do I care?* (`what-do-i-care-001`)
+- Compare: Quantity Fused Relative with *what* (`what-quantity-fused-relative-001`)
+- Compare: Qualities with *what X is made of* (`what-x-is-made-of-qualities-001`)
+- Compare: *What’s the good of X?* (`whats-good-of-001`)
 
 ## Sources
 

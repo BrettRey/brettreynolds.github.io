@@ -4,7 +4,7 @@
 - pattern: Head:P (no Obj:NP; + optional non-object Comp)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/intransitive-preposition-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -26,6 +26,7 @@ Intransitive means no object, not no complement. A complementless member such as
 
 ## Related constructions
 
+- Compare: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - A kind of: Preposition (`preposition-001`)
 - Compare: Preposition Phrase (`pp-001`)
 - Compare: Measure before *ago* (`time-measure-ago-001`)

@@ -4,13 +4,13 @@
 - pattern: Phrase: Head + dependents; Clause: (Subject +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/phrase-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 A constituent organized around a head, which licenses its dependents and principally determines its distribution
 
-Phrases contrast with coordinations and other non-headed constituents (see coordination-001 and clause-analogue-001). Clause, VP, NP, Nom, AdjP, AdvP, PP, and DP are phrasal categories. A Clause is headed immediately by a VP and may also contain a Subject; the VP is ultimately headed by V. Constituents that CGEL calls verbless clauses are not Clauses in this Constructionary: they instantiate a separate clause-analogue construction. Other phrases likewise may have a phrasal immediate head, such as Nom in NP. A phrase may consist of its head alone (*outside* as a complete PP, *Kim* as a complete NP).
+Phrases contrast with coordinations and other non-headed constituents; basic clause-analogue units can also be non-headed (see coordination-001 and clause-analogue-001). Clause, VP, NP, Nom, AdjP, AdvP, PP, and DP are phrasal categories. A Clause is headed immediately by a VP and may also contain a Subject; the VP is ultimately headed by V. Constituents that CGEL calls verbless clauses are not Clauses in this Constructionary: they instantiate a separate clause-analogue construction. Other phrases likewise may have a phrasal immediate head, such as Nom in NP. A phrase may consist of its head alone (*outside* as a complete PP, *Kim* as a complete NP).
 
 - *[in the garden]*: PP; head *in*
 - *[the old house]*: NP; head *house*

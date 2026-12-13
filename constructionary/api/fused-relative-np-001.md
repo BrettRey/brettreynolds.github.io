@@ -4,13 +4,13 @@
 - pattern: NP[relative expressionᵢ + ... linked gapᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-np-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 Identifies a person, thing, or quantity through the relation expressed inside the NP.
 
-In *what she wrote*, the initial expression supplies both the nominal reference and a dependent of *wrote*. The resulting NP can denote written material. The same word sequence can form an embedded interrogative about the identity of that material. In subject position a plural fused relative licenses plural agreement, whereas a clausal subject takes default singular agreement.
+In *what she wrote*, the initial expression supplies both the nominal reference and a dependent of *wrote*. The resulting NP can denote written material. The usual non-personal reading of independent fused-relative *what* remains unexplained by the interrogative contrast alone. In ordinary fused relatives *who* is seldom available as a competing form. The same word sequence can form an embedded interrogative about the identity of that material. In subject position a plural fused relative licenses plural agreement, whereas a clausal subject takes default singular agreement.
 
 - *I really liked [what she wrote].*: Fused relative contrasted with the interrogative after *wonder*.
 - *[What books she has] are in the attic.*: The NP has plural agreement despite containing a finite clause.
@@ -25,7 +25,9 @@ In *what she wrote*, the initial expression supplies both the nominal reference 
 - Compare: Indeterminate Word (`indeterminate-word-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Part of: Pseudo-Cleft (`pseudo-cleft-001`)
+- Compare: *That’s what I call X!* (`thats-what-i-call-assessment-001`)
 - Compare: Open Exhaustive Conditional (`unconditional-wh-adjunct-001`)
+- Kinds of this: Quantity Fused Relative with *what* (`what-quantity-fused-relative-001`)
 
 ## Projection
 

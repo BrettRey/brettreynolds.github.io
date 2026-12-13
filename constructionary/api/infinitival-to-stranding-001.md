@@ -2,20 +2,22 @@
 
 - id: `infinitival-to-stranding-001`
 - pattern: to-infinitival[to + unexpressed VP]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/infinitival-to-stranding-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 Realizes an infinitival complement with overt *to* and a contextually recoverable predicate.
 
 - *I didn’t go, but I [wanted to].*: Constructed illustration.
+- *She hurt his feelings without [meaning to].*: Constructed illustration. The VP following *to* is recoverable from the surrounding clause.
 
 ## Related constructions
 
 - Overlaps with: Auxiliary-Stranding VP Ellipsis (`auxiliary-vp-ellipsis-001`)
 - Compare: Anaphoric *do so* (`lexical-do-so-anaphor-001`)
+- Interacts with: Absence *without* with a Gerund-Participial (`without-gerund-adjunct-001`)
 
 ## Sources
 

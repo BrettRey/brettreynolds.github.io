@@ -1,7 +1,7 @@
 {
   "id": "clause-analogue-001",
   "name": "Clause-Analogue Construction",
-  "pattern": "Non-headed constituent[clause-like interpretation; no Head:VP]",
+  "pattern": "Clause-like constituent[no Head:VP]; basic non-headed units or a headed expansion",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/clause-analogue-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/clause-analogue-001/",
@@ -10,18 +10,18 @@
   "entry": {
     "id": "clause-analogue-001",
     "name": "Clause-Analogue Construction",
-    "pattern": "Non-headed constituent[clause-like interpretation; no Head:VP]",
+    "pattern": "Clause-like constituent[no Head:VP]; basic non-headed units or a headed expansion",
     "type": "semantic",
     "dimensions": {
-      "form": "A non-headed construction realized by one or more overt phrases, but with no VP and no constituent in Head function at the construction's own level",
+      "form": "A clause-like constituent with no VP Head; a basic unit can be non-headed, and an expanded unit can have a clause analogue as Head",
       "meaning": "A recoverable predication, situation, proposition, or speech-act update comparable to the interpretation of a Clause",
       "function": "Construction-specific complement, adjunct, supplement, exclamation, echo, directive, or other stand-alone utterance",
       "distribution": "Restricted to licensed non-verbal frames; it is not freely interchangeable with a Clause"
     },
     "meanings": {
       "1": {
-        "definition": "Conveys clause-like semantic or discourse content through a non-headed construction that is not a Clause",
-        "details": "This node houses the constructions that CGEL calls verbless clauses while rejecting their assignment to the Clause category. Some have an overt subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>); others consist overtly of a single NP, AdjP, PP, or predicative phrase whose subject or copular relation is recovered from the licensing construction or discourse (<i>What a disaster!</i>; <i>No entry</i>). The overt daughter phrases retain their own internal Heads, but none is Head of the higher clausal-semantics construction. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax.",
+        "definition": "Conveys clause-like semantic or discourse content without a VP Head and is not a Clause",
+        "details": "This node houses the constructions that CGEL calls verbless clauses while rejecting their assignment to the Clause category. Some have an overt subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>); others consist overtly of a single NP, AdjP, PP, or predicative phrase whose subject or copular relation is recovered from the licensing construction or discourse (<i>What a disaster!</i>; <i>No entry</i>). In basic non-headed units the daughter phrases retain their own internal Heads, but neither is Head of the unit. An expanded clause analogue can have a clause-analogue Head and an adjunct, as in the comparative-correlative example below. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax.",
         "examples": [
           {
             "form": "They stood with [their hands above their heads].",
@@ -42,6 +42,18 @@
           {
             "form": "[Ed quite competent]?",
             "note": "Bare-predication polar echo with subject-like NP and predicative AdjP"
+          },
+          {
+            "form": "[The finer the thread, and the more complex the pattern, the more expensive the piece.]",
+            "note": "The coordinated first two units form one adjunct to the third, which is Head of the expanded clause analogue. Each of the three individual comparative units is internally headless, with two Members. Open American National Corpus, travel guide; Q0905 treebank analysis adjudicated by Brett.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "Berlitz travel guide, Vallarta What To Do, Leather goods; treebank Q0905",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
           }
         ]
       }
@@ -53,7 +65,7 @@
       },
       {
         "type": "structural",
-        "description": "Overt daughters may themselves be headed NPs, AdjPs, or PPs, but no daughter is Head of the higher clausal-semantics construction."
+        "description": "Basic units may have non-headed Member structure; an expanded clause analogue can have a clause-analogue Head and an adjunct. The absence of a VP Head holds at both levels."
       },
       {
         "type": "semantic",
@@ -91,10 +103,10 @@
       "profile": {
         "core": [
           {
-            "property": "No Head at the construction's own level",
+            "property": "No VP Head at the construction's own level",
             "diagnostics": [
               "no VP Head",
-              "no other daughter determines the construction's distribution"
+              "basic units may be headless; an expanded analogue may have an analogue Head"
             ],
             "weight": "high"
           },
@@ -157,12 +169,12 @@
       {
         "id": "phrase-001",
         "relationship": "see-also",
-        "notes": "Its daughters may be headed Phrases, but the higher clausal-semantics construction is not itself a Phrase"
+        "notes": "Basic clause-analogue units may have headed phrases as daughters; an expanded analogue may itself have an analogue Head. Its category is distinct from the Clause category."
       },
       {
         "id": "coordination-001",
         "relationship": "see-also",
-        "notes": "Both are non-headed constructions, but their internal organization and projections differ"
+        "notes": "Coordination is non-headed; a basic clause-analogue unit can also be non-headed, while an expanded analogue may have a Head. A coordination can function as its adjunct."
       },
       {
         "id": "exclamation-001",
@@ -183,6 +195,12 @@
         "relation": "contradicts",
         "bears-on": "category-assignment",
         "note": "CGEL includes these non-VP-headed structures in Clause despite its general head-based Phrase architecture; the Constructionary does not"
+      },
+      {
+        "source": "brett-judgment",
+        "locator": "2026-12-06, Q0905",
+        "relation": "adjudicates",
+        "note": "The comparative-correlative example has one coordinated adjunct and a clause-analogue Head; each individual unit has two Members and no Head."
       },
       {
         "source": "brett-judgment",
@@ -220,7 +238,7 @@
     },
     "teacher": {
       "summary": "For advanced classes, verbless but clause-like utterances such as <i>No entry</i> and <i>Dinner over</i>.",
-      "explain": "This dictionary groups together non-headed constructions with a clause-like interpretation but no VP in head function. CGEL calls these verbless clauses; this dictionary rejects that label, reserving Clause for structures with a VP head. Some have a subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>). Others are a single NP, AdjP or PP whose subject or copular relation is recovered from the frame or the discourse (<i>What a disaster!</i>; <i>No entry</i>). This dictionary doesn't posit a silent verb: the implicit predication or speech act is recovered in interpretation, not supplied by an unpronounced VP. Membership is construction-specific, so an arbitrary non-verbal fragment isn't automatically included.",
+      "explain": "This dictionary groups together constructions with a clause-like interpretation but no VP in head function. Basic units may be non-headed; an expanded clause analogue can have another clause analogue as its head. CGEL calls these verbless clauses; this dictionary rejects that label, reserving Clause for structures with a VP head. Some have a subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>). Others are a single NP, AdjP or PP whose subject or copular relation is recovered from the frame or the discourse (<i>What a disaster!</i>; <i>No entry</i>). This dictionary doesn't posit a silent verb: the implicit predication or speech act is recovered in interpretation, not supplied by an unpronounced VP. Membership is construction-specific, so an arbitrary non-verbal fragment isn't automatically included.",
       "terms": "CGEL: verbless clause. This dictionary: clause-analogue, kept separate from Clause because it has no VP head.",
       "examples": [
         {
@@ -269,10 +287,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Clause-Analogue Construction.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/clause-analogue-001/ (snapshot 2026-11-19, ef810bb).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Clause-Analogue Construction.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/clause-analogue-001/ (snapshot 2026-12-13, 18805fb).",
   "snapshot": {
-    "date": "2026-11-19",
-    "commit": "ef810bb",
+    "date": "2026-12-13",
+    "commit": "18805fb",
     "dirty_data": false
   }
 }

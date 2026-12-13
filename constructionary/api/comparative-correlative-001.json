@@ -1,7 +1,7 @@
 {
   "id": "comparative-correlative-001",
   "name": "Comparative Correlative",
-  "pattern": "the + fronted comparative in first unit, the + fronted comparative in second unit; also matrix comparative + final the-comparative unit",
+  "pattern": "A dependent the-comparative unit, or a coordination of such units, plus a head unit with a fronted the-comparative; also matrix comparative plus final dependent the-comparative unit",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/comparative-correlative-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/comparative-correlative-001/",
@@ -11,12 +11,12 @@
   "entry": {
     "id": "comparative-correlative-001",
     "name": "Comparative Correlative",
-    "pattern": "the + fronted comparative in first unit, the + fronted comparative in second unit; also matrix comparative + final the-comparative unit",
+    "pattern": "A dependent the-comparative unit, or a coordination of such units, plus a head unit with a fronted the-comparative; also matrix comparative plus final dependent the-comparative unit",
     "type": "mixed",
     "meanings": {
       "1": {
         "definition": "Makes variation on one scale contingent on the value on another.",
-        "details": "<i>The more we pay them, the harder they work</i> makes effort vary with pay. Reversing the order can make pay vary with effort, which licenses different inferences. The second comparative can stay in its ordinary position when the dependent unit comes last. Fronted pairs also allow reductions such as <i>the sooner, the better</i>. The comparative marker <i>the</i> also occurs before comparative AdjPs and AdvPs in this pattern.",
+        "details": "<i>The more we pay them, the harder they work</i> makes effort vary with pay. Reversing the order can make pay vary with effort, which licenses different inferences. The second comparative can stay in its ordinary position when the dependent unit comes last. Fronted pairs also allow reductions such as <i>the sooner, the better</i>. More than one dependent unit can be coordinated as a single adjunct to a head unit. The comparative marker <i>the</i> also occurs before comparative AdjPs and AdvPs in this pattern.",
         "examples": [
           {
             "form": "[The more we pay them, the harder they work.]",
@@ -53,6 +53,18 @@
                 "bears-on": "attestation"
               }
             ]
+          },
+          {
+            "form": "[The finer the thread, and the more complex the pattern, the more expensive the piece.]",
+            "note": "Two dependent comparative units coordinate as a single adjunct to the third unit, the Head of an expanded clause analogue. Each individual unit has two Members and no Head; the treebank analysis is Brett’s Q0905 judgment.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "Berlitz travel guide, Vallarta What To Do, Leather goods; treebank Q0905",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
           }
         ]
       }
@@ -66,7 +78,7 @@
       {
         "id": "clause-analogue-001",
         "relationship": "overlaps-with",
-        "notes": "Fully reduced pairs can express the relation with no overt VP."
+        "notes": "A reduced comparative unit can be an internally headless clause analogue. The larger configuration can have a clause-analogue Head and a coordinated adjunct."
       }
     ],
     "grounds": [
@@ -187,10 +199,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Comparative Correlative.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/ (snapshot 2026-11-19, ef810bb).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Comparative Correlative.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/ (snapshot 2026-12-13, 18805fb).",
   "snapshot": {
-    "date": "2026-11-19",
-    "commit": "ef810bb",
+    "date": "2026-12-13",
+    "commit": "18805fb",
     "dirty_data": false
   }
 }

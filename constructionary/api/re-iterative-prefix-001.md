@@ -4,7 +4,7 @@
 - pattern: V[re- + suitable verbal base]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/re-iterative-prefix-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Forms a verb describing another performance of the relevant action.
 ## Related constructions
 
 - Compare: Light Verb with an Event Nominal (`light-verb-event-001`)
+- Compare: Coordination of Word-Parts (`word-part-coordination-001`)
 
 ## Sources
 

@@ -1,21 +1,27 @@
-# Topic Proposal with *what about*
+# *What about X?*
 
 - id: `what-about-topic-001`
 - pattern: what about + NP or gerund-participial expression
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-about-topic-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
 Introduces something for consideration, often as a related topic or proposed activity.
 
-- *[What about asking Lee first?]*: Constructed illustration.
+- *[What about asking Lee first?]*: Constructed illustration of a proposal.
+- *A: Everything we need is packed. B: [What about the spare key?]*: Constructed dialogue. B flags an item that may have been overlooked.
 
 ## Related constructions
 
 - Compare: Proposal with *how about* (`how-about-proposal-001`)
+- Compare: *So much for X* (`so-much-for-dismissal-001`)
+- Compare: *Speaking of X* (`speaking-of-topic-001`)
 - Compare: Question (`question-001`)
+- Compare: *What of X?* (`what-of-topic-001`)
+- Compare: *What’s the good of X?* (`whats-good-of-001`)
+- Compare: *What’s with X?* and *What’s up with X?* (`whats-with-001`)
 
 ## Sources
 
@@ -33,7 +39,7 @@ An activity can be proposed without asking for the identity of an object. With a
 
 *What about asking Lee first?* isn't really a request for information. It proposes an action, *asking Lee*, for the listener to consider.
 
-The words after *what about* can name an action, as here, or a thing. With something like *the spare key*, the conversation supplies what the issue is. The speaker doesn't need to ask what the object is.
+The words after *what about* can name an action, as here, or a thing. In the packing conversation below, *What about the spare key?* flags something the speakers may have overlooked.
 
 The dictionary marks this account as provisional.
 

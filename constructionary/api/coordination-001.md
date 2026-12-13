@@ -4,7 +4,7 @@
 - pattern: Coordinate (+ Marker:coordinator) + Coordinate ...
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/coordination-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -31,6 +31,7 @@ Coordinations contrast with phrases, which are headed (see phrase-001). No coord
 - Kinds of this: Gapping in Coordination (`coordination-gapping-001`)
 - Kinds of this: Corrective *not X but Y* (`corrective-but-coordination-001`)
 - Kinds of this: Delayed Right Constituent in Coordination (`delayed-right-constituent-001`)
+- Interacts with: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - Kinds of this: Correlative *either … or* (`either-or-coordination-001`)
 - Compare: *X, let alone Y* (`let-alone-001`)
 - Kinds of this: Correlative Coordination with *neither … nor* (`neither-nor-coordination-001`)
@@ -40,6 +41,7 @@ Coordinations contrast with phrases, which are headed (see phrase-001). No coord
 - Interacts with: Question (`question-001`)
 - Kinds of this: Right Argument-Cluster Coordination (`right-argument-cluster-coordination-001`)
 - Compare: *some X or other* (`some-n-or-other-001`)
+- Compare: Coordination of Word-Parts (`word-part-coordination-001`)
 
 ## Projection
 

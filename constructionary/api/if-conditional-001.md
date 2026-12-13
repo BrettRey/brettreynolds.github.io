@@ -4,7 +4,7 @@
 - pattern: Clause with an adjunct PP[if + finite declarative clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -21,10 +21,13 @@ The open variant treats the condition as an open possibility. The remote variant
 - Compare: Postverbal Durational *long* (`durational-long-001`)
 - Kinds of this: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`)
+- Compare: Contingent Time with *if and when* (`if-and-when-contingency-001`)
 - A kind of: Clause (`clause-001`): The consequent and conditional adjunct are packaged in one construction.
 - Compare: Past Tense *-ed* (`past-tense-ed-001`): A regular preterite can mark remoteness as well as past time.
 - Compare: Closed Interrogative Clause (`closed-interrogative-clause-001`): A separate use of *if* introduces an embedded yes/no question.
+- Compare: *If it isn’t X!* (`if-it-isnt-recognition-001`)
 - Compare: Optative *if only* (`if-only-wish-001`)
+- Compare: *If that’s not X, I don’t know what is* (`if-thats-not-evaluation-001`)
 - Compare: Imperative Plus *and* with Conditional Force (`imperative-and-conditional-001`)
 - Compare: Precautionary *in case* (`in-case-contingency-001`)
 - Compare: Inverted Conditional (`inverted-conditional-001`)

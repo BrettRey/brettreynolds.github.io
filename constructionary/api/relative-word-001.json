@@ -28,6 +28,10 @@
             "note": "Integrated relative, person sort"
           },
           {
+            "form": "the book [which] fell",
+            "note": "Compare <i>the student who fell</i>."
+          },
+          {
             "form": "the reason [why] she left",
             "note": "Limited reason-sort relative"
           },
@@ -41,7 +45,7 @@
     "constraints": [
       {
         "type": "syntactic",
-        "description": "Integrated-relative membership excludes <i>what</i> and <i>how</i>; fused relatives have their own syntax and may deserve a separate entry as coverage grows."
+        "description": "Integrated-relative membership excludes <i>what</i> and <i>how</i>; the fused relative NP supplies its own nominal head."
       }
     ],
     "semanticRefs": [
@@ -62,11 +66,22 @@
         "notes": "Ignorance-reading fused relatives are deital; free-choice readings mixed (Reynolds, deitality inventory)"
       },
       {
+        "id": "interrogative-word-001",
+        "relationship": "related-to",
+        "notes": "Relative <i>which</i> contrasts with personal <i>who</i> in ordinary headed relatives. Interrogative <i>which</i> can select people as well as things. Both uses are determinative."
+      },
+      {
         "id": "possessive-relative-whose-001",
         "relationship": "related-to"
       }
     ],
     "grounds": [
+      {
+        "source": "reynolds-proform-gender",
+        "locator": "§4.3, relative which and interrogative what",
+        "relation": "discusses",
+        "note": "The personal contrast depends on the alternatives in each construction. The account leaves independent fused-relative what open."
+      },
       {
         "source": "cgel-2002",
         "locator": "Ch. 12 §§3.2–3.5, 6",
@@ -107,7 +122,7 @@
     "teacher": {
       "summary": "Helps explain how question words work as relative words, and which ones are excluded from ordinary relatives.",
       "explain": "A restricted subset of the question-word series (<i>who</i>, <i>whom</i>, <i>whose</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i>) works as relative words, with the open variable bound by the head noun (integrated relatives). Fused relatives, which supply their own head, use <i>what</i>, <i>how</i> and the <i>-ever</i> series (<i>what she saw</i>, <i>whatever you choose</i>). Membership differs from the question use: <i>what</i> and <i>how</i> are excluded from integrated relatives, and <i>why</i> is limited (as in <i>the reason why</i>). Following CGEL, relative <i>that</i> isn't treated as part of this series. A relative can also front a larger phrase, as in <i>the writer whose essay won</i>. This dictionary marks the analysis as provisional.",
-      "terms": "In these relative uses, <i>who</i>, <i>whom</i>, <i>whose</i> and <i>which</i> are sometimes called relative pronouns, and <i>where</i>, <i>when</i> and <i>why</i> relative adverbs. In this dictionary they are the relative use of the indeterminate series. Fused relatives are sometimes called nominal or free relatives.",
+      "terms": "In these relative uses, <i>who</i>, <i>whom</i>, <i>whose</i> and <i>which</i> are sometimes called relative pronouns, and <i>where</i>, <i>when</i> and <i>why</i> relative adverbs. This dictionary treats relative <i>which</i> as a determinative, just as in <i>Which book?</i> The wider series includes words from several classes. Fused relatives are sometimes called nominal or free relatives.",
       "examples": [
         {
           "text": "the woman [who] called",
@@ -159,10 +174,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Relative Use of Indeterminates.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/relative-word-001/ (snapshot 2026-11-19, ef810bb).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Relative Use of Indeterminates.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/relative-word-001/ (snapshot 2026-12-13, 18805fb).",
   "snapshot": {
-    "date": "2026-11-19",
-    "commit": "ef810bb",
+    "date": "2026-12-13",
+    "commit": "18805fb",
     "dirty_data": false
   }
 }

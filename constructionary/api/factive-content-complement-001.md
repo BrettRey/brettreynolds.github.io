@@ -4,7 +4,7 @@
 - pattern: matrix factive predicate + subordinate declarative content
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/factive-content-complement-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Treats the content as already true or taken for granted in ordinary uses.
 ## Related constructions
 
 - Interacts with: Declarative Content Clause (`declarative-content-clause-001`)
+- Compare: Parenthetical *you know* (`you-know-parenthetical-001`)
 
 ## Sources
 

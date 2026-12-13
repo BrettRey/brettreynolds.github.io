@@ -4,7 +4,7 @@
 - pattern: NP[the same + nominal] + as-standard
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/same-as-comparison-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Compares items for identity of referent or identity of relevant type.
 - Compare: Difference Complement after *different* (`difference-than-from-001`)
 - Compare: Scalar Equative *as … as* (`equative-as-as-001`)
 - Compare: Exemplifying *such as* (`such-as-exemplification-001`)
+- Compare: *X is the new Y* (`x-is-the-new-y-001`)
 
 ## Sources
 

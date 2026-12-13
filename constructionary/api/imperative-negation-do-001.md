@@ -4,7 +4,7 @@
 - pattern: Do not/Don't + VP (imperative)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-negation-do-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ Uses *do*-support for negation in imperatives, even when an auxiliary could nega
 
 ## Related constructions
 
+- Compare: Echo Rebuke *Don’t X me* (`dont-quote-me-rebuke-001`)
 - Compare: Finite *do* Support (`finite-do-support-001`)
 - A kind of: Imperative Clause (`imperative-clause-001`): Negative imperative retains imperative clause type and its special *do*-support requirement
 - Compare: Secondary Verbal Negation (`secondary-verbal-negation-001`)

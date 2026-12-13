@@ -4,7 +4,7 @@
 - pattern: superlative AdjP/AdvP, optionally with of/in domain expression
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/superlative-grade-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -15,8 +15,10 @@ Places the chosen instance at an extreme relative to a contextually delimited se
 ## Related constructions
 
 - Compare: Suppletive Adjectival Comparison (`comparative-adjective-suppletion-001`)
+- Compare: Extremity with *the mother of all Xs* (`mother-of-all-intensifier-001`)
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Subject-Linked Genitive Superlative (`subject-genitive-superlative-001`)
+- Compare: *The X to end all Xs* (`to-end-all-superlative-001`)
 
 ## Sources
 

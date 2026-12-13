@@ -4,7 +4,7 @@
 - pattern: as + gradable expression + as-phrase/clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/equative-as-as-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Compares a degree with a standard without asserting a greater degree in the posi
 
 ## Related constructions
 
+- Compare: Scale Limit with *as X as it gets* (`as-adjective-as-it-gets-001`)
 - Kinds of this: Multiplicative Measure Comparison (`comparative-factor-001`)
 - Compare: Degree (`degree-001`)
 - Interacts with: Gradation (`gradation-001`)

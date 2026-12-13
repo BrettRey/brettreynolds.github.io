@@ -1,7 +1,7 @@
 {
   "id": "what-np-exclamative-001",
   "name": "Phrasal Exclamation with <i>what</i>",
-  "pattern": "independent NP[exclamative what + optional a/an + Nom]",
+  "pattern": "independent NP[what + a/an + singular count Nom] or NP[what + plural or non-count Nom]",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/what-np-exclamative-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/what-np-exclamative-001/",
@@ -11,15 +11,24 @@
   "entry": {
     "id": "what-np-exclamative-001",
     "name": "Phrasal Exclamation with <i>what</i>",
-    "pattern": "independent NP[exclamative what + optional a/an + Nom]",
+    "pattern": "independent NP[what + a/an + singular count Nom] or NP[what + plural or non-count Nom]",
     "type": "mixed",
     "meanings": {
       "1": {
         "definition": "Expresses an affective evaluation through an apt nominal description.",
+        "details": "<i>What</i> is a determinative. In <i>what a mess</i> it functions as a predeterminer modifier before <i>a</i>. The article is required with a singular count nominal and excluded with a plural or non-count nominal. Compare the position of <i>many</i> in <i>many a mess</i> and <i>both</i> in <i>both the messes</i>. The modifier function is compatible with D. CGEL assigns exclamative <i>what</i> to adjective.",
         "examples": [
           {
             "form": "[What a mess!]",
             "note": "Constructed illustration."
+          },
+          {
+            "form": "[What beautiful flowers!]",
+            "note": "Plural count nominal."
+          },
+          {
+            "form": "[What lovely weather!]",
+            "note": "Non-count nominal."
           }
         ]
       }
@@ -59,7 +68,7 @@
     "curious": {
       "title": "What a mess!",
       "summary": "<i>What</i> plus a noun description can express a feeling about something, with no verb at all.",
-      "body": "<i>What a mess!</i> expresses a reaction. There's no verb and no complete statement, yet the feeling about the mess comes through clearly. The words that follow <i>what</i> describe the thing aptly and give the speaker's evaluation.\n\nIn <i>What a mess!</i>, the word <i>a</i> comes between <i>what</i> and the singular noun. Not every case has it: <i>What lovely weather!</i> doesn't. The pattern needs no verb to carry its meaning.\n\nThis dictionary marks this account as provisional.",
+      "body": "<i>What a mess!</i> expresses a reaction. There's no verb and no complete statement, yet the feeling about the mess comes through clearly. The words that follow <i>what</i> describe the thing aptly and give the speaker's evaluation.\n\nWith one countable thing we use <i>a</i> or <i>an</i>, as in <i>What a mess!</i> or <i>What an idea!</i> With a plural or a non-count noun we leave the article out, as in <i>What beautiful flowers!</i> and <i>What lovely weather!</i>\n\nThis dictionary marks this account as provisional.",
       "examples": [
         {
           "text": "[What a mess!]",
@@ -74,7 +83,7 @@
     },
     "teacher": {
       "summary": "Helps explain verbless <i>what</i>-exclamations as a way to evaluate something.",
-      "explain": "The pattern is an independent noun phrase with exclamative <i>what</i>, an optional <i>a</i> or <i>an</i>, and a nominal. It expresses an affective evaluation through an apt nominal description. The singular count example includes <i>a</i>, as in <i>What a mess!</i>, whereas <i>What lovely weather!</i> does not. The independent pattern needs no finite predication to convey the evaluation. This dictionary relates it to exclamative words and clauses and marks the analysis as provisional.",
+      "explain": "The pattern is an independent noun phrase with exclamative <i>what</i> followed by <i>a</i> or <i>an</i> with a singular count nominal and by the nominal alone with plurals and non-count nouns. It expresses an affective evaluation through an apt nominal description. The singular count example includes <i>a</i>, as in <i>What a mess!</i>, whereas <i>What lovely weather!</i> does not. The independent pattern needs no finite predication to convey the evaluation. This dictionary relates it to exclamative words and clauses and marks the analysis as provisional.",
       "terms": "This dictionary treats <i>what</i> here as an exclamative form in a noun phrase.",
       "examples": [
         {
@@ -123,7 +132,7 @@
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
-    "depth": "sketch",
+    "depth": "entry",
     "editions": {
       "status": "draft",
       "drafted": {
@@ -139,10 +148,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Phrasal Exclamation with <i>what</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/what-np-exclamative-001/ (snapshot 2026-11-19, ef810bb).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Phrasal Exclamation with <i>what</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/what-np-exclamative-001/ (snapshot 2026-12-13, 18805fb).",
   "snapshot": {
-    "date": "2026-11-19",
-    "commit": "ef810bb",
+    "date": "2026-12-13",
+    "commit": "18805fb",
     "dirty_data": false
   }
 }

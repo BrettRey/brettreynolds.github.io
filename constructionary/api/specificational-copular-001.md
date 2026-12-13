@@ -4,7 +4,7 @@
 - pattern: Clause[variable NP + be + value XP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/specificational-copular-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Identifies a value for a description made salient by the other copular expressio
 ## Related constructions
 
 - Compare: Bare Role Construction (`bare-role-001`)
+- Compare: Nominal Tautology *X is X* (`nominal-tautology-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Pseudo-Cleft (`pseudo-cleft-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)

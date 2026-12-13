@@ -4,7 +4,7 @@
 - pattern: Clause + to-infinitival adjunct
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/infinitival-purpose-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Presents a desired outcome as the purpose of the main situation.
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: Infinitival Relative Modifier (`infinitival-relative-modifier-001`)
 - Compare: Means *by* with a Gerund-Participial (`means-by-gerund-001`)
+- Compare: Prospective Aim with *with an eye to* (`with-an-eye-to-purpose-001`)
 
 ## Sources
 

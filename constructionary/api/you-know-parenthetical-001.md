@@ -1,0 +1,29 @@
+# Parenthetical *you know*
+
+- id: `you-know-parenthetical-001`
+- pattern: you know set off from an associated utterance
+- status: provisional analysis; evidence level: unassessed
+- linguist edition: https://brettreynolds.ca/constructionary/linguist/you-know-parenthetical-001/
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+
+## Meaning 1
+
+Invites recognition, marks hesitation, or helps the hearer follow the speaker’s formulation.
+
+The formula can occur at the start or within the turn. The associated material can be a phrase or a complete clause.
+
+- *It was, [you know], the kind of room where every sound echoes.*: Constructed illustration.
+- *You know [that the room echoes].*: Constructed comparison.
+
+## Related constructions
+
+- Compare: Parenthetical *what* before an Estimate (`what-parenthetical-estimate-001`)
+- Compare: Factive Predication with a Content Clause (`factive-content-complement-001`): In You know that P, P is the content of know. The parenthetical may accompany material that is syntactically independent of it.
+
+## Sources
+
+- English Wiktionary. Entries at the revisions linked in the evidence locators., https://en.wiktionary.org/w/index.php?oldid=95681398 (English entry) (discusses; bears on projection)
+
+## Projection
+
+The parenthetical use can interrupt an utterance whose syntax continues across it. The ordinary know clause instead takes the proposition as its content.

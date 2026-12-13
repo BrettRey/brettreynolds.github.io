@@ -4,7 +4,7 @@
 - pattern: Clause: Exclamative:XP[what/how] + (Subject:XP +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -34,6 +34,7 @@ Exclamative *what* and *how* mark clause type while also performing a core role 
 - See also: Clause-Analogue Construction (`clause-analogue-001`): Phrase-only exclamatory expressions receive clausal interpretations without being headed Clauses
 - Interacts with: Tag Question (`tag-question-001`)
 - Compare: Phrasal Exclamation with *what* (`what-np-exclamative-001`)
+- Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`)
 
 ## Sources
 

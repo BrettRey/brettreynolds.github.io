@@ -4,7 +4,7 @@
 - pattern: Utterance with exclamatory prosody and heightened-stance force
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -35,6 +35,8 @@ Terminology: exclamative is the clause type (syntactic), exclamatory the propert
 - Can appear as: Declarative Clause (`declarative-clause-001`): A declarative Clause can be recruited as an exclamation by prosody
 - Can appear as: Clause-Analogue Construction (`clause-analogue-001`): Phrase-only exclamative forms realize the force without instantiating Clause
 - Interacts with: Exclamative Clause (`exclamative-clause-001`)
+- Compare: *How dare S VP!* (`how-dare-rebuke-001`)
+- Compare: *So help me (X)* (`so-help-me-asseveration-001`)
 - Implemented by: Exclamation with Stressed *some* (`stressed-some-exclamative-001`)
 - Overlaps with: Vocative Construction (`vocative-001`)
 

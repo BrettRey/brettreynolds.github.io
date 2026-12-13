@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, goal]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/goal-complement-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -35,6 +35,7 @@ This is the constructional residue: the verb contributes manner or emission whil
 ## Related constructions
 
 - Compare: Caused-Motion Construction (`caused-motion-001`)
+- Compare: Targeting with *come for* (`come-for-target-001`)
 - Compare: *come* with a Motion or Sound Participial (`come-with-motion-participial-001`)
 - Compare: Conative *at* (`conative-at-001`)
 - A kind of: Verb Phrase (`vp-001`): The goal-role locative complement is licensed within VP structure

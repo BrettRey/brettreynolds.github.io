@@ -4,7 +4,7 @@
 - pattern: Question[echo] applied to Host:Clause[clause type preserved] / Non-headed clausal-semantics construction + echo prosody (+ variable phrase in situ)
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/echo-question-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -39,6 +39,7 @@ Variable echoes normally retain the word order and clause type of the stimulus r
 - Interacts with: Clause-Analogue Construction (`clause-analogue-001`): A licensed non-headed expression can host echo-question semantics without becoming a Clause
 - See also: Open Interrogative Clause (`open-interrogative-clause-001`): Variable echoes may contain similar forms but preserve stimulus order rather than instantiating ordinary open-interrogative syntax
 - See also: Interrogative Use of Indeterminates (`interrogative-word-001`)
+- Compare: Conversational Repair with *What?* (`what-repair-001`)
 
 ## Sources
 

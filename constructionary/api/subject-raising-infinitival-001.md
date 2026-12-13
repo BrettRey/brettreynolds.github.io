@@ -4,7 +4,7 @@
 - pattern: Clause[Subject NPᵢ + V + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-raising-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Combines a verbal assessment or aspectual predicate with a subject selected thro
 
 ## Related constructions
 
+- Compare: Certainty with *be bound to* (`certainty-be-bound-to-001`)
 - Compare: Object Raising with a *to*-Infinitival (`object-raising-infinitival-001`)
 - Compare: Subject Control in a *to*-Infinitival Complement (`subject-control-infinitival-001`)
 - A kind of: Clause (`clause-001`)

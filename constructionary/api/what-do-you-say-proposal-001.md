@@ -1,0 +1,29 @@
+# Proposal with *what do you say*
+
+- id: `what-do-you-say-proposal-001`
+- pattern: what do you say + finite clause or to + proposed item, or a separate proposal followed by what do you say
+- status: provisional analysis; evidence level: unassessed
+- linguist edition: https://brettreynolds.ca/constructionary/linguist/what-do-you-say-proposal-001/
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+
+## Meaning 1
+
+Puts an option to the addressee for assent.
+
+The proposal can occur inside the turn or immediately before the question. A literal question about someone’s words has the same initial wording in some environments.
+
+- *[What do you say we share a taxi?]*: Constructed illustration.
+- *We could try the café on Elm Street. [What do you say?]*: Constructed comparison.
+
+## Related constructions
+
+- Compare: Proposal with *how about* (`how-about-proposal-001`): Both admit concrete proposals. What do you say can also follow a proposal expressed in a separate sentence.
+
+## Sources
+
+- English Wiktionary. Entries at the revisions linked in the evidence locators., https://en.wiktionary.org/w/index.php?oldid=95749534 (English entry) (discusses; bears on projection)
+- Cambridge Academic Content Dictionary, what do you say, Meaning and example (discusses; bears on projection): Identifies the proposal use.
+
+## Projection
+
+Acceptance, refusal, or a counterproposal can answer the question. The finite option can specify joint speaker and addressee action.

@@ -4,7 +4,7 @@
 - pattern: minimal quantity expression in a negative or otherwise licensed context
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/minimizer-negative-polarity-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Uses a minimal unit to emphasize absence of any relevant amount.
 
 ## Related constructions
 
+- Compare: *For the life of X* (`for-the-life-of-001`)
 - Compare: Polarity-Sensitive Temporal *ever* (`negative-polarity-ever-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 

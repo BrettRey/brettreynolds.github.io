@@ -4,7 +4,7 @@
 - pattern: PP[by + gerund-participial Clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/means-by-gerund-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents an activity as the means by which another outcome is obtained.
 - Compare: Instrumental *with*-PP (`instrumental-with-np-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`)
+- Compare: Absence *without* with a Gerund-Participial (`without-gerund-adjunct-001`)
 
 ## Sources
 

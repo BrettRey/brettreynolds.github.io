@@ -4,7 +4,7 @@
 - pattern: why not + plain verbal predicate
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/why-not-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Invites consideration of an action by asking for a reason against it.
 ## Related constructions
 
 - Compare: Proposal with *how about* (`how-about-proposal-001`)
+- Compare: *May or might as well VP* (`modal-as-well-001`)
 - Compare: Directive-Ostensive Construction (`directive-ostensive-001`)
 - Compare: Deliberative *what if* (`what-if-scenario-001`)
 

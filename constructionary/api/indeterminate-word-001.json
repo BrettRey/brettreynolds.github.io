@@ -14,18 +14,18 @@
     "type": "semantic",
     "dimensions": {
       "form": "Closed series sharing historical <i>wh-</i> orthography (<i>how</i> included); internal paradigm structure (<i>whose</i>, <i>whom</i> as case forms of <i>who</i>); productive <i>-ever</i> derivation",
-      "meaning": "Contributes an open variable restricted to a sort (person, thing, selection, possessor, place, time, reason, manner/degree)",
+      "meaning": "In variable uses, the word and its construction jointly constrain the possible values.",
       "function": "Feeds interrogative, relative, and exclamative packagings; the marked property percolates upward, with non-subject fronting where the packaging requires it",
-      "distribution": "Availability and lexical category vary by member and packaging; non-subject phrases are fronted in the relevant constructions"
+      "distribution": "Availability varies by member and packaging; the series crosses lexical categories, while <i>what</i> remains a determinative in all its uses; non-subject phrases are fronted in the relevant constructions"
     },
     "meanings": {
       "1": {
-        "definition": "Contributes an open variable restricted to a sort, available to different clause-type packagings",
-        "details": "Term: indeterminate (cf. Kuroda 1965 for the Japanese analogue). Not a CGEL lexical category: the set cross-cuts lexical categories, and category may differ by packaging and function—interrogative <i>what</i> is a determinative in determiner use (<i>what size</i>) but a pronoun when it heads an NP (<i>What did you see?</i>), whereas exclamative <i>what</i> is an adjective; <i>how</i> is adverbial. Three projections support the overarching set: (i) sortal-variable semantics across packagings; (ii) upward percolation of the interrogative, relative, or exclamative property, plus non-subject fronting where required; (iii) the <i>-ever</i> series (<i>whoever</i>, <i>whatever</i>, <i>whichever</i>, <i>wherever</i>, <i>whenever</i>, <i>however</i>) derives from this base set. Packaging-specific category facts live in the specialization entries and lexicon layer.",
+        "definition": "Leaves a value open for questioning, relativization or evaluation",
+        "details": "Term: indeterminate (cf. Kuroda 1965 for the Japanese analogue). Not a CGEL lexical category: the set cross-cuts lexical categories, and the words have different lexical categories, but <i>what</i> is always a determinative: it can function as a determiner (<i>what size</i>), occur independently in an NP (<i>What did you see?</i>), or modify an NP in an exclamation (<i>what a mess</i>); <i>how</i> is adverbial. CGEL assigns independent interrogative <i>what</i> to pronoun and exclamative <i>what</i> to adjective; this dictionary follows Brett’s differing category judgment. Independent interrogative <i>what</i> normally gets a non-personal reading through its contrast with <i>who</i>. In <i>what person</i>, the noun supplies a personal domain. A fixed restriction to things would miss that contrast. Membership in the series alone predicts no open variable in a construction such as <i>what with</i>. Three projections support the overarching set: (i) sortal-variable semantics across packagings; (ii) upward percolation of the interrogative, relative, or exclamative property, plus non-subject fronting where required; (iii) the <i>-ever</i> series (<i>whoever</i>, <i>whatever</i>, <i>whichever</i>, <i>wherever</i>, <i>whenever</i>, <i>however</i>) derives from this base set. Packaging-specific category facts live in the specialization entries and lexicon layer.",
         "examples": [
           {
             "form": "[what] she saw",
-            "note": "Open variable over things (fused relative packaging)"
+            "note": "In a fused relative such as <i>I liked what she saw</i>, the whole NP identifies the referent."
           },
           {
             "form": "[who] came",
@@ -73,6 +73,11 @@
     ],
     "relatedConstructions": [
       {
+        "id": "what-with-circumstantial-001",
+        "relationship": "see-also",
+        "notes": "A reason adjunct provides no independent question for the listener to answer."
+      },
+      {
         "id": "deitality-001",
         "relationship": "interfaces-with",
         "notes": "Deitality status varies by packaging: ignorance-reading fused relatives pattern deitally; free-choice readings are mixed; exclamative uses are non-deital (Reynolds, deitality inventory)"
@@ -87,6 +92,19 @@
       "gold/determinatives"
     ],
     "grounds": [
+      {
+        "source": "reynolds-proform-gender",
+        "locator": "§4.3, relative which and interrogative what",
+        "relation": "discusses",
+        "note": "The personal contrast depends on the alternatives in each construction. The account leaves independent fused-relative what open."
+      },
+      {
+        "source": "brett-judgment",
+        "locator": "2026-12-13",
+        "relation": "adjudicates",
+        "bears-on": "category-assignment",
+        "note": "<i>What</i> is a determinative in every use; clause type and syntactic function remain distinct questions."
+      },
       {
         "source": "kuroda-1965",
         "relation": "cites",
@@ -112,7 +130,7 @@
     "curious": {
       "title": "The <i>who</i>, <i>what</i>, <i>where</i> family of words",
       "summary": "Words like <i>who</i>, <i>what</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i> share one job, which is to stand for something left open, and different sentence types put them to different uses.",
-      "body": "<i>Who</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i> all leave something open. <i>Who</i> leaves open a person, <i>where</i> a place, <i>when</i> a time. This dictionary calls them indeterminates, and the same word can serve a question, a relative phrase or an exclamation.\n\nCompare <i>what she saw</i> with <i>who came</i>. In <i>what she saw</i>, the word stands for a thing. In <i>who came</i>, it stands for a person, and the sentence asks which one. Words ending in <i>ever</i>, such as <i>whoever</i> and <i>whenever</i>, come from the same set. Degree belongs here too: <i>how tall</i> asks about a point on a scale.",
+      "body": "<i>Who</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i> all leave something open. <i>Who</i> leaves open a person, <i>where</i> a place, <i>when</i> a time. This dictionary calls them indeterminates, and the same word can serve a question, a relative phrase or an exclamation.\n\nCompare <i>what she saw</i> with <i>who came</i>. In <i>I liked what she saw</i>, the words <i>what she saw</i> tell us what I liked. We can also ask about a person with <i>What person would do that?</i> In <i>who came</i>, it stands for a person, and the sentence asks which one. Words ending in <i>ever</i>, such as <i>whoever</i> and <i>whenever</i>, come from the same set. Degree belongs here too: <i>how tall</i> asks about a point on a scale.",
       "examples": [
         {
           "text": "[what] she saw",
@@ -135,7 +153,7 @@
     },
     "teacher": {
       "summary": "Gives the overarching idea behind <i>wh</i>-words across questions, relatives and exclamatives, and warns they don't form one word category.",
-      "explain": "This dictionary treats <i>who</i>, <i>whom</i>, <i>whose</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i>, plus the <i>-ever</i> series, as one set whose members contribute an open variable restricted to a sort: person, thing, selection, possessor, place, time, reason, manner or degree. The set isn't a CGEL lexical category, because it cross-cuts categories. Interrogative <i>what</i> is a determinative in <i>what size</i> but a pronoun when it heads an NP, as in <i>What did you see?</i>; exclamative <i>what</i> is an adjective; <i>how</i> is adverbial. The same form can occur in <i>what Jo wrote</i> after <i>admire</i> or <i>wonder</i>: after <i>admire</i> it can denote an entity or text, and after <i>wonder</i> it presents an open question. The lexical shape doesn't determine the clause type. This analysis is provisional.",
+      "explain": "This dictionary treats <i>who</i>, <i>whom</i>, <i>whose</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i>, plus the <i>-ever</i> series, as a set of words that can leave a value open. The construction helps limit the possible answers. Compare <i>What did you see?</i> with <i>What person would do that?</i> and <i>Which of the candidates did you interview?</i> The set isn't a CGEL lexical category, because it cross-cuts categories. <i>What</i> is a determinative in every use: it can occur with a noun in <i>what size</i>, independently in an NP in <i>What did you see?</i>, or as a modifier in <i>what a mess</i>. <i>How</i> is adverbial. CGEL instead assigns independent interrogative <i>what</i> to pronoun and exclamative <i>what</i> to adjective. The same form can occur in <i>what Jo wrote</i> after <i>admire</i> or <i>wonder</i>: after <i>admire</i> it can denote an entity or text, and after <i>wonder</i> it presents an open question. The lexical shape doesn't determine the clause type. This analysis is provisional.",
       "terms": "Textbooks sometimes call the interrogative uses <i>wh</i>-words or <i>question words</i>. This dictionary's term for the wider set, which also covers relative and exclamative uses and the <i>-ever</i> series, is indeterminate.",
       "examples": [
         {
@@ -169,7 +187,7 @@
       ],
       "watch_for": [
         "A learner might assume that <i>who</i>, <i>what</i> and <i>how</i> all belong to one word class in CGEL, though this dictionary says the set cross-cuts classes.",
-        "A learner might assume a form such as <i>what</i> has one category in every use, though interrogative <i>what</i> is a determinative in <i>what size</i> and a pronoun in <i>What did you see?</i>"
+        "A learner might assume that because <i>what</i> is a determinative in both <i>what size</i> and <i>What did you see?</i>, it must have the same function in both."
       ],
       "activity": "Give sentences with <i>what</i>, <i>who</i>, <i>where</i> and <i>how</i> in questions, relatives and exclamations. Students sort the uses by clause type and name the kind of thing each word leaves open."
     }
@@ -185,18 +203,18 @@
         "model": "claude-sonnet-5-5"
       },
       "checked": {
-        "date": "2026-11-19",
-        "model": "claude-sonnet-5-5 (resolving checker flags)",
+        "date": "2026-12-13",
+        "model": "codex",
         "result": "fixed",
-        "note": "Fixed: teacher.watch_for no longer presents what size and What did you see? as a change of clause type (both are interrogative; they illustrate category differing by function); teacher.terms now limits wh-word and question word to the interrogative uses and says the dictionary's set is wider; replaced 'the entry' with 'this dictionary'."
+        "note": "Updated category and teaching contrast to Brett’s ruling that what is always a determinative, while distinguishing CGEL’s analysis."
       }
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Indeterminate Word.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/indeterminate-word-001/ (snapshot 2026-11-19, ef810bb).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Indeterminate Word.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/indeterminate-word-001/ (snapshot 2026-12-13, 18805fb).",
   "snapshot": {
-    "date": "2026-11-19",
-    "commit": "ef810bb",
+    "date": "2026-12-13",
+    "commit": "18805fb",
     "dirty_data": false
   }
 }

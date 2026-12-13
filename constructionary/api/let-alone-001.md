@@ -4,7 +4,7 @@
 - pattern: utterance with contrasting focus A + let alone + corresponding focus B; shared material can follow both foci
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/let-alone-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ On the usual negative pattern, the first alternative is easier, smaller, or othe
 ## Related constructions
 
 - Compare: Coordination (`coordination-001`): CGEL treats the connective as a candidate marginal coordinator.
+- Compare: *Not to mention X* (`not-to-mention-addition-001`)
 
 ## Sources
 

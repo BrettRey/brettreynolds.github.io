@@ -4,7 +4,7 @@
 - pattern: VP[would rather + plain infinitival or finite subordinate clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/preference-would-rather-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Expresses preference between actual or imagined alternatives.
 
 ## Related constructions
 
+- Compare: *May or might as well VP* (`modal-as-well-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Irrealis *were* (`irrealis-were-001`)
 

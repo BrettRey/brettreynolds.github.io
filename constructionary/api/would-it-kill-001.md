@@ -1,0 +1,30 @@
+# *Would it kill X to Y?* Reproach
+
+- id: `would-it-kill-001`
+- pattern: would + dummy it + kill + object NP + to-infinitival clause
+- status: provisional analysis; evidence level: unassessed
+- linguist edition: https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
+
+## Meaning 1
+
+Treats an action as something someone could reasonably do and reproaches or presses them for it.
+
+The object can name the addressee or another prospective actor. When it names the addressee, the utterance can also press for the action. The same words allow a literal question about danger in a suitable context.
+
+- *[Would it kill you to send me the revised schedule?] I’ve asked twice.*: Constructed illustration of reproach and an indirect request.
+- *[Would it kill someone to put in a escalator!]*: Published guestbook excerpt with a generic actor. The article and punctuation are as printed.
+- *[Would it kill you to express concern for public health and safety], when you invite them to a public meeting to comment?*: Published public-comment statement. The speaker criticizes what the officials have omitted.
+
+## Related constructions
+
+- Compare: Modal Interrogative Request (`modal-interrogative-request-001`): Both can prompt the addressee to act. The *kill* frame has dummy *it* as Subject and can reproach an absent person.
+- Compare: Subject Extraposition (`subject-extraposition-001`): The infinitival follows a matrix clause with dummy *it*. The characteristic reproach is a use of the recurring *would it kill X to Y* frame.
+
+## Sources
+
+- English Wiktionary. Entries at the revisions linked in the evidence locators., https://en.wiktionary.org/w/index.php?oldid=88123569 (English, sense 1) (discusses; bears on projection)
+
+## Projection
+
+In the reproach use, a defense of the omission or performance of the expected action can address the utterance. The expectation can target someone other than the addressee.

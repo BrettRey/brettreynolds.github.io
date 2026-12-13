@@ -4,7 +4,7 @@
 - pattern: quotation + reporting predicate or reporting predicate + quotation
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/direct-quotation-001/
-- licence: CC BY 4.0; snapshot 2026-11-19 (ef810bb)
+- licence: CC BY 4.0; snapshot 2026-12-13 (18805fb)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Presents words as directly voiced or displayed against a reporting frame.
 
 - Compare: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - Compare: Indirect Speech Report (`indirect-report-001`): *Jo said, “I’m ready”* presents a quotation in the original speaker’s terms. *Jo said that she was ready* reports content from the reporting context.
+- Compare: Echo Rebuke *Don’t X me* (`dont-quote-me-rebuke-001`)
 - Kinds of this: Quotative Inversion (`quotative-inversion-001`)
 
 ## Sources

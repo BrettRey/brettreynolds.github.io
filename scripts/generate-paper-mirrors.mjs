@@ -809,7 +809,7 @@ ${entries}
 
 - [A programme that loses to every alternative](https://philarchive.org/rec/REYAPT-2): PhilArchive preprint, 14 December 2026. How can a rule require us to choose a health programme that it rejects against each rival taken separately?
 
-- [Common Dominators and the Bronfman Objection](https://philarchive.org/rec/REYCDA): PhilArchive preprint, 14 December 2026. When can one coherent forecast improve on an incoherent forecast under two scoring rules at once?
+- [Common Dominators and the Bronfman Objection](https://philarchive.org/rec/REYCDA): PhilArchive preprint, 14 December 2026. When can one coherent forecast improve on an incoherent forecast under two scoring rules at once? [Lean proof](https://github.com/BrettRey/bronfman-lean) · [Zenodo](https://doi.org/10.5281/zenodo.25190458) · [Proof note](https://brettreynolds.ca/bronfman-lean.html)
 
 ${companionEntries ? `${companionEntries}\n` : ""}- [English Constructionary](https://brettreynolds.ca/constructionary/): A dictionary of English constructions in a projectibility-first Construction Grammar framework, following the categories and functions of The Cambridge Grammar of the English Language, in four editions (curious reader, teacher, linguist, child). Usage notes for machines: https://brettreynolds.ca/constructionary/llms.txt. Every entry is available as JSON and Markdown, and the whole dataset as JSONL; YAML source at https://github.com/BrettRey/English-Constructionary (text CC BY 4.0, code MIT).
 

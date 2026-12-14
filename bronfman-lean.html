@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My probabilities for a home win, a draw and an away win add up to .999. Two scoring rules are on the table. For each rule I can revise the forecast and do better whatever happens. Can I make one revision that works for both?">
+  <meta name="author" content="Brett Reynolds">
+  <title>A second proof hiding in a forecast - Brett Reynolds</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style-v3.css">
+</head>
+<body>
+  <h1>A second proof hiding in a forecast</h1>
+  <p class="essay-meta">Brett Reynolds · December 14, 2026</p>
+  <article class="essay-content">
+    <p>My probabilities for a home win, a draw and an away win add up to .999. Two scoring rules are on the table. For each rule I can revise the forecast and do better whatever happens. Can I make one revision that works for both?</p>
+    <p>For the two rules in my paper, even that missing thousandth is enough to expose a disagreement. Every change makes things worse somewhere under at least one rule.</p>
+    <p>In the general proof, I needed to show that as the shortfall shrinks, any revision that avoids a loss must stay close to the starting forecast. The paper does this by imagining a sequence of revisions that stay away and showing that its limit along a subsequence leads to a contradiction.</p>
+    <p>Formalizing the argument in Lean turned up a more direct way. Pick a distance you want to rule out for one of the two fixed probabilities. Moving that far has a positive cost in expected score under the starting belief. The shortfall puts a ceiling on how much cost the revision can absorb. Once the ceiling falls below that cost, the move is ruled out.</p>
+    <p>I’ve kept the shorter argument in the paper. The Lean proof tells you something extra about how small a shortfall will do.</p>
+  </article>
+  <hr>
+  <p><a href="https://philarchive.org/rec/REYCDA">Paper</a> · <a href="https://github.com/BrettRey/bronfman-lean">Lean proof</a> · <a href="https://doi.org/10.5281/zenodo.25190458">Zenodo</a></p>
+  <p><a href="publications.html">← Publications</a></p>
+</body>
+</html>

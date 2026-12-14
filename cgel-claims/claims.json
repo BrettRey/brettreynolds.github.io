@@ -3,8 +3,8 @@
   "author": "Brett Reynolds",
   "url": "https://brettreynolds.ca/cgel-claims/",
   "snapshot": {
-    "date": "2026-12-07",
-    "commit": "90af688",
+    "date": "2026-12-14",
+    "commit": "f8ccc23",
     "dirty_data": false
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
@@ -51,6 +51,10 @@
     {
       "heading": "Editorial assessments",
       "text": "Correction proposes changing a particular claim. Qualification narrows its scope or evidential force. Argument gap identifies an inference the evidence fails to establish. Textual mismatch records incompatible wording or labels across passages. Extension supplies an account or test beyond the description. Production error records a misprint, a display or numbering mistake, or a faulty reference missing from the authors’ errata. Pages refer to the corrected printing used for the audit."
+    },
+    {
+      "heading": "Departures from CGEL’s analyses",
+      "text": "Some entries follow analyses that depart from CGEL’s. The CGEL correctives page on brettreynolds.ca lists them with CGEL’s own analysis and page. A plain-form non-finite clause is what CGEL calls a bare infinitival; only a clause headed by <i>to</i> is called infinitival. <i>We</i>, <i>us</i>, and <i>you</i> are pronouns in every use, and <i>what</i> and <i>which</i> are determinatives in every use. There are no verbless clauses. What CGEL calls a verbless clause is a ⁺ phrase: <i>his back to the wall</i> is a PP⁺, with the PP <i>to the wall</i> as head and the NP <i>his back</i> as external complement, and AdjP⁺ and NP⁺ work the same way. After <i>although</i>, <i>if</i>, and similar prepositions, an AdjP or NP is itself the complement."
     },
     {
       "heading": "Evidence and provenance",
@@ -3222,12 +3226,12 @@
       },
       "claim": "Just four items belong in both categories: <i>what</i>, <i>which</i>, <i>we</i> and <i>you</i>.",
       "evidence_summary": "Page 422 refers to “pronouns <i>what</i> (and <i>whatever</i>)”. Page 356 lists determinative <i>whatever</i>. Ch. 12, p. 1074, gives pronoun and determinative uses of the <i>·ever</i> forms.",
-      "finding": "Add <i>whatever</i> to the count.",
+      "finding": "On CGEL's own terms <i>whatever</i> belongs in the count too. But none of the four listed belongs in both categories: <i>what</i> and <i>which</i> are determinatives in every use (CG-7376), and <i>we</i> and <i>you</i> are pronouns in every use, heading an NP in determiner function before a noun (CG-1684).",
       "semantic_inference": false,
       "condition": "None",
       "internal_tension": true,
       "related": "356. 421. 422. 1074 [20–21]",
-      "proposed_wording": "just five items that belong in both categories: <i>what</i>, <i>whatever</i>, <i>which</i>, <i>we</i>, and <i>you</i>",
+      "proposed_wording": "Treat <i>what</i> and <i>which</i> as determinatives and <i>we</i> and <i>you</i> as pronouns in every use, and drop the count.",
       "inference": "Is the inventory of dual-category items complete?",
       "family": "Nouns, pronouns and word boundaries",
       "evidence": [
@@ -14898,7 +14902,7 @@
           "url": null,
           "locator": "p. 1091 §7.3(f) [39ii]",
           "example": "An unmatched second closing bracket follows the object gap.",
-          "establishes": "Remove the extra closing bracket. One pair delimits the bare infinitival complement.",
+          "establishes": "Remove the extra closing bracket. One pair delimits the plain-form non-finite complement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -14906,7 +14910,7 @@
     },
     {
       "id": "CG-0394",
-      "topic": "The accusative subject generalization has a bare-infinitival exception",
+      "topic": "The accusative subject generalization has an exception in plain-form non-finite clauses",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -14915,7 +14919,7 @@
         "page": "1173–1191"
       },
       "claim": "The overview excludes nominative overt infinitival subjects. Section 1.6 reserves nominative non-finite subjects for gerund-participial supplements.",
-      "finding": "The account of bare infinitivals expressly leaves room for a nominative pronoun in main-clause polar echoes. The case generalization works for the ordinary <i>for</i>-infinitival.",
+      "finding": "CGEL's account of bare infinitivals expressly leaves room for a nominative pronoun in main-clause polar echoes. The case generalization works for the ordinary <i>for</i>-infinitival.",
       "proposed_wording": "State the case rule for the <i>for</i>-infinitival and cross-reference the exceptional echo construction in both places.",
       "related": "p. 1173 [2iv], p. 1187 [52i], p. 1191 §1.6 [64]",
       "semantic_inference": false,
@@ -15125,7 +15129,7 @@
     },
     {
       "id": "CG-0401",
-      "topic": "Passive-only verbs limit the distributional argument about infinitival <i>to</i>",
+      "topic": "Passive-only verbs undercut the argument against verbal <i>to</i>",
       "assessment": "Argument gap",
       "reviewed": false,
       "cgel": {
@@ -15134,8 +15138,8 @@
         "page": "1186–1233"
       },
       "claim": "The argument against verbal <i>to</i> appeals to a generalisation that every verb can head a main clause.",
-      "finding": "The grammar describes <i>repute</i> and <i>rumour</i> as morphologically defective and wholly passive. In its analysis of an expanded passive, these verbs head the embedded bare passive while <i>be</i> heads the matrix clause. These are exceptions on the grammar’s own analysis.",
-      "proposed_wording": "Narrow the distributional argument to the contrast between a VP marker and verbs in general. Keep the independent tests for the analysis of <i>to</i>.",
+      "finding": "The grammar describes <i>repute</i> and <i>rumour</i> as morphologically defective and wholly passive. In its analysis of an expanded passive, these verbs head the embedded bare passive while <i>be</i> heads the matrix clause. These are exceptions on the grammar’s own analysis, so a verb needn’t be able to head a main clause.",
+      "proposed_wording": "Drop the generalization as an argument against verbal <i>to</i>. Defective verbs such as <i>repute</i> and <i>rumour</i> can't head a main clause either, and <i>to</i>, whose only form is the <i>to</i> form, is a highly defective auxiliary verb.",
       "related": "p. 1186 after [50], p. 1233 [34i], Chapter 16 p. 1435 [31]",
       "semantic_inference": false,
       "condition": "Diagnostic only",
@@ -15657,7 +15661,7 @@
     },
     {
       "id": "CG-0419",
-      "topic": "Experiential <i>know</i> has historical simple-preterite attestations with a bare infinitival",
+      "topic": "Experiential <i>know</i> has historical simple-preterite attestations with a plain-form non-finite complement",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -15902,7 +15906,7 @@
     },
     {
       "id": "CG-0427",
-      "topic": "<i>Until</i> and <i>unless</i> also allow certain reduced verbless complements",
+      "topic": "<i>Until</i> and <i>unless</i> also allow certain verbless complements",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -26278,7 +26282,7 @@
     },
     {
       "id": "CG-0719",
-      "topic": "The verbal head generalization applies to headed verbal clauses",
+      "topic": "<i>His back to the wall</i> is a PP⁺, so a verb heads every clause",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -26287,8 +26291,8 @@
         "page": "50–65"
       },
       "claim": "The opening says the verb is the ultimate head of a clause and determines which other elements are licensed.",
-      "finding": "The chapter later presents a verbless clause. The head-verb reasoning applies to verbal clauses and should be restricted accordingly.",
-      "proposed_wording": "Introduce the verbal headed pattern as the usual case and point to verbless clauses as a separate type.",
+      "finding": "The opening says the verb is the ultimate head of a clause, but the chapter later presents <i>his back to the wall</i>, in <i>with his back to the wall</i>, as a verbless clause. That expression is a PP⁺, with the PP <i>to the wall</i> as head and the NP <i>his back</i> as external complement. So every clause does have a verb as its ultimate head.",
+      "proposed_wording": "Keep the generalization, and analyse <i>his back to the wall</i> as a PP⁺, with <i>to the wall</i> as head and <i>his back</i> as external complement.",
       "related": "p. 50 §3, opening, and p. 65 §14 [1v]",
       "semantic_inference": false,
       "condition": "None",
@@ -26301,7 +26305,7 @@
           "url": null,
           "locator": "p. 65 §14 [1v]",
           "example": "<i>with his back to the wall</i>",
-          "establishes": "The example contains a verbless predication.",
+          "establishes": "The example contains a predication with no verb.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -30696,7 +30700,7 @@
         "page": 1067
       },
       "claim": "The explanation for the lack of overt subjects in <i>wh</i> infinitival relatives invokes a general rule that infinitivals allow overt subjects only when introduced by <i>for</i>.",
-      "finding": "The book illustrates overt subjects in two bare infinitival constructions, including a subordinate clause after <i>rather than</i>. The explanation for <i>wh</i> infinitival relatives concerns a narrower class.",
+      "finding": "The book illustrates overt subjects in two plain-form non-finite constructions, including a subordinate clause after <i>rather than</i>. The explanation for <i>wh</i> infinitival relatives concerns a narrower class.",
       "proposed_wording": "State the <i>for</i> requirement for the relevant <i>to</i>-infinitival relatives. In that construction, <i>for</i> and the relative phrase compete for initial position.",
       "related": "p. 1067 §5 [1]–[3], cf. Ch. 14 p. 1187 [52] and CG-0394",
       "semantic_inference": false,
@@ -30710,7 +30714,7 @@
           "url": null,
           "locator": "Ch. 14, p. 1187 §1.4.3 [52ii]",
           "example": "<i>Rather than Kim give the introductory lecture, why don’t you do it yourself?</i>",
-          "establishes": "<i>Kim</i> is the overt subject of the subordinate bare infinitival.",
+          "establishes": "<i>Kim</i> is the overt subject of the subordinate plain-form non-finite clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -32358,7 +32362,7 @@
         "page": 46
       },
       "claim": "The negative [1ib] is said to differ from [1ia] by the marker <i>not</i> and by the addition of semantically empty <i>do</i>.",
-      "finding": "The lexical verb also changes, from preterite <i>referred</i> to plain <i>refer</i>, because tense is now carried by <i>did</i>. The same holds for <i>finished</i> and <i>finish</i> in the interrogative pair. On the analysis of auxiliaries as heads on p. 51, <i>did</i> also heads its own clause, with <i>refer to the report</i> as a bare infinitival complement.",
+      "finding": "The lexical verb also changes, from preterite <i>referred</i> to plain <i>refer</i>, because tense is now carried by <i>did</i>. The same holds for <i>finished</i> and <i>finish</i> in the interrogative pair. On the analysis of auxiliaries as heads on p. 51, <i>did</i> also heads its own clause, with <i>refer to the report</i> as a plain-form non-finite complement.",
       "proposed_wording": "Add that the lexical verb appears in the plain form, with tense carried by <i>do</i>.",
       "related": "p. 46 §2 [1i] and discussion",
       "semantic_inference": false,
@@ -33286,7 +33290,7 @@
     },
     {
       "id": "CG-0918",
-      "topic": "The finite/non-finite split leaves out verbless subordinate clauses",
+      "topic": "The finite/non-finite split is complete once verbless clauses are treated as ⁺ phrases",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -33295,8 +33299,8 @@
         "page": 62
       },
       "claim": "CGEL says subordinate clauses are classified in the first instance as finite vs non-finite.",
-      "finding": "§14 lists verbless clauses alongside the non-finite classes, as in <i>with his back to the wall</i>. They are neither finite nor non-finite in the inflectional sense §14 uses, so the first-level dichotomy leaves them without a place.",
-      "proposed_wording": "Classify subordinate clauses in the first instance as finite, non-finite or verbless. Alternatively, say explicitly that verbless clauses are grouped with the non-finites.",
+      "finding": "§14 lists verbless clauses alongside the non-finite classes, as in <i>with his back to the wall</i>. They are neither finite nor non-finite in the inflectional sense §14 uses, so the first-level dichotomy leaves them without a place. They are ⁺ phrases, not clauses: <i>his back to the wall</i> is a PP⁺, with <i>to the wall</i> as head and <i>his back</i> as external complement. So the dichotomy covers every subordinate clause.",
+      "proposed_wording": "Keep the finite/non-finite dichotomy, and treat CGEL's verbless clauses as ⁺ phrases (AdjP⁺, PP⁺, NP⁺), such as the PP⁺ <i>his back to the wall</i>.",
       "related": "p. 62 §11 opening; p. 65 §14 [1v]",
       "semantic_inference": false,
       "condition": "None",
@@ -35101,7 +35105,7 @@
     },
     {
       "id": "CG-0968",
-      "topic": "Auxiliary do shares the modals' bare-infinitival-only complementation",
+      "topic": "Auxiliary do shares the modals' restriction to plain-form non-finite complements",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -35110,7 +35114,7 @@
         "page": 107
       },
       "claim": "Property (c) says central modals take bare infinitival complements and no other kind. Other verbs with bare infinitivals generally take an NP before the plain form verb.",
-      "finding": "Do-support <i>do</i> takes only a bare infinitival, with no preceding NP, as in <i>He didn't dare obstruct them</i>. So (c) separates modals from lexical verbs but not from auxiliary do. Do is separated only by other properties, such as agreement (<i>does</i>).",
+      "finding": "Do-support <i>do</i> takes only a plain-form non-finite complement, with no preceding NP, as in <i>He didn't dare obstruct them</i>. So (c) separates modals from lexical verbs but not from auxiliary do. Do is separated only by other properties, such as agreement (<i>does</i>).",
       "proposed_wording": "Note that auxiliary do shares (c), and that (c) distinguishes modals from do only in combination with (b).",
       "related": "p. 107 §2.4(c)",
       "semantic_inference": false,
@@ -35124,7 +35128,7 @@
           "url": null,
           "locator": "p. 110 [54] discussion",
           "example": "<i>He didn't dare obstruct them.</i>",
-          "establishes": "Auxiliary do takes a bare infinitival with no preceding NP.",
+          "establishes": "Auxiliary do takes a plain-form non-finite complement with no preceding NP.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -35292,7 +35296,7 @@
         "page": 110
       },
       "claim": "CGEL says auxiliary need and dare are restricted to non-affirmative contexts: negatives, interrogatives and related constructions.",
-      "finding": "<i>I dare say you're right</i> is affirmative, with bare-infinitival dare and no agreement (<i>*He dares say</i>). <i>All you need do is ask</i> has bare-infinitival need in an affirmative fused relative. The text doesn't say whether these are idioms or fall under related constructions.",
+      "finding": "<i>I dare say you're right</i> is affirmative, with <i>dare</i> taking a plain-form non-finite complement and no agreement (<i>*He dares say</i>). <i>All you need do is ask</i> has <i>need</i> with a plain-form non-finite complement in an affirmative fused relative. The text doesn't say whether these are idioms or fall under related constructions.",
       "proposed_wording": "Note <i>dare say</i> and <i>all you need do</i> as fixed affirmative uses, or say which related constructions license them.",
       "related": "p. 110 §2.5.5 [53] and preceding sentence",
       "semantic_inference": false,
@@ -35315,7 +35319,7 @@
           "url": null,
           "locator": "p. 110 §2.5.5",
           "example": "<i>All you need do is ask.</i>",
-          "establishes": "Bare-infinitival need occurs in an affirmative context.",
+          "establishes": "<i>Need</i> with a plain-form non-finite complement occurs in an affirmative context.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -39053,7 +39057,7 @@
         "page": 169
       },
       "claim": "CGEL contrasts <i>I heard a plane pass overhead</i> with <i>I could hear planes passing overhead</i> as dynamic (an achievement) vs stative.",
-      "finding": "The pair also differs in complement form (bare infinitive vs gerund-participle) and in number. CGEL's own tap example suggests the gerund-participial complement contributes the state-like reading, so the modal isn't isolated.",
+      "finding": "The pair also differs in complement form (plain form vs gerund-participle) and in number. CGEL's own tap example suggests the gerund-participial complement contributes the state-like reading, so the modal isn't isolated.",
       "proposed_wording": "Use a minimal pair such as <i>I heard a plane passing overhead</i> vs <i>I could hear a plane passing overhead</i>, and compare <i>I heard a plane pass overhead</i> separately.",
       "related": "p. 169 §8.2, paragraph on experience situations",
       "semantic_inference": true,
@@ -39312,7 +39316,7 @@
       },
       "claim": "CGEL says it is \"not fortuitous\" that the modal auxiliaries take infinitival complements, not gerund-participials. It links this to the association of the infinitival with non-actuality.",
       "finding": "Non-modal <i>do</i> also takes a plain-form complement with actual meaning (<i>He did leave</i>), and so do perception and causative verbs (<i>I saw her leave</i>, <i>They made him go</i>). The text's \"often associated\" is accurate, but these cases undercut the inference to the modals.",
-      "proposed_wording": "Drop the remark, or note that the bare infinitival also follows <i>do</i>, <i>see</i> and <i>make</i> with actual situations. The modals' complement form then can't be read off the non-actuality association.",
+      "proposed_wording": "Drop the remark, or note that plain-form non-finite complements also follow <i>do</i>, <i>see</i>, and <i>make</i> with actual situations. The modals' complement form then can't be read off the non-actuality association.",
       "related": "p. 174 §9.1(c), discussion following [1]",
       "semantic_inference": true,
       "condition": "Sufficient",
@@ -39332,7 +39336,7 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "example": "<i>I saw her leave.</i>",
-          "establishes": "A bare infinitival complement can denote an actual situation.",
+          "establishes": "A plain-form non-finite complement can denote an actual situation.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -40838,7 +40842,7 @@
         "page": 196
       },
       "claim": "CGEL says auxiliary <i>dare</i> is restricted to dynamic modality, meaning roughly \"have the courage\". It adds that in declarative main clauses it is normally negative.",
-      "finding": "The idiom <i>I dare say</i> is an affirmative declarative with auxiliary <i>dare</i> and a bare infinitive. It means roughly \"I suppose\", which is epistemic-like and has nothing to do with courage. The claim that dare has only the dynamic kind of modality doesn't allow for it.",
+      "finding": "The idiom <i>I dare say</i> is an affirmative declarative with auxiliary <i>dare</i> and a plain-form non-finite complement. It means roughly \"I suppose\", which is epistemic-like and has nothing to do with courage. The claim that dare has only the dynamic kind of modality doesn't allow for it.",
       "proposed_wording": "Note <i>I dare say</i> as an idiomatic exception both to the dynamic meaning and to the preference for negative declaratives.",
       "related": "p. 196 §9.7 [45ii] and Dynamic dare",
       "semantic_inference": true,
@@ -61834,7 +61838,7 @@
     },
     {
       "id": "CG-1678",
-      "topic": "Else also follows interrogative and relative pronouns",
+      "topic": "<i>Else</i> also follows interrogative and relative <i>who</i> and <i>what</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -61843,8 +61847,8 @@
         "page": 423
       },
       "claim": "The compound determinatives are said to share with the determiner-heads <i>all</i>, <i>much</i> and <i>little</i> the property of taking <i>else</i> as immediate post-head dependent.",
-      "finding": "The list leaves out pronouns: <i>who else</i>, <i>what else</i>, <i>whoever else</i>. Since p. 424 separates the compounds from pronouns by their freedom with post-head modifiers, the reader should know that <i>else</i> doesn't separate them.",
-      "proposed_wording": "Add that <i>else</i> also follows the interrogative and relative pronouns <i>who</i> and <i>what</i> and their ·ever compounds.",
+      "finding": "The list leaves out <i>who else</i>, <i>what else</i>, and <i>whoever else</i>. Since p. 424 separates the compounds from pronouns by their freedom with post-head modifiers, the reader should know that <i>else</i> doesn't separate them.",
+      "proposed_wording": "Add that <i>else</i> also follows interrogative and relative <i>who</i> and <i>what</i> and their ·ever compounds.",
       "related": "p. 423 §9.6 Else and more; p. 424 Analysis as compound determinatives",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -62052,7 +62056,7 @@
     },
     {
       "id": "CG-1684",
-      "topic": "Determinative we/us also shows nominative–accusative contrast",
+      "topic": "<i>We</i>/<i>us</i> before a noun also shows the nominative–accusative contrast",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -62061,8 +62065,8 @@
         "page": 426
       },
       "claim": "Outside the personal pronouns, the nominative–accusative contrast is said to be found only in interrogative/relative <i>who</i>.",
-      "finding": "On p. 422, <i>we</i> and <i>you</i> before a noun are determinatives, and determinative <i>we</i> alternates with <i>us</i>: <i>We Irish will support him</i>, <i>He'll support us Irish</i>. On CGEL's own analysis the contrast also occurs in a determinative.",
-      "proposed_wording": "Add <i>and the determinative we/us</i> to the parenthesis.",
+      "finding": "On p. 422, <i>we</i> and <i>you</i> before a noun are determinatives, and <i>we</i> there alternates with <i>us</i>: <i>We Irish will support him</i>, <i>He'll support us Irish</i>. So on CGEL's own analysis the contrast also occurs in a determinative. The contrast is evidence that these words are pronouns before a noun too, heading an NP in determiner function, and on that analysis the statement holds as it stands.",
+      "proposed_wording": "Treat <i>we</i>, <i>us</i>, and <i>you</i> before a noun as personal pronouns heading an NP in determiner function, and keep the statement.",
       "related": "p. 426 §10.1.1 after [2]; p. 422 [40iii] and §9.5(b)",
       "semantic_inference": false,
       "condition": "None",
@@ -62083,7 +62087,7 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "example": "<i>He'll support us Irish.</i>",
-          "establishes": "The determinative has an accusative form.",
+          "establishes": "<i>We</i> before a noun has an accusative form, <i>us</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -62162,7 +62166,7 @@
     },
     {
       "id": "CG-1687",
-      "topic": "<i>Else</i> also occurs with fused relative pronouns",
+      "topic": "<i>Else</i> also occurs in fused relatives",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -62171,8 +62175,8 @@
         "page": 430
       },
       "claim": "CGEL says interrogatives take <i>else</i> and emotive modifiers such as <i>on earth</i>. Fused relatives are mentioned only as taking PPs.",
-      "finding": "Fused relative pronouns take <i>else</i> too: <i>Whoever else wants to come is welcome</i>; <i>I'll eat whatever else is left</i>. Limiting <i>else</i> to interrogatives understates the post-head modifiers these pronouns allow.",
-      "proposed_wording": "State that interrogative and fused relative pronouns both take <i>else</i>, with an example such as <i>Whoever else wants to come is welcome</i>.",
+      "finding": "Fused relative <i>whoever</i> and <i>whatever</i> take <i>else</i> too: <i>Whoever else wants to come is welcome</i>; <i>I'll eat whatever else is left</i>. Limiting <i>else</i> to interrogatives understates the post-head modifiers these words allow.",
+      "proposed_wording": "State that interrogative and fused relative words both take <i>else</i>, with an example such as <i>Whoever else wants to come is welcome</i>.",
       "related": "p. 430 §10.2, Post-head dependents (a)",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -62332,7 +62336,7 @@
       },
       "claim": "§11(b) lists <i>about</i> among the adverbs that modify numerals in DP structure. On p. 433 <i>[around ten thousand] copies</i> is a PP in determiner function.",
       "finding": "<i>About</i> and <i>around</i> are interchangeable here (<i>about/around ten thousand copies</i>) but get different categories and structures. The p. 433 argument for PPs rests on <i>between</i> and <i>from</i>, whose complements aren't single numerals, so it doesn't extend to <i>around</i>.",
-      "proposed_wording": "Treat <i>about</i> and <i>around</i> alike, either both as prepositions with a numeral complement or both as modifiers in the DP, or state what distinguishes them.",
+      "proposed_wording": "Treat <i>about</i> and <i>around</i> alike, as prepositions heading a PP in determiner function, with the numeral's DP as complement (<i>[about ten thousand] copies</i>).",
       "related": "p. 431 §11(b); p. 433 'PPs in lieu of DPs'",
       "semantic_inference": false,
       "condition": "None",
@@ -62771,7 +62775,7 @@
     },
     {
       "id": "CG-1702",
-      "topic": "<i>All</i> and <i>both</i> also precede personal determinatives",
+      "topic": "<i>All</i> and <i>both</i> also precede <i>we</i>, <i>us</i>, and <i>you</i> in determiner function",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -62780,8 +62784,8 @@
         "page": 434
       },
       "claim": "CGEL says <i>all</i> and <i>both</i> occur before the definite determiners, listing the definite article, the demonstratives and genitives.",
-      "finding": "They also precede the personal determinatives: <i>all you kids</i>, <i>both us girls</i>, <i>all we teachers</i>. These are definite determiners missing from the list.",
-      "proposed_wording": "Add the personal determinatives <i>we</i> and <i>you</i> to the list, with <i>all you kids</i>.",
+      "finding": "They also precede <i>we</i>, <i>us</i>, and <i>you</i> before a noun: <i>all you kids</i>, <i>both us girls</i>, <i>all we teachers</i>. These are definite determiners missing from the list. Each is a pronoun heading an NP in determiner function, like the genitives on the list; CGEL calls them personal determinatives (§7.2).",
+      "proposed_wording": "Add NPs headed by the pronouns <i>we</i>, <i>us</i>, and <i>you</i> to the list, with <i>all you kids</i>.",
       "related": "p. 434 §12(a) [2]",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -62803,7 +62807,7 @@
           "url": null,
           "locator": "p. 434 §12(a)",
           "example": "<i>All you kids can go outside now.</i>",
-          "establishes": "<i>All</i> precedes a personal determinative.",
+          "establishes": "<i>All</i> precedes <i>you</i> in determiner function.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -64636,8 +64640,8 @@
         "page": "455–459"
       },
       "claim": "Case is introduced as applying in the first instance to a system of inflectional forms of a noun that mark the function of an NP.",
-      "finding": "The chapter assigns case to the personal determinatives <i>we</i> and <i>us</i> (§16.2 heading, [8]). Determinatives aren't nouns, so the definition is narrower than the chapter's own use.",
-      "proposed_wording": "Define case as a system of inflectional forms of nouns and of the personal determinatives that serve to mark the function of an NP.",
+      "finding": "The chapter assigns case to the personal determinatives <i>we</i> and <i>us</i> (§16.2 heading, [8]). Determinatives aren't nouns, so the definition is narrower than the chapter's own use. If <i>we</i> and <i>us</i> before a noun are pronouns, which CGEL counts as nouns, the definition covers them as it stands.",
+      "proposed_wording": "Treat <i>we</i>, <i>us</i>, and <i>you</i> before a noun as personal pronouns in determiner function, so that the definition needs no change.",
       "related": "p. 455 §16.1 definition; p. 458 §16.2; p. 459 [8]",
       "semantic_inference": false,
       "condition": "None",
@@ -64650,7 +64654,7 @@
           "url": null,
           "locator": "p. 459 [8ii]",
           "example": "<i>us kids don't like anything different</i>",
-          "establishes": "Accusative case is assigned to a determinative, not a noun.",
+          "establishes": "CGEL assigns accusative case here to a determinative, not a noun.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -67741,7 +67745,7 @@
     },
     {
       "id": "CG-1838",
-      "topic": "Person in we students comes from the determinative",
+      "topic": "Person in <i>we students</i> comes from <i>we</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -67750,8 +67754,8 @@
         "page": 499
       },
       "claim": "[4] says the subject's person-number classification derives from its head noun.",
-      "finding": "In <i>we students</i> and <i>you students</i> the person comes from the personal determinative, not the head noun (§7.2). It shows in <i>We students pride ourselves on it</i>. Verb form isn't affected, since plural present forms don't vary for person.",
-      "proposed_wording": "Say number derives from the head noun, while person may come from a personal determinative.",
+      "finding": "In <i>we students</i> and <i>you students</i> the person comes from the pronoun in determiner function (CGEL's personal determinative, §7.2), not the head noun. It shows in <i>We students pride ourselves on it</i>. Verb form isn't affected, since plural present forms don't vary for person.",
+      "proposed_wording": "Say number derives from the head noun, while person may come from a pronoun in determiner function.",
       "related": "p. 499 §18.1 [4]; §7.2",
       "semantic_inference": false,
       "condition": "None",
@@ -67773,7 +67777,7 @@
           "url": null,
           "locator": "p. 499",
           "example": "<i>We students pride ourselves on it.</i>",
-          "establishes": "1st person comes from the determinative.",
+          "establishes": "1st person comes from <i>we</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -68575,7 +68579,7 @@
       },
       "claim": "<i>Who</i> and the plural verb in <i>The government are a shambles who don't deserve to be in power</i> [6ii] are attributed to <i>shambles</i> being interpretable as a human collective noun. Gender is not shared between predicative and predicand.",
       "finding": "No evidence is given for a human collective use of <i>shambles</i> outside predicative position. <i>*A shambles who don't deserve power were elected</i> is impossible, so the choice of <i>who</i> appears to be licensed by the predicand, which the section denies.",
-      "proposed_wording": "Give evidence of <i>shambles</i> taking <i>who</i> or plural agreement outside predicative complements. Otherwise, concede that the predicand can affect the choice of relative pronoun here.",
+      "proposed_wording": "Give evidence of <i>shambles</i> taking <i>who</i> or plural agreement outside predicative complements. Otherwise, concede that the predicand can affect the choice of relative word here.",
       "related": "p. 511 §19.1 [6] and p. 512 discussion",
       "semantic_inference": true,
       "condition": "None",
@@ -69789,7 +69793,7 @@
       },
       "claim": "[12] surveys the kinds of NP that can be vocatives; the dependents mentioned include <i>my</i>, <i>old</i>, <i>young</i> and determinative <i>you</i>.",
       "finding": "A key restriction is unstated: the articles don't occur in vocatives (<i>*Thanks, the waiter</i>; <i>*Hello, a doctor</i>). This separates vocatives from NPs in other functions.",
-      "proposed_wording": "Add that vocative NPs don't take <i>the</i> or <i>a</i>, while genitive <i>my</i> and <i>your</i> and determinative <i>you</i> do occur.",
+      "proposed_wording": "Add that vocative NPs don't take <i>the</i> or <i>a</i>, while genitive <i>my</i> and <i>your</i> and <i>you</i> in determiner function do occur.",
       "related": "p. 522 §20.5 [12]; p. 523 discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -79418,7 +79422,7 @@
           "url": null,
           "locator": "p. 643 §5.1(g)",
           "example": "<i>There was nothing to do besides wait.</i>",
-          "establishes": "<i>Besides</i> takes a bare infinitival licensed by the matrix clause.",
+          "establishes": "<i>Besides</i> takes a plain-form non-finite clause licensed by the matrix clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -79458,7 +79462,7 @@
           "url": null,
           "locator": "p. 643 §5.1(g)",
           "example": "?<i>There is nothing we can do excluding be cautious.</i>",
-          "establishes": "<i>Excluding</i> doesn't take a bare infinitival freely.",
+          "establishes": "<i>Excluding</i> doesn't take a plain-form non-finite clause freely.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -89697,7 +89701,7 @@
       },
       "claim": "CGEL says <i>since</i> can take a gerund-participial, 'while' <i>until/till</i> can take a past-participial or a verbless clause.",
       "finding": "<i>Until</i> takes gerund-participials as well: <i>Continue until reaching the junction</i>. The contrast with 'while' implies that it doesn't.",
-      "proposed_wording": "Say that <i>until/till</i> can take a gerund-participial as well as a past-participial or verbless clause.",
+      "proposed_wording": "Say that <i>until/till</i> can take a gerund-participial as well as a past-participial clause or a verbless complement.",
       "related": "p. 708 §7.3 'Realisation of terminal-point duration elements'",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -91577,7 +91581,7 @@
         "page": 737
       },
       "claim": "CGEL says <i>whereas</i> can substitute for <i>although</i> in most cases. It names only meaning-based failures, as in <i>#Sonia doesn't speak French, whereas she grew up in Paris</i>.",
-      "finding": "Substitution also fails for a syntactic reason. <i>Although</i> takes verbless and non-finite clause complements, but <i>whereas</i> takes only finite clauses: <i>Although tired, she kept going</i> but not <i>*Whereas tired, she kept going</i>. So the overlap is narrower than <i>most cases</i> suggests.",
+      "finding": "Substitution also fails for a syntactic reason. <i>Although</i> takes AdjP and NP complements and non-finite clauses, but <i>whereas</i> takes only finite clauses: <i>Although tired, she kept going</i> but not <i>*Whereas tired, she kept going</i>. So the overlap is narrower than <i>most cases</i> suggests.",
       "proposed_wording": "Add that <i>whereas</i>, unlike <i>although</i>, takes only a finite clause complement.",
       "related": "p. 737 §13.3(a) [11i] and discussion",
       "semantic_inference": false,
@@ -91591,7 +91595,7 @@
           "url": null,
           "locator": "p. 737 §13.3(a)",
           "example": "<i>Although tired, she kept going.</i> / <i>*Whereas tired, she kept going.</i>",
-          "establishes": "Whereas, unlike although, rejects a verbless clause complement.",
+          "establishes": "Whereas, unlike although, rejects an AdjP complement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -92829,7 +92833,7 @@
           "url": null,
           "locator": "p. 757",
           "example": "<i>If in doubt, ask the duty officer.</i>",
-          "establishes": "A PP can serve as a reduced protasis.",
+          "establishes": "A PP can serve as a protasis.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -97013,7 +97017,7 @@
       },
       "claim": "The section says imperatives negate uniformly with don't. It concludes that do is required in all cases.",
       "finding": "First-person inclusive imperatives are regularly negated as <i>Let's not argue</i>, with no do. If this not is secondary negation in the complement of let, as in [10vi], the generalization survives. However, the section neither excludes let's-imperatives nor says how they're analysed.",
-      "proposed_wording": "Restrict the generalization to the types in [7], or add that in <i>Let's not argue</i> not negates the bare infinitival complement of let, as in <i>They let me not wear high heels</i>.",
+      "proposed_wording": "Restrict the generalization to the types in [7], or add that in <i>Let's not argue</i> not negates the plain-form non-finite complement of let, as in <i>They let me not wear high heels</i>.",
       "related": "p. 802 §2.2 [7] and (a)",
       "semantic_inference": false,
       "condition": "Necessary",
@@ -97034,7 +97038,7 @@
           "url": null,
           "locator": "p. 803 [10vib]",
           "example": "<i>They let me [not wear high heels].</i>",
-          "establishes": "Not can premodify the bare infinitival complement of let as secondary negation.",
+          "establishes": "Not can premodify the plain-form non-finite complement of let as secondary negation.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -102350,7 +102354,7 @@
     },
     {
       "id": "CG-2728",
-      "topic": "Bare infinitival main-clause open interrogatives are essentially limited to why",
+      "topic": "Plain-form non-finite main-clause open interrogatives are essentially limited to why",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -102359,8 +102363,8 @@
         "page": 856
       },
       "claim": "CGEL says open interrogatives can be infinitival. It illustrates bare <i>Why make such a fuss?</i> and notes that to-infinitivals are also possible.",
-      "finding": "The bare infinitival option is confined to <i>why</i>: <i>Why bother?</i>, <i>Why not ask?</i>, but <i>*Where go now?</i>, <i>*Who invite?</i>. The text presents it as a general option.",
-      "proposed_wording": "Add that bare infinitival main-clause open interrogatives occur only with <i>why</i> (including <i>why not</i>).",
+      "finding": "The plain-form non-finite option is confined to <i>why</i>: <i>Why bother?</i>, <i>Why not ask?</i>, but <i>*Where go now?</i>, <i>*Who invite?</i>. The text presents it as a general option.",
+      "proposed_wording": "Add that plain-form non-finite main-clause open interrogatives occur only with <i>why</i> (including <i>why not</i>).",
       "related": "p. 856 §2 [3iii], [4iv] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -102373,7 +102377,7 @@
           "url": null,
           "locator": "p. 856 [4iv]",
           "example": "<i>Why make such a fuss?</i>",
-          "establishes": "The only bare infinitival example uses why.",
+          "establishes": "The only plain-form non-finite example uses why.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -103185,7 +103189,7 @@
     },
     {
       "id": "CG-2750",
-      "topic": "Bare why-infinitivals need not direct the addressee",
+      "topic": "Plain-form non-finite <i>why</i> interrogatives need not direct the addressee",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -103248,7 +103252,7 @@
           "url": null,
           "locator": "p. 874 [16a]",
           "example": "<i>Why be so soft with them?</i>",
-          "establishes": "The bare infinitival discourages an action, not only suggests one.",
+          "establishes": "The plain-form non-finite clause discourages an action, not only suggests one.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -105544,7 +105548,7 @@
           "url": null,
           "locator": "infinitival question",
           "example": "<i>Why bother?</i> / <i>*How come bother?</i>",
-          "establishes": "How come doesn't occur with a bare infinitival.",
+          "establishes": "How come doesn't occur with a plain-form non-finite clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -107839,7 +107843,7 @@
         "page": 941
       },
       "claim": "Opening the paragraph on 3rd person subjects, CGEL says the preceding interrogatives with directive force \"all have you as subject\".",
-      "finding": "One of those examples, <i>Why accept less?</i>, is a bare infinitival with no subject. Its addressee reading is only understood, so the statement is inaccurate as worded.",
+      "finding": "One of those examples, <i>Why accept less?</i>, is a plain-form non-finite clause with no subject. Its addressee reading is only understood, so the statement is inaccurate as worded.",
       "proposed_wording": "Read \"all have <i>you</i> as overt or understood subject\".",
       "related": "p. 941 §9.6.1(d) and paragraph \"3rd person\"",
       "semantic_inference": false,
@@ -108418,7 +108422,7 @@
         "page": 874
       },
       "claim": "Footnote 8 gives <i>?How leave the matter rest?</i> to show that bare infinitivals with <i>how</i> are of questionable acceptability.",
-      "finding": "<i>Leave the matter rest</i> has <i>leave</i> with a bare infinitival complement in the sense 'let', which dictionaries label nonstandard. Standard English has <i>let the matter rest</i>. The ? may reflect that complement rather than the <i>how</i> construction, so the example doesn't isolate the point.",
+      "finding": "<i>Leave the matter rest</i> has <i>leave</i> with a plain-form non-finite complement in the sense 'let', which dictionaries label nonstandard. Standard English has <i>let the matter rest</i>. The ? may reflect that complement rather than the <i>how</i> construction, so the example doesn't isolate the point.",
       "proposed_wording": "Use an example with standard complementation, such as <i>?How let the matter rest?</i>, or note that the attested example has a nonstandard complement.",
       "related": "p. 874 §4.5 footnote 8",
       "semantic_inference": false,
@@ -108432,7 +108436,7 @@
           "url": null,
           "locator": "standard complementation",
           "example": "<i>How let the matter rest?</i>",
-          "establishes": "Removes the regional leave + bare infinitival so the judgment bears only on how.",
+          "establishes": "Removes the regional leave + plain-form non-finite complement so the judgment bears only on how.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -108441,7 +108445,7 @@
           "url": "https://www.dictionary.com/browse/leave",
           "locator": "verb sense 14 and usage note",
           "example": "Other substitutions of <i>leave</i> for <i>let</i> are generally regarded as nonstandard",
-          "establishes": "<i>Leave</i> + object + bare infinitive meaning 'let' is labelled nonstandard (American sense 14 \"Nonstandard\"; Collins \"not standard\")."
+          "establishes": "<i>Leave</i> + object + plain-form non-finite complement meaning 'let' is labelled nonstandard (American sense 14 \"Nonstandard\"; Collins \"not standard\")."
         },
         {
           "role": "Internal comparison",
@@ -113037,7 +113041,7 @@
         "page": 1011
       },
       "claim": "The text says the other traditional subordinating conjunctions should be analysed as prepositions heading PPs with a content clause as complement.",
-      "finding": "Several of them also take non-finite or verbless clause complements: <i>although tired</i>, <i>if necessary</i>, <i>while waiting</i>. As stated, the sentence describes the items in general but covers only the finite case.",
+      "finding": "Several of them also take non-finite clauses or AdjP complements: <i>while waiting</i>, <i>although tired</i>, <i>if necessary</i>. As stated, the sentence describes the items in general but covers only the finite case.",
       "proposed_wording": "Read: prepositions heading PPs with, in the cases relevant here, a content clause as complement.",
       "related": "p. 1011 §8.1, first paragraph",
       "semantic_inference": false,
@@ -113130,7 +113134,7 @@
         "page": 1013
       },
       "claim": "CGEL says the crucial property of traditional subordinating conjunctions is not that they introduce clauses rather than NPs but that they introduce a particular kind of clause, finite declaratives.",
-      "finding": "Traditional grammar also counts <i>whether</i> and interrogative <i>if</i> as subordinating conjunctions, and <i>though</i>, <i>while</i> and <i>if</i> take verbless clauses (<i>though tired</i>, <i>if necessary</i>). Note 29 on the same page cites <i>although living in London</i>, so the stated property is narrower than the class it describes.",
+      "finding": "Traditional grammar also counts <i>whether</i> and interrogative <i>if</i> as subordinating conjunctions, and <i>though</i>, <i>while</i>, and <i>if</i> take AdjP complements (<i>though tired</i>, <i>if necessary</i>). Note 29 on the same page cites <i>although living in London</i>, so the stated property is narrower than the class it describes.",
       "proposed_wording": "Say that finite declaratives are the characteristic complement of the P-class items at issue (<i>before</i>, <i>after</i>, <i>since</i>), and point to note 29 for the non-finite cases.",
       "related": "p. 1013 §8.1(a), text before [5] and note 29",
       "semantic_inference": false,
@@ -113153,7 +113157,7 @@
           "url": null,
           "locator": "p. 1013 §8.1",
           "example": "<i>though tired</i>; <i>if necessary</i>; <i>I wonder whether it's ready</i>",
-          "establishes": "Traditional subordinating conjunctions also introduce verbless and interrogative clauses.",
+          "establishes": "Traditional subordinating conjunctions also introduce AdjPs and interrogative clauses.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -113312,7 +113316,7 @@
         "page": 1017
       },
       "claim": "Example [18ib] reads <i>The bank manager is be congratulated on this initiative.</i>",
-      "finding": "The infinitival marker <i>to</i> is missing. [18ia] has <i>is to be congratulated</i>.",
+      "finding": "<i>To</i> is missing. [18ia] has <i>is to be congratulated</i>.",
       "proposed_wording": "Read <i>The bank manager is to be congratulated on this initiative.</i>",
       "related": "p. 1017 §8.2(c) [18ib]",
       "semantic_inference": false,
@@ -115014,7 +115018,7 @@
         "page": 1044
       },
       "claim": "For [26v], CGEL says the upward percolation involves three steps: vii (<i>which remarks</i>), i (<i>of which remarks</i>) and ii (the whole NP).",
-      "finding": "[26v] contains two coordinated relative phrases. Only <i>neither of which remarks</i> has determinative <i>which</i>. <i>Both of which</i> has pronoun <i>which</i> and involves only Types i and ii.",
+      "finding": "[26v] contains two coordinated relative phrases. Only <i>neither of which remarks</i> has <i>which</i> with a following noun. In <i>both of which</i>, <i>which</i> has no head noun, and only Types i and ii are involved.",
       "proposed_wording": "Say that the three steps apply to <i>neither of which remarks</i>, while <i>both of which</i> has just the two steps i and ii.",
       "related": "p. 1044 §3.2.6 [26v] and final paragraph",
       "semantic_inference": false,
@@ -115028,7 +115032,7 @@
           "url": null,
           "locator": "p. 1044 [26v]",
           "example": "<i>but both of which should be clearly heard by the audience</i>",
-          "establishes": "The second relative phrase has pronoun <i>which</i> with no head noun, so its percolation is i + ii only.",
+          "establishes": "The second relative phrase has <i>which</i> with no head noun, so its percolation is i + ii only.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -115761,7 +115765,7 @@
       },
       "claim": "CGEL explains [7i] by saying that <i>no candidate</i> has no reference, so there is no referent for the relative pronoun <i>who</i>.",
       "finding": "Supplementary <i>which</i> readily takes non-referring antecedents, such as the predicative NP in <i>He's a genius, which his brother isn't</i>, and the clause in [5]. So lack of a referent can't by itself block a supplementary relative. The explanation needs to say what quantified NPs with <i>no</i> fail to supply that predicative NPs and clauses do.",
-      "proposed_wording": "Restate the condition: the relative pronoun takes up the content of the anchor, and a negatively quantified NP provides no individual or set for <i>who</i> to pick up. Contrast it with predicative and clausal anchors.",
+      "proposed_wording": "Restate the condition: the relative word takes up the content of the anchor, and a negatively quantified NP provides no individual or set for <i>who</i> to pick up. Contrast it with predicative and clausal anchors.",
       "related": "p. 1062 §4.1 Analysis, Quantification with no, any, every; p. 1060 [5], [7i]",
       "semantic_inference": true,
       "condition": "Necessary",
@@ -115774,7 +115778,7 @@
           "url": null,
           "locator": "p. 1060 [5]",
           "example": "<i>He said he’d drafted the report, which I knew to be untrue.</i>",
-          "establishes": "A supplementary relative pronoun takes a clausal antecedent, which isn't a referring NP.",
+          "establishes": "Supplementary relative <i>which</i> takes a clausal antecedent, which isn't a referring NP.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -116644,7 +116648,7 @@
         "page": "1074–1077"
       },
       "claim": "Table [20] gives fused <i>what</i> as non-personal, contrasting with personal <i>who</i>, as in interrogatives.",
-      "finding": "In pseudo-clefts the value of fused <i>what</i> is freely a person: <i>What we need is a good plumber</i>, <i>What I saw was a man</i>. Page 1077 excludes <i>who</i> from the pseudo-cleft, so <i>what</i> is the only fused pronoun available there, whatever the value.",
+      "finding": "In pseudo-clefts the value of fused <i>what</i> is freely a person: <i>What we need is a good plumber</i>, <i>What I saw was a man</i>. Page 1077 excludes <i>who</i> from the pseudo-cleft, so <i>what</i> is the only fused relative word available there, whatever the value.",
       "proposed_wording": "Add that in the pseudo-cleft fused <i>what</i> can introduce a person as value, since <i>who</i> is excluded from that construction.",
       "related": "p. 1074 §6.4 [20]; p. 1077 [29i] and discussion",
       "semantic_inference": true,
@@ -120248,7 +120252,7 @@
       },
       "claim": "CGEL describes use (b) of <i>rather</i>, with the meaning \"in preference\", as taking a bare infinitival after <i>rather than</i>, as in [21].",
       "finding": "The same meaning and placement occur with gerund-participials, as in <i>Many of them went to jail rather than paying the fine</i> and <i>Rather than talking about it, let's do it</i>. These lack the parallel coordinate that use (c) requires, so they belong with (b).",
-      "proposed_wording": "Extend use (b) to gerund-participial complements. Say whether they share the obligatory, adjacent <i>than</i> complement of the bare infinitival type.",
+      "proposed_wording": "Extend use (b) to gerund-participial complements. Say whether they share the obligatory, adjacent <i>than</i> complement of the plain-form non-finite type.",
       "related": "p. 1128 §4.2(b) [21] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -120261,7 +120265,7 @@
           "url": null,
           "locator": "p. 1128 [21i]",
           "example": "<i>Many of them went to jail rather than pay the fine.</i>",
-          "establishes": "CGEL's use (b) is given with a bare infinitival only.",
+          "establishes": "CGEL's use (b) is given with a plain-form non-finite clause only.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -121159,7 +121163,7 @@
         "page": 1139
       },
       "claim": "Footnote 25 rejects the traditional analysis of <i>as</i> as a relative pronoun. The grounds are that comparatives allow more reduction than relatives and allow inversion.",
-      "finding": "A direct test of pronoun status is available. A relative pronoun can be pied-piped with a preposition but <i>as</i> can't: <i>the same hotel at which we stayed</i> vs <i>*the same hotel at as we stayed</i>. The test bears on pronoun status only, since relative <i>that</i> fails it too.",
+      "finding": "A direct test is available. Relative <i>which</i> can be pied-piped with a preposition but <i>as</i> can't: <i>the same hotel at which we stayed</i> vs <i>*the same hotel at as we stayed</i>. The test separates <i>as</i> only from the <i>wh</i> relative words, since relative <i>that</i> fails it too.",
       "proposed_wording": "Add to fn 25 that <i>as</i>, unlike relative <i>which</i>, can't be fronted with a preposition: <i>*the same hotel at as we stayed</i>.",
       "related": "p. 1139 §5.1 fn 25 and [6]",
       "semantic_inference": false,
@@ -121172,7 +121176,7 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "example": "<i>the same hotel at which we stayed</i> / *<i>the same hotel at as we stayed</i>",
-          "establishes": "As can't be pied-piped, unlike a relative pronoun.",
+          "establishes": "<i>As</i> can't be pied-piped, unlike relative <i>which</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -122221,7 +122225,7 @@
     },
     {
       "id": "CG-3248",
-      "topic": "<i>If</i> also takes verbless clause complements",
+      "topic": "<i>If</i> also takes verbless complements",
       "assessment": "Correction",
       "reviewed": false,
       "cgel": {
@@ -122230,7 +122234,7 @@
         "page": 1153
       },
       "claim": "CGEL says a further difference between <i>as if</i>/<i>though</i> and <i>if</i> is that the former can take a subjectless infinitival or verbless clause as complement.",
-      "finding": "<i>If</i> takes verbless clauses too: <i>if necessary</i>, <i>if possible</i>, <i>if in doubt</i>. Only the infinitival complement ([44i–iii]) distinguishes <i>as if</i>/<i>though</i> from <i>if</i>; the verbless case [44iv] doesn't.",
+      "finding": "<i>If</i> takes verbless complements too: <i>if necessary</i>, <i>if possible</i>, <i>if in doubt</i>. Only the infinitival complement ([44i–iii]) distinguishes <i>as if</i>/<i>though</i> from <i>if</i>; the verbless case [44iv] doesn't.",
       "proposed_wording": "Restate the difference as the infinitival complement only, and note that <i>if</i> shares the verbless pattern of [44iv].",
       "related": "p. 1153 §5.5 'As if/though with infinitival and verbless complement' [44]",
       "semantic_inference": false,
@@ -122253,7 +122257,7 @@
           "url": null,
           "locator": "constructed",
           "example": "<i>Call me if necessary. If in doubt, ask.</i>",
-          "establishes": "If takes verbless clause complements as well.",
+          "establishes": "If takes verbless complements as well.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -123595,7 +123599,7 @@
       },
       "claim": "[2v] calls <i>for</i> \"the infinitival subordinator\", and [2i] calls <i>to</i> \"the VP subordinator\".",
       "finding": "The chapter outline titles §1.4.1 \"The clause subordinator <i>for</i>\" and §1.4.2 \"The infinitival subordinator <i>to</i>\". So \"infinitival subordinator\" names <i>for</i> in [2v] but <i>to</i> in §1.4.2, and <i>to</i> also gets a second label in [2i].",
-      "proposed_wording": "In [2v] call <i>for</i> the clause subordinator. Use one label for <i>to</i> throughout, matching the §1.4.2 heading.",
+      "proposed_wording": "In [2v] call <i>for</i> the clause subordinator. Treat <i>to</i> as an auxiliary verb, with no subordinator label.",
       "related": "p. 1173 §1.1 [2i], [2v]; p. 1171 outline §§1.4.1–1.4.2",
       "semantic_inference": false,
       "condition": "None",
@@ -123888,7 +123892,7 @@
           "url": null,
           "locator": "p. 1174 paragraph after [4]",
           "example": "“these include the modal auxiliaries and supportive <i>do</i>”",
-          "establishes": "Supportive <i>do</i> takes a bare-infinitival complement.",
+          "establishes": "Supportive <i>do</i> takes a plain-form non-finite complement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -124105,7 +124109,7 @@
         "page": 1182
       },
       "claim": "CGEL lists accusative pronoun subjects after for ([34]) as a syntactic reflection of the prepositional source of for.",
-      "finding": "Accusative is also the usual informal case for subjects of non-finites that have no for, as in bare-infinitival <i>Me tell a lie!</i> and gerund-participial <i>him leaving</i>. So [34] shows what for-less non-finites show anyway, and it doesn't single out a prepositional source.",
+      "finding": "Accusative is also the usual informal case for subjects of non-finites that have no for, as in plain-form non-finite <i>Me tell a lie!</i> and gerund-participial <i>him leaving</i>. So [34] shows what for-less non-finites show anyway, and it doesn't single out a prepositional source.",
       "proposed_wording": "Present accusative case as compatible with the prepositional source rather than as evidence for it, or compare it with non-finites that lack for.",
       "related": "p. 1182 §1.4.1(a) [34]; p. 1187 §1.4.3 [52i] and discussion",
       "semantic_inference": false,
@@ -124501,7 +124505,7 @@
           "url": null,
           "locator": "p. 1187 §1.4.3",
           "example": "“These lack both the VP subordinator <i>to</i> and the clause subordinator <i>for</i>.”",
-          "establishes": "Bare infinitivals are defined by lacking to.",
+          "establishes": "CGEL defines bare infinitivals by their lack of <i>to</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -124510,7 +124514,7 @@
           "url": null,
           "locator": "p. 1172 outline §5.6.2",
           "example": "“The minor form-types: bare infinitivals and past-participials”",
-          "establishes": "Bare infinitivals count as a separate form-type.",
+          "establishes": "CGEL counts bare infinitivals as a separate form-type.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -125424,7 +125428,7 @@
         "page": 1203
       },
       "claim": "Note 21 says that in <i>I'll help wash up</i> it is a matter of helping some unspecified person(s).",
-      "finding": "<i>Help</i> with a bare infinitival and no object can mean contributing to an outcome with no helpee at all: <i>This tool helps remove rust</i>, <i>The scheme will help reduce costs</i>. The gloss fits the note's example but not the construction generally.",
+      "finding": "<i>Help</i> with a plain-form non-finite complement and no object can mean contributing to an outcome with no helpee at all: <i>This tool helps remove rust</i>, <i>The scheme will help reduce costs</i>. The gloss fits the note's example but not the construction generally.",
       "proposed_wording": "Say that the objectless construction either involves unspecified helpees or means contributing to the outcome.",
       "related": "p. 1203 note 21",
       "semantic_inference": true,
@@ -129720,7 +129724,7 @@
         "page": 1259
       },
       "claim": "CGEL says the nouns in [10i] are derived from, or homonymous with, verbs of matching sense that take the same complementation.",
-      "finding": "<i>Will</i> doesn't fit. Modal <i>will</i> takes a bare infinitival, and lexical <i>will</i> takes the complex construction (<i>She willed him to live</i>). But <i>the will to live</i> has a simple to-infinitival with no current verbal counterpart (<i>*She willed to live</i>).",
+      "finding": "<i>Will</i> doesn't fit. Modal <i>will</i> takes a plain-form non-finite complement, and lexical <i>will</i> takes the complex construction (<i>She willed him to live</i>). But <i>the will to live</i> has a simple to-infinitival with no current verbal counterpart (<i>*She willed to live</i>).",
       "proposed_wording": "Move <i>will</i> to [10iii].",
       "related": "p. 1259 §8.2 [10i] and following paragraph",
       "semantic_inference": false,
@@ -129991,7 +129995,7 @@
     },
     {
       "id": "CG-3452",
-      "topic": "The bare infinitival after exceptive but isn't tied to do nothing",
+      "topic": "The plain-form non-finite clause after exceptive but isn't tied to do nothing",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -130014,7 +130018,7 @@
           "url": null,
           "locator": "p. 1263 [26i]",
           "example": "<i>He'll do anything but apologise.</i>",
-          "establishes": "Do + anything also licenses the bare infinitival.",
+          "establishes": "Do + anything also licenses the plain-form non-finite clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -130041,7 +130045,7 @@
       },
       "claim": "CGEL stars <i>He likes nothing but waste people's time</i> and says the gerund-participial <i>wasting</i> is needed. It explains [26iv] by noting that <i>want</i> takes a to-infinitival itself.",
       "finding": "<i>Like</i> also takes a to-infinitival (<i>He likes to waste people's time</i>). By the reasoning given for <i>want</i>, <i>He likes nothing but to waste people's time</i> should be admissible, and the comparative <i>He likes nothing better than to waste people's time</i> is common. The gerund-participial is one option, not the only one.",
-      "proposed_wording": "Say that the bare infinitival is excluded here and that a gerund-participial or, as with <i>want</i>, a to-infinitival is used instead.",
+      "proposed_wording": "Say that a plain-form non-finite clause is excluded here and that a gerund-participial or, as with <i>want</i>, a to-infinitival is used instead.",
       "related": "p. 1263 §8.4(a) [26i], [26iv] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -130094,7 +130098,7 @@
           "url": null,
           "locator": "p. 1263 [26i]",
           "example": "<i>He'll do anything, including lie to the police.</i>",
-          "establishes": "Including takes a bare infinitival licensed by the matrix do construction.",
+          "establishes": "Including takes a plain-form non-finite clause licensed by the matrix do construction.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -130142,7 +130146,7 @@
     },
     {
       "id": "CG-3456",
-      "topic": "The bare infinitival in [6iic] is licensed by do",
+      "topic": "The plain-form non-finite clause in [6iic] is licensed by do",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -130151,8 +130155,8 @@
         "page": 1266
       },
       "claim": "Of the content-specifying supplements in [6ii], CGEL says they are sanctioned semantically rather than lexically licensed, noting that <i>hobby</i> doesn't license gerund-participials.",
-      "finding": "Semantic sanction explains why there's a supplement, but not why [6iic] has the bare infinitival <i>call in the police</i>. That form depends on <i>do</i> in the anchor, as in <i>What we did was call in the police</i> and as with <i>do nothing but</i> in [26i].",
-      "proposed_wording": "Note that the bare infinitival in [6iic] is licensed by <i>do</i> in the anchor <i>thing to do</i>, as in [26i], so its form is not fixed by meaning alone.",
+      "finding": "Semantic sanction explains why there's a supplement, but not why [6iic] has the plain-form non-finite clause <i>call in the police</i>. That form depends on <i>do</i> in the anchor, as in <i>What we did was call in the police</i> and as with <i>do nothing but</i> in [26i].",
+      "proposed_wording": "Note that the plain-form non-finite clause in [6iic] is licensed by <i>do</i> in the anchor <i>thing to do</i>, as in [26i], so its form is not fixed by meaning alone.",
       "related": "p. 1266 §9 [6iic] and discussion; p. 1263 §8.4 [26i]",
       "semantic_inference": false,
       "condition": "None",
@@ -130165,7 +130169,7 @@
           "url": null,
           "locator": "p. 1266 [6iic]",
           "example": "<i>There was only one thing to do: call in the police.</i>",
-          "establishes": "The supplement is a bare infinitival following an anchor containing do.",
+          "establishes": "The supplement is a plain-form non-finite clause following an anchor containing do.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -130174,7 +130178,7 @@
           "url": null,
           "locator": "p. 1263 [26i]",
           "example": "<i>He does nothing but/save/except waste people's time.</i>",
-          "establishes": "Do in the matrix licenses a bare infinitival elsewhere in the chapter.",
+          "establishes": "Do in the matrix licenses a plain-form non-finite clause elsewhere in the chapter.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -131088,7 +131092,7 @@
         "page": 1244
       },
       "claim": "CGEL lists the catenatives taking bare infinitivals as the Class 1 A auxiliaries, the sensory perception verbs, <i>have</i>, <i>let</i> and <i>make</i>, plus <i>ought</i>, <i>dare</i>2, <i>know</i> and <i>help</i>.",
-      "finding": "Colloquial <i>Go see who it is</i> and <i>Come help me</i> are well established, associated especially with AmE, and limited to plain forms (<i>*He goes see</i>), but the list omits them. §4.4 (p. 1225) treats the <i>go</i> construction, though it calls it specific to <i>go</i>, and the index gives <i>go</i> only as 1 Di and <i>come</i> as 1 Bii and 1 Di. Literary <i>bid</i> takes a bare infinitival: <i>She bade him enter</i>, <i>He bade them sit down</i>. <i>Bid</i> is absent from both this list and the index.",
+      "finding": "Colloquial <i>Go see who it is</i> and <i>Come help me</i> are well established, associated especially with AmE, and limited to plain forms (<i>*He goes see</i>), but the list omits them. §4.4 (p. 1225) treats the <i>go</i> construction, though it calls it specific to <i>go</i>, and the index gives <i>go</i> only as 1 Di and <i>come</i> as 1 Bii and 1 Di. Literary <i>bid</i> takes a plain-form non-finite complement: <i>She bade him enter</i>, <i>He bade them sit down</i>. <i>Bid</i> is absent from both this list and the index.",
       "proposed_wording": "Cross-refer from the bare-infinitival list to the <i>go</i> construction in §4.4, and extend that treatment to <i>come</i>, with the restriction to plain forms. Add <i>bid</i>, marked literary or archaic, to the list and the classification.",
       "related": "p. 1244 §5.6.2, Bare infinitivals, opening paragraph; p. 1244 §5.6.2, opening paragraph; pp. 1239–1240 §5.5 index",
       "semantic_inference": false,
@@ -131127,7 +131131,7 @@
           "url": null,
           "locator": "p. 1244 §5.6.2",
           "example": "<i>She bade him enter.</i>",
-          "establishes": "Bid takes a bare infinitival complement.",
+          "establishes": "Bid takes a plain-form non-finite complement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -131872,7 +131876,7 @@
           "url": null,
           "locator": "adjunct clause",
           "example": "<i>the report which I filed without reading</i>",
-          "establishes": "Even an adjunct can contain a gap linked to the relative pronoun.",
+          "establishes": "Even an adjunct can contain a gap linked to relative <i>which</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -131920,7 +131924,7 @@
         "page": 1292
       },
       "claim": "The text says that since the two clauses in [9iic] are related by subordination, <i>which</i> needn't have a role in each.",
-      "finding": "Without a comma after <i>subordination</i>, the mentioned word <i>which</i> reads as a relative pronoun modifying <i>subordination</i>, and the sentence loses its main clause.",
+      "finding": "Without a comma after <i>subordination</i>, the mentioned word <i>which</i> reads as a relative word introducing a clause that modifies <i>subordination</i>, and the sentence loses its main clause.",
       "proposed_wording": "Read \"but since they are related by subordination, <i>which</i> does not have to have a role in each\".",
       "related": "p. 1292 §2.1(e), discussion of [9iic]",
       "semantic_inference": false,
@@ -143733,7 +143737,7 @@
       },
       "claim": "Any NP not explicitly marked as 1st person by <i>I</i> or <i>we</i> or as 2nd person by <i>you</i> is said to be 3rd person.",
       "finding": "Relative <i>who</i> with a 1st or 2nd person antecedent takes 1st or 2nd person agreement, as in <i>I, who am your friend</i> and <i>It is you who are to blame</i>. It isn't 3rd person, though it isn't <i>I</i>, <i>we</i> or <i>you</i>.",
-      "proposed_wording": "Add an exception for relative pronouns, which take the person of their antecedent.",
+      "proposed_wording": "Add an exception for relative <i>who</i>, whose person is that of its antecedent.",
       "related": "p. 1464 §2.1, first paragraph",
       "semantic_inference": false,
       "condition": "Sufficient",
@@ -147907,7 +147911,7 @@
       },
       "claim": "CGEL says plain-form <i>do</i> occurs after modal auxiliaries, as in [16iii], or after infinitival <i>to</i>.",
       "finding": "[16iv] <i>I didn’t do then</i> is labelled plain form, and p. 1524 says pro-form <i>do</i> combines there with supportive <i>do</i>. That environment is missing from the list on p. 1525.",
-      "proposed_wording": "Read: occurs after modal auxiliaries, as in [16iii], after supportive <i>do</i>, as in [16iv], or after infinitival <i>to</i>.",
+      "proposed_wording": "Read: occurs after modal auxiliaries, as in [16iii], after supportive <i>do</i>, as in [16iv], or after <i>to</i>.",
       "related": "p. 1525 §7.2, discussion of secondary forms; p. 1524 [16iv]",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -148394,7 +148398,7 @@
     },
     {
       "id": "CG-3934",
-      "topic": "VP relativisation with general agentive do needs no relative pronoun",
+      "topic": "VP relativisation with general agentive do needs no relative word",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -148403,8 +148407,8 @@
         "page": 1533
       },
       "claim": "CGEL says the general agentive verb <i>do</i> combines with interrogative or relative pronouns to permit questioning or relativisation of a VP, as in [50].",
-      "finding": "[50iii] <i>There are several things [we ought to do]</i> has no relative pronoun. It's a non-wh relative with a gap after <i>do</i>, so the statement doesn't cover its own example.",
-      "proposed_wording": "Say that the verb combines with interrogative or relative pronouns, or occurs in relatives with a gap, to permit questioning or relativisation of a VP.",
+      "finding": "[50iii] <i>There are several things [we ought to do]</i> has no relative word. It's a non-wh relative with a gap after <i>do</i>, so the statement doesn't cover its own example.",
+      "proposed_wording": "Say that the verb combines with interrogative or relative words, or occurs in relatives with a gap, to permit questioning or relativisation of a VP.",
       "related": "p. 1533 §7.6 [50] and preceding text",
       "semantic_inference": false,
       "condition": "None",
@@ -148417,7 +148421,7 @@
           "url": null,
           "locator": "p. 1533 [50iii]",
           "example": "<i>There are several things [we ought to do].</i>",
-          "establishes": "The integrated relative example contains no relative pronoun.",
+          "establishes": "The integrated relative example contains no relative word.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -153854,7 +153858,7 @@
         "page": 1617
       },
       "claim": "CGEL says that because <i>to</i> is incorporated the complement is a bare infinitival. It says that for the same reason the compounds enter only the simple catenative construction.",
-      "finding": "Incorporating <i>to</i> doesn't by itself rule out an object before a bare infinitival, as <i>They helped Kim win</i> shows. [12iib] shows the exclusion holds even when <i>want</i> and <i>to</i> are adjacent. The text explains it by saying the compound licenses only a subjectless bare infinitival, which restates the restriction.",
+      "finding": "Incorporating <i>to</i> doesn't by itself rule out an object before a plain-form non-finite complement, as <i>They helped Kim win</i> shows. [12iib] shows the exclusion holds even when <i>want</i> and <i>to</i> are adjacent. The text explains it by saying the compound licenses only a subjectless bare infinitival, which restates the restriction.",
       "proposed_wording": "Present the single-complement restriction as a lexical property of the compounds, supported by [12], not as a consequence of incorporation.",
       "related": "p. 1617 §6.3 discussion before and after [12]",
       "semantic_inference": false,
@@ -153877,7 +153881,7 @@
           "url": null,
           "locator": "p. 1617 §6.3",
           "example": "<i>They helped Kim win.</i>",
-          "establishes": "A bare infinitival complement doesn't in itself exclude a preceding object.",
+          "establishes": "A plain-form non-finite complement doesn't in itself exclude a preceding object.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -157959,7 +157963,7 @@
         "page": 1608
       },
       "claim": "Class 4e says four of the modal auxiliaries have preterite forms, all highly irregular.",
-      "finding": "Chapter 3 (p. 110) analyses <i>dared</i> as the regular preterite of modal <i>dare</i>, as in <i>He dared not obstruct them</i>, with no do-support and a bare infinitive. So it isn't true that only four modals have preterites; what's true is that four have irregular ones.",
+      "finding": "Chapter 3 (p. 110) analyses <i>dared</i> as the regular preterite of modal <i>dare</i>, as in <i>He dared not obstruct them</i>, with no do-support and a plain-form non-finite complement. So it isn't true that only four modals have preterites; what's true is that four have irregular ones.",
       "proposed_wording": "Say that four of the modals have irregular preterite forms, with a cross-reference to p. 110 on regular <i>dared</i>.",
       "related": "p. 1608 §5.3.4 Class 4e [58]",
       "semantic_inference": false,
@@ -179592,7 +179596,7 @@
         "page": 83
       },
       "claim": "CGEL motivates the compound term <i>gerund-participle</i> partly by saying that it and the past participle have in common that they head expressions modifying nouns.",
-      "finding": "Plain-form verbs also head noun modifiers, in infinitival clauses such as <i>a man to watch</i> and <i>the time to leave</i>. So the property as stated doesn't link the two participles in particular.",
+      "finding": "Plain-form verbs also occur in noun modifiers, within infinitival clauses such as <i>a man to watch</i> and <i>the time to leave</i>. So the property as stated doesn't link the two participles in particular.",
       "proposed_wording": "State the property that only the participles share, such as heading prenominal modifiers (<i>the sleeping child</i>, <i>the stolen car</i>, but not <i>*the to sleep child</i>), or acknowledge that infinitivals also modify nouns.",
       "related": "p. 83 §1.4, paragraph following the box on gerund and present participle",
       "semantic_inference": false,
@@ -179606,7 +179610,7 @@
           "url": null,
           "locator": "p. 83 §1.4",
           "example": "<i>a man to watch</i>; <i>the time to leave</i>",
-          "establishes": "Infinitival clauses headed by a plain-form verb also modify nouns.",
+          "establishes": "Infinitival clauses containing a plain-form verb also modify nouns.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -179632,7 +179636,7 @@
         "page": "84–85"
       },
       "claim": "CGEL supports a distinct plain present tense form by noting that it contrasts in tense with the preterite (b) and alternates with 3rd singular <i>takes</i> (c), while the plain form does neither.",
-      "finding": "The alternative CGEL rejects already says present <i>take</i> is a further use of the plain form. Points (b) and (c) show this use differs from the imperative, subjunctive and infinitival uses, which the alternative grants, so they don't distinguish a separate form. Only (a), the contrast with <i>be</i>, bears on the form.",
+      "finding": "The alternative CGEL rejects already says present <i>take</i> is a further use of the plain form. Points (b) and (c) show this use differs from the imperative, subjunctive, and non-finite uses, which the alternative grants, so they don't distinguish a separate form. Only (a), the contrast with <i>be</i>, bears on the form.",
       "proposed_wording": "Present (b) and (c) as showing that the present-tense use differs from the plain-form constructions, and rest the claim of a distinct form on (a) and principle [5i].",
       "related": "p. 84 §1.6, box on syncretism (a)–(c), [27]; p. 85 (c)",
       "semantic_inference": false,
@@ -183057,7 +183061,7 @@
       },
       "claim": "CGEL says historical change has more or less eliminated mood from the verb's inflection, leaving irrealis <i>were</i>. It concludes that the main mood system is \"therefore\" analytic.",
       "finding": "Two pages later the plain form is said to be commonly used with a modal sense, in the imperative and mandative constructions. The introduction doesn't explain why these uses aren't inflectional mood, so the \"therefore\" skips a step.",
-      "proposed_wording": "Add that the plain form isn't counted as a mood inflection because the same form serves imperative, subjunctive and infinitival constructions (§1.8.2), so its modal sense comes from the constructions.",
+      "proposed_wording": "Add that the plain form isn't counted as a mood inflection because the same form serves imperative, subjunctive, and plain-form non-finite constructions (§1.8.2), so its modal sense comes from the constructions.",
       "related": "p. 172 §9, introductory paragraph; p. 174 §9.1(c)",
       "semantic_inference": false,
       "condition": "None",
@@ -183974,7 +183978,7 @@
     },
     {
       "id": "CG-4833",
-      "topic": "Perception could allows a single actualised event with a bare infinitive",
+      "topic": "Perception could allows a single actualised event with a plain-form non-finite complement",
       "assessment": "Correction",
       "reviewed": false,
       "cgel": {
@@ -183983,7 +183987,7 @@
         "page": 197
       },
       "claim": "CGEL says imperfective <i>rattling</i> in [47vi] can't be replaced by perfective <i>rattle</i>. It stars <i>Last night I could hear the clock strike two</i>.",
-      "finding": "With perception verbs, <i>could</i> plus a bare infinitive is widely acceptable for a single actualised event: <i>Last night I could hear the clock strike two</i>; <i>We could see him cross the road</i>; <i>I could feel my heart sink</i>. The ∗ is too strong for perception <i>could</i>.",
+      "finding": "With perception verbs, <i>could</i> with a plain-form non-finite complement is widely acceptable for a single actualised event: <i>Last night I could hear the clock strike two</i>; <i>We could see him cross the road</i>; <i>I could feel my heart sink</i>. The ∗ is too strong for perception <i>could</i>.",
       "proposed_wording": "Remove the ∗ from <i>could hear the clock strike two</i>, or mark it %. Note that actualised-ability <i>could</i> with perception verbs is largely exempt from the restriction.",
       "related": "p. 197 §9.8.1 [47vi], [48] and discussion",
       "semantic_inference": false,
@@ -192719,18 +192723,18 @@
     },
     {
       "id": "CG-5061",
-      "topic": "Last and next co-occur with this, unlike determinatives",
-      "assessment": "Qualification",
+      "topic": "<i>Last</i> and <i>next</i> are adjectives in <i>last week</i> and <i>next year</i>, not determinatives",
+      "assessment": "Argument gap",
       "reviewed": false,
       "cgel": {
         "chapter": 5,
         "section": "4",
         "page": 356
       },
-      "claim": "Footnote 16 suggests including last and next among determinatives as used in <i>last week</i>, <i>next year</i>, where they contrast with this.",
-      "finding": "Last and next occur after this: <i>This next two miles</i> and <i>This last fifty bars</i> in [71], and in temporal deixis <i>this last week</i>, <i>these next few days</i>. This co-occurrence suggests modifier function, and the footnote gives no test separating the two uses.",
-      "proposed_wording": "Give a test that distinguishes determinative last in <i>last week</i> from modifier last in <i>this last week</i>, or drop the suggestion.",
-      "related": "p. 356 §4 n. 16; p. 354 [71iii–iv]",
+      "claim": "Footnote 16 says: “We might also include <i>last</i> and <i>next</i> as used in temporal deictic expressions such as <i>last week</i>, <i>next year</i>, etc., where they contrast with the central determinative <i>this</i>.”",
+      "finding": "The footnote's grounds are the contrast with <i>this</i> and the missing article, and neither needs a determinative. CGEL's own <i>tomorrow evening</i> contrasts with <i>this morning</i> but has a plain NP as determiner (p. 357). CGEL also allows bare singular count nouns for familiar occasions, as with meals in <i>at lunch</i> (p. 410). An adjective in modifier function, in a construction that licenses the temporal NP without a determiner, covers the same facts and keeps <i>next</i> and <i>last</i> continuous with their adjective uses, as in <i>this next two miles</i> (p. 354 [71iii]). The licence is specific to these words (<i>Next week will be difficult</i>, <i>*Following week will be difficult</i>) and holds in subject, complement and adjunct positions. The construction isn't only deictic, since <i>next day</i> is non-deictic (p. 698).",
+      "proposed_wording": "Analyse <i>next</i> and <i>last</i> in <i>next week</i> and <i>last year</i> as adjectives in modifier function, in a construction that licenses a temporal NP without a determiner. Note that an adjective in determiner function remains possible, since no diagnostic yet separates the two.",
+      "related": "p. 356 §4 n. 16; p. 357; p. 354 [71iii]; p. 410 §8.5; p. 698",
       "semantic_inference": false,
       "condition": "Diagnostic only",
       "internal_tension": false,
@@ -192740,18 +192744,45 @@
           "role": "Internal comparison",
           "source": "CGEL, ninth printing (2016)",
           "url": null,
+          "locator": "p. 357",
+          "example": "<i>Sunday morning</i>, <i>tomorrow evening</i>",
+          "establishes": "A plain NP in determiner function contrasts with <i>this</i> in <i>this morning</i>, so contrast with <i>this</i> doesn't require a determinative.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 410 [20iv] and discussion",
+          "example": "<i>We had lunch on the terrace.</i>",
+          "establishes": "CGEL already allows a bare singular count noun for a familiar occasion, including a time of day in <i>at/by dinner</i>.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
           "locator": "p. 354 [71iii]",
           "example": "<i>This next two miles isn't going to be difficult.</i>",
-          "establishes": "Next co-occurs with the determinative this.",
+          "establishes": "<i>Next</i> is a modifier after the determinative <i>this</i>.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 698",
+          "example": "<i>next day</i>",
+          "establishes": "<i>Next</i> with a temporal noun isn't confined to deixis.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
           "role": "Constructed control",
-          "source": "Full extraction pass, 4 December 2026",
+          "source": "Author's analysis, 14 December 2026",
           "url": null,
-          "locator": "p. 356 n. 16",
-          "example": "<i>this last week</i>",
-          "establishes": "Last co-occurs with this in a temporal deictic expression.",
+          "locator": "Constructed",
+          "example": "<i>Next week will be difficult.</i> <i>*Following week will be difficult.</i>",
+          "establishes": "The licence for the bare NP is specific to <i>next</i> and <i>last</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -194523,7 +194554,7 @@
     },
     {
       "id": "CG-5113",
-      "topic": "Predicative pronoun what applies to persons",
+      "topic": "Predicative <i>what</i> applies to persons",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -194546,7 +194577,7 @@
           "url": null,
           "locator": "predicative complement",
           "example": "<i>What is she? – A surgeon.</i> / <i>What are you, a man or a mouse?</i>",
-          "establishes": "Pronoun <i>what</i> occurs with a personal predicand when it is predicative.",
+          "establishes": "<i>What</i> occurs with a personal predicand when it is predicative.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -214057,7 +214088,7 @@
     },
     {
       "id": "CG-5627",
-      "topic": "Albeit takes more than verbless clauses",
+      "topic": "Albeit takes more than verbless complements",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -214067,7 +214098,7 @@
       },
       "claim": "CGEL says albeit is restricted to formal style “and takes only a verbless clause as complement”, as in [9v].",
       "finding": "Albeit also takes a finite clause with that, as in <i>albeit that the evidence was thin</i>, and gerund-participials, as in <i>The two studies agreed, albeit using different methods.</i>",
-      "proposed_wording": "Say that albeit takes mainly verbless clauses but also gerund-participials and finite clauses with that.",
+      "proposed_wording": "Say that albeit takes mainly verbless complements but also gerund-participials and finite clauses with that.",
       "related": "p. 736 §13.2 [9v] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -219826,7 +219857,7 @@
       },
       "claim": "CGEL says imperatives are normally restricted to main clauses. Footnote 1 treats imperatives in examples like <i>because don’t forget…</i> as marginal and says their internal structure remains like that of a main clause.",
       "finding": "Supplementary relatives like <i>I enclose a form, which please complete and return</i> have imperative form, with <i>please</i> and no subject. They also begin with relative <i>which</i>, which only subordinate clauses have. So the footnote's claim about main-clause internal structure doesn't cover them.",
-      "proposed_wording": "Add imperative supplementary relatives to footnote 1 as a second marginal type. Note that the relative pronoun makes their internal structure subordinate.",
+      "proposed_wording": "Add imperative supplementary relatives to footnote 1 as a second marginal type. Note that relative <i>which</i> makes their internal structure subordinate.",
       "related": "p. 854 §1 footnote 1",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -229776,7 +229807,7 @@
         "page": 1076
       },
       "claim": "CGEL says the ·ever construction may be reduced to the relative phrase plus an adjectival predicative complement or a past participle, as in [26].",
-      "finding": "The same sequences occur without a relative word: <i>any way possible</i>, <i>the best way possible</i>, <i>if possible</i>, <i>if needed</i>. There <i>possible</i> is a postpositive dependent or part of a verbless clause, not what is left of a reduced relative. Treating [26] as reduced fused relatives needs an argument that separates them from these.",
+      "finding": "The same sequences occur without a relative word: <i>any way possible</i>, <i>the best way possible</i>, <i>if possible</i>, <i>if needed</i>. There <i>possible</i> is a postpositive dependent or the complement of <i>if</i>, not what is left of a reduced relative. Treating [26] as reduced fused relatives needs an argument that separates them from these.",
       "proposed_wording": "Analyse <i>whatever way possible</i> like <i>any way possible</i>, with postpositive <i>possible</i>, and <i>wherever needed</i> like <i>if needed</i>, unless a test shows a reduced relative clause.",
       "related": "p. 1076 §6.4 [26] and preceding sentence",
       "semantic_inference": false,
@@ -230279,7 +230310,7 @@
         "page": 1091
       },
       "claim": "Note 25 stars an attested <i>that</i>-relative in which <i>they</i> stands in place of a gap. It supports the ban on resumptive pronouns in English from the inadmissibility of <i>words or terms which you may not understand them</i>.",
-      "finding": "In the test, <i>them</i> occurs alongside the overt relative pronoun <i>which</i>, so one role is expressed twice. The attested case has no relative word. The test also puts the pronoun in object position of a simple clause, while the attested <i>they</i> is subject inside an embedded open interrogative. The simpler example doesn't show that the attested construction is ungrammatical.",
+      "finding": "In the test, <i>them</i> occurs alongside the overt relative word <i>which</i>, so one role is expressed twice. The attested case has no relative word. The test also puts the pronoun in object position of a simple clause, while the attested <i>they</i> is subject inside an embedded open interrogative. The simpler example doesn't show that the attested construction is ungrammatical.",
       "proposed_wording": "Test with a matched <i>that</i>-relative, <i>words or terms that you may not understand them</i>, and with a pronoun in the same embedded position as the attested <i>they</i>.",
       "related": "p. 1091 note 25",
       "semantic_inference": false,
@@ -231476,7 +231507,7 @@
         "page": 1115
       },
       "claim": "CGEL lists <i>including</i>, <i>excluding</i>, <i>except</i> and <i>save</i> as prepositions that take a range of complement types similar to the range after <i>than</i>/<i>as</i>.",
-      "finding": "Exceptive <i>but</i> belongs on this list and gives a clear case of external licensing. In <i>He did nothing but complain</i>, the bare infinitival is licensed by <i>do</i>. With <i>want</i>, the <i>to</i>-infinitival is needed: <i>He wanted nothing but to complain</i>, not <i>*He wanted nothing but complain</i>.",
+      "finding": "Exceptive <i>but</i> belongs on this list and gives a clear case of external licensing. In <i>He did nothing but complain</i>, the plain-form non-finite clause is licensed by <i>do</i>. With <i>want</i>, the <i>to</i>-infinitival is needed: <i>He wanted nothing but to complain</i>, not <i>*He wanted nothing but complain</i>.",
       "proposed_wording": "Add <i>but</i> to the list. Cite <i>He did nothing but complain</i>, where the form of the complement is licensed by <i>do</i>.",
       "related": "p. 1115 §2.2, paragraph after footnote reference 10",
       "semantic_inference": false,
@@ -231490,7 +231521,7 @@
           "url": null,
           "locator": "constructed",
           "example": "<i>He did nothing but complain</i> / <i>He wanted nothing but to complain</i> / <i>*He wanted nothing but complain</i>",
-          "establishes": "The form of the infinitival after <i>but</i> depends on the matrix verb.",
+          "establishes": "The form of the non-finite clause after <i>but</i> depends on the matrix verb.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -231885,7 +231916,7 @@
           "url": null,
           "locator": "p. 1128 [22ii]",
           "example": "<i>Things like that would increase rather than be done away with.</i>",
-          "establishes": "Use (c) pairs a bare infinitival after <i>rather than</i> with one before it, as <i>watch</i> pairs with <i>read</i> in [24ii].",
+          "establishes": "Use (c) pairs a plain-form non-finite clause after <i>rather than</i> with one before it, as <i>watch</i> pairs with <i>read</i> in [24ii].",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -232222,7 +232253,7 @@
     },
     {
       "id": "CG-6101",
-      "topic": "Come doesn't show that the as complement is bare infinitival",
+      "topic": "Come doesn't show that the as complement is a plain-form non-finite clause",
       "assessment": "Argument gap",
       "reviewed": false,
       "cgel": {
@@ -232231,7 +232262,7 @@
         "page": 1135
       },
       "claim": "The <i>as well</i> of [37ii] is said to allow a comparative complement of <i>as</i> + bare infinitival, as in <i>We might as well have stayed at home as come here</i>.",
-      "finding": "<i>Come</i> is also a past participle. After <i>have stayed</i> the complement could be <i>as (have) come here</i> with <i>have</i> understood, so the example doesn't establish the bare infinitival.",
+      "finding": "<i>Come</i> is also a past participle. After <i>have stayed</i> the complement could be <i>as (have) come here</i> with <i>have</i> understood, so the example doesn't establish the plain-form non-finite clause.",
       "proposed_wording": "Use a verb whose plain form and past participle differ, and state which form occurs: <i>We might as well have stayed at home as go there</i> or <i>as gone there</i>.",
       "related": "p. 1135 §4.5(e) discussion of [37ii]",
       "semantic_inference": false,
@@ -232254,7 +232285,7 @@
           "url": null,
           "locator": "p. 1135",
           "example": "<i>We might as well have stayed at home as go there.</i> / <i>We might as well have stayed at home as gone there.</i>",
-          "establishes": "Which of these occurs settles whether the complement is a bare infinitival.",
+          "establishes": "Which of these occurs settles whether the complement is a plain-form non-finite clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -236758,7 +236789,7 @@
         "page": 1227
       },
       "claim": "CGEL lists the modal idioms in Class 1A [6] as <i>had better</i> and <i>would rather</i>.",
-      "finding": "<i>Had best</i>, <i>would sooner</i> and <i>would as soon</i> also take bare infinitivals and pattern with these idioms: <i>You'd best leave now</i>; <i>I'd sooner stay here</i>. They aren't listed.",
+      "finding": "<i>Had best</i>, <i>would sooner</i> and <i>would as soon</i> also take plain-form non-finite complements and pattern with these idioms: <i>You'd best leave now</i>; <i>I'd sooner stay here</i>. They aren't listed.",
       "proposed_wording": "Add <i>had best</i>, <i>would sooner</i> and <i>would as soon</i> to [6], or say the idioms given are representative.",
       "related": "p. 1227 §5.2 [6]",
       "semantic_inference": false,
@@ -236771,7 +236802,7 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "example": "<i>You'd best leave now.</i> / <i>I'd sooner stay here.</i>",
-          "establishes": "These idioms take a bare infinitival like <i>had better</i> and <i>would rather</i>.",
+          "establishes": "These idioms take a plain-form non-finite complement like <i>had better</i> and <i>would rather</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -237412,7 +237443,7 @@
         "page": 1236
       },
       "claim": "CGEL says the [42] verbs, together with <i>smell</i>, are the verbs of sensory perception.",
-      "finding": "<i>Sense</i> takes a bare infinitival in the same way: <i>She sensed him stiffen beside her</i>. <i>Perceive</i> does too, in literary style: <i>He perceived her enter the room</i>. The statement presents the list as complete.",
+      "finding": "<i>Sense</i> takes a plain-form non-finite complement in the same way: <i>She sensed him stiffen beside her</i>. <i>Perceive</i> does too, in literary style: <i>He perceived her enter the room</i>. The statement presents the list as complete.",
       "proposed_wording": "Add <i>sense</i> and <i>perceive</i> to [42], or say the verbs listed are the main verbs of sensory perception.",
       "related": "p. 1236 §5.4 Class 3Bii [42] and discussion",
       "semantic_inference": false,
@@ -237426,7 +237457,7 @@
           "url": null,
           "locator": "sense with bare infinitival",
           "example": "<i>She sensed him stiffen beside her.</i>",
-          "establishes": "Sense takes the bare-infinitival perception complement.",
+          "establishes": "Sense takes the plain-form non-finite perception complement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -237444,7 +237475,7 @@
       },
       "claim": "[42] marks <i>overhear</i> with a parenthesised B. CGEL says such verbs take a to-infinitival as well as a bare infinitival.",
       "finding": "The active to-infinitival with <i>overhear</i> is bad: <i>*We overheard him to say that</i>. Only the passive occurs: <i>He was overheard to say that</i>. That's the pattern [35] describes for <i>make</i>, where B applies only in the active.",
-      "proposed_wording": "Mark <i>overhear</i> like <i>make</i>: bare infinitival in the active, to-infinitival only in the passive.",
+      "proposed_wording": "Mark <i>overhear</i> like <i>make</i>: plain-form non-finite in the active, to-infinitival only in the passive.",
       "related": "p. 1236 §5.4 [42] and discussion; p. 1234 [35]",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -237483,7 +237514,7 @@
         "page": 1237
       },
       "claim": "The parenthesis in “the verbs of cognition/saying (Class 3 Aii)” equates Class 3 Aii with cognition and saying verbs, which favour a matrix passive and be in the subordinate clause.",
-      "finding": "The index puts causative and permissive verbs in 3 Aii too: cause, enable, allow, permit, order, let, make. Let and make take bare infinitivals, and p. 1244 says let doesn't passivise with an infinitival complement. These verbs don't share the pattern the sentence attributes to the class.",
+      "finding": "The index puts causative and permissive verbs in 3 Aii too: cause, enable, allow, permit, order, let, make. Let and make take plain-form non-finite complements, and p. 1244 says let doesn't passivise with an infinitival complement. These verbs don't share the pattern the sentence attributes to the class.",
       "proposed_wording": "Read “like the verbs of cognition/saying in Class 3 Aii”, so that these verbs are presented as one subgroup of the class.",
       "related": "p. 1237 §5.4, opening paragraph",
       "semantic_inference": false,
@@ -238764,7 +238795,7 @@
     },
     {
       "id": "CG-6278",
-      "topic": "Cannot but takes a bare infinitival without help",
+      "topic": "Cannot but takes a plain-form non-finite clause without help",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -238796,7 +238827,7 @@
           "url": null,
           "locator": "p. 1263 §8.4(a)",
           "example": "<i>I cannot but admire his courage.</i>",
-          "establishes": "The bare infinitival occurs after negated can + but without help.",
+          "establishes": "The plain-form non-finite clause occurs after negated can + but without help.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -238844,7 +238875,7 @@
     },
     {
       "id": "CG-6280",
-      "topic": "Rather than takes a bare infinitival without matrix would rather",
+      "topic": "Rather than takes a plain-form non-finite clause without matrix would rather",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -238853,8 +238884,8 @@
         "page": 1263
       },
       "claim": "CGEL says the infinitival after <i>than</i> in [27i] is permitted because the matrix <i>would rather</i> licenses a complement of the same form.",
-      "finding": "<i>Rather than</i> takes a bare infinitival with no such matrix: <i>Rather than wait, he walked home</i>; <i>She resigned rather than accept the cut</i>. Matrix licensing doesn't explain these.",
-      "proposed_wording": "Note that <i>rather than</i> also takes bare infinitivals independently of the matrix, and say what licenses them.",
+      "finding": "<i>Rather than</i> takes a plain-form non-finite clause with no such matrix: <i>Rather than wait, he walked home</i>; <i>She resigned rather than accept the cut</i>. Matrix licensing doesn't explain these.",
+      "proposed_wording": "Note that <i>rather than</i> also takes plain-form non-finite clauses independently of the matrix, and say what licenses them.",
       "related": "p. 1263 §8.4(b) [27i] and discussion",
       "semantic_inference": false,
       "condition": "Necessary",
@@ -238876,7 +238907,7 @@
           "url": null,
           "locator": "p. 1263 §8.4(b)",
           "example": "<i>Rather than wait, he walked home.</i>",
-          "establishes": "A bare infinitival after than with no licensing matrix.",
+          "establishes": "A plain-form non-finite clause after than with no licensing matrix.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -239035,7 +239066,7 @@
     },
     {
       "id": "CG-6285",
-      "topic": "Albeit belongs among the prepositions taking reduced complements",
+      "topic": "Albeit belongs among the prepositions taking verbless complements",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -239044,8 +239075,8 @@
         "page": 1267
       },
       "claim": "CGEL lists in [3] the items that allow a reduced verbless complement: <i>although</i>, <i>as if</i>, <i>as though</i>, <i>if</i>, <i>once</i>, <i>though</i>, <i>when</i>, <i>whenever</i>, <i>while</i>, <i>whilst</i>.",
-      "finding": "<i>Albeit</i> takes reduced verbless complements and hardly anything else: <i>a modest, albeit real, gain</i>; <i>albeit reluctantly</i>. It's missing from the list.",
-      "proposed_wording": "Add <i>albeit</i> to [3], noting that it occurs almost only with reduced complements.",
+      "finding": "<i>Albeit</i> takes verbless complements and hardly anything else: <i>a modest, albeit real, gain</i>; <i>albeit reluctantly</i>. It's missing from the list.",
+      "proposed_wording": "Add <i>albeit</i> to [3], noting that it occurs almost only with verbless complements.",
       "related": "p. 1267 §10(b) [2]–[3]",
       "semantic_inference": false,
       "condition": "None",
@@ -239058,7 +239089,7 @@
           "url": null,
           "locator": "p. 1267 [2i]",
           "example": "<i>Although no longer a minister, she continued to exercise great power.</i>",
-          "establishes": "The reduced pattern that albeit shares.",
+          "establishes": "The verbless pattern that albeit shares.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -239637,7 +239668,7 @@
     },
     {
       "id": "CG-6299",
-      "topic": "<i>Help</i> with a bare infinitival also varies regionally and over time",
+      "topic": "<i>Help</i> with a plain-form non-finite complement also varies regionally and over time",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -239646,8 +239677,8 @@
         "page": 1244
       },
       "claim": "CGEL frames variation in <i>to</i> with <i>help</i> as a semantic matter of direct versus indirect assistance, and doubts how widely the judgement is shared.",
-      "finding": "The choice also varies by region and period. The bare infinitival is more frequent than the to-infinitival in both AmE and BrE, AmE prefers it especially strongly, and BrE has followed the American rise in <i>to</i>-omission with some delay.",
-      "proposed_wording": "Independently of any semantic contrast, the bare infinitival after <i>help</i> is the more frequent variant in both AmE and BrE. AmE prefers it especially strongly, and BrE has followed the American increase with some delay.",
+      "finding": "The choice also varies by region and period. The plain-form non-finite complement is more frequent than the to-infinitival in both AmE and BrE, AmE prefers it especially strongly, and BrE has followed the American rise in <i>to</i>-omission with some delay.",
+      "proposed_wording": "Independently of any semantic contrast, the plain-form non-finite complement after <i>help</i> is the more frequent variant in both AmE and BrE. AmE prefers it especially strongly, and BrE has followed the American increase with some delay.",
       "related": "p. 1244 §5.6.2 [59] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -239660,7 +239691,7 @@
           "url": "https://levshina.github.io/docs/Levshina2018_help_Glossa.pdf",
           "locator": "pp. 1–2, §1",
           "example": "American English has a particularly strong preference for the variant without <i>to</i>, although the bare infinitive is more common than the <i>to</i>-infinitive in both British and American varieties",
-          "establishes": "The bare infinitival after help predominates in AmE, citing Biber et al. 1999: 735. Citing Rohdenburg 2009 and Mair 2002, the paper adds that British usage followed the American increase in to-omission with some delay."
+          "establishes": "The plain-form non-finite complement after help predominates in AmE, citing Biber et al. 1999: 735. Citing Rohdenburg 2009 and Mair 2002, the paper adds that British usage followed the American increase in to-omission with some delay."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-claims/CG-6299/"
@@ -240286,8 +240317,8 @@
         "page": 1292
       },
       "claim": "CGEL says that for the same reason <i>which</i> can't itself coordinate with a non-relative NP. It illustrates this with <i>I blame Kim, who and Pat invited them</i> and the interrogative <i>Who and Pat invited them?</i>",
-      "finding": "Both examples use <i>who</i>, not <i>which</i>, so they don't illustrate the claim as worded. The point is about relative and interrogative pronouns generally.",
-      "proposed_wording": "Read “For the same reason a relative pronoun cannot itself coordinate with a non-relative NP”.",
+      "finding": "Both examples use <i>who</i>, not <i>which</i>, so they don't illustrate the claim as worded. The point is about relative and interrogative words generally.",
+      "proposed_wording": "Read “For the same reason a relative word cannot itself coordinate with a non-relative NP”.",
       "related": "p. 1292 §2.1(e), discussion after [9]",
       "semantic_inference": false,
       "condition": "None",
@@ -247906,7 +247937,7 @@
           "url": null,
           "locator": "p. 1442 [53ii]",
           "example": "<i>We watched the old building be demolished.</i>",
-          "establishes": "Bare-infinitival passive <i>be</i> after a perception verb is acceptable for many speakers.",
+          "establishes": "Passive <i>be</i> heading a plain-form non-finite complement of a perception verb is acceptable for many speakers.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -267979,7 +268010,7 @@
         "page": 65
       },
       "claim": "CGEL says to-infinitivals containing an overt subject are introduced by <i>for</i>, which it treats as a clause subordinator comparable to <i>that</i>.",
-      "finding": "The <i>with</i> construction takes a to-infinitival with an overt subject and no <i>for</i>: <i>With Kim to look after the children, we can go out</i>. This parallels the verbless clause in [1v], <i>with his back to the wall</i>. The exclamatory <i>Him to be promoted? Never!</i> also has an overt subject without <i>for</i>.",
+      "finding": "The <i>with</i> construction takes a to-infinitival with an overt subject and no <i>for</i>: <i>With Kim to look after the children, we can go out</i>. This parallels [1v], <i>with his back to the wall</i>, where <i>with</i> takes a PP⁺ with <i>his back</i> as external complement. The exclamatory <i>Him to be promoted? Never!</i> also has an overt subject without <i>for</i>.",
       "proposed_wording": "Say that to-infinitivals with an overt subject are usually introduced by <i>for</i>, and note the <i>with</i> construction (<i>With Kim to look after the children</i>) as a case without it.",
       "related": "p. 65 §14, paragraph after the hollow clauses; cf. [1v]",
       "semantic_inference": false,
@@ -267993,7 +268024,7 @@
           "url": null,
           "locator": "p. 65 [1v]",
           "example": "<i>He was standing with his back to the wall.</i>",
-          "establishes": "<i>With</i> takes a clause with an overt subject and no subordinator.",
+          "establishes": "<i>With</i> takes a PP⁺ with an NP as external complement, and no subordinator.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -272435,7 +272466,7 @@
     },
     {
       "id": "CG-7164",
-      "topic": "Verbless clauses with a predicative also occur as subordinate clauses",
+      "topic": "AdjP⁺s like <i>Ed quite competent</i> also occur in subordinate positions",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -272444,8 +272475,8 @@
         "page": 217
       },
       "claim": "Footnote 2 notes a minor clause construction in which a predicative combines directly with the subject in a verbless clause, as in <i>Ed quite competent?</i>.",
-      "finding": "The footnote cites only the main-clause interrogative type. A predicative also combines directly with a subject in subordinate verbless clauses, as in <i>With Ed quite competent, we relaxed</i> and <i>Ed ill, we stayed home</i>. These cases also bear on the small-clause analysis mentioned in footnote 5.",
-      "proposed_wording": "Add subordinate examples such as <i>With Ed quite competent, we relaxed</i>. Cross-refer to the treatment of subordinate verbless clauses.",
+      "finding": "The footnote cites only the main-clause interrogative type. A predicative also combines directly with an NP in subordinate positions, as in <i>With Ed quite competent, we relaxed</i> and <i>Ed ill, we stayed home</i>. These, like <i>Ed quite competent?</i>, are AdjP⁺s with <i>Ed</i> as external complement, not verbless clauses. These cases also bear on the small-clause analysis mentioned in footnote 5.",
+      "proposed_wording": "Add subordinate examples such as <i>With Ed quite competent, we relaxed</i>. Cross-refer to the treatment of verbless clauses in Ch. 14 §10.",
       "related": "p. 217 §1.1 footnote 2; p. 218 footnote 5",
       "semantic_inference": false,
       "condition": "None",
@@ -272458,7 +272489,7 @@
           "url": null,
           "locator": "constructed",
           "example": "<i>With Ed quite competent, we relaxed.</i>",
-          "establishes": "A predicative combines directly with a subject in a subordinate verbless clause.",
+          "establishes": "A predicative combines directly with an NP in a subordinate AdjP⁺.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -281894,7 +281925,7 @@
         "page": 464
       },
       "claim": "Contrasting <i>who</i> with the personal pronouns, CGEL says style differences in the personal pronouns have nominative as formal and accusative as informal.",
-      "finding": "This holds for non-coordinate alternations but not for the coordinations and determinative <i>we</i> just discussed. In accusative positions the coordinate nominative of [23i] is common in speech while the accusative is the prescribed form. [25ii] <i>as you and I</i> is said not to be stylistically restricted, and [20ii–iii] <i>for we workers</i> are called hypercorrections.",
+      "finding": "This holds for non-coordinate alternations but not for the coordinations and <i>we</i> before a noun just discussed. In accusative positions the coordinate nominative of [23i] is common in speech while the accusative is the prescribed form. [25ii] <i>as you and I</i> is said not to be stylistically restricted, and [20ii–iii] <i>for we workers</i> are called hypercorrections.",
       "proposed_wording": "Restrict the statement to non-coordinate personal pronouns, or note that coordinate nominatives in accusative positions don't mark formal style.",
       "related": "p. 464 §16.2.3 opening paragraph",
       "semantic_inference": false,
@@ -283640,7 +283671,7 @@
     },
     {
       "id": "CG-7458",
-      "topic": "Determinative you also takes approving nouns",
+      "topic": "<i>You</i> in determiner function also takes approving nouns",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -283649,8 +283680,8 @@
         "page": 523
       },
       "claim": "Derogatory terms are said to be commonly accompanied by determinative <i>you</i>, as in <i>you stupid bastard</i>.",
-      "finding": "The same construction occurs with approving or affectionate nouns: <i>you lucky devil</i>, <i>you angel</i>, <i>you genius</i>. Determinative <i>you</i> goes with evaluative nouns generally, not just derogatory ones.",
-      "proposed_wording": "Say that determinative <i>you</i> accompanies evaluative terms, derogatory or approving.",
+      "finding": "The same construction occurs with approving or affectionate nouns: <i>you lucky devil</i>, <i>you angel</i>, <i>you genius</i>. <i>You</i> in this use goes with evaluative nouns generally, not just derogatory ones.",
+      "proposed_wording": "Say that <i>you</i> before a noun accompanies evaluative terms, derogatory or approving.",
       "related": "p. 523 §20.5 discussion of [12vii–viii]",
       "semantic_inference": true,
       "condition": "Distributional restriction",
@@ -283672,7 +283703,7 @@
           "url": null,
           "locator": "p. 523",
           "example": "<i>You lucky devil!</i> / <i>Thanks, you angel.</i>",
-          "establishes": "Determinative you with approving or affectionate nouns.",
+          "establishes": "<i>You</i> before approving or affectionate nouns.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -289522,7 +289553,7 @@
         "page": 661
       },
       "claim": "CGEL derives the meanings of with from accompaniment and covers with in the complementation of verbs, nouns and adjectives.",
-      "finding": "The survey doesn't mention with heading absolute adjuncts whose complement is a verbless or non-finite clause: <i>With the children at school, we can relax</i>; <i>With prices rising, we'll have to cut back</i>; <i>what with all the noise</i>. This grammaticised use isn't a simple extension of accompaniment.",
+      "finding": "The survey doesn't mention with heading absolute adjuncts whose complement is a ⁺ phrase or a non-finite clause: <i>With the children at school, we can relax</i>; <i>With prices rising, we'll have to cut back</i>; <i>what with all the noise</i>. This grammaticised use isn't a simple extension of accompaniment.",
       "proposed_wording": "Add a paragraph on with in absolute constructions, or a cross-reference to their treatment elsewhere in the book.",
       "related": "p. 661 §6.2 With, first paragraph and [25]–[26]",
       "semantic_inference": false,
@@ -289536,7 +289567,7 @@
           "url": null,
           "locator": "p. 661",
           "example": "<i>With the children at school, we can relax.</i>",
-          "establishes": "With takes a verbless clause complement in an adjunct, a use the survey omits.",
+          "establishes": "<i>With</i> takes a PP⁺ as complement in an adjunct, a use the survey omits.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -291385,18 +291416,18 @@
     },
     {
       "id": "CG-7668",
-      "topic": "Non-finite and verbless when phrases can't be fused relatives",
-      "assessment": "Argument gap",
+      "topic": "Non-finite and verbless <i>when</i> phrases are covered by CGEL's preposition analysis",
+      "assessment": "Supported",
       "reviewed": false,
       "cgel": {
         "chapter": 8,
         "section": "6.3",
         "page": 698
       },
-      "claim": "PPs introduced by when, whenever and while can “for the most part” be regarded as fused relatives. [19] then adds gerund-participial, past-participial and verbless constructions.",
-      "finding": "Relative clauses introduced by a wh word aren't past-participial or verbless, so <i>when asked to step forward</i> and <i>when on duty</i> can't be fused relatives. These need the preposition-plus-clause analysis, and the text doesn't say that [19] falls outside the fused relative account.",
-      "proposed_wording": "Say that the non-finite and verbless when phrases of [19] can only be analysed with when as a preposition taking a clause complement.",
-      "related": "p. 698 §6.3(e) [18]–[19] and discussion",
+      "claim": "CGEL says that the internal structure of <i>when</i> PPs “is not entirely clear. For the most part they can be regarded as fused relatives”, but “in some respects the initial words are like prepositions governing content clauses. We discuss this issue in Ch. 12, §6.4”. [19] then adds gerund-participial, past-participial and verbless constructions.",
+      "finding": "Wh relative clauses aren't past-participial or verbless, so <i>when asked to step forward</i> and <i>when on duty</i> need <i>when</i> as a preposition. CGEL already provides for this. Ch. 12, §6.4 concludes that “both the fused relative and the preposition + content clause analyses are needed” (pp. 1078–1079), and p. 1267 says that <i>when</i>, <i>whenever</i>, <i>while</i> and <i>whilst</i> “fall at the boundary between relative words and prepositions taking content clause complements”, taking reduced complements as the prepositions do.",
+      "proposed_wording": "No change is needed. A cross-reference from [19] to p. 1267 would make the point where the examples are.",
+      "related": "p. 698 §6.3(e) [18]–[19] and discussion; pp. 1078–1079 §12.6.4; p. 1267 §14.10(b)",
       "semantic_inference": false,
       "condition": "None",
       "internal_tension": false,
@@ -291417,7 +291448,25 @@
           "url": null,
           "locator": "p. 698 [19iii]",
           "example": "<i>I can't read when/while on duty.</i>",
-          "establishes": "When with a verbless clause.",
+          "establishes": "When with a verbless complement.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "pp. 1078–1079 [30]–[32] and discussion",
+          "example": "<i>Let me know if and when you need any help.</i>",
+          "establishes": "CGEL treats some <i>when</i> phrases as a preposition with a content clause.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 1267 §10(b) [3]",
+          "example": "<i>although</i>, <i>as if</i>, <i>as though</i>, <i>if</i>, <i>once</i>, <i>though</i>, <i>when</i>, <i>whenever</i>, <i>while</i>, <i>whilst</i>",
+          "establishes": "CGEL counts <i>when</i> and <i>while</i> among the words that take reduced complements, a feature shared with prepositions.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -294503,7 +294552,7 @@
     },
     {
       "id": "CG-7751",
-      "topic": "Light verbless-clause adjuncts can occur in central position",
+      "topic": "<i>If necessary</i> can occur centrally because it contains no clause",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -294512,8 +294561,8 @@
         "page": 780
       },
       "claim": "Leaving aside prosodically detached interpolations, CGEL says that adjuncts consisting of or containing subordinate clauses don't occur in central position.",
-      "finding": "CGEL's own treatment of verbless clauses (Ch. 14 §10, p. 1267) analyses <i>if necessary</i> and <i>when possible</i> as PPs containing verbless clauses. Yet <i>We will if necessary appeal</i> and <i>She has when possible avoided flying</i> are natural without prosodic detachment. So the claim holds only for adjuncts containing finite or non-finite clauses.",
-      "proposed_wording": "Restrict the claim to adjuncts containing finite or non-finite clauses, and note that short verbless-clause adjuncts like <i>if necessary</i> (see p. 1267) can occur centrally.",
+      "finding": "CGEL's own treatment of verbless clauses (Ch. 14 §10, p. 1267) analyses <i>if necessary</i> and <i>when possible</i> as PPs containing verbless clauses. Yet <i>We will if necessary appeal</i> and <i>She has when possible avoided flying</i> are natural without prosodic detachment. On that analysis the claim holds only for adjuncts containing finite or non-finite clauses. But <i>necessary</i> is the complement of <i>if</i>, with no clause between them, so these adjuncts contain no clause and the claim holds as stated.",
+      "proposed_wording": "Treat <i>necessary</i> in <i>if necessary</i> and <i>possible</i> in <i>when possible</i> as the preposition's complement, not a verbless clause. The claim then holds as stated.",
       "related": "p. 780 §20.1, discussion before [2]",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -294526,7 +294575,7 @@
           "url": null,
           "locator": "central position after auxiliary",
           "example": "<i>We will if necessary appeal.</i> <i>She has when possible avoided flying.</i>",
-          "establishes": "Adjuncts containing verbless clauses occur centrally without detachment.",
+          "establishes": "Adjuncts with verbless complements occur centrally without detachment.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -294553,7 +294602,7 @@
           "url": null,
           "locator": "p. 757 §14.4 [57vi]",
           "example": "“In [vi] the protasis is an AdjP headed by one or other of the modal adjectives <i>necessary</i> and <i>possible</i>.”",
-          "establishes": "Ch. 11 describes the same complement by its form, an AdjP; this fits a verbless clause whose predicate is an AdjP.",
+          "establishes": "Ch. 11 describes the same complement by its form, as an AdjP, with no clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -295023,7 +295072,7 @@
         "page": 803
       },
       "claim": "CGEL says most clauses with secondary negation are subordinate. It adds that minor main-clause types with secondary verb-forms and exclamatory or optative senses also show the pattern, as in [11].",
-      "finding": "The bare infinitival interrogative <i>Why not tell her?</i> is a main clause with a plain-form verb and VP-premodifying <i>not</i>. It's a suggestion, not an exclamation or a wish. So the main-clause types with secondary negation aren't limited to exclamatory and optative ones.",
+      "finding": "The plain-form non-finite interrogative <i>Why not tell her?</i> is a main clause with a plain-form verb and VP-premodifying <i>not</i>. It's a suggestion, not an exclamation or a wish. So the main-clause types with secondary negation aren't limited to exclamatory and optative ones.",
       "proposed_wording": "Add an infinitival interrogative such as <i>Why not tell her?</i> to [11]. Alternatively, widen the description to cover interrogative and directive uses.",
       "related": "p. 803 §2.3.1 [11] and preceding sentence",
       "semantic_inference": false,
@@ -295144,7 +295193,7 @@
       },
       "claim": "CGEL says <i>not</i> can more readily mark secondary negation if it's adjacent to the secondary verb-form but not to the auxiliary. It gives three ways the separation can come about.",
       "finding": "In <i>You'd better not go</i>, <i>better</i> separates <i>not</i> from <i>had</i>, yet the clause is negative, with the positive tag <i>had you?</i>. So separation from the auxiliary doesn't favour secondary negation when the separating word is part of an idiom with the auxiliary.",
-      "proposed_wording": "Limit the tendency to separation by infinitival <i>to</i>, an adjunct or an inverted subject. Note that the <i>better</i> of <i>had better</i> doesn't have this effect.",
+      "proposed_wording": "Limit the tendency to separation by <i>to</i>, an adjunct or an inverted subject. Note that the <i>better</i> of <i>had better</i> doesn't have this effect.",
       "related": "p. 805 §2.3.2(b), opening paragraph",
       "semantic_inference": false,
       "condition": "Sufficient",
@@ -301034,7 +301083,7 @@
     },
     {
       "id": "CG-7920",
-      "topic": "Secondary determinative use extends beyond plural <i>we</i> and <i>you</i>",
+      "topic": "Pronouns before a noun extend beyond plural <i>we</i> and <i>you</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -301043,8 +301092,8 @@
         "page": 422
       },
       "claim": "CGEL treats the <i>we/you students</i> construction ([40iii]) as an extended, secondary use in which the pronouns <i>we</i> and <i>you</i> have been reanalysed as determinatives.",
-      "finding": "Singular <i>you</i> also precedes a noun head in vocatives and exclamations: <i>You idiot!</i>, <i>You poor thing</i>. Non-standard varieties use <i>them</i> before a noun head meaning “those” (<i>He don't want them books</i>). Both bear on which pronouns undergo the reanalysis, and the passage mentions neither.",
-      "proposed_wording": "Note that the secondary determinative use also covers singular <i>you</i> in vocative and exclamative NPs, and mention non-standard determinative <i>them</i>.",
+      "finding": "Singular <i>you</i> also precedes a noun head in vocatives and exclamations: <i>You idiot!</i>, <i>You poor thing</i>. Non-standard varieties use <i>them</i> before a noun head meaning “those” (<i>He don't want them books</i>). Both bear on which pronouns occur before a noun, and the passage mentions neither.",
+      "proposed_wording": "Treat <i>we</i> and <i>you</i> before a noun as pronouns heading an NP in determiner function, with no reanalysis as determinatives. Note that singular <i>you</i> also occurs there in vocative and exclamative NPs, and mention non-standard <i>them</i> before a noun (<i>them books</i>).",
       "related": "p. 422 §9.5(b) [40iii] and discussion",
       "semantic_inference": false,
       "condition": "None",
@@ -312006,7 +312055,7 @@
     },
     {
       "id": "CG-8199",
-      "topic": "Prepositional perception verbs take bare infinitivals but aren't classified",
+      "topic": "Prepositional perception verbs take plain-form non-finite clauses but aren't classified",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -312015,8 +312064,8 @@
         "page": "1235–1236"
       },
       "claim": "CGEL says the [42] verbs, together with smell, are the verbs of sensory perception. [38] lists the oblique-complex verbs.",
-      "finding": "Listen to and look at take bare infinitivals and gerund-participials: <i>Listen to her sing</i>; <i>Look at him go!</i>; <i>Look at him running</i>. They appear neither in [42] nor in [38], and [38] has no bare-infinitival members.",
-      "proposed_wording": "Add listen to and look at, as prepositional perception verbs with an oblique-complex taking a bare infinitival or gerund-participial.",
+      "finding": "Listen to and look at take plain-form non-finite clauses and gerund-participials: <i>Listen to her sing</i>; <i>Look at him go!</i>; <i>Look at him running</i>. They appear neither in [42] nor in [38], and [38] has no members taking a plain-form non-finite clause.",
+      "proposed_wording": "Add listen to and look at, as prepositional perception verbs with an oblique-complex taking a plain-form non-finite clause or gerund-participial.",
       "related": "p. 1235 §5.4 [38]; p. 1236 [42] and discussion",
       "semantic_inference": false,
       "condition": "None",
@@ -312029,7 +312078,7 @@
           "url": null,
           "locator": "[42]",
           "example": "<i>Listen to her sing</i>; <i>Look at him go!</i>",
-          "establishes": "Prepositional perception verbs take a bare infinitival.",
+          "establishes": "Prepositional perception verbs take a plain-form non-finite clause.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -312291,7 +312340,7 @@
           "url": null,
           "locator": "p. 1244 n. 46",
           "example": "<i>Outside you will find Wren create new green dimensions with sensitive landscaping</i>",
-          "establishes": "Find in its perceptual sense takes a bare infinitival for some speakers.",
+          "establishes": "Find in its perceptual sense takes a plain-form non-finite complement for some speakers.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -312401,7 +312450,7 @@
     },
     {
       "id": "CG-8210",
-      "topic": "Know with a bare infinitival lacks its sense subscript",
+      "topic": "Know with a plain-form non-finite complement lacks its sense subscript",
       "assessment": "Textual mismatch",
       "reviewed": false,
       "cgel": {
@@ -313091,7 +313140,7 @@
     },
     {
       "id": "CG-8231",
-      "topic": "Where and wherever also take reduced verbless complements",
+      "topic": "Where and wherever also take verbless complements",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -313603,7 +313652,7 @@
         "page": 1275
       },
       "claim": "CGEL says the supplement in [1ii] differs from a dependent in that it isn't tightly integrated into the syntactic structure. It cites <i>The exhausted tourists got into the bus</i> as the dependent case.",
-      "finding": "The supplement <i>most of them exhausted</i> is a verbless clause with its own quantified subject. It has no attributive counterpart. So the comparison changes form and content along with integration, and doesn't isolate the property the text names.",
+      "finding": "The supplement <i>most of them exhausted</i> is an AdjP⁺ with its own quantified external complement. It has no attributive counterpart. So the comparison changes form and content along with integration, and doesn't isolate the property the text names.",
       "proposed_wording": "Compare a supplement and a dependent with the same content, e.g. <i>The tourists, exhausted, got into the bus</i> vs <i>The exhausted tourists got into the bus</i>.",
       "related": "p. 1275 introduction [1ii] and discussion",
       "semantic_inference": false,
@@ -313617,7 +313666,7 @@
           "url": null,
           "locator": "p. 1275 [1ii]",
           "example": "<i>The tourists – most of them exhausted – got into the bus.</i>",
-          "establishes": "The supplement is a verbless clause with a quantified subject, unlike the attributive <i>exhausted</i>.",
+          "establishes": "The supplement is an AdjP⁺ with a quantified external complement, unlike the attributive <i>exhausted</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -315561,7 +315610,7 @@
         "page": 1333
       },
       "claim": "The main text says [26ic] is an unusual case where, in a coordination of full main clauses, a feature of the first coordinate has semantic scope over the whole coordination. Footnote 53 says “the same applies” to <i>How could you have been so spiteful, and her your best friend?</i>.",
-      "finding": "The footnote's second coordinate is a verbless clause with an accusative subject that can't stand alone, and it isn't part of what is asked. CGEL's own gloss, “given that she was your best friend”, makes it a premise, adjunct-like in meaning. So it doesn't show the interrogative of the first coordinate scoping over the second, as [26ic] does.",
+      "finding": "The footnote's second coordinate is an NP⁺ with an accusative external complement that can't stand alone, and it isn't part of what is asked. CGEL's own gloss, “given that she was your best friend”, makes it a premise, adjunct-like in meaning. So it doesn't show the interrogative of the first coordinate scoping over the second, as [26ic] does.",
       "proposed_wording": "Separate the verbless example from the scope cases and describe it as a construction in which the second element supplies a background premise for the question.",
       "related": "p. 1333 §3.5 discussion of [26ic] and footnote 53",
       "semantic_inference": true,
@@ -315685,7 +315734,7 @@
     },
     {
       "id": "CG-8299",
-      "topic": "Non-verbal gapping antecedents occur in verbless clauses generally, not just after with",
+      "topic": "Non-verbal gapping antecedents occur in AdjP⁺s generally, not just after <i>with</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -315694,8 +315743,8 @@
         "page": 1339
       },
       "claim": "CGEL says a non-verbal gap antecedent is a very rare case. It is found with a verbless complement of <i>with</i>, as in [11].",
-      "finding": "The same remnant pattern occurs without <i>with</i>. The bare absolute <i>Jill intent on resigning and Pat on following her example, we look like losing our two best designers</i> is as good as [11]. So is the complement of <i>consider</i> in <i>I consider Kim fond of cats and Pat of dogs</i>. The relevant environment is a verbless clause, not the preposition <i>with</i>.",
-      "proposed_wording": "Say that this case is found in verbless clauses, for example the complement of <i>with</i> in [11].",
+      "finding": "The same remnant pattern occurs without <i>with</i>. The bare absolute <i>Jill intent on resigning and Pat on following her example, we look like losing our two best designers</i> is as good as [11]. So is the complement of <i>consider</i> in <i>I consider Kim fond of cats and Pat of dogs</i>. The relevant environment is the AdjP⁺, not the preposition <i>with</i>.",
+      "proposed_wording": "Say that this case is found in AdjP⁺s, for example the complement of <i>with</i> in [11].",
       "related": "p. 1339 §4.2(c) [11] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -315708,7 +315757,7 @@
           "url": null,
           "locator": "p. 1339 [11]",
           "example": "<i>With [Jill intent on resigning and Pat on following her example], we look like losing our two best designers.</i>",
-          "establishes": "The gapped coordinates are verbless clauses. <i>With</i> is outside the coordination.",
+          "establishes": "The gapped coordinates are AdjP⁺s. <i>With</i> is outside the coordination.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -315726,7 +315775,7 @@
           "url": null,
           "locator": "p. 1339 §4.2(c)",
           "example": "<i>I consider Kim fond of cats and Pat of dogs.</i>",
-          "establishes": "A non-verbal antecedent is possible in the verbless complement of <i>consider</i>.",
+          "establishes": "A non-verbal antecedent is possible in the AdjP⁺ complement of <i>consider</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -319756,8 +319805,8 @@
         "page": "1374–1377"
       },
       "claim": "CGEL lists the preposed constituent in [6iv] as a VP. On p. 1377 it says that the preposed complement of an auxiliary is “very often a non-finite VP”, as with <i>help them</i> and <i>say it</i>.",
-      "finding": "CGEL's catenative analysis (p. 1214) treats an auxiliary's complement as a non-finite clause, and in tree [33b] (p. 1218) that clause consists of a VP alone. So <i>learn</i> in [6iv] and <i>help them</i> and <i>say it</i> in [11i–ii] are bare infinitival clauses. Labelling them VP, here and on p. 1218, names only their head constituent and obscures the clausal analysis.",
-      "proposed_wording": "Describe the preposed constituent in [6iv] and [11i–ii] as a bare infinitival clause consisting of a VP alone, as in [33b] on p. 1218.",
+      "finding": "CGEL's catenative analysis (p. 1214) treats an auxiliary's complement as a non-finite clause, and in tree [33b] (p. 1218) that clause consists of a VP alone. So <i>learn</i> in [6iv] and <i>help them</i> and <i>say it</i> in [11i–ii] are plain-form non-finite clauses. Labelling them VP, here and on p. 1218, names only their head constituent and obscures the clausal analysis.",
+      "proposed_wording": "Describe the preposed constituent in [6iv] and [11i–ii] as a plain-form non-finite clause consisting of a VP alone, as in [33b] on p. 1218.",
       "related": "p. 1374 §3.1 [6iv]; p. 1377 §3.2 discussion of [11]",
       "semantic_inference": false,
       "condition": "None",

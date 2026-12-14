@@ -1,0 +1,153 @@
+{
+  "id": "last-period-001",
+  "name": "Last + Temporal Nominal",
+  "pattern": "NP[Modifier:last + temporal nominal] without determiner",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/last-period-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/last-period-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/last-period-001/"
+  },
+  "entry": {
+    "id": "last-period-001",
+    "name": "Last + Temporal Nominal",
+    "pattern": "NP[Modifier:last + temporal nominal] without determiner",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The adjective <i>last</i> identifies a preceding period or occasion.",
+        "details": "In <i>last month</i> the calendar supplies the boundaries of the preceding month. On 15 June, <i>last month</i> picks out May. <i>For the last month</i> can measure a span ending now. <i>The last month of the course</i> selects the final member of a sequence. The bare pattern includes <i>last night</i> and <i>last summer</i>. Its inventory need not match that of <i>next</i>.",
+        "examples": [
+          {
+            "form": "[Last month] was unusually wet.",
+            "note": "A preceding calendar unit."
+          },
+          {
+            "form": "I heard it [last night].",
+            "note": "A conventional part of the day."
+          },
+          {
+            "form": "We still talk about [last summer].",
+            "note": "A season identified from context."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "relational-calendar-001",
+        "relationship": "specialization-of",
+        "parthood": "formal"
+      },
+      {
+        "id": "next-period-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>last night</i> with <i>tonight</i> and narrative <i>the next night</i>."
+      },
+      {
+        "id": "period-after-next-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>the month before last</i>."
+      },
+      {
+        "id": "np-det-001",
+        "relationship": "related-to",
+        "notes": "Compare the final period in <i>the last week of term</i>."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "yi-bare-nominals",
+        "locator": "Example (8c–d) and following discussion of last month and next month",
+        "relation": "discusses"
+      },
+      {
+        "source": "fillmore-calendar",
+        "locator": "Discussion of this, next and last with periods, recurrent subdivisions and after/before",
+        "relation": "discusses"
+      },
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring",
+        "relation": "discusses"
+      },
+      {
+        "source": "yoo-last-next",
+        "locator": "Abstract, contrast with last/next time",
+        "relation": "discusses"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The reading of <i>last summer</i> does not extend freely to <i>last chance</i>. A warning such as <i>Last chance!</i> does not establish ordinary bare argument use.",
+        "evidence": "A preceding calendar unit. A conventional part of the day. A season identified from context.",
+        "confidence": "medium"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "<i>Last month</i> or <i>the last month</i>?",
+      "summary": "The two expressions can cover different dates.",
+      "body": "Imagine today is 15 June. <i>Last month</i> means May. If you have been here <i>for the last month</i>, you may have arrived in the middle of May.",
+      "examples": [
+        {
+          "text": "[Last month] was unusually wet.",
+          "from": "entry"
+        },
+        {
+          "text": "I heard it [last night].",
+          "from": "entry"
+        },
+        {
+          "text": "We still talk about [last summer].",
+          "from": "entry"
+        }
+      ],
+      "try": "Mark both periods on a calendar. Which one includes today?"
+    },
+    "teacher": {
+      "summary": "The adjective <i>last</i> identifies a preceding period or occasion.",
+      "explain": "In <i>last month</i> the calendar supplies the boundaries of the preceding month. On 15 June, <i>last month</i> picks out May. <i>For the last month</i> can measure a span ending now. <i>The last month of the course</i> selects the final member of a sequence. The bare pattern includes <i>last night</i> and <i>last summer</i>. Its inventory need not match that of <i>next</i>.",
+      "examples": [
+        {
+          "text": "[Last month] was unusually wet.",
+          "from": "entry"
+        },
+        {
+          "text": "I heard it [last night].",
+          "from": "entry"
+        },
+        {
+          "text": "We still talk about [last summer].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Mark both periods on a calendar. Which one includes today?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "Codex"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Last + Temporal Nominal.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/last-period-001/ (snapshot 2026-12-14, 26a6927).",
+  "snapshot": {
+    "date": "2026-12-14",
+    "commit": "26a6927",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: V + the hell or another taboo expression + out of + NP denoting the affected target
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/intensifying-taboo-out-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

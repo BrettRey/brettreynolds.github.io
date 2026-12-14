@@ -4,7 +4,7 @@
 - pattern: X + be + the new + Y, with Y naming an established benchmark
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/x-is-the-new-y-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

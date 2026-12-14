@@ -4,7 +4,7 @@
 - pattern: Nom[Mod:XP Head:N]
 - status: analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nom-premod-000/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Modification of nominal head through pre-head constituent
 - Can contain: Nominal Construction (`nom-001`)
 - Inherited by: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`)
 - See also: Nominal Pre-head Modifier (`nom-prehead-mod-001`)
+- Compare: Relational Calendar NP (`relational-calendar-001`)
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 

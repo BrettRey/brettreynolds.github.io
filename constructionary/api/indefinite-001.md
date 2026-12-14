@@ -4,7 +4,7 @@
 - pattern: Indefinite determination or contextually indefinite bare plural/non-count NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/indefinite-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

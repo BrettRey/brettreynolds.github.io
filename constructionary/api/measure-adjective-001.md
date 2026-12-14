@@ -4,7 +4,7 @@
 - pattern: measure NP + scale Adj, or [number-unit.SG-scale Adj] before a noun
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

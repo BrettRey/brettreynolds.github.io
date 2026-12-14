@@ -1,0 +1,178 @@
+{
+  "id": "relational-calendar-001",
+  "name": "Relational Calendar NP",
+  "pattern": "NP[Head:Nom[Modifier:AdjP(next/last) + calendar nominal]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/relational-calendar-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/relational-calendar-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/relational-calendar-001/"
+  },
+  "entry": {
+    "id": "relational-calendar-001",
+    "name": "Relational Calendar NP",
+    "pattern": "NP[Head:Nom[Modifier:AdjP(next/last) + calendar nominal]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "An ordering adjective helps identify a definite interval in a bare NP.",
+        "details": "The provisional analysis assigns <i>next</i> and <i>last</i> to adjective and their phrases to modifier. The whole pattern licenses the bare NP. Alternatives assign determiner function to an adjective or posit a determinative, as tentatively suggested in CGEL. Contrast with <i>this</i> and the lack of an article do not decide between them. CGEL also allows plain NPs as determiners in <i>Sunday morning</i>. That comparison bears on category and leaves function open.",
+        "examples": [
+          {
+            "form": "[Next academic year] will be busy.",
+            "note": "The ordering adjective can precede a further modifier."
+          },
+          {
+            "form": "We talked about [last summer].",
+            "note": "The phrase is a complement of a preposition."
+          },
+          {
+            "form": "We will work all [next week].",
+            "note": "Compare <i>all Monday</i>. Following <i>all</i> does not diagnose an overt determiner."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "bare-calendar-001",
+        "relationship": "specialization-of",
+        "parthood": "formal"
+      },
+      {
+        "id": "bare-set-meal-001",
+        "relationship": "related-to",
+        "notes": "A scheduled meal can also be identifiable without a determiner. This comparison leaves the function of the adjective open."
+      },
+      {
+        "id": "next-period-001",
+        "relationship": "related-to",
+        "notes": "Forward ordering."
+      },
+      {
+        "id": "last-period-001",
+        "relationship": "related-to",
+        "notes": "Backward ordering."
+      },
+      {
+        "id": "nom-premod-000",
+        "relationship": "related-to",
+        "notes": "The adjective modifies the temporal head."
+      },
+      {
+        "id": "determination-001",
+        "relationship": "related-to",
+        "notes": "An alternative assigns determiner function."
+      },
+      {
+        "id": "period-after-next-001",
+        "relationship": "related-to",
+        "notes": "The unit can also precede the ordering expression."
+      },
+      {
+        "id": "next-door-001",
+        "relationship": "related-to",
+        "notes": "Spatial adjacency offers a comparison with different lexical restrictions."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 5, pp. 356–357, temporal expressions and determiner function",
+        "relation": "discusses"
+      },
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring",
+        "relation": "discusses"
+      },
+      {
+        "source": "yi-bare-nominals",
+        "locator": "Example (8c–d) and following discussion of last month and next month",
+        "relation": "discusses"
+      },
+      {
+        "source": "fillmore-calendar",
+        "locator": "Discussion of this, next and last with periods, recurrent subdivisions and after/before",
+        "relation": "discusses"
+      },
+      {
+        "source": "yoo-last-next",
+        "locator": "Abstract, contrast with last/next time",
+        "relation": "discusses"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The bare pattern is restricted. Compare <i>next week</i> with <i>the following week</i>. In <i>this and next week</i>, sharing final material leaves the size of the coordinated units open. <i>Next time</i> also occurs outside calendar cycles.",
+        "evidence": "The ordering adjective can precede a further modifier. The phrase is a complement of a preposition. Compare <i>all Monday</i>. Following <i>all</i> does not diagnose an overt determiner.",
+        "confidence": "medium"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Why <i>next week</i> but <i>the following week</i>?",
+      "summary": "A small set of words can pick out a stretch of time without an article.",
+      "body": "You can say <i>Next week will be busy</i> or <i>Last week was busy</i>. Compare <i>The following week will be busy</i>.",
+      "examples": [
+        {
+          "text": "[Next academic year] will be busy.",
+          "from": "entry"
+        },
+        {
+          "text": "We talked about [last summer].",
+          "from": "entry"
+        },
+        {
+          "text": "We will work all [next week].",
+          "from": "entry"
+        }
+      ],
+      "try": "Compare <i>next week</i> and <i>the following week</i>. Which words tell you to look ahead?"
+    },
+    "teacher": {
+      "summary": "An ordering adjective helps identify a definite interval in a bare NP.",
+      "explain": "The provisional analysis assigns <i>next</i> and <i>last</i> to adjective and their phrases to modifier. The whole pattern licenses the bare NP. Alternatives assign determiner function to an adjective or posit a determinative, as tentatively suggested in CGEL. Contrast with <i>this</i> and the lack of an article do not decide between them. CGEL also allows plain NPs as determiners in <i>Sunday morning</i>. That comparison bears on category and leaves function open.",
+      "examples": [
+        {
+          "text": "[Next academic year] will be busy.",
+          "from": "entry"
+        },
+        {
+          "text": "We talked about [last summer].",
+          "from": "entry"
+        },
+        {
+          "text": "We will work all [next week].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Compare <i>next week</i> and <i>the following week</i>. Which words tell you to look ahead?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "Codex"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Relational Calendar NP.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/relational-calendar-001/ (snapshot 2026-12-14, 26a6927).",
+  "snapshot": {
+    "date": "2026-12-14",
+    "commit": "26a6927",
+    "dirty_data": false
+  }
+}

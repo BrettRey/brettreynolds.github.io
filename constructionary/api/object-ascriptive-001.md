@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NPᵢ + PredComp:NPᵢ or AdjPᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-ascriptive-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

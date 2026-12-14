@@ -4,7 +4,7 @@
 - pattern: PredComp:NP[N[pl] + PP[with + NP]], with the other participant supplied by the predicand
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reciprocal-noun-with-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

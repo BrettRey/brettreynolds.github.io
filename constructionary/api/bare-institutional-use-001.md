@@ -4,7 +4,7 @@
 - pattern: bare singular institutional noun in a licensed frame
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-institutional-use-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -14,9 +14,11 @@ Refers to participation in an institutional activity or status.
 
 ## Related constructions
 
+- Compare: Bare Set-Meal NP (`bare-set-meal-001`): Compare *at school* and *at lunch*. A meal can also be postponed.
 - A kind of: Bare NP Construction (`np-bare-001`)
 - Compare: Activity Weak Definite (`activity-weak-definite-001`): *Went to school* and *took the bus* both evoke an institutional activity. *School* is bare in the first frame, and *bus* keeps *the* in the second.
 - Overlaps with: Bare Role Construction (`bare-role-001`)
+- Compare: Bare NP Construction (`np-bare-001`)
 
 ## Sources
 

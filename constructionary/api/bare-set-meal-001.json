@@ -1,0 +1,153 @@
+{
+  "id": "bare-set-meal-001",
+  "name": "Bare Set-Meal NP",
+  "pattern": "NP[Head:Nom[meal name]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/bare-set-meal-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/bare-set-meal-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/bare-set-meal-001/"
+  },
+  "entry": {
+    "id": "bare-set-meal-001",
+    "name": "Bare Set-Meal NP",
+    "pattern": "NP[Head:Nom[meal name]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "A familiar meal name can identify an occasion in a daily routine.",
+        "details": "In <i>Lunch has been postponed</i>, the subject identifies a particular scheduled event. In <i>at lunch</i> the meal can locate another event in time. In <i>We saved some lunch</i> the food reading permits non-count syntax. Event reference alone does not diagnose count syntax. CGEL discusses set meals among restricted non-referential uses. A routine can still supply a particular occasion that speakers refer back to.",
+        "examples": [
+          {
+            "form": "[Lunch] has been postponed until one.",
+            "note": "The occasion can be rescheduled."
+          },
+          {
+            "form": "[Dinner] started late. It lasted three hours.",
+            "note": "The pronoun picks up a particular event."
+          },
+          {
+            "form": "I’ll ask her at [breakfast].",
+            "note": "The meal anchors another event."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "np-bare-001",
+        "relationship": "specialization-of",
+        "parthood": "formal"
+      },
+      {
+        "id": "relational-calendar-001",
+        "relationship": "related-to",
+        "notes": "Yi compares meal names directly with <i>last month</i> and <i>next month</i>."
+      },
+      {
+        "id": "bare-calendar-001",
+        "relationship": "related-to",
+        "notes": "Both depend on familiar routines. The meal name itself identifies a position in the day."
+      },
+      {
+        "id": "bare-institutional-use-001",
+        "relationship": "related-to",
+        "notes": "Participation in a routine also figures in <i>at school</i>."
+      },
+      {
+        "id": "temporal-np-adjunct-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>at lunch</i> with <i>next week</i>."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 5 §8.5, p. 410, set meals",
+        "relation": "discusses"
+      },
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring",
+        "relation": "discusses"
+      },
+      {
+        "source": "yi-bare-nominals",
+        "locator": "Example (8c–d) and following discussion of last month and next month",
+        "relation": "discusses"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In ordinary conversation <i>Lunch is at one</i> is available where <i>Meal is at one</i> normally requires <i>the meal</i>. Familiarity alone cannot predict the licence.",
+        "evidence": "The occasion can be rescheduled. The pronoun picks up a particular event. The meal anchors another event.",
+        "confidence": "medium"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Why can we say <i>Lunch is at one</i>?",
+      "summary": "A meal name can pick out a particular event without <i>a</i> or <i>the</i>.",
+      "body": "If lunch moves from noon to one, everyone can still be talking about the same lunch. Now try replacing <i>lunch</i> with <i>meal</i>. A natural way to put it is <i>The meal is at one</i>.",
+      "examples": [
+        {
+          "text": "[Lunch] has been postponed until one.",
+          "from": "entry"
+        },
+        {
+          "text": "[Dinner] started late. It lasted three hours.",
+          "from": "entry"
+        },
+        {
+          "text": "I’ll ask her at [breakfast].",
+          "from": "entry"
+        }
+      ],
+      "try": "Compare <i>Dinner lasted an hour</i> with <i>I saved you some dinner</i>. Which dinner could go in the fridge?"
+    },
+    "teacher": {
+      "summary": "A familiar meal name can identify an occasion in a daily routine.",
+      "explain": "In <i>Lunch has been postponed</i>, the subject identifies a particular scheduled event. In <i>at lunch</i> the meal can locate another event in time. In <i>We saved some lunch</i> the food reading permits non-count syntax. Event reference alone does not diagnose count syntax. CGEL discusses set meals among restricted non-referential uses. A routine can still supply a particular occasion that speakers refer back to.",
+      "examples": [
+        {
+          "text": "[Lunch] has been postponed until one.",
+          "from": "entry"
+        },
+        {
+          "text": "[Dinner] started late. It lasted three hours.",
+          "from": "entry"
+        },
+        {
+          "text": "I’ll ask her at [breakfast].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Compare <i>Dinner lasted an hour</i> with <i>I saved you some dinner</i>. Which dinner could go in the fridge?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "Codex"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Bare Set-Meal NP.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/bare-set-meal-001/ (snapshot 2026-12-14, 26a6927).",
+  "snapshot": {
+    "date": "2026-12-14",
+    "commit": "26a6927",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: NP[Det:absent + Nom[Head:singular count role noun]], in a licensed role slot
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-role-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -59,6 +59,7 @@ A following relational dependent can specify whom the role is held in relation t
 - Compare: Vocative Construction (`vocative-001`): Compare *Chair, may I respond?* with *Lee remained chair*. The role noun serves as a form of address in the first example and a predicative in the second.
 - Overlaps with: Strong Proper Name Construction (`strong-proper-name-001`): Both are determinerless singular NPs whose definite interpretation is relative to a domain, an organisation for *treasurer* and a household for *Mom*. Function distinguishes them: a bare role NP is predicative or in a licensed frame (*Lee remained treasurer*), while a strong proper name is a referential argument (*Mom called*; compare CGEL’s ∗*I’m told treasurer strongly supports this proposal*, p. 409). Inserting *the* keeps the ascription in *Henry became the treasurer* (p. 409) but loses the name in *The mom called* (constructed). A role form used as a standing name independently licenses referential argument uses.
 - Compare: *every inch* with a Nominal Predicative (`every-inch-predicative-001`)
+- Compare: Bare NP Construction (`np-bare-001`)
 
 ## Sources
 

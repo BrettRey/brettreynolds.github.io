@@ -4,7 +4,7 @@
 - pattern: Anchor:Clause[declarative | exclamative] + Tag:Clause[Head:VP[Head:V[auxiliary]]; Subject:NP[personal pronoun]; surface Auxiliary–Subject (+ not)] => Meaning:Question
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/tag-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

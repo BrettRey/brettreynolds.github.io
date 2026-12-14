@@ -4,7 +4,7 @@
 - pattern: NP[Det:time-denoting genitive NP + Nom]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/temporal-genitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -14,8 +14,8 @@ Locates the nominal referent or event at a contextually identified time.
 
 ## Related constructions
 
+- Compare: Calendar NPs Anchored to the Present (`calendar-deictic-np-001`)
 - A kind of: Genitive *'s* (`genitive-s-001`)
-- Compare: Bare Deictic Calendar NP (`calendar-deictic-np-001`)
 - Overlaps with: Phrasal Genitive at the NP Edge (`group-genitive-001`): In *[the day after the election]’s agenda*, the genitive gives a time and the marker attaches at the edge of the phrase, after *election* rather than *day*.
 
 ## Sources

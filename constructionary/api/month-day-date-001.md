@@ -4,7 +4,7 @@
 - pattern: date expression[month name + day number]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/month-day-date-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -17,9 +17,10 @@ In *June fourteenth*, the final numeral identifies the day of the month. The sam
 
 ## Related constructions
 
-- Compare: Bare Deictic Calendar NP (`calendar-deictic-np-001`)
+- Compare: Calendar NPs Anchored to the Present (`calendar-deictic-np-001`)
 - Compare: Year Name Construction (`year-name-001`): The two patterns conventionally pick out different calendrical units by number.
 - Compare: Numerical Label Construction (`numerical-label-001`): The day numeral identifies a position in a conventional system.
+- Compare: Named Calendar Position (`named-calendar-position-001`)
 
 ## Sources
 

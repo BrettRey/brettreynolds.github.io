@@ -4,7 +4,7 @@
 - pattern: P
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/preposition-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ The CGEL category is much larger than the traditional one: it includes the tradi
 ## Related constructions
 
 - Kinds of this: Intransitive Preposition Use (`intransitive-preposition-001`)
+- Compare: Spatial Next To (`next-to-adjacency-001`)
 - Part of: Preposition Phrase (`pp-001`)
 
 ## Sources

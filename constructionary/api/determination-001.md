@@ -4,7 +4,7 @@
 - pattern: Determiner function in NP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/determination-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -43,6 +43,7 @@ Realized by basic determiners (determinatives), subject-determiners (genitive NP
 - Compare: Regular Teen Numerative (*-teen*) (`numerative-teen-001`)
 - Compare: Irregular Teen Numerative (*eleven*/*twelve*) (`numerative-teen-irregular-001`)
 - Compare: *ten* Numerative (`numerative-ten-001`)
+- Compare: Relational Calendar NP (`relational-calendar-001`)
 - Kinds of this: Subject-determiner (Genitive NP) (`subject-determiner-001`)
 
 ## Sources

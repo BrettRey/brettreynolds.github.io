@@ -4,7 +4,7 @@
 - pattern: NP[Det Nom]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-det-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -22,11 +22,14 @@ Nominal with a determiner function, forming an NP marked as definite or indefini
 
 ## Related constructions
 
+- Compare: Calendar NPs Anchored to the Present (`calendar-deictic-np-001`)
 - Kinds of this: Deictic Demonstrative Determination (`demonstrative-distance-001`)
 - Compare: Grammatical Number (`grammatical-number-001`)
 - Interacts with: Phrasal Genitive at the NP Edge (`group-genitive-001`)
 - Kinds of this: Indefinite NP with a Modified Personal Name (`indefinite-modified-name-001`)
+- Compare: Last + Temporal Nominal (`last-period-001`)
 - Overlaps with: Adjectivally Modified Personal Pronoun NP (`modified-personal-pronoun-001`)
+- Compare: Next + Temporal Nominal (`next-period-001`)
 - Interacts with: Nominal Construction (`nom-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 - Overlaps with: Common Noun Phrase (`np-common-001`)
@@ -36,6 +39,7 @@ Nominal with a determiner function, forming an NP marked as definite or indefini
 - Overlaps with: Definite NP Construction (`np-def-001`): *The book* satisfies both patterns. *A book* has a determiner and is indefinite. A referential bare name such as *London* can be definite.
 - Overlaps with: Indefinite NP Construction (`np-indef-001`): *A book* satisfies both patterns. *The book* has a determiner and is definite. The bare NP *dogs* in *We saw dogs* can be indefinite.
 - Interacts with: Property-Value NP in a Nominal (`np-property-value-001`)
+- Kinds of this: The Week After Next and the Month Before Last (`period-after-next-001`)
 - Kinds of this: Personal Determination with *we* or *you* (`personal-determiner-001`)
 - Kinds of this: Positive Paucal *a few* and *a little* (`positive-paucal-a-001`)
 - Kinds of this: Predeterminer *all* before a Determined NP (`prenominal-all-the-001`)

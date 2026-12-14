@@ -4,7 +4,7 @@
 - pattern: NP[... Nom₁ of NP₂], with Nom₁ predicated of the referent of NP₂
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-binominal-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

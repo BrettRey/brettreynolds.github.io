@@ -4,7 +4,7 @@
 - pattern: N[cardinal proper] (as temporal reference)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/year-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -22,8 +22,9 @@ Cardinal noun names a specific year through direct reference
 
 ## Related constructions
 
-- Compare: Bare Deictic Calendar NP (`calendar-deictic-np-001`)
+- Compare: Calendar NPs Anchored to the Present (`calendar-deictic-np-001`)
 - Compare: Month-First Calendar Date (`month-day-date-001`)
+- Compare: Named Calendar Position (`named-calendar-position-001`)
 - Compare: Numerical Label Construction (`numerical-label-001`)
 - A kind of: Cardinal Noun (`cardinal-noun-001`)
 - Compare: Proper Name (`proper-name-001`)

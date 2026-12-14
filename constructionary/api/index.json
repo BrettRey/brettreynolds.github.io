@@ -4,16 +4,16 @@
   "url": "https://brettreynolds.ca/constructionary/",
   "licence": "CC-BY-4.0",
   "snapshot": {
-    "date": "2026-12-13",
-    "commit": "ac4f4a7",
+    "date": "2026-12-14",
+    "commit": "26a6927",
     "dirty_data": false
   },
   "counts": {
-    "linguist": 458,
-    "curious": 394,
-    "teacher": 394,
+    "linguist": 470,
+    "curious": 406,
+    "teacher": 406,
     "child": 209,
-    "sketch": 159
+    "sketch": 158
   },
   "entries": [
     {
@@ -289,6 +289,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/backshift-past-perfect-001.md"
     },
     {
+      "id": "bare-calendar-001",
+      "name": "Bare Calendar NP",
+      "pattern": "NP[Head:Nom[calendar expression]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/bare-calendar-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/bare-calendar-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/bare-calendar-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/bare-calendar-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/bare-calendar-001.md"
+    },
+    {
       "id": "bare-institutional-use-001",
       "name": "Institutional Bare Singular",
       "pattern": "bare singular institutional noun in a licensed frame",
@@ -324,6 +336,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/bare-role-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/bare-role-001.md"
+    },
+    {
+      "id": "bare-set-meal-001",
+      "name": "Bare Set-Meal NP",
+      "pattern": "NP[Head:Nom[meal name]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/bare-set-meal-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/bare-set-meal-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/bare-set-meal-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/bare-set-meal-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/bare-set-meal-001.md"
     },
     {
       "id": "be-all-for-endorsement-001",
@@ -373,8 +397,8 @@
     },
     {
       "id": "calendar-deictic-np-001",
-      "name": "Bare Deictic Calendar NP",
-      "pattern": "NP[this/last/next + calendar noun or weekday] in temporal adjunct use",
+      "name": "Calendar NPs Anchored to the Present",
+      "pattern": "this, next or last + calendar expression with a speech-time anchor",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/calendar-deictic-np-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/calendar-deictic-np-001/",
@@ -2482,6 +2506,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/kin-title-name-001.md"
     },
     {
+      "id": "last-period-001",
+      "name": "Last + Temporal Nominal",
+      "pattern": "NP[Modifier:last + temporal nominal] without determiner",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/last-period-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/last-period-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/last-period-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/last-period-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/last-period-001.md"
+    },
+    {
       "id": "left-dislocation-001",
       "name": "Left Dislocation with a Pronoun",
       "pattern": "NPᵢ + Clause[... overt personal pronounᵢ ...]",
@@ -2934,6 +2970,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/n-sg-001.md"
     },
     {
+      "id": "named-calendar-position-001",
+      "name": "Named Calendar Position",
+      "pattern": "NP[Head:Nom[weekday, month or festival name]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/named-calendar-position-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/named-calendar-position-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/named-calendar-position-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/named-calendar-position-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/named-calendar-position-001.md"
+    },
+    {
       "id": "necessity-have-to-001",
       "name": "Necessity <i>have to</i>",
       "pattern": "inflected have + to-infinitival expressing necessity",
@@ -3016,6 +3064,54 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/never-adv-negation-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/never-adv-negation-001.md"
+    },
+    {
+      "id": "next-door-001",
+      "name": "Locative Next Door",
+      "pattern": "next door (to + landmark)",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/next-door-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/next-door-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/next-door-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/next-door-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/next-door-001.md"
+    },
+    {
+      "id": "next-door-household-001",
+      "name": "Next Door for the Neighbours",
+      "pattern": "NP[next door] referring to occupants",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/next-door-household-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/next-door-household-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/next-door-household-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/next-door-household-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/next-door-household-001.md"
+    },
+    {
+      "id": "next-period-001",
+      "name": "Next + Temporal Nominal",
+      "pattern": "NP[Modifier:next + temporal nominal] without determiner",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/next-period-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/next-period-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/next-period-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/next-period-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/next-period-001.md"
+    },
+    {
+      "id": "next-to-adjacency-001",
+      "name": "Spatial Next To",
+      "pattern": "next + to-PP specifying a landmark",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/next-to-adjacency-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/next-to-adjacency-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/next-to-adjacency-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/next-to-adjacency-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/next-to-adjacency-001.md"
     },
     {
       "id": "no-determiner-001",
@@ -3805,6 +3901,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/perfect-have-001.md"
     },
     {
+      "id": "period-after-next-001",
+      "name": "The Week After Next and the Month Before Last",
+      "pattern": "the + period + after next / before last",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/period-after-next-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/period-after-next-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/period-after-next-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/period-after-next-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/period-after-next-001.md"
+    },
+    {
       "id": "personal-determiner-001",
       "name": "Personal Determination with <i>we</i> or <i>you</i>",
       "pattern": "NP[we/us or you + plural nominal]",
@@ -4364,6 +4472,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/regardless-of-unconditional-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/regardless-of-unconditional-001.md"
+    },
+    {
+      "id": "relational-calendar-001",
+      "name": "Relational Calendar NP",
+      "pattern": "NP[Head:Nom[Modifier:AdjP(next/last) + calendar nominal]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/relational-calendar-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/relational-calendar-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/relational-calendar-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/relational-calendar-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/relational-calendar-001.md"
     },
     {
       "id": "relative-clausal-which-001",
@@ -4988,6 +5108,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/temporal-genitive-001.md"
     },
     {
+      "id": "temporal-np-adjunct-001",
+      "name": "Temporal NP Adjunct",
+      "pattern": "Clause with an NP specifying when an event occurs",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/temporal-np-adjunct-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/temporal-np-adjunct-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/temporal-np-adjunct-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/temporal-np-adjunct-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/temporal-np-adjunct-001.md"
+    },
+    {
       "id": "than-reduced-clause-001",
       "name": "Reduced <i>than</i> Comparative Clause",
       "pattern": "comparative governor + than + finite clause with constructionally unexpressed element",
@@ -5253,6 +5385,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/weak-proper-name-article-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/weak-proper-name-article-001.md"
+    },
+    {
+      "id": "weekday-postposed-next-001",
+      "name": "Weekday + Postposed Next",
+      "pattern": "weekday name + next",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/weekday-postposed-next-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/weekday-postposed-next-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/weekday-postposed-next-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/weekday-postposed-next-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/weekday-postposed-next-001.md"
     },
     {
       "id": "what-about-topic-001",

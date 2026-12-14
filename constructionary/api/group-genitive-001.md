@@ -4,7 +4,7 @@
 - pattern: NP[Determiner:genitive extended NP whose rightmost host is not its nominal head + Nom]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/group-genitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 
@@ -15,8 +15,10 @@ Places genitive marking at the right edge of a possessor expression.
 ## Related constructions
 
 - Compare: Determination (`determination-001`)
+- Compare: Locative Next Door (`next-door-001`): In *the person next door’s ladder*, the location modifies *person*.
 - A kind of: Genitive *'s* (`genitive-s-001`)
 - Interacts with: Determined Noun Phrase (`np-det-001`)
+- Compare: Next Door for the Neighbours (`next-door-household-001`)
 - Overlaps with: Temporal Genitive Determiner (`temporal-genitive-001`)
 
 ## Sources

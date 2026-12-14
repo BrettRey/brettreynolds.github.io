@@ -4,7 +4,7 @@
 - pattern: A coordinator joins word-parts within a larger lexical formation, with material expressed once applying to both coordinates
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/word-part-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-13 (ac4f4a7)
+- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
 
 ## Meaning 1
 

@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -587,7 +591,90 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 <p>In <a class="ref" href="#ex-1.5d">[1.5d]</a> we could replace <em>over 100</em> with <em>exactly 100</em> or <em>between 100 and 150</em>, keeping <em>people</em> as head noun. The PP <em>over 100</em> gives the count a lower bound and functions as determiner inside the subject NP. In <a class="ref" href="#ex-1.5e">[1.5e]</a> the complement within the PP headed by <em>over</em> is the entire NP <em>an hour</em>. The PP therefore extends to the end of the subject. The same contrast occurs in object position, where the direct object can be an NP containing a PP or the whole PP. <a href="noun-phrases.html#what-can-function-as-determiner">Chapter 5, §1.2</a> · <a href="preposition-phrases.html#quantificational-and-object-pps">Chapter 7, §5.2</a></p>
 <p>One Web Treebank example begins <em>on the side is a waste</em>. The PP <em>on the side</em> functions as subject within the clause. It identifies the option evaluated by the predicative complement <em>a waste</em> within the VP. The instruction that follows, <em>leave it on the bottom</em>, uses a comparable location phrase inside the VP. <a href="corpus/treebank-evidence.tsv">Treebank examples 4.1</a></p>
-<p>A treebank check found nine clear cases of ordinary PP subjects among 25 candidates. Four were <em>just because</em> phrases with a predicate such as <em>does not mean</em>. The other cases included a time, a location and paths construed as transitions, as in <em>From thumb rings to smoke rings wouldn’t be a long step</em>. In <em>Below are some emails</em>, by contrast, the postverbal NP is subject. The corpus check therefore supports a small inventory of constructions with PP subjects. Among the six AdjP candidates were mentions of expressions, as in <em>Highly virulent means it can cause death easily</em>, and an inversion with <em>attached</em>. Ordinary AdjP subjects remain sparsely attested in this sample. <a href="corpus/structural-studies-51587.tsv">Treebank counts</a></p>
+<p>PPs and subjects are both common in the treebank, but PP subjects are rare. Of the 140,245 overt subjects, at least 43 are PPs, roughly one subject in 3,000. From the other direction, at least 43 of the 261,899 dependent PPs are subjects, roughly one in 6,000, although one dependent phrase in twelve is a subject.</p>
+<p>The largest group, twenty-two, are quantities in which <em>over</em>, <em>about</em> or a similar preposition takes a whole NP as complement, as <em>over</em> does in <a class="ref" href="#ex-1.5e">[1.5e]</a>. Examples are <em>over a third of the local plant species</em> and <em>About half the country has only a day’s supply of blood to transfuse</em>. In <em>Over 150 species of birds have been counted on the lake</em>, by contrast, <em>over 150</em> is determiner within the NP, as in <a class="ref" href="#ex-1.5d">[1.5d]</a>.</p>
+<p>Five of the 43 are <em>just because</em> phrases with a predicate such as <em>does not mean</em>. Seven are times, six of them <em>now</em>, as in <em>Now is the time for that reflection and reevaluation</em>. Four are <em>where</em> phrases, three of them in pseudo-clefts such as <em>Where McNally fails time and again is by drawing gay people as types</em>. The rest are locations and paths construed as transitions, as in <em>From thumb rings to smoke rings wouldn’t be a long step</em>. In <em>Below are some emails</em>, by contrast, the postverbal NP is subject.</p>
+<p>AdjP subjects are rarer still. Two of the 172,871 AdjPs are annotated as subjects, <em>too rough</em> in <em>how rough is too rough?</em> and <em>nice</em> in <em>nice can be boring</em>, and each allows another analysis.</p>
+<details class="frequency-table">
+<summary>
+Subjects by category in the treebank of 14 December 2026
+</summary>
+<table>
+<colgroup>
+<col style="width: 10%">
+<col style="width: 12%">
+<col style="width: 13%">
+<col style="width: 10%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Category</th>
+<th style="text-align: right;">Dependents</th>
+<th style="text-align: right;">P(category)</th>
+<th style="text-align: right;">Subjects</th>
+<th style="text-align: right;">P(subject | category)</th>
+<th style="text-align: right;">P(category | subject)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">NP</td>
+<td style="text-align: right;">566,031</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">135,480</td>
+<td style="text-align: right;">24%</td>
+<td style="text-align: right;">97%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clause</td>
+<td style="text-align: right;">209,710</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">1,195</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">0.9%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Coordination</td>
+<td style="text-align: right;">42,428</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">3,519</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">2.5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">PP</td>
+<td style="text-align: right;">261,899</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">at least 43</td>
+<td style="text-align: right;">1 in 6,000</td>
+<td style="text-align: right;">1 in 3,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">AdjP</td>
+<td style="text-align: right;">172,871</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 of 172,871</td>
+<td style="text-align: right;">2 of 140,245</td>
+</tr>
+<tr>
+<td style="text-align: left;">All dependent phrases</td>
+<td style="text-align: right;">1,711,002</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">140,245</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>A dependent is a phrase or clause in any function other than head; words in marker or flat function are left out. Subjects are overt subjects. The counts leave out 13,821 subject gaps, 3,253 displaced subjects in existential clauses, and 2,089 extraposed subjects. The NP, clause and coordination rows give the annotation’s counts unchecked, and the dependents column gives the annotation’s totals.</p>
+<p>The treebank annotated 27 PPs and 2 AdjPs as subjects, and each was checked against its sentence. Of the PPs, 21 are subjects, 4 are equivocal, and 2 are not subjects (an ellipsis remnant and a defective text). Ten of the 21 are PPs because of a single word: six are <em>now</em> and four are fused relatives with <em>where</em>, both prepositions. A coordination of two PPs, <em>From the end April and into early May is Golden Week</em>, is counted under Coordination.</p>
+<p>The other 22 PP subjects are quantities annotated as NPs with the preposition inside, and are counted here as PPs. Eighteen begin with the preposition or with an adverb such as <em>well</em>. Four begin with <em>only</em>, as in <em>only about half of the routes served by city carriers</em>. Four more, with a numeral and no noun, as in <em>between 40,000 and 60,000 perished</em>, are left as annotated.</p>
+<p>The search covered subjects whose first or second word is often annotated as a preposition elsewhere, and subjects with a fraction among their first five words, so the PP count is a lower bound. It can’t decide inversions with a singular verb, such as <em>Just beyond this is the bus station</em>, where agreement doesn’t show which phrase is subject. In the 172 with a plural verb, the NP is subject.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample. <a href="corpus/category-function-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/pp-subjects-2026-12-14.tsv">Checked subjects</a></p>
+</details>
 <h4 id="subject-after-the-verb">1.2.2 A subject after the verb</h4>
 <details class="example has-diagram" id="ex-1.5f"><summary><span class="ex-num">[1.5f]</span><span class="ex-sentence"><em>Under the bed were <span class="gap" role="img" aria-label="gap"></span> <span class="u1">two boxes</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.5f"><ul><li>Clause<ul><li>Pre, PPᵢ<ul><li>Head, P: Under (preposition)</li><li>Complement, NP<ul><li>Determiner, DP: the (determinative)</li><li>Head, nominal: bed (noun)</li></ul></li></ul></li><li>Nucleus, clause<ul><li>Head, VP<ul><li>Head, V: were (verb)</li><li>Complement, gap: —ᵢ</li></ul></li><li>Postposed subject, NP<ul><li>Determiner, DP: two (cardinal determinative)</li><li>Head, nominal: boxes (plural noun)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.5f"><svg width="728" height="319" viewBox="0 0 728 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-1.5f diagram-desc-1.5f"><title id="diagram-title-1.5f">Constituent tree for example 1.5f</title><desc id="diagram-desc-1.5f">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="310.5261278152466" y1="36" x2="129.51988220214844" y2="58"></line><line class="branch" x1="310.5261278152466" y1="36" x2="491.5323734283447" y2="58"></line><line class="branch" x1="129.51988220214844" y1="105" x2="54.258949279785156" y2="127"></line><line class="branch" x1="129.51988220214844" y1="105" x2="204.78081512451172" y2="127"></line><line class="terminal-branch" x1="54.258949279785156" y1="174" x2="54.258949279785156" y2="259"></line><line class="branch" x1="204.78081512451172" y1="174" x2="155.64984893798828" y2="196"></line><line class="branch" x1="204.78081512451172" y1="174" x2="253.91178131103516" y2="196"></line><line class="terminal-branch" x1="155.64984893798828" y1="243" x2="155.64984893798828" y2="259"></line><line class="terminal-branch" x1="253.91178131103516" y1="243" x2="253.91178131103516" y2="259"></line><line class="branch" x1="491.5323734283447" y1="105" x2="373.18173599243164" y2="127"></line><line class="branch" x1="491.5323734283447" y1="105" x2="609.8830108642578" y2="127"></line><line class="branch" x1="373.18173599243164" y1="174" x2="330.04176330566406" y2="196"></line><line class="branch" x1="373.18173599243164" y1="174" x2="416.3217086791992" y2="196"></line><line class="terminal-branch" x1="330.04176330566406" y1="243" x2="330.04176330566406" y2="259"></line><line class="terminal-branch" x1="416.3217086791992" y1="243" x2="416.3217086791992" y2="259"></line><line class="branch" x1="609.8830108642578" y1="174" x2="547.4345779418945" y2="196"></line><line class="branch" x1="609.8830108642578" y1="174" x2="672.3314437866211" y2="196"></line><line class="terminal-branch" x1="547.4345779418945" y1="243" x2="547.4345779418945" y2="259"></line><line class="terminal-branch" x1="672.3314437866211" y1="243" x2="672.3314437866211" y2="259"></line></g><g><text x="310.5261278152466" y="28" class="category">Clause</text><text x="129.51988220214844" y="74" class="relation">Pre:</text><text x="129.51988220214844" y="97" class="category">PPᵢ</text><text x="54.258949279785156" y="143" class="relation">Head:</text><text x="54.258949279785156" y="166" class="category">P</text><text x="54.258949279785156" y="282" class="word">Under</text><text x="54.258949279785156" y="301" class="lex">(preposition)</text><text x="204.78081512451172" y="143" class="relation">Complement:</text><text x="204.78081512451172" y="166" class="category">NP</text><text x="155.64984893798828" y="212" class="relation">Determiner:</text><text x="155.64984893798828" y="235" class="category">DP</text><text x="155.64984893798828" y="282" class="word">the</text><text x="155.64984893798828" y="301" class="lex">(determinative)</text><text x="253.91178131103516" y="212" class="relation">Head:</text><text x="253.91178131103516" y="235" class="category">nominal</text><text x="253.91178131103516" y="282" class="word">bed</text><text x="253.91178131103516" y="301" class="lex">(noun)</text><text x="491.5323734283447" y="74" class="relation">Nucleus:</text><text x="491.5323734283447" y="97" class="category">clause</text><text x="373.18173599243164" y="143" class="relation">Head:</text><text x="373.18173599243164" y="166" class="category">VP</text><text x="330.04176330566406" y="212" class="relation">Head:</text><text x="330.04176330566406" y="235" class="category">V</text><text x="330.04176330566406" y="282" class="word">were</text><text x="330.04176330566406" y="301" class="lex">(verb)</text><text x="416.3217086791992" y="212" class="relation">Complement:</text><text x="416.3217086791992" y="235" class="category">gap</text><text x="416.3217086791992" y="282" class="word">—ᵢ</text><text x="609.8830108642578" y="143" class="relation">Postposed subject:</text><text x="609.8830108642578" y="166" class="category">NP</text><text x="547.4345779418945" y="212" class="relation">Determiner:</text><text x="547.4345779418945" y="235" class="category">DP</text><text x="547.4345779418945" y="282" class="word">two</text><text x="547.4345779418945" y="301" class="lex">(cardinal determinative)</text><text x="672.3314437866211" y="212" class="relation">Head:</text><text x="672.3314437866211" y="235" class="category">nominal</text><text x="672.3314437866211" y="282" class="word">boxes</text><text x="672.3314437866211" y="301" class="lex">(plural noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
 ├─ Pre · PPᵢ
@@ -4060,6 +4147,23 @@ Clause
 <p>Walker, Gareth (2007). “On the design and use of pivots in everyday English conversation.” <em>Journal of Pragmatics</em> 39(12), 2217–2243. <a href="https://doi.org/10.1016/j.pragma.2006.10.002">Article</a></p>
 <p>Zeldes, Amir (2017). “The GUM Corpus: Creating Multilayer Resources in the Classroom.” <em>Language Resources and Evaluation</em> 51(3), 581–612. <a href="https://doi.org/10.1007/s10579-016-9343-x">Article</a></p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {
@@ -4138,7 +4242,7 @@ Clause
   const custom = mode === 'custom';
   const hasPolarity = !nominal && !custom;
   const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
-    const [context, first, second, third, polarity] = row.cells;
+    const [context, first, second, third, polarity, analysis] = row.cells;
     const form = context?.querySelector('.grouping-form');
     if (!form || !third) return null;
     const dimensions = [first, second, third].map(cell => {
@@ -4148,7 +4252,7 @@ Clause
       return {value, label: group?.dataset.label || value, detail};
     });
     return {
-      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      context, form, dimensions, polarity: polarity?.textContent.trim(), analysis: analysis?.querySelector('a'),
       item: form.dataset.item === 'true',
       question: hasPolarity && third.textContent.trim() === 'Interrogative',
       offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
@@ -4263,6 +4367,8 @@ Clause
   readout.setAttribute('aria-atomic', 'true');
   const context = element('p', '', readout);
   const membership = element('p', 'grouping-memberships', readout);
+  const analysis = examples.some(example => example.analysis)
+    ? element('p', 'grouping-analysis', readout) : null;
 
   let selected = 0;
   let view = 0;
@@ -4324,6 +4430,10 @@ Clause
     context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
     const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
     membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+    if (analysis) {
+      analysis.hidden = !example.analysis;
+      analysis.replaceChildren(...(example.analysis ? [example.analysis.cloneNode(true)] : []));
+    }
   }
 
   function showPolarity() {

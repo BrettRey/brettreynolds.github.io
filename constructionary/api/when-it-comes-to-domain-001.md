@@ -4,7 +4,7 @@
 - pattern: when it comes to + domain-denoting NP or gerund-participial expression
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/when-it-comes-to-domain-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The domain can be an activity. Placement before or after the matrix allows the s
 
 ## Related constructions
 
+- Compare: Limiting *as far as* / *so far as* (`limiting-as-far-as-001`)
 - Compare: Domain Adjunct with *-wise* (`domain-wise-adjunct-001`): Both can specify a domain. The when it comes to frame admits extended fillers such as an activity description.
 
 ## Sources

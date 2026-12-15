@@ -1,10 +1,10 @@
-# Deliberative *why not* with a Bare Infinitival
+# Deliberative *why not* with a Plain-Form Predicate
 
 - id: `why-not-proposal-001`
 - pattern: why not + plain verbal predicate
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/why-not-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 

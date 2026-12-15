@@ -1,14 +1,16 @@
 # Personal Determination with *we* or *you*
 
 - id: `personal-determiner-001`
-- pattern: NP[we/us or you + plural nominal]
+- pattern: NP[Det:NP[Head:Nom[Head:N_pro we/us or you]] + Head:Nom[plural nominal]]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/personal-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Locates the named group in relation to the speaker or addressee.
+
+The pronoun keeps its category: *we*, *us* and *you* are pronouns in every use (Brett, 2026-12-13). In *we volunteers* the pronoun heads an NP that functions as determiner of the larger NP. CGEL instead treats the prenominal forms as personal determinatives. A comma-set form such as *we, the volunteers,* is a separate supplementary NP, not this construction.
 
 - *[We volunteers] need a break.*: Constructed illustration.
 
@@ -21,6 +23,8 @@ Locates the named group in relation to the speaker or addressee.
 ## Sources
 
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 5 §7.2 (discusses; bears on projection)
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 5 §7.2 (contradicts; bears on category-assignment): CGEL's personal-determinative analysis of prenominal *we* and *you* is not adopted.
+- Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-12-13 (adjudicates; bears on category-assignment): “we/you/us are only ever pronouns, never d, even before a noun.”
 
 ## Projection
 

@@ -4,7 +4,7 @@
 - pattern: NPᵢ + Clause[... overt personal pronounᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/left-dislocation-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ A pronoun in the clause takes the referent of the initial NP. The pronoun may be
 
 ## Related constructions
 
+- Compare: Topic *as for* (`as-for-topic-001`)
 - Compare: Complement Preposing (`complement-preposing-001`)
 - A kind of: Clause (`clause-001`): The clause nucleus supplies Head:VP.
 - Compare: Right Dislocation with a Pronoun (`right-dislocation-001`): The linked NP can also follow the nucleus, with different discourse conditions.

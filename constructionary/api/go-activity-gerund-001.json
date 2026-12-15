@@ -1,0 +1,136 @@
+{
+  "id": "go-activity-gerund-001",
+  "name": "<i>Go</i> + Activity: <i>go fishing</i>, <i>went hunting</i>",
+  "pattern": "VP[Head:V go + Comp:Clause[Head:VP (gerund-participle of an activity verb)]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/go-activity-gerund-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/go-activity-gerund-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/go-activity-gerund-001/"
+  },
+  "entry": {
+    "id": "go-activity-gerund-001",
+    "name": "<i>Go</i> + Activity: <i>go fishing</i>, <i>went hunting</i>",
+    "pattern": "VP[Head:V go + Comp:Clause[Head:VP (gerund-participle of an activity verb)]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes going somewhere to take part in an activity such as fishing or hunting.",
+        "details": "The gerund-participial clause is the complement of <i>go</i>. The verbs are activity verbs such as <i>fish</i>, <i>hunt</i>, <i>sail</i> and <i>ski</i>, and compound verbs occur as well (<i>deep-sea fishing</i>). Several activities can be coordinated after one <i>go</i>. A place can follow as an adjunct (<i>hunting near his château</i>).",
+        "examples": [
+          {
+            "form": "On that fateful day, 14 July 1789, the king [went hunting] near his château at Versailles.",
+            "note": "Open American National Corpus, travel guide.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/HistoryFrance.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "At the other you can [go sailing, diving, or deep-sea fishing] or take a boat trip to Playa Sirena, an incomparable strip of sand a 10-minute boat ride away, where lobster lunches are available.",
+            "note": "Coordinated activities, including a compound verb. Open American National Corpus, travel guide.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "type": "semantic",
+        "description": "The gerund-participle denotes an activity."
+      }
+    ],
+    "relatedConstructions": [
+      {
+        "id": "come-with-motion-participial-001",
+        "relationship": "related-to",
+        "notes": "<i>Came running</i>: a participle describing the manner of motion, not its purpose."
+      },
+      {
+        "id": "perception-gerund-participial-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "<i>Go</i> + gerund-participle predicts an activity reading with purposive motion, activity verbs including compounds, and coordination of several activities under one <i>go</i>.",
+        "evidence": "Attested uses in OANC. No CGEL discussion was found by searching for <i>go/went</i> + common activity verbs.",
+        "confidence": "low"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Go fishing",
+      "summary": "<i>Go fishing</i> means going out to fish.",
+      "body": "<i>The king went hunting near his château.</i> After <i>go</i>, an <i>-ing</i> form names an activity you go out to do.\n\nSeveral activities can share one <i>go</i>: <i>go sailing, diving, or deep-sea fishing</i>.",
+      "examples": [
+        {
+          "text": "On that fateful day, 14 July 1789, the king [went hunting] near his château at Versailles.",
+          "from": "entry"
+        },
+        {
+          "text": "At the other you can [go sailing, diving, or deep-sea fishing] or take a boat trip to Playa Sirena, an incomparable strip of sand a 10-minute boat ride away, where lobster lunches are available.",
+          "from": "entry"
+        }
+      ],
+      "try": "List three activities you could <i>go</i> and do this weekend."
+    },
+    "teacher": {
+      "summary": "<i>Go</i> + gerund-participial clause naming an activity.",
+      "explain": "The gerund-participial clause is the complement of <i>go</i>. Activity verbs occur, including compounds such as <i>deep-sea fishing</i>, and several activities can be coordinated. A place can follow as an adjunct.",
+      "terms": "Gerund-participial clause; complement.",
+      "examples": [
+        {
+          "text": "On that fateful day, 14 July 1789, the king [went hunting] near his château at Versailles.",
+          "from": "entry"
+        },
+        {
+          "text": "At the other you can [go sailing, diving, or deep-sea fishing] or take a boat trip to Playa Sirena, an incomparable strip of sand a 10-minute boat ride away, where lobster lunches are available.",
+          "from": "entry"
+        }
+      ],
+      "watch_for": [
+        "A learner might read the <i>-ing</i> form as a progressive; here it names the activity.",
+        "A learner might not expect several activities to share one <i>go</i>, as in <i>go sailing, diving, or deep-sea fishing</i>."
+      ],
+      "activity": "Students make a list of activities and test which ones sound right after <i>go</i>, then look for what the acceptable ones share."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "claude-opus-5-5"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: teacher.watch_for (new_judgment, high); teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>Go</i> + Activity: <i>go fishing</i>, <i>went hunting</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/go-activity-gerund-001/ (snapshot 2026-12-15, c7d7dd6).",
+  "snapshot": {
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
+    "dirty_data": false
+  }
+}

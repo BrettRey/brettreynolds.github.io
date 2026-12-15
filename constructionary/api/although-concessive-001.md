@@ -4,7 +4,7 @@
 - pattern: PP[although + finite or licensed reduced predication]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/although-concessive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -12,11 +12,15 @@ Acknowledges a circumstance that might have counted against the main claim.
 
 - *[Although the steps were icy], we reached the door.*: Constructed illustration.
 - *[Even if the steps are icy], we’ll reach the door.*: Constructed comparison. Conditional concession leaves the ice uncertain.
+- *[Although a seemingly mundane, tactical aspect of business], a firm’s inventory strategy reflects its approach to managing risk.*: *Although* with an NP complement (Brett, 2026-12-13: “Although takes NPs”). Open American National Corpus, non-fiction.
+- *[Although small], the Flint plant produces several million rivets of varying size each week.*: *Although* with an AdjP complement. Open American National Corpus, Verbatim.
 
 ## Related constructions
 
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)
+- Compare: Concessive Preposing with *as*: *Strange as it seems* (`concessive-as-preposing-001`)
+- Compare: *If necessary*, *Wherever Possible* (`if-necessary-possible-001`)
 
 ## Sources
 

@@ -2,21 +2,23 @@
 
 - id: `unconditional-wh-adjunct-001`
 - pattern: adjunct[interrogative XP or wh-ever + finite clause]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/unconditional-wh-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Makes the main claim hold across values for an open variable.
 
 - *[Whatever Jo suggests], we need a vote.*: Constructed illustration.
+- *[However much she practises], she still gets nervous.*: The gap is in modifier position: *she practises so much*. Constructed illustration.
 
 ## Related constructions
 
 - Compare: Free-Choice Fused Relative in *-ever* (`fused-relative-no-matter-001`)
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
+- Compare: Verbless Unconditional: *whatever the reason*, *however difficult the struggle* (`verbless-unconditional-001`)
 
 ## Sources
 

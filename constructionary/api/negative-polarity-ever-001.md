@@ -4,7 +4,7 @@
 - pattern: temporal ever in a licensing environment
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-polarity-ever-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Ranges over occasions or times, especially under negation or questioning.
 ## Related constructions
 
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`)
+- Compare: Aspectual *any more* / *anymore* (`aspectual-any-more-001`)
 - Compare: Minimizer under Non-Affirmative Polarity (`minimizer-negative-polarity-001`)
 - Interacts with: Experiential Perfect (`experiential-perfect-001`)
 - Compare: Postverbal Durational *long* (`durational-long-001`)

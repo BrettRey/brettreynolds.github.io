@@ -4,7 +4,7 @@
 - pattern: VP[motion/spatial V + measure NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/extent-measure-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Measures traversed distance or the spatial extent of a configuration.
 
 ## Related constructions
 
+- Compare: Dimension *by*: *six foot by four*, *a 15-by-30-foot pool* (`dimension-by-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Compare: Duration with *for* (`for-duration-adjunct-001`): *Walked three kilometres* measures distance. *Walked for an hour* measures the duration and uses a *for*-PP.

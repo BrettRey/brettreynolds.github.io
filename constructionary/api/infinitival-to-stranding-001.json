@@ -1,7 +1,7 @@
 {
   "id": "infinitival-to-stranding-001",
   "name": "Infinitival <i>to</i> Stranding",
-  "pattern": "to-infinitival[to + unexpressed VP]",
+  "pattern": "VP[Head:V_aux to, with no complement and no gap]",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/infinitival-to-stranding-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/infinitival-to-stranding-001/",
@@ -11,11 +11,12 @@
   "entry": {
     "id": "infinitival-to-stranding-001",
     "name": "Infinitival <i>to</i> Stranding",
-    "pattern": "to-infinitival[to + unexpressed VP]",
+    "pattern": "VP[Head:V_aux to, with no complement and no gap]",
     "type": "syntactic",
     "meanings": {
       "1": {
         "definition": "Realizes an infinitival complement with overt <i>to</i> and a contextually recoverable predicate.",
+        "details": "This Constructionary analyses <i>to</i> as a defective auxiliary whose only form is the <i>to</i> form. Stranded <i>to</i> then heads its VP alone, like a modal before ellipsis, and the construction is a case of post-auxiliary ellipsis. CGEL analyses infinitival <i>to</i> as a subordinator. Whether stranded <i>to</i> has properties beyond those of auxiliary ellipsis in general is open.",
         "examples": [
           {
             "form": "I didn’t go, but I [wanted to].",
@@ -29,6 +30,11 @@
       }
     },
     "relatedConstructions": [
+      {
+        "id": "auxiliary-vp-ellipsis-001",
+        "relationship": "specialization-of",
+        "notes": "With <i>to</i> as an auxiliary, stranding is post-auxiliary ellipsis. No gap is posited."
+      },
       {
         "id": "lexical-do-so-anaphor-001",
         "relationship": "related-to"
@@ -135,10 +141,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Infinitival <i>to</i> Stranding.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/infinitival-to-stranding-001/ (snapshot 2026-12-14, 26a6927).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Infinitival <i>to</i> Stranding.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/infinitival-to-stranding-001/ (snapshot 2026-12-15, c7d7dd6).",
   "snapshot": {
-    "date": "2026-12-14",
-    "commit": "26a6927",
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
     "dirty_data": false
   }
 }

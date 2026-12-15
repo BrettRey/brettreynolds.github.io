@@ -4,7 +4,7 @@
 - pattern: measure NP + scale Adj, or [number-unit.SG-scale Adj] before a noun
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The same length is expressed by *six feet long* in a predicate and *six-foot-lon
 ## Related constructions
 
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
+- Compare: Dimension *by*: *six foot by four*, *a 15-by-30-foot pool* (`dimension-by-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Gradation (`gradation-001`)
 - Compare: Adjective (`adjective-001`): The adjective supplies the dimension measured.

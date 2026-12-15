@@ -2,15 +2,16 @@
 
 - id: `extraposed-relative-001`
 - pattern: Clause[NP with its relative realized later in the clause]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/extraposed-relative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Separates a relative from its antecedent when packaging allows the nominal to be short and the relative later.
 
 - *Several visitors arrived [who hadn’t registered].*: Constructed illustration.
+- *A candidate emerged [who knew the region and who spoke the language].*: A coordination of two relatives, both extraposed after the verb. Constructed illustration.
 
 ## Related constructions
 

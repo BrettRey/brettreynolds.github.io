@@ -4,7 +4,7 @@
 - pattern: next door (to + landmark)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/next-door-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ In *They live next door*, context supplies the landmark. *Next door to the baker
 - *I went [next door].*: Destination.
 - *The people [next door] are moving.*: Post-head modifier.
 - *We live [next door to the bakery].*: Explicit landmark.
+- *The Old Manse is beautifully situated in a field [next door to North Bridge].*: The *to*-PP names the landmark. Open American National Corpus, travel guide.
 
 ## Related constructions
 

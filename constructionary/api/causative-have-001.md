@@ -1,10 +1,10 @@
-# Causative *have* with a Bare Infinitival
+# Causative *have* with a Plain-Form Complement
 
 - id: `causative-have-001`
-- pattern: VP[have + NP + bare infinitival]
+- pattern: VP[have + NP + plain-form non-finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/causative-have-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -41,4 +41,4 @@ In *Had Kai replace the roof*, Kai is likewise the understood replacer. A nearby
 
 Helps separate causative *have* from perfect *have* and from the affected-object pattern (*had the roof replaced*).
 
-In causative *have*, the subject presents an event as arranged, instructed or brought about, and the noun phrase after *have* (*Jo*) is the one who carries it out, followed by a bare infinitival (the infinitive without *to*). *I'll have Jo check the figures*: Jo undertakes the checking. Compare perfect *have* (*Jo has checked the figures*), where *have* is an auxiliary, and affected *have* (*have the figures checked*), where the object is what is affected and no one is named as the doer.
+In causative *have*, the subject presents an event as arranged, instructed or brought about, and the noun phrase after *have* (*Jo*) is the one who carries it out, followed by a plain-form clause (the verb with no *to*). *I'll have Jo check the figures*: Jo undertakes the checking. Compare perfect *have* (*Jo has checked the figures*), where *have* is an auxiliary, and affected *have* (*have the figures checked*), where the object is what is affected and no one is named as the doer.

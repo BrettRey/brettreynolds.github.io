@@ -2,15 +2,16 @@
 
 - id: `interrogative-sluicing-001`
 - pattern: interrogative XP with the remaining clause unexpressed
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-sluicing-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Recovers a question with only the questioned part overt.
 
 - *Someone moved the keys, but I don’t know [who].*: Constructed illustration.
+- *She left early. It isn't clear [why].*: Bare *why* as the extraposed subject of *clear*. Constructed illustration.
 
 ## Related constructions
 

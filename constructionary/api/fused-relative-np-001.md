@@ -4,7 +4,7 @@
 - pattern: NP[relative expressionᵢ + ... linked gapᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ In *what she wrote*, the initial expression supplies both the nominal reference 
 
 - *I really liked [what she wrote].*: Fused relative contrasted with the interrogative after *wonder*.
 - *[What books she has] are in the attic.*: The NP has plural agreement despite containing a finite clause.
+- *Nobody knows [who or what] caused it.*: Coordinated relative words sharing one gap. Constructed illustration.
+- *And Taylor thinks: If I really believe what I've been writing, don't I have a patriotic duty to do [whatever I can] to prevent this tragedy?*: The clause ends at *can*: the missing VP is ellipsis, so there is no gap linked to *whatever* after it. Open American National Corpus, Slate.
 
 ## Related constructions
 
@@ -28,6 +30,7 @@ In *what she wrote*, the initial expression supplies both the nominal reference 
 - Compare: *That’s what I call X!* (`thats-what-i-call-assessment-001`)
 - Compare: Open Exhaustive Conditional (`unconditional-wh-adjunct-001`)
 - Kinds of this: Quantity Fused Relative with *what* (`what-quantity-fused-relative-001`)
+- Kinds of this: Additive *What's more* (`whats-more-001`)
 
 ## Projection
 

@@ -4,7 +4,7 @@
 - pattern: Det[cardinal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/cardinal-determinative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Cardinal numerative that can determine a nominal by giving a numerical value
 
 ## Related constructions
 
+- Compare: Approximate *-odd*: *thirty-odd* (`approximate-odd-001`)
 - Compare: Fused-head Numerative (`numerative-fused-head-001`)
 - Compare: Determination (`determination-001`)
 - Compare: Factor + Magnitude Numerative (`numerative-factor-modifier-001`)
@@ -28,6 +29,8 @@ Cardinal numerative that can determine a nominal by giving a numerical value
 - Compare: Grammatical Number (`grammatical-number-001`)
 - Kinds of this: Basic Numerative Lexeme (0–99) (`numerative-basic-lexeme-001`)
 - Compare: Complex Numerative (Phrasal >99) (`numerative-complex-001`)
+- Compare: Numerical PP Determiner: Approximation and Bound (`numerical-pp-determiner-001`)
+- Compare: Proportional Quantity: *one in ten*, *three out of five* (`proportional-quantity-001`)
 
 ## Sources
 

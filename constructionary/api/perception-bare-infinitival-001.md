@@ -1,10 +1,10 @@
-# Perception with a Bare Infinitival
+# Perception with a Plain-Form Complement
 
 - id: `perception-bare-infinitival-001`
-- pattern: VP[perception V + NP + bare infinitival]
+- pattern: VP[perception V + NP + plain-form non-finite clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/perception-bare-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Presents something directly perceived as an occurrence.
 ## Sources
 
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 14 §§1.4.3, 5.4 and 5.6, perception complements (discusses; bears on projection)
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, p. 65 [1ii] (discusses; bears on category-assignment): CGEL's term for a plain-form non-finite clause without *to* is bare infinitival.
 
 ## Projection
 
@@ -40,7 +41,7 @@ Compare *We heard Kai closing the latch*. The *-ing* form presents the closing a
 
 Useful for showing how a plain verb form after *see* or *hear* frames an event as a whole, compared with an *-ing* form.
 
-In this pattern a perception verb is followed by an NP and a bare infinitival: *heard Kai close the latch*. The NP is the perceived participant and the plain form follows it. The construction can present the event as a whole, while the gerund-participial alternative (*heard Kai closing the latch*) can target an ongoing phase. This dictionary marks this contrast as provisional, with medium confidence, and cites CGEL on perception complements.
+In this pattern a perception verb is followed by an NP and a plain-form non-finite clause: *heard Kai close the latch*. The NP is the perceived participant and the plain form follows it. The construction can present the event as a whole, while the gerund-participial alternative (*heard Kai closing the latch*) can target an ongoing phase. This dictionary marks this contrast as provisional, with medium confidence, and cites CGEL on perception complements.
 
 ### Child
 

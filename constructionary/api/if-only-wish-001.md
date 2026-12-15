@@ -4,7 +4,7 @@
 - pattern: standalone if only + finite clause, often modally remote
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-only-wish-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Expresses a wish concerning a possibility or unrealized state.
 - Compare: *If it isn’t X!* (`if-it-isnt-recognition-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Necessary Condition *only if* (`only-if-restriction-001`): *Only if* imposes a condition, while *if only* can express a wish.
+- Compare: Optative *Would that* (`optative-would-that-001`)
 
 ## Sources
 

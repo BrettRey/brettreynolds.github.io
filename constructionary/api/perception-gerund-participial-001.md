@@ -4,7 +4,7 @@
 - pattern: VP[perception V + NP + gerund-participial predicate]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/perception-gerund-participial-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,7 +14,8 @@ Presents a perceived participant in the course of an activity or event.
 
 ## Related constructions
 
-- Alternates with: Perception with a Bare Infinitival (`perception-bare-infinitival-001`)
+- Compare: *Go* + Activity: *go fishing*, *went hunting* (`go-activity-gerund-001`)
+- Alternates with: Perception with a Plain-Form Complement (`perception-bare-infinitival-001`)
 - A kind of: Verb Phrase (`vp-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: let’s + plain-form VP
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/lets-inclusive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,7 +16,7 @@ Proposes a course of action involving speaker and addressee or the relevant join
 
 - Compare: Imperative Negation with *do*-support (`imperative-negation-do-001`)
 - A kind of: Imperative Clause (`imperative-clause-001`)
-- Compare: *let* Permissive with a Bare Infinitival (`let-permissive-001`)
+- Compare: *let* Permissive with a Plain-Form Complement (`let-permissive-001`)
 - Compare: Open *let* Imperative (`open-let-imperative-001`)
 
 ## Sources

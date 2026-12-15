@@ -4,7 +4,7 @@
 - pattern: adjunct[what + (intervening material) + with + NP, non-finite or verbless predication, or coordination]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-with-circumstantial-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -27,6 +27,7 @@ Presents one or more circumstances as explaining the main situation.
 - Compare: Phrasal Exclamation with *what* (`what-np-exclamative-001`): A phrasal *what* exclamation expresses evaluation, while the adjunct presents explanatory circumstances; this comparison does not establish identical syntax or category.
 - Compare: *What’s with X?* and *What’s up with X?* (`whats-with-001`): Both can concern circumstances calling for an explanation, but *what’s with X?* requests an account and is interrogative; *what with X* offers an account and is non-interrogative.
 - Compare: Preposition Phrase (`pp-001`): The form contains *with* and can contain an NP; whether *what* is a modifier within the PP is not settled here.
+- Compare: Additive *What's more* (`whats-more-001`)
 
 ## Sources
 

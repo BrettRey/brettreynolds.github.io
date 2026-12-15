@@ -4,7 +4,7 @@
 - pattern: (NP | PP) + N
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/minor-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -22,6 +22,8 @@ Non-determinative phrase realizes determiner function in a restricted set of NP 
 
 - A kind of: Determination (`determination-001`)
 - Compare: Property-Value NP in a Nominal (`np-property-value-001`)
+- Kinds of this: Numerical PP Determiner: Approximation and Bound (`numerical-pp-determiner-001`)
+- Kinds of this: Range PP Determiner: *between* X *and* Y, *from* X *to* Y (`range-pp-determiner-001`)
 
 ## Sources
 

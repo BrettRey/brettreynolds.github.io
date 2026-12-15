@@ -1,7 +1,7 @@
 {
   "id": "absolute-with-predication-001",
   "name": "<i>with</i> Plus an Absolute Predication",
-  "pattern": "PP[with + NP + participial or verbless predicate]",
+  "pattern": "PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/absolute-with-predication-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/absolute-with-predication-001/",
@@ -11,7 +11,7 @@
   "entry": {
     "id": "absolute-with-predication-001",
     "name": "<i>with</i> Plus an Absolute Predication",
-    "pattern": "PP[with + NP + participial or verbless predicate]",
+    "pattern": "PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]",
     "type": "mixed",
     "meanings": {
       "1": {
@@ -20,6 +20,14 @@
           {
             "form": "[With the shutters closed], the room stayed cool.",
             "note": "Constructed illustration."
+          },
+          {
+            "form": "We slept [with the door open].",
+            "note": "Constructed illustration. <i>With</i> takes a single AdjP⁺ complement: <i>open</i> heads it and <i>the door</i> is its external complement."
+          },
+          {
+            "form": "We slept [with the door opening and closing all night].",
+            "note": "Constructed contrast. With a verb, the complement of <i>with</i> is a Clause with a Subject and a VP Head, not a ⁺ phrase."
           }
         ]
       }
@@ -37,6 +45,11 @@
       {
         "id": "what-with-circumstantial-001",
         "relationship": "related-to"
+      },
+      {
+        "id": "plus-phrase-001",
+        "relationship": "related-to",
+        "notes": "The verbless complement of <i>with</i> is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause."
       }
     ],
     "grounds": [
@@ -125,7 +138,7 @@
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
-    "depth": "sketch",
+    "depth": "entry",
     "editions": {
       "status": "draft",
       "drafted": {
@@ -140,10 +153,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"<i>with</i> Plus an Absolute Predication.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/absolute-with-predication-001/ (snapshot 2026-12-14, 26a6927).",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>with</i> Plus an Absolute Predication.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/absolute-with-predication-001/ (snapshot 2026-12-15, c7d7dd6).",
   "snapshot": {
-    "date": "2026-12-14",
-    "commit": "26a6927",
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
     "dirty_data": false
   }
 }

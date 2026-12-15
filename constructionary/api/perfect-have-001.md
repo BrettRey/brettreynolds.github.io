@@ -4,7 +4,7 @@
 - pattern: Aux HAVE + V-en
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/perfect-have-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -34,7 +34,7 @@ Marks a continuing situation spanning up to the reference time (universal/contin
 - Interacts with: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - Kinds of this: Past Perfect Anteriority (`backshift-past-perfect-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`)
-- Compare: Causative *have* with a Bare Infinitival (`causative-have-001`)
+- Compare: Causative *have* with a Plain-Form Complement (`causative-have-001`)
 - Kinds of this: Continuative Perfect (`continuative-perfect-001`)
 - Part of: Epistemic Modal over Perfect (`epistemic-perfect-modal-001`)
 - Kinds of this: Experiential Perfect (`experiential-perfect-001`)

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:it + be + PredComp:XP + cleft relative Clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-cleft-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -15,6 +15,8 @@ In *it was Kim who was sacked*, *Kim* supplies the value and the relative sets o
 - *[It was peace and quiet that he wanted most.]*: The value is *peace and quiet*.
 - *[It was to Boston that I flew.]*: A PP can occupy the foregrounded slot.
 - *[It wasn’t Kim who took the keys.]*: Constructed. The denial normally targets *Kim*’s identification, with somebody’s taking the keys treated as background.
+- *It was [reluctantly] that she agreed.*: An adverb phrase in the foregrounded position. Constructed illustration.
+- *It was [here] that they met, and [there] that they parted.*: Coordinated foregrounded elements, each with its own cleft relative. Constructed illustration.
 
 ## Related constructions
 

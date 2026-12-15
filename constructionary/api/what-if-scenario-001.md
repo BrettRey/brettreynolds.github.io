@@ -4,7 +4,7 @@
 - pattern: what if + finite clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-if-scenario-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,7 +17,7 @@ Raises a hypothetical circumstance and invites consideration of its consequences
 - Compare: *So what (if P)?* (`so-what-if-dismissal-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Question (`question-001`)
-- Compare: Deliberative *why not* with a Bare Infinitival (`why-not-proposal-001`)
+- Compare: Deliberative *why not* with a Plain-Form Predicate (`why-not-proposal-001`)
 
 ## Sources
 

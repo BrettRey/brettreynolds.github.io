@@ -4,7 +4,7 @@
 - pattern: Clause[preposed VP + Subject + stranded licensing auxiliary]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/preposed-predicate-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Repeats or validates a salient predicate by putting the verbal material first.
 
 ## Related constructions
 
+- Compare: Concessive Preposing with *as*: *Strange as it seems* (`concessive-as-preposing-001`)
 - Compare: Complement Preposing (`complement-preposing-001`)
 - Compare: Auxiliary-Stranding VP Ellipsis (`auxiliary-vp-ellipsis-001`)
 - Compare: Finite *do* Support (`finite-do-support-001`)

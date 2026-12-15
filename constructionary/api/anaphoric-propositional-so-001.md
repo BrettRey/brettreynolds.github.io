@@ -2,21 +2,24 @@
 
 - id: `anaphoric-propositional-so-001`
 - pattern: licensed predicate + so
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/anaphoric-propositional-so-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Picks up a prior proposition as the content of an attitude or utterance.
 
 - *“Are the keys inside?” “I [think so].”*: Constructed illustration.
+- *Maybe he didn't do a good job and they [told him so].*: With *tell*, *him* is the object and *so* gives the content. English Web Treebank, review text.
 
 ## Related constructions
 
 - Compare: Anaphoric *do so* (`lexical-do-so-anaphor-001`)
 - Compare: Proposition Affirmation with Fronted *so* (`proposition-affirmation-001`)
 - Alternates with: Anaphoric *not* with an Attitude Predicate (`anaphoric-propositional-not-001`): *I hope so* and *I hope not* share an attitude predicate. *So* picks up the proposition in play. *Not* picks up its negative counterpart.
+- Compare: Naming *so*: *so called*, *so named* (`naming-so-001`)
+- Compare: Pro-predicative *so*: *remained so* (`pro-predicative-so-001`)
 
 ## Sources
 

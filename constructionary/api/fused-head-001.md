@@ -4,7 +4,7 @@
 - pattern: NP[non-nominal constituent in fused-head function]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-head-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ This family covers fused determiner-head uses and fused modifier-head uses. The 
 
 - *[Everybody] left early.*: Fused determiner-head subtype
 - *The [rich] were taxed more heavily.*: Fused modifier-head subtype
+- *Nope, none of [the above].*: Discourse-deictic *the above*: the preposition *above* is in fused modifier-head function, referring to text earlier in the document. English Web Treebank, review text.
 
 ## Constraints
 

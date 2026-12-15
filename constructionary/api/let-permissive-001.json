@@ -1,7 +1,7 @@
 {
   "id": "let-permissive-001",
-  "name": "<i>let</i> Permissive with a Bare Infinitival",
-  "pattern": "VP[let + NP + bare infinitival]",
+  "name": "<i>let</i> Permissive with a Plain-Form Complement",
+  "pattern": "VP[let + NP + plain-form non-finite clause]",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/let-permissive-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/let-permissive-001/",
@@ -10,8 +10,8 @@
   },
   "entry": {
     "id": "let-permissive-001",
-    "name": "<i>let</i> Permissive with a Bare Infinitival",
-    "pattern": "VP[let + NP + bare infinitival]",
+    "name": "<i>let</i> Permissive with a Plain-Form Complement",
+    "pattern": "VP[let + NP + plain-form non-finite clause]",
     "type": "mixed",
     "meanings": {
       "1": {
@@ -37,6 +37,13 @@
         "locator": "Ch. 14 §§1.4.3, 5.4, let",
         "relation": "discusses",
         "bears-on": "projection"
+      },
+      {
+        "source": "cgel-2002",
+        "locator": "p. 65 [1ii]",
+        "relation": "discusses",
+        "bears-on": "category-assignment",
+        "note": "CGEL's term for a plain-form non-finite clause without <i>to</i> is bare infinitival."
       }
     ],
     "kind": {
@@ -52,7 +59,7 @@
     "curious": {
       "title": "Letting someone do something",
       "summary": "<i>Let</i> can be followed by a person and then a plain verb to say that an action is allowed to go ahead.",
-      "body": "In <i>They let Jo use the key</i>, the speakers allow Jo to do something. The pattern is <i>let</i>, then the person, then the verb in its plain form, as in <i>use</i>.\n\nThe meaning is permission. The action is presented as allowed to proceed. Some other ways of giving permission work a little differently. For example, you can say <i>Jo was allowed to use the key</i>, but the ordinary passive with <i>let</i> and <i>to</i> isn't available in this use.",
+      "body": "In <i>They let Jo use the key</i>, the people called <i>they</i> allow Jo to do something. The pattern is <i>let</i>, then the person, then the verb in its plain form, as in <i>use</i>.\n\nThe meaning is permission. The action is presented as allowed to proceed. Some other ways of giving permission work a little differently. For example, you can say <i>Jo was allowed to use the key</i>, but the ordinary passive with <i>let</i> and <i>to</i> isn't available in this use.",
       "examples": [
         {
           "text": "They [let Jo use the key].",
@@ -67,8 +74,8 @@
     },
     "teacher": {
       "summary": "Helps explain <i>let</i> plus a person plus a plain verb as permission, and why it lacks the passive that <i>allow</i> has.",
-      "explain": "In this use, <i>let</i> takes an NP and a bare infinitival: <i>let Jo use the key</i>. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and <i>let</i> licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with <i>let</i> and <i>to</i> is unavailable in this use, unlike <i>Jo was allowed to use the key</i>. Teaching <i>let</i> beside <i>allow</i> makes the difference easy to see.",
-      "terms": "The bare infinitival is sometimes called a bare infinitive. This dictionary also calls the form after <i>Jo</i> the plain form of the verb.",
+      "explain": "In this use, <i>let</i> takes an NP and a plain-form non-finite clause: <i>let Jo use the key</i>. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and <i>let</i> licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with <i>let</i> and <i>to</i> is unavailable in this use, unlike <i>Jo was allowed to use the key</i>. Teaching <i>let</i> beside <i>allow</i> makes the difference easy to see.",
+      "terms": "This dictionary calls the clause after <i>Jo</i> a plain-form non-finite clause. CGEL calls it a bare infinitival, and textbooks a bare infinitive.",
       "examples": [
         {
           "text": "They [let Jo use the key].",
@@ -120,17 +127,18 @@
         "model": "claude-sonnet-5-5"
       },
       "checked": {
-        "date": "2026-11-19",
-        "model": "codex (gpt-6.2-sol)",
-        "result": "pass"
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: curious.body (unsupported, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none. A recheck by Codex (same model, no write) on the revised text raised further high-severity flags, also fixed: teacher.terms (unsupported): the entry now grounds CGEL's term bare infinitival (p. 65 [1ii])."
       }
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"<i>let</i> Permissive with a Bare Infinitival.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/let-permissive-001/ (snapshot 2026-12-14, 26a6927).",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>let</i> Permissive with a Plain-Form Complement.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/let-permissive-001/ (snapshot 2026-12-15, c7d7dd6).",
   "snapshot": {
-    "date": "2026-12-14",
-    "commit": "26a6927",
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
     "dirty_data": false
   }
 }

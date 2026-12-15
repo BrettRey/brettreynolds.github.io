@@ -4,7 +4,7 @@
 - pattern: NP[directive-ostensive]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/directive-ostensive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -34,7 +34,7 @@ Directs addressee's attention to something present or imminent. Ostensive in the
 - Overlaps with: Exclamation (`exclamation-001`): Prototypically exclamatory, but murmured reminders show the profiles can come apart
 - Compare: Vocative Construction (`vocative-001`): Both are non-argumental NPs with directive function; vocative addresses hearer, directive-ostensive alerts hearer to something else
 - Can be how this appears: Exclamation (`exclamation-001`)
-- Compare: Deliberative *why not* with a Bare Infinitival (`why-not-proposal-001`)
+- Compare: Deliberative *why not* with a Plain-Form Predicate (`why-not-proposal-001`)
 
 ## Sources
 

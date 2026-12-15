@@ -1,0 +1,135 @@
+{
+  "id": "whats-more-001",
+  "name": "Additive <i>What's more</i>",
+  "pattern": "Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/whats-more-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/whats-more-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/whats-more-001/"
+  },
+  "entry": {
+    "id": "whats-more-001",
+    "name": "Additive <i>What's more</i>",
+    "pattern": "Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Adds a further point to what has already been said.",
+        "details": "Brett chose to analyse <i>what's more</i> and <i>what is more</i> as a supplementary fused relative: <i>what</i> is linked to a subject gap, and the predicative NP contains a fused determiner-head DP headed by <i>more</i> (2026-12-13). In the attested use the phrase stands at the front of its clause, set off by a comma. It adds a point rather than comparing amounts.",
+        "examples": [
+          {
+            "form": "[What's more], there need to be smarter ways to spend the money that's available, he says.",
+            "note": "Open American National Corpus, PLoS.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/plos/journal.pbio.0020310.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "type": "position",
+        "description": "Clause-initial supplement."
+      },
+      {
+        "type": "pragmatic",
+        "description": "Introduces an additional point in an argument or list."
+      }
+    ],
+    "relatedConstructions": [
+      {
+        "id": "fused-relative-np-001",
+        "relationship": "specialization-of",
+        "parthood": "formal"
+      },
+      {
+        "id": "what-with-circumstantial-001",
+        "relationship": "related-to",
+        "notes": "Another fixed use of <i>what</i>."
+      },
+      {
+        "id": "not-to-mention-addition-001",
+        "relationship": "related-to",
+        "notes": "Another additive frame."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "brett-judgment",
+        "locator": "2026-12-13",
+        "relation": "adjudicates",
+        "bears-on": "category-assignment",
+        "note": "Supplementary fused relative for <i>what's more</i> and <i>what is more</i>, with a subject gap linked to the Head-Prenucleus NP and a Det-Head DP headed by <i>more</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "<i>What's more</i> at the front of a clause predicts an additive reading rather than a comparison of amounts.",
+        "evidence": "Brett's 2026-12-13 analysis and an attested use in OANC. CGEL mentions <i>what is more important</i> as a boundary case between connective and evaluative adjuncts (p. 779) but doesn't discuss the short form.",
+        "confidence": "low"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What's more",
+      "summary": "<i>What's more</i> introduces an extra point.",
+      "body": "<i>What's more, there need to be smarter ways to spend the money.</i> The phrase adds something to the argument.\n\nIt isn't comparing amounts. In this dictionary's provisional analysis, it is a short relative phrase with <i>what</i>, and <i>more</i> is a determinative with no noun after it.",
+      "examples": [
+        {
+          "text": "[What's more], there need to be smarter ways to spend the money that's available, he says.",
+          "from": "entry"
+        }
+      ],
+      "try": "Make a case for something you like, adding your second reason with <i>What's more</i>."
+    },
+    "teacher": {
+      "summary": "Clause-initial supplementary fused relative <i>what's more</i>, adding a point.",
+      "explain": "This dictionary's provisional analysis: a supplementary fused relative, with <i>what</i> linked to a subject gap and a fused determiner-head DP headed by <i>more</i>. It stands before its clause and adds a point to the argument.",
+      "terms": "Fused relative; supplement.",
+      "examples": [
+        {
+          "text": "[What's more], there need to be smarter ways to spend the money that's available, he says.",
+          "from": "entry"
+        }
+      ],
+      "watch_for": [
+        "A learner might use <i>what's more</i> to introduce a contrasting point.",
+        "A learner might write <i>what more</i> without the verb."
+      ],
+      "activity": "Students compare <i>What's more</i>, <i>Moreover</i> and <i>Also</i> in the same argument and discuss differences in tone."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "claude-opus-5-5"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: curious.body (overstated, high); teacher.explain (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Additive <i>What's more</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/whats-more-001/ (snapshot 2026-12-15, c7d7dd6).",
+  "snapshot": {
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
+    "dirty_data": false
+  }
+}

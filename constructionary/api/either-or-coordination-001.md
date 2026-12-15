@@ -2,15 +2,16 @@
 
 - id: `either-or-coordination-001`
 - pattern: coordination[either + XP + or + XP]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/either-or-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Introduces alternatives with an overt marker at the left edge.
 
 - *Pick [either the blue folder or the red one].*: Constructed illustration.
+- *If you would like to tour with a group [either in the city or surrounding countryside], you should contact Yellow Bike Guided Tours, Nieuwezijds Kolk 29; Tel. 620 6940, fax 620 7140.*: Displaced *either*: it precedes the preposition, but the coordinates are the NPs *the city* and *surrounding countryside*. Open American National Corpus, travel guide.
 
 ## Related constructions
 

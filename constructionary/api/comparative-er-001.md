@@ -4,7 +4,7 @@
 - pattern: XP[X + -er] where X < {tall, deep, soon, near, few, ...} >
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-er-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -41,6 +41,7 @@ Semantic operation establishing reference point
 - Interacts with: Reduced *than* Comparative Clause (`than-reduced-clause-001`): *Longer than we expected* pairs a comparative adjective with a *than*-clause whose missing degree is interpreted through the comparison.
 - Compare: Suppletive Adjectival Comparison (`comparative-adjective-suppletion-001`): *Longer* marks comparative grade with the regular suffix. *Better* expresses comparative grade with a suppletive form.
 - Compare: Comparative Reduplication with *and* (`coordinate-degree-reduplication-001`)
+- Compare: Negative *any more than*: *Kim wouldn't, any more than Pat would* (`negative-any-more-than-001`)
 
 ## Sources
 

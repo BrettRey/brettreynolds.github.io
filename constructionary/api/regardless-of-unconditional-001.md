@@ -4,7 +4,7 @@
 - pattern: regardless of + NP or interrogative content clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/regardless-of-unconditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ A polar whether clause can introduce a pair of alternatives implicitly. An NP ca
 ## Related constructions
 
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`): Both make the matrix independent of alternatives. Regardless of permits an unexpanded polar whether clause in the checked comparison.
+- Compare: Verbless Unconditional: *whatever the reason*, *however difficult the struggle* (`verbless-unconditional-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Possibility modal + as well + plain-form VP, with a possible as-comparative complement.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-as-well-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -18,7 +18,7 @@ Would rather ranks one alternative above another. The as well frame can support 
 ## Related constructions
 
 - Compare: Preference *would rather* (`preference-would-rather-001`): Would rather ranks one alternative above another. The as well frame can support acting when neither alternative offers a clear advantage.
-- Compare: Deliberative *why not* with a Bare Infinitival (`why-not-proposal-001`): Both can suggest an action. May or might as well can also comment on the equivalence of two outcomes.
+- Compare: Deliberative *why not* with a Plain-Form Predicate (`why-not-proposal-001`): Both can suggest an action. May or might as well can also comment on the equivalence of two outcomes.
 
 ## Sources
 

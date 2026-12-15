@@ -1,22 +1,25 @@
 # *with* Plus an Absolute Predication
 
 - id: `absolute-with-predication-001`
-- pattern: PP[with + NP + participial or verbless predicate]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- pattern: PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/absolute-with-predication-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Presents a background condition with its own subject and predicate.
 
 - *[With the shutters closed], the room stayed cool.*: Constructed illustration.
+- *We slept [with the door open].*: Constructed illustration. *With* takes a single AdjP⁺ complement: *open* heads it and *the door* is its external complement.
+- *We slept [with the door opening and closing all night].*: Constructed contrast. With a verb, the complement of *with* is a Clause with a Subject and a VP Head, not a ⁺ phrase.
 
 ## Related constructions
 
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Absolute Supplement (`absolute-supplement-001`)
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`)
+- Compare: ⁺ Phrase: Predicative Head with an External Complement (`plus-phrase-001`): The verbless complement of *with* is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause.
 - Compare: Extended Existential with a Predicate (`extended-existential-001`)
 
 ## Sources

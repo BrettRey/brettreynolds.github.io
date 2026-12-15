@@ -4,7 +4,7 @@
 - pattern: Clause[1sg/3sg Subject + were] in selected remote environments
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/irrealis-were-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Realizes a distinct irrealis form of *be* in the first or third person singular.
 
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Inverted Conditional (`inverted-conditional-001`)
+- Compare: Optative *Would that* (`optative-would-that-001`)
 - Compare: Preference *would rather* (`preference-would-rather-001`)
 
 ## Sources

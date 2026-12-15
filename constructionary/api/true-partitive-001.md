@@ -4,7 +4,7 @@
 - pattern: NP[quantificational head or fused head + PP[of + definite/domain-establishing NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/true-partitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -12,9 +12,13 @@ Selects a subset from an established domain.
 
 - *They opened [three of the boxes].*: Constructed illustration.
 - *They bought [three of the cartons of milk].*: Constructed comparison. *Of the cartons* supplies an established group of containers. *Of milk* identifies the contents of each.
+- *If [any one of the several operators] speeds up or slows down, the line becomes unbalanced.*: *Any one* in a partitive. Open American National Corpus, non-fiction.
+- *They tried [one or two of the keys].*: A coordination of cardinals in the fused head. Constructed illustration.
+- *[Most but not all of the guests] had left.*: Coordinated quantifiers sharing one *of*-PP. Constructed illustration.
 
 ## Related constructions
 
+- Compare: Exceptive *all but*: *all but one gene* (`all-but-exceptive-001`)
 - Compare: *all of* with a Stated Magnitude (`all-of-magnitude-001`)
 - Kinds of this: *each* in a Partitive NP (`each-of-partitive-001`)
 - Compare: Fused Determiner-Head Construction (`fused-determiner-head-001`)

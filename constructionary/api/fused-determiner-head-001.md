@@ -4,7 +4,7 @@
 - pattern: NP[DP in fused-head function]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-determiner-head-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ CGEL Ch. 5 §9. Covers anaphoric uses, partitives, the compound determinatives i
 - *We liked [none] of them.*: Partitive; independent form of the determinative *no*
 - *[Everybody] left early.*: Compound determinative, not an indefinite pronoun
 - *[Those] are mine.*: Demonstrative determinative standing alone, not a demonstrative pronoun
+- *[Those few who stayed] were rewarded.*: *Few* heads the fused determiner-head after *those*, with a relative clause following. Constructed illustration.
 
 ## Constraints
 

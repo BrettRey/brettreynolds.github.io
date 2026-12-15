@@ -2,15 +2,18 @@
 
 - id: `measure-genitive-001`
 - pattern: Nom[measure NP.GEN + nominal]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-genitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Specifies a duration or monetary measure within a nominal.
 
 - *We had [another two hours’ wait].*: Constructed illustration.
+- *If you get fired, they'll tell their top executives, you get [two weeks' pay], or whatever else it is that we give to ordinary workers who get fired.*: Part of a longer sentence beginning *Perhaps now, boards of directors will toughen up:*. Open American National Corpus, Slate.
+- *Sweden had become the strongest military power in Europe after [the Thirty Years’ War], and in the mid-17th century, it set its expansionist sights on Poland.*: A measure genitive inside a proper name. Open American National Corpus, travel guide.
+- *At least if you write a travel book you actually have to come up with [a couple of hundred pages' worth of information].*: Measure genitive before *worth*, as in CGEL's *a dollar's worth of coins* (p. 372). The category of *worth* is an open item (ROADMAP adjudication 2), so no separate entry is posited. Open American National Corpus, Slate.
 
 ## Related constructions
 

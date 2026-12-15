@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + finite auxiliary + unexpressed complement]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/auxiliary-vp-ellipsis-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,8 +17,9 @@ Recovers a predicate from the preceding discourse while pronouncing the auxiliar
 
 - A kind of: Clause (`clause-001`)
 - Compare: Gapping in Coordination (`coordination-gapping-001`): Gapping leaves contrastive material on both sides of the omitted sequence.
-- Overlaps with: Infinitival *to* Stranding (`infinitival-to-stranding-001`): In *Jo has, too*, an auxiliary remains before an unexpressed VP. In *Jo tried to*, the infinitival marker remains before an unexpressed predicate.
+- Overlaps with: Infinitival *to* Stranding (`infinitival-to-stranding-001`): In *Jo has, too*, an auxiliary remains before an unexpressed VP. In *Jo tried to*, the auxiliary *to* remains without its plain-form complement.
 - Compare: Interrogative Sluicing (`interrogative-sluicing-001`): *I don’t know who* retains a wh-remnant and leaves the rest of the question unexpressed. *Jo can* retains the auxiliary before an unexpressed VP.
+- Kinds of this: Infinitival *to* Stranding (`infinitival-to-stranding-001`)
 - Compare: Anaphoric *do so* (`lexical-do-so-anaphor-001`)
 - Interacts with: Finite Auxiliary in a Polar Short Answer (`polarity-short-answer-001`)
 - Compare: Preposed Verbal Predicate (`preposed-predicate-001`)

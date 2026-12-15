@@ -4,7 +4,7 @@
 - pattern: NP[descriptor + identifier: number, letter name, or alphanumeric code]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/descriptor-identifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ The descriptor gives the kind of bearer. The following identifier picks out a be
 
 - *[Room 302A], [Multipurpose Room A]*: Cornell gives these two designations for the same space in Appel Commons.
 - *in [Gen Z]*: *Gen* identifies the referent as a generation and *Z* supplies its conventional label. Cohort boundaries can vary across sources.
+- *[Route 44] west from Lubbock, Texas, for 50 miles.*: Numeric identifier after the descriptor. Open American National Corpus, Slate.
+- *Exhibit A-4 in [Appendix A] examines a schedule for retrofitting a facility with multiple (seven) SCR retrofits.*: Letter identifier. Open American National Corpus, government text.
 
 ## Related constructions
 

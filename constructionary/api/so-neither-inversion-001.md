@@ -4,7 +4,7 @@
 - pattern: Clause[so/neither/nor + finite Aux + Subject]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-neither-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Affirms a parallel predication under matching polarity.
 ## Related constructions
 
 - Compare: Correlative Coordination with *neither … nor* (`neither-nor-coordination-001`)
+- Compare: Contrastive *Not so*: *not so her brother* (`not-so-contrast-001`)
 - Compare: Proposition Affirmation with Fronted *so* (`proposition-affirmation-001`)
 - Compare: Auxiliary-Stranding VP Ellipsis (`auxiliary-vp-ellipsis-001`)
 

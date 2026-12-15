@@ -4,16 +4,16 @@
   "url": "https://brettreynolds.ca/constructionary/",
   "licence": "CC-BY-4.0",
   "snapshot": {
-    "date": "2026-12-14",
-    "commit": "26a6927",
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
     "dirty_data": false
   },
   "counts": {
-    "linguist": 470,
-    "curious": 406,
-    "teacher": 406,
+    "linguist": 498,
+    "curious": 434,
+    "teacher": 434,
     "child": 209,
-    "sketch": 158
+    "sketch": 148
   },
   "entries": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "absolute-supplement-001",
       "name": "Absolute Supplement",
-      "pattern": "supplement[Subject:NP + non-finite VP or verbless predicate]",
+      "pattern": "supplement[Clause: Subject:NP + non-finite VP] or supplement[⁺ phrase: NP predicand + non-verbal predicate]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/absolute-supplement-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/absolute-supplement-001/",
@@ -54,7 +54,7 @@
     {
       "id": "absolute-with-predication-001",
       "name": "<i>with</i> Plus an Absolute Predication",
-      "pattern": "PP[with + NP + participial or verbless predicate]",
+      "pattern": "PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/absolute-with-predication-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/absolute-with-predication-001/",
@@ -152,6 +152,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/affected-have-participial-001.md"
     },
     {
+      "id": "all-but-exceptive-001",
+      "name": "Exceptive <i>all but</i>: <i>all but one gene</i>",
+      "pattern": "DP[Head:D all + Mod:PP[Head:P but or except + Comp:DP (cardinal, a few)]], or with the PP delayed after the head noun",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/all-but-exceptive-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/all-but-exceptive-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/all-but-exceptive-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/all-but-exceptive-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/all-but-exceptive-001.md"
+    },
+    {
       "id": "all-class-role-modifier-001",
       "name": "<i>all</i> Modifier Restricting a Role",
       "pattern": "Nom[all + class-denoting nominal or adjective + N]",
@@ -241,6 +253,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/another-additive-measure-001.md"
     },
     {
+      "id": "approximate-odd-001",
+      "name": "Approximate <i>-odd</i>: <i>thirty-odd</i>",
+      "pattern": "D[cardinal + -odd]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/approximate-odd-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/approximate-odd-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/approximate-odd-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/approximate-odd-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/approximate-odd-001.md"
+    },
+    {
       "id": "as-adjective-as-it-gets-001",
       "name": "Scale Limit with <i>as X as it gets</i>",
       "pattern": "as + gradable adjective + as + subject + get",
@@ -249,6 +273,30 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/as-adjective-as-it-gets-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/as-adjective-as-it-gets-001.md"
+    },
+    {
+      "id": "as-for-topic-001",
+      "name": "Topic <i>as for</i>",
+      "pattern": "Clause[Adjunct:PP[Head:P as for + Comp:NP or gerund-participial Clause] + Clause]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/as-for-topic-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/as-for-topic-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/as-for-topic-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/as-for-topic-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/as-for-topic-001.md"
+    },
+    {
+      "id": "aspectual-any-more-001",
+      "name": "Aspectual <i>any more</i> / <i>anymore</i>",
+      "pattern": "Clause[non-affirmative ... + Adjunct:DP[Mod:DP any + Head:D more]], written <i>anymore</i> in American English",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/aspectual-any-more-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/aspectual-any-more-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/aspectual-any-more-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/aspectual-any-more-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/aspectual-any-more-001.md"
     },
     {
       "id": "auxiliary-chain-001",
@@ -373,6 +421,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/be-passive-001.md"
     },
     {
+      "id": "better-to-evaluative-001",
+      "name": "Independent <i>Better to</i>: Evaluative AdjP⁺ with an Infinitival Predicand",
+      "pattern": "AdjP⁺[Head:AdjP (better or worse) + Comp_ext:Clause (to-infinitival) (+ Comp_ind:PP[than + NP or infinitival])], independent",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/better-to-evaluative-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/better-to-evaluative-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/better-to-evaluative-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/better-to-evaluative-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/better-to-evaluative-001.md"
+    },
+    {
       "id": "both-and-coordination-001",
       "name": "Correlative <i>both … and</i>",
       "pattern": "coordination[both + XP + and + XP]",
@@ -444,8 +504,8 @@
     },
     {
       "id": "causative-have-001",
-      "name": "Causative <i>have</i> with a Bare Infinitival",
-      "pattern": "VP[have + NP + bare infinitival]",
+      "name": "Causative <i>have</i> with a Plain-Form Complement",
+      "pattern": "VP[have + NP + plain-form non-finite clause]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/causative-have-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/causative-have-001/",
@@ -722,6 +782,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/concealed-passive-ing-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/concealed-passive-ing-001.md"
+    },
+    {
+      "id": "concessive-as-preposing-001",
+      "name": "Concessive Preposing with <i>as</i>: <i>Strange as it seems</i>",
+      "pattern": "Clause[Prenucleus:AdjP or VP (predicate) + as + Subject:NP + verb (+ gap linked to the Prenucleus)] in concessive adjunct function",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/concessive-as-preposing-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/concessive-as-preposing-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/concessive-as-preposing-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/concessive-as-preposing-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/concessive-as-preposing-001.md"
     },
     {
       "id": "constituent-not-negation-001",
@@ -1172,6 +1244,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/differential-measure-comparative-001.md"
     },
     {
+      "id": "dimension-by-001",
+      "name": "Dimension <i>by</i>: <i>six foot by four</i>, <i>a 15-by-30-foot pool</i>",
+      "pattern": "DP[Head:D (cardinal) + Mod:PP[Head:P by or × + Comp:DP (cardinal)]] (+ unit noun), as predicative, measure phrase, or attributive modifier",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/dimension-by-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/dimension-by-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/dimension-by-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/dimension-by-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/dimension-by-001.md"
+    },
+    {
       "id": "direct-quotation-001",
       "name": "Direct Quotation with Reporting Predicate",
       "pattern": "quotation + reporting predicate or reporting predicate + quotation",
@@ -1394,6 +1478,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/equative-as-as-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/equative-as-as-001.md"
+    },
+    {
+      "id": "etc-list-extension-001",
+      "name": "List Extension <i>etc.</i>",
+      "pattern": "Coordination[Coordinate:XP (+ Coordinate:XP ...) + final Coordinate[Marker-Head:Coordinator etc.]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/etc-list-extension-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/etc-list-extension-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/etc-list-extension-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/etc-list-extension-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/etc-list-extension-001.md"
     },
     {
       "id": "evaluation-of-person-001",
@@ -1790,6 +1886,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/get-event-passive-001.md"
     },
     {
+      "id": "go-activity-gerund-001",
+      "name": "<i>Go</i> + Activity: <i>go fishing</i>, <i>went hunting</i>",
+      "pattern": "VP[Head:V go + Comp:Clause[Head:VP (gerund-participle of an activity verb)]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/go-activity-gerund-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/go-activity-gerund-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/go-activity-gerund-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/go-activity-gerund-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/go-activity-gerund-001.md"
+    },
+    {
       "id": "goal-complement-001",
       "name": "Goal Locative-Complement Construction",
       "pattern": "Head:V + Comp:PP[locative, goal]",
@@ -2003,6 +2111,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/if-and-when-contingency-001.md"
     },
     {
+      "id": "if-any-hedge-001",
+      "name": "Hedged Limit <i>few if any</i>, <i>little if any</i>",
+      "pattern": "DP[Head:D (few or little) + Mod:PP[Head:P if + Comp:DP[Head:D any]]], or with the PP delayed after the head noun",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/if-any-hedge-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/if-any-hedge-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/if-any-hedge-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/if-any-hedge-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/if-any-hedge-001.md"
+    },
+    {
       "id": "if-conditional-001",
       "name": "Open and Remote <i>if</i>-Conditionals",
       "pattern": "Clause with an adjunct PP[if + finite declarative clause]",
@@ -2024,6 +2144,30 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/if-it-isnt-recognition-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/if-it-isnt-recognition-001.md"
+    },
+    {
+      "id": "if-necessary-possible-001",
+      "name": "<i>If necessary</i>, <i>Wherever Possible</i>",
+      "pattern": "PP[Head:P (if, when, whenever, where, wherever; marginally unless) + Comp:AdjP (necessary or possible)]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/if-necessary-possible-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/if-necessary-possible-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/if-necessary-possible-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/if-necessary-possible-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/if-necessary-possible-001.md"
+    },
+    {
+      "id": "if-not-escalation-001",
+      "name": "Scalar <i>if not</i>: <i>many, if not most</i>",
+      "pattern": "X + PP[Head:P if + Comp:[not + Y]], where Y is stronger than X on the same scale (DP, AdjP)",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/if-not-escalation-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/if-not-escalation-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/if-not-escalation-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/if-not-escalation-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/if-not-escalation-001.md"
     },
     {
       "id": "if-only-wish-001",
@@ -2299,7 +2443,7 @@
     {
       "id": "infinitival-to-stranding-001",
       "name": "Infinitival <i>to</i> Stranding",
-      "pattern": "to-infinitival[to + unexpressed VP]",
+      "pattern": "VP[Head:V_aux to, with no complement and no gap]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/infinitival-to-stranding-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/infinitival-to-stranding-001/",
@@ -2543,8 +2687,8 @@
     },
     {
       "id": "let-permissive-001",
-      "name": "<i>let</i> Permissive with a Bare Infinitival",
-      "pattern": "VP[let + NP + bare infinitival]",
+      "name": "<i>let</i> Permissive with a Plain-Form Complement",
+      "pattern": "VP[let + NP + plain-form non-finite clause]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/let-permissive-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/let-permissive-001/",
@@ -2615,6 +2759,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/light-verb-event-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/light-verb-event-001.md"
+    },
+    {
+      "id": "limiting-as-far-as-001",
+      "name": "Limiting <i>as far as</i> / <i>so far as</i>",
+      "pattern": "PP[Head:P as far as or so far as + Comp:Clause (content clause: <i>I know</i>, <i>I can tell</i>, <i>X is concerned</i>, <i>X goes</i>) or NP]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/limiting-as-far-as-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/limiting-as-far-as-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/limiting-as-far-as-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/limiting-as-far-as-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/limiting-as-far-as-001.md"
     },
     {
       "id": "locative-location-variant-001",
@@ -2982,6 +3138,30 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/named-calendar-position-001.md"
     },
     {
+      "id": "naming-as-clause-001",
+      "name": "Naming <i>as</i>-Clause: <i>as it is called</i>, <i>as they are known</i>",
+      "pattern": "PP[Head:P as + Comp:Clause[Subject:NP (pronoun) + passive called, known, or termed + gap (predicative, linked to the name)]] in supplement function after a name",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/naming-as-clause-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/naming-as-clause-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/naming-as-clause-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/naming-as-clause-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/naming-as-clause-001.md"
+    },
+    {
+      "id": "naming-so-001",
+      "name": "Naming <i>so</i>: <i>so called</i>, <i>so named</i>",
+      "pattern": "VP[Head:V (passive called, named, labelled) + PredComp:AdvP[Head:Adv so]], with <i>so</i> standing for a linguistic expression",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/naming-so-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/naming-so-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/naming-so-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/naming-so-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/naming-so-001.md"
+    },
+    {
       "id": "necessity-have-to-001",
       "name": "Necessity <i>have to</i>",
       "pattern": "inflected have + to-infinitival expressing necessity",
@@ -2990,6 +3170,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/necessity-have-to-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/necessity-have-to-001.md"
+    },
+    {
+      "id": "negative-any-more-than-001",
+      "name": "Negative <i>any more than</i>: <i>Kim wouldn't, any more than Pat would</i>",
+      "pattern": "Clause[negative ... + Adjunct:DP[Mod:DP any + Head:D more + Comp:PP[than + Clause (reduced comparative)]]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/negative-any-more-than-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/negative-any-more-than-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/negative-any-more-than-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/negative-any-more-than-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/negative-any-more-than-001.md"
     },
     {
       "id": "negative-concord-001",
@@ -3233,6 +3425,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/not-only-but-also-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/not-only-but-also-001.md"
+    },
+    {
+      "id": "not-so-contrast-001",
+      "name": "Contrastive <i>Not so</i>: <i>not so her brother</i>",
+      "pattern": "AdvP⁺[Head:AdvP[not + so] + Comp_ext:NP (predicand, after the head)], or <i>not so</i> + PP",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/not-so-contrast-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/not-so-contrast-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/not-so-contrast-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/not-so-contrast-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/not-so-contrast-001.md"
     },
     {
       "id": "not-that-denial-001",
@@ -3673,6 +3877,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/numerical-label-001.md"
     },
     {
+      "id": "numerical-pp-determiner-001",
+      "name": "Numerical PP Determiner: Approximation and Bound",
+      "pattern": "NP[Det:PP[Head:P (about, around, over, under, up to, close to, in excess of) + Comp:DP (cardinal)] + Head:Nom]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/numerical-pp-determiner-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/numerical-pp-determiner-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/numerical-pp-determiner-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/numerical-pp-determiner-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/numerical-pp-determiner-001.md"
+    },
+    {
       "id": "object-ascriptive-001",
       "name": "Object-Oriented Ascriptive Predicative",
       "pattern": "VP[Head:V + Od:NPᵢ + PredComp:NPᵢ or AdjPᵢ]",
@@ -3776,7 +3992,7 @@
     {
       "id": "open-let-imperative-001",
       "name": "Open <i>let</i> Imperative",
-      "pattern": "imperative let + non-inclusive NP + bare infinitival",
+      "pattern": "imperative let + non-inclusive NP + plain-form non-finite clause",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/open-let-imperative-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/open-let-imperative-001/",
@@ -3785,6 +4001,30 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/open-let-imperative-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/open-let-imperative-001.md"
+    },
+    {
+      "id": "optative-would-that-001",
+      "name": "Optative <i>Would that</i>",
+      "pattern": "Clause[Head:VP[Head:V_aux would (no subject) + Comp:Clause[Marker:that + Clause (irrealis were or modal preterite)]]], main clause",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/optative-would-that-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/optative-would-that-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/optative-would-that-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/optative-would-that-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/optative-would-that-001.md"
+    },
+    {
+      "id": "or-so-approximative-001",
+      "name": "Approximative <i>or so</i>",
+      "pattern": "Coordination[Coordinate:DP (cardinal) or NP (quantity) + Coordinate:AdvP[Marker:or + Head:so]] in determiner or modifier function",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/or-so-approximative-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/or-so-approximative-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/or-so-approximative-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/or-so-approximative-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/or-so-approximative-001.md"
     },
     {
       "id": "ostensive-np-001",
@@ -3863,8 +4103,8 @@
     },
     {
       "id": "perception-bare-infinitival-001",
-      "name": "Perception with a Bare Infinitival",
-      "pattern": "VP[perception V + NP + bare infinitival]",
+      "name": "Perception with a Plain-Form Complement",
+      "pattern": "VP[perception V + NP + plain-form non-finite clause]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/perception-bare-infinitival-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/perception-bare-infinitival-001/",
@@ -3915,7 +4155,7 @@
     {
       "id": "personal-determiner-001",
       "name": "Personal Determination with <i>we</i> or <i>you</i>",
-      "pattern": "NP[we/us or you + plural nominal]",
+      "pattern": "NP[Det:NP[Head:Nom[Head:N_pro we/us or you]] + Head:Nom[plural nominal]]",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/personal-determiner-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/personal-determiner-001/",
@@ -3938,8 +4178,8 @@
     },
     {
       "id": "plain-make-causative-001",
-      "name": "<i>make</i> Causative with a Bare Infinitival",
-      "pattern": "VP[make + NP + bare infinitival]; passive be made + to-infinitival",
+      "name": "<i>make</i> Causative with a Plain-Form Complement",
+      "pattern": "VP[make + NP + plain-form non-finite clause]; passive be made + to-infinitival",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/plain-make-causative-001/",
         "teacher": "https://brettreynolds.ca/constructionary/teacher/plain-make-causative-001/",
@@ -3974,6 +4214,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/plural-s-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/plural-s-001.md"
+    },
+    {
+      "id": "plus-phrase-001",
+      "name": "⁺ Phrase: Predicative Head with an External Complement",
+      "pattern": "XP⁺[Comp_ext:NP or Clause (predicand) + Head:XP (predicate: AdjP, PP, NP, or AdvP)]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/plus-phrase-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/plus-phrase-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/plus-phrase-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/plus-phrase-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/plus-phrase-001.md"
     },
     {
       "id": "polarity-short-answer-001",
@@ -4050,6 +4302,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/pp-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/pp-001.md"
+    },
+    {
+      "id": "predicative-for-001",
+      "name": "Predicative <i>for</i>: <i>took him for dead</i>, <i>passes for a locker</i>",
+      "pattern": "VP[Head:V take or pass + (Obj:NP) + Comp:PP[Head:P for + Comp:AdjP or NP (predicative)]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/predicative-for-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/predicative-for-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/predicative-for-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/predicative-for-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/predicative-for-001.md"
     },
     {
       "id": "preference-would-rather-001",
@@ -4251,6 +4515,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/pro-nominal-one-001.md"
     },
     {
+      "id": "pro-predicative-so-001",
+      "name": "Pro-predicative <i>so</i>: <i>remained so</i>",
+      "pattern": "VP[Head:V (seem, remain, become; marginally be) + PredComp:AdvP[Head:Adv so]], with <i>so</i> anaphoric to a predicative",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/pro-predicative-so-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/pro-predicative-so-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/pro-predicative-so-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/pro-predicative-so-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/pro-predicative-so-001.md"
+    },
+    {
       "id": "progressive-futurate-001",
       "name": "Progressive Futurate",
       "pattern": "Clause[progressive be + V-ing + future anchor]",
@@ -4300,6 +4576,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/proper-name-secondary-use-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/proper-name-secondary-use-001.md"
+    },
+    {
+      "id": "proportional-quantity-001",
+      "name": "Proportional Quantity: <i>one in ten</i>, <i>three out of five</i>",
+      "pattern": "NP[Det:DP[Head:D (cardinal) + Mod:PP[in or out of + Comp:DP (cardinal)]] + Head:Nom (plural)]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/proportional-quantity-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/proportional-quantity-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/proportional-quantity-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/proportional-quantity-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/proportional-quantity-001.md"
     },
     {
       "id": "proposition-affirmation-001",
@@ -4374,6 +4662,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/quotative-inversion-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/quotative-inversion-001.md"
+    },
+    {
+      "id": "range-pp-determiner-001",
+      "name": "Range PP Determiner: <i>between</i> X <i>and</i> Y, <i>from</i> X <i>to</i> Y",
+      "pattern": "NP[Det:PP[Head:P between + Comp:Coordination (cardinal DP and cardinal DP)] + Head:Nom] or NP[Det:PP[Head:P from + Comp:DP (cardinal) + Comp:PP[to + DP (cardinal)]] + Head:Nom]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/range-pp-determiner-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/range-pp-determiner-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/range-pp-determiner-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/range-pp-determiner-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/range-pp-determiner-001.md"
     },
     {
       "id": "re-iterative-prefix-001",
@@ -5261,6 +5561,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/true-partitive-001.md"
     },
     {
+      "id": "try-and-pseudocoordination-001",
+      "name": "<i>Try and</i> + Plain Form",
+      "pattern": "VP[Head:V try (plain form or plain present, no suffix) + Comp:[and + VP (plain form)]]",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/try-and-pseudocoordination-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/try-and-pseudocoordination-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/try-and-pseudocoordination-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/try-and-pseudocoordination-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/try-and-pseudocoordination-001.md"
+    },
+    {
       "id": "unconditional-wh-adjunct-001",
       "name": "Open Exhaustive Conditional",
       "pattern": "adjunct[interrogative XP or wh-ever + finite clause]",
@@ -5335,6 +5647,18 @@
       },
       "json": "https://brettreynolds.ca/constructionary/api/verb-particle-object-001.json",
       "markdown": "https://brettreynolds.ca/constructionary/api/verb-particle-object-001.md"
+    },
+    {
+      "id": "verbless-unconditional-001",
+      "name": "Verbless Unconditional: <i>whatever the reason</i>, <i>however difficult the struggle</i>",
+      "pattern": "NP⁺[Head:NP (fused whatever, whichever) + Comp_ext:NP] or AdjP⁺[Head:AdjP (however + adjective) + Comp_ext:NP], in adjunct or supplement function",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/verbless-unconditional-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/verbless-unconditional-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/verbless-unconditional-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/verbless-unconditional-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/verbless-unconditional-001.md"
     },
     {
       "id": "vocative-001",
@@ -5540,6 +5864,18 @@
       "markdown": "https://brettreynolds.ca/constructionary/api/whats-good-of-001.md"
     },
     {
+      "id": "whats-more-001",
+      "name": "Additive <i>What's more</i>",
+      "pattern": "Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial",
+      "urls": {
+        "curious": "https://brettreynolds.ca/constructionary/whats-more-001/",
+        "teacher": "https://brettreynolds.ca/constructionary/teacher/whats-more-001/",
+        "linguist": "https://brettreynolds.ca/constructionary/linguist/whats-more-001/"
+      },
+      "json": "https://brettreynolds.ca/constructionary/api/whats-more-001.json",
+      "markdown": "https://brettreynolds.ca/constructionary/api/whats-more-001.md"
+    },
+    {
       "id": "whats-not-to-like-001",
       "name": "<i>What’s not to like (about X)?</i>",
       "pattern": "what’s not to like with optional about phrase identifying the target",
@@ -5581,7 +5917,7 @@
     },
     {
       "id": "why-not-proposal-001",
-      "name": "Deliberative <i>why not</i> with a Bare Infinitival",
+      "name": "Deliberative <i>why not</i> with a Plain-Form Predicate",
       "pattern": "why not + plain verbal predicate",
       "urls": {
         "curious": "https://brettreynolds.ca/constructionary/why-not-proposal-001/",

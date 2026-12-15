@@ -4,13 +4,13 @@
 - pattern: NP[vocative]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/vocative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Addresses the hearer directly, identifying them as the intended recipient
 
-Forms its own intonation phrase, typically with fall-rise or level contour; summons use may have high sustained "calling" contour. Not syntactically integrated as a clause argument. NP is either bare or determined by 1st/2nd person forms only (genitive *my*/*our*/*your*, or determinative *you*).
+Forms its own intonation phrase, typically with fall-rise or level contour; summons use may have high sustained "calling" contour. Not syntactically integrated as a clause argument. NP is either bare or determined by 1st/2nd person forms only (genitive *my*/*our*/*your*, or the pronoun *you* in determiner function).
 
 - *[Mom], can you help me?*: Bare kinship term, clause-initial
 - *I think, [Brett], you're wrong.*: Bare proper name, clause-medial
@@ -19,7 +19,7 @@ Forms its own intonation phrase, typically with fall-rise or level contour; summ
 - *[My friend], let me explain.*: 1st-person genitive determiner
 - *[Our Father], who art in heaven...*: 1st-person plural genitive
 - *[Your majesty], we request an audience.*: 2nd-person genitive, honorific
-- *[You idiot], watch out!*: 2nd-person personal determinative
+- *[You idiot], watch out!*: 2nd-person pronoun heading an NP in determiner function
 
 ## Constraints
 
@@ -70,7 +70,7 @@ This dictionary marks this account as provisional.
 
 Helps explain direct address, its separate intonation and the determiners it allows.
 
-A vocative addresses the hearer directly. It forms its own intonation phrase, with a fall-rise or level contour, or a high sustained calling contour for a summons. It is not selected by the verb and is not syntactically integrated as a clause argument. The noun phrase is either bare or determined only by first- and second-person forms (the genitives *my*, *our*, *your*, or the determinative *you*). It can occur clause-initially, clause-medially or clause-finally, and it needs an addressee, real or imagined. In an imperative, an overt subject and a vocative can co-occur, as in *Lee, you take the first shift*. This dictionary marks its analysis provisional.
+A vocative addresses the hearer directly. It forms its own intonation phrase, with a fall-rise or level contour, or a high sustained calling contour for a summons. It is not selected by the verb and is not syntactically integrated as a clause argument. The noun phrase is either bare or determined only by first- and second-person forms (the genitives *my*, *our*, *your*, or the pronoun *you* before a noun). It can occur clause-initially, clause-medially or clause-finally, and it needs an addressee, real or imagined. In an imperative, an overt subject and a vocative can co-occur, as in *Lee, you take the first shift*. This dictionary marks its analysis provisional.
 
 ### Child
 

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + linking verb + PredComp:XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-ascriptive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Attributes a property, class or condition to the subject referent.
 - Kinds of this: Adjectival Passive (`adjectival-passive-001`)
 - Interacts with: Bare Role Construction (`bare-role-001`)
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`)
+- Compare: Predicative *for*: *took him for dead*, *passes for a locker* (`predicative-for-001`)
+- Compare: Pro-predicative *so*: *remained so* (`pro-predicative-so-001`)
 - Compare: Specificational Copular Clause (`specificational-copular-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)

@@ -1,0 +1,157 @@
+{
+  "id": "if-any-hedge-001",
+  "name": "Hedged Limit <i>few if any</i>, <i>little if any</i>",
+  "pattern": "DP[Head:D (few or little) + Mod:PP[Head:P if + Comp:DP[Head:D any]]], or with the PP delayed after the head noun",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/if-any-hedge-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/if-any-hedge-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/if-any-hedge-001/"
+  },
+  "entry": {
+    "id": "if-any-hedge-001",
+    "name": "Hedged Limit <i>few if any</i>, <i>little if any</i>",
+    "pattern": "DP[Head:D (few or little) + Mod:PP[Head:P if + Comp:DP[Head:D any]]], or with the PP delayed after the head noun",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Says that there are few or none, or little or none, allowing that the amount may be zero.",
+        "details": "<i>Few</i> on its own implicates that there are some. <i>If any</i> cancels that implicature without asserting that there are none. The first term must be <i>few</i> or <i>little</i>, not <i>a few</i>: CGEL stars <i>A few if any of them did as well as Kim</i>. The PP can be set off by commas or delayed after the noun (<i>Few guests, if any, will arrive on time</i>).",
+        "examples": [
+          {
+            "form": "The Latin, Greek, or Old English roots are readily discernible (though I cannot explain the -etz in the last case), and generate [few if any] metaphorical overtones.",
+            "note": "Open American National Corpus, Verbatim.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL23_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Opponents of today's rulers have [few, if any,] ways to participate in the existing political system.",
+            "note": "Set off by commas. Open American National Corpus, 9/11 Commission Report.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-2.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "type": "syntactic",
+        "description": "The determinative modified is <i>few</i> or <i>little</i>; <i>a few</i> is excluded."
+      },
+      {
+        "type": "semantic",
+        "description": "<i>If any</i> cancels the implicature that the amount is non-zero."
+      }
+    ],
+    "relatedConstructions": [
+      {
+        "id": "if-not-escalation-001",
+        "relationship": "related-to",
+        "notes": "<i>If not</i> cancels an upper-bound implicature instead."
+      },
+      {
+        "id": "all-but-exceptive-001",
+        "relationship": "related-to",
+        "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+      },
+      {
+        "id": "proportional-quantity-001",
+        "relationship": "related-to"
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "p. 367 [32], [34ii]",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "<i>Few if any / indeed none of them did as well as Kim</i>; the implicature of <i>few</i> can be cancelled. <i>A few if any ...</i> is starred."
+      },
+      {
+        "source": "cgel-2002",
+        "locator": "p. 433 [8i]",
+        "relation": "discusses",
+        "bears-on": "category-assignment",
+        "note": "<i>Few, if any, guests will arrive on time</i>, a PP in post-head modifier function in the DP, with the delayed alternant <i>Few guests, if any, ...</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "<i>If any</i> after <i>few</i> or <i>little</i> predicts a reading compatible with zero, exclusion after <i>a few</i>, and an alternant with the PP after the noun.",
+        "evidence": "CGEL's analysis and judgments (pp. 367, 433) and attested uses in OANC.",
+        "confidence": "high"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Few, if any",
+      "summary": "<i>Few, if any</i> means there are very few, and perhaps none at all.",
+      "body": "<i>Few</i> on its own suggests there are some. Adding <i>if any</i> leaves room for zero: <i>Opponents have few, if any, ways to participate.</i>\n\nIt works with <i>few</i> and <i>little</i>, not with <i>a few</i>.",
+      "examples": [
+        {
+          "text": "Opponents of today's rulers have [few, if any,] ways to participate in the existing political system.",
+          "from": "entry"
+        }
+      ],
+      "try": "Rewrite <i>There are few good options</i> with <i>if any</i>. What possibility have you added?"
+    },
+    "teacher": {
+      "summary": "<i>If any</i> modifying <i>few</i> or <i>little</i>, allowing the amount to be zero.",
+      "explain": "<i>Few</i> implicates \"some\"; <i>if any</i> cancels that implicature without asserting \"none\". The first term must be <i>few</i> or <i>little</i>; CGEL stars <i>a few if any</i>. The PP can sit inside the DP or be delayed after the noun (<i>Few guests, if any, ...</i>).",
+      "terms": "Implicature; cancellation.",
+      "examples": [
+        {
+          "text": "The Latin, Greek, or Old English roots are readily discernible (though I cannot explain the -etz in the last case), and generate [few if any] metaphorical overtones.",
+          "from": "entry"
+        },
+        {
+          "text": "Opponents of today's rulers have [few, if any,] ways to participate in the existing political system.",
+          "from": "entry"
+        }
+      ],
+      "watch_for": [
+        "A learner might write <i>a few, if any</i>.",
+        "A learner might read <i>few if any</i> as a firm \"none\"."
+      ],
+      "activity": "Students compare <i>few</i>, <i>few if any</i> and <i>none</i> in the same sentence and rank how strong each claim is."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "claude-opus-5-5"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: curious.body (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Hedged Limit <i>few if any</i>, <i>little if any</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/if-any-hedge-001/ (snapshot 2026-12-15, c7d7dd6).",
+  "snapshot": {
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
+    "dirty_data": false
+  }
+}

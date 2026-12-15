@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NPᵢ + Comp:PP[into + gerund-participial Clause with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/into-causative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -21,7 +21,7 @@ In *talk someone into leaving*, *talk* supplies a means and the object supplies 
 - Compare: Caused-Motion Construction (`caused-motion-001`): Both pair an object with an endpoint. Here the endpoint is a situation expressed by a gerund-participial clause.
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): Both can license an object to which the result applies.
 - Compare: *out of* Causative with an *-ing* Clause (`out-of-ing-causative-001`)
-- Compare: *make* Causative with a Bare Infinitival (`plain-make-causative-001`)
+- Compare: *make* Causative with a Plain-Form Complement (`plain-make-causative-001`)
 
 ## Sources
 

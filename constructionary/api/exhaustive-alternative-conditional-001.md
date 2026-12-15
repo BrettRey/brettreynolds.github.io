@@ -2,15 +2,16 @@
 
 - id: `exhaustive-alternative-conditional-001`
 - pattern: adjunct[whether + alternatives linked by or]
-- status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
+- status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exhaustive-alternative-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 States that the outcome holds whichever of the presented alternatives obtains.
 
 - *[Whether Lee comes or not], the meeting goes ahead.*: Constructed illustration.
+- *You'll get there on time, [whether by train or by bus].*: Phrasal alternatives: *whether* takes a coordination of PPs, with no verb. Constructed illustration.
 
 ## Related constructions
 

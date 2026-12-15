@@ -4,7 +4,7 @@
 - pattern: Not to mention followed by added material, including an NP or gerund-participial clause in the checked examples.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-to-mention-addition-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The added item can belong to a different syntactic category from the earlier one
 ## Related constructions
 
 - Compare: *X, let alone Y* (`let-alone-001`): The two expressions can add an argument on a scale. The documented not to mention pattern can introduce unlike categories and appear initially.
+- Compare: Additive *What's more* (`whats-more-001`)
 
 ## Sources
 

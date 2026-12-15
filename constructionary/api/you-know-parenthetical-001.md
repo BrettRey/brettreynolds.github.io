@@ -4,7 +4,7 @@
 - pattern: you know set off from an associated utterance
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/you-know-parenthetical-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ The formula can occur at the start or within the turn. The associated material c
 
 - *It was, [you know], the kind of room where every sound echoes.*: Constructed illustration.
 - *You know [that the room echoes].*: Constructed comparison.
+- *We need a new, [you know], dishwasher.*: Inside a nominal, before its head noun, while the speaker searches for the word. Constructed illustration.
 
 ## Related constructions
 

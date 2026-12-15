@@ -4,11 +4,13 @@
 - pattern: NP[Det:a few + plural count nominal, or Det:a little + non-count nominal]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/positive-paucal-a-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Presents a small quantity as a positive amount.
+
+*A few* and *a little* have internal structure. One analysis takes *few* or *little* as head of the DP, with *a* as its modifier; Brett hasn't ruled on that structure, so this entry doesn't adopt it.
 
 - *We still have [a little time].*: Constructed illustration.
 

@@ -1,10 +1,10 @@
-# *let* Permissive with a Bare Infinitival
+# *let* Permissive with a Plain-Form Complement
 
 - id: `let-permissive-001`
-- pattern: VP[let + NP + bare infinitival]
+- pattern: VP[let + NP + plain-form non-finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/let-permissive-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,11 +17,12 @@ Presents an action as permitted or allowed to proceed.
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Inclusive *let’s* Imperative (`lets-inclusive-001`)
 - Compare: Open *let* Imperative (`open-let-imperative-001`)
-- Overlaps with: *make* Causative with a Bare Infinitival (`plain-make-causative-001`)
+- Overlaps with: *make* Causative with a Plain-Form Complement (`plain-make-causative-001`)
 
 ## Sources
 
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 14 §§1.4.3, 5.4, let (discusses; bears on projection)
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, p. 65 [1ii] (discusses; bears on category-assignment): CGEL's term for a plain-form non-finite clause without *to* is bare infinitival.
 
 ## Projection
 
@@ -33,7 +34,7 @@ Presents an action as permitted or allowed to proceed.
 
 *Let* can be followed by a person and then a plain verb to say that an action is allowed to go ahead.
 
-In *They let Jo use the key*, the speakers allow Jo to do something. The pattern is *let*, then the person, then the verb in its plain form, as in *use*.
+In *They let Jo use the key*, the people called *they* allow Jo to do something. The pattern is *let*, then the person, then the verb in its plain form, as in *use*.
 
 The meaning is permission. The action is presented as allowed to proceed. Some other ways of giving permission work a little differently. For example, you can say *Jo was allowed to use the key*, but the ordinary passive with *let* and *to* isn't available in this use.
 
@@ -41,7 +42,7 @@ The meaning is permission. The action is presented as allowed to proceed. Some o
 
 Helps explain *let* plus a person plus a plain verb as permission, and why it lacks the passive that *allow* has.
 
-In this use, *let* takes an NP and a bare infinitival: *let Jo use the key*. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and *let* licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with *let* and *to* is unavailable in this use, unlike *Jo was allowed to use the key*. Teaching *let* beside *allow* makes the difference easy to see.
+In this use, *let* takes an NP and a plain-form non-finite clause: *let Jo use the key*. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and *let* licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with *let* and *to* is unavailable in this use, unlike *Jo was allowed to use the key*. Teaching *let* beside *allow* makes the difference easy to see.
 
 ### Child
 

@@ -4,19 +4,16 @@
 - pattern: Clause-like constituent[no Head:VP]; basic non-headed units or a headed expansion
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-analogue-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 Conveys clause-like semantic or discourse content without a VP Head and is not a Clause
 
-This node houses the constructions that CGEL calls verbless clauses while rejecting their assignment to the Clause category. Some have an overt subject-like expression plus a predicative expression (*their hands above their heads*; *Dinner over*); others consist overtly of a single NP, AdjP, PP, or predicative phrase whose subject or copular relation is recovered from the licensing construction or discourse (*What a disaster!*; *No entry*). In basic non-headed units the daughter phrases retain their own internal Heads, but neither is Head of the unit. An expanded clause analogue can have a clause-analogue Head and an adjunct, as in the comparative-correlative example below. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax.
+This node houses non-headed units with clause-like content that are not Clauses. It formerly housed all of what CGEL calls verbless clauses. Under Brett's 2026-12-13 ruling there are no verbless clauses, and a predicand plus a predicative phrase (*their hands above their heads*; *Dinner over*) is a headed ⁺ phrase (plus-phrase-001), not a clause analogue. What remains here are units in which no daughter is Head: each arm of a verbless comparative correlative has two Members. An expanded clause analogue can have a clause-analogue Head and an adjunct, as in the comparative-correlative example below. Single-phrase utterances with conventional clause-like force (*What a disaster!*; *No entry*) stay listed here for now; the ruling does not cover them, and whether they are clause analogues or ordinary phrases used as utterances is open. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax.
 
-- *They stood with [their hands above their heads].*: Subject-like NP plus locative predicative, licensed as complement of with
-- *[Dinner over], they resumed their game.*: Supplement with subject-like NP and predicative expression
-- *[What a disaster]!*: Non-headed exclamative packaging with understood subject and copular relation
-- *[No entry].*: Non-verbal directive whose prohibition is supplied constructionally
-- *[Ed quite competent]?*: Bare-predication polar echo with subject-like NP and predicative AdjP
+- *[What a disaster]!*: Single-phrase exclamation with an understood copular relation. Its status here is open: *what a disaster* is an NP in which the determinative *what* is a predeterminer modifier (what-np-exclamative-001).
+- *[No entry].*: Non-verbal directive whose prohibition is supplied constructionally. Status here open, as for the exclamation above.
 - *[The finer the thread, and the more complex the pattern, the more expensive the piece.]*: The coordinated first two units form one adjunct to the third, which is Head of the expanded clause analogue. Each of the three individual comparative units is internally headless, with two Members. Open American National Corpus, travel guide; Q0905 treebank analysis adjudicated by Brett.
 
 ## Constraints
@@ -31,6 +28,7 @@ This node houses the constructions that CGEL calls verbless clauses while reject
 - Overlaps with: Clause (`clause-001`)
 - See also: Phrase (`phrase-001`): Basic clause-analogue units may have headed phrases as daughters; an expanded analogue may itself have an analogue Head. Its category is distinct from the Clause category.
 - See also: Coordination (`coordination-001`): Coordination is non-headed; a basic clause-analogue unit can also be non-headed, while an expanded analogue may have a Head. A coordination can function as its adjunct.
+- Compare: ⁺ Phrase: Predicative Head with an External Complement (`plus-phrase-001`): Predicand-plus-predicate structures formerly filed here are headed ⁺ phrases. Both lack a VP Head; only the clause analogue lacks a Head altogether.
 - Interacts with: Exclamation (`exclamation-001`): Some non-headed exclamative realizations carry exclamation force, while many exclamations and many members of this construction fall outside that overlap
 - Overlaps with: Comparative Correlative (`comparative-correlative-001`)
 - Compare: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
@@ -50,10 +48,11 @@ This node houses the constructions that CGEL calls verbless clauses while reject
 
 ## Sources
 
-- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 14 §10, pp. 1266-68 (discusses): Detailed inventory and analysis of the structures CGEL calls verbless clauses
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 14 §10, pp. 1266-68 (discusses): Detailed inventory and analysis of the structures CGEL calls verbless clauses; most are ⁺ phrases here (plus-phrase-001)
 - Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 1 §4.2, pp. 22-25; Ch. 14 §10, pp. 1266-68 (contradicts; bears on category-assignment): CGEL includes these non-VP-headed structures in Clause despite its general head-based Phrase architecture; the Constructionary does not
 - Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-12-06, Q0905 (adjudicates): The comparative-correlative example has one coordinated adjunct and a clause-analogue Head; each individual unit has two Members and no Head.
-- Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-07-16 (adjudicates; bears on category-assignment): Anything without a VP Head is not a Clause; CGEL's verbless-clause residue belongs in this separate clause-analogue construction
+- Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-07-16 (adjudicates; bears on category-assignment): Anything without a VP Head is not a Clause; CGEL's verbless-clause residue belongs in this separate clause-analogue construction. Narrowed by the 2026-12-13 ruling below: predications with a predicand are ⁺ phrases.
+- Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records, 2026-12-13, review of the CGEL commentary departures (adjudicates; bears on category-assignment): “My position is there are no verbless clauses, but there are + categories.” Predicand-plus-predicate structures moved to plus-phrase-001.
 
 ## Projection
 
@@ -61,16 +60,16 @@ Recognizing the clause-analogue construction predicts recovery of an implicit pr
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
-### Curious reader: Sentence-like phrases with no verb
+### Curious reader: Sentence-like units with no head
 
-Some short phrases carry the meaning of a whole statement even though they contain no verb.
+A few verbless units carry the meaning of a whole statement even though no part of them is in charge.
 
-A notice reading *No entry* means something like "you may not enter." *What a disaster!* means something like "that's a disaster." Neither has a verb, yet we understand a full message. *Dinner over, they resumed their game* works the same way: it tells us the dinner was over.
+In *The finer the thread, the more expensive the piece*, each half pairs a degree phrase with a noun phrase, and neither part is the head of the half. Together the halves make a claim about how two things vary, with no verb.
 
-This dictionary groups such phrases together. They get their clause-like meaning from the pattern they belong to and from the situation, not from a hidden verb. A clause here means a stretch of language built around a verb phrase, and these phrases aren't built that way. They also work only in particular frames, so an arbitrary scrap of words doesn't count.
+This dictionary keeps such units apart from clauses, which are built around a verb phrase. It used to file phrases like *Dinner over* here too, but those now count as headed phrases of a separate kind. Short utterances such as *No entry* and *What a disaster!* are still listed here, and whether they belong is an open question.
 
 ### Teacher
 
-For advanced classes, verbless but clause-like utterances such as *No entry* and *Dinner over*.
+For advanced classes, verbless units in which no part is the head, such as each half of *the finer the thread, the more expensive the piece*.
 
-This dictionary groups together constructions with a clause-like interpretation but no VP in head function. Basic units may be non-headed; an expanded clause analogue can have another clause analogue as its head. CGEL calls these verbless clauses; this dictionary rejects that label, reserving Clause for structures with a VP head. Some have a subject-like expression plus a predicative expression (*their hands above their heads*; *Dinner over*). Others are a single NP, AdjP or PP whose subject or copular relation is recovered from the frame or the discourse (*What a disaster!*; *No entry*). This dictionary doesn't posit a silent verb: the implicit predication or speech act is recovered in interpretation, not supplied by an unpronounced VP. Membership is construction-specific, so an arbitrary non-verbal fragment isn't automatically included.
+This dictionary reserves Clause for structures with a VP head. A basic clause analogue has clause-like content and no head: each arm of a verbless comparative correlative has two Members. An expanded clause analogue can have another analogue as head, with an adjunct. Predications with a predicand and a non-verbal predicate, such as *Dinner over*, used to be listed here and are now headed ⁺ phrases. Single-phrase utterances such as *No entry* are still listed, with their status open. No silent verb is posited.

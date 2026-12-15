@@ -1,10 +1,10 @@
 # Open *let* Imperative
 
 - id: `open-let-imperative-001`
-- pattern: imperative let + non-inclusive NP + bare infinitival
+- pattern: imperative let + non-inclusive NP + plain-form non-finite clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-let-imperative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -15,7 +15,7 @@ Presents a wish, stipulation, or instruction involving the referent of the post-
 ## Related constructions
 
 - A kind of: Imperative Clause (`imperative-clause-001`)
-- Compare: *let* Permissive with a Bare Infinitival (`let-permissive-001`)
+- Compare: *let* Permissive with a Plain-Form Complement (`let-permissive-001`)
 - Compare: Inclusive *let’s* Imperative (`lets-inclusive-001`)
 
 ## Sources
@@ -38,9 +38,9 @@ It can state a wish, a rule or an instruction involving whoever the noun phrase 
 
 ### Teacher
 
-Explains imperatives with *let* plus a noun phrase and a bare infinitive, such as *Let everyone draw a ticket*.
+Explains imperatives with *let* plus a noun phrase and a plain-form verb, such as *Let everyone draw a ticket*.
 
-The pattern is imperative *let* plus a non-inclusive NP plus a bare infinitival. It presents a wish, stipulation or instruction involving the referent of the NP after *let*. The expected action is attributed to that referent (*everyone draws a ticket*), and the sentence needn't request permission from a gatekeeper. Inclusive *let's* has a separate person interpretation. This dictionary relates the pattern to the permissive *let* and to *let's* as neighbouring constructions. This dictionary marks the analysis as provisional.
+The pattern is imperative *let* plus a non-inclusive NP plus a plain-form non-finite clause. It presents a wish, stipulation or instruction involving the referent of the NP after *let*. The expected action is attributed to that referent (*everyone draws a ticket*), and the sentence needn't request permission from a gatekeeper. Inclusive *let's* has a separate person interpretation. This dictionary relates the pattern to the permissive *let* and to *let's* as neighbouring constructions. This dictionary marks the analysis as provisional.
 
 ### Child
 

@@ -1,0 +1,164 @@
+{
+  "id": "dimension-by-001",
+  "name": "Dimension <i>by</i>: <i>six foot by four</i>, <i>a 15-by-30-foot pool</i>",
+  "pattern": "DP[Head:D (cardinal) + Mod:PP[Head:P by or × + Comp:DP (cardinal)]] (+ unit noun), as predicative, measure phrase, or attributive modifier",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/dimension-by-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/dimension-by-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/dimension-by-001/"
+  },
+  "entry": {
+    "id": "dimension-by-001",
+    "name": "Dimension <i>by</i>: <i>six foot by four</i>, <i>a 15-by-30-foot pool</i>",
+    "pattern": "DP[Head:D (cardinal) + Mod:PP[Head:P by or × + Comp:DP (cardinal)]] (+ unit noun), as predicative, measure phrase, or attributive modifier",
+    "type": "syntactic",
+    "meanings": {
+      "1": {
+        "definition": "Gives the dimensions of a rectangular or box-shaped object, one measurement per side.",
+        "details": "Each cardinal measures one side, and a single unit noun can cover all of them, as in <i>22 by 7 m</i>. The unit can also attach to the first number only (<i>six foot by four</i>). Technical writing can use <i>×</i> for <i>by</i>. Before a noun, the attested <i>a 15-by-30-foot pool</i> is hyphenated and has singular <i>foot</i>.",
+        "examples": [
+          {
+            "form": "Said to be the world’s largest oil painting, [22 by 7 m] (72 by 23 ft), it was done, with the help of son Domenico, when the artist was 70.",
+            "note": "One unit for both numbers, in a supplement. Open American National Corpus, travel guide.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToItaly.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Assume a [15-by-30-foot] pool, 6 feet deep.",
+            "note": "Attributive, with a singular unit noun. Open American National Corpus, Slate.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3374.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Arrays were printed using a Flexys robot (Genomic Solutions) on a [9 × 9] double-spotted grid with 400 μm spacing between spots.",
+            "note": "The sign <i>×</i> for <i>by</i>, with no unit. Open American National Corpus, biomedical text.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/biomed/gb-2001-2-4-research0014.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "My other table is [six foot by four].",
+            "note": "Predicative, with the unit on the first number only. CGEL's example (p. 693 [12iii])."
+          }
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "type": "semantic",
+        "description": "The numbers measure different dimensions of one object and are not added or multiplied into a total."
+      }
+    ],
+    "relatedConstructions": [
+      {
+        "id": "extent-measure-np-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "measure-adjective-001",
+        "relationship": "related-to"
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "p. 693 [12iii]",
+        "relation": "discusses",
+        "bears-on": "attestation",
+        "note": "<i>My other table is six foot by four</i> / <i>measures six foot by four</i>, a measure complement."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Cardinals joined by <i>by</i> or <i>×</i> predict a reading as the sides of one object, and a unit that can be shared across the numbers.",
+        "evidence": "CGEL's example (p. 693) and attested attributive and technical uses in OANC.",
+        "confidence": "low"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Six foot by four",
+      "summary": "<i>By</i> between numbers gives the size of each side.",
+      "body": "A table that is <i>six foot by four</i> is six feet one way and four the other. The numbers are separate measurements, not added together.\n\nOne unit can cover both numbers, as in <i>22 by 7 m</i>. Before a noun the whole thing can be joined with hyphens: <i>a 15-by-30-foot pool</i>. Technical writing can use the sign <i>×</i>.",
+      "examples": [
+        {
+          "text": "Assume a [15-by-30-foot] pool, 6 feet deep.",
+          "from": "entry"
+        },
+        {
+          "text": "My other table is [six foot by four].",
+          "from": "entry"
+        }
+      ],
+      "try": "Give the size of a room or a screen you know using <i>by</i>."
+    },
+    "teacher": {
+      "summary": "Cardinals linked by <i>by</i> or <i>×</i> giving the dimensions of one object.",
+      "explain": "The first cardinal heads a DP and the <i>by</i>-PP modifies it; each number measures one dimension. A single unit can be shared (<i>22 by 7 m</i>) or attach to the first number only (<i>six foot by four</i>). In attributive use the attested form is hyphenated, with singular <i>foot</i>.",
+      "terms": "Measure phrase; attributive modifier.",
+      "examples": [
+        {
+          "text": "Said to be the world’s largest oil painting, [22 by 7 m] (72 by 23 ft), it was done, with the help of son Domenico, when the artist was 70.",
+          "from": "entry"
+        },
+        {
+          "text": "Assume a [15-by-30-foot] pool, 6 feet deep.",
+          "from": "entry"
+        },
+        {
+          "text": "My other table is [six foot by four].",
+          "from": "entry"
+        }
+      ],
+      "watch_for": [
+        "A learner might expect plural <i>feet</i> before the noun; the attested form has singular <i>foot</i>.",
+        "A learner might read <i>by</i> as multiplication and give a single total."
+      ],
+      "activity": "Students measure objects in the room and describe them predicatively (<i>The desk is ... by ...</i>) and attributively (<i>a ...-by-... desk</i>)."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "claude-opus-5-5"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Dimension <i>by</i>: <i>six foot by four</i>, <i>a 15-by-30-foot pool</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/dimension-by-001/ (snapshot 2026-12-15, c7d7dd6).",
+  "snapshot": {
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
+    "dirty_data": false
+  }
+}

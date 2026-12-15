@@ -1,0 +1,170 @@
+{
+  "id": "as-for-topic-001",
+  "name": "Topic <i>as for</i>",
+  "pattern": "Clause[Adjunct:PP[Head:P as for + Comp:NP or gerund-participial Clause] + Clause]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/as-for-topic-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/as-for-topic-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/as-for-topic-001/"
+  },
+  "entry": {
+    "id": "as-for-topic-001",
+    "name": "Topic <i>as for</i>",
+    "pattern": "Clause[Adjunct:PP[Head:P as for + Comp:NP or gerund-participial Clause] + Clause]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Introduces a new or contrasting topic at the front of a clause, which then says something about it.",
+        "details": "<i>As for</i> is a complex preposition. The PP comes first, before the subject, and the following clause need not contain any reference to the topic: <i>As for the heat</i> is followed by advice about using a thermometer. The PP can move on from a previous topic to a related one, which gives it a contrastive flavour. This entry may collapse into a card for the preposition if the front position and the topic reading turn out to follow from its lexical meaning.",
+        "examples": [
+          {
+            "form": "[As for charter schools], I don't think we have enough information yet.",
+            "note": "Open American National Corpus, Slate.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4474.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[As for firmness], I was reasonably sure that any of these experienced firms would build soundly.",
+            "note": "Moves through a list of criteria. Open American National Corpus, non-fiction.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/non-fiction/OUP/Rybczynski/ch3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[As for the heat], just be sure to use a thermometer.",
+            "note": "Before an imperative. English Web Treebank, answers text.",
+            "grounds": [
+              {
+                "source": "ewt",
+                "locator": "answers-20111108110012AAK8Azy_ans-0036",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "type": "position",
+        "description": "The PP is clause-initial."
+      },
+      {
+        "type": "pragmatic",
+        "description": "It shifts to, or contrasts, a topic; the following clause comments on it."
+      }
+    ],
+    "relatedConstructions": [
+      {
+        "id": "speaking-of-topic-001",
+        "relationship": "related-to",
+        "notes": "Topic introduction by a gerund-participial clause."
+      },
+      {
+        "id": "what-about-topic-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "left-dislocation-001",
+        "relationship": "related-to",
+        "notes": "A front topic without a preposition, usually picked up by a pronoun."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "p. 626 [22ii]",
+        "relation": "discusses",
+        "bears-on": "category-assignment",
+        "note": "<i>As for your other objections, I'll return to them next week</i>, among PPs headed by <i>as</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A clause-initial <i>as for</i> PP predicts a topic shift or contrast, a following clause that comments on the topic, and no requirement that the clause contain a pronoun for it.",
+        "evidence": "CGEL's example (p. 626) and attested uses in OANC and the English Web Treebank.",
+        "confidence": "medium"
+      }
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "As for the heat",
+      "summary": "<i>As for</i> at the start of a sentence brings in a new topic.",
+      "body": "<i>As for charter schools, I don't think we have enough information yet.</i> The opening phrase names what the speaker turns to next, and the rest comments on it.\n\nThe comment doesn't have to mention the topic again: <i>As for the heat, just be sure to use a thermometer.</i> The phrase can mark a move from one item in a list to the next.",
+      "examples": [
+        {
+          "text": "[As for charter schools], I don't think we have enough information yet.",
+          "from": "entry"
+        },
+        {
+          "text": "[As for the heat], just be sure to use a thermometer.",
+          "from": "entry"
+        }
+      ],
+      "try": "Answer two questions in a row, starting the second answer with <i>As for</i>."
+    },
+    "teacher": {
+      "summary": "Clause-initial PP headed by <i>as for</i>, introducing a new or contrasting topic.",
+      "explain": "The complex preposition <i>as for</i> heads a PP before the subject. The PP sets a topic and the following clause comments on it, with no requirement that it contain a pronoun for the topic. It can move on from a previous topic to a related one.",
+      "terms": "Topic; complex preposition.",
+      "examples": [
+        {
+          "text": "[As for charter schools], I don't think we have enough information yet.",
+          "from": "entry"
+        },
+        {
+          "text": "[As for firmness], I was reasonably sure that any of these experienced firms would build soundly.",
+          "from": "entry"
+        },
+        {
+          "text": "[As for the heat], just be sure to use a thermometer.",
+          "from": "entry"
+        }
+      ],
+      "watch_for": [
+        "A learner might place the <i>as for</i> phrase after the subject; this dictionary gives it clause-initial position.",
+        "A learner might expect the comment to mention the topic again with a pronoun; it need not."
+      ],
+      "activity": "Students write a short review covering three aspects of a product, opening each new aspect with <i>As for</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-14",
+        "model": "claude-opus-5-5"
+      },
+      "checked": {
+        "date": "2026-12-14",
+        "model": "codex (gpt-6.3-astra); flags resolved by claude-opus-5-5",
+        "result": "fixed",
+        "note": "Fixed every flag: teacher.watch_for (unsupported, low); teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Topic <i>as for</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/as-for-topic-001/ (snapshot 2026-12-15, c7d7dd6).",
+  "snapshot": {
+    "date": "2026-12-15",
+    "commit": "c7d7dd6",
+    "dirty_data": false
+  }
+}

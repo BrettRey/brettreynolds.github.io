@@ -4,13 +4,13 @@
 - pattern: (Subject +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
 A Phrase whose Head is a VP and whose Subject is optional
 
-Clause is defined here without exception as a headed Phrase. Its immediate Head is VP and its ultimate Head is V. An overt Subject, when present, is a Clause-level dependent rather than part of the VP. Subjectless imperative and non-finite Clauses therefore satisfy the same pattern as subject-bearing Clauses. Markers, prenuclear elements, and other Clause-level dependents do not alter the Head relation. A constituent without a VP in Head function is not a Clause in this Constructionary; non-headed structures with clause-like interpretations are assigned to clause-analogue-001.
+Clause is defined here without exception as a headed Phrase. Its immediate Head is VP and its ultimate Head is V. An overt Subject, when present, is a Clause-level dependent rather than part of the VP. Subjectless imperative and non-finite Clauses therefore satisfy the same pattern as subject-bearing Clauses. Markers, prenuclear elements, and other Clause-level dependents do not alter the Head relation. A constituent without a VP in Head function is not a Clause in this Constructionary; non-headed structures with clause-like interpretations are assigned to clause-analogue-001, and a predicand plus a non-verbal predicate is a headed ⁺ phrase (plus-phrase-001).
 
 - *[Kim left early].*: Subject *Kim* plus Head VP *left early*
 - *[Leave early!]*: Subjectless imperative Clause consisting overtly of its Head VP
@@ -50,6 +50,7 @@ Clause is defined here without exception as a headed Phrase. Its immediate Head 
 - Kinds of this: Left Dislocation with a Pronoun (`left-dislocation-001`)
 - Kinds of this: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`)
 - Kinds of this: Open Interrogative Clause (`open-interrogative-clause-001`)
+- Compare: ⁺ Phrase: Predicative Head with an External Complement (`plus-phrase-001`)
 - Kinds of this: Locative and Temporal Subject–Dependent Inversion (`presentational-dependent-inversion-001`)
 - Kinds of this: Presentational *there* with a Lexical Verb (`presentational-there-001`)
 - Kinds of this: Finite Auxiliary with *not* (`primary-auxiliary-negation-001`)

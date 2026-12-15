@@ -4,7 +4,7 @@
 - pattern: clause with still or polarity-sensitive yet and a temporal reference point
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/still-yet-aspectual-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Locates persistence or non-occurrence against an expected course of events.
 
 ## Related constructions
 
+- Compare: Aspectual *any more* / *anymore* (`aspectual-any-more-001`)
 - Compare: Postverbal Durational *long* (`durational-long-001`)
 - Compare: Continuative Perfect (`continuative-perfect-001`)
 

@@ -1,10 +1,10 @@
 # Absolute Supplement
 
 - id: `absolute-supplement-001`
-- pattern: supplement[Subject:NP + non-finite VP or verbless predicate]
+- pattern: supplement[Clause: Subject:NP + non-finite VP] or supplement[⁺ phrase: NP predicand + non-verbal predicate]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/absolute-supplement-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -13,11 +13,12 @@ Adds a circumstance with a subject of its own.
 In *Her hands shaking, Mia set the glass down*, *her hands* is the subject of *shaking*. The supplement can instead be verbless, as in *Her keys in her coat pocket, Mia left the house*. The relation to the main situation can be simultaneous, explanatory, or sequential, as context permits.
 
 - *[Her hands shaking], Mia set the glass down.*: Constructed non-finite supplement with an overt subject.
-- *[Her keys in her coat pocket], Mia left the house.*: Constructed verbless supplement.
+- *[Her keys in her coat pocket], Mia left the house.*: Constructed verbless supplement: a PP⁺ whose head is the PP *in her coat pocket* and whose external complement is *her keys*.
 
 ## Related constructions
 
-- Compare: Clause (`clause-001`): The supplement has its own subject and predicate.
+- Compare: Clause (`clause-001`): The non-finite supplement is a Clause with its own Subject.
+- Compare: ⁺ Phrase: Predicative Head with an External Complement (`plus-phrase-001`): The verbless supplement is a ⁺ phrase, with an external complement rather than a Subject (Brett, 2026-12-13).
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`): The *what with* frame also licenses a separate subject and predicate.
 - Compare: *with* Plus an Absolute Predication (`absolute-with-predication-001`)
 - Compare: Subjectless Participial Supplement (`participial-clause-supplement-001`)

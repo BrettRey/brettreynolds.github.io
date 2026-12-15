@@ -4,7 +4,7 @@
 - pattern: VP[Head:come + V-ing expression + (path expression)]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/come-with-motion-participial-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In *came running*, *running* supplies the manner. In *came roaring past*, *roari
 
 - A kind of: Verb Phrase (`vp-001`): Both the participial and any path expression are part of the motion description.
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): A goal expression can specify the destination of the movement.
+- Compare: *Go* + Activity: *go fishing*, *went hunting* (`go-activity-gerund-001`)
 
 ## Sources
 

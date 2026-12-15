@@ -4,7 +4,7 @@
 - pattern: as + gradable expression + as-phrase/clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/equative-as-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Compares a degree with a standard without asserting a greater degree in the posi
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Reduced *than* Comparative Clause (`than-reduced-clause-001`)
 - Compare: Gradation (`gradation-001`)
+- Compare: Limiting *as far as* / *so far as* (`limiting-as-far-as-001`)
 - Compare: Identity Comparison with *same … as* (`same-as-comparison-001`)
 
 ## Sources

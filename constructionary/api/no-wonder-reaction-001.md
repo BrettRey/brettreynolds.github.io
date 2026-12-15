@@ -4,7 +4,7 @@
 - pattern: No wonder with a contextually recoverable proposition or an overt content clause.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/no-wonder-reaction-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ A following clause can state the outcome, with or without that. In a reply, the 
 
 ## Related constructions
 
+- Compare: Independent *Better to*: Evaluative AdjP⁺ with an Infinitival Predicand (`better-to-evaluative-001`)
 - Compare: Subject Extraposition (`subject-extraposition-001`): The full It is no wonder that P frame has an overt matrix clause. The shorter use makes the evaluation without it.
 
 ## Sources

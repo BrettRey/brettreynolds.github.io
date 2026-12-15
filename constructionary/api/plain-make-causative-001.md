@@ -1,10 +1,10 @@
-# *make* Causative with a Bare Infinitival
+# *make* Causative with a Plain-Form Complement
 
 - id: `plain-make-causative-001`
-- pattern: VP[make + NP + bare infinitival]; passive be made + to-infinitival
+- pattern: VP[make + NP + plain-form non-finite clause]; passive be made + to-infinitival
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/plain-make-causative-001/
-- licence: CC BY 4.0; snapshot 2026-12-14 (26a6927)
+- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
 
 ## Meaning 1
 
@@ -16,8 +16,8 @@ Presents one participant as causing the other to undertake or undergo a situatio
 
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: *into*-Causative (`into-causative-001`)
-- Interacts with: Verbal *be*-Passive (`be-passive-001`): Compare *They made Kai wait* and *Kai was made to wait*. The infinitival marker is required in the passive counterpart.
-- Overlaps with: *let* Permissive with a Bare Infinitival (`let-permissive-001`): *Made Kai wait* and *let Kai wait* share an NP followed by a bare infinitival. *Make* presents a cause and *let* presents permission or non-prevention.
+- Interacts with: Verbal *be*-Passive (`be-passive-001`): Compare *They made Kai wait* and *Kai was made to wait*. Auxiliary *to* is required in the passive counterpart.
+- Overlaps with: *let* Permissive with a Plain-Form Complement (`let-permissive-001`): *Made Kai wait* and *let Kai wait* share an NP followed by a plain-form non-finite clause. *Make* presents a cause and *let* presents permission or non-prevention.
 
 ## Sources
 
@@ -25,7 +25,7 @@ Presents one participant as causing the other to undertake or undergo a situatio
 
 ## Projection
 
-In the active *make* selects the bare infinitival, while the corresponding passive *Lee was made to laugh* uses *to*. The interpretation retains Lee as the laugher.
+In the active *make* selects the plain-form clause, while the corresponding passive *Lee was made to laugh* uses *to*. The interpretation retains Lee as the laugher.
 
 ## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
 
@@ -41,7 +41,7 @@ The passive version does use *to*: *Lee was made to laugh*. The *to* is required
 
 Explains *make* plus an NP and a plain verb, and the *to* that appears in the passive.
 
-In the active, *make* takes an NP followed by a bare infinitival: *The joke made Lee laugh*. The sentence presents one participant as causing the other to undertake or undergo a situation, and Lee remains the laugher. In the passive counterpart the infinitival marker is required: *Lee was made to laugh*. *Make* shares the NP plus bare infinitival shape with *let* (*let Kai wait*); *make* presents a cause and *let* presents permission or non-prevention. This dictionary marks the pattern as provisional, with medium confidence.
+In the active, *make* takes an NP followed by a plain-form non-finite clause: *The joke made Lee laugh*. The sentence presents one participant as causing the other to undertake or undergo a situation, and Lee remains the laugher. In the passive counterpart auxiliary *to* is required: *Lee was made to laugh*. *Make* shares the NP plus plain-form clause shape with *let* (*let Kai wait*); *make* presents a cause and *let* presents permission or non-prevention. This dictionary marks the pattern as provisional, with medium confidence.
 
 ### Child
 

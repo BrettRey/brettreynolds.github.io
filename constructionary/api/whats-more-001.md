@@ -2,9 +2,9 @@
 
 - id: `whats-more-001`
 - pattern: Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial
-- status: provisional analysis; evidence level: unassessed
+- status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-more-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

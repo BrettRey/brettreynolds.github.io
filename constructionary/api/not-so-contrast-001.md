@@ -2,9 +2,9 @@
 
 - id: `not-so-contrast-001`
 - pattern: AdvP⁺[Head:AdvP[not + so] + Comp_ext:NP (predicand, after the head)], or *not so* + PP
-- status: provisional analysis; evidence level: unassessed
+- status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-so-contrast-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

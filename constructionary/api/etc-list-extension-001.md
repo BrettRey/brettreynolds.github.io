@@ -2,9 +2,9 @@
 
 - id: `etc-list-extension-001`
 - pattern: Coordination[Coordinate:XP (+ Coordinate:XP ...) + final Coordinate[Marker-Head:Coordinator etc.]]
-- status: provisional analysis; evidence level: unassessed
+- status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/etc-list-extension-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

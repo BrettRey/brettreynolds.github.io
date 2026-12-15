@@ -2,9 +2,9 @@
 
 - id: `concessive-as-preposing-001`
 - pattern: Clause[Prenucleus:AdjP or VP (predicate) + as + Subject:NP + verb (+ gap linked to the Prenucleus)] in concessive adjunct function
-- status: provisional analysis; evidence level: unassessed
+- status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/concessive-as-preposing-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

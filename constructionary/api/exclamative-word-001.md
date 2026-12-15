@@ -4,7 +4,7 @@
 - pattern: what:D / how:Adv (exclamative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamative-word-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

@@ -2,9 +2,9 @@
 
 - id: `all-but-exceptive-001`
 - pattern: DP[Head:D all + Mod:PP[Head:P but or except + Comp:DP (cardinal, a few)]], or with the PP delayed after the head noun
-- status: provisional analysis; evidence level: unassessed
+- status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/all-but-exceptive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (c7d7dd6)
+- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
 
 ## Meaning 1
 

@@ -1,0 +1,231 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P006	opp.all	35649	5066	3537	44252	opportunity: tensed positive is/are/am, perfect has/have/had, will or would, uninverted, last word of an overt subject immediately before with no punctuation between, overt complement after
+2026-12-14	P006	opp.personal_pronoun	7626	2495	1591	11712	opportunity, subject is one of I, you, he, she, it, we, they
+2026-12-14	P006	opp.pro.am	328	360	212	900	as opp.personal_pronoun, auxiliary am
+2026-12-14	P006	opp.aux.am	329	361	212	902	as opp.all, auxiliary am
+2026-12-14	P006	red.all	2639	911	1193	4743	reduced spelling, opportunity: tensed positive is/are/am, perfect has/have/had, will or would, uninverted, last word of an overt subject immediately before with no punctuation between, overt complement after
+2026-12-14	P006	red.personal_pronoun	2238	834	984	4056	reduced, opportunity, subject is one of I, you, he, she, it, we, they
+2026-12-14	P006	red.pro.am	139	186	168	493	as red.personal_pronoun, auxiliary am
+2026-12-14	P006	red.aux.am	139	186	168	493	as red.all, auxiliary am
+2026-12-14	P006	excl.not_tensed.full	2116	474	272	2862	left out (not_tensed), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.pro.is	3027	539	463	4029	as opp.personal_pronoun, auxiliary is
+2026-12-14	P006	opp.aux.is	16181	1854	1560	19595	as opp.all, auxiliary is
+2026-12-14	P006	red.pro.is	933	245	312	1490	as red.personal_pronoun, auxiliary is
+2026-12-14	P006	red.aux.is	1325	317	509	2151	as red.all, auxiliary is
+2026-12-14	P006	opp.other_one_word	3925	438	293	4656	opportunity, subject is one word: a noun, a proper noun, or another pronoun (everyone, one, nobody ...)
+2026-12-14	P006	opp.nonpro	28023	2571	1946	32540	as opp.all, subject other than a personal pronoun
+2026-12-14	P006	opp.nonpro.is_has	15280	1514	1220	18014	as opp.nonpro, auxiliary is or has (reduced form 's)
+2026-12-14	P006	opp.pro.have	714	347	201	1262	as opp.personal_pronoun, auxiliary have
+2026-12-14	P006	opp.aux.have	2329	437	269	3035	as opp.all, auxiliary have
+2026-12-14	P006	red.pro.have	164	114	127	405	as red.personal_pronoun, auxiliary have
+2026-12-14	P006	red.aux.have	164	114	127	405	as red.all, auxiliary have
+2026-12-14	P006	opp.pro.will	1115	475	161	1751	as opp.personal_pronoun, auxiliary will
+2026-12-14	P006	opp.aux.will	2884	761	284	3929	as opp.all, auxiliary will
+2026-12-14	P006	red.pro.will	484	133	83	700	as red.personal_pronoun, auxiliary will
+2026-12-14	P006	red.aux.will	485	136	85	706	as red.all, auxiliary will
+2026-12-14	P006	opp.coordination	823	87	51	961	opportunity, subject is a coordination (Amy and I)
+2026-12-14	P006	opp.aux.are	8347	863	713	9923	as opp.all, auxiliary are
+2026-12-14	P006	opp.longer_np	20090	1584	1105	22779	opportunity, subject of two or more words, not a coordination
+2026-12-14	P006	excl.gap_complement.full	230	77	62	369	left out (gap_complement), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.aux.had	1101	113	123	1337	as opp.all, auxiliary had
+2026-12-14	P006	excl.lexical_have.full	2442	545	294	3281	left out (lexical_have), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.pro.has	367	46	38	451	as opp.personal_pronoun, auxiliary has
+2026-12-14	P006	opp.aux.has	2493	245	161	2899	as opp.all, auxiliary has
+2026-12-14	P006	excl.subject_gap.full	4065	339	239	4643	left out (subject_gap), full spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.inverted.full	766	232	144	1142	left out (inverted), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.demonstrative	1106	254	271	1631	opportunity, subject is that, this, these or those alone
+2026-12-14	P006	opp.there	1988	195	218	2401	opportunity, subject is there (existential and other)
+2026-12-14	P006	join.there_is.full	809	77	67	953	there + full is (join with P096's singular present be in existentials)
+2026-12-14	P006	excl.not_adjacent.full	1923	290	138	2351	left out (not_adjacent), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.pro.are	1175	386	330	1891	as opp.personal_pronoun, auxiliary are
+2026-12-14	P006	red.pro.are	351	93	205	649	as red.personal_pronoun, auxiliary are
+2026-12-14	P006	red.aux.are	351	93	205	649	as red.all, auxiliary are
+2026-12-14	P006	opp.pro.would	594	280	123	997	as opp.personal_pronoun, auxiliary would
+2026-12-14	P006	opp.aux.would	1985	432	215	2632	as opp.all, auxiliary would
+2026-12-14	P006	excl.punct_between.full	2058	124	87	2269	left out (punct_between), full spelling; see extract.py docstring for the test
+2026-12-14	P006	red.demonstrative	121	42	111	274	reduced, opportunity, subject is that, this, these or those alone
+2026-12-14	P006	red.nonpro	401	77	209	687	as red.all, subject other than a personal pronoun
+2026-12-14	P006	red.nonpro.is_has	399	74	205	678	as red.nonpro, auxiliary is or has (reduced form 's)
+2026-12-14	P006	join.is_not.full	708	85	47	840	full is followed by not (join with P061's reduced be + separate not)
+2026-12-14	P006	red.pro.would	90	39	48	177	as red.personal_pronoun, auxiliary would
+2026-12-14	P006	red.aux.would	91	39	50	180	as red.all, auxiliary would
+2026-12-14	P006	excl.no_complement.full	223	33	28	284	left out (no_complement), full spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.punct_between.red	0	4	0	4	left out (punct_between), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.moved.full	18	9	4	31	left out (moved), full spelling; see extract.py docstring for the test
+2026-12-14	P006	join.is_not.red	99	28	47	174	reduced is followed by not (join with P061's reduced be + separate not)
+2026-12-14	P006	red.there	226	24	72	322	reduced, opportunity, subject is there (existential and other)
+2026-12-14	P006	join.there_is.red	222	24	66	312	there + reduced is (join with P096's singular present be in existentials)
+2026-12-14	P006	opp.pro.had	306	62	63	431	as opp.personal_pronoun, auxiliary had
+2026-12-14	P006	opp.wh_word	91	13	8	112	opportunity, subject is interrogative what, who or which alone (RUN3: fused relatives are subject gaps; undecided ones are open_wh)
+2026-12-14	P006	excl.no_subject.full	75	18	8	101	left out (no_subject), full spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.no_clause_head.full	15	13	7	35	left out (no_clause_head), full spelling; see extract.py docstring for the test
+2026-12-14	P006	red.other_one_word	19	6	8	33	reduced, opportunity, subject is one word: a noun, a proper noun, or another pronoun (everyone, one, nobody ...)
+2026-12-14	P006	red.pro.had	30	9	19	58	as red.personal_pronoun, auxiliary had
+2026-12-14	P006	red.aux.had	30	9	19	58	as red.all, auxiliary had
+2026-12-14	P006	red.pro.has	47	15	22	84	as red.personal_pronoun, auxiliary has
+2026-12-14	P006	red.aux.has	54	17	30	101	as red.all, auxiliary has
+2026-12-14	P006	red.longer_np	12	3	10	25	reduced, opportunity, subject of two or more words, not a coordination
+2026-12-14	P006	excl.subject_gap.red	103	22	40	165	left out (subject_gap), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.no_complement.red	2	2	36	40	left out (no_complement), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.inverted.red	16	4	1	21	left out (inverted), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.moved.red	1	2	2	5	left out (moved), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.not_tensed.red	3	1	7	11	left out (not_tensed), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	red.wh_word	23	2	8	33	reduced, opportunity, subject is interrogative what, who or which alone (RUN3: fused relatives are subject gaps; undecided ones are open_wh)
+2026-12-14	P006	excl.had_better.full	8	2	1	11	left out (had_better), full spelling; see extract.py docstring for the test
+2026-12-14	P006	opp.all.gumwr	0	0	1738	1738	as opp.all, GUM written genres
+2026-12-14	P006	opp.longer_np.gumwr	0	0	735	735	as opp.longer_np, GUM written genres
+2026-12-14	P006	opp.nonpro.gumwr	0	0	1154	1154	as opp.nonpro, GUM written genres
+2026-12-14	P006	opp.personal_pronoun.gumwr	0	0	584	584	as opp.personal_pronoun, GUM written genres
+2026-12-14	P006	opp.pro.would.gumwr	0	0	44	44	as opp.pro.would, GUM written genres
+2026-12-14	P006	opp.there.gumwr	0	0	105	105	as opp.there, GUM written genres
+2026-12-14	P006	opp.pro.is.gumwr	0	0	189	189	as opp.pro.is, GUM written genres
+2026-12-14	P006	red.all.gumwr	0	0	274	274	as red.all, GUM written genres
+2026-12-14	P006	red.personal_pronoun.gumwr	0	0	250	250	as red.personal_pronoun, GUM written genres
+2026-12-14	P006	red.pro.is.gumwr	0	0	80	80	as red.pro.is, GUM written genres
+2026-12-14	P006	opp.all.gumsp	0	0	1799	1799	as opp.all, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.demonstrative.gumsp	0	0	195	195	as opp.demonstrative, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.nonpro.gumsp	0	0	792	792	as opp.nonpro, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.personal_pronoun.gumsp	0	0	1007	1007	as opp.personal_pronoun, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.will.gumsp	0	0	90	90	as opp.pro.will, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.all.gumsp	0	0	919	919	as red.all, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.personal_pronoun.gumsp	0	0	734	734	as red.personal_pronoun, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.will.gumsp	0	0	54	54	as red.pro.will, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.have.gumsp	0	0	127	127	as opp.pro.have, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.has.gumsp	0	0	26	26	as opp.pro.has, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.has.gumsp	0	0	20	20	as red.pro.has, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.longer_np.gumsp	0	0	370	370	as opp.longer_np, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.other_one_word.gumwr	0	0	196	196	as opp.other_one_word, GUM written genres
+2026-12-14	P006	opp.pro.am.gumsp	0	0	175	175	as opp.pro.am, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.am.gumsp	0	0	141	141	as red.pro.am, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.am.gumwr	0	0	37	37	as opp.pro.am, GUM written genres
+2026-12-14	P006	red.pro.am.gumwr	0	0	27	27	as red.pro.am, GUM written genres
+2026-12-14	P006	opp.there.gumsp	0	0	113	113	as opp.there, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.there.gumsp	0	0	65	65	as red.there, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.nonpro.gumsp	0	0	185	185	as red.nonpro, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	join.there_is.red.gumsp	0	0	61	61	as join.there_is.red, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.coordination.gumwr	0	0	41	41	as opp.coordination, GUM written genres
+2026-12-14	P006	join.there_is.full.gumsp	0	0	26	26	as join.there_is.full, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.have.gumsp	0	0	89	89	as red.pro.have, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.demonstrative.gumwr	0	0	76	76	as opp.demonstrative, GUM written genres
+2026-12-14	P006	opp.pro.are.gumsp	0	0	219	219	as opp.pro.are, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.are.gumsp	0	0	155	155	as red.pro.are, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.is.gumsp	0	0	274	274	as opp.pro.is, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.is.gumsp	0	0	232	232	as red.pro.is, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.are.gumwr	0	0	111	111	as opp.pro.are, GUM written genres
+2026-12-14	P006	red.pro.are.gumwr	0	0	50	50	as red.pro.are, GUM written genres
+2026-12-14	P006	opp.pro.will.gumwr	0	0	71	71	as opp.pro.will, GUM written genres
+2026-12-14	P006	opp.pro.had.gumsp	0	0	17	17	as opp.pro.had, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.had.gumsp	0	0	5	5	as red.pro.had, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.would.gumsp	0	0	79	79	as opp.pro.would, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.would.gumsp	0	0	38	38	as red.pro.would, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.other_one_word.gumsp	0	0	97	97	as opp.other_one_word, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.had.gumwr	0	0	46	46	as opp.pro.had, GUM written genres
+2026-12-14	P006	red.demonstrative.gumsp	0	0	102	102	as red.demonstrative, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.pro.had.gumwr	0	0	14	14	as red.pro.had, GUM written genres
+2026-12-14	P006	excl.open_wh.full	21	1	3	25	left out (open_wh), full spelling; see extract.py docstring for the test
+2026-12-14	P006	red.pro.would.gumwr	0	0	10	10	as red.pro.would, GUM written genres
+2026-12-14	P006	join.there_is.full.gumwr	0	0	41	41	as join.there_is.full, GUM written genres
+2026-12-14	P006	opp.pro.has.gumwr	0	0	12	12	as opp.pro.has, GUM written genres
+2026-12-14	P006	opp.wh_word.gumsp	0	0	7	7	as opp.wh_word, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.wh_word.gumsp	0	0	7	7	as red.wh_word, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.longer_np.gumsp	0	0	6	6	as red.longer_np, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.pro.have.gumwr	0	0	74	74	as opp.pro.have, GUM written genres
+2026-12-14	P006	red.pro.have.gumwr	0	0	38	38	as red.pro.have, GUM written genres
+2026-12-14	P006	red.pro.will.gumwr	0	0	29	29	as red.pro.will, GUM written genres
+2026-12-14	P006	red.there.gumwr	0	0	7	7	as red.there, GUM written genres
+2026-12-14	P006	red.nonpro.gumwr	0	0	24	24	as red.nonpro, GUM written genres
+2026-12-14	P006	join.there_is.red.gumwr	0	0	5	5	as join.there_is.red, GUM written genres
+2026-12-14	P006	excl.open_wh.red	7	0	1	8	left out (open_wh), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.no_subject.red	0	0	2	2	left out (no_subject), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	red.other_one_word.gumsp	0	0	5	5	as red.other_one_word, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	opp.coordination.gumsp	0	0	10	10	as opp.coordination, GUM spoken genres (conversation, court, interview, podcast, speech, vlog)
+2026-12-14	P006	red.demonstrative.gumwr	0	0	9	9	as red.demonstrative, GUM written genres
+2026-12-14	P006	red.other_one_word.gumwr	0	0	3	3	as red.other_one_word, GUM written genres
+2026-12-14	P006	red.longer_np.gumwr	0	0	4	4	as red.longer_np, GUM written genres
+2026-12-14	P006	opp.wh_word.gumwr	0	0	1	1	as opp.wh_word, GUM written genres
+2026-12-14	P006	red.wh_word.gumwr	0	0	1	1	as red.wh_word, GUM written genres
+2026-12-14	P006	red.pro.has.gumwr	0	0	2	2	as red.pro.has, GUM written genres
+2026-12-14	P006	excl.had_better.red	4	0	0	4	left out (had_better), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	excl.lexical_have.red	1	0	0	1	left out (lexical_have), reduced spelling; see extract.py docstring for the test
+2026-12-14	P006	red.coordination	0	0	0	0	reduced, opportunity, subject is a coordination (Amy and I)
+2026-12-14	P006	red.coordination.gumsp	0	0	0	0	as red.coordination, GUM spoken genres
+2026-12-14	P006	red.coordination.gumwr	0	0	0	0	as red.coordination, GUM written genres
+2026-12-14	P006	excl.inverted.all	782	236	145	1163	left out (inverted), full and reduced together
+2026-12-14	P006	excl.subject_gap.all	4168	361	279	4808	left out (subject_gap), full and reduced together
+2026-12-14	P006	excl.not_adjacent.all	1923	290	138	2351	left out (not_adjacent), full and reduced together
+2026-12-14	P006	excl.punct_between.all	2058	128	87	2273	left out (punct_between), full and reduced together
+2026-12-14	P006	excl.no_complement.all	225	35	64	324	left out (no_complement), full and reduced together
+2026-12-14	P006	excl.gap_complement.all	230	77	62	369	left out (gap_complement), full and reduced together
+2026-12-14	P006	excl.lexical_have.all	2443	545	294	3282	left out (lexical_have), full and reduced together
+2026-12-14	P006	excl.had_better.all	12	2	1	15	left out (had_better), full and reduced together
+2026-12-14	P006	excl.not_tensed.all	2119	475	279	2873	left out (not_tensed), full and reduced together
+2026-12-14	P006	excl.no_subject.all	75	18	10	103	left out (no_subject), full and reduced together
+2026-12-14	P006	excl.no_clause_head.all	15	13	7	35	left out (no_clause_head), full and reduced together
+2026-12-14	P006	excl.moved.all	19	11	6	36	left out (moved), full and reduced together
+2026-12-14	P006	excl.open_wh.all	28	1	4	33	left out (open_wh), full and reduced together
+2026-12-14	P006	excl.nocomp_or_gap.all	455	112	126	693	left out: no overt complement, or a gapped complement (no_complement + gap_complement)
+2026-12-14	P006	check.probe.coord.clause_coordination	78	46	92	216	probe coord hit read by hand, verdict clause_coordination (probe.tsv)
+2026-12-14	P006	check.probe.noapos.not_contraction	6	4	3	13	probe noapos hit read by hand, verdict not_contraction (probe.tsv)
+2026-12-14	P006	check.probe.noapos.missed_reduced	0	3	0	3	probe noapos hit read by hand, verdict missed_reduced (probe.tsv)
+2026-12-14	P006	check.probe.fused.genitive_or_name	46	0	4	50	probe fused hit read by hand, verdict genitive_or_name (probe.tsv)
+2026-12-14	P006	check.probe.its.genitive	4	0	0	4	probe its hit read by hand, verdict genitive (probe.tsv)
+2026-12-14	P006	check.probe.fullcat.title	1	0	0	1	probe fullcat hit read by hand, verdict title (probe.tsv)
+2026-12-14	P006	check.red.wh_word.correct	8	1	6	15	tokens of red.wh_word read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.wh_word.not-eligible	0	2	1	3	tokens of red.wh_word read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.red.other_one_word.correct	20	6	8	34	tokens of red.other_one_word read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.other_one_word.equivocal	0	1	0	1	tokens of red.other_one_word read by hash rank or in full, judged equivocal (checked.tsv)
+2026-12-14	P006	check.red.longer_np.correct	11	3	10	24	tokens of red.longer_np read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.longer_np.equivocal	1	0	0	1	tokens of red.longer_np read by hash rank or in full, judged equivocal (checked.tsv)
+2026-12-14	P006	check.red.longer_np.not-eligible	0	0	1	1	tokens of red.longer_np read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.red.personal_pronoun.correct	12	4	4	20	tokens of red.personal_pronoun read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.personal_pronoun.correct	15	3	2	20	tokens of full.personal_pronoun read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.there.correct	10	3	7	20	tokens of red.there read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.there.correct	15	2	3	20	tokens of full.there read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.demonstrative.correct	12	3	5	20	tokens of red.demonstrative read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.demonstrative.correct	14	4	1	19	tokens of full.demonstrative read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.demonstrative.not-eligible	1	0	0	1	tokens of full.demonstrative read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.full.longer_np.correct	18	1	1	20	tokens of full.longer_np read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.coordination.correct	18	0	2	20	tokens of full.coordination read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.other_one_word.correct	14	3	3	20	tokens of full.other_one_word read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.pro.has.correct	10	5	5	20	tokens of red.pro.has read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.pro.had.correct	9	3	8	20	tokens of red.pro.had read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.wh_word.all.not-eligible	3	4	3	10	tokens of full.wh_word.all read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.full.wh_word.all.correct	32	4	0	36	tokens of full.wh_word.all read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.wh_word.all.equivocal	1	0	0	1	tokens of full.wh_word.all read by hash rank or in full, judged equivocal (checked.tsv)
+2026-12-14	P006	check.full.demonstrative.that_is_sweep.not-eligible	6	0	1	7	tokens of full.demonstrative.that_is_sweep read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.full.demonstrative.that_is_sweep.correct	1	0	0	1	tokens of full.demonstrative.that_is_sweep read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.wh_word.verify.not-eligible	6	4	0	10	tokens of full.wh_word.verify read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.full.wh_word.verify.correct	43	8	1	52	tokens of full.wh_word.verify read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.wh_phrase.verify.correct	59	4	0	63	tokens of full.wh_phrase.verify read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full.wh_phrase.verify.not-eligible	2	1	0	3	tokens of full.wh_phrase.verify read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.red.wh_word.verify.open	0	0	1	1	tokens of red.wh_word.verify read by hash rank or in full, judged open (checked.tsv)
+2026-12-14	P006	check.red.wh_word.verify.correct	20	1	2	23	tokens of red.wh_word.verify read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.red.wh_word.verify.not-eligible	1	0	0	1	tokens of red.wh_word.verify read by hash rank or in full, judged not-eligible (checked.tsv)
+2026-12-14	P006	check.full.wh_word.run3.verify.correct	2	0	0	2	tokens of full.wh_word.run3.verify read by hash rank or in full, judged correct (checked.tsv)
+2026-12-14	P006	check.full_wh_read	146	25	4	175	full tokens after a wh subject (what, who, which alone, or a longer interrogative phrase), all read
+2026-12-14	P006	check.wh_removed	12	11	5	28	tokens after a wh subject removed: be + NP where the wh phrase is, or may be, the predicative complement (clause-type 2.5)
+2026-12-14	P006	check.doubtful	2	1	0	3	tokens judged equivocal in any read; they stay in the counts
+2026-12-14	P006	check.red.reduced_small_read	60	13	29	102	reduced tokens after wh-word, other one-word and longer subjects (final rows), all read
+2026-12-14	P006	check.twenty.read	148	31	41	220	tokens read by hash rank, 20 from each larger cell (sample.py TWENTY list)
+2026-12-14	P006	check.twenty.correct	147	31	41	219	of check.twenty.read, judged correct
+2026-12-14	P006	red.nonpro.not_s	2	3	4	9	as red.nonpro, auxiliary other than is or has (reduced form not 's)
+2026-12-14	P006	check.wh3.A.open	14	1	2	17	run3 read, set A (see dump_wh.py), verdict open (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.A.interrogative	89	13	8	110	run3 read, set A (see dump_wh.py), verdict interrogative (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.A.fused_relative	1	0	0	1	run3 read, set A (see dump_wh.py), verdict fused_relative (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.A.predicative_2_5	1	0	0	1	run3 read, set A (see dump_wh.py), verdict predicative_2_5 (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.B.not_wh	24	0	1	25	run3 read, set B (see dump_wh.py), verdict not_wh (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.B.fused_relative	171	13	9	193	run3 read, set B (see dump_wh.py), verdict fused_relative (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.B.open	9	0	2	11	run3 read, set B (see dump_wh.py), verdict open (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.B.interrogative	2	0	0	2	run3 read, set B (see dump_wh.py), verdict interrogative (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.C.interrogative	54	4	0	58	run3 read, set C (see dump_wh.py), verdict interrogative (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.C.predicative_2_5	2	1	0	3	run3 read, set C (see dump_wh.py), verdict predicative_2_5 (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.C.open	5	0	0	5	run3 read, set C (see dump_wh.py), verdict open (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.D.not_wh	0	1	1	2	run3 read, set D (see dump_wh.py), verdict not_wh (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.D.lower_gap	3	2	0	5	run3 read, set D (see dump_wh.py), verdict lower_gap (wh_verdicts.tsv)
+2026-12-14	P006	check.wh3.read_wh	351	34	21	406	run3: tokens read whose subject is a wh word or phrase: every wh-row token, every what/-ever subject the trees link to a subject gap through an antecedent NP, every longer wh phrase run2 moved in
+2026-12-14	P006	red.all.with_open	2646	911	1194	4751	as red.all, with the open_wh tokens counted in (bound)
+2026-12-14	P006	opp.all.with_open	35677	5067	3541	44285	as opp.all, with the open_wh tokens counted in (bound)
+2026-12-14	P006	red.nonpro.with_open	408	77	210	695	as red.nonpro, with the open_wh tokens counted in (bound)
+2026-12-14	P006	opp.nonpro.with_open	28051	2572	1950	32573	as opp.nonpro, with the open_wh tokens counted in (bound)
+2026-12-14	P006	check.red.nonwh_small_read	31	9	18	58	RUN3: reduced tokens after other one-word and longer subjects (drafter's cells red.other_one_word, red.longer_np), all read; the wh reads are in check.wh3.*
+2026-12-14	P006	trees	77833	9243	6899	93975	trees in the pinned cache, from margins/trees.tsv

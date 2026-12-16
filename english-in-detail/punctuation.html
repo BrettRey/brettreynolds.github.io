@@ -570,6 +570,229 @@ Examples and their classifications
 <p>A comma alone can work when the wording makes the relation clear. <em>Some used the front entrance, others used the side entrance</em> uses parallel clauses. A transcript or a series of short announcements can use commas for rapid succession. Editors call a comma judged too weak for the boundary a <strong>comma splice</strong>. In <em>The front entrance was locked, however, the side entrance stayed open</em>, remove <em>however</em> and two complete clauses remain. The contrastive adjunct belongs within the second clause. Put a stronger mark before it, or coordinate the clauses with <em>but</em>, as in <em>The front entrance was locked, but the side entrance stayed open</em>. See <a href="https://doi.org/10.1017/9781316423530.021">Nunberg et al.&nbsp;(2002, ch.&nbsp;20, §3.2.3)</a>.</p>
 <h3 id="coordination-and-nested-boundaries">2.3 Coordination and nested boundaries</h3>
 <p>Commas by default divide unmarked coordinates in a written series, as in <em>Amy, Dev and Chi</em>. The optional serial comma before a final overt coordinator is a matter of convention and grouping. <em>I invited the caretakers, Amy and Dev</em> can present Amy and Dev as two additional guests or as the names of the caretakers. <em>I invited the caretakers, Amy, and Dev</em> usually promotes the three-coordinate reading. A writer can eliminate dependence on the comma with <em>I invited Amy and Dev as well as the caretakers</em> or <em>I invited the caretakers Amy and Dev</em>. The first adds people and the second identifies them.</p>
+<p>In the treebank, 84% of the 7,504 coordinations that offer the choice have the serial comma, as in <em>crocodiles, manatees, and numerous species of birds</em>, and the rest have none, as in <em>Goths, Vandals and Visigoths</em>. The share depends on the source far more than on the coordinator or the category of the coordinates. In the Open American National Corpus, Berlitz travel guides, OUP non-fiction, and PLOS articles have the comma at least 96% of the time and the other biomedical articles 56%. Web logs in the UD English Web Treebank have it 16% of the time.</p>
+<p>Without the comma, a final pair can describe the item before it. In an interview in the Georgetown University Multilayer Corpus, <em>There was a woman, a season ticket holder and a die hard fan</em> introduces one woman, as the next sentence, <em>She was staggered by the loss last year to the Cardinals</em>, shows. Where the item before the coordinator ends in a supplement, as in <em>the daphnid, Ceriodaphnia dubia, and the green alga</em>, a comma there also closes the supplement, so it says little about the writer’s convention. Of 17 such coordinations, 14 have it.</p>
+<details class="frequency-table">
+<summary>
+A comma before the final coordinator, in the treebank of 14 December 2026
+</summary>
+<p>By source:</p>
+<table>
+<colgroup>
+<col style="width: 13%">
+<col style="width: 25%">
+<col style="width: 27%">
+<col style="width: 15%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">With the comma</th>
+<th style="text-align: right;">Without</th>
+<th style="text-align: right;">P(comma)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">OANC</td>
+<td style="text-align: right;">6,763</td>
+<td style="text-align: right;">5,930</td>
+<td style="text-align: right;">833</td>
+<td style="text-align: right;">88%</td>
+</tr>
+<tr>
+<td style="text-align: left;">EWT</td>
+<td style="text-align: right;">399</td>
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">41%</td>
+</tr>
+<tr>
+<td style="text-align: left;">GUM</td>
+<td style="text-align: right;">342</td>
+<td style="text-align: right;">212</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">62%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">7,504</td>
+<td style="text-align: right;">6,305</td>
+<td style="text-align: right;">1,199</td>
+<td style="text-align: right;">84%</td>
+</tr>
+<tr>
+<td style="text-align: left;">No coordinator, outside the totals</td>
+<td style="text-align: right;">1,219</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">A coordinator on every later coordinate, outside the totals</td>
+<td style="text-align: right;">639</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Semicolons between coordinates, outside the totals</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Other marks or placements of coordinators, outside the totals</td>
+<td style="text-align: right;">293</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Read and found not to be lists, outside the totals</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Within the OANC, by genre:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Genre</th>
+<th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">With the comma</th>
+<th style="text-align: right;">Without</th>
+<th style="text-align: right;">P(comma)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Berlitz travel guides</td>
+<td style="text-align: right;">2,059</td>
+<td style="text-align: right;">1,982</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">96%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Government reports</td>
+<td style="text-align: right;">1,125</td>
+<td style="text-align: right;">872</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">78%</td>
+</tr>
+<tr>
+<td style="text-align: left;">OUP non-fiction</td>
+<td style="text-align: right;">906</td>
+<td style="text-align: right;">878</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">97%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Biomedical articles</td>
+<td style="text-align: right;">810</td>
+<td style="text-align: right;">457</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">56%</td>
+</tr>
+<tr>
+<td style="text-align: left;">PLOS articles</td>
+<td style="text-align: right;">756</td>
+<td style="text-align: right;">737</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">all but 19</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Slate</em></td>
+<td style="text-align: right;">615</td>
+<td style="text-align: right;">555</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">90%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Verbatim</em></td>
+<td style="text-align: right;">294</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">93%</td>
+</tr>
+<tr>
+<td style="text-align: left;">The 9/11 report</td>
+<td style="text-align: right;">167</td>
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">all but 4</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fiction (one story)</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">42%</td>
+</tr>
+</tbody>
+</table>
+<p>Within the EWT, by genre:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Genre</th>
+<th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">With the comma</th>
+<th style="text-align: right;">Without</th>
+<th style="text-align: right;">P(comma)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Reviews</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Newsgroups</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">49%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Email</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">33%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Answers</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">52%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Web logs</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">16%</td>
+</tr>
+</tbody>
+</table>
+<p>A coordination offers the choice when it has three or more coordinates, a coordinator on the last only, and a comma at every earlier boundary. The 293 with other marks or placements include the 17 that end in a supplement. The count keeps 76 coordinations whose final coordinator isn’t <em>and</em> or <em>or</em>, such as firms’ names (<em>Farrar, Straus &amp; Giroux</em>) and series ending in <em>but</em>. Without them, the shares by source are unchanged.</p>
+<p>Within the OANC, the share is 88% with <em>and</em> and 89% with <em>or</em>, and from 85% to 91% for coordinations of NPs, nominals, clauses, VPs, AdjPs, and PPs.</p>
+<p>Of 120 coordinations read, 20 for each source with and without the comma, chosen by hash rank, 117 were correct and 2 equivocal. The other was the season-ticket example. All 353 from GUM were then read. Of these, 11, mostly in speech, aren’t lists, as in <em>I really am Crazy, I don’t think Mike will come, but I hope so</em>, and 10 are equivocal. Another 20 each from the biomedical articles and the web logs were all correct. The rows outside the totals are annotation counts. Of 20 annotated without a coordinator, 11 were lists.</p>
+<p>A search of the words and punctuation, ignoring the annotation, took every <em>and</em> or <em>or</em> after two or more comma-separated items of up to four words. Of 415 hits with the comma outside the count, 100 were read, and 3 were lists the trees had merged into longer coordinations, now counted. About 9 more may be among the 315 unread, which leaves the share at 84%. Of 2,265 such hits without the comma, 137 were read, and none was a missed list. All 159 EWT hits outside the count were read, with the same result. The counts are lower bounds.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-punctuation-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-punctuation-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <details class="example has-diagram" id="ex-punct-2.2"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>Amy, the caretaker<span class="constituent-bracket">]</span>; <span class="constituent-bracket">[</span>Dev, the treasurer<span class="constituent-bracket">]</span>; and <span class="constituent-bracket">[</span>Chi, the chair<span class="constituent-bracket">]</span>, signed.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2"><ul><li>Clause<ul><li>Subject, coordination of NPs<ul><li>Coordinate, NP with supplement<ul><li>Anchor, NP: Amy (proper noun)</li><li>Supplement, NP: the caretaker (NP)</li></ul></li><li>Coordinate, NP with supplement<ul><li>Anchor, NP: Dev (proper noun)</li><li>Supplement, NP: the treasurer (NP)</li></ul></li><li>Coordinate, NP with supplement<ul><li>Marker, coordinator: and (coordinator)</li><li>Head, NP with supplement<ul><li>Anchor, NP: Chi (proper noun)</li><li>Supplement, NP: the chair (NP)</li></ul></li></ul></li></ul></li><li>Head, VP: signed (verb)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="874" height="388" viewBox="0 0 874 388" role="img" aria-hidden="true" aria-labelledby="diagram-title-punct-2.2 diagram-desc-punct-2.2"><title id="diagram-title-punct-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-punct-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="594.4709987640381" y1="36" x2="360.50161361694336" y2="58"></line><line class="branch" x1="594.4709987640381" y1="36" x2="828.4403839111328" y2="58"></line><line class="branch" x1="360.50161361694336" y1="105" x2="115.3259048461914" y2="127"></line><line class="branch" x1="360.50161361694336" y1="105" x2="346.2727279663086" y2="127"></line><line class="branch" x1="360.50161361694336" y1="105" x2="605.6773223876953" y2="127"></line><line class="branch" x1="115.3259048461914" y1="174" x2="57.492950439453125" y2="196"></line><line class="branch" x1="115.3259048461914" y1="174" x2="173.1588592529297" y2="196"></line><line class="terminal-branch" x1="57.492950439453125" y1="243" x2="57.492950439453125" y2="328"></line><line class="terminal-branch" x1="173.1588592529297" y1="243" x2="173.1588592529297" y2="328"></line><line class="branch" x1="346.2727279663086" y1="174" x2="288.82476806640625" y2="196"></line><line class="branch" x1="346.2727279663086" y1="174" x2="403.72068786621094" y2="196"></line><line class="terminal-branch" x1="288.82476806640625" y1="243" x2="288.82476806640625" y2="328"></line><line class="terminal-branch" x1="403.72068786621094" y1="243" x2="403.72068786621094" y2="328"></line><line class="branch" x1="605.6773223876953" y1="174" x2="525.4436340332031" y2="196"></line><line class="branch" x1="605.6773223876953" y1="174" x2="685.9110107421875" y2="196"></line><line class="terminal-branch" x1="525.4436340332031" y1="243" x2="525.4436340332031" y2="328"></line><line class="branch" x1="685.9110107421875" y1="243" x2="634.2565612792969" y2="265"></line><line class="branch" x1="685.9110107421875" y1="243" x2="737.5654602050781" y2="265"></line><line class="terminal-branch" x1="634.2565612792969" y1="312" x2="634.2565612792969" y2="328"></line><line class="terminal-branch" x1="737.5654602050781" y1="312" x2="737.5654602050781" y2="328"></line><line class="terminal-branch" x1="828.4403839111328" y1="105" x2="828.4403839111328" y2="328"></line></g><g><text x="594.4709987640381" y="28" class="category">Clause</text><text x="360.50161361694336" y="74" class="relation">Subject:</text><text x="360.50161361694336" y="97" class="category">coordination of NPs</text><text x="115.3259048461914" y="143" class="relation">Coordinate:</text><text x="115.3259048461914" y="166" class="category">NP with supplement</text><text x="57.492950439453125" y="212" class="relation">Anchor:</text><text x="57.492950439453125" y="235" class="category">NP</text><text x="57.492950439453125" y="351" class="word">Amy</text><text x="57.492950439453125" y="370" class="lex">(proper noun)</text><text x="173.1588592529297" y="212" class="relation">Supplement:</text><text x="173.1588592529297" y="235" class="category">NP</text><text x="173.1588592529297" y="351" class="word">the caretaker</text><text x="173.1588592529297" y="370" class="lex">(NP)</text><text x="346.2727279663086" y="143" class="relation">Coordinate:</text><text x="346.2727279663086" y="166" class="category">NP with supplement</text><text x="288.82476806640625" y="212" class="relation">Anchor:</text><text x="288.82476806640625" y="235" class="category">NP</text><text x="288.82476806640625" y="351" class="word">Dev</text><text x="288.82476806640625" y="370" class="lex">(proper noun)</text><text x="403.72068786621094" y="212" class="relation">Supplement:</text><text x="403.72068786621094" y="235" class="category">NP</text><text x="403.72068786621094" y="351" class="word">the treasurer</text><text x="403.72068786621094" y="370" class="lex">(NP)</text><text x="605.6773223876953" y="143" class="relation">Coordinate:</text><text x="605.6773223876953" y="166" class="category">NP with supplement</text><text x="525.4436340332031" y="212" class="relation">Marker:</text><text x="525.4436340332031" y="235" class="category">coordinator</text><text x="525.4436340332031" y="351" class="word">and</text><text x="525.4436340332031" y="370" class="lex">(coordinator)</text><text x="685.9110107421875" y="212" class="relation">Head:</text><text x="685.9110107421875" y="235" class="category">NP with supplement</text><text x="634.2565612792969" y="281" class="relation">Anchor:</text><text x="634.2565612792969" y="304" class="category">NP</text><text x="634.2565612792969" y="351" class="word">Chi</text><text x="634.2565612792969" y="370" class="lex">(proper noun)</text><text x="737.5654602050781" y="281" class="relation">Supplement:</text><text x="737.5654602050781" y="304" class="category">NP</text><text x="737.5654602050781" y="351" class="word">the chair</text><text x="737.5654602050781" y="370" class="lex">(NP)</text><text x="828.4403839111328" y="74" class="relation">Head:</text><text x="828.4403839111328" y="97" class="category">VP</text><text x="828.4403839111328" y="351" class="word">signed</text><text x="828.4403839111328" y="370" class="lex">(verb)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
 ├─ Subject · coordination of NPs
 │  ├─ Coordinate · NP with supplement

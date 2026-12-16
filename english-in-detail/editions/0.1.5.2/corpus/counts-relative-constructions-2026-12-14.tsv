@@ -1,0 +1,982 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P081	B.excl	38	18	30	86	non-fused units left out after reading: no linked gap (mostly VP ellipsis), no tensed verb, fused-like or read as fused (or, once, as an interrogative cleft), unclear attachment
+2026-12-14	P081	B.excl.attach	3	0	0	3	left out by the book, after reading: excl.attach
+2026-12-14	P081	B.excl.fusedlike	5	0	3	8	left out by the book, after reading: excl.fusedlike
+2026-12-14	P081	B.excl.nogap	13	14	12	39	left out by the book, after reading: excl.nogap
+2026-12-14	P081	B.excl.nogap.ellipsis_embedded	1	0	0	1	of B.excl.nogap, VP ellipsis whose elided VP is inside an embedded tensed clause (open: would count as embedded if ellipsis sites count as gaps)
+2026-12-14	P081	B.excl.nontensed	13	3	6	22	left out by the book, after reading: excl.nontensed
+2026-12-14	P081	B.excl.read	4	1	9	14	left out by the book, after reading: excl.read
+2026-12-14	P081	N.fin.census.correct	89	23	15	127	census of every relative the trees give an embedded tensed gap: correct (sum of check.ann.int.that.fin.correct, check.ann.int.bare.fin.correct, check.ann.sup.wh.fin.correct, check.ann.int.wh.fin.correct)
+2026-12-14	P081	N.fin.census.equivocal	2	0	0	2	census of every relative the trees give an embedded tensed gap: equivocal (sum of check.ann.int.that.fin.equivocal, check.ann.int.bare.fin.equivocal, check.ann.sup.wh.fin.equivocal, check.ann.int.wh.fin.equivocal)
+2026-12-14	P081	N.fin.census.read	92	24	18	134	census of every relative the trees give an embedded tensed gap: read (sum of check.ann.int.that.fin.read, check.ann.int.bare.fin.read, check.ann.sup.wh.fin.read, check.ann.int.wh.fin.read)
+2026-12-14	P081	N.fin.census.wrong	1	1	3	5	census of every relative the trees give an embedded tensed gap: wrong (sum of check.ann.int.that.fin.wrong, check.ann.int.bare.fin.wrong, check.ann.sup.wh.fin.wrong, check.ann.int.wh.fin.wrong)
+2026-12-14	P081	N.probe.fin.reached	71	17	10	98	of U.fin, relatives with at least one probe hit inside them
+2026-12-14	P081	N.probe.hits	475	118	95	688	all hits of the four word-string searches (sum of check.probe.subj_bridge.hits, check.probe.subj_that.hits, check.probe.wh_bridge.hits, check.probe.bare_bridge.hits)
+2026-12-14	P081	N.probe.matched	72	17	11	100	hits inside a relative the trees give an embedded tensed gap (sum of check.probe.subj_bridge.matched, check.probe.subj_that.matched, check.probe.wh_bridge.matched, check.probe.bare_bridge.matched)
+2026-12-14	P081	N.probe.missed	0	0	0	0	unmatched hits read that are relatives with an embedded tensed gap the count missed
+2026-12-14	P081	N.probe.read	291	75	66	432	unmatched hits read (sum of check.probe.subj_bridge.read, check.probe.subj_that.read, check.probe.wh_bridge.read, check.probe.bare_bridge.read)
+2026-12-14	P081	N.probe.unread	112	26	18	156	unmatched hits not read (all from wh_bridge, beyond its first 100 by hash rank); 0 misses in the 100 read puts a 95% upper bound of about 3% on their miss rate
+2026-12-14	P081	N.samp.outside.correct	36	2	0	38	20 by hash rank from the cleft and infinitival rows outside the totals: correct (sum of check.samp:out.cleft.correct, check.samp:out.inf.correct)
+2026-12-14	P081	N.samp.outside.equivocal	1	0	0	1	20 by hash rank from the cleft and infinitival rows outside the totals: equivocal (sum of check.samp:out.cleft.equivocal, check.samp:out.inf.equivocal)
+2026-12-14	P081	N.samp.outside.read	38	2	0	40	20 by hash rank from the cleft and infinitival rows outside the totals: read (sum of check.samp:out.cleft.read, check.samp:out.inf.read)
+2026-12-14	P081	N.samp.outside.wrong	1	0	0	1	20 by hash rank from the cleft and infinitival rows outside the totals: wrong (sum of check.samp:out.cleft.wrong, check.samp:out.inf.wrong)
+2026-12-14	P081	N.samp.own.correct	144	17	17	178	20 by hash rank from each form's and each function's other relatives: correct (sum of check.samp:ann.sup.wh.own.correct, check.samp:ann.own.other.correct, check.samp:ann.int.bare.own.correct, check.samp:ann.own.pcomp.correct, check.samp:ann.int.that.own.correct, check.samp:ann.own.subj.correct, check.samp:ann.own.obj.correct, check.samp:ann.int.wh.own.correct, check.samp:ann.own.adjunct.correct)
+2026-12-14	P081	N.samp.own.equivocal	0	1	0	1	20 by hash rank from each form's and each function's other relatives: equivocal (sum of check.samp:ann.sup.wh.own.equivocal, check.samp:ann.own.other.equivocal, check.samp:ann.int.bare.own.equivocal, check.samp:ann.own.pcomp.equivocal, check.samp:ann.int.that.own.equivocal, check.samp:ann.own.subj.equivocal, check.samp:ann.own.obj.equivocal, check.samp:ann.int.wh.own.equivocal, check.samp:ann.own.adjunct.equivocal)
+2026-12-14	P081	N.samp.own.read	145	18	17	180	20 by hash rank from each form's and each function's other relatives: read (sum of check.samp:ann.sup.wh.own.read, check.samp:ann.own.other.read, check.samp:ann.int.bare.own.read, check.samp:ann.own.pcomp.read, check.samp:ann.int.that.own.read, check.samp:ann.own.subj.read, check.samp:ann.own.obj.read, check.samp:ann.int.wh.own.read, check.samp:ann.own.adjunct.read)
+2026-12-14	P081	N.samp.own.wrong	1	0	0	1	20 by hash rank from each form's and each function's other relatives: wrong (sum of check.samp:ann.sup.wh.own.wrong, check.samp:ann.own.other.wrong, check.samp:ann.int.bare.own.wrong, check.samp:ann.own.pcomp.wrong, check.samp:ann.int.that.own.wrong, check.samp:ann.own.subj.wrong, check.samp:ann.own.obj.wrong, check.samp:ann.int.wh.own.wrong, check.samp:ann.own.adjunct.wrong)
+2026-12-14	P081	U	14520	1547	1165	17232	universe: finite headed relatives (integrated and supplementary), after exclusions and reading
+2026-12-14	P081	U.adjunct	2246	195	152	2593	universe relatives whose gap function is adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.fin	91	25	15	131	universe relatives with the gap in an embedded tensed clause
+2026-12-14	P081	U.fin.adjunct	10	3	0	13	universe relatives, level fin, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.fin.gov.admit	0	2	0	2	embedded-gap relatives whose outermost embedded tensed clause depends on admit (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.agree	3	0	0	3	embedded-gap relatives whose outermost embedded tensed clause depends on agree (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.argue	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on argue (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.assume	4	0	0	4	embedded-gap relatives whose outermost embedded tensed clause depends on assume (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.be	2	0	0	2	embedded-gap relatives whose outermost embedded tensed clause depends on be (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.believe	18	1	2	21	embedded-gap relatives whose outermost embedded tensed clause depends on believe (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.bet	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on bet (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.charge	0	0	1	1	embedded-gap relatives whose outermost embedded tensed clause depends on charge (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.claim	4	0	0	4	embedded-gap relatives whose outermost embedded tensed clause depends on claim (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.complain	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on complain (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.concede	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on concede (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.conclude	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on conclude (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.contend	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on contend (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.decide	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on decide (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.determine	2	0	0	2	embedded-gap relatives whose outermost embedded tensed clause depends on determine (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.discover	0	1	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on discover (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.doubt	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on doubt (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.estimate	0	0	1	1	embedded-gap relatives whose outermost embedded tensed clause depends on estimate (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.fear	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on fear (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.feel	2	0	0	2	embedded-gap relatives whose outermost embedded tensed clause depends on feel (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.hope	4	2	0	6	embedded-gap relatives whose outermost embedded tensed clause depends on hope (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.know	8	1	2	11	embedded-gap relatives whose outermost embedded tensed clause depends on know (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.learn	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on learn (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.none	0	1	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on none (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.presume	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on presume (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.proclaim	0	1	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on proclaim (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.realize	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on realize (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.say	11	5	3	19	embedded-gap relatives whose outermost embedded tensed clause depends on say (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.show	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on show (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.state	0	2	0	2	embedded-gap relatives whose outermost embedded tensed clause depends on state (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.sure	1	3	1	5	embedded-gap relatives whose outermost embedded tensed clause depends on sure (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.suspect	1	0	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on suspect (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.tell	2	2	1	5	embedded-gap relatives whose outermost embedded tensed clause depends on tell (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.think	15	3	3	21	embedded-gap relatives whose outermost embedded tensed clause depends on think (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.understand	0	1	0	1	embedded-gap relatives whose outermost embedded tensed clause depends on understand (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.gov.wish	1	0	1	2	embedded-gap relatives whose outermost embedded tensed clause depends on wish (lemma of the lexical head of the clause's parent)
+2026-12-14	P081	U.fin.obj	10	4	6	20	universe relatives, level fin, gap function direct object in a VP
+2026-12-14	P081	U.fin.other	5	4	1	10	universe relatives, level fin, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.fin.pcomp	1	1	1	3	universe relatives, level fin, gap function complement of a stranded preposition
+2026-12-14	P081	U.fin.subj	65	13	7	85	universe relatives, level fin, gap function subject
+2026-12-14	P081	U.fin.subj.inner.nothat	65	13	7	85	embedded subject gaps: the embedded clause has no that
+2026-12-14	P081	U.fin.subj.inner.that	0	0	0	0	embedded subject gaps: the embedded clause has the subordinator that before the gap
+2026-12-14	P081	U.int	10800	1331	971	13102	universe relatives, integrated
+2026-12-14	P081	U.int.bare	1612	511	256	2379	universe relatives: integrated, no relative phrase or that
+2026-12-14	P081	U.int.bare.fin	22	7	5	34	integrated, no relative phrase or that, gap in an embedded tensed clause
+2026-12-14	P081	U.int.bare.fin.adjunct	1	3	0	4	integrated, no relative phrase or that, level fin, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.bare.fin.obj	8	1	3	12	integrated, no relative phrase or that, level fin, gap function direct object in a VP
+2026-12-14	P081	U.int.bare.fin.other	1	0	1	2	integrated, no relative phrase or that, level fin, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.bare.fin.pcomp	1	1	0	2	integrated, no relative phrase or that, level fin, gap function complement of a stranded preposition
+2026-12-14	P081	U.int.bare.fin.subj	11	2	1	14	integrated, no relative phrase or that, level fin, gap function subject
+2026-12-14	P081	U.int.bare.own	1590	504	251	2345	integrated, no relative phrase or that, gap in its own clause or a non-finite clause within it
+2026-12-14	P081	U.int.bare.own.adjunct	267	97	37	401	integrated, no relative phrase or that, level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.bare.own.obj	1180	327	180	1687	integrated, no relative phrase or that, level own, gap function direct object in a VP
+2026-12-14	P081	U.int.bare.own.other	23	12	7	42	integrated, no relative phrase or that, level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.bare.own.pcomp	120	66	25	211	integrated, no relative phrase or that, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.int.bare.own.subj	0	2	2	4	integrated, no relative phrase or that, level own, gap function subject
+2026-12-14	P081	U.int.fin	60	20	12	92	universe relatives, integrated, level fin
+2026-12-14	P081	U.int.own	10740	1311	959	13010	universe relatives, integrated, level own
+2026-12-14	P081	U.int.that	5536	439	446	6421	universe relatives: integrated, that
+2026-12-14	P081	U.int.that.fin	27	11	6	44	integrated, that, gap in an embedded tensed clause
+2026-12-14	P081	U.int.that.fin.adjunct	1	0	0	1	integrated, that, level fin, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.that.fin.obj	1	2	3	6	integrated, that, level fin, gap function direct object in a VP
+2026-12-14	P081	U.int.that.fin.other	1	1	0	2	integrated, that, level fin, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.that.fin.pcomp	0	0	1	1	integrated, that, level fin, gap function complement of a stranded preposition
+2026-12-14	P081	U.int.that.fin.subj	24	8	2	34	integrated, that, level fin, gap function subject
+2026-12-14	P081	U.int.that.own	5509	428	440	6377	integrated, that, gap in its own clause or a non-finite clause within it
+2026-12-14	P081	U.int.that.own.adjunct	60	15	7	82	integrated, that, level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.that.own.obj	530	101	76	707	integrated, that, level own, gap function direct object in a VP
+2026-12-14	P081	U.int.that.own.other	6	0	1	7	integrated, that, level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.that.own.pcomp	43	20	24	87	integrated, that, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.int.that.own.subj	4870	292	332	5494	integrated, that, level own, gap function subject
+2026-12-14	P081	U.int.wh	3652	381	269	4302	universe relatives: integrated, wh relative phrase
+2026-12-14	P081	U.int.wh.fin	11	2	1	14	integrated, wh relative phrase, gap in an embedded tensed clause
+2026-12-14	P081	U.int.wh.fin.adjunct	5	0	0	5	integrated, wh relative phrase, level fin, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.wh.fin.obj	0	0	0	0	integrated, wh relative phrase, embedded tensed gap, function obj
+2026-12-14	P081	U.int.wh.fin.other	2	0	0	2	integrated, wh relative phrase, level fin, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.wh.fin.pcomp	0	0	0	0	integrated, wh relative phrase, embedded tensed gap, function pcomp
+2026-12-14	P081	U.int.wh.fin.subj	4	2	1	7	integrated, wh relative phrase, level fin, gap function subject
+2026-12-14	P081	U.int.wh.own	3641	379	268	4288	integrated, wh relative phrase, gap in its own clause or a non-finite clause within it
+2026-12-14	P081	U.int.wh.own.adjunct	1108	54	73	1235	integrated, wh relative phrase, level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.int.wh.own.obj	76	12	11	99	integrated, wh relative phrase, level own, gap function direct object in a VP
+2026-12-14	P081	U.int.wh.own.other	250	10	12	272	integrated, wh relative phrase, level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.int.wh.own.pcomp	4	5	2	11	integrated, wh relative phrase, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.int.wh.own.subj	2203	298	170	2671	integrated, wh relative phrase, level own, gap function subject
+2026-12-14	P081	U.obj	1948	463	284	2695	universe relatives whose gap function is direct object in a VP
+2026-12-14	P081	U.other	392	35	26	453	universe relatives whose gap function is other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.own	14429	1522	1150	17101	universe relatives with the gap in the relative’s own clause or a non-finite clause within it
+2026-12-14	P081	U.own.adjunct	2236	192	152	2580	universe relatives, level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.own.local	12455	1191	926	14572	own-level gaps by kind: local = no clause boundary between gap and relative; nonfin = inside a non-finite clause only, auxiliary chains included
+2026-12-14	P081	U.own.nonfin	1974	331	224	2529	own-level gaps by kind: local = no clause boundary between gap and relative; nonfin = inside a non-finite clause only, auxiliary chains included
+2026-12-14	P081	U.own.obj	1938	459	278	2675	universe relatives, level own, gap function direct object in a VP
+2026-12-14	P081	U.own.other	387	31	25	443	universe relatives, level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.own.pcomp	176	93	52	321	universe relatives, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.own.subj	9692	747	643	11082	universe relatives, level own, gap function subject
+2026-12-14	P081	U.pcomp	177	94	53	324	universe relatives whose gap function is complement of a stranded preposition
+2026-12-14	P081	U.subj	9757	760	650	11167	universe relatives whose gap function is subject
+2026-12-14	P081	U.sup	3720	216	194	4130	universe relatives, supplementary
+2026-12-14	P081	U.sup.fin	31	5	3	39	universe relatives, supplementary, level fin
+2026-12-14	P081	U.sup.own	3689	211	191	4091	universe relatives, supplementary, level own
+2026-12-14	P081	U.sup.that	4	2	3	9	universe relatives: supplementary, that
+2026-12-14	P081	U.sup.that.fin	0	0	0	0	supplementary, that, embedded tensed gap
+2026-12-14	P081	U.sup.that.fin.adjunct	0	0	0	0	supplementary, that, embedded tensed gap, function adjunct
+2026-12-14	P081	U.sup.that.fin.obj	0	0	0	0	supplementary, that, embedded tensed gap, function obj
+2026-12-14	P081	U.sup.that.fin.other	0	0	0	0	supplementary, that, embedded tensed gap, function other
+2026-12-14	P081	U.sup.that.fin.pcomp	0	0	0	0	supplementary, that, embedded tensed gap, function pcomp
+2026-12-14	P081	U.sup.that.fin.subj	0	0	0	0	supplementary, that, embedded tensed gap, function subj
+2026-12-14	P081	U.sup.that.own	4	2	3	9	supplementary, that, gap in its own clause or a non-finite clause within it
+2026-12-14	P081	U.sup.that.own.obj	0	1	1	2	supplementary, that, level own, gap function direct object in a VP
+2026-12-14	P081	U.sup.that.own.pcomp	0	1	1	2	supplementary, that, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.sup.that.own.subj	4	0	1	5	supplementary, that, level own, gap function subject
+2026-12-14	P081	U.sup.wh	3716	214	191	4121	universe relatives: supplementary, wh relative phrase
+2026-12-14	P081	U.sup.wh.fin	31	5	3	39	supplementary, wh relative phrase, gap in an embedded tensed clause
+2026-12-14	P081	U.sup.wh.fin.adjunct	3	0	0	3	supplementary, wh relative phrase, level fin, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.sup.wh.fin.obj	1	1	0	2	supplementary, wh relative phrase, level fin, gap function direct object in a VP
+2026-12-14	P081	U.sup.wh.fin.other	1	3	0	4	supplementary, wh relative phrase, level fin, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.sup.wh.fin.pcomp	0	0	0	0	supplementary, wh relative phrase, embedded tensed gap, function pcomp
+2026-12-14	P081	U.sup.wh.fin.subj	26	1	3	30	supplementary, wh relative phrase, level fin, gap function subject
+2026-12-14	P081	U.sup.wh.own	3685	209	188	4082	supplementary, wh relative phrase, gap in its own clause or a non-finite clause within it
+2026-12-14	P081	U.sup.wh.own.adjunct	801	26	35	862	supplementary, wh relative phrase, level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	U.sup.wh.own.obj	152	18	10	180	supplementary, wh relative phrase, level own, gap function direct object in a VP
+2026-12-14	P081	U.sup.wh.own.other	108	9	5	122	supplementary, wh relative phrase, level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	U.sup.wh.own.pcomp	9	1	0	10	supplementary, wh relative phrase, level own, gap function complement of a stranded preposition
+2026-12-14	P081	U.sup.wh.own.subj	2615	155	138	2908	supplementary, wh relative phrase, level own, gap function subject
+2026-12-14	P081	ann.U	14518	1537	1157	17212	annotation: universe relatives before reading corrections
+2026-12-14	P081	ann.U.fin	92	24	18	134	annotation: universe relatives with the first linked gap in an embedded tensed clause
+2026-12-14	P081	ann.U.multigap	114	10	11	135	annotation: universe relatives with two or more linked gaps (coordinated nuclei, parasitic gaps)
+2026-12-14	P081	ann.U.multigap.mixedfunction	41	4	4	49	of ann.U.multigap, those whose gaps differ in function class (classified by the first gap at the chosen level)
+2026-12-14	P081	ann.U.multigap.mixedlevel	53	4	3	60	of ann.U.multigap, those whose gaps are at different levels (classified by the most embedded)
+2026-12-14	P081	ann.int.bare.fin	23	7	5	35	annotation: integrated, no relative phrase or that, gap level fin (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.int.bare.own	1592	504	260	2356	annotation: integrated, no relative phrase or that, gap level own (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.int.that.fin	27	11	6	44	annotation: integrated, that, gap level fin (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.int.that.own	5509	428	440	6377	annotation: integrated, that, gap level own (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.int.wh.fin	11	2	2	15	annotation: integrated, wh relative phrase, gap level fin (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.int.wh.own	3642	379	267	4288	annotation: integrated, wh relative phrase, gap level own (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.own.adjunct	2234	192	149	2575	annotation: universe relatives whose gap is not in an embedded tensed clause, gap function adjunct (Mod in a VP or clause), before reading
+2026-12-14	P081	ann.own.obj	1940	457	283	2680	annotation: universe relatives whose gap is not in an embedded tensed clause, gap function direct object in a VP, before reading
+2026-12-14	P081	ann.own.other	385	30	25	440	annotation: universe relatives whose gap is not in an embedded tensed clause, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs), before reading
+2026-12-14	P081	ann.own.pcomp	176	93	54	323	annotation: universe relatives whose gap is not in an embedded tensed clause, gap function complement of a stranded preposition, before reading
+2026-12-14	P081	ann.own.sub.local	12452	1183	913	14548	annotation: own-level gaps by kind: local = no clause boundary; nonfin = inside a non-finite clause only (auxiliary chains included)
+2026-12-14	P081	ann.own.sub.nonfin	1974	330	226	2530	annotation: own-level gaps by kind: local = no clause boundary; nonfin = inside a non-finite clause only (auxiliary chains included)
+2026-12-14	P081	ann.own.subj	9691	741	628	11060	annotation: universe relatives whose gap is not in an embedded tensed clause, gap function subject, before reading
+2026-12-14	P081	ann.sup.that.own	4	1	2	7	annotation: supplementary, that, gap level own (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.sup.wh.fin	31	4	5	40	annotation: supplementary, wh relative phrase, gap level fin (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	ann.sup.wh.own	3679	201	170	4050	annotation: supplementary, wh relative phrase, gap level own (fin = first linked gap in an embedded tensed clause), before reading
+2026-12-14	P081	check.U.int.bare.own.subj.correct	0	1	2	3	of the further reads of U.int.bare.own.subj, those judged correct
+2026-12-14	P081	check.U.int.bare.own.subj.equivocal	0	1	0	1	of the further reads of U.int.bare.own.subj, those judged equivocal
+2026-12-14	P081	check.U.int.bare.own.subj.read	1	3	3	7	tokens of U.int.bare.own.subj read in a further full reading (annotation level)
+2026-12-14	P081	check.U.int.bare.own.subj.wrong	1	1	1	3	of the further reads of U.int.bare.own.subj, those judged wrong
+2026-12-14	P081	check.ann.int.bare.fin.correct	22	7	5	34	of the tokens of ann.int.bare.fin read, those judged correct
+2026-12-14	P081	check.ann.int.bare.fin.read	23	7	5	35	tokens of ann.int.bare.fin read (all)
+2026-12-14	P081	check.ann.int.bare.fin.wrong	1	0	0	1	of the tokens of ann.int.bare.fin read, those judged wrong
+2026-12-14	P081	check.ann.int.that.fin.correct	27	11	6	44	of the tokens of ann.int.that.fin read, those judged correct
+2026-12-14	P081	check.ann.int.that.fin.read	27	11	6	44	tokens of ann.int.that.fin read (all)
+2026-12-14	P081	check.ann.int.wh.fin.correct	10	2	1	13	of the tokens of ann.int.wh.fin read, those judged correct
+2026-12-14	P081	check.ann.int.wh.fin.equivocal	1	0	0	1	of the tokens of ann.int.wh.fin read, those judged equivocal
+2026-12-14	P081	check.ann.int.wh.fin.read	11	2	2	15	tokens of ann.int.wh.fin read (all)
+2026-12-14	P081	check.ann.int.wh.fin.wrong	0	0	1	1	of the tokens of ann.int.wh.fin read, those judged wrong
+2026-12-14	P081	check.ann.sup.that.own.correct	4	1	1	6	of the tokens of ann.sup.that.own read, those judged correct
+2026-12-14	P081	check.ann.sup.that.own.equivocal	0	0	1	1	of the tokens of ann.sup.that.own read, those judged equivocal
+2026-12-14	P081	check.ann.sup.that.own.read	4	1	2	7	tokens of ann.sup.that.own read (all)
+2026-12-14	P081	check.ann.sup.wh.fin.correct	30	3	3	36	of the tokens of ann.sup.wh.fin read, those judged correct
+2026-12-14	P081	check.ann.sup.wh.fin.equivocal	1	0	0	1	of the tokens of ann.sup.wh.fin read, those judged equivocal
+2026-12-14	P081	check.ann.sup.wh.fin.read	31	4	5	40	tokens of ann.sup.wh.fin read (all)
+2026-12-14	P081	check.ann.sup.wh.fin.wrong	0	1	2	3	of the tokens of ann.sup.wh.fin read, those judged wrong
+2026-12-14	P081	check.excl.attach.correct	3	0	0	3	of the tokens of excl.attach read, those judged correct
+2026-12-14	P081	check.excl.attach.read	3	0	0	3	tokens of excl.attach read (all)
+2026-12-14	P081	check.excl.fusedlike.correct	5	0	3	8	of the tokens of excl.fusedlike read, those judged correct
+2026-12-14	P081	check.excl.fusedlike.read	5	0	3	8	tokens of excl.fusedlike read (all)
+2026-12-14	P081	check.excl.nogap.correct	13	14	12	39	of the tokens of excl.nogap read, those judged correct
+2026-12-14	P081	check.excl.nogap.read	14	17	13	44	tokens of excl.nogap read (all)
+2026-12-14	P081	check.excl.nogap.wrong	1	3	1	5	of the tokens of excl.nogap read, those judged wrong
+2026-12-14	P081	check.excl.nontensed.correct	13	3	6	22	of the tokens of excl.nontensed read, those judged correct
+2026-12-14	P081	check.excl.nontensed.read	16	4	6	26	tokens of excl.nontensed read (all)
+2026-12-14	P081	check.excl.nontensed.wrong	3	1	0	4	of the tokens of excl.nontensed read, those judged wrong
+2026-12-14	P081	check.out.cleft.fin.correct	1	0	0	1	of the tokens of out.cleft.fin read, those judged correct
+2026-12-14	P081	check.out.cleft.fin.read	1	0	0	1	tokens of out.cleft.fin read (all)
+2026-12-14	P081	check.probe.bare_bridge.headed_own	5	1	1	7	probe bare_bridge: hits read with verdict headed_own
+2026-12-14	P081	check.probe.bare_bridge.hits	42	19	18	79	probe bare_bridge: all hits of the word-string search
+2026-12-14	P081	check.probe.bare_bridge.in_unit	5	1	1	7	probe bare_bridge: hits with status in_unit
+2026-12-14	P081	check.probe.bare_bridge.matched	4	2	1	7	probe bare_bridge: hits with status matched
+2026-12-14	P081	check.probe.bare_bridge.no_unit	33	16	16	65	probe bare_bridge: hits with status no_unit
+2026-12-14	P081	check.probe.bare_bridge.not_relative	33	16	16	65	probe bare_bridge: hits read with verdict not_relative
+2026-12-14	P081	check.probe.bare_bridge.read	38	17	17	72	probe bare_bridge: unmatched hits read (see probe.tsv)
+2026-12-14	P081	check.probe.subj_bridge.fused	23	6	4	33	probe subj_bridge: hits read with verdict fused
+2026-12-14	P081	check.probe.subj_bridge.headed_own	23	6	8	37	probe subj_bridge: hits read with verdict headed_own
+2026-12-14	P081	check.probe.subj_bridge.hits	222	46	32	300	probe subj_bridge: all hits of the word-string search
+2026-12-14	P081	check.probe.subj_bridge.in_unit	46	12	12	70	probe subj_bridge: hits with status in_unit
+2026-12-14	P081	check.probe.subj_bridge.matched	58	13	6	77	probe subj_bridge: hits with status matched
+2026-12-14	P081	check.probe.subj_bridge.no_unit	118	21	14	153	probe subj_bridge: hits with status no_unit
+2026-12-14	P081	check.probe.subj_bridge.not_relative	117	21	14	152	probe subj_bridge: hits read with verdict not_relative
+2026-12-14	P081	check.probe.subj_bridge.open	1	0	0	1	probe subj_bridge: hits read with verdict open
+2026-12-14	P081	check.probe.subj_bridge.read	164	33	26	223	probe subj_bridge: unmatched hits read (see probe.tsv)
+2026-12-14	P081	check.probe.subj_that.hits	11	11	15	37	probe subj_that: all hits of the word-string search
+2026-12-14	P081	check.probe.subj_that.no_unit	11	11	15	37	probe subj_that: hits with status no_unit
+2026-12-14	P081	check.probe.subj_that.not_relative	9	11	15	35	probe subj_that: hits read with verdict not_relative
+2026-12-14	P081	check.probe.subj_that.read	11	11	15	37	probe subj_that: unmatched hits read (see probe.tsv)
+2026-12-14	P081	check.probe.subj_that.relative_local	2	0	0	2	probe subj_that: hits read with verdict relative_local
+2026-12-14	P081	check.probe.wh_bridge.headed_own	19	2	3	24	probe wh_bridge: hits read with verdict headed_own
+2026-12-14	P081	check.probe.wh_bridge.hits	200	42	30	272	probe wh_bridge: all hits of the word-string search
+2026-12-14	P081	check.probe.wh_bridge.in_unit	59	13	9	81	probe wh_bridge: hits with status in_unit
+2026-12-14	P081	check.probe.wh_bridge.matched	10	2	4	16	probe wh_bridge: hits with status matched
+2026-12-14	P081	check.probe.wh_bridge.no_unit	131	27	17	175	probe wh_bridge: hits with status no_unit
+2026-12-14	P081	check.probe.wh_bridge.not_relative	57	12	5	74	probe wh_bridge: hits read with verdict not_relative
+2026-12-14	P081	check.probe.wh_bridge.outside	2	0	0	2	probe wh_bridge: hits read with verdict outside
+2026-12-14	P081	check.probe.wh_bridge.read	78	14	8	100	probe wh_bridge: unmatched hits read (see probe.tsv)
+2026-12-14	P081	check.rec.whsubj.correct	2	7	16	25	of the tokens of rec.whsubj read, those judged correct
+2026-12-14	P081	check.rec.whsubj.read	2	7	16	25	tokens of rec.whsubj read (all)
+2026-12-14	P081	check.samp:ann.int.bare.own.correct	14	6	0	20	of the tokens of samp:ann.int.bare.own read, those judged correct
+2026-12-14	P081	check.samp:ann.int.bare.own.read	14	6	0	20	tokens of samp:ann.int.bare.own read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.int.that.own.correct	17	1	2	20	of the tokens of samp:ann.int.that.own read, those judged correct
+2026-12-14	P081	check.samp:ann.int.that.own.read	17	1	2	20	tokens of samp:ann.int.that.own read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.int.wh.own.correct	15	1	3	19	of the tokens of samp:ann.int.wh.own read, those judged correct
+2026-12-14	P081	check.samp:ann.int.wh.own.read	16	1	3	20	tokens of samp:ann.int.wh.own read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.int.wh.own.wrong	1	0	0	1	of the tokens of samp:ann.int.wh.own read, those judged wrong
+2026-12-14	P081	check.samp:ann.own.adjunct.correct	14	2	4	20	of the tokens of samp:ann.own.adjunct read, those judged correct
+2026-12-14	P081	check.samp:ann.own.adjunct.read	14	2	4	20	tokens of samp:ann.own.adjunct read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.own.obj.correct	16	2	1	19	of the tokens of samp:ann.own.obj read, those judged correct
+2026-12-14	P081	check.samp:ann.own.obj.equivocal	0	1	0	1	of the tokens of samp:ann.own.obj read, those judged equivocal
+2026-12-14	P081	check.samp:ann.own.obj.read	16	3	1	20	tokens of samp:ann.own.obj read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.own.other.correct	20	0	0	20	of the tokens of samp:ann.own.other read, those judged correct
+2026-12-14	P081	check.samp:ann.own.other.read	20	0	0	20	tokens of samp:ann.own.other read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.own.pcomp.correct	16	2	2	20	of the tokens of samp:ann.own.pcomp read, those judged correct
+2026-12-14	P081	check.samp:ann.own.pcomp.read	16	2	2	20	tokens of samp:ann.own.pcomp read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.own.subj.correct	17	1	2	20	of the tokens of samp:ann.own.subj read, those judged correct
+2026-12-14	P081	check.samp:ann.own.subj.read	17	1	2	20	tokens of samp:ann.own.subj read (20 by hash rank)
+2026-12-14	P081	check.samp:ann.sup.wh.own.correct	15	2	3	20	of the tokens of samp:ann.sup.wh.own read, those judged correct
+2026-12-14	P081	check.samp:ann.sup.wh.own.read	15	2	3	20	tokens of samp:ann.sup.wh.own read (20 by hash rank)
+2026-12-14	P081	check.samp:out.cleft.correct	19	1	0	20	of the tokens of samp:out.cleft read, those judged correct
+2026-12-14	P081	check.samp:out.cleft.read	19	1	0	20	tokens of samp:out.cleft read (20 by hash rank)
+2026-12-14	P081	check.samp:out.inf.correct	17	1	0	18	of the tokens of samp:out.inf read, those judged correct
+2026-12-14	P081	check.samp:out.inf.equivocal	1	0	0	1	of the tokens of samp:out.inf read, those judged equivocal
+2026-12-14	P081	check.samp:out.inf.read	19	1	0	20	tokens of samp:out.inf read (20 by hash rank)
+2026-12-14	P081	check.samp:out.inf.wrong	1	0	0	1	of the tokens of samp:out.inf read, those judged wrong
+2026-12-14	P081	check.sweep:fused-what.correct	1	0	0	1	of the further reads of sweep:fused-what, those judged correct
+2026-12-14	P081	check.sweep:fused-what.equivocal	1	1	1	3	of the further reads of sweep:fused-what, those judged equivocal
+2026-12-14	P081	check.sweep:fused-what.read	3	1	9	13	tokens of sweep:fused-what read in a further full reading (annotation level)
+2026-12-14	P081	check.sweep:fused-what.wrong	1	0	8	9	of the further reads of sweep:fused-what, those judged wrong
+2026-12-14	P081	check.verify:wh-word.read	1	0	0	1	tokens of verify:wh-word read in a further full reading (annotation level)
+2026-12-14	P081	check.verify:wh-word.wrong	1	0	0	1	of the further reads of verify:wh-word, those judged wrong
+2026-12-14	P081	excl.attach	3	0	0	3	left out: unclear attachment (relative in Mod of a VP or Obj of a PP); all read
+2026-12-14	P081	excl.fusedlike	5	0	3	8	left out: prenucleus word what or an -ever form in a unit the trees give a non-fused shape (fused relatives and free-choice clauses); all read
+2026-12-14	P081	excl.nogap	14	17	13	44	left out: no gap linked to the relative word or antecedent, mostly VP ellipsis (everything we can) and unfinished fragments; all read
+2026-12-14	P081	excl.nontensed	16	4	6	26	left out: nucleus with no tensed verb (fragments, participial reduced relatives labelled as relative clauses); all read
+2026-12-14	P081	excl.read	4	1	9	14	left out after reading: not a finite headed relative by the book (reading notes in checked.tsv or probe.tsv)
+2026-12-14	P081	fam.2	6578	516	1165	8259	universe relatives in trees drafted by the fam.2 family
+2026-12-14	P081	fam.2	37	9	15	61	universe relatives with an embedded tensed gap, fam.2 family
+2026-12-14	P081	fam.1	7942	1031	0	8973	universe relatives in trees drafted by the fam.1 family
+2026-12-14	P081	fam.1	54	16	0	70	universe relatives with an embedded tensed gap, fam.1 family
+2026-12-14	P081	out.cleft	214	14	8	236	outside the totals: relative clauses of it-clefts (Postnucleus with subject it)
+2026-12-14	P081	out.cleft.fin	1	0	0	1	of out.cleft, those with the first linked gap in an embedded tensed clause; all read
+2026-12-14	P081	out.inf	510	90	43	643	outside the totals: infinitival relatives (relative-constructions §4)
+2026-12-14	P081	out.inf.fin	0	0	0	0	of out.inf, those with the first linked gap in an embedded tensed clause; all read
+2026-12-14	P081	rec.whsubj	2	7	16	25	universe relatives recovered: no prenucleus or linked gap in the trees, but the subject contains who/whom/whose/which (much of which lies below sea level); counted as wh relatives with a local subject gap; all read
+2026-12-14	P081	sel.U	111	0	0	111	universe relatives in the 487 construction-selected trees
+2026-12-14	P081	sel.U.fin	1	0	0	1	universe relatives in the selected trees with an embedded tensed gap
+2026-12-14	P081	sel.U.fin.subj	1	0	0	1	selected trees: level fin, gap function subject
+2026-12-14	P081	sel.U.int.bare	16	0	0	16	universe relatives in the selected trees: integrated, no relative phrase or that
+2026-12-14	P081	sel.U.int.that	25	0	0	25	universe relatives in the selected trees: integrated, that
+2026-12-14	P081	sel.U.int.wh	39	0	0	39	universe relatives in the selected trees: integrated, wh relative phrase
+2026-12-14	P081	sel.U.own.adjunct	25	0	0	25	selected trees: level own, gap function adjunct (Mod in a VP or clause)
+2026-12-14	P081	sel.U.own.obj	12	0	0	12	selected trees: level own, gap function direct object in a VP
+2026-12-14	P081	sel.U.own.other	3	0	0	3	selected trees: level own, gap function other function (non-object complements in a VP such as a whole PP, predicative complements, indirect objects, displaced subjects, functions inside NPs and AdjPs)
+2026-12-14	P081	sel.U.own.pcomp	12	0	0	12	selected trees: level own, gap function complement of a stranded preposition
+2026-12-14	P081	sel.U.own.subj	58	0	0	58	selected trees: level own, gap function subject
+2026-12-14	P081	sel.U.sup.wh	31	0	0	31	universe relatives in the selected trees: supplementary, wh relative phrase
+2026-12-14	P081	sel.U.sup.wh.fin	1	0	0	1	selected trees: supplementary, wh relative phrase, embedded tensed gap
+2026-12-14	P081	trees	77833	9243	6899	93975	trees in the pinned cache (margins/trees.tsv)
+2026-12-14	P081	units.fused	945	166	117	1228	relative units with a Head-Prenucleus (fused relatives), not headed; outside the universe
+2026-12-14	P081	units.nonfused	15282	1669	1246	18197	relative units without a Head-Prenucleus, before any other exclusion
+2026-12-14	P082	H.nonsubj.C	64	5	3	72	integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	H.nonsubj.C.bare	52	5	1	58	integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); no relative word or that
+2026-12-14	P082	H.nonsubj.C.that	12	0	2	14	integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	H.nonsubj.N	1733	485	290	2508	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent
+2026-12-14	P082	H.nonsubj.N.bare	1159	360	187	1706	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	H.nonsubj.N.other	0	0	1	1	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; another one-word relative phrase (where)
+2026-12-14	P082	H.nonsubj.N.that	536	112	92	740	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; that
+2026-12-14	P082	H.nonsubj.N.which	37	13	10	60	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; which
+2026-12-14	P082	H.nonsubj.N.who	1	0	0	1	integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; who or whom
+2026-12-14	P082	H.nonsubj.P	119	39	22	180	integrated finite relatives with a object or stranded-preposition gap; personal antecedent
+2026-12-14	P082	H.nonsubj.P.bare	89	28	17	134	integrated finite relatives with a object or stranded-preposition gap; personal antecedent; no relative word or that
+2026-12-14	P082	H.nonsubj.P.that	6	8	4	18	integrated finite relatives with a object or stranded-preposition gap; personal antecedent; that
+2026-12-14	P082	H.nonsubj.P.who	24	3	1	28	integrated finite relatives with a object or stranded-preposition gap; personal antecedent; who or whom
+2026-12-14	P082	H.nonsubj.X	2	0	0	2	integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable
+2026-12-14	P082	H.nonsubj.X.that	2	0	0	2	integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable; that
+2026-12-14	P082	H.subj.C	346	44	19	409	integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	H.subj.C.that	277	23	17	317	integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	H.subj.C.which	11	4	0	15	integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); which
+2026-12-14	P082	H.subj.C.who	58	17	2	77	integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); who or whom
+2026-12-14	P082	H.subj.N	4886	314	352	5552	integrated finite relatives with a subject gap; non-personal antecedent
+2026-12-14	P082	H.subj.N.bare	0	2	1	3	integrated finite relatives with a subject gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	H.subj.N.that	4558	241	301	5100	integrated finite relatives with a subject gap; non-personal antecedent; that
+2026-12-14	P082	H.subj.N.which	319	67	49	435	integrated finite relatives with a subject gap; non-personal antecedent; which
+2026-12-14	P082	H.subj.N.who	9	4	1	14	integrated finite relatives with a subject gap; non-personal antecedent; who or whom
+2026-12-14	P082	H.subj.P	1670	230	125	2025	integrated finite relatives with a subject gap; personal antecedent
+2026-12-14	P082	H.subj.P.bare	0	0	1	1	integrated finite relatives with a subject gap; personal antecedent; no relative word or that
+2026-12-14	P082	H.subj.P.that	48	29	14	91	integrated finite relatives with a subject gap; personal antecedent; that
+2026-12-14	P082	H.subj.P.which	0	1	1	2	integrated finite relatives with a subject gap; personal antecedent; which
+2026-12-14	P082	H.subj.P.who	1622	200	109	1931	integrated finite relatives with a subject gap; personal antecedent; who or whom
+2026-12-14	P082	H.subj.X	8	0	2	10	integrated finite relatives with a subject gap; no antecedent identifiable
+2026-12-14	P082	H.subj.X.that	4	0	2	6	integrated finite relatives with a subject gap; no antecedent identifiable; that
+2026-12-14	P082	H.subj.X.who	4	0	0	4	integrated finite relatives with a subject gap; no antecedent identifiable; who or whom
+2026-12-14	P082	R.adjunct	890	153	96	1139	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none)
+2026-12-14	P082	R.adjunct.bare	267	97	37	401	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with neither
+2026-12-14	P082	R.adjunct.that	60	15	7	82	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with the subordinator that
+2026-12-14	P082	R.adjunct.way.bare	118	23	16	157	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with neither
+2026-12-14	P082	R.adjunct.way.that	27	3	1	31	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with the subordinator that
+2026-12-14	P082	R.adjunct.wh	563	41	52	656	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase
+2026-12-14	P082	R.adjunct.wh.when	134	8	5	147	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word when
+2026-12-14	P082	R.adjunct.wh.where	416	27	43	486	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word where
+2026-12-14	P082	R.adjunct.wh.why	13	6	4	23	integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word why
+2026-12-14	P082	R.emb	60	20	12	92	integrated finite relatives: the gap is inside a tensed clause embedded in the relative
+2026-12-14	P082	R.emb.bare	22	7	5	34	integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with neither
+2026-12-14	P082	R.emb.that	27	11	6	44	integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with the subordinator that
+2026-12-14	P082	R.emb.wh	11	2	1	14	integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with a relative phrase
+2026-12-14	P082	R.np	200	5	9	214	integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only
+2026-12-14	P082	R.np.wh	200	5	9	214	integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only; with a relative phrase
+2026-12-14	P082	R.obj	1754	440	264	2458	integrated finite relatives: the gap is a direct object in the relative's own nucleus
+2026-12-14	P082	R.obj.bare	1180	327	180	1687	integrated finite relatives: the gap is a direct object in the relative's own nucleus; with neither
+2026-12-14	P082	R.obj.that	514	101	74	689	integrated finite relatives: the gap is a direct object in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	R.obj.wh	60	12	10	82	integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	R.obj.wh.which	35	11	9	55	integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word which
+2026-12-14	P082	R.obj.wh.who	25	1	1	27	integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	R.odd	0	3	0	3	integrated finite relatives: a relative phrase of another shape
+2026-12-14	P082	R.odd.wh	0	3	0	3	integrated finite relatives: a relative phrase of another shape; with a relative phrase
+2026-12-14	P082	R.other	43	12	11	66	integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement)
+2026-12-14	P082	R.other.bare	23	12	7	42	integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with neither
+2026-12-14	P082	R.other.that	6	0	1	7	integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with the subordinator that
+2026-12-14	P082	R.other.wh	14	0	3	17	integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with a relative phrase
+2026-12-14	P082	R.pcomp	164	89	51	304	integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus
+2026-12-14	P082	R.pcomp.bare	120	66	25	211	integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with neither
+2026-12-14	P082	R.pcomp.that	42	19	24	85	integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	R.pcomp.wh	2	4	2	8	integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	R.ppfront	779	21	30	830	integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only
+2026-12-14	P082	R.ppfront.wh	779	21	30	830	integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only; with a relative phrase
+2026-12-14	P082	R.subj	6910	588	498	7996	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess)
+2026-12-14	P082	R.subj.bare	0	2	2	4	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with neither
+2026-12-14	P082	R.subj.that	4887	293	334	5514	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with the subordinator that
+2026-12-14	P082	R.subj.wh	2023	293	162	2478	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase
+2026-12-14	P082	R.subj.wh.which	330	72	50	452	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word which
+2026-12-14	P082	R.subj.wh.who	1693	221	112	2026	integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	S.bpl	95	11	7	113	object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun)
+2026-12-14	P082	S.bpl.bare	41	8	1	50	object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with neither
+2026-12-14	P082	S.bpl.that	50	3	6	59	object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with the subordinator that
+2026-12-14	P082	S.bpl.wh	4	0	0	4	object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with a relative phrase
+2026-12-14	P082	S.noun	587	103	40	730	object relatives (R.obj) whose own subject is an NP headed by a noun
+2026-12-14	P082	S.noun.bare	273	60	19	352	object relatives (R.obj) whose own subject is an NP headed by a noun; with neither
+2026-12-14	P082	S.noun.that	287	38	19	344	object relatives (R.obj) whose own subject is an NP headed by a noun; with the subordinator that
+2026-12-14	P082	S.noun.wh	27	5	2	34	object relatives (R.obj) whose own subject is an NP headed by a noun; with a relative phrase
+2026-12-14	P082	S.other	85	11	11	107	object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations)
+2026-12-14	P082	S.other.bare	39	6	4	49	object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with neither
+2026-12-14	P082	S.other.that	44	3	6	53	object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with the subordinator that
+2026-12-14	P082	S.other.wh	2	2	1	5	object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with a relative phrase
+2026-12-14	P082	S.pron	1082	326	213	1621	object relatives (R.obj) whose own subject is a personal pronoun
+2026-12-14	P082	S.pron.bare	868	261	157	1286	object relatives (R.obj) whose own subject is a personal pronoun; with neither
+2026-12-14	P082	S.pron.that	183	60	49	292	object relatives (R.obj) whose own subject is a personal pronoun; with the subordinator that
+2026-12-14	P082	S.pron.wh	31	5	7	43	object relatives (R.obj) whose own subject is a personal pronoun; with a relative phrase
+2026-12-14	P082	U.int	10800	1331	971	13102	integrated finite relatives (P081's universe after reading)
+2026-12-14	P082	U.int.bare	1612	511	256	2379	integrated finite relatives (P081), with neither
+2026-12-14	P082	U.int.that	5536	439	446	6421	integrated finite relatives (P081), with the subordinator that
+2026-12-14	P082	U.int.wh	3652	381	269	4302	integrated finite relatives (P081), with a relative phrase
+2026-12-14	P082	U.sup	3720	216	194	4130	supplementary finite relatives (P081)
+2026-12-14	P082	ante.masked.read	1050	156	99	1305	universe relatives in subject, object or stranded-preposition rows whose antecedent was read with the relative word masked (ante_read.tsv)
+2026-12-14	P082	check.H.nonsubj.C.bare.correct	17	2	1	20	precision reading of H.nonsubj.C.bare: correct
+2026-12-14	P082	check.H.nonsubj.C.bare.read	17	2	1	20	precision reading of H.nonsubj.C.bare: read
+2026-12-14	P082	check.H.nonsubj.C.that.correct	12	0	2	14	precision reading of H.nonsubj.C.that: correct
+2026-12-14	P082	check.H.nonsubj.C.that.read	12	0	2	14	precision reading of H.nonsubj.C.that: read
+2026-12-14	P082	check.H.nonsubj.N.bare.correct	10	6	4	20	precision reading of H.nonsubj.N.bare: correct
+2026-12-14	P082	check.H.nonsubj.N.bare.read	10	6	4	20	precision reading of H.nonsubj.N.bare: read
+2026-12-14	P082	check.H.nonsubj.N.that.correct	14	4	2	20	precision reading of H.nonsubj.N.that: correct
+2026-12-14	P082	check.H.nonsubj.N.that.read	14	4	2	20	precision reading of H.nonsubj.N.that: read
+2026-12-14	P082	check.H.nonsubj.N.which.correct	12	6	2	20	precision reading of H.nonsubj.N.which: correct
+2026-12-14	P082	check.H.nonsubj.N.which.read	12	6	2	20	precision reading of H.nonsubj.N.which: read
+2026-12-14	P082	check.H.nonsubj.N.who.correct	1	0	0	1	precision reading of H.nonsubj.N.who: correct
+2026-12-14	P082	check.H.nonsubj.N.who.read	1	0	0	1	precision reading of H.nonsubj.N.who: read
+2026-12-14	P082	check.H.nonsubj.P.bare.correct	9	8	3	20	precision reading of H.nonsubj.P.bare: correct
+2026-12-14	P082	check.H.nonsubj.P.bare.read	9	8	3	20	precision reading of H.nonsubj.P.bare: read
+2026-12-14	P082	check.H.nonsubj.P.that.correct	6	8	4	18	precision reading of H.nonsubj.P.that: correct
+2026-12-14	P082	check.H.nonsubj.P.that.read	6	8	4	18	precision reading of H.nonsubj.P.that: read
+2026-12-14	P082	check.H.nonsubj.P.who.correct	24	3	1	28	precision reading of H.nonsubj.P.who: correct
+2026-12-14	P082	check.H.nonsubj.P.who.read	24	3	1	28	precision reading of H.nonsubj.P.who: read
+2026-12-14	P082	check.H.subj.C.that.correct	13	3	4	20	precision reading of H.subj.C.that: correct
+2026-12-14	P082	check.H.subj.C.that.read	13	3	4	20	precision reading of H.subj.C.that: read
+2026-12-14	P082	check.H.subj.C.which.correct	11	4	0	15	precision reading of H.subj.C.which: correct
+2026-12-14	P082	check.H.subj.C.which.read	11	4	0	15	precision reading of H.subj.C.which: read
+2026-12-14	P082	check.H.subj.C.who.correct	16	4	0	20	precision reading of H.subj.C.who: correct
+2026-12-14	P082	check.H.subj.C.who.read	16	4	0	20	precision reading of H.subj.C.who: read
+2026-12-14	P082	check.H.subj.N.bare.correct	0	2	1	3	precision reading of H.subj.N.bare: correct
+2026-12-14	P082	check.H.subj.N.bare.read	0	2	1	3	precision reading of H.subj.N.bare: read
+2026-12-14	P082	check.H.subj.N.that.correct	20	0	0	20	precision reading of H.subj.N.that: correct
+2026-12-14	P082	check.H.subj.N.that.read	20	0	0	20	precision reading of H.subj.N.that: read
+2026-12-14	P082	check.H.subj.N.which.correct	16	3	1	20	precision reading of H.subj.N.which: correct
+2026-12-14	P082	check.H.subj.N.which.read	16	3	1	20	precision reading of H.subj.N.which: read
+2026-12-14	P082	check.H.subj.N.who.correct	9	4	1	14	precision reading of H.subj.N.who: correct
+2026-12-14	P082	check.H.subj.N.who.read	9	4	1	14	precision reading of H.subj.N.who: read
+2026-12-14	P082	check.H.subj.P.bare.correct	0	0	1	1	precision reading of H.subj.P.bare: correct
+2026-12-14	P082	check.H.subj.P.bare.read	0	0	1	1	precision reading of H.subj.P.bare: read
+2026-12-14	P082	check.H.subj.P.that.correct	48	29	14	91	precision reading of H.subj.P.that: correct
+2026-12-14	P082	check.H.subj.P.that.read	48	29	14	91	precision reading of H.subj.P.that: read
+2026-12-14	P082	check.H.subj.P.which.correct	0	1	1	2	precision reading of H.subj.P.which: correct
+2026-12-14	P082	check.H.subj.P.which.read	0	1	1	2	precision reading of H.subj.P.which: read
+2026-12-14	P082	check.H.subj.P.who.correct	94	13	3	110	precision reading of H.subj.P.who: correct
+2026-12-14	P082	check.H.subj.P.who.read	94	13	3	110	precision reading of H.subj.P.who: read
+2026-12-14	P082	check.R.adjunct.bare.correct	15	3	2	20	precision reading of R.adjunct.bare: correct
+2026-12-14	P082	check.R.adjunct.bare.read	15	3	2	20	precision reading of R.adjunct.bare: read
+2026-12-14	P082	check.R.adjunct.that.correct	15	2	2	19	precision reading of R.adjunct.that: correct
+2026-12-14	P082	check.R.adjunct.that.equivocal	0	0	1	1	precision reading of R.adjunct.that: equivocal
+2026-12-14	P082	check.R.adjunct.that.read	15	2	3	20	precision reading of R.adjunct.that: read
+2026-12-14	P082	check.R.adjunct.way.bare.correct	18	1	1	20	precision reading of R.adjunct.way.bare: correct
+2026-12-14	P082	check.R.adjunct.way.bare.read	18	1	1	20	precision reading of R.adjunct.way.bare: read
+2026-12-14	P082	check.R.adjunct.way.that.correct	27	3	1	31	precision reading of R.adjunct.way.that: correct
+2026-12-14	P082	check.R.adjunct.way.that.read	27	3	1	31	precision reading of R.adjunct.way.that: read
+2026-12-14	P082	check.R.adjunct.wh.when.correct	83	5	2	90	precision reading of R.adjunct.wh.when: correct
+2026-12-14	P082	check.R.adjunct.wh.when.equivocal	44	3	2	49	precision reading of R.adjunct.wh.when: equivocal
+2026-12-14	P082	check.R.adjunct.wh.when.not-eligible	7	0	1	8	precision reading of R.adjunct.wh.when: not-eligible
+2026-12-14	P082	check.R.adjunct.wh.when.read	134	8	5	147	precision reading of R.adjunct.wh.when: read
+2026-12-14	P082	check.R.adjunct.wh.where.correct	15	1	2	18	precision reading of R.adjunct.wh.where: correct
+2026-12-14	P082	check.R.adjunct.wh.where.equivocal	1	0	0	1	precision reading of R.adjunct.wh.where: equivocal
+2026-12-14	P082	check.R.adjunct.wh.where.not-eligible	1	0	0	1	precision reading of R.adjunct.wh.where: not-eligible
+2026-12-14	P082	check.R.adjunct.wh.where.read	17	1	2	20	precision reading of R.adjunct.wh.where: read
+2026-12-14	P082	check.R.adjunct.wh.why.correct	13	6	4	23	precision reading of R.adjunct.wh.why: correct
+2026-12-14	P082	check.R.adjunct.wh.why.read	13	6	4	23	precision reading of R.adjunct.wh.why: read
+2026-12-14	P082	check.R.emb.bare.correct	22	7	5	34	precision reading of R.emb.bare: correct
+2026-12-14	P082	check.R.emb.bare.read	22	7	5	34	precision reading of R.emb.bare: read
+2026-12-14	P082	check.R.emb.that.correct	27	11	6	44	precision reading of R.emb.that: correct
+2026-12-14	P082	check.R.emb.that.read	27	11	6	44	precision reading of R.emb.that: read
+2026-12-14	P082	check.R.emb.wh.correct	11	2	1	14	precision reading of R.emb.wh: correct
+2026-12-14	P082	check.R.emb.wh.read	11	2	1	14	precision reading of R.emb.wh: read
+2026-12-14	P082	check.R.np.wh.correct	19	0	0	19	precision reading of R.np.wh: correct
+2026-12-14	P082	check.R.np.wh.equivocal	0	0	1	1	precision reading of R.np.wh: equivocal
+2026-12-14	P082	check.R.np.wh.read	19	0	1	20	precision reading of R.np.wh: read
+2026-12-14	P082	check.R.obj.bare.correct	10	6	4	20	precision reading of R.obj.bare: correct
+2026-12-14	P082	check.R.obj.bare.read	10	6	4	20	precision reading of R.obj.bare: read
+2026-12-14	P082	check.R.obj.that.correct	16	3	1	20	precision reading of R.obj.that: correct
+2026-12-14	P082	check.R.obj.that.read	16	3	1	20	precision reading of R.obj.that: read
+2026-12-14	P082	check.R.obj.wh.which.correct	11	6	3	20	precision reading of R.obj.wh.which: correct
+2026-12-14	P082	check.R.obj.wh.which.read	11	6	3	20	precision reading of R.obj.wh.which: read
+2026-12-14	P082	check.R.obj.wh.who.correct	25	1	1	27	precision reading of R.obj.wh.who: correct
+2026-12-14	P082	check.R.obj.wh.who.read	25	1	1	27	precision reading of R.obj.wh.who: read
+2026-12-14	P082	check.R.odd.wh.equivocal	0	1	0	1	precision reading of R.odd.wh: equivocal
+2026-12-14	P082	check.R.odd.wh.read	0	3	0	3	precision reading of R.odd.wh: read
+2026-12-14	P082	check.R.odd.wh.wrong	0	2	0	2	precision reading of R.odd.wh: wrong
+2026-12-14	P082	check.R.other.bare.correct	23	12	7	42	precision reading of R.other.bare: correct
+2026-12-14	P082	check.R.other.bare.read	23	12	7	42	precision reading of R.other.bare: read
+2026-12-14	P082	check.R.other.that.correct	6	0	1	7	precision reading of R.other.that: correct
+2026-12-14	P082	check.R.other.that.read	6	0	1	7	precision reading of R.other.that: read
+2026-12-14	P082	check.R.other.wh.correct	11	0	2	13	precision reading of R.other.wh: correct
+2026-12-14	P082	check.R.other.wh.equivocal	1	0	0	1	precision reading of R.other.wh: equivocal
+2026-12-14	P082	check.R.other.wh.not-eligible	1	0	1	2	precision reading of R.other.wh: not-eligible
+2026-12-14	P082	check.R.other.wh.read	14	0	3	17	precision reading of R.other.wh: read
+2026-12-14	P082	check.R.other.wh.wrong	1	0	0	1	precision reading of R.other.wh: wrong
+2026-12-14	P082	check.R.pcomp.bare.correct	9	7	4	20	precision reading of R.pcomp.bare: correct
+2026-12-14	P082	check.R.pcomp.bare.read	9	7	4	20	precision reading of R.pcomp.bare: read
+2026-12-14	P082	check.R.pcomp.that.correct	9	6	4	19	precision reading of R.pcomp.that: correct
+2026-12-14	P082	check.R.pcomp.that.equivocal	0	0	1	1	precision reading of R.pcomp.that: equivocal
+2026-12-14	P082	check.R.pcomp.that.read	9	6	5	20	precision reading of R.pcomp.that: read
+2026-12-14	P082	check.R.pcomp.wh.correct	2	4	2	8	precision reading of R.pcomp.wh: correct
+2026-12-14	P082	check.R.pcomp.wh.read	2	4	2	8	precision reading of R.pcomp.wh: read
+2026-12-14	P082	check.R.ppfront.wh.correct	19	0	0	19	precision reading of R.ppfront.wh: correct
+2026-12-14	P082	check.R.ppfront.wh.not-eligible	1	0	0	1	precision reading of R.ppfront.wh: not-eligible
+2026-12-14	P082	check.R.ppfront.wh.read	20	0	0	20	precision reading of R.ppfront.wh: read
+2026-12-14	P082	check.R.subj.bare.correct	0	1	1	2	precision reading of R.subj.bare: correct
+2026-12-14	P082	check.R.subj.bare.equivocal	0	1	1	2	precision reading of R.subj.bare: equivocal
+2026-12-14	P082	check.R.subj.bare.read	0	2	2	4	precision reading of R.subj.bare: read
+2026-12-14	P082	check.R.subj.that.correct	19	1	0	20	precision reading of R.subj.that: correct
+2026-12-14	P082	check.R.subj.that.read	19	1	0	20	precision reading of R.subj.that: read
+2026-12-14	P082	check.R.subj.wh.which.correct	13	1	1	15	precision reading of R.subj.wh.which: correct
+2026-12-14	P082	check.R.subj.wh.which.equivocal	3	1	0	4	precision reading of R.subj.wh.which: equivocal
+2026-12-14	P082	check.R.subj.wh.which.not-eligible	1	0	0	1	precision reading of R.subj.wh.which: not-eligible
+2026-12-14	P082	check.R.subj.wh.which.read	17	2	1	20	precision reading of R.subj.wh.which: read
+2026-12-14	P082	check.R.subj.wh.who.correct	18	1	0	19	precision reading of R.subj.wh.who: correct
+2026-12-14	P082	check.R.subj.wh.who.equivocal	0	1	0	1	precision reading of R.subj.wh.who: equivocal
+2026-12-14	P082	check.R.subj.wh.who.read	18	2	0	20	precision reading of R.subj.wh.who: read
+2026-12-14	P082	check.S.bpl.bare.correct	16	3	1	20	precision reading of S.bpl.bare: correct
+2026-12-14	P082	check.S.bpl.bare.read	16	3	1	20	precision reading of S.bpl.bare: read
+2026-12-14	P082	check.S.bpl.that.correct	16	0	4	20	precision reading of S.bpl.that: correct
+2026-12-14	P082	check.S.bpl.that.read	16	0	4	20	precision reading of S.bpl.that: read
+2026-12-14	P082	check.S.bpl.wh.correct	4	0	0	4	precision reading of S.bpl.wh: correct
+2026-12-14	P082	check.S.bpl.wh.read	4	0	0	4	precision reading of S.bpl.wh: read
+2026-12-14	P082	check.S.noun.bare.correct	15	5	0	20	precision reading of S.noun.bare: correct
+2026-12-14	P082	check.S.noun.bare.read	15	5	0	20	precision reading of S.noun.bare: read
+2026-12-14	P082	check.S.noun.that.correct	17	2	1	20	precision reading of S.noun.that: correct
+2026-12-14	P082	check.S.noun.that.read	17	2	1	20	precision reading of S.noun.that: read
+2026-12-14	P082	check.S.noun.wh.correct	26	4	2	32	precision reading of S.noun.wh: correct
+2026-12-14	P082	check.S.noun.wh.equivocal	1	1	0	2	precision reading of S.noun.wh: equivocal
+2026-12-14	P082	check.S.noun.wh.read	27	5	2	34	precision reading of S.noun.wh: read
+2026-12-14	P082	check.S.other.correct	18	1	0	19	precision reading of S.other: correct
+2026-12-14	P082	check.S.other.read	19	1	0	20	precision reading of S.other: read
+2026-12-14	P082	check.S.other.wrong	1	0	0	1	precision reading of S.other: wrong
+2026-12-14	P082	check.S.pron.bare.correct	8	8	4	20	precision reading of S.pron.bare: correct
+2026-12-14	P082	check.S.pron.bare.read	8	8	4	20	precision reading of S.pron.bare: read
+2026-12-14	P082	check.S.pron.that.correct	13	5	2	20	precision reading of S.pron.that: correct
+2026-12-14	P082	check.S.pron.that.read	13	5	2	20	precision reading of S.pron.that: read
+2026-12-14	P082	check.S.pron.wh.correct	28	5	6	39	precision reading of S.pron.wh: correct
+2026-12-14	P082	check.S.pron.wh.equivocal	1	0	1	2	precision reading of S.pron.wh: equivocal
+2026-12-14	P082	check.S.pron.wh.not-eligible	2	0	0	2	precision reading of S.pron.wh: not-eligible
+2026-12-14	P082	check.S.pron.wh.read	31	5	7	43	precision reading of S.pron.wh: read
+2026-12-14	P082	checkall.H.correct	332	100	45	477	precision readings summed over the cited H cells (one row per cell and token, as in checked.tsv): correct
+2026-12-14	P082	checkall.H.read	332	100	45	477	precision readings summed over the cited H cells (one row per cell and token, as in checked.tsv): read
+2026-12-14	P082	checkall.R.correct	456	90	57	603	precision readings summed over the cited R cells (one row per cell and token, as in checked.tsv): correct
+2026-12-14	P082	checkall.R.equivocal	49	7	6	62	precision readings summed over the cited R cells (one row per cell and token, as in checked.tsv): equivocal
+2026-12-14	P082	checkall.R.not-eligible	11	0	2	13	precision readings summed over the cited R cells (one row per cell and token, as in checked.tsv): not-eligible
+2026-12-14	P082	checkall.R.read	517	99	65	681	precision readings summed over the cited R cells (one row per cell and token, as in checked.tsv): read
+2026-12-14	P082	checkall.R.wrong	1	2	0	3	precision readings summed over the cited R cells (one row per cell and token, as in checked.tsv): wrong
+2026-12-14	P082	checkall.S.correct	161	33	20	214	precision readings summed over the cited S cells (one row per cell and token, as in checked.tsv): correct
+2026-12-14	P082	checkall.S.equivocal	2	1	1	4	precision readings summed over the cited S cells (one row per cell and token, as in checked.tsv): equivocal
+2026-12-14	P082	checkall.S.not-eligible	2	0	0	2	precision readings summed over the cited S cells (one row per cell and token, as in checked.tsv): not-eligible
+2026-12-14	P082	checkall.S.read	166	34	21	221	precision readings summed over the cited S cells (one row per cell and token, as in checked.tsv): read
+2026-12-14	P082	checkall.S.wrong	1	0	0	1	precision readings summed over the cited S cells (one row per cell and token, as in checked.tsv): wrong
+2026-12-14	P082	fam.2	26	1	3	30	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	fam.2	21	1	1	23	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); no relative word or that
+2026-12-14	P082	fam.2	5	0	2	7	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	fam.2	776	169	290	1235	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent
+2026-12-14	P082	fam.2	506	125	187	818	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	fam.2	0	0	1	1	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; another one-word relative phrase (where)
+2026-12-14	P082	fam.2	250	42	92	384	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; that
+2026-12-14	P082	fam.2	20	2	10	32	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; which
+2026-12-14	P082	fam.2	55	13	22	90	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; personal antecedent
+2026-12-14	P082	fam.2	42	9	17	68	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; no relative word or that
+2026-12-14	P082	fam.2	3	2	4	9	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; that
+2026-12-14	P082	fam.2	10	2	1	13	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; who or whom
+2026-12-14	P082	fam.2	1	0	0	1	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable
+2026-12-14	P082	fam.2	1	0	0	1	drafting-model family fam.2: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable; that
+2026-12-14	P082	fam.2	151	12	19	182	drafting-model family fam.2: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	fam.2	122	6	17	145	drafting-model family fam.2: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	fam.2	6	1	0	7	drafting-model family fam.2: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); which
+2026-12-14	P082	fam.2	23	5	2	30	drafting-model family fam.2: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); who or whom
+2026-12-14	P082	fam.2	2211	119	352	2682	drafting-model family fam.2: integrated finite relatives with a subject gap; non-personal antecedent
+2026-12-14	P082	fam.2	0	2	1	3	drafting-model family fam.2: integrated finite relatives with a subject gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	fam.2	2051	86	301	2438	drafting-model family fam.2: integrated finite relatives with a subject gap; non-personal antecedent; that
+2026-12-14	P082	fam.2	156	30	49	235	drafting-model family fam.2: integrated finite relatives with a subject gap; non-personal antecedent; which
+2026-12-14	P082	fam.2	4	1	1	6	drafting-model family fam.2: integrated finite relatives with a subject gap; non-personal antecedent; who or whom
+2026-12-14	P082	fam.2	735	66	125	926	drafting-model family fam.2: integrated finite relatives with a subject gap; personal antecedent
+2026-12-14	P082	fam.2	0	0	1	1	drafting-model family fam.2: integrated finite relatives with a subject gap; personal antecedent; no relative word or that
+2026-12-14	P082	fam.2	19	13	14	46	drafting-model family fam.2: integrated finite relatives with a subject gap; personal antecedent; that
+2026-12-14	P082	fam.2	0	0	1	1	drafting-model family fam.2: integrated finite relatives with a subject gap; personal antecedent; which
+2026-12-14	P082	fam.2	716	53	109	878	drafting-model family fam.2: integrated finite relatives with a subject gap; personal antecedent; who or whom
+2026-12-14	P082	fam.2	4	0	2	6	drafting-model family fam.2: integrated finite relatives with a subject gap; no antecedent identifiable
+2026-12-14	P082	fam.2	3	0	2	5	drafting-model family fam.2: integrated finite relatives with a subject gap; no antecedent identifiable; that
+2026-12-14	P082	fam.2	1	0	0	1	drafting-model family fam.2: integrated finite relatives with a subject gap; no antecedent identifiable; who or whom
+2026-12-14	P082	fam.2	392	46	96	534	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none)
+2026-12-14	P082	fam.2	106	31	37	174	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with neither
+2026-12-14	P082	fam.2	30	4	7	41	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with the subordinator that
+2026-12-14	P082	fam.2	47	8	16	71	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with neither
+2026-12-14	P082	fam.2	14	1	1	16	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with the subordinator that
+2026-12-14	P082	fam.2	256	11	52	319	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase
+2026-12-14	P082	fam.2	59	3	5	67	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word when
+2026-12-14	P082	fam.2	191	6	43	240	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word where
+2026-12-14	P082	fam.2	6	2	4	12	drafting-model family fam.2: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word why
+2026-12-14	P082	fam.2	26	7	12	45	drafting-model family fam.2: integrated finite relatives: the gap is inside a tensed clause embedded in the relative
+2026-12-14	P082	fam.2	12	3	5	20	drafting-model family fam.2: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with neither
+2026-12-14	P082	fam.2	10	3	6	19	drafting-model family fam.2: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with the subordinator that
+2026-12-14	P082	fam.2	4	1	1	6	drafting-model family fam.2: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with a relative phrase
+2026-12-14	P082	fam.2	88	1	9	98	drafting-model family fam.2: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only
+2026-12-14	P082	fam.2	88	1	9	98	drafting-model family fam.2: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only; with a relative phrase
+2026-12-14	P082	fam.2	791	152	264	1207	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus
+2026-12-14	P082	fam.2	521	113	180	814	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with neither
+2026-12-14	P082	fam.2	240	36	74	350	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	fam.2	30	3	10	43	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	fam.2	20	2	9	31	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word which
+2026-12-14	P082	fam.2	10	1	1	12	drafting-model family fam.2: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	fam.2	0	1	0	1	drafting-model family fam.2: integrated finite relatives: a relative phrase of another shape
+2026-12-14	P082	fam.2	0	1	0	1	drafting-model family fam.2: integrated finite relatives: a relative phrase of another shape; with a relative phrase
+2026-12-14	P082	fam.2	23	3	11	37	drafting-model family fam.2: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement)
+2026-12-14	P082	fam.2	13	3	7	23	drafting-model family fam.2: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with neither
+2026-12-14	P082	fam.2	1	0	1	2	drafting-model family fam.2: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with the subordinator that
+2026-12-14	P082	fam.2	9	0	3	12	drafting-model family fam.2: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with a relative phrase
+2026-12-14	P082	fam.2	67	31	51	149	drafting-model family fam.2: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus
+2026-12-14	P082	fam.2	48	22	25	95	drafting-model family fam.2: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with neither
+2026-12-14	P082	fam.2	19	8	24	51	drafting-model family fam.2: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	fam.2	0	1	2	3	drafting-model family fam.2: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	fam.2	354	5	30	389	drafting-model family fam.2: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only
+2026-12-14	P082	fam.2	354	5	30	389	drafting-model family fam.2: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only; with a relative phrase
+2026-12-14	P082	fam.2	3101	197	498	3796	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess)
+2026-12-14	P082	fam.2	0	2	2	4	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with neither
+2026-12-14	P082	fam.2	2195	105	334	2634	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with the subordinator that
+2026-12-14	P082	fam.2	906	90	162	1158	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase
+2026-12-14	P082	fam.2	162	31	50	243	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word which
+2026-12-14	P082	fam.2	744	59	112	915	drafting-model family fam.2: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	fam.2	39	4	7	50	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun)
+2026-12-14	P082	fam.2	17	3	1	21	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with neither
+2026-12-14	P082	fam.2	21	1	6	28	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with the subordinator that
+2026-12-14	P082	fam.2	1	0	0	1	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with a relative phrase
+2026-12-14	P082	fam.2	253	26	40	319	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a noun
+2026-12-14	P082	fam.2	108	14	19	141	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a noun; with neither
+2026-12-14	P082	fam.2	132	11	19	162	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a noun; with the subordinator that
+2026-12-14	P082	fam.2	13	1	2	16	drafting-model family fam.2: object relatives (R.obj) whose own subject is an NP headed by a noun; with a relative phrase
+2026-12-14	P082	fam.2	33	3	11	47	drafting-model family fam.2: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations)
+2026-12-14	P082	fam.2	17	2	4	23	drafting-model family fam.2: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with neither
+2026-12-14	P082	fam.2	14	1	6	21	drafting-model family fam.2: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with the subordinator that
+2026-12-14	P082	fam.2	2	0	1	3	drafting-model family fam.2: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with a relative phrase
+2026-12-14	P082	fam.2	505	123	213	841	drafting-model family fam.2: object relatives (R.obj) whose own subject is a personal pronoun
+2026-12-14	P082	fam.2	396	97	157	650	drafting-model family fam.2: object relatives (R.obj) whose own subject is a personal pronoun; with neither
+2026-12-14	P082	fam.2	94	24	49	167	drafting-model family fam.2: object relatives (R.obj) whose own subject is a personal pronoun; with the subordinator that
+2026-12-14	P082	fam.2	15	2	7	24	drafting-model family fam.2: object relatives (R.obj) whose own subject is a personal pronoun; with a relative phrase
+2026-12-14	P082	fam.1	38	4	0	42	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	fam.1	31	4	0	35	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); no relative word or that
+2026-12-14	P082	fam.1	7	0	0	7	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	fam.1	957	316	0	1273	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent
+2026-12-14	P082	fam.1	653	235	0	888	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	fam.1	286	70	0	356	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; that
+2026-12-14	P082	fam.1	17	11	0	28	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; which
+2026-12-14	P082	fam.1	1	0	0	1	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; who or whom
+2026-12-14	P082	fam.1	64	26	0	90	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; personal antecedent
+2026-12-14	P082	fam.1	47	19	0	66	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; no relative word or that
+2026-12-14	P082	fam.1	3	6	0	9	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; that
+2026-12-14	P082	fam.1	14	1	0	15	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; who or whom
+2026-12-14	P082	fam.1	1	0	0	1	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable
+2026-12-14	P082	fam.1	1	0	0	1	drafting-model family fam.1: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable; that
+2026-12-14	P082	fam.1	195	32	0	227	drafting-model family fam.1: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	fam.1	155	17	0	172	drafting-model family fam.1: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	fam.1	5	3	0	8	drafting-model family fam.1: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); which
+2026-12-14	P082	fam.1	35	12	0	47	drafting-model family fam.1: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); who or whom
+2026-12-14	P082	fam.1	2675	195	0	2870	drafting-model family fam.1: integrated finite relatives with a subject gap; non-personal antecedent
+2026-12-14	P082	fam.1	2507	155	0	2662	drafting-model family fam.1: integrated finite relatives with a subject gap; non-personal antecedent; that
+2026-12-14	P082	fam.1	163	37	0	200	drafting-model family fam.1: integrated finite relatives with a subject gap; non-personal antecedent; which
+2026-12-14	P082	fam.1	5	3	0	8	drafting-model family fam.1: integrated finite relatives with a subject gap; non-personal antecedent; who or whom
+2026-12-14	P082	fam.1	935	164	0	1099	drafting-model family fam.1: integrated finite relatives with a subject gap; personal antecedent
+2026-12-14	P082	fam.1	29	16	0	45	drafting-model family fam.1: integrated finite relatives with a subject gap; personal antecedent; that
+2026-12-14	P082	fam.1	0	1	0	1	drafting-model family fam.1: integrated finite relatives with a subject gap; personal antecedent; which
+2026-12-14	P082	fam.1	906	147	0	1053	drafting-model family fam.1: integrated finite relatives with a subject gap; personal antecedent; who or whom
+2026-12-14	P082	fam.1	4	0	0	4	drafting-model family fam.1: integrated finite relatives with a subject gap; no antecedent identifiable
+2026-12-14	P082	fam.1	1	0	0	1	drafting-model family fam.1: integrated finite relatives with a subject gap; no antecedent identifiable; that
+2026-12-14	P082	fam.1	3	0	0	3	drafting-model family fam.1: integrated finite relatives with a subject gap; no antecedent identifiable; who or whom
+2026-12-14	P082	fam.1	498	107	0	605	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none)
+2026-12-14	P082	fam.1	161	66	0	227	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with neither
+2026-12-14	P082	fam.1	30	11	0	41	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with the subordinator that
+2026-12-14	P082	fam.1	71	15	0	86	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with neither
+2026-12-14	P082	fam.1	13	2	0	15	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with the subordinator that
+2026-12-14	P082	fam.1	307	30	0	337	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase
+2026-12-14	P082	fam.1	75	5	0	80	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word when
+2026-12-14	P082	fam.1	225	21	0	246	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word where
+2026-12-14	P082	fam.1	7	4	0	11	drafting-model family fam.1: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word why
+2026-12-14	P082	fam.1	34	13	0	47	drafting-model family fam.1: integrated finite relatives: the gap is inside a tensed clause embedded in the relative
+2026-12-14	P082	fam.1	10	4	0	14	drafting-model family fam.1: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with neither
+2026-12-14	P082	fam.1	17	8	0	25	drafting-model family fam.1: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with the subordinator that
+2026-12-14	P082	fam.1	7	1	0	8	drafting-model family fam.1: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with a relative phrase
+2026-12-14	P082	fam.1	112	4	0	116	drafting-model family fam.1: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only
+2026-12-14	P082	fam.1	112	4	0	116	drafting-model family fam.1: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only; with a relative phrase
+2026-12-14	P082	fam.1	963	288	0	1251	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus
+2026-12-14	P082	fam.1	659	214	0	873	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with neither
+2026-12-14	P082	fam.1	274	65	0	339	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	fam.1	30	9	0	39	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	fam.1	15	9	0	24	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word which
+2026-12-14	P082	fam.1	15	0	0	15	drafting-model family fam.1: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	fam.1	0	2	0	2	drafting-model family fam.1: integrated finite relatives: a relative phrase of another shape
+2026-12-14	P082	fam.1	0	2	0	2	drafting-model family fam.1: integrated finite relatives: a relative phrase of another shape; with a relative phrase
+2026-12-14	P082	fam.1	20	9	0	29	drafting-model family fam.1: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement)
+2026-12-14	P082	fam.1	10	9	0	19	drafting-model family fam.1: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with neither
+2026-12-14	P082	fam.1	5	0	0	5	drafting-model family fam.1: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with the subordinator that
+2026-12-14	P082	fam.1	5	0	0	5	drafting-model family fam.1: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with a relative phrase
+2026-12-14	P082	fam.1	97	58	0	155	drafting-model family fam.1: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus
+2026-12-14	P082	fam.1	72	44	0	116	drafting-model family fam.1: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with neither
+2026-12-14	P082	fam.1	23	11	0	34	drafting-model family fam.1: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	fam.1	2	3	0	5	drafting-model family fam.1: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	fam.1	425	16	0	441	drafting-model family fam.1: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only
+2026-12-14	P082	fam.1	425	16	0	441	drafting-model family fam.1: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only; with a relative phrase
+2026-12-14	P082	fam.1	3809	391	0	4200	drafting-model family fam.1: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess)
+2026-12-14	P082	fam.1	2692	188	0	2880	drafting-model family fam.1: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with the subordinator that
+2026-12-14	P082	fam.1	1117	203	0	1320	drafting-model family fam.1: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase
+2026-12-14	P082	fam.1	168	41	0	209	drafting-model family fam.1: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word which
+2026-12-14	P082	fam.1	949	162	0	1111	drafting-model family fam.1: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	fam.1	56	7	0	63	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun)
+2026-12-14	P082	fam.1	24	5	0	29	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with neither
+2026-12-14	P082	fam.1	29	2	0	31	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with the subordinator that
+2026-12-14	P082	fam.1	3	0	0	3	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with a relative phrase
+2026-12-14	P082	fam.1	334	77	0	411	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a noun
+2026-12-14	P082	fam.1	165	46	0	211	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a noun; with neither
+2026-12-14	P082	fam.1	155	27	0	182	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a noun; with the subordinator that
+2026-12-14	P082	fam.1	14	4	0	18	drafting-model family fam.1: object relatives (R.obj) whose own subject is an NP headed by a noun; with a relative phrase
+2026-12-14	P082	fam.1	52	8	0	60	drafting-model family fam.1: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations)
+2026-12-14	P082	fam.1	22	4	0	26	drafting-model family fam.1: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with neither
+2026-12-14	P082	fam.1	30	2	0	32	drafting-model family fam.1: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with the subordinator that
+2026-12-14	P082	fam.1	0	2	0	2	drafting-model family fam.1: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with a relative phrase
+2026-12-14	P082	fam.1	577	203	0	780	drafting-model family fam.1: object relatives (R.obj) whose own subject is a personal pronoun
+2026-12-14	P082	fam.1	472	164	0	636	drafting-model family fam.1: object relatives (R.obj) whose own subject is a personal pronoun; with neither
+2026-12-14	P082	fam.1	89	36	0	125	drafting-model family fam.1: object relatives (R.obj) whose own subject is a personal pronoun; with the subordinator that
+2026-12-14	P082	fam.1	16	3	0	19	drafting-model family fam.1: object relatives (R.obj) whose own subject is a personal pronoun; with a relative phrase
+2026-12-14	P082	nosel.H.nonsubj.C	63	5	3	71	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	nosel.H.nonsubj.C.bare	51	5	1	57	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); no relative word or that
+2026-12-14	P082	nosel.H.nonsubj.C.that	12	0	2	14	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	nosel.H.nonsubj.N	1713	485	290	2488	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent
+2026-12-14	P082	nosel.H.nonsubj.N.bare	1145	360	187	1692	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	nosel.H.nonsubj.N.other	0	0	1	1	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; another one-word relative phrase (where)
+2026-12-14	P082	nosel.H.nonsubj.N.that	530	112	92	734	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; that
+2026-12-14	P082	nosel.H.nonsubj.N.which	37	13	10	60	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; which
+2026-12-14	P082	nosel.H.nonsubj.N.who	1	0	0	1	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; who or whom
+2026-12-14	P082	nosel.H.nonsubj.P	119	39	22	180	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; personal antecedent
+2026-12-14	P082	nosel.H.nonsubj.P.bare	89	28	17	134	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; no relative word or that
+2026-12-14	P082	nosel.H.nonsubj.P.that	6	8	4	18	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; that
+2026-12-14	P082	nosel.H.nonsubj.P.who	24	3	1	28	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; who or whom
+2026-12-14	P082	nosel.H.nonsubj.X	2	0	0	2	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable
+2026-12-14	P082	nosel.H.nonsubj.X.that	2	0	0	2	without construction-selected trees: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable; that
+2026-12-14	P082	nosel.H.subj.C	344	44	19	407	without construction-selected trees: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	nosel.H.subj.C.that	275	23	17	315	without construction-selected trees: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	nosel.H.subj.C.which	11	4	0	15	without construction-selected trees: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); which
+2026-12-14	P082	nosel.H.subj.C.who	58	17	2	77	without construction-selected trees: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); who or whom
+2026-12-14	P082	nosel.H.subj.N	4867	314	352	5533	without construction-selected trees: integrated finite relatives with a subject gap; non-personal antecedent
+2026-12-14	P082	nosel.H.subj.N.bare	0	2	1	3	without construction-selected trees: integrated finite relatives with a subject gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	nosel.H.subj.N.that	4541	241	301	5083	without construction-selected trees: integrated finite relatives with a subject gap; non-personal antecedent; that
+2026-12-14	P082	nosel.H.subj.N.which	317	67	49	433	without construction-selected trees: integrated finite relatives with a subject gap; non-personal antecedent; which
+2026-12-14	P082	nosel.H.subj.N.who	9	4	1	14	without construction-selected trees: integrated finite relatives with a subject gap; non-personal antecedent; who or whom
+2026-12-14	P082	nosel.H.subj.P	1662	230	125	2017	without construction-selected trees: integrated finite relatives with a subject gap; personal antecedent
+2026-12-14	P082	nosel.H.subj.P.bare	0	0	1	1	without construction-selected trees: integrated finite relatives with a subject gap; personal antecedent; no relative word or that
+2026-12-14	P082	nosel.H.subj.P.that	48	29	14	91	without construction-selected trees: integrated finite relatives with a subject gap; personal antecedent; that
+2026-12-14	P082	nosel.H.subj.P.which	0	1	1	2	without construction-selected trees: integrated finite relatives with a subject gap; personal antecedent; which
+2026-12-14	P082	nosel.H.subj.P.who	1614	200	109	1923	without construction-selected trees: integrated finite relatives with a subject gap; personal antecedent; who or whom
+2026-12-14	P082	nosel.H.subj.X	8	0	2	10	without construction-selected trees: integrated finite relatives with a subject gap; no antecedent identifiable
+2026-12-14	P082	nosel.H.subj.X.that	4	0	2	6	without construction-selected trees: integrated finite relatives with a subject gap; no antecedent identifiable; that
+2026-12-14	P082	nosel.H.subj.X.who	4	0	0	4	without construction-selected trees: integrated finite relatives with a subject gap; no antecedent identifiable; who or whom
+2026-12-14	P082	nosel.R.adjunct	886	153	96	1135	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none)
+2026-12-14	P082	nosel.R.adjunct.bare	266	97	37	400	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with neither
+2026-12-14	P082	nosel.R.adjunct.that	60	15	7	82	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with the subordinator that
+2026-12-14	P082	nosel.R.adjunct.way.bare	118	23	16	157	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with neither
+2026-12-14	P082	nosel.R.adjunct.way.that	27	3	1	31	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with the subordinator that
+2026-12-14	P082	nosel.R.adjunct.wh	560	41	52	653	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase
+2026-12-14	P082	nosel.R.adjunct.wh.when	133	8	5	146	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word when
+2026-12-14	P082	nosel.R.adjunct.wh.where	414	27	43	484	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word where
+2026-12-14	P082	nosel.R.adjunct.wh.why	13	6	4	23	without construction-selected trees: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word why
+2026-12-14	P082	nosel.R.emb	60	20	12	92	without construction-selected trees: integrated finite relatives: the gap is inside a tensed clause embedded in the relative
+2026-12-14	P082	nosel.R.emb.bare	22	7	5	34	without construction-selected trees: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with neither
+2026-12-14	P082	nosel.R.emb.that	27	11	6	44	without construction-selected trees: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with the subordinator that
+2026-12-14	P082	nosel.R.emb.wh	11	2	1	14	without construction-selected trees: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with a relative phrase
+2026-12-14	P082	nosel.R.np	190	5	9	204	without construction-selected trees: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only
+2026-12-14	P082	nosel.R.np.wh	190	5	9	204	without construction-selected trees: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only; with a relative phrase
+2026-12-14	P082	nosel.R.obj	1744	440	264	2448	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus
+2026-12-14	P082	nosel.R.obj.bare	1173	327	180	1680	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with neither
+2026-12-14	P082	nosel.R.obj.that	511	101	74	686	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	nosel.R.obj.wh	60	12	10	82	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	nosel.R.obj.wh.which	35	11	9	55	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word which
+2026-12-14	P082	nosel.R.obj.wh.who	25	1	1	27	without construction-selected trees: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	nosel.R.odd	0	3	0	3	without construction-selected trees: integrated finite relatives: a relative phrase of another shape
+2026-12-14	P082	nosel.R.odd.wh	0	3	0	3	without construction-selected trees: integrated finite relatives: a relative phrase of another shape; with a relative phrase
+2026-12-14	P082	nosel.R.other	43	12	11	66	without construction-selected trees: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement)
+2026-12-14	P082	nosel.R.other.bare	23	12	7	42	without construction-selected trees: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with neither
+2026-12-14	P082	nosel.R.other.that	6	0	1	7	without construction-selected trees: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with the subordinator that
+2026-12-14	P082	nosel.R.other.wh	14	0	3	17	without construction-selected trees: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with a relative phrase
+2026-12-14	P082	nosel.R.pcomp	153	89	51	293	without construction-selected trees: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus
+2026-12-14	P082	nosel.R.pcomp.bare	112	66	25	203	without construction-selected trees: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with neither
+2026-12-14	P082	nosel.R.pcomp.that	39	19	24	82	without construction-selected trees: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	nosel.R.pcomp.wh	2	4	2	8	without construction-selected trees: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	nosel.R.ppfront	763	21	30	814	without construction-selected trees: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only
+2026-12-14	P082	nosel.R.ppfront.wh	763	21	30	814	without construction-selected trees: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only; with a relative phrase
+2026-12-14	P082	nosel.R.subj	6881	588	498	7967	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess)
+2026-12-14	P082	nosel.R.subj.bare	0	2	2	4	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with neither
+2026-12-14	P082	nosel.R.subj.that	4868	293	334	5495	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with the subordinator that
+2026-12-14	P082	nosel.R.subj.wh	2013	293	162	2468	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase
+2026-12-14	P082	nosel.R.subj.wh.which	328	72	50	450	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word which
+2026-12-14	P082	nosel.R.subj.wh.who	1685	221	112	2018	without construction-selected trees: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	nosel.S.bpl	95	11	7	113	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun)
+2026-12-14	P082	nosel.S.bpl.bare	41	8	1	50	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with neither
+2026-12-14	P082	nosel.S.bpl.that	50	3	6	59	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with the subordinator that
+2026-12-14	P082	nosel.S.bpl.wh	4	0	0	4	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with a relative phrase
+2026-12-14	P082	nosel.S.noun	583	103	40	726	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a noun
+2026-12-14	P082	nosel.S.noun.bare	272	60	19	351	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a noun; with neither
+2026-12-14	P082	nosel.S.noun.that	284	38	19	341	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a noun; with the subordinator that
+2026-12-14	P082	nosel.S.noun.wh	27	5	2	34	without construction-selected trees: object relatives (R.obj) whose own subject is an NP headed by a noun; with a relative phrase
+2026-12-14	P082	nosel.S.other	85	11	11	107	without construction-selected trees: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations)
+2026-12-14	P082	nosel.S.other.bare	39	6	4	49	without construction-selected trees: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with neither
+2026-12-14	P082	nosel.S.other.that	44	3	6	53	without construction-selected trees: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with the subordinator that
+2026-12-14	P082	nosel.S.other.wh	2	2	1	5	without construction-selected trees: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with a relative phrase
+2026-12-14	P082	nosel.S.pron	1076	326	213	1615	without construction-selected trees: object relatives (R.obj) whose own subject is a personal pronoun
+2026-12-14	P082	nosel.S.pron.bare	862	261	157	1280	without construction-selected trees: object relatives (R.obj) whose own subject is a personal pronoun; with neither
+2026-12-14	P082	nosel.S.pron.that	183	60	49	292	without construction-selected trees: object relatives (R.obj) whose own subject is a personal pronoun; with the subordinator that
+2026-12-14	P082	nosel.S.pron.wh	31	5	7	43	without construction-selected trees: object relatives (R.obj) whose own subject is a personal pronoun; with a relative phrase
+2026-12-14	P082	probe.bare_noun.annotation-right	77	12	9	98	recall probe bare_noun: annotation-right
+2026-12-14	P082	probe.bare_noun.annotation-wrong	0	0	1	1	recall probe bare_noun: annotation-wrong
+2026-12-14	P082	probe.bare_noun.hits	642	73	59	774	recall probe bare_noun: hits
+2026-12-14	P082	probe.bare_noun.read	78	12	10	100	recall probe bare_noun: read
+2026-12-14	P082	probe.bare_noun.unclear	1	0	0	1	recall probe bare_noun: unclear
+2026-12-14	P082	probe.bare_outside.annotation-right	84	8	7	99	recall probe bare_outside: annotation-right
+2026-12-14	P082	probe.bare_outside.hits	4417	734	617	5768	recall probe bare_outside: hits
+2026-12-14	P082	probe.bare_outside.read	85	8	7	100	recall probe bare_outside: read
+2026-12-14	P082	probe.bare_outside.unclear	1	0	0	1	recall probe bare_outside: unclear
+2026-12-14	P082	probe.bare_subject.hits	1321	295	200	1816	recall probe bare_subject: hits
+2026-12-14	P082	probe.bare_subject.read	146	29	25	200	recall probe bare_subject: read
+2026-12-14	P082	probe.bare_tight.annotation-right	68	15	15	98	recall probe bare_tight: annotation-right
+2026-12-14	P082	probe.bare_tight.annotation-wrong	0	1	0	1	recall probe bare_tight: annotation-wrong
+2026-12-14	P082	probe.bare_tight.hits	679	222	141	1042	recall probe bare_tight: hits
+2026-12-14	P082	probe.bare_tight.read	68	17	15	100	recall probe bare_tight: read
+2026-12-14	P082	probe.bare_tight.unclear	0	1	0	1	recall probe bare_tight: unclear
+2026-12-14	P082	probe.int_punct.annotation-right	116	2	15	133	recall probe int_punct: annotation-right
+2026-12-14	P082	probe.int_punct.annotation-wrong	37	0	10	47	recall probe int_punct: annotation-wrong
+2026-12-14	P082	probe.int_punct.hits	191	4	30	225	recall probe int_punct: hits
+2026-12-14	P082	probe.int_punct.read	191	4	30	225	recall probe int_punct: read
+2026-12-14	P082	probe.int_punct.unclear	38	2	5	45	recall probe int_punct: unclear
+2026-12-14	P082	probe.nomclause.annotation-wrong	10	2	6	18	recall probe nomclause (checker, vprobe.py): a finite Clause without a Marker in Mod or Comp of a nominal headed by time, day, way, reason, point, minute and similar nouns, read in full: annotation-wrong
+2026-12-14	P082	probe.nomclause.hits	12	5	8	25	recall probe nomclause (checker, vprobe.py): a finite Clause without a Marker in Mod or Comp of a nominal headed by time, day, way, reason, point, minute and similar nouns, read in full: hits
+2026-12-14	P082	probe.nomclause.read	12	5	8	25	recall probe nomclause (checker, vprobe.py): a finite Clause without a Marker in Mod or Comp of a nominal headed by time, day, way, reason, point, minute and similar nouns, read in full: read
+2026-12-14	P082	probe.nomclause.unclear	2	3	2	7	recall probe nomclause (checker, vprobe.py): a finite Clause without a Marker in Mod or Comp of a nominal headed by time, day, way, reason, point, minute and similar nouns, read in full: unclear
+2026-12-14	P082	probe.string.missed	0	1	1	2	string probes (wh_outside, that_outside, bare_outside, bare_tight, bare_noun): trees with a hit read as a missed integrated finite relative (recount2)
+2026-12-14	P082	probe.string.missed.nomclause	0	1	1	2	probe.string.missed trees that are also among the nomclause probe's missed relatives (vprobe_reads.tsv w; recount2)
+2026-12-14	P082	probe.sup_nopunct.annotation-right	29	21	3	53	recall probe sup_nopunct: annotation-right
+2026-12-14	P082	probe.sup_nopunct.hits	31	21	3	55	recall probe sup_nopunct: hits
+2026-12-14	P082	probe.sup_nopunct.read	31	21	3	55	recall probe sup_nopunct: read
+2026-12-14	P082	probe.sup_nopunct.unclear	2	0	0	2	recall probe sup_nopunct: unclear
+2026-12-14	P082	probe.that_outside.annotation-right	81	10	7	98	recall probe that_outside: annotation-right
+2026-12-14	P082	probe.that_outside.hits	1072	103	86	1261	recall probe that_outside: hits
+2026-12-14	P082	probe.that_outside.read	83	10	7	100	recall probe that_outside: read
+2026-12-14	P082	probe.that_outside.unclear	2	0	0	2	recall probe that_outside: unclear
+2026-12-14	P082	probe.wh_outside.annotation-right	40	7	4	51	recall probe wh_outside: annotation-right
+2026-12-14	P082	probe.wh_outside.hits	40	7	4	51	recall probe wh_outside: hits
+2026-12-14	P082	probe.wh_outside.read	40	7	4	51	recall probe wh_outside: read
+2026-12-14	P082	reads.all	540	96	65	701	precision readings by token (reads.tsv), code all (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	reads.c	474	86	56	616	precision readings by token (reads.tsv), code c (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	reads.e	51	8	7	66	precision readings by token (reads.tsv), code e (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	reads.f	1	2	0	3	precision readings by token (reads.tsv), code f (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	reads.n	13	0	2	15	precision readings by token (reads.tsv), code n (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	reads.s	1	0	0	1	precision readings by token (reads.tsv), code s (c correct; e equivocal; n not an integrated finite relative of the kind shown; f row wrong; m form wrong; s subject type wrong)
+2026-12-14	P082	strict.H.nonsubj.C	64	5	3	72	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	strict.H.nonsubj.C.bare	52	5	1	58	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); no relative word or that
+2026-12-14	P082	strict.H.nonsubj.C.that	12	0	2	14	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	strict.H.nonsubj.N	1731	485	290	2506	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent
+2026-12-14	P082	strict.H.nonsubj.N.bare	1159	360	187	1706	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	strict.H.nonsubj.N.other	0	0	1	1	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; another one-word relative phrase (where)
+2026-12-14	P082	strict.H.nonsubj.N.that	536	112	92	740	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; that
+2026-12-14	P082	strict.H.nonsubj.N.which	35	13	10	58	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; which
+2026-12-14	P082	strict.H.nonsubj.N.who	1	0	0	1	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; non-personal antecedent; who or whom
+2026-12-14	P082	strict.H.nonsubj.P	119	39	22	180	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; personal antecedent
+2026-12-14	P082	strict.H.nonsubj.P.bare	89	28	17	134	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; no relative word or that
+2026-12-14	P082	strict.H.nonsubj.P.that	6	8	4	18	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; that
+2026-12-14	P082	strict.H.nonsubj.P.who	24	3	1	28	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; personal antecedent; who or whom
+2026-12-14	P082	strict.H.nonsubj.X	2	0	0	2	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable
+2026-12-14	P082	strict.H.nonsubj.X.that	2	0	0	2	without the relatives in strict.dropped: integrated finite relatives with a object or stranded-preposition gap; no antecedent identifiable; that
+2026-12-14	P082	strict.H.subj.C	346	44	19	409	without the relatives in strict.dropped: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people)
+2026-12-14	P082	strict.H.subj.C.that	277	23	17	317	without the relatives in strict.dropped: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); that
+2026-12-14	P082	strict.H.subj.C.which	11	4	0	15	without the relatives in strict.dropped: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); which
+2026-12-14	P082	strict.H.subj.C.who	58	17	2	77	without the relatives in strict.dropped: integrated finite relatives with a subject gap; collective antecedent (an organisation or a group of people); who or whom
+2026-12-14	P082	strict.H.subj.N	4874	314	351	5539	without the relatives in strict.dropped: integrated finite relatives with a subject gap; non-personal antecedent
+2026-12-14	P082	strict.H.subj.N.bare	0	2	1	3	without the relatives in strict.dropped: integrated finite relatives with a subject gap; non-personal antecedent; no relative word or that
+2026-12-14	P082	strict.H.subj.N.that	4551	241	300	5092	without the relatives in strict.dropped: integrated finite relatives with a subject gap; non-personal antecedent; that
+2026-12-14	P082	strict.H.subj.N.which	314	67	49	430	without the relatives in strict.dropped: integrated finite relatives with a subject gap; non-personal antecedent; which
+2026-12-14	P082	strict.H.subj.N.who	9	4	1	14	without the relatives in strict.dropped: integrated finite relatives with a subject gap; non-personal antecedent; who or whom
+2026-12-14	P082	strict.H.subj.P	1666	230	123	2019	without the relatives in strict.dropped: integrated finite relatives with a subject gap; personal antecedent
+2026-12-14	P082	strict.H.subj.P.bare	0	0	1	1	without the relatives in strict.dropped: integrated finite relatives with a subject gap; personal antecedent; no relative word or that
+2026-12-14	P082	strict.H.subj.P.that	48	29	14	91	without the relatives in strict.dropped: integrated finite relatives with a subject gap; personal antecedent; that
+2026-12-14	P082	strict.H.subj.P.which	0	1	1	2	without the relatives in strict.dropped: integrated finite relatives with a subject gap; personal antecedent; which
+2026-12-14	P082	strict.H.subj.P.who	1618	200	107	1925	without the relatives in strict.dropped: integrated finite relatives with a subject gap; personal antecedent; who or whom
+2026-12-14	P082	strict.H.subj.X	8	0	2	10	without the relatives in strict.dropped: integrated finite relatives with a subject gap; no antecedent identifiable
+2026-12-14	P082	strict.H.subj.X.that	4	0	2	6	without the relatives in strict.dropped: integrated finite relatives with a subject gap; no antecedent identifiable; that
+2026-12-14	P082	strict.H.subj.X.who	4	0	0	4	without the relatives in strict.dropped: integrated finite relatives with a subject gap; no antecedent identifiable; who or whom
+2026-12-14	P082	strict.R.adjunct	873	153	92	1118	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none)
+2026-12-14	P082	strict.R.adjunct.bare	267	97	37	401	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with neither
+2026-12-14	P082	strict.R.adjunct.that	60	15	7	82	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with the subordinator that
+2026-12-14	P082	strict.R.adjunct.way.bare	118	23	16	157	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with neither
+2026-12-14	P082	strict.R.adjunct.way.that	27	3	1	31	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); antecedent way or ways; with the subordinator that
+2026-12-14	P082	strict.R.adjunct.wh	546	41	48	635	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase
+2026-12-14	P082	strict.R.adjunct.wh.when	127	8	4	139	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word when
+2026-12-14	P082	strict.R.adjunct.wh.where	406	27	40	473	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word where
+2026-12-14	P082	strict.R.adjunct.wh.why	13	6	4	23	without the relatives in strict.dropped: integrated finite relatives: the gap is an adjunct with no preposition (where, when, why, that or none); with a relative phrase; relative word why
+2026-12-14	P082	strict.R.emb	60	20	12	92	without the relatives in strict.dropped: integrated finite relatives: the gap is inside a tensed clause embedded in the relative
+2026-12-14	P082	strict.R.emb.bare	22	7	5	34	without the relatives in strict.dropped: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with neither
+2026-12-14	P082	strict.R.emb.that	27	11	6	44	without the relatives in strict.dropped: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with the subordinator that
+2026-12-14	P082	strict.R.emb.wh	11	2	1	14	without the relatives in strict.dropped: integrated finite relatives: the gap is inside a tensed clause embedded in the relative; with a relative phrase
+2026-12-14	P082	strict.R.np	198	5	9	212	without the relatives in strict.dropped: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only
+2026-12-14	P082	strict.R.np.wh	198	5	9	212	without the relatives in strict.dropped: integrated finite relatives: the relative phrase is a larger NP (whose + noun, the names of which): wh only; with a relative phrase
+2026-12-14	P082	strict.R.obj	1752	440	264	2456	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus
+2026-12-14	P082	strict.R.obj.bare	1180	327	180	1687	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with neither
+2026-12-14	P082	strict.R.obj.that	514	101	74	689	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	strict.R.obj.wh	58	12	10	80	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	strict.R.obj.wh.which	33	11	9	53	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word which
+2026-12-14	P082	strict.R.obj.wh.who	25	1	1	27	without the relatives in strict.dropped: integrated finite relatives: the gap is a direct object in the relative's own nucleus; with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	strict.R.odd	0	3	0	3	without the relatives in strict.dropped: integrated finite relatives: a relative phrase of another shape
+2026-12-14	P082	strict.R.odd.wh	0	3	0	3	without the relatives in strict.dropped: integrated finite relatives: a relative phrase of another shape; with a relative phrase
+2026-12-14	P082	strict.R.other	42	12	10	64	without the relatives in strict.dropped: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement)
+2026-12-14	P082	strict.R.other.bare	23	12	7	42	without the relatives in strict.dropped: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with neither
+2026-12-14	P082	strict.R.other.that	6	0	1	7	without the relatives in strict.dropped: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with the subordinator that
+2026-12-14	P082	strict.R.other.wh	13	0	2	15	without the relatives in strict.dropped: integrated finite relatives: the gap has another function in the relative's own nucleus (indirect object, predicative or other complement); with a relative phrase
+2026-12-14	P082	strict.R.pcomp	164	89	51	304	without the relatives in strict.dropped: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus
+2026-12-14	P082	strict.R.pcomp.bare	120	66	25	211	without the relatives in strict.dropped: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with neither
+2026-12-14	P082	strict.R.pcomp.that	42	19	24	85	without the relatives in strict.dropped: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with the subordinator that
+2026-12-14	P082	strict.R.pcomp.wh	2	4	2	8	without the relatives in strict.dropped: integrated finite relatives: the gap is the complement of a stranded preposition in the relative's own nucleus; with a relative phrase
+2026-12-14	P082	strict.R.ppfront	775	21	27	823	without the relatives in strict.dropped: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only
+2026-12-14	P082	strict.R.ppfront.wh	775	21	27	823	without the relatives in strict.dropped: integrated finite relatives: the relative phrase is a fronted PP (in which, to whom, whereby): wh only; with a relative phrase
+2026-12-14	P082	strict.R.subj	6894	588	495	7977	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess)
+2026-12-14	P082	strict.R.subj.bare	0	2	2	4	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with neither
+2026-12-14	P082	strict.R.subj.that	4880	293	333	5506	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with the subordinator that
+2026-12-14	P082	strict.R.subj.wh	2014	293	160	2467	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase
+2026-12-14	P082	strict.R.subj.wh.which	325	72	50	447	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word which
+2026-12-14	P082	strict.R.subj.wh.who	1689	221	110	2020	without the relatives in strict.dropped: integrated finite relatives: the gap is the subject of the relative's own nucleus (including hollow clauses such as things that are easy to guess); with a relative phrase; relative word who (or whom, who's)
+2026-12-14	P082	strict.S.bpl	95	11	7	113	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun)
+2026-12-14	P082	strict.S.bpl.bare	41	8	1	50	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with neither
+2026-12-14	P082	strict.S.bpl.that	50	3	6	59	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with the subordinator that
+2026-12-14	P082	strict.S.bpl.wh	4	0	0	4	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a plural noun with no determiner (a subset of noun); with a relative phrase
+2026-12-14	P082	strict.S.noun	587	103	40	730	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a noun
+2026-12-14	P082	strict.S.noun.bare	273	60	19	352	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a noun; with neither
+2026-12-14	P082	strict.S.noun.that	287	38	19	344	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a noun; with the subordinator that
+2026-12-14	P082	strict.S.noun.wh	27	5	2	34	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is an NP headed by a noun; with a relative phrase
+2026-12-14	P082	strict.S.other	85	11	11	107	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations)
+2026-12-14	P082	strict.S.other.bare	39	6	4	49	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with neither
+2026-12-14	P082	strict.S.other.that	44	3	6	53	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with the subordinator that
+2026-12-14	P082	strict.S.other.wh	2	2	1	5	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is another subject (other pronouns, determinatives, coordinations); with a relative phrase
+2026-12-14	P082	strict.S.pron	1080	326	213	1619	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is a personal pronoun
+2026-12-14	P082	strict.S.pron.bare	868	261	157	1286	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is a personal pronoun; with neither
+2026-12-14	P082	strict.S.pron.that	183	60	49	292	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is a personal pronoun; with the subordinator that
+2026-12-14	P082	strict.S.pron.wh	29	5	7	41	without the relatives in strict.dropped: object relatives (R.obj) whose own subject is a personal pronoun; with a relative phrase
+2026-12-14	P082	strict.U.int	10758	1331	960	13049	without the relatives in strict.dropped: integrated finite relatives
+2026-12-14	P082	strict.dropped	42	0	11	53	relatives read as not integrated finite relatives (int_punct annotation-wrong or reads.tsv code n)
+2026-12-14	P082	strict.dropped.readsonly	5	0	1	6	the strict.dropped relatives found by the precision readings only (reads.tsv code n), not by int_punct
+2026-12-14	P082	trees	77833	9243	6899	93975	trees in the cache
+2026-12-14	P082	typelist.H.nonsubj.C.bare.agree	16	1	0	17	masked check of the type-list class for H.nonsubj.C.bare (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.C.bare.disagree	1	0	0	1	masked check of the type-list class for H.nonsubj.C.bare (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.nonsubj.C.bare.read	17	1	0	18	masked check of the type-list class for H.nonsubj.C.bare (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.C.that.agree	9	0	1	10	masked check of the type-list class for H.nonsubj.C.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.C.that.disagree	1	0	0	1	masked check of the type-list class for H.nonsubj.C.that (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.nonsubj.C.that.read	10	0	1	11	masked check of the type-list class for H.nonsubj.C.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.N.bare.agree	8	6	4	18	masked check of the type-list class for H.nonsubj.N.bare (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.N.bare.read	8	6	4	18	masked check of the type-list class for H.nonsubj.N.bare (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.N.that.agree	11	3	2	16	masked check of the type-list class for H.nonsubj.N.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.N.that.read	11	3	2	16	masked check of the type-list class for H.nonsubj.N.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.N.which.agree	10	5	2	17	masked check of the type-list class for H.nonsubj.N.which (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.N.which.read	10	5	2	17	masked check of the type-list class for H.nonsubj.N.which (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.N.who.agree	1	0	0	1	masked check of the type-list class for H.nonsubj.N.who (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.N.who.read	1	0	0	1	masked check of the type-list class for H.nonsubj.N.who (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.P.bare.agree	8	7	3	18	masked check of the type-list class for H.nonsubj.P.bare (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.P.bare.read	8	7	3	18	masked check of the type-list class for H.nonsubj.P.bare (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.P.that.agree	5	6	3	14	masked check of the type-list class for H.nonsubj.P.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.P.that.disagree	0	1	1	2	masked check of the type-list class for H.nonsubj.P.that (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.nonsubj.P.that.read	5	7	4	16	masked check of the type-list class for H.nonsubj.P.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.nonsubj.P.who.agree	19	3	1	23	masked check of the type-list class for H.nonsubj.P.who (by the type-list cell): agree
+2026-12-14	P082	typelist.H.nonsubj.P.who.read	19	3	1	23	masked check of the type-list class for H.nonsubj.P.who (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.C.that.agree	8	1	3	12	masked check of the type-list class for H.subj.C.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.C.that.read	8	1	3	12	masked check of the type-list class for H.subj.C.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.C.which.agree	3	3	0	6	masked check of the type-list class for H.subj.C.which (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.C.which.read	3	3	0	6	masked check of the type-list class for H.subj.C.which (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.C.who.agree	9	3	0	12	masked check of the type-list class for H.subj.C.who (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.C.who.read	9	3	0	12	masked check of the type-list class for H.subj.C.who (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.N.bare.agree	0	2	1	3	masked check of the type-list class for H.subj.N.bare (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.N.bare.read	0	2	1	3	masked check of the type-list class for H.subj.N.bare (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.N.that.agree	17	0	0	17	masked check of the type-list class for H.subj.N.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.N.that.read	17	0	0	17	masked check of the type-list class for H.subj.N.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.N.which.agree	15	3	1	19	masked check of the type-list class for H.subj.N.which (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.N.which.disagree	2	0	0	2	masked check of the type-list class for H.subj.N.which (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.subj.N.which.read	17	3	1	21	masked check of the type-list class for H.subj.N.which (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.N.who.agree	7	4	1	12	masked check of the type-list class for H.subj.N.who (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.N.who.disagree	1	0	0	1	masked check of the type-list class for H.subj.N.who (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.subj.N.who.read	8	4	1	13	masked check of the type-list class for H.subj.N.who (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.P.bare.agree	0	0	1	1	masked check of the type-list class for H.subj.P.bare (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.P.bare.read	0	0	1	1	masked check of the type-list class for H.subj.P.bare (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.P.that.agree	29	25	10	64	masked check of the type-list class for H.subj.P.that (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.P.that.disagree	14	0	1	15	masked check of the type-list class for H.subj.P.that (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.subj.P.that.read	43	25	11	79	masked check of the type-list class for H.subj.P.that (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.P.which.agree	0	1	1	2	masked check of the type-list class for H.subj.P.which (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.P.which.disagree	1	0	0	1	masked check of the type-list class for H.subj.P.which (by the type-list cell): disagree
+2026-12-14	P082	typelist.H.subj.P.which.read	1	1	1	3	masked check of the type-list class for H.subj.P.which (by the type-list cell): read
+2026-12-14	P082	typelist.H.subj.P.who.agree	66	11	2	79	masked check of the type-list class for H.subj.P.who (by the type-list cell): agree
+2026-12-14	P082	typelist.H.subj.P.who.read	66	11	2	79	masked check of the type-list class for H.subj.P.who (by the type-list cell): read
+2026-12-14	P082	typelist.all.agree	241	84	36	361	masked check of the type-list class for all (by the type-list cell): agree
+2026-12-14	P082	typelist.all.disagree	20	1	2	23	masked check of the type-list class for all (by the type-list cell): disagree
+2026-12-14	P082	typelist.all.read	261	85	38	384	masked check of the type-list class for all (by the type-list cell): read
+2026-12-14	P082	verify.ante.changed	4	2	0	6	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: changed
+2026-12-14	P082	verify.ante.equivocal	5	2	0	7	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: equivocal
+2026-12-14	P082	verify.ante.read	119	43	17	179	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: read

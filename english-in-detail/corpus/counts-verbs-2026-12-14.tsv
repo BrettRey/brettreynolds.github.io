@@ -375,6 +375,210 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P011	ps.subj_cand	182	44	16	242	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read
 2026-12-14	P011	ps.subj_cand.aux	1	0	0	1	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; auxiliaries (have, do)
 2026-12-14	P011	ps.subj_cand.lex	181	44	16	241	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; lexical verbs
+2026-12-14	P013	lex.could	1480	256	123	1859	central modal could, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	lex.central	17017	2864	1598	21479	all central-modal words (= P011 form.mdpres + form.mdpret)
+2026-12-14	P013	form.mdpret	6436	1090	579	8105	preterite forms (could, might, should, would)
+2026-12-14	P013	fam.1	850	165	0	1015	lex.could in trees drafted by the fam.1 family
+2026-12-14	P013	fam.1	9603	1868	0	11471	lex.central in trees drafted by the fam.1 family
+2026-12-14	P013	lex.should	1483	214	122	1819	central modal should, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	824	139	0	963	lex.should in trees drafted by the fam.1 family
+2026-12-14	P013	lex.will	3456	921	360	4737	central modal will, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	form.mdpres	10581	1774	1019	13374	present forms (can, may, must, shall, will); must as in the book's table
+2026-12-14	P013	fam.1	1975	594	0	2569	lex.will in trees drafted by the fam.1 family
+2026-12-14	P013	contr.will.ll	486	137	88	711	will written 'll (all spellings)
+2026-12-14	P013	fam.2	1481	327	360	2168	lex.will in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	7414	996	1598	10008	lex.central in trees drafted by the fam.2 family
+2026-12-14	P013	lex.can	4147	616	483	5246	central modal can, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.2	1847	212	483	2542	lex.can in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	630	91	123	844	lex.could in trees drafted by the fam.2 family
+2026-12-14	P013	other.misc	1	5	0	6	word tagged MD that is not a central modal: misc (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.all	78	9	3	90	all words tagged MD that are not central modals (= P011 form.mdother); outside the totals
+2026-12-14	P013	fam.1	2300	404	0	2704	lex.can in trees drafted by the fam.1 family
+2026-12-14	P013	lex.would	2542	550	281	3373	central modal would, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	1451	356	0	1807	lex.would in trees drafted by the fam.1 family
+2026-12-14	P013	lex.may	2003	159	109	2271	central modal may, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	1128	107	0	1235	lex.may in trees drafted by the fam.1 family
+2026-12-14	P013	lex.might	931	70	53	1054	central modal might, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	536	49	0	585	lex.might in trees drafted by the fam.1 family
+2026-12-14	P013	contr.would.d	92	39	50	181	would written 'd (tagged MD; every 'd tagged MD was would on the complement check and reading, probe.tsv)
+2026-12-14	P013	lex.must	829	56	53	938	central modal must, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	463	40	0	503	lex.must in trees drafted by the fam.1 family
+2026-12-14	P013	lex.shall	146	22	14	182	central modal shall, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	76	14	0	90	lex.shall in trees drafted by the fam.1 family
+2026-12-14	P013	other.better	3	3	0	6	word tagged MD that is not a central modal: better (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	fallback.central	3	1	4	8	untagged words given a modal form by P011's fallback list (would 3, should 1, can 1, can't 1, will 1, 'll 1)
+2026-12-14	P013	fam.2	1091	194	281	1566	lex.would in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	395	21	53	469	lex.might in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	659	75	122	856	lex.should in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	875	52	109	1036	lex.may in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	70	8	14	92	lex.shall in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	366	16	53	435	lex.must in trees drafted by the fam.2 family
+2026-12-14	P013	other.ought	35	1	3	39	word tagged MD that is not a central modal: ought (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.need	36	0	0	36	word tagged MD that is not a central modal: need (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.dare	3	0	0	3	word tagged MD that is not a central modal: dare (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	sel.lex.should	15	0	0	15	lex.should in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.central	122	0	0	122	lex.central in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.will	25	0	0	25	lex.will in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.could	18	0	0	18	lex.could in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.might	5	0	0	5	lex.might in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.can	17	0	0	17	lex.can in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.may	9	0	0	9	lex.may in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.would	23	0	0	23	lex.would in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.must	8	0	0	8	lex.must in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.shall	2	0	0	2	lex.shall in the 487 construction-selected trees
+2026-12-14	P013	pair.can_could	5627	872	606	7105	lex.can + lex.could, the present and preterite partners in the book's table
+2026-12-14	P013	pair.may_might	2934	229	162	3325	lex.may + lex.might, the present and preterite partners in the book's table
+2026-12-14	P013	pair.shall_should	1629	236	136	2001	lex.shall + lex.should, the present and preterite partners in the book's table
+2026-12-14	P013	pair.will_would	5998	1471	641	8110	lex.will + lex.would, the present and preterite partners in the book's table
+2026-12-14	P013	text.neg.rare	0	0	0	0	sentence texts matching mayn't, mightn't, mustn't, shan't or oughtn't (regex on t.text, any apostrophe): none found
+2026-12-14	P013	p011.form.plainpres	29698	4220	3267	37185	P011 counts.tsv cell form.plainpres (verbs.md §1.1 table): plain present (xpos VBP), less am and 'm
+2026-12-14	P013	p011.form.1sgpres	351	382	225	958	P011 counts.tsv cell form.1sgpres (verbs.md §1.1 table): first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are
+2026-12-14	P013	p011.form.3sg	43448	3906	3292	50646	P011 counts.tsv cell form.3sg (verbs.md §1.1 table): third-person singular present (xpos VBZ)
+2026-12-14	P013	p011.form.mdpres	10581	1774	1019	13374	P011 counts.tsv cell form.mdpres (verbs.md §1.1 table): present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3)
+2026-12-14	P013	p011.form.mdpret	6436	1090	579	8105	P011 counts.tsv cell form.mdpret (verbs.md §1.1 table): preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3)
+2026-12-14	P013	p011.form.pret	39321	4757	3573	47651	P011 counts.tsv cell form.pret (verbs.md §1.1 table): preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
+2026-12-14	P013	p011.form.irrealis	123	6	7	136	P011 counts.tsv cell form.irrealis (verbs.md §1.1 table): irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by readin
+2026-12-14	P013	p011.form.mdother	78	9	3	90	P011 counts.tsv cell form.mdother (verbs.md §1.1 table): tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags
+2026-12-14	P013	base.primary	130036	16144	11965	158145	verb words in a primary form (P011 rows plain present, am, third-person singular present, present and preterite of a central modal, preterite, irrealis were, other words tagged as modals); the base for the modal share
+2026-12-14	P013	join.will.p018	3456	922	360	4738	P018 hits.tsv tokens in its will.* cells (choice universe plus ellipsis and adjunct-clause exclusions)
+2026-12-14	P013	join.will.both	3456	921	360	4737	will tokens in both P018 and lex.will
+2026-12-14	P013	join.will.p018only	0	1	0	1	will tokens in P018 only (for will: the word with typed for will, which P011 and this pattern put in other.misc)
+2026-12-14	P013	join.will.p013only	0	0	0	0	lex.will tokens not in P018
+2026-12-14	P013	join.shall.p018	146	22	14	182	P018 hits.tsv tokens in its shall.* cells (choice universe plus ellipsis and adjunct-clause exclusions)
+2026-12-14	P013	join.shall.both	146	22	14	182	shall tokens in both P018 and lex.shall
+2026-12-14	P013	join.shall.p018only	0	0	0	0	shall tokens in P018 only (for will: the word with typed for will, which P011 and this pattern put in other.misc)
+2026-12-14	P013	join.shall.p013only	0	0	0	0	lex.shall tokens not in P018
+2026-12-14	P013	p018.form.will	3429	907	350	4686	P018 counts.tsv cell form.will (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.will.ellipsis	18	8	9	35	P018 counts.tsv cell out.will.ellipsis (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.will.adjcl	9	7	1	17	P018 counts.tsv cell out.will.adjcl (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.form.shall	145	22	14	181	P018 counts.tsv cell form.shall (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.shall.adjcl	1	0	0	1	P018 counts.tsv cell out.shall.adjcl (verbs.md §3.7.2, printed)
+2026-12-14	P013	p061.w.may.all	150	15	14	179	P061 counts.tsv cell w.may.all (negation.md, printed)
+2026-12-14	P013	p061.w.may.infl	0	0	0	0	P061 counts.tsv cell w.may.infl (negation.md, printed)
+2026-12-14	P013	p061.w.can.infl	517	110	75	702	P061 counts.tsv cell w.can.infl (negation.md, printed)
+2026-12-14	P013	p061.w.will.infl	95	42	15	152	P061 counts.tsv cell w.will.infl (negation.md, printed)
+2026-12-14	P013	p061.w.could.infl	59	22	16	97	P061 counts.tsv cell w.could.infl (negation.md, printed)
+2026-12-14	P013	p061.w.would.infl	51	26	10	87	P061 counts.tsv cell w.would.infl (negation.md, printed)
+2026-12-14	P013	check.lex.can.read	17	3	0	20	tokens of lex.can read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.can.correct	17	3	0	20	tokens of lex.can read and judged correct
+2026-12-14	P013	check.lex.could.read	18	1	1	20	tokens of lex.could read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.could.correct	18	1	1	20	tokens of lex.could read and judged correct
+2026-12-14	P013	time.lex.could.N	13	0	1	14	tokens of lex.could read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.read	72	3	5	80	preterite partners (could, might, should, would) read for time
+2026-12-14	P013	time.pret.N	60	2	5	67	preterite partners read with time code N
+2026-12-14	P013	time.lex.could.U	1	0	0	1	tokens of lex.could read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.U	2	0	0	2	preterite partners read with time code U
+2026-12-14	P013	time.lex.could.P	4	1	0	5	tokens of lex.could read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.P	10	1	0	11	preterite partners read with time code P
+2026-12-14	P013	time.pret.P.backshift	4	0	0	4	preterite partners read as past time through a report (backshift, future in the past after assume, say, think)
+2026-12-14	P013	check.lex.may.read	17	1	2	20	tokens of lex.may read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.may.correct	17	1	2	20	tokens of lex.may read and judged correct
+2026-12-14	P013	check.lex.might.read	20	0	0	20	tokens of lex.might read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.might.correct	20	0	0	20	tokens of lex.might read and judged correct
+2026-12-14	P013	time.lex.might.N	19	0	0	19	tokens of lex.might read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.might.P	1	0	0	1	tokens of lex.might read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.lex.must.read	20	0	0	20	tokens of lex.must read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.must.correct	20	0	0	20	tokens of lex.must read and judged correct
+2026-12-14	P013	check.lex.should.read	19	0	1	20	tokens of lex.should read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.should.correct	19	0	1	20	tokens of lex.should read and judged correct
+2026-12-14	P013	time.lex.should.N	19	0	1	20	tokens of lex.should read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.lex.would.read	15	2	3	20	tokens of lex.would read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.would.correct	15	2	3	20	tokens of lex.would read and judged correct
+2026-12-14	P013	time.lex.would.P	5	0	0	5	tokens of lex.would read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.would.N	9	2	3	14	tokens of lex.would read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.would.U	1	0	0	1	tokens of lex.would read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.might.U	0	0	0	0	tokens of lex.might read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.should.P	0	0	0	0	tokens of lex.should read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.should.U	0	0	0	0	tokens of lex.should read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.central.read	126	7	7	140	central-modal tokens read by this pattern (20 by hash rank for each modal other than will and shall)
+2026-12-14	P013	check.central.correct	126	7	7	140	central-modal tokens read by this pattern and judged correct (modal uses of the modal named)
+2026-12-14	P013	trees	77833	9243	6899	93975	trees in the cache (margins/trees.tsv)
+2026-12-14	P013	check.p018.will.read	127	115	110	352	P018 checked.tsv rows for will (P018 read 300 will.verb by hash rank, all 35 ellipsis and 17 adjunct-clause will, and every shall); its judgement column codes future time, not modality
+2026-12-14	P013	check.p018.will.modal	127	115	110	352	P018 rows for will read as modal will: all of them, per P018/REPORT-final.md, precision (all 300 will were modal will; every shall is modal shall)
+2026-12-14	P013	check.p018.shall.read	146	22	14	182	P018 checked.tsv rows for shall (P018 read 300 will.verb by hash rank, all 35 ellipsis and 17 adjunct-clause will, and every shall); its judgement column codes future time, not modality
+2026-12-14	P013	check.p018.shall.modal	146	22	14	182	P018 rows for shall read as modal shall: all of them, per P018/REPORT-final.md, precision (all 300 will were modal will; every shall is modal shall)
+2026-12-14	P013	probe.d_md_nocomp	6	0	5	11	'd tagged MD whose complement the code did not find (an adverb intervenes): 11 read, all would
+2026-12-14	P013	probe.d_md_nocomp.correct	6	0	5	11	probe d_md_nocomp tokens with verdict correct
+2026-12-14	P013	probe.scan_shape	286	53	22	361	label-free scan: words spelt as can, could, may, might, must, should, would (and negatives, ought, ca) not tagged as modals; all classified, none a modal use (probe.tsv)
+2026-12-14	P013	probe.scan_shape.outside	286	53	22	361	probe scan_shape tokens with verdict outside
+2026-12-14	P013	probe.d_not_md	34	11	19	64	'd not tagged MD (had): 59 with a past-participle complement by code, 5 read (4 had better, 1 had hoped); none would
+2026-12-14	P013	probe.d_not_md.outside	34	11	19	64	probe d_not_md tokens with verdict outside
+2026-12-14	P013	probe.all	320	64	41	425	words with a central-modal shape outside the count (scan_shape + d_not_md), all read or classified by pattern; none is a modal use
+2026-12-14	P014	check.do.lower.have_other.correct	12	4	3	19	read tokens of do.lower.have_other judged correct (checked.tsv)
+2026-12-14	P014	check.do.lower.have_other.equivocal	1	0	0	1	read tokens of do.lower.have_other judged equivocal (checked.tsv)
+2026-12-14	P014	check.do.lower.have_other.read	13	4	3	20	tokens of do.lower.have_other read (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.equivocal	2	1	0	3	read tokens of out.have_not_np judged equivocal (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.read	3	1	0	4	tokens of out.have_not_np read (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.wrong	1	0	0	1	read tokens of out.have_not_np judged wrong (checked.tsv)
+2026-12-14	P014	check.u.aint.correct	4	4	0	8	read tokens of u.aint judged correct (checked.tsv)
+2026-12-14	P014	check.u.aint.read	4	4	0	8	tokens of u.aint read (checked.tsv)
+2026-12-14	P014	check.u.be.correct	17	0	6	23	read tokens of u.be judged correct (checked.tsv)
+2026-12-14	P014	check.u.be.read	17	0	6	23	tokens of u.be read (checked.tsv)
+2026-12-14	P014	check.u.do.correct	11	3	6	20	read tokens of u.do judged correct (checked.tsv)
+2026-12-14	P014	check.u.do.read	11	3	6	20	tokens of u.do read (checked.tsv)
+2026-12-14	P014	check.u.have_nt.correct	1	0	2	3	read tokens of u.have_nt judged correct (checked.tsv)
+2026-12-14	P014	check.u.have_nt.read	1	0	2	3	tokens of u.have_nt read (checked.tsv)
+2026-12-14	P014	check.u.modal.correct	14	4	2	20	read tokens of u.modal judged correct (checked.tsv)
+2026-12-14	P014	check.u.modal.read	14	4	2	20	tokens of u.modal read (checked.tsv)
+2026-12-14	P014	check.u.need_dare.correct	25	0	0	25	read tokens of u.need_dare judged correct (checked.tsv)
+2026-12-14	P014	check.u.need_dare.read	25	0	0	25	tokens of u.need_dare read (checked.tsv)
+2026-12-14	P014	check.u.perf.correct	23	6	6	35	read tokens of u.perf judged correct (checked.tsv)
+2026-12-14	P014	check.u.perf.read	23	6	6	35	tokens of u.perf read (checked.tsv)
+2026-12-14	P014	do.lower.have	148	55	38	241	supportive do whose complement's verb is have (event, possessive and have to alike)
+2026-12-14	P014	do.lower.have_other	123	45	31	199	do + have not followed by infinitival to (possession, event uses)
+2026-12-14	P014	do.lower.have_to	25	10	7	42	do + have whose own complement is infinitival to (have to)
+2026-12-14	P014	do.lower.need	31	7	3	41	supportive do whose complement's verb is need
+2026-12-14	P014	do.lower.none	48	14	9	71	supportive do with no verb in a complement (ellipsis and the like)
+2026-12-14	P014	join.p061.do	1917	481	331	2729	P061 u.do.* tokens (negation.md prints 2,729), inverted ones included
+2026-12-14	P014	margin.trees	77833	9243	6899	93975	trees in the pinned cache (93,975)
+2026-12-14	P014	opp.all	1919	476	320	2715	opportunity for do: negation with no other auxiliary available (do, have + NP without do, lexical verb + not, auxiliary need/dare)
+2026-12-14	P014	opp.exc	28	0	2	30	opportunity for do where do is absent: auxiliary need/dare, have + NP, lexical verb + not
+2026-12-14	P014	opp.nond.all	1894	476	320	2690	opportunity for do leaving out auxiliary need and dare
+2026-12-14	P014	opp.nond.exc	3	0	2	5	do absent, leaving out auxiliary need and dare: have + NP, lexical verb + not
+2026-12-14	P014	out.have_not_np	3	1	0	4	have + separate not + NP (have not a rag): open, outside the totals
+2026-12-14	P014	out.imperative	110	82	40	232	imperative do (P061 imp.*): outside the totals
+2026-12-14	P014	out.inverted	130	17	30	177	negated tensed auxiliary before its subject (P061 inverted): outside the totals
+2026-12-14	P014	out.inverted.do	26	5	13	44	inverted negated tensed do (P061 u.do.* with inverted = inv)
+2026-12-14	P014	out.lex_open	1	0	1	2	lexical verb + not before an indefinite NP or in the least (maketh not a boring book): open, outside the totals
+2026-12-14	P014	out.np_open.all	4	1	1	6	have or a lexical verb + not before an NP or in the least: open, outside the totals
+2026-12-14	P014	out.open.all	91	5	2	98	all four P061 open contexts: not only ... but, be + not + to, not a little, had better not
+2026-12-14	P014	out.open.better	0	1	0	1	had better not (P061): outside the totals
+2026-12-14	P014	out.open.nonverbal	1	0	0	1	not a little, not a few, so not and the like (P061): outside the totals
+2026-12-14	P014	out.open.open_beto	35	1	1	37	be + not + to-infinitival (P061 open context): outside the totals
+2026-12-14	P014	out.open.open_only	55	3	1	59	not only ... but (P061 open context): outside the totals
+2026-12-14	P014	probe.eth_obj.dup	2	0	0	2	probe eth_obj hits judged dup (probe.tsv)
+2026-12-14	P014	probe.eth_obj.miss	1	0	0	1	probe eth_obj hits judged miss (probe.tsv)
+2026-12-14	P014	probe.eth_obj.not-eligible	28	7	6	41	probe eth_obj hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.eth_obj.open	0	0	1	1	probe eth_obj hits judged open (probe.tsv)
+2026-12-14	P014	probe.eth_obj.read	31	7	7	45	probe eth_obj hits read (probe.tsv)
+2026-12-14	P014	probe.have_np.not-eligible	12	3	2	17	probe have_np hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.have_np.read	12	3	2	17	probe have_np hits read (probe.tsv)
+2026-12-14	P014	probe.lexhost.miss	1	0	0	1	probe lexhost hits judged miss (probe.tsv)
+2026-12-14	P014	probe.lexhost.not-eligible	78	12	8	98	probe lexhost hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.lexhost.open	1	0	0	1	probe lexhost hits judged open (probe.tsv)
+2026-12-14	P014	probe.lexhost.read	80	12	8	100	probe lexhost hits read (probe.tsv)
+2026-12-14	P014	sub.aint	4	4	0	8	host subtype aint (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_other	1570	235	180	1985	host subtype be_other (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_pass	537	32	35	604	host subtype be_pass (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_prog	152	45	38	235	host subtype be_prog (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.do	1891	476	318	2685	host subtype do (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_ell	7	2	2	11	host subtype have_ell (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_got	2	0	2	4	host subtype have_got (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_nt	1	0	2	3	host subtype have_nt (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.lex	2	0	0	2	host subtype lex (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.modal	1425	336	177	1938	host subtype modal (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.need_dare	25	0	0	25	host subtype need_dare (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.perf	326	57	32	415	host subtype perf (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.perf_got_ell	9	2	4	15	perfect-have row tokens with got or with the complement ellipted (all read)
+2026-12-14	P014	u.aint	4	4	0	8	negated tensed host without inversion, host class aint
+2026-12-14	P014	u.all	5942	1187	786	7915	all negated tensed hosts without inversion (the universe)
+2026-12-14	P014	u.be	2259	312	253	2824	negated tensed host without inversion, host class be
+2026-12-14	P014	u.do	1891	476	318	2685	negated tensed host without inversion, host class do
+2026-12-14	P014	u.have_nt	1	0	2	3	negated tensed host without inversion, host class have_nt
+2026-12-14	P014	u.lex	2	0	0	2	negated tensed host without inversion, host class lex
+2026-12-14	P014	u.modal	1425	336	177	1938	negated tensed host without inversion, host class modal
+2026-12-14	P014	u.need_dare	25	0	0	25	negated tensed host without inversion, host class need_dare
+2026-12-14	P014	u.perf	335	59	36	430	negated tensed host without inversion, host class perf
 2026-12-14	P018	form.will	3429	907	350	4686	modal will (will, 'll, won't): annotation count (the choice universe)
 2026-12-14	P018	form.all4	3657	993	483	5133	the four forms in the choice universe (sum of form.*)
 2026-12-14	P018	fam.1	1956	582	0	2538	form.will in trees drafted by the fam.1 family

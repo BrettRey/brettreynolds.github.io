@@ -1,4 +1,387 @@
 snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P032	bridge.dp.added	9	2	3	14	det.row.DP tokens that the trees don't label as a DP in Det (NPs such as a thousand, P1 recoveries)
+2026-12-14	P032	ch4r.dep.PP	228815	19896	16100	264811	CH4R's Ch. 4 base of dependent PPs (annotated PPs + 2,912 AdvPs relabelled as PPs), read from CH4R/counts.tsv, sha256 dac7d961c0dd6c5a48ed7f2f31e4d51b05bee26b91f655dc106676e97e5b240b
+2026-12-14	P032	check.det.coord.correct	17	1	0	18	det.coord tokens judged correct
+2026-12-14	P032	check.det.coord.equivocal	0	1	0	1	det.coord tokens judged equivocal
+2026-12-14	P032	check.det.coord.read	18	2	0	20	det.coord tokens read
+2026-12-14	P032	check.det.coord.slash_read.correct	0	1	0	1	det.coord.slash_read tokens judged correct
+2026-12-14	P032	check.det.coord.slash_read.read	0	1	0	1	det.coord.slash_read tokens read
+2026-12-14	P032	check.det.coord.wrong	1	0	0	1	det.coord tokens judged wrong
+2026-12-14	P032	check.det.dp.correct	18	1	1	20	det.dp tokens judged correct
+2026-12-14	P032	check.det.dp.qp_read.correct	2	3	0	5	det.dp.qp_read tokens judged correct
+2026-12-14	P032	check.det.dp.qp_read.equivocal	9	2	0	11	det.dp.qp_read tokens judged equivocal
+2026-12-14	P032	check.det.dp.qp_read.read	12	5	0	17	det.dp.qp_read tokens read
+2026-12-14	P032	check.det.dp.qp_read.wrong	1	0	0	1	det.dp.qp_read tokens judged wrong
+2026-12-14	P032	check.det.dp.read	18	1	1	20	det.dp tokens read
+2026-12-14	P032	check.det.empty.noteligible	0	0	5	5	det.empty tokens judged not-eligible
+2026-12-14	P032	check.det.empty.read	0	0	5	5	det.empty tokens read
+2026-12-14	P032	check.det.gennp.correct	18	1	0	19	det.gennp tokens judged correct
+2026-12-14	P032	check.det.gennp.equivocal	1	0	0	1	det.gennp tokens judged equivocal
+2026-12-14	P032	check.det.gennp.read	19	1	0	20	det.gennp tokens read
+2026-12-14	P032	check.det.genpro.correct	14	3	3	20	det.genpro tokens judged correct
+2026-12-14	P032	check.det.genpro.misspelt_read.correct	8	34	4	46	det.genpro.misspelt_read tokens judged correct
+2026-12-14	P032	check.det.genpro.misspelt_read.equivocal	1	0	0	1	det.genpro.misspelt_read tokens judged equivocal
+2026-12-14	P032	check.det.genpro.misspelt_read.noteligible	1	0	0	1	det.genpro.misspelt_read tokens judged not-eligible
+2026-12-14	P032	check.det.genpro.misspelt_read.read	10	34	4	48	det.genpro.misspelt_read tokens read
+2026-12-14	P032	check.det.genpro.read	14	3	3	20	det.genpro tokens read
+2026-12-14	P032	check.det.np.nomark_read.correct	111	28	3	142	det.np.nomark_read tokens judged correct
+2026-12-14	P032	check.det.np.nomark_read.equivocal	8	0	1	9	det.np.nomark_read tokens judged equivocal
+2026-12-14	P032	check.det.np.nomark_read.read	133	29	6	168	det.np.nomark_read tokens read
+2026-12-14	P032	check.det.np.nomark_read.wrong	14	1	2	17	det.np.nomark_read tokens judged wrong
+2026-12-14	P032	check.det.np.quantity_read.correct	2	0	2	4	det.np.quantity_read tokens judged correct
+2026-12-14	P032	check.det.np.quantity_read.equivocal	16	8	3	27	det.np.quantity_read tokens judged equivocal
+2026-12-14	P032	check.det.np.quantity_read.read	20	8	5	33	det.np.quantity_read tokens read
+2026-12-14	P032	check.det.np.quantity_read.wrong	2	0	0	2	det.np.quantity_read tokens judged wrong
+2026-12-14	P032	check.det.plainnp.equivocal	0	3	0	3	det.plainnp tokens judged equivocal
+2026-12-14	P032	check.det.plainnp.read	0	3	0	3	det.plainnp tokens read
+2026-12-14	P032	check.det.pp.correct	18	1	0	19	det.pp tokens judged correct
+2026-12-14	P032	check.det.pp.equivocal	0	0	1	1	det.pp tokens judged equivocal
+2026-12-14	P032	check.det.pp.from_dp.correct	5	4	0	9	det.pp.from_dp tokens judged correct
+2026-12-14	P032	check.det.pp.from_dp.read	5	4	0	9	det.pp.from_dp tokens read
+2026-12-14	P032	check.det.pp.odd_read.correct	17	0	4	21	det.pp.odd_read tokens judged correct
+2026-12-14	P032	check.det.pp.odd_read.equivocal	9	0	0	9	det.pp.odd_read tokens judged equivocal
+2026-12-14	P032	check.det.pp.odd_read.read	27	0	5	32	det.pp.odd_read tokens read
+2026-12-14	P032	check.det.pp.odd_read.wrong	1	0	1	2	det.pp.odd_read tokens judged wrong
+2026-12-14	P032	check.det.pp.read	18	1	1	20	det.pp tokens read
+2026-12-14	P032	check.dp.det.correct	15	2	3	20	dp.det tokens judged correct
+2026-12-14	P032	check.dp.det.read	15	2	3	20	dp.det tokens read
+2026-12-14	P032	check.dp.indep.correct	17	1	2	20	dp.indep tokens judged correct
+2026-12-14	P032	check.dp.indep.read	17	1	2	20	dp.indep tokens read
+2026-12-14	P032	check.dp.mod.analytic.correct	18	1	1	20	dp.mod.analytic tokens judged correct
+2026-12-14	P032	check.dp.mod.analytic.read	18	1	1	20	dp.mod.analytic tokens read
+2026-12-14	P032	check.dp.mod.correct	15	0	1	16	dp.mod tokens judged correct
+2026-12-14	P032	check.dp.mod.equivocal	2	1	0	3	dp.mod tokens judged equivocal
+2026-12-14	P032	check.dp.mod.read	18	1	1	20	dp.mod tokens read
+2026-12-14	P032	check.dp.mod.wrong	1	0	0	1	dp.mod tokens judged wrong
+2026-12-14	P032	check.dp.otherfn.correct	18	1	1	20	dp.otherfn tokens judged correct
+2026-12-14	P032	check.dp.otherfn.read	18	1	1	20	dp.otherfn tokens read
+2026-12-14	P032	check.gn.attrib.correct	19	1	0	20	gn.attrib tokens judged correct
+2026-12-14	P032	check.gn.attrib.measure_read.correct	3	0	0	3	gn.attrib.measure_read tokens judged correct
+2026-12-14	P032	check.gn.attrib.measure_read.equivocal	29	3	2	34	gn.attrib.measure_read tokens judged equivocal
+2026-12-14	P032	check.gn.attrib.measure_read.read	32	3	2	37	gn.attrib.measure_read tokens read
+2026-12-14	P032	check.gn.attrib.read	19	1	0	20	gn.attrib tokens read
+2026-12-14	P032	check.gn.det.adjleaf_read.correct	11	1	1	13	gn.det.adjleaf_read tokens judged correct
+2026-12-14	P032	check.gn.det.adjleaf_read.read	11	1	1	13	gn.det.adjleaf_read tokens read
+2026-12-14	P032	check.gn.det.coord.correct	113	11	1	125	gn.det.coord tokens judged correct
+2026-12-14	P032	check.gn.det.coord.equivocal	1	0	0	1	gn.det.coord tokens judged equivocal
+2026-12-14	P032	check.gn.det.coord.read	126	11	1	138	gn.det.coord tokens read
+2026-12-14	P032	check.gn.det.coord.wrong	12	0	0	12	gn.det.coord tokens judged wrong
+2026-12-14	P032	check.gn.det.correct	17	0	2	19	gn.det tokens judged correct
+2026-12-14	P032	check.gn.det.equivocal	1	0	0	1	gn.det tokens judged equivocal
+2026-12-14	P032	check.gn.det.read	18	0	2	20	gn.det tokens read
+2026-12-14	P032	check.gn.excl.inname_read.correct	19	1	0	20	gn.excl.inname_read tokens judged correct
+2026-12-14	P032	check.gn.excl.inname_read.read	19	1	0	20	gn.excl.inname_read tokens read
+2026-12-14	P032	check.gn.excl.pro.correct	13	2	5	20	gn.excl.pro tokens judged correct
+2026-12-14	P032	check.gn.excl.pro.read	13	2	5	20	gn.excl.pro tokens read
+2026-12-14	P032	check.gn.gerund.correct	22	0	0	22	gn.gerund tokens judged correct
+2026-12-14	P032	check.gn.gerund.read	22	0	0	22	gn.gerund tokens read
+2026-12-14	P032	check.gn.indep.adjleaf_read.correct	1	0	0	1	gn.indep.adjleaf_read tokens judged correct
+2026-12-14	P032	check.gn.indep.adjleaf_read.read	1	0	0	1	gn.indep.adjleaf_read tokens read
+2026-12-14	P032	check.gn.indep.correct	78	7	3	88	gn.indep tokens judged correct
+2026-12-14	P032	check.gn.indep.noteligible	6	2	1	9	gn.indep tokens judged not-eligible
+2026-12-14	P032	check.gn.indep.read	84	9	4	97	gn.indep tokens read
+2026-12-14	P032	check.gn.oblique_read.correct	7	0	0	7	gn.oblique_read tokens judged correct
+2026-12-14	P032	check.gn.oblique_read.noteligible	10	2	0	12	gn.oblique_read tokens judged not-eligible
+2026-12-14	P032	check.gn.oblique_read.read	19	2	0	21	gn.oblique_read tokens read
+2026-12-14	P032	check.gn.oblique_read.wrong	2	0	0	2	gn.oblique_read tokens judged wrong
+2026-12-14	P032	check.gn.other_read.correct	16	1	2	19	gn.other_read tokens judged correct
+2026-12-14	P032	check.gn.other_read.equivocal	14	0	0	14	gn.other_read tokens judged equivocal
+2026-12-14	P032	check.gn.other_read.noteligible	108	43	10	161	gn.other_read tokens judged not-eligible
+2026-12-14	P032	check.gn.other_read.read	185	46	14	245	gn.other_read tokens read
+2026-12-14	P032	check.gn.other_read.wrong	47	2	2	51	gn.other_read tokens judged wrong
+2026-12-14	P032	check.gn.pred_read.correct	0	0	1	1	gn.pred_read tokens judged correct
+2026-12-14	P032	check.gn.pred_read.noteligible	0	1	0	1	gn.pred_read tokens judged not-eligible
+2026-12-14	P032	check.gn.pred_read.read	0	1	1	2	gn.pred_read tokens read
+2026-12-14	P032	check.gp.det.coord.correct	20	0	0	20	gp.det.coord tokens judged correct
+2026-12-14	P032	check.gp.det.coord.read	20	0	0	20	gp.det.coord tokens read
+2026-12-14	P032	check.gp.det.correct	16	3	1	20	gp.det tokens judged correct
+2026-12-14	P032	check.gp.det.read	16	3	1	20	gp.det tokens read
+2026-12-14	P032	check.gp.excl.her_acc.correct	12	3	5	20	gp.excl.her_acc tokens judged correct
+2026-12-14	P032	check.gp.excl.her_acc.read	12	3	5	20	gp.excl.her_acc tokens read
+2026-12-14	P032	check.gp.excl.notpro.correct	31	9	3	43	gp.excl.notpro tokens judged correct
+2026-12-14	P032	check.gp.excl.notpro.read	31	9	3	43	gp.excl.notpro tokens read
+2026-12-14	P032	check.gp.gerund.correct	22	6	0	28	gp.gerund tokens judged correct
+2026-12-14	P032	check.gp.gerund.read	22	6	0	28	gp.gerund tokens read
+2026-12-14	P032	check.gp.indep.correct	15	4	1	20	gp.indep tokens judged correct
+2026-12-14	P032	check.gp.indep.read	15	4	1	20	gp.indep tokens read
+2026-12-14	P032	check.gp.indep_read.correct	13	0	1	14	gp.indep_read tokens judged correct
+2026-12-14	P032	check.gp.indep_read.read	13	1	2	16	gp.indep_read tokens read
+2026-12-14	P032	check.gp.indep_read.wrong	0	1	1	2	gp.indep_read tokens judged wrong
+2026-12-14	P032	check.gp.oblique.correct	8	5	0	13	gp.oblique tokens judged correct
+2026-12-14	P032	check.gp.oblique.read	8	5	0	13	gp.oblique tokens read
+2026-12-14	P032	check.gp.oblique_read.correct	4	0	0	4	gp.oblique_read tokens judged correct
+2026-12-14	P032	check.gp.oblique_read.read	5	0	0	5	gp.oblique_read tokens read
+2026-12-14	P032	check.gp.oblique_read.wrong	1	0	0	1	gp.oblique_read tokens judged wrong
+2026-12-14	P032	check.gp.open.her_gerund.equivocal	1	2	0	3	gp.open.her_gerund tokens judged equivocal
+2026-12-14	P032	check.gp.open.her_gerund.read	1	2	0	3	gp.open.her_gerund tokens read
+2026-12-14	P032	check.gp.other_read.correct	1	2	6	9	gp.other_read tokens judged correct
+2026-12-14	P032	check.gp.other_read.equivocal	1	3	0	4	gp.other_read tokens judged equivocal
+2026-12-14	P032	check.gp.other_read.noteligible	2	0	0	2	gp.other_read tokens judged not-eligible
+2026-12-14	P032	check.gp.other_read.read	8	7	7	22	gp.other_read tokens read
+2026-12-14	P032	check.gp.other_read.wrong	4	2	1	7	gp.other_read tokens judged wrong
+2026-12-14	P032	check.gp.pred.correct	5	4	2	11	gp.pred tokens judged correct
+2026-12-14	P032	check.gp.pred.read	5	4	2	11	gp.pred tokens read
+2026-12-14	P032	check.gp.pred_read.correct	2	5	0	7	gp.pred_read tokens judged correct
+2026-12-14	P032	check.gp.pred_read.read	2	5	0	7	gp.pred_read tokens read
+2026-12-14	P032	check.open.measure.equivocal	19	0	1	20	open.measure tokens judged equivocal
+2026-12-14	P032	check.open.measure.read	19	0	1	20	open.measure tokens read
+2026-12-14	P032	check.open.measure_gen.equivocal	6	0	0	6	open.measure_gen tokens judged equivocal
+2026-12-14	P032	check.open.measure_gen.read	7	0	0	7	open.measure_gen tokens read
+2026-12-14	P032	check.open.measure_gen.wrong	1	0	0	1	open.measure_gen tokens judged wrong
+2026-12-14	P032	check.open.range.equivocal	16	2	2	20	open.range tokens judged equivocal
+2026-12-14	P032	check.open.range.read	16	2	2	20	open.range tokens read
+2026-12-14	P032	check.open.sign.equivocal	39	0	0	39	open.sign tokens judged equivocal
+2026-12-14	P032	check.open.sign.read	39	0	0	39	open.sign tokens read
+2026-12-14	P032	check.open.temporal.equivocal	12	7	1	20	open.temporal tokens judged equivocal
+2026-12-14	P032	check.open.temporal.read	12	7	1	20	open.temporal tokens read
+2026-12-14	P032	conv.excl	485	170	135	790	genitive-looking words left out: accusative her, shop and firm names, apostrophe plurals, let's, misspelt genitive pronouns (it's and who's for its and whose; the first table counts them as genitive pronouns, but the converse counts standard spellings), restarts, mentions
+2026-12-14	P032	conv.excl.acc	256	91	76	423	of conv.excl: x.acc
+2026-12-14	P032	conv.excl.mention	2	0	0	2	of conv.excl: x.mention
+2026-12-14	P032	conv.excl.misspelt	4	9	2	15	of conv.excl: x.misspelt
+2026-12-14	P032	conv.excl.name	87	21	5	113	of conv.excl: x.name
+2026-12-14	P032	conv.excl.notgen	105	38	43	186	of conv.excl: x.notgen
+2026-12-14	P032	conv.excl.notgenpro	31	9	1	41	of conv.excl: x.notgenpro
+2026-12-14	P032	conv.excl.restart	0	2	8	10	of conv.excl: x.restart
+2026-12-14	P032	conv.gn.attrib	316	7	13	336	attributive genitives, with a separate determiner (the Prisoner's Tower, the Thirty Years' War) or descriptive with none (a master's degree, men's and boys' suits); measure genitives with no other determiner are open
+2026-12-14	P032	conv.gn.attrib.inname	227	10	7	244	attributive genitives inside names (Arthur's Seat, St. James's Palace), modifiers by CGEL ch. 5 sec. 20.2.2 p. 519
+2026-12-14	P032	conv.gn.attrib.measure	38	3	2	43	measure genitives with no other determiner (an hour's drive), modifiers by CGEL ch. 5 sec. 16.3 p. 470
+2026-12-14	P032	conv.gn.det	8251	459	406	9116	genitive NPs in determiner function
+2026-12-14	P032	conv.gn.det.coord	125	11	1	137	genitive NPs coordinated in a determiner (Clinton's and Blair's) or a group genitive (Atta and Shehhi's)
+2026-12-14	P032	conv.gn.determiner	8376	470	407	9253	of conv.gn.universe, in determiner function, alone or as a coordinate
+2026-12-14	P032	conv.gn.gerund	23	0	0	23	genitive NPs as subject of a gerund-participial (Lincoln's suspending the writ)
+2026-12-14	P032	conv.gn.indep	91	8	4	103	independent genitive NPs (similar to GSA's, Nagano's bid was more honest than Salt Lake City's)
+2026-12-14	P032	conv.gn.nondet	706	28	28	762	conv.gn.universe less conv.gn.determiner: genitives in the other five functions of §6.6
+2026-12-14	P032	conv.gn.oblique	6	0	0	6	oblique genitive NPs (an acquaintance of Mr. Kaplan's)
+2026-12-14	P032	conv.gn.pred	5	0	2	7	predicative genitive NPs (the tax cut is Clinton's)
+2026-12-14	P032	conv.gn.universe	9082	498	435	10015	genitive NP universe: words ending in an apostrophe s or s apostrophe (N, D, Adj, Adv; someone's and the like) in the six functions of §6.6, by reading; names of shops and firms (Macy's, x.name), apostrophe plurals (the 60's, M16's), let's and it's left out
+2026-12-14	P032	conv.gp.det	15466	2572	1815	19853	genitive pronouns in determiner function
+2026-12-14	P032	conv.gp.det.coord	107	4	8	119	genitive pronouns as a coordinate of a coordination in determiner function (his or her)
+2026-12-14	P032	conv.gp.determiner	15573	2576	1823	19972	of conv.gp.universe, in determiner function, alone or as a coordinate
+2026-12-14	P032	conv.gp.gerund	22	6	0	28	genitive pronouns as subject of a gerund-participial (my taking over)
+2026-12-14	P032	conv.gp.indep	49	16	6	71	independent genitive pronouns (mine was on the other, boats like his)
+2026-12-14	P032	conv.gp.nondet	90	36	8	134	conv.gp.universe less conv.gp.determiner: genitives in the other five functions of §6.6
+2026-12-14	P032	conv.gp.oblique	12	5	0	17	oblique genitive pronouns (a friend of mine)
+2026-12-14	P032	conv.gp.pred	7	9	2	18	predicative genitive pronouns (the choice is yours)
+2026-12-14	P032	conv.gp.universe	15663	2612	1831	20106	genitive pronoun universe: tokens of my/your/his/her/its/our/their, mine/yours/hers/ours/theirs, whose, one's in the six genitive functions of §6.6, by reading (correctly spelled forms; accusative her, restarts, typos for there/you're, and mentions left out)
+2026-12-14	P032	conv.open	79	7	6	92	genitives outside the converse universes, open: genitives inside names (Arthur's Seat, Cox's Bazar), measure genitives with no other determiner (a day's supply, a good night's sleep), her before a gerund-participial, garbled or undecidable
+2026-12-14	P032	conv.open.equivocal	14	3	0	17	of conv.open: equivocal
+2026-12-14	P032	conv.open.her_gerund	1	2	0	3	of conv.open: gp.open.her_gerund
+2026-12-14	P032	conv.open.inname	64	2	6	72	of conv.open: open.inname
+2026-12-14	P032	dep.Coordination	37141	2907	2380	42428	coordinations among dep.all
+2026-12-14	P032	dep.PP	226621	19586	15692	261899	PPs among dep.all, as the trees label them (CH4R's Ch. 4 base adds 2,912 AdvPs relabelled as PPs, giving 264,811)
+2026-12-14	P032	dep.all	1463197	140391	107414	1711002	universe of P(determiner): dependents (nodes not in Head function, not the root) of the phrasal, clausal and pronoun categories (word categories N, D, P, Adj, Adv, V, V_aux, Int, Coordinator, Sdr and gaps left out), as in P003
+2026-12-14	P032	det.excl	164	3	12	179	left out, not determiners: misanalysed words (a typo, a date, an empty node), restarts, and genitives that CGEL treats as modifiers (inside names, ch. 5 sec. 20.2.2 p. 519; measure genitives with no other determiner, sec. 16.3 p. 470)
+2026-12-14	P032	det.excl.inname	144	3	5	152	of det.excl: x.inname
+2026-12-14	P032	det.excl.measuregen	11	0	1	12	of det.excl: x.measuregen
+2026-12-14	P032	det.excl.notdet	9	0	6	15	of det.excl: x.notdet
+2026-12-14	P032	det.open	465	72	45	582	outside the totals, open (the book is silent): numeral ranges (four to six weeks), measure phrases (2 μl water, half a dozen), weekdays (Tuesday afternoon), a couple / a dozen / a number of, numbers with signs (R17), measure genitives with no other determiner (a day's supply), genitives inside names (Arthur's Seat), just about every, what size, garbled text
+2026-12-14	P032	det.open.approx	10	1	0	11	of det.open: approximators before every (just about every, about every tenth car), book silent
+2026-12-14	P032	det.open.garbled	1	1	0	2	of det.open: garbled or truncated text
+2026-12-14	P032	det.open.inname	55	2	6	63	of det.open: genitives inside titles (Schindler's List, Today's Papers) or with a determiner of their own (the Lord's Prayer), and equivocal names: neither the book nor CGEL settles them; genitives inside other names (Arthur's Seat) are modifiers by CGEL ch. 5 sec. 20.2.2 p. 519 and are in det.excl.inname
+2026-12-14	P032	det.open.measure	61	0	8	69	of det.open: measure phrases before a noun (2 μl water, half a dozen destinations, equal parts maple sugar), book silent
+2026-12-14	P032	det.open.other	66	14	3	83	of det.open, all but ranges, genitives in titles and similar names, weekdays, and measure phrases: signs, a couple/a dozen, just about every, what size, garbled
+2026-12-14	P032	det.open.quantity	16	9	3	28	of det.open: a couple, a dozen, a few dozen, a lotta, a number of before a noun: determiner or quantity head, book silent
+2026-12-14	P032	det.open.range	245	39	14	298	of det.open: numeral ranges in determiner position (four to six weeks, 30 - 50 ms); the book has between 100 and 150 as a PP but is silent on X to Y
+2026-12-14	P032	det.open.sign	39	0	0	39	of det.open: signs as quantity bounds (< 5, > , ~, ±), R17 held
+2026-12-14	P032	det.open.temporal	38	17	14	69	of det.open: weekday or tomorrow before morning, afternoon, evening, night, determiner or modifier, book silent
+2026-12-14	P032	det.open.whatsize	0	3	0	3	of det.open: what size, what color before a noun, the book's restricted construction (1.3) without a category
+2026-12-14	P032	det.row.DP	176838	14654	11613	203105	determiners by the book: DPs (a determinative as head)
+2026-12-14	P032	det.row.PP	716	74	87	877	determiners by the book: PPs (over 100, about 40%, between 100 and 150; [1.2])
+2026-12-14	P032	det.row.coord	497	28	20	545	determiners by the book: coordinations (one or two, his or her, Clinton's and Blair's)
+2026-12-14	P032	det.row.gennp	8358	488	409	9255	determiners by the book: genitive NPs (Amy's, the company's, someone's)
+2026-12-14	P032	det.row.genpro	15475	2618	1820	19913	determiners by the book: genitive pronouns (my, your, whose, one's; 60 misspelt, among them 14 you typed for your, KNOWN-CONFLICTS)
+2026-12-14	P032	det.row.perspro	39	17	31	87	determiners by the book: personal pronouns we, us, you (we linguists; P033 det.all, its counts reused)
+2026-12-14	P032	det.total	201923	17879	13980	233782	determiners by the book: the six rows (DP, genitive pronoun, genitive NP, PP, coordination, we/us/you)
+2026-12-14	P032	dp.all	208893	18603	14949	242445	DP universe by the book: DPs in determiner function (det.row.DP) + DPs the trees put in other functions (dp.nondet)
+2026-12-14	P032	dp.all.noanalytic	206595	18487	14831	239913	dp.all less dp.nondet.analytic (if R1 rules analytic more and less not DPs)
+2026-12-14	P032	dp.annot	209184	18649	14965	242798	annotation count: DPs not in Head function and not the root (P003's DP universe)
+2026-12-14	P032	dp.annot.det	177123	14698	11629	203450	annotation count: of dp.annot, labelled Det or Det+Mod
+2026-12-14	P032	dp.annot.det.notDP	294	46	19	359	dp.annot.det tokens the book puts elsewhere: ranges and signs (open), PPs (about 100 from the trees' DP), coordinations, not determiners
+2026-12-14	P032	dp.head_or_root	1171	102	69	1342	DPs in Head function or at the root, left out of the DP universe
+2026-12-14	P032	dp.nondet	32055	3949	3336	39340	DPs not in determiner function: heading an NP with no other head (Det-Head; R5 holds the wording), labelled Mod (predeterminers, numerals inside a nominal, floated all, more and less as degree modifiers), coordinate, marker both/either, complement
+2026-12-14	P032	dp.nondet.analytic	2298	116	118	2532	of dp.nondet.mod, DP modifiers headed by more, less, most or least with an AdjP or AdvP parent (analytic comparison, as P003 r1; R1 is held on whether these are DPs)
+2026-12-14	P032	dp.nondet.indep	18411	2575	2309	23295	of dp.nondet, Det-Head (independent; which, all of these, anyone)
+2026-12-14	P032	dp.nondet.mod	9447	1033	705	11185	of dp.nondet, labelled Mod: predeterminers (all the answers), numerals inside a nominal (the next ten years), a in a few, floated all and both (an adjunct NP built on the DP by the book [4.6b], P031), more and less as degree modifiers
+2026-12-14	P032	dp.nondet.other	4197	341	322	4860	of dp.nondet, coordinate, marker, complement and other functions
+2026-12-14	P032	dp.nondet.to_det	6	2	0	8	DPs the trees label Mod that read as determiners (probe P1)
+2026-12-14	P032	est.P1.missed.unread	25	2	0	27	estimate: unread P1 hits that are missed DP determiners, at the read share 8 of 100
+2026-12-14	P032	est.P5.open.all	62	2	1	65	estimate: P5 hits that are quantity bounds in PP positions, open (read + estimated unread), at the read share 44 of 100
+2026-12-14	P032	fam.2	146	1	13	160	conv.gn.attrib in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	92	3	7	102	conv.gn.attrib.inname in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	16	3	2	21	conv.gn.attrib.measure in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	3743	104	406	4253	conv.gn.det in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	79	1	1	81	conv.gn.det.coord in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	3822	105	407	4334	conv.gn.determiner in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	12	0	0	12	conv.gn.gerund in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	40	2	4	46	conv.gn.indep in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	4	0	0	4	conv.gn.oblique in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	1	0	2	3	conv.gn.pred in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	4133	114	435	4682	conv.gn.universe in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	6788	973	1815	9576	conv.gp.det in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	56	0	8	64	conv.gp.det.coord in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	6844	973	1823	9640	conv.gp.determiner in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	9	2	0	11	conv.gp.gerund in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	23	8	6	37	conv.gp.indep in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	6	1	0	7	conv.gp.oblique in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	5	5	2	12	conv.gp.pred in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	6887	989	1831	9707	conv.gp.universe in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	79191	4851	11613	95655	det.row.DP in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	350	30	87	467	det.row.PP in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	219	10	20	249	det.row.coord in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	3758	121	409	4288	det.row.gennp in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	6790	997	1820	9607	det.row.genpro in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	16	6	31	53	det.row.perspro in trees drafted by the fam.2 family
+2026-12-14	P032	fam.2	90324	6015	13980	110319	det.total in trees drafted by the fam.2 family
+2026-12-14	P032	fam.1	170	6	0	176	conv.gn.attrib in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	135	7	0	142	conv.gn.attrib.inname in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	22	0	0	22	conv.gn.attrib.measure in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	4508	355	0	4863	conv.gn.det in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	46	10	0	56	conv.gn.det.coord in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	4554	365	0	4919	conv.gn.determiner in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	11	0	0	11	conv.gn.gerund in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	51	6	0	57	conv.gn.indep in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	2	0	0	2	conv.gn.oblique in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	4	0	0	4	conv.gn.pred in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	4949	384	0	5333	conv.gn.universe in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	8678	1599	0	10277	conv.gp.det in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	51	4	0	55	conv.gp.det.coord in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	8729	1603	0	10332	conv.gp.determiner in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	13	4	0	17	conv.gp.gerund in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	26	8	0	34	conv.gp.indep in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	6	4	0	10	conv.gp.oblique in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	2	4	0	6	conv.gp.pred in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	8776	1623	0	10399	conv.gp.universe in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	97647	9803	0	107450	det.row.DP in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	366	44	0	410	det.row.PP in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	278	18	0	296	det.row.coord in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	4600	367	0	4967	det.row.gennp in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	8685	1621	0	10306	det.row.genpro in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	23	11	0	34	det.row.perspro in trees drafted by the fam.1 family
+2026-12-14	P032	fam.1	111599	11864	0	123463	det.total in trees drafted by the fam.1 family
+2026-12-14	P032	move.det.coord.PP.read	1	0	0	1	det-table tokens in rule cell det.coord placed in PP by read
+2026-12-14	P032	move.det.coord.slash_read.gennp.read	0	1	0	1	det-table tokens in rule cell det.coord.slash_read placed in gennp by read
+2026-12-14	P032	move.det.dp.coord.probe.P4	4	1	0	5	det-table tokens in rule cell det.dp placed in coord by probe.P4
+2026-12-14	P032	move.det.dp.gennp.converse	2	0	0	2	det-table tokens in rule cell det.dp placed in gennp by converse
+2026-12-14	P032	move.det.dp.open.range.probe.P4	1	0	0	1	det-table tokens in rule cell det.dp placed in open.range by probe.P4
+2026-12-14	P032	move.det.dp.qp_read.DP.read	2	3	0	5	det-table tokens in rule cell det.dp.qp_read placed in DP by read
+2026-12-14	P032	move.det.dp.qp_read.PP.read	1	0	0	1	det-table tokens in rule cell det.dp.qp_read placed in PP by read
+2026-12-14	P032	move.det.dp.qp_read.open.approx.read	9	1	0	10	det-table tokens in rule cell det.dp.qp_read placed in open.approx by read
+2026-12-14	P032	move.det.dp.qp_read.open.garbled.read	0	1	0	1	det-table tokens in rule cell det.dp.qp_read placed in open.garbled by read
+2026-12-14	P032	move.det.empty.x.notdet.read	0	0	5	5	det-table tokens in rule cell det.empty placed in x.notdet by read
+2026-12-14	P032	move.det.gennp.coord.converse	4	0	0	4	det-table tokens in rule cell det.gennp placed in coord by converse
+2026-12-14	P032	move.det.gennp.coord.probe.P4	3	0	0	3	det-table tokens in rule cell det.gennp placed in coord by probe.P4
+2026-12-14	P032	move.det.gennp.open.inname.probe.P6	198	5	11	214	det-table tokens in rule cell det.gennp placed in open.inname by probe.P6
+2026-12-14	P032	move.det.gennp.open.inname.read	1	0	0	1	det-table tokens in rule cell det.gennp placed in open.inname by read
+2026-12-14	P032	move.det.gennp.x.notdet.converse	1	0	0	1	det-table tokens in rule cell det.gennp placed in x.notdet by converse
+2026-12-14	P032	move.det.genpro.coord.converse	1	0	0	1	det-table tokens in rule cell det.genpro placed in coord by converse
+2026-12-14	P032	move.det.genpro.misspelt_read.gennp.read	0	1	0	1	det-table tokens in rule cell det.genpro.misspelt_read placed in gennp by read
+2026-12-14	P032	move.det.genpro.misspelt_read.genpro.read	9	33	4	46	det-table tokens in rule cell det.genpro.misspelt_read placed in genpro by read
+2026-12-14	P032	move.det.genpro.misspelt_read.x.notdet.read	1	0	0	1	det-table tokens in rule cell det.genpro.misspelt_read placed in x.notdet by read
+2026-12-14	P032	move.det.genpro.x.notdet.converse	0	0	1	1	det-table tokens in rule cell det.genpro placed in x.notdet by converse
+2026-12-14	P032	move.det.np.nomark_read.DP.read	1	0	0	1	det-table tokens in rule cell det.np.nomark_read placed in DP by read
+2026-12-14	P032	move.det.np.nomark_read.coord.probe.P4	1	0	0	1	det-table tokens in rule cell det.np.nomark_read placed in coord by probe.P4
+2026-12-14	P032	move.det.np.nomark_read.gennp.read	119	28	4	151	det-table tokens in rule cell det.np.nomark_read placed in gennp by read
+2026-12-14	P032	move.det.np.nomark_read.open.measure.read	3	0	1	4	det-table tokens in rule cell det.np.nomark_read placed in open.measure by read
+2026-12-14	P032	move.det.np.nomark_read.open.measure_gen.read	3	0	1	4	det-table tokens in rule cell det.np.nomark_read placed in open.measure_gen by read
+2026-12-14	P032	move.det.np.nomark_read.open.quantity.read	0	1	0	1	det-table tokens in rule cell det.np.nomark_read placed in open.quantity by read
+2026-12-14	P032	move.det.np.nomark_read.x.notdet.read	6	0	0	6	det-table tokens in rule cell det.np.nomark_read placed in x.notdet by read
+2026-12-14	P032	move.det.np.quantity_read.DP.read	1	0	2	3	det-table tokens in rule cell det.np.quantity_read placed in DP by read
+2026-12-14	P032	move.det.np.quantity_read.gennp.read	1	0	0	1	det-table tokens in rule cell det.np.quantity_read placed in gennp by read
+2026-12-14	P032	move.det.np.quantity_read.open.measure_gen.read	2	0	0	2	det-table tokens in rule cell det.np.quantity_read placed in open.measure_gen by read
+2026-12-14	P032	move.det.np.quantity_read.open.quantity.read	16	8	3	27	det-table tokens in rule cell det.np.quantity_read placed in open.quantity by read
+2026-12-14	P032	move.det.plainnp.open.whatsize.read	0	3	0	3	det-table tokens in rule cell det.plainnp placed in open.whatsize by read
+2026-12-14	P032	move.det.pp.from_dp.PP.read	5	4	0	9	det-table tokens in rule cell det.pp.from_dp placed in PP by read
+2026-12-14	P032	move.det.pp.odd_read.DP.read	0	0	1	1	det-table tokens in rule cell det.pp.odd_read placed in DP by read
+2026-12-14	P032	move.det.pp.odd_read.PP.read	23	0	4	27	det-table tokens in rule cell det.pp.odd_read placed in PP by read
+2026-12-14	P032	move.det.pp.odd_read.open.approx.read	1	0	0	1	det-table tokens in rule cell det.pp.odd_read placed in open.approx by read
+2026-12-14	P032	move.det.pp.odd_read.open.garbled.read	1	0	0	1	det-table tokens in rule cell det.pp.odd_read placed in open.garbled by read
+2026-12-14	P032	move.det.pp.odd_read.open.range.read	1	0	0	1	det-table tokens in rule cell det.pp.odd_read placed in open.range by read
+2026-12-14	P032	move.det.pp.odd_read.x.notdet.read	1	0	0	1	det-table tokens in rule cell det.pp.odd_read placed in x.notdet by read
+2026-12-14	P032	move.open.measure_gen.DP.read	1	0	0	1	det-table tokens in rule cell open.measure_gen placed in DP by read
+2026-12-14	P032	move.open.measure_gen.open.measure_gen.read	6	0	0	6	det-table tokens in rule cell open.measure_gen placed in open.measure_gen by read
+2026-12-14	P032	move.open.sign.open.sign.read	39	0	0	39	det-table tokens in rule cell open.sign placed in open.sign by read
+2026-12-14	P032	p033.counts.sha_prefix	0	0	0	0	P033/counts.tsv read at run time, sha256 5ca2862dad2bb454a0ab915016a27c887edfdd66027b534956dea639c79a6048; P033/hits.tsv sha256 bf2a3e6b551c87890248b8a776b6541aaa6c6c877ad47e3e5ef51e355a0a0dfc
+2026-12-14	P032	pers.all	8591	2828	2249	13668	personal pronoun universe: P033 pron.tokens (we, us, you labelled N_pro); P033's counts reused
+2026-12-14	P032	pp.all	228810	19900	16099	264809	PP universe: CH4R's base (ch4r.dep.PP) less the PPs labelled Det, less the P3/P5 PPs that read as determiners, plus det.row.PP
+2026-12-14	P032	pp.annot.det	716	70	88	874	annotation count: PPs the trees label Det or Det+Mod
+2026-12-14	P032	probe.P1.D	6	2	0	8	probe.P1 read with verdict D: missed determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P1.E	1	0	0	1	probe.P1 read with verdict E: equivocal; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P1.N	31	1	0	32	probe.P1 read with verdict N: not a determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P1.O	56	2	1	59	probe.P1 read with verdict O: open; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P1.hits	404	26	6	436	probe.P1 hits (DP labelled Mod at the start of an NP with no determiner)
+2026-12-14	P032	probe.P1.read	94	5	1	100	probe.P1 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	probe.P2.E	1	0	0	1	probe.P2 read with verdict E: equivocal; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P2.M	0	1	0	1	probe.P2 read with verdict M: missed determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P2.N	60	0	0	60	probe.P2 read with verdict N: not a determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P2.O	31	3	1	35	probe.P2 read with verdict O: open; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P2.hits	92	4	1	97	probe.P2 hits (genitive labelled Mod at the start of an NP with no determiner)
+2026-12-14	P032	probe.P2.read	92	4	1	97	probe.P2 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	probe.P3.M	2	0	0	2	probe.P3 read with verdict M: missed determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P3.N	3	2	0	5	probe.P3 read with verdict N: not a determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P3.O	2	0	0	2	probe.P3 read with verdict O: open; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P3.hits	7	2	0	9	probe.P3 hits (PP with a quantity P labelled Mod at the start of an NP with no determiner)
+2026-12-14	P032	probe.P3.read	7	2	0	9	probe.P3 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	probe.P4.C	9	1	0	10	probe.P4 read with verdict C: a coordination; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P4.E	7	1	0	8	probe.P4 read with verdict E: equivocal; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P4.K	56	4	6	66	probe.P4 read with verdict K: as annotated; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P4.O	2	0	0	2	probe.P4 read with verdict O: open; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P4.hits	74	6	6	86	probe.P4 hits (Det other than a coordination containing and/or/nor/but in a middle word or a letter/letter slash)
+2026-12-14	P032	probe.P4.read	74	6	6	86	probe.P4 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	probe.P5.M	3	0	0	3	probe.P5 read with verdict M: missed determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P5.N	49	1	3	53	probe.P5 read with verdict N: not a determiner; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P5.O	43	1	0	44	probe.P5 read with verdict O: open; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P5.hits	139	4	5	148	probe.P5 hits (PP headed by over, under, around, round, about, above, below, near, between, upwards, approximately, first in the PP, whose NP begins with a numeral determiner)
+2026-12-14	P032	probe.P5.read	95	2	3	100	probe.P5 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	probe.P6.D	269	8	12	289	probe.P6 read with verdict D: as annotated; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P6.E	6	0	0	6	probe.P6 read with verdict E: equivocal; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P6.N	198	5	11	214	probe.P6 read with verdict N: inside a name (open); each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
+2026-12-14	P032	probe.P6.hits	473	13	23	509	probe.P6 hits (det.gennp before a capitalised word)
+2026-12-14	P032	probe.P6.read	473	13	23	509	probe.P6 hits read (all up to 100, else the first 100 by hash rank)
+2026-12-14	P032	recovered.P033.perspro	2	0	0	2	determiners outside any Det label, found by P033 and added to det.row.perspro
+2026-12-14	P032	recovered.all	15	3	1	19	determiners the trees don't label Det, added by reading (probes P1, P2, P3, P5, the genitive converse, and P033)
+2026-12-14	P032	recovered.converse.recovered.coord	1	0	0	1	determiners outside any Det label, found by converse.recovered and added to det.row.coord
+2026-12-14	P032	recovered.converse.recovered.gennp	1	0	0	1	determiners outside any Det label, found by converse.recovered and added to det.row.gennp
+2026-12-14	P032	recovered.converse.recovered.genpro	0	0	1	1	determiners outside any Det label, found by converse.recovered and added to det.row.genpro
+2026-12-14	P032	recovered.notP033	13	3	1	17	recovered.all less P033's two pronouns
+2026-12-14	P032	recovered.probe.P1.DP	6	2	0	8	determiners outside any Det label, found by probe.P1 and added to det.row.DP
+2026-12-14	P032	recovered.probe.P2.gennp	0	1	0	1	determiners outside any Det label, found by probe.P2 and added to det.row.gennp
+2026-12-14	P032	recovered.probe.P3.PP	2	0	0	2	determiners outside any Det label, found by probe.P3 and added to det.row.PP
+2026-12-14	P032	recovered.probe.P5.PP	3	0	0	3	determiners outside any Det label, found by probe.P5 and added to det.row.PP
+2026-12-14	P032	rule.det.all	202537	17951	14036	234524	annotation count: all nodes labelled Det (234,521) or Det+Mod (3), the P003 Det column
+2026-12-14	P032	rule.det.coord	484	27	20	531	annotation count: Det/Det+Mod nodes in rule cell det.coord (p032lib.det_cell)
+2026-12-14	P032	rule.det.coord.slash_read	0	1	0	1	annotation count: Det/Det+Mod nodes in rule cell det.coord.slash_read (p032lib.det_cell)
+2026-12-14	P032	rule.det.dp	176834	14650	11610	203094	annotation count: Det/Det+Mod nodes in rule cell det.dp (p032lib.det_cell)
+2026-12-14	P032	rule.det.dp.qp_read	12	5	0	17	annotation count: Det/Det+Mod nodes in rule cell det.dp.qp_read (p032lib.det_cell)
+2026-12-14	P032	rule.det.empty	0	0	5	5	annotation count: Det/Det+Mod nodes in rule cell det.empty (p032lib.det_cell)
+2026-12-14	P032	rule.det.gennp	8442	462	416	9320	annotation count: Det/Det+Mod nodes in rule cell det.gennp (p032lib.det_cell)
+2026-12-14	P032	rule.det.genpro	15467	2572	1815	19854	annotation count: Det/Det+Mod nodes in rule cell det.genpro (p032lib.det_cell)
+2026-12-14	P032	rule.det.genpro.misspelt	0	13	1	14	annotation count: Det/Det+Mod nodes in rule cell det.genpro.misspelt (p032lib.det_cell)
+2026-12-14	P032	rule.det.genpro.misspelt_read	10	34	4	48	annotation count: Det/Det+Mod nodes in rule cell det.genpro.misspelt_read (p032lib.det_cell)
+2026-12-14	P032	rule.det.np.nomark_read	133	29	6	168	annotation count: Det/Det+Mod nodes in rule cell det.np.nomark_read (p032lib.det_cell)
+2026-12-14	P032	rule.det.np.quantity_read	20	8	5	33	annotation count: Det/Det+Mod nodes in rule cell det.np.quantity_read (p032lib.det_cell)
+2026-12-14	P032	rule.det.perspro	37	17	31	85	annotation count: Det/Det+Mod nodes in rule cell det.perspro (p032lib.det_cell)
+2026-12-14	P032	rule.det.plainnp	0	3	0	3	annotation count: Det/Det+Mod nodes in rule cell det.plainnp (p032lib.det_cell)
+2026-12-14	P032	rule.det.pp	681	70	83	834	annotation count: Det/Det+Mod nodes in rule cell det.pp (p032lib.det_cell)
+2026-12-14	P032	rule.det.pp.from_dp	5	4	0	9	annotation count: Det/Det+Mod nodes in rule cell det.pp.from_dp (p032lib.det_cell)
+2026-12-14	P032	rule.det.pp.odd_read	27	0	5	32	annotation count: Det/Det+Mod nodes in rule cell det.pp.odd_read (p032lib.det_cell)
+2026-12-14	P032	rule.open.measure	58	0	7	65	annotation count: Det/Det+Mod nodes in rule cell open.measure (p032lib.det_cell)
+2026-12-14	P032	rule.open.measure_gen	7	0	0	7	annotation count: Det/Det+Mod nodes in rule cell open.measure_gen (p032lib.det_cell)
+2026-12-14	P032	rule.open.range	243	39	14	296	annotation count: Det/Det+Mod nodes in rule cell open.range (p032lib.det_cell)
+2026-12-14	P032	rule.open.sign	39	0	0	39	annotation count: Det/Det+Mod nodes in rule cell open.sign (p032lib.det_cell)
+2026-12-14	P032	rule.open.temporal	38	17	14	69	annotation count: Det/Det+Mod nodes in rule cell open.temporal (p032lib.det_cell)
+2026-12-14	P032	sel.conv.gn.determiner	49	0	0	49	conv.gn.determiner in the 487 construction-selected trees
+2026-12-14	P032	sel.conv.gn.universe	54	0	0	54	conv.gn.universe in the 487 construction-selected trees
+2026-12-14	P032	sel.conv.gp.determiner	122	0	0	122	conv.gp.determiner in the 487 construction-selected trees
+2026-12-14	P032	sel.conv.gp.universe	122	0	0	122	conv.gp.universe in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.DP	1108	0	0	1108	det.row.DP in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.PP	0	0	0	0	det.row.PP in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.coord	3	0	0	3	det.row.coord in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.gennp	49	0	0	49	det.row.gennp in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.genpro	122	0	0	122	det.row.genpro in the 487 construction-selected trees
+2026-12-14	P032	sel.det.row.perspro	0	0	0	0	det.row.perspro in the 487 construction-selected trees
+2026-12-14	P032	sel.det.total	1282	0	0	1282	det.total in the 487 construction-selected trees
+2026-12-14	P032	sel.dp.nondet.noanalytic	263	0	0	263	dp.nondet less dp.nondet.analytic in the 487 construction-selected trees
+2026-12-14	P032	trees	77833	9243	6899	93975	trees in the cache
 2026-12-14	P033	check.excl.not_pronoun.correct	20	11	6	37	excl.not_pronoun tokens judged correct
 2026-12-14	P033	check.excl.not_pronoun.read	20	11	6	37	excl.not_pronoun tokens read
 2026-12-14	P033	check.pron.tokens.correct	10	7	3	20	pron.tokens tokens judged correct

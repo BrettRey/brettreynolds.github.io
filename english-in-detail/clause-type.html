@@ -583,10 +583,182 @@ Examples and their classifications
 </div>
 <p>Clause type is assigned to each clause individually. In <em>Open the gate, or shall I do it?</em> the first clause is imperative and the second is interrogative. The person addressed can open the gate in response to the first or say <em>Please do</em> in response to the second. Both clauses belong to the same sentence. The <a href="#construction-guide">construction guide in §8</a> gives short forms, replies and challenges you can look up by example.</p>
 <p>We call the five constructions in the table <strong>major</strong> because each is open to indefinitely many choices of verb and content and is identified by a property of the clause as a whole. The <strong>minor</strong> constructions have a narrower distribution. Each depends on a particular word or a fixed frame. The wish <em>May she win!</em> has a subject and a finite verb in a distinctive order (<a href="#exclamative-content-and-optative-may">§5.7</a>). <em>What a gate!</em> consists of an NP that can stand as a whole utterance. In <em>How about tomorrow?</em> the adverb <em>how</em> and a PP likewise make a proposal without a main verb (<a href="#short-questions-and-proposals">§3.5</a>). Compare the reply <em>I don’t know who</em>. If someone has just said that the keys have been moved, <em>who</em> can stand for the clause <em>who moved them</em> (<a href="#short-questions-and-proposals">§3.5</a>).</p>
+<p>In the treebank, 93% of the 106,652 main clauses of the five major types are declaratives and 4% are imperatives. Constituent interrogatives make up 1.2% and basic interrogatives 1.1%. Exclamatives are rare, 11 clauses or about 1 in 9,700, such as <em>how wrong they are!</em> Imperatives are commoner in two of the three sources. They are 9% of the clauses from the UD English Web Treebank and 8% from the Georgetown University Multilayer Corpus, against 4% from the Open American National Corpus.</p>
+<p>A question mark ends 97% of the 1,139 basic interrogatives with a final mark of their own, and 0.2% of the declaratives with one, 160 clauses. Read one by one, 114 of these declaratives are used as questions (<a class="ref" href="#ex-3.3">[3.3]</a>), as in <em>So she upped her demand to $2 million?</em> In others the mark follows a tag word such as <em>right</em> or belongs to an embedded question (<em>I wonder if Ernie Els knows those?</em>). In the other direction, 24 basic interrogatives are requests written without a question mark, such as <em>Could you please xerox this letter.</em></p>
+<details class="frequency-table">
+<summary>
+The five major clause types among main clauses in the treebank of 14 December 2026
+</summary>
+<p>Main clauses by clause type:</p>
+<table>
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr>
+<th>Clause type</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+<th style="text-align: right;">All</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Declarative</td>
+<td style="text-align: right;">83,122</td>
+<td style="text-align: right;">9,183</td>
+<td style="text-align: right;">7,223</td>
+<td style="text-align: right;">99,528</td>
+<td style="text-align: right;">93%</td>
+</tr>
+<tr>
+<td>Basic interrogative</td>
+<td style="text-align: right;">673</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">174</td>
+<td style="text-align: right;">1,207</td>
+<td style="text-align: right;">1.1%</td>
+</tr>
+<tr>
+<td>Constituent interrogative</td>
+<td style="text-align: right;">852</td>
+<td style="text-align: right;">209</td>
+<td style="text-align: right;">176</td>
+<td style="text-align: right;">1,237</td>
+<td style="text-align: right;">1.2%</td>
+</tr>
+<tr>
+<td>Imperative</td>
+<td style="text-align: right;">3,071</td>
+<td style="text-align: right;">942</td>
+<td style="text-align: right;">656</td>
+<td style="text-align: right;">4,669</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Exclamative</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1 in 9,700</td>
+</tr>
+<tr>
+<td>All five</td>
+<td style="text-align: right;">87,728</td>
+<td style="text-align: right;">10,694</td>
+<td style="text-align: right;">8,230</td>
+<td style="text-align: right;">106,652</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Interrogative tags, outside the totals</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><em>Thank you</em> with no subject, outside the totals</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Non-finite clauses standing alone or in quotation marks, outside the totals</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">492</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Minor constructions, headings, and other clauses set aside by reading, outside the totals</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by their own final mark:</p>
+<table>
+<thead>
+<tr>
+<th>Clause type</th>
+<th style="text-align: right;">?</th>
+<th style="text-align: right;">.</th>
+<th style="text-align: right;">!</th>
+<th style="text-align: right;">No final mark of its own</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Declarative</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">83,584</td>
+<td style="text-align: right;">657</td>
+<td style="text-align: right;">15,127</td>
+</tr>
+<tr>
+<td>Basic interrogative</td>
+<td style="text-align: right;">1,100</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">68</td>
+</tr>
+<tr>
+<td>Constituent interrogative</td>
+<td style="text-align: right;">1,122</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">83</td>
+</tr>
+<tr>
+<td>Imperative</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3,202</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">1,363</td>
+</tr>
+<tr>
+<td>Exclamative</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>All five</td>
+<td style="text-align: right;">2,388</td>
+<td style="text-align: right;">86,852</td>
+<td style="text-align: right;">767</td>
+<td style="text-align: right;">16,645</td>
+</tr>
+</tbody>
+</table>
+<p>The clauses are those of main-clause status: main clauses, each coordinate counted separately, and clauses in supplements and direct quotations. Left out are 175,509 clauses inside other clauses, 759 set off only by a comma, and 5,911 non-finite supplements. The constituent interrogatives include 113 with <em>be</em> between two NPs and 52 non-finite ones (<em>Why not …?</em>, <em>How to …</em>), both left out of the count in §2.1, and 6 found by reading here. Questions without an auxiliary (<em>Anyone know a release date?</em>) count as interrogatives.</p>
+<p>A clause has a final mark of its own when the mark follows its last word and doesn’t belong to a quotation, title, or later phrase. Non-final coordinates have none. Declaratives asking a question are counted only when written with a question mark, so 114 is a lower bound. Of the 160 declaratives with one, 20 end in a tag word, 17 in an embedded question, and 9 transcribe a rise in speech.</p>
+<p>The declarative, basic interrogative, and imperative rows are annotation counts. Of 20 from each, chosen by hash rank, 20, 20, and 18 were correct; the other 2 were titles. Every declarative and imperative ending in a question mark was read (241 and 32), as were every basic interrogative without one (142), every possible tag (74), and every exclamative. Reading moved to the imperatives 14 of the 59 clauses annotated as present-tense declaratives with no subject, as in <em>don’t let the pictures fool you</em>.</p>
+<p>Text searches independent of the annotation looked for question marks, initial auxiliaries and verbs, exclamative shapes, and tags. Of the 2,707 question marks, 252 closed none of the clauses typed from the annotation; of 100 of these read, 59 ended minor constructions such as <em>What if …?</em> or verbless questions. Reading the hits found 3 clauses missing from the trees, now added, so the counts are close to complete.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-clause-type-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-clause-type-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <p><strong>Reading the examples.</strong> In a tree, the label to the left of the dot gives a constituent’s function and the label to the right its category. The abbreviation <em>Pre</em> stands for <em>prenucleus</em>, the function of the initial auxiliary <em>did</em> in <a class="ref" href="#ex-1.2">[1.2]</a>. A bracketed stretch in an example is a constituent. A gap in the tree shows where an expression bears a grammatical relation that its position among the words would otherwise obscure. A subscript connects it with the expression printed elsewhere in that same tree. The subscript goes on the category label when the phrase branches (<em>NPᵢ</em> in <a class="ref" href="#ex-2.6">[2.6]</a>) and on the word when the phrase is a single word (<em>Whatᵢ</em> in <a class="ref" href="#ex-2.2">[2.2]</a>). The gap records a dependency in this analysis. It isn’t a claim that anything was heard in that position or moved out of it. A <em>Pre</em> phrase with no subscript, as in <a class="ref" href="#ex-7.5">[7.5]</a>, has a fixed initial position and no gap.</p>
 <p>Underlining picks out expressions for comparison, and the prose next to each example says what the underlines mark. Where an example compares a subject with a finite auxiliary, the single underline marks the subject and the double underline the auxiliary. Bold inside an example marks a stressed word, as in <em>Who <strong>did</strong> open it?</em> Elsewhere bold introduces a term. A star marks a form as unavailable on the stated reading in the variety described here, contemporary Standard English. It makes no claim about other varieties. A lettered number such as <a class="ref" href="#ex-2.5a">[2.5a]</a> adds an example to the sequence, except in [6.5a–b], where the letters mark two analyses of one string.</p>
 <p>Some outlines go beyond a single clause tree. A <strong>supplement</strong>, such as a vocative (<a class="ref" href="#ex-4.2">[4.2]</a>) or a tag (<a class="ref" href="#ex-7.1">[7.1]</a>), is loosely attached to the clause it accompanies, its anchor, and gets its own outline. A node reading <em><span class="constituent-bracket">[</span>understood: …<span class="constituent-bracket">]</span></em> gives the content of an ellipsis. A <strong>clause analogue</strong> (<a class="ref" href="#ex-3.10">[3.10]</a>) does the work of a clause without a main predicate. Its parts don’t fit the usual clause functions, so the labels on them are descriptive.</p>
-<p>Unless an example is attributed, the examples, the settings and the replies are constructed to illustrate the analysis. A reply introduced with <em>can</em> or <em>might</em> is one a listener could give, not a record of what listeners do. Attested material is identified where it appears: Clark’s experiment in §1.1, the 1921 dialect text in §2.3, McCloskey’s Derry example in §2.6 and the telephone exchange in §8.2. Tests we have devised ourselves are marked as our own judgements where the argument depends on them. This chapter deals with single utterances and the replies they make relevant. <a href="grammar-and-rhetoric.html#question-taken-as-challenge">Chapter 21</a> follows longer sequences in recorded exchanges. <a href="clause-patterns.html#category-function-meaning-and-use">Categories and functions</a> · <a href="grammatical-overview.html#constructions-and-inheritance">Constructions and inheritance</a></p>
+<p>Unless an example is attributed, the examples, the settings and the replies are constructed to illustrate the analysis. A reply introduced with <em>can</em> or <em>might</em> is one a listener could give, not a record of what listeners do. Attested material is identified where it appears: Clark’s experiment in §1.1; the treebank examples in §1.2, §2.1, and §2.2; the 1921 dialect text in §2.3; McCloskey’s Derry example in §2.6; and the telephone exchange in §8.2. Tests we have devised ourselves are marked as our own judgements where the argument depends on them. This chapter deals with single utterances and the replies they make relevant. <a href="grammar-and-rhetoric.html#question-taken-as-challenge">Chapter 21</a> follows longer sequences in recorded exchanges. <a href="clause-patterns.html#category-function-meaning-and-use">Categories and functions</a> · <a href="grammatical-overview.html#constructions-and-inheritance">Constructions and inheritance</a></p>
 <h3 id="what-the-speaker-can-do">1.3 Questions, requests and other acts across clause types</h3>
 <details class="example has-diagram" id="ex-1.3"><summary><span class="ex-num">[1.3]</span><span class="ex-sentence"><em>I <span class="u1">warn</span> you that the gate is unsafe.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.3"><ul><li>Clause (declarative)<ul><li>Subject, NP: I (personal pronoun)</li><li>Head, VP<ul><li>Head, V: warn (verb, present tense)</li><li>Direct object, NP: you (personal pronoun)</li><li>Complement, finite declarative content clause<ul><li>Marker, subordinator: that (subordinator)</li><li>Head, clause<ul><li>Subject, NP<ul><li>Determiner, DP: the (determinative)</li><li>Head, nominal: gate (noun)</li></ul></li><li>Head, VP<ul><li>Head, V: is (verb, copular auxiliary)</li><li>Predicative complement, AdjP: unsafe (adjective)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.3"><svg width="1059" height="480" viewBox="0 0 1059 480" role="img" aria-hidden="true" aria-labelledby="diagram-title-1.3 diagram-desc-1.3"><title id="diagram-title-1.3">Constituent tree for example 1.3</title><desc id="diagram-desc-1.3">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="237.83296942710876" y1="36" x2="71.38793182373047" y2="58"></line><line class="branch" x1="237.83296942710876" y1="36" x2="404.27800703048706" y2="58"></line><line class="terminal-branch" x1="71.38793182373047" y1="105" x2="71.38793182373047" y2="420"></line><line class="branch" x1="404.27800703048706" y1="105" x2="202.1857681274414" y2="127"></line><line class="branch" x1="404.27800703048706" y1="105" x2="332.98360443115234" y2="127"></line><line class="branch" x1="404.27800703048706" y1="105" x2="606.3702459335327" y2="127"></line><line class="terminal-branch" x1="202.1857681274414" y1="174" x2="202.1857681274414" y2="420"></line><line class="terminal-branch" x1="332.98360443115234" y1="174" x2="332.98360443115234" y2="420"></line><line class="branch" x1="606.3702459335327" y1="197" x2="460.52149963378906" y2="219"></line><line class="branch" x1="606.3702459335327" y1="197" x2="752.2189922332764" y2="219"></line><line class="terminal-branch" x1="460.52149963378906" y1="266" x2="460.52149963378906" y2="420"></line><line class="branch" x1="752.2189922332764" y1="266" x2="625.9343795776367" y2="288"></line><line class="branch" x1="752.2189922332764" y1="266" x2="878.503604888916" y2="288"></line><line class="branch" x1="625.9343795776367" y1="335" x2="576.8034133911133" y2="357"></line><line class="branch" x1="625.9343795776367" y1="335" x2="675.0653457641602" y2="357"></line><line class="terminal-branch" x1="576.8034133911133" y1="404" x2="576.8034133911133" y2="420"></line><line class="terminal-branch" x1="675.0653457641602" y1="404" x2="675.0653457641602" y2="420"></line><line class="branch" x1="878.503604888916" y1="335" x2="795.5102157592773" y2="357"></line><line class="branch" x1="878.503604888916" y1="335" x2="961.4969940185547" y2="357"></line><line class="terminal-branch" x1="795.5102157592773" y1="404" x2="795.5102157592773" y2="420"></line><line class="terminal-branch" x1="961.4969940185547" y1="404" x2="961.4969940185547" y2="420"></line></g><g><text x="237.83296942710876" y="28" class="category">Clause (declarative)</text><text x="71.38793182373047" y="74" class="relation">Subject:</text><text x="71.38793182373047" y="97" class="category">NP</text><text x="71.38793182373047" y="443" class="word">I</text><text x="71.38793182373047" y="462" class="lex">(personal pronoun)</text><text x="404.27800703048706" y="74" class="relation">Head:</text><text x="404.27800703048706" y="97" class="category">VP</text><text x="202.1857681274414" y="143" class="relation">Head:</text><text x="202.1857681274414" y="166" class="category">V</text><text x="202.1857681274414" y="443" class="word">warn</text><text x="202.1857681274414" y="462" class="lex">(verb, present tense)</text><text x="332.98360443115234" y="143" class="relation">Direct object:</text><text x="332.98360443115234" y="166" class="category">NP</text><text x="332.98360443115234" y="443" class="word">you</text><text x="332.98360443115234" y="462" class="lex">(personal pronoun)</text><text x="606.3702459335327" y="143" class="relation">Complement:</text><text x="606.3702459335327" y="166" class="category">finite declarative</text><text x="606.3702459335327" y="189" class="category">content clause</text><text x="460.52149963378906" y="235" class="relation">Marker:</text><text x="460.52149963378906" y="258" class="category">subordinator</text><text x="460.52149963378906" y="443" class="word">that</text><text x="460.52149963378906" y="462" class="lex">(subordinator)</text><text x="752.2189922332764" y="235" class="relation">Head:</text><text x="752.2189922332764" y="258" class="category">clause</text><text x="625.9343795776367" y="304" class="relation">Subject:</text><text x="625.9343795776367" y="327" class="category">NP</text><text x="576.8034133911133" y="373" class="relation">Determiner:</text><text x="576.8034133911133" y="396" class="category">DP</text><text x="576.8034133911133" y="443" class="word">the</text><text x="576.8034133911133" y="462" class="lex">(determinative)</text><text x="675.0653457641602" y="373" class="relation">Head:</text><text x="675.0653457641602" y="396" class="category">nominal</text><text x="675.0653457641602" y="443" class="word">gate</text><text x="675.0653457641602" y="462" class="lex">(noun)</text><text x="878.503604888916" y="304" class="relation">Head:</text><text x="878.503604888916" y="327" class="category">VP</text><text x="795.5102157592773" y="373" class="relation">Head:</text><text x="795.5102157592773" y="396" class="category">V</text><text x="795.5102157592773" y="443" class="word">is</text><text x="795.5102157592773" y="462" class="lex">(verb, copular auxiliary)</text><text x="961.4969940185547" y="373" class="relation">Predicative complement:</text><text x="961.4969940185547" y="396" class="category">AdjP</text><text x="961.4969940185547" y="443" class="word">unsafe</text><text x="961.4969940185547" y="462" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (declarative)
 ├─ Subject · NP   I (personal pronoun)
@@ -653,7 +825,7 @@ Examples and their classifications
 <p>The construction in <a class="ref" href="#ex-2.2">[2.2]</a> places the interrogative NP in the <strong>prenucleus</strong>, before the clause that functions as <strong>nucleus</strong>. Within that nucleus we find another prenucleus, occupied by the auxiliary <em>did</em>. Follow the two subscripts in the tree. The NP connects to the object within the VP headed by <em>open</em>. The auxiliary connects to the head of the VP that takes <em>open</em> and its object as a non-finite complement. The extra auxiliary supplies the tense and takes the position before the subject required by this construction. A declarative can also put an object before its subject, as in <em>The gate I can repair</em>. Its fronted NP identifies which item the speaker is talking about. <a href="information-packaging.html#initial-np-with-a-pronoun-or-a-gap">Chapter 16, §2.3</a></p>
 <p>The interrogative phrase can extend well beyond one word. In <em>Which of the two gates did Amy open?</em>, the whole NP <em>which of the two gates</em> stands in the prenucleus. The phrase specifies a choice between two known gates. The question is closed, and its clause form is constituent interrogative. Compare the basic interrogative that spells out its alternatives in <a class="ref" href="#ex-3.1">[3.1]</a>.</p>
 <p>A treebank count can follow the interrogative phrase past the first clause. In the attested <em>What do you think is the proper protocol for this situation?</em>, <em>what</em> is linked to the subject position within the complement of <em>think</em>, and the main clause has inversion. Grouping questions by their first word would put this example with <em>Who opened the gate?</em>, where the interrogative NP is the subject of the main clause itself.</p>
-<p>In the treebank, the interrogative phrase is the subject of the main clause in 20% of the 1,060 constituent interrogative main clauses, and no auxiliary precedes it. <em>Who</em> is subject in 81% of its clauses and <em>what</em> in 29%. Where the phrase has another function, apart from <em>how come</em>, the auxiliary precedes the subject in all but 5 of 846 clauses, and those 5 are web or spoken questions such as <em>what kind of newborn fish you have?</em> <em>How come</em> keeps the subject first, as in <a class="ref" href="#ex-2.5">[2.5]</a>, in 2 of its 3 clauses.</p>
+<p>In the treebank, the interrogative phrase is the subject of the main clause in 20% of the 1,066 constituent interrogative main clauses, and no auxiliary precedes it. <em>Who</em> is subject in 81% of its clauses and <em>what</em> in 29%. Where the phrase has another function, apart from <em>how come</em>, the auxiliary precedes the subject in all but 5 of 847 clauses, and those 5 are web or spoken questions such as <em>what kind of newborn fish you have?</em> <em>How come</em> keeps the subject first, as in <a class="ref" href="#ex-2.5">[2.5]</a>, in 2 of its 3 clauses.</p>
 <details class="frequency-table">
 <summary>
 Inversion by the function of the interrogative phrase in the treebank of 14 December 2026
@@ -695,7 +867,7 @@ Inversion by the function of the interrogative phrase in the treebank of 14 Dece
 </tr>
 <tr>
 <td>Other complement of the verb</td>
-<td style="text-align: right;">45</td>
+<td style="text-align: right;">46</td>
 <td style="text-align: right;">0</td>
 </tr>
 <tr>
@@ -710,13 +882,13 @@ Inversion by the function of the interrogative phrase in the treebank of 14 Dece
 </tr>
 <tr>
 <td>All of these</td>
-<td style="text-align: right;">841</td>
+<td style="text-align: right;">842</td>
 <td style="text-align: right;">5</td>
 </tr>
 <tr>
 <td>Subject of the main clause, outside the totals</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">211</td>
+<td style="text-align: right;">216</td>
 </tr>
 <tr>
 <td><em>How come</em>, outside the totals</td>
@@ -737,13 +909,18 @@ Inversion by the function of the interrogative phrase in the treebank of 14 Dece
 <tbody>
 <tr>
 <td><em>who</em>, <em>whom</em></td>
-<td style="text-align: right;">65</td>
+<td style="text-align: right;">66</td>
 <td style="text-align: right;">15</td>
 </tr>
 <tr>
 <td><em>what</em></td>
 <td style="text-align: right;">110</td>
 <td style="text-align: right;">269</td>
+</tr>
+<tr>
+<td><em>whatever</em></td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr>
 <td><em>which</em></td>
@@ -766,6 +943,11 @@ Inversion by the function of the interrogative phrase in the treebank of 14 Dece
 <td style="text-align: right;">61</td>
 </tr>
 <tr>
+<td><em>whither</em></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
 <td><em>when</em></td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">19</td>
@@ -777,15 +959,15 @@ Inversion by the function of the interrogative phrase in the treebank of 14 Dece
 </tr>
 <tr>
 <td>All</td>
-<td style="text-align: right;">211</td>
-<td style="text-align: right;">849</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">850</td>
 </tr>
 </tbody>
 </table>
-<p>The clauses are finite constituent interrogative main clauses, including those in supplements and direct quotations. Left out are 2,427 interrogative clauses inside other clauses; 41 set off from a preceding clause only by a comma, which may be quotations or subordinate clauses; 113 with <em>be</em> between two NPs whose subject the tests of <a href="#subject-or-predicative-complement">§2.5</a> leave undecided; 55 without a finite verb, as in <em>Why not …?</em>; and 94 that reading set aside, mostly relatives, headings, exclamatives, and subordinate clauses.</p>
+<p>The clauses are finite constituent interrogative main clauses, including those in supplements and direct quotations. Left out are 2,426 interrogative clauses inside other clauses; 41 set off from a preceding clause only by a comma, which may be quotations or subordinate clauses; 113 with <em>be</em> between two NPs whose subject the tests of <a href="#subject-or-predicative-complement">§2.5</a> leave undecided; 55 without a finite verb, as in <em>Why not …?</em>; and 107 that reading set aside, mostly relatives, headings, exclamatives, and subordinate clauses.</p>
 <p>The function is that of the position the phrase is linked to, in the main clause or a lower one. <em>Where</em> and <em>when</em> are complements with <em>be</em>, <em>put</em>, and verbs of motion (<a href="#choosing-an-interrogative-word">§2.6</a>), and <em>how many</em> and <em>how much</em> count under <em>how</em>. Inversion can’t apply when the phrase is itself the subject, and <a href="#why-and-how-come">§2.3</a> rules it out after <em>how come</em>, so those rows stand outside the totals. The <em>how come</em> question with inversion is a quotation in which <em>did we wind up</em> follows the interrupting <em>they ask</em>.</p>
-<p>Every clause in the smaller cells was read. The cells of 50 or more are annotation counts: 20 from each, chosen by hash rank, were read, along with every clause without a final question mark or with an exclamation mark (125). The first readings led to corrections for <em>only when</em>, existential <em>there</em>, and stranded prepositions; after them, all 68 sampled clauses ending in a question mark were correct.</p>
-<p>A search of the text, independent of the annotation, looked for an interrogative word at the start of a sentence or after a comma, colon, or dash, followed by a question mark or, within four words, by an auxiliary and a pronoun. Of the 169 hits the annotation-based search had missed, 129 were read, and only 1, an equivocal case, might be a missed question. Reading 102 clauses the annotation placed inside other clauses recovered 6, so the counts are close to complete.</p>
+<p>Every clause in the smaller cells was read. The cells of 50 or more are annotation counts: 20 from each, chosen by hash rank, were read, along with every clause without a final question mark or with an exclamation mark (131). The first readings led to corrections for <em>only when</em>, existential <em>there</em>, and stranded prepositions; after them, all 67 sampled clauses ending in a question mark were correct.</p>
+<p>A search of the text, independent of the annotation, looked for an interrogative word at the start of a sentence or after a comma, colon, or dash, followed by a question mark or, within four words, by an auxiliary and a pronoun. Of the 169 hits the annotation-based search had missed, 129 were read, and only 1, an equivocal case, might be a missed question. Reading 98 clauses the annotation placed inside other clauses recovered 2, so the counts are close to complete.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-clause-type-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-clause-type-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -842,6 +1024,179 @@ What the verb forms rule out
 </table>
 </details>
 <p>The ordinary subject question in <a class="ref" href="#ex-2.1">[2.1]</a> gives a reason to resist a tempting generalization about English questions. A speaker can ask who opened the gate with no auxiliary at all. Conversely, the declarative <em>Only then did Amy open the gate</em> has inversion, licensed by initial restrictive <em>only then</em>. Saying it commits the speaker to Amy’s having opened the gate. The wish <em>May she win!</em> also has an initial auxiliary (<a href="#exclamative-content-and-optative-may">§5.7</a>). In analysing an unfamiliar clause, ask what licenses the order you see.</p>
+<p>In the treebank, a verb precedes the subject in all but 19 of the 2,055 interrogative main clauses that allow inversion: the basic interrogatives and the constituent interrogatives whose interrogative phrase isn’t the subject. The verb before the subject is supportive <em>do</em> in 33% of them, <em>be</em> in 31%, a modal in 31%, and perfect <em>have</em> in 4%. <em>Do</em> is commoner in constituent interrogatives, at 42%, than in basic interrogatives, at 27%, where <em>be</em> has 34% and the modals 33%.</p>
+<p>Supportive <em>do</em> occurs in all but 12 of the 685 clauses with no other auxiliary. In 7 the auxiliary is missing, as in <em>Anyone know a release date?</em>, a reduced question whose plain <em>know</em> points to an understood <em>does</em> (<a href="https://doi.org/10.1017/9781316423530.018">Stirling and Huddleston 2002, ch.&nbsp;17, §7.8.1</a>). In 3 the subject comes first, and in 2 possessive <em>have</em> precedes it (<em>Have you any thoughts on draft or cover note</em>); 53 questions with possessive <em>have</em> use <em>do</em>. Subordinate constituent interrogatives seldom invert (<a href="#interrogative-clauses-as-complements">§6.2</a>), at least 5 of 1,755, as in <em>I also was wondering how long should this light be on.</em></p>
+<details class="frequency-table">
+<summary>
+The verb before the subject in interrogative main clauses in the treebank of 14 December 2026
+</summary>
+<p>Interrogative main clauses that allow inversion, by the verb before the subject:</p>
+<table>
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr>
+<th>Verb before the subject</th>
+<th style="text-align: right;">Basic interrogative</th>
+<th style="text-align: right;">Constituent interrogative</th>
+<th style="text-align: right;">All</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supportive <em>do</em></td>
+<td style="text-align: right;">321</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">673</td>
+<td style="text-align: right;">33%</td>
+</tr>
+<tr>
+<td><em>Be</em></td>
+<td style="text-align: right;">414</td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">629</td>
+<td style="text-align: right;">31%</td>
+</tr>
+<tr>
+<td>Modal auxiliary</td>
+<td style="text-align: right;">395</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">645</td>
+<td style="text-align: right;">31%</td>
+</tr>
+<tr>
+<td>Perfect <em>have</em></td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td><em>Have got</em></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 of 2,055</td>
+</tr>
+<tr>
+<td>Possessive <em>have</em> without <em>got</em></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 of 2,055</td>
+</tr>
+<tr>
+<td>No auxiliary (<em>Anyone know …?</em>)</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">14 of 2,055</td>
+</tr>
+<tr>
+<td>Subject first (<em>what kind of newborn fish you have?</em>)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5 of 2,055</td>
+</tr>
+<tr>
+<td>All</td>
+<td style="text-align: right;">1,207</td>
+<td style="text-align: right;">848</td>
+<td style="text-align: right;">2,055</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Interrogative phrase as subject, outside the totals</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><em>Be</em> between two NPs, outside the totals</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Non-finite, <em>how come</em>, or in situ, outside the totals</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by source, as shares of each source’s clauses:</p>
+<table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr>
+<th>Verb before the subject</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supportive <em>do</em></td>
+<td style="text-align: right;">32%</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">43%</td>
+</tr>
+<tr>
+<td><em>Be</em></td>
+<td style="text-align: right;">31%</td>
+<td style="text-align: right;">31%</td>
+<td style="text-align: right;">28%</td>
+</tr>
+<tr>
+<td>Modal auxiliary</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">23%</td>
+</tr>
+<tr>
+<td>Perfect <em>have</em></td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td><em>Have got</em>, possessive <em>have</em>, no auxiliary, or subject first</td>
+<td style="text-align: right;">8 of 1,249</td>
+<td style="text-align: right;">8 of 497</td>
+<td style="text-align: right;">7 of 309</td>
+</tr>
+<tr>
+<td>All clauses</td>
+<td style="text-align: right;">1,249</td>
+<td style="text-align: right;">497</td>
+<td style="text-align: right;">309</td>
+</tr>
+</tbody>
+</table>
+<p>The clauses are the basic and constituent interrogatives of §1.2’s table, each coordinate counted separately. Left out are constituent interrogatives in which inversion can’t apply, isn’t expected, or can’t be identified: 216 whose interrogative phrase is the subject, 113 with <em>be</em> between two NPs whose subject <a href="#subject-or-predicative-complement">§2.5</a> leaves undecided, and 60 that are non-finite, use <em>how come</em> (<a href="#why-and-how-come">§2.3</a>), or leave the phrase in situ. The verb before the subject is classed by its form.</p>
+<p>A clause has no other auxiliary when every verb but <em>do</em> is lexical. The <em>have</em> of <em>have got</em> is an auxiliary, since <em>has</em> is what precedes the subject in <em>Has Amy got a key?</em> (<a href="verbs.html#negation-inversion-ellipsis-and-emphasis">Chapter 3, §2.1</a>). Of the 59 questions with <em>do</em> and plain <em>have</em>, 6 have <em>have to</em>.</p>
+<p>The first four rows are annotation counts. Of 20 from each, chosen by hash rank, 19, 20, 20, and 19 were correct; the others were a title and a <em>has</em> with no participle. The smaller rows were read in full, as were the 59 with <em>do</em> and <em>have</em> and the 18 subordinate interrogatives annotated as inverted: 5 are, 7 have main-clause form after <em>the question is</em> or a similar phrase (<a href="content-clauses.html#main-form-in-specifying-predication">Chapter 11, §4.6</a>), and 6 are cited questions, titles, or undecided. Of 20 uninverted ones, 17 were interrogatives and 3 undecided.</p>
+<p>Searches independent of the annotation looked for an auxiliary opening a stretch of text before a question mark and for words that open reduced questions (<em>anyone</em>, <em>you</em>, <em>got</em>, <em>seen</em>). Of the 89 auxiliary hits the count doesn’t cover, 1 was a missed <em>be</em> question (<em>So was Darren there last night to meet her</em>) and 6 were questions set off by a comma, which §1.2 leaves out. Of 100 of the 113 other hits, 2 were reduced questions in quoted speech, so the <em>be</em> row and the clauses without inversion (19), an auxiliary (14), or <em>do</em> (12) are lower bounds.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-clause-type-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-clause-type-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <h3 id="why-and-how-come">2.3 Asking for a reason with <em>why</em>, <em>how come</em> and <em>what … for</em></h3>
 <p>Amy finds the gate open outside visiting hours. Either question can be answered with <em>Because the builders are still here</em>. Look at the order of the subject (single underline) and the finite auxiliary (double underline).</p>
 <details class="example has-diagram" id="ex-2.4"><summary><span class="ex-num">[2.4]</span><span class="ex-sentence"><em>Why <span class="u2">is</span> <span class="u1">the gate</span> <span class="gap" role="img" aria-label="gap"></span> open <span class="gap" role="img" aria-label="gap"></span>?</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.4"><ul><li>Clause (constituent interrogative)<ul><li>Pre, AdvP: Whyᵢ (interrogative adverb)</li><li>Nucleus, clause<ul><li>Pre, V: isⱼ (verb, copular auxiliary)</li><li>Nucleus, clause<ul><li>Subject, NP: the gate (NP)</li><li>Head, VP<ul><li>Head, VP<ul><li>Head, gap: —ⱼ</li><li>Predicative complement, AdjP: open (adjective)</li></ul></li><li>Adjunct, gap: —ᵢ (reason)</li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.4"><svg width="713" height="480" viewBox="0 0 713 480" role="img" aria-hidden="true" aria-labelledby="diagram-title-2.4 diagram-desc-2.4"><title id="diagram-title-2.4">Constituent tree for example 2.4</title><desc id="diagram-desc-2.4">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="208.15470552444458" y1="59" x2="76.56092071533203" y2="81"></line><line class="branch" x1="208.15470552444458" y1="59" x2="339.74849033355713" y2="81"></line><line class="terminal-branch" x1="76.56092071533203" y1="128" x2="76.56092071533203" y2="420"></line><line class="branch" x1="339.74849033355713" y1="128" x2="222.43672943115234" y2="150"></line><line class="branch" x1="339.74849033355713" y1="128" x2="457.0602512359619" y2="150"></line><line class="terminal-branch" x1="222.43672943115234" y1="197" x2="222.43672943115234" y2="420"></line><line class="branch" x1="457.0602512359619" y1="197" x2="341.77159118652344" y2="219"></line><line class="branch" x1="457.0602512359619" y1="197" x2="572.3489112854004" y2="219"></line><line class="terminal-branch" x1="341.77159118652344" y1="266" x2="341.77159118652344" y2="420"></line><line class="branch" x1="572.3489112854004" y1="266" x2="477.6275100708008" y2="288"></line><line class="branch" x1="572.3489112854004" y1="266" x2="667.0703125" y2="288"></line><line class="branch" x1="477.6275100708008" y1="335" x2="416.79156494140625" y2="357"></line><line class="branch" x1="477.6275100708008" y1="335" x2="538.4634552001953" y2="357"></line><line class="terminal-branch" x1="416.79156494140625" y1="404" x2="416.79156494140625" y2="420"></line><line class="terminal-branch" x1="538.4634552001953" y1="404" x2="538.4634552001953" y2="420"></line><line class="terminal-branch" x1="667.0703125" y1="335" x2="667.0703125" y2="420"></line></g><g><text x="208.15470552444458" y="28" class="category">Clause (constituent</text><text x="208.15470552444458" y="51" class="category">interrogative)</text><text x="76.56092071533203" y="97" class="relation">Pre:</text><text x="76.56092071533203" y="120" class="category">AdvP</text><text x="76.56092071533203" y="443" class="word">Whyᵢ</text><text x="76.56092071533203" y="462" class="lex">(interrogative adverb)</text><text x="339.74849033355713" y="97" class="relation">Nucleus:</text><text x="339.74849033355713" y="120" class="category">clause</text><text x="222.43672943115234" y="166" class="relation">Pre:</text><text x="222.43672943115234" y="189" class="category">V</text><text x="222.43672943115234" y="443" class="word">isⱼ</text><text x="222.43672943115234" y="462" class="lex">(verb, copular auxiliary)</text><text x="457.0602512359619" y="166" class="relation">Nucleus:</text><text x="457.0602512359619" y="189" class="category">clause</text><text x="341.77159118652344" y="235" class="relation">Subject:</text><text x="341.77159118652344" y="258" class="category">NP</text><text x="341.77159118652344" y="443" class="word">the gate</text><text x="341.77159118652344" y="462" class="lex">(NP)</text><text x="572.3489112854004" y="235" class="relation">Head:</text><text x="572.3489112854004" y="258" class="category">VP</text><text x="477.6275100708008" y="304" class="relation">Head:</text><text x="477.6275100708008" y="327" class="category">VP</text><text x="416.79156494140625" y="373" class="relation">Head:</text><text x="416.79156494140625" y="396" class="category">gap</text><text x="416.79156494140625" y="443" class="word">—ⱼ</text><text x="538.4634552001953" y="373" class="relation">Predicative complement:</text><text x="538.4634552001953" y="396" class="category">AdjP</text><text x="538.4634552001953" y="443" class="word">open</text><text x="538.4634552001953" y="462" class="lex">(adjective)</text><text x="667.0703125" y="304" class="relation">Adjunct:</text><text x="667.0703125" y="327" class="category">gap</text><text x="667.0703125" y="443" class="word">—ᵢ</text><text x="667.0703125" y="462" class="lex">(reason)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause (constituent interrogative)

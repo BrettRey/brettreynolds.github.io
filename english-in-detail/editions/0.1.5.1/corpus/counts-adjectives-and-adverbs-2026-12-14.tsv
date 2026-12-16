@@ -1,0 +1,261 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P041	all.comp	9332	1062	686	11080	slots with a complement: an AdjP in the slot has a non-GAP child in Comp, Comp_ind, Obj (worth + NP) or Postnucleus (shared complement after a coordination)
+2026-12-14	P041	all.gaponly	56	3	6	65	slots whose only complement is a GAP (complement extracted); left out of all shares
+2026-12-14	P041	all.nocomp	138165	9138	7733	155036	slots with no complement child
+2026-12-14	P041	all.slots	147553	10203	8425	166181	AdjP slots: every constituent position realised by an AdjP or a coordination containing AdjPs, each counted once (climbing through Coordinate and Head-of-AdjP/coordination)
+2026-12-14	P041	attr.all	122669	7029	6406	136104	all attributive slots (annotation)
+2026-12-14	P041	attr.comp	48	9	5	62	annotation: AdjP slot with a complement in Mod function in a Nom, before the Nom's head (attributive candidates); all read, see attr.comp.read.*
+2026-12-14	P041	attr.comp.clear	10	2	0	12	attributive AdjPs with a complement by the book: read.than + read.as + read.inf + read.pp
+2026-12-14	P041	attr.comp.clear.withprobe	12	2	0	14	attr.comp.clear plus attributive cases found by the recall probes (probe verdict miss_attr)
+2026-12-14	P041	attr.comp.prepinv	0	1	0	1	attr slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	attr.comp.read.hyph	1	0	0	1	read: hyphenated form split into words by the annotation (mad- as-hell); counted with the hyphenated forms
+2026-12-14	P041	attr.comp.read.inf	2	1	0	3	read: infinitival complement inside the prenominal AdjP (easy to clean flooring)
+2026-12-14	P041	attr.comp.read.notelig	35	6	4	45	read: not an AdjP with a complement by the book (compound such as time dependent, particle or misanalysis, wrong attachment); left out of the universe
+2026-12-14	P041	attr.comp.read.quoted	2	1	1	4	read: quoted, titled or nonce phrase used as a unit before the noun; left out of the universe
+2026-12-14	P041	attr.comp.read.than	8	1	0	9	attributive candidates judged by reading: comparative than-phrase inside the prenominal AdjP (higher than average prices)
+2026-12-14	P041	attr.comp.such_as	0	0	0	0	attr slots with a complement headed by such with an as-PP
+2026-12-14	P041	attr.comp.type.as	0	0	1	1	attr slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.comp.type.clause_to	2	1	0	3	attr slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.comp.type.np	13	2	3	18	attr slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.comp.type.other	3	0	0	3	attr slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.comp.type.pp	18	5	1	24	attr slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.comp.type.than	12	1	0	13	attr slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	attr.gaponly	0	0	0	0	attr slots whose only complement is a gap
+2026-12-14	P041	attr.nocomp	122621	7020	6401	136042	AdjP slot without a complement in Mod function in a Nom, before the head (attributive)
+2026-12-14	P041	attr.nocomp.sel	674	0	0	674	attr.nocomp within the 487 construction-selected trees
+2026-12-14	P041	book.all.comp	9294	1055	681	11030	AdjP slots with a complement by the book, all functions
+2026-12-14	P041	book.all.nocomp	138201	9144	7737	155082	AdjP slots without a complement by the book, all functions
+2026-12-14	P041	book.all.slots	147495	10199	8418	166112	all AdjP slots by the book: excludes 65 gap-only slots, 4 quoted units, and the prep.comp slots
+2026-12-14	P041	book.attr.all	122669	7028	6405	136102	all attributive AdjP slots by the book (book.attr.comp + book.attr.nocomp); quoted units left out
+2026-12-14	P041	book.attr.comp	12	2	0	14	attributive AdjPs with a complement wholly before the noun, by the book: attr.comp.clear (12 read from 62 candidates) + probe.miss_attr (2 found by the thanrx probe, labelled as modifiers of a numeral); a lower bound
+2026-12-14	P041	book.attr.comp.than	10	1	0	11	attributive AdjPs with a than-complement: 9 read from the candidates + 2 probe finds
+2026-12-14	P041	book.attr.comp.withhyph	32	2	1	35	book.attr.comp + hyph.attr.comp (hard-to-reach), if they are counted
+2026-12-14	P041	book.attr.nocomp	122657	7026	6405	136088	attributive AdjPs without a complement by the book: attr.nocomp + attr.comp.read.notelig + attr.comp.read.hyph (mad- as-hell, counted like the one-word hyphenated forms, which are in attr.nocomp) (compounds such as time dependent, ranges, particles, misattached than-phrases)
+2026-12-14	P041	book.choice.opp	1501	63	64	1628	AdjPs with a complement modifying a noun head: book.attr.comp + post_noun.comp
+2026-12-14	P041	book.choice.opp.no_such_as	1070	48	41	1159	book.choice.opp without postpositive such as
+2026-12-14	P041	book.choice.opp.withhyph	1521	63	65	1649	book.choice.opp + hyph.attr.comp
+2026-12-14	P041	book.other_all.all	4251	455	294	5000	other functions, all slots, by the book
+2026-12-14	P041	book.other_all.comp	381	49	32	462	other functions with a complement after moving the 2 probe finds to attributive
+2026-12-14	P041	book.post_noun.all	1896	93	95	2084	postpositive AdjPs after a noun, with or without a complement (gap-only left out)
+2026-12-14	P041	book.post_pron.all	258	73	39	370	postpositive AdjPs after a pronoun or fused-head determinative, with or without a complement
+2026-12-14	P041	book.pred.all	16820	2436	1480	20736	predicative AdjPs, with or without a complement (gap-only left out)
+2026-12-14	P041	book.supp.all	1601	114	105	1820	supplement AdjPs, with or without a complement
+2026-12-14	P041	check.attr.comp.correct	10	2	0	12	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.comp.hyphenated	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.comp.not-eligible	33	7	5	45	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.comp.read	48	9	5	62	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.comp.wrong	4	0	0	4	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.nocomp.correct	20	0	0	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.attr.nocomp.read	20	0	0	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.comp.correct	9	2	1	12	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.comp.equivocal	3	0	0	3	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.comp.not-eligible	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.comp.read	13	2	1	16	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.nocomp.correct	9	2	1	12	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.nocomp.equivocal	0	1	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.nocomp.not-eligible	7	0	0	7	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.other_all.nocomp.read	16	3	1	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.correct	17	0	1	18	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.equivocal	2	0	0	2	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.read	19	0	1	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.such_as.correct	18	0	0	18	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.such_as.equivocal	2	0	0	2	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.comp.such_as.read	20	0	0	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.nocomp.correct	17	2	0	19	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.nocomp.equivocal	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_noun.nocomp.read	18	2	0	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.comp.correct	14	0	2	16	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.comp.equivocal	3	1	0	4	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.comp.read	17	1	2	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.nocomp.correct	12	5	2	19	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.nocomp.equivocal	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.post_pron.nocomp.read	13	5	2	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.pred.comp.correct	14	3	1	18	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.pred.comp.equivocal	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.pred.comp.read	15	3	1	19	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.pred.nocomp.correct	18	1	1	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.pred.nocomp.read	18	1	1	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.prep.comp.preposition	7	1	0	8	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.prep.comp.read	7	1	0	8	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.comp.correct	15	1	0	16	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.comp.not-eligible	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.comp.read	16	1	0	17	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.nocomp.correct	13	4	1	18	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.nocomp.equivocal	0	1	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.nocomp.not-eligible	1	0	0	1	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	check.supp.nocomp.read	14	5	1	20	precision check from checked.tsv: tokens read / judged so
+2026-12-14	P041	choice.opp	1499	63	64	1626	AdjPs with a complement modifying a noun head: attributive clear cases + postpositive after a noun
+2026-12-14	P041	choice.opp.no_such_as	1068	48	41	1157	choice.opp without postpositive such as
+2026-12-14	P041	choice.opp.withprobe	1501	63	64	1628	choice.opp with the probe finds added
+2026-12-14	P041	fam.2	31	5	5	41	
+2026-12-14	P041	fam.2	4	0	0	4	
+2026-12-14	P041	fam.2	55200	2339	6401	63940	
+2026-12-14	P041	fam.2	669	21	64	754	
+2026-12-14	P041	fam.2	191	7	31	229	
+2026-12-14	P041	fam.2	2850	315	536	3701	
+2026-12-14	P041	fam.2	4416	592	944	5952	
+2026-12-14	P041	fam.2	420	18	43	481	
+2026-12-14	P041	fam.2	319	20	62	401	
+2026-12-14	P041	fam.1	17	4	0	21	
+2026-12-14	P041	fam.1	6	2	0	8	
+2026-12-14	P041	fam.1	67421	4681	0	72102	
+2026-12-14	P041	fam.1	820	40	0	860	
+2026-12-14	P041	fam.1	216	25	0	241	
+2026-12-14	P041	fam.1	3607	564	0	4171	
+2026-12-14	P041	fam.1	5947	965	0	6912	
+2026-12-14	P041	fam.1	458	28	0	486	
+2026-12-14	P041	fam.1	404	48	0	452	
+2026-12-14	P041	fused.all	2298	218	112	2628	fused: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	fused.comp	70	6	8	84	AdjP in fused Mod-Head function (the same as before), with a complement; annotation treats as fused head
+2026-12-14	P041	fused.comp.prep	2	0	0	2	VERIFIER: fused slots annotated with a complement whose head is a preposition in that use; out of fused.comp
+2026-12-14	P041	fused.comp.prep.tierB	2	0	0	2	VERIFIER: fused.comp.prep, tier B (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	fused.comp.prepinv	0	0	0	0	fused slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	fused.comp.sel	1	0	0	1	fused.comp within the 487 construction-selected trees
+2026-12-14	P041	fused.comp.such_as	0	0	0	0	fused slots with a complement headed by such with an as-PP
+2026-12-14	P041	fused.comp.type.as	36	2	5	43	fused slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	fused.comp.type.clause_to	5	0	0	5	fused slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	fused.comp.type.pp	28	4	3	35	fused slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	fused.comp.type.than	1	0	0	1	fused slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	fused.gaponly	2	0	0	2	fused slots whose only complement is a gap
+2026-12-14	P041	fused.nocomp	2226	212	104	2542	fused Mod-Head, no complement
+2026-12-14	P041	fused.nocomp.sel	8	0	0	8	fused.nocomp within the 487 construction-selected trees
+2026-12-14	P041	hyph.attr.comp	20	0	1	21	probes hyph and vhyph: attributive hyphenated forms with an internal complement (hard-to-reach, larger-than-life, tough-on-crime, mad- as-hell), outside the with-complement totals; a lower bound
+2026-12-14	P041	margin.adjp_mod	122043	7133	6434	135610	margins/category-function.tsv: AdjP nodes in Mod function (node count, not slots), for reference
+2026-12-14	P041	nominal.comp	1576	81	70	1727	AdjPs with a complement inside a nominal: attributive clear + postpositive after noun + after pronoun
+2026-12-14	P041	other.all	1643	213	165	2021	other: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	other.comp	312	43	24	379	other functions with a complement: adjunct (Mod in VP or Clause), complement of a preposition other than as (while, though, if), modifier in a DP or AdjP, standalone fragment, prenucleus not linked to a predicative gap
+2026-12-14	P041	other.comp.other_than	1	2	1	4	other slots with a complement headed by other with a than-PP
+2026-12-14	P041	other.comp.prep	84	10	6	100	VERIFIER: other slots annotated with a complement whose head is a preposition in that use; out of other.comp
+2026-12-14	P041	other.comp.prep.tierA	79	10	5	94	VERIFIER: other.comp.prep, tier A (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	other.comp.prep.tierB	5	0	1	6	VERIFIER: other.comp.prep, tier B (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	other.comp.prepinv	1	0	0	1	other slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	other.comp.such_as	0	0	1	1	other slots with a complement headed by such with an as-PP
+2026-12-14	P041	other.comp.type.as	13	5	1	19	other slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.clause_other	32	9	2	43	other slots with a complement whose first complement is of type clause_other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.clause_to	23	7	4	34	other slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.np	1	1	3	5	other slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.other	1	0	0	1	other slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.pp	196	19	12	227	other slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.comp.type.than	46	2	2	50	other slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	other.gaponly	0	0	0	0	other slots whose only complement is a gap
+2026-12-14	P041	other.nocomp	1331	170	141	1642	other functions, no complement
+2026-12-14	P041	other.nocomp.sel	2	0	0	2	other.nocomp within the 487 construction-selected trees
+2026-12-14	P041	other_all.all	4253	455	294	5002	predet + fused + other, all
+2026-12-14	P041	other_all.comp	383	49	32	464	predet + fused + other, with complement
+2026-12-14	P041	other_all.nocomp	3870	406	262	4538	predet + fused + other, without complement
+2026-12-14	P041	post_noun.all	1898	93	95	2086	post_noun: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	post_noun.comp	1489	61	64	1614	AdjP slot with a complement in Mod function after the head of a Nom or NP whose head is a noun (postpositive); includes such as (post_noun.comp.such_as) and other than
+2026-12-14	P041	post_noun.comp.no_such_as	1058	46	41	1145	postpositive with a complement, without such as
+2026-12-14	P041	post_noun.comp.other_than	33	3	1	37	post_noun slots with a complement headed by other with a than-PP
+2026-12-14	P041	post_noun.comp.prep	60	6	3	69	VERIFIER: post_noun slots annotated with a complement whose head is a preposition in that use; out of post_noun.comp
+2026-12-14	P041	post_noun.comp.prep.tierA	24	2	2	28	VERIFIER: post_noun.comp.prep, tier A (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	post_noun.comp.prep.tierB	36	4	1	41	VERIFIER: post_noun.comp.prep, tier B (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	post_noun.comp.prepinv	14	2	0	16	post_noun slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	post_noun.comp.sel	14	0	0	14	post_noun.comp within the 487 construction-selected trees
+2026-12-14	P041	post_noun.comp.such_as	431	15	23	469	post_noun slots with a complement headed by such with an as-PP
+2026-12-14	P041	post_noun.comp.type.as	466	17	26	509	post_noun slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.clause_other	27	2	0	29	post_noun slots with a complement whose first complement is of type clause_other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.clause_to	90	7	1	98	post_noun slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.np	10	0	0	10	post_noun slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.other	5	0	0	5	post_noun slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.pp	785	29	30	844	post_noun slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.comp.type.than	106	6	7	119	post_noun slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_noun.gaponly	2	0	0	2	post_noun slots whose only complement is a gap
+2026-12-14	P041	post_noun.nocomp	407	32	31	470	postpositive after a noun head, no complement
+2026-12-14	P041	post_noun.nocomp.sel	2	0	0	2	post_noun.nocomp within the 487 construction-selected trees
+2026-12-14	P041	post_pron.all	258	73	39	370	post_pron: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	post_pron.comp	77	18	6	101	postpositive after a pronoun or fused determinative head (something, anyone, those): only the postpositive order is possible there, so these are outside the attributive/postpositive choice
+2026-12-14	P041	post_pron.comp.other_than	10	2	0	12	post_pron slots with a complement headed by other with a than-PP
+2026-12-14	P041	post_pron.comp.prep	0	1	0	1	VERIFIER: post_pron slots annotated with a complement whose head is a preposition in that use; out of post_pron.comp
+2026-12-14	P041	post_pron.comp.prep.tierA	0	1	0	1	VERIFIER: post_pron.comp.prep, tier A (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	post_pron.comp.prepinv	4	0	0	4	post_pron slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	post_pron.comp.sel	3	0	0	3	post_pron.comp within the 487 construction-selected trees
+2026-12-14	P041	post_pron.comp.such_as	2	0	0	2	post_pron slots with a complement headed by such with an as-PP
+2026-12-14	P041	post_pron.comp.type.as	4	2	1	7	post_pron slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.clause_other	2	1	0	3	post_pron slots with a complement whose first complement is of type clause_other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.clause_to	9	1	1	11	post_pron slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.np	1	0	0	1	post_pron slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.other	1	0	0	1	post_pron slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.pp	38	10	4	52	post_pron slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.comp.type.than	22	4	0	26	post_pron slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	post_pron.gaponly	0	0	0	0	post_pron slots whose only complement is a gap
+2026-12-14	P041	post_pron.nocomp	181	55	33	269	postpositive after a pronoun or fused determinative head, no complement
+2026-12-14	P041	post_pron.nocomp.sel	2	0	0	2	post_pron.nocomp within the 487 construction-selected trees
+2026-12-14	P041	pred.all	16872	2439	1486	20797	pred: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	pred.comp	6457	879	536	7872	predicative complement: PredComp anywhere, AdjP in Comp of a VP, AdjP complement of as (marked predicative, editorial decision, 15 Dec), fronted AdjP whose gap is predicative
+2026-12-14	P041	pred.comp.other_than	1	0	0	1	pred slots with a complement headed by other with a than-PP
+2026-12-14	P041	pred.comp.prep	218	17	15	250	VERIFIER: pred slots annotated with a complement whose head is a preposition in that use; out of pred.comp
+2026-12-14	P041	pred.comp.prep.tierA	81	4	3	88	VERIFIER: pred.comp.prep, tier A (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	pred.comp.prep.tierB	137	13	12	162	VERIFIER: pred.comp.prep, tier B (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	pred.comp.prepinv	111	9	4	124	pred slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	pred.comp.sel	67	0	0	67	pred.comp within the 487 construction-selected trees
+2026-12-14	P041	pred.comp.such_as	0	0	0	0	pred slots with a complement headed by such with an as-PP
+2026-12-14	P041	pred.comp.type.as	243	26	18	287	pred slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.clause_other	411	140	62	613	pred slots with a complement whose first complement is of type clause_other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.clause_to	1526	247	140	1913	pred slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.np	43	8	2	53	pred slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.other	67	6	11	84	pred slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.pp	3556	405	262	4223	pred slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.comp.type.than	611	47	41	699	pred slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	pred.gaponly	52	3	6	61	pred slots whose only complement is a gap
+2026-12-14	P041	pred.nocomp	10363	1557	944	12864	predicative, no complement
+2026-12-14	P041	pred.nocomp.sel	79	0	0	79	pred.nocomp within the 487 construction-selected trees
+2026-12-14	P041	predet.all	314	24	17	355	predet: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	predet.comp	1	0	0	1	AdjP in Mod in an NP before the head (external modifier or predeterminer position, such a, how big a)
+2026-12-14	P041	predet.comp.prepinv	0	0	0	0	predet slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	predet.comp.such_as	0	0	0	0	predet slots with a complement headed by such with an as-PP
+2026-12-14	P041	predet.comp.type.than	1	0	0	1	predet slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	predet.gaponly	0	0	0	0	predet slots whose only complement is a gap
+2026-12-14	P041	predet.nocomp	313	24	17	354	predeterminer position, no complement
+2026-12-14	P041	prep.comp	402	35	26	463	VERIFIER: slots annotated as AdjPs with a complement whose head is a preposition in that use (recode.tsv decision P: causal due, close/near/far/prior/contrary/subsequent and similar with a PP, effective with a date, exclusive of, short of meaning except); out of every AdjP cell
+2026-12-14	P041	prep.comp.tierA	207	17	12	236	VERIFIER: prep.comp settled by the book text alone: causal due (Ch. 7 7.1) or a use with no predicand (Ch. 7 2.2)
+2026-12-14	P041	prep.comp.tierB	195	18	14	227	VERIFIER: prep.comp resting on CGEL ch. 7 2.2 as well: postpositive, predicative, and supplementary uses with a predicand
+2026-12-14	P041	prepinv.comp	139	12	4	155	complement-bearing AdjP slots whose head adjective is in the book's ch. 7 §7.1 preposition inventory (due, close, prior, previous, subsequent, according, regardless, next, near, far, short, opposite, unlike ...); the ones read as prepositions are out of the AdjP counts (prep.comp), see recode.tsv
+2026-12-14	P041	probe.hyph.hyph_attr	17	0	1	18	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.hyph.not	123	1	5	129	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.hyph.read	140	1	6	147	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.infrx.counted_elsewhere	30	10	7	47	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.infrx.not	44	6	3	53	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.infrx.read	74	16	10	100	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.miss_attr	2	0	0	2	probe finds: attributive AdjP with a complement that the annotation put elsewhere
+2026-12-14	P041	probe.miss_attr.from_other	2	0	0	2	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.modpp.complement_as_mod	1	0	0	1	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.modpp.equivocal	3	1	0	4	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.modpp.not	153	13	7	173	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.modpp.read	157	14	7	178	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.pairs.equivocal	3	0	0	3	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.pairs.not	9	2	0	11	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.pairs.participle	76	3	4	83	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.pairs.read	88	5	4	97	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.prehead.not	51	5	2	58	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.prehead.read	53	5	2	60	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.prehead.supp_prenominal	2	0	0	2	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.counted_elsewhere	41	4	1	46	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.miss_attr	2	0	0	2	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.not	19	2	4	25	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.read	71	6	5	82	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.split	8	0	0	8	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.thanrx.supp_prenominal	1	0	0	1	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.vhyph.hyph_attr	3	0	0	3	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	probe.vhyph.read	3	0	0	3	recall probe from probe.tsv: tokens with this verdict
+2026-12-14	P041	such_as.comp	851	24	45	920	complement-bearing AdjP slots headed by such with an as-PP, all functions
+2026-12-14	P041	supp.all	1601	114	105	1820	supp: all slots (comp + nocomp + gaponly)
+2026-12-14	P041	supp.comp	878	46	43	967	AdjP slot in Supplement function, with a complement
+2026-12-14	P041	supp.comp.other_than	4	1	0	5	supp slots with a complement headed by other with a than-PP
+2026-12-14	P041	supp.comp.prep	38	1	2	41	VERIFIER: supp slots annotated with a complement whose head is a preposition in that use; out of supp.comp
+2026-12-14	P041	supp.comp.prep.tierA	23	0	2	25	VERIFIER: supp.comp.prep, tier A (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	supp.comp.prep.tierB	15	1	0	16	VERIFIER: supp.comp.prep, tier B (see prep.comp.tierA, prep.comp.tierB)
+2026-12-14	P041	supp.comp.prepinv	9	0	0	9	supp slots with a complement whose head is in the ch. 7 §7.1 preposition inventory
+2026-12-14	P041	supp.comp.sel	6	0	0	6	supp.comp within the 487 construction-selected trees
+2026-12-14	P041	supp.comp.such_as	418	9	21	448	supp slots with a complement headed by such with an as-PP
+2026-12-14	P041	supp.comp.type.as	436	12	22	470	supp slots with a complement whose first complement is of type as (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.clause_other	19	1	0	20	supp slots with a complement whose first complement is of type clause_other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.clause_to	62	4	5	71	supp slots with a complement whose first complement is of type clause_to (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.np	6	1	1	8	supp slots with a complement whose first complement is of type np (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.other	4	1	0	5	supp slots with a complement whose first complement is of type other (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.pp	320	20	15	355	supp slots with a complement whose first complement is of type pp (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.comp.type.than	31	7	0	38	supp slots with a complement whose first complement is of type than (than, as, pp, clause_to, clause_other, np, other)
+2026-12-14	P041	supp.gaponly	0	0	0	0	supp slots whose only complement is a gap
+2026-12-14	P041	supp.nocomp	723	68	62	853	supplement, no complement
+2026-12-14	P041	supp.nocomp.sel	7	0	0	7	supp.nocomp within the 487 construction-selected trees
+2026-12-14	P041	trees	77833	9243	6899	93975	trees in the bank (margin, counts/patterns/margins/trees.tsv)

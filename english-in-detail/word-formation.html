@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -705,6 +709,23 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p>Replacing a nominal by a verb can also change what information the writer supplies. <em>The permits were validated</em> gives the result in a passive clause. <em>The front-desk staff validated the permits</em> states who did the work. <em>Permit validation took an hour</em> gives the duration of an event whose participants can be left implicit. If the report is about the time spent by a particular team, the last wording may need <em>by the front-desk staff</em> or a separate attribution earlier. <a href="noun-phrases.html#np-complement-licensing">Chapter 5, valency within the nominal</a> · <a href="grammar-and-rhetoric.html#reference-perspective-and-agency">Chapter 21, agency</a></p>
 <p><strong>Sources.</strong> The numbered examples and reports are constructed. CGEL ch.&nbsp;19 covers productivity, minor formation processes, conversion, compounding and derivational families. Historical examples in §5 follow the types documented there.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {

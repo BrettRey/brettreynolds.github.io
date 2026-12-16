@@ -1,0 +1,434 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P001	trees	77833	9243	6899	93975	trees in the cache (tb.py), by source; CGELBank-derived trees left out; asserted equal to margins/trees.tsv
+2026-12-14	P001	words	1559144	150345	114877	1824366	word nodes (nodes with text; punctuation sits on words, and a multiword P such as 'as to' is one node), by source; asserted equal to margins/trees.tsv words
+2026-12-14	P001	fam.1.trees	42922	6020	0	48942	trees drafted by model family fam.1 (neutral key; families are not named in published files); asserted equal to margins/models.tsv
+2026-12-14	P001	fam.1.words	859217	99202	0	958419	word nodes in trees drafted by family fam.1
+2026-12-14	P001	fam.2.trees	34911	3223	6899	45033	trees drafted by model family fam.2 (neutral key; families are not named in published files); asserted equal to margins/models.tsv
+2026-12-14	P001	fam.2.words	699927	51143	114877	865947	word nodes in trees drafted by family fam.2
+2026-12-14	P001	families	2	2	1	2	distinct drafting model families with trees in the source; total = distinct families overall (not a sum)
+2026-12-14	P001	unreviewed	77832	9241	6892	93965	trees whose review_status is 'unreviewed'
+2026-12-14	P001	adjudicated	1	2	7	10	trees whose review_status is 'user-adjudicated <point>', a ruling by hand on the named point (coordination scope, quotation scope, false start and the like); listed in hits.tsv
+2026-12-14	P001	check.raw.trees	77833	9243	6899	93975	route B: '# sent_id' blocks in RUN/data/trees.cgel by '# source_corpus' (file sha256 2b871829...)
+2026-12-14	P001	check.raw.words	1559144	150345	114877	1824366	route B: ':t "..."' word attributes in those blocks
+2026-12-14	P001	check.raw.fam.1.trees	42922	6020	0	48942	route B: '# model' in family fam.1
+2026-12-14	P001	check.raw.fam.2.trees	34911	3223	6899	45033	route B: '# model' in family fam.2
+2026-12-14	P001	check.raw.unreviewed	77832	9241	6892	93965	route B: '# review_status = unreviewed'
+2026-12-14	P001	check.raw.adjudicated	1	2	7	10	route B: any other '# review_status' value
+2026-12-14	P001	check.raw.human_correction	0	2	0	2	route B: trees with a '# human_correction' line (a correction of one point by the author); their review_status is still 'unreviewed'; listed in hits.tsv
+2026-12-14	P001	check.raw.selection.recorded	2922	0	0	2922	route B: trees with any '# selection' line; all are in one OANC drafting batch of 14 December; no other tree records how it was selected
+2026-12-14	P001	check.raw.selection.random	2435	0	0	2435	route B: '# selection = random'
+2026-12-14	P001	check.raw.selection.construction	487	0	0	487	route B: '# selection = construction:<name>/string-rule', trees chosen because a string rule matched one of the named constructions; listed in hits.tsv
+2026-12-14	P001	check.raw.selection.kinds	10	0	0	10	route B: distinct construction names in those selection lines (comparative, coordination, delayed_argument, fronted_subject, infinitival_relative, marked_predicative, numerative, paired_remnants, relative, stranded_p)
+2026-12-14	P001	check.raw.dup.text	0	0	0	0	route B: trees whose '# text' repeats an earlier tree's text in the same source (repeats beyond the first)
+2026-12-14	P001	check.raw.dup.source_id	0	0	0	0	route B: trees whose (source_id, source_file) repeats an earlier tree's in the same source
+2026-12-14	P001	check.mismatch	0	0	0	0	trees where cache and raw disagree on id, source, model, review_status or word count, plus raw OANC/EWT/GUM trees missing from the cache (asserted zero)
+2026-12-14	P001	check.raw.cgelbank.trees	0	0	0	235	route B: CGELBank-derived trees in trees.cgel, left out of every count (total column only)
+2026-12-14	P001	check.raw.all.trees	77833	9243	6899	94210	route B: all trees in trees.cgel; the total column includes the CGELBank-derived trees
+2026-12-14	P002	census.fused_genitive	8455	534	417	9406	word token ending in 's/’s left whole (genitive, or it's/who's for its/whose), not a verb
+2026-12-14	P002	census.fused_lets	4	1	0	5	let's/let’s left whole as one verb token
+2026-12-14	P002	census.hasnt	36	5	2	43	hasn't as one word token (outside the universe)
+2026-12-14	P002	census.isnt	124	22	20	166	isn't as one word token (outside the universe)
+2026-12-14	P002	census.s_bare_verb	4	61	1	66	word token s split off an apostrophe-less its (its an all round good place) and labelled V_aux
+2026-12-14	P002	census.s_split_other	3	0	0	3	word token 's split off and labelled otherwise (D), annotation errors
+2026-12-14	P002	census.s_split_us	64	8	37	109	word token 's split off let and labelled N_pro (us in let's)
+2026-12-14	P002	census.s_split_verb	1489	303	604	2396	word token 's or ’s split off its host and labelled V or V_aux (a verb)
+2026-12-14	P002	census.trees	77833	9243	6899	93975	trees in the cache
+2026-12-14	P002	check.excl.fixed.that_is.correct	93	1	3	97	tokens of excl.fixed.that_is read and judged correct
+2026-12-14	P002	check.excl.fixed.that_is.read	97	1	3	101	tokens of excl.fixed.that_is read against their sentence
+2026-12-14	P002	check.excl.fixed.that_is.wrong	4	0	0	4	tokens of excl.fixed.that_is read and judged wrong
+2026-12-14	P002	check.excl.nohost.correct	16	4	0	20	tokens of excl.nohost read and judged correct
+2026-12-14	P002	check.excl.nohost.read	16	4	0	20	tokens of excl.nohost read against their sentence
+2026-12-14	P002	check.excl.open.correct	32	5	2	39	tokens of excl.open read and judged correct
+2026-12-14	P002	check.excl.open.read	32	5	2	39	tokens of excl.open read against their sentence
+2026-12-14	P002	check.excl.punct.correct	20	0	0	20	tokens of excl.punct read and judged correct
+2026-12-14	P002	check.excl.punct.read	20	0	0	20	tokens of excl.punct read against their sentence
+2026-12-14	P002	check.excl.sibilant.correct	16	2	2	20	tokens of excl.sibilant read and judged correct
+2026-12-14	P002	check.excl.sibilant.read	16	2	2	20	tokens of excl.sibilant read against their sentence
+2026-12-14	P002	check.excl.stranded.correct	12	2	5	19	tokens of excl.stranded read and judged correct
+2026-12-14	P002	check.excl.stranded.equivocal	1	0	0	1	tokens of excl.stranded read and judged equivocal
+2026-12-14	P002	check.excl.stranded.read	13	2	5	20	tokens of excl.stranded read against their sentence
+2026-12-14	P002	check.lemma_agree	1489	362	579	2430	reduced tokens whose tree lemma (be/have) agrees / disagrees with the verb assigned by the book's analysis or by reading
+2026-12-14	P002	check.lemma_agree.fam.2	603	145	579	1327	as check.lemma_agree/disagree, trees drafted by the fam.2 family
+2026-12-14	P002	check.lemma_agree.fam.1	886	217	0	1103	as check.lemma_agree/disagree, trees drafted by the fam.1 family
+2026-12-14	P002	check.lemma_disagree	0	0	1	1	reduced tokens whose tree lemma (be/have) agrees / disagrees with the verb assigned by the book's analysis or by reading
+2026-12-14	P002	check.lemma_disagree.fam.2	0	0	1	1	as check.lemma_agree/disagree, trees drafted by the fam.2 family
+2026-12-14	P002	check.lex.has.full.correct	15	2	3	20	tokens of lex.has.full read and judged correct
+2026-12-14	P002	check.lex.has.full.read	15	2	3	20	tokens of lex.has.full read against their sentence
+2026-12-14	P002	check.opp.eq.red.correct	2	1	2	5	tokens of opp.eq.red read and judged correct
+2026-12-14	P002	check.opp.eq.red.read	2	1	2	5	tokens of opp.eq.red read against their sentence
+2026-12-14	P002	check.opp.has.been.correct	19	0	1	20	tokens of opp.has.been read and judged correct
+2026-12-14	P002	check.opp.has.been.full.correct	19	0	1	20	tokens of opp.has.been.full read and judged correct
+2026-12-14	P002	check.opp.has.been.full.read	19	0	1	20	tokens of opp.has.been.full read against their sentence
+2026-12-14	P002	check.opp.has.been.read	19	0	1	20	tokens of opp.has.been read against their sentence
+2026-12-14	P002	check.opp.has.been.red.correct	26	7	13	46	tokens of opp.has.been.red read and judged correct
+2026-12-14	P002	check.opp.has.been.red.read	26	7	13	46	tokens of opp.has.been.red read against their sentence
+2026-12-14	P002	check.opp.has.correct	17	1	2	20	tokens of opp.has read and judged correct
+2026-12-14	P002	check.opp.has.fronted.correct	2	1	0	3	tokens of opp.has.fronted read and judged correct
+2026-12-14	P002	check.opp.has.fronted.equivocal	0	1	0	1	tokens of opp.has.fronted read and judged equivocal
+2026-12-14	P002	check.opp.has.fronted.full.correct	2	1	0	3	tokens of opp.has.fronted.full read and judged correct
+2026-12-14	P002	check.opp.has.fronted.full.equivocal	0	1	0	1	tokens of opp.has.fronted.full read and judged equivocal
+2026-12-14	P002	check.opp.has.fronted.full.read	2	2	0	4	tokens of opp.has.fronted.full read against their sentence
+2026-12-14	P002	check.opp.has.fronted.read	2	2	0	4	tokens of opp.has.fronted read against their sentence
+2026-12-14	P002	check.opp.has.full.correct	17	1	2	20	tokens of opp.has.full read and judged correct
+2026-12-14	P002	check.opp.has.full.read	17	1	2	20	tokens of opp.has.full read against their sentence
+2026-12-14	P002	check.opp.has.got.correct	14	5	10	29	tokens of opp.has.got read and judged correct
+2026-12-14	P002	check.opp.has.got.full.correct	4	2	0	6	tokens of opp.has.got.full read and judged correct
+2026-12-14	P002	check.opp.has.got.full.read	4	2	0	6	tokens of opp.has.got.full read against their sentence
+2026-12-14	P002	check.opp.has.got.read	14	5	10	29	tokens of opp.has.got read against their sentence
+2026-12-14	P002	check.opp.has.got.red.correct	10	3	10	23	tokens of opp.has.got.red read and judged correct
+2026-12-14	P002	check.opp.has.got.red.read	10	3	10	23	tokens of opp.has.got.red read against their sentence
+2026-12-14	P002	check.opp.has.host.he_she.correct	15	3	2	20	tokens of opp.has.host.he_she read and judged correct
+2026-12-14	P002	check.opp.has.host.he_she.read	15	3	2	20	tokens of opp.has.host.he_she read against their sentence
+2026-12-14	P002	check.opp.has.host.he_she.red.correct	29	10	10	49	tokens of opp.has.host.he_she.red read and judged correct
+2026-12-14	P002	check.opp.has.host.he_she.red.read	29	10	10	49	tokens of opp.has.host.he_she.red read against their sentence
+2026-12-14	P002	check.opp.has.host.it.correct	20	0	0	20	tokens of opp.has.host.it read and judged correct
+2026-12-14	P002	check.opp.has.host.it.read	20	0	0	20	tokens of opp.has.host.it read against their sentence
+2026-12-14	P002	check.opp.has.host.it.red.correct	18	5	11	34	tokens of opp.has.host.it.red read and judged correct
+2026-12-14	P002	check.opp.has.host.it.red.read	18	5	11	34	tokens of opp.has.host.it.red read against their sentence
+2026-12-14	P002	check.opp.has.host.other.correct	17	1	2	20	tokens of opp.has.host.other read and judged correct
+2026-12-14	P002	check.opp.has.host.other.read	17	1	2	20	tokens of opp.has.host.other read against their sentence
+2026-12-14	P002	check.opp.has.host.other.red.correct	3	2	4	9	tokens of opp.has.host.other.red read and judged correct
+2026-12-14	P002	check.opp.has.host.other.red.read	3	2	4	9	tokens of opp.has.host.other.red read against their sentence
+2026-12-14	P002	check.opp.has.host.that.correct	19	1	0	20	tokens of opp.has.host.that read and judged correct
+2026-12-14	P002	check.opp.has.host.that.read	19	1	0	20	tokens of opp.has.host.that read against their sentence
+2026-12-14	P002	check.opp.has.host.that.red.correct	2	0	3	5	tokens of opp.has.host.that.red read and judged correct
+2026-12-14	P002	check.opp.has.host.that.red.read	2	0	3	5	tokens of opp.has.host.that.red read against their sentence
+2026-12-14	P002	check.opp.has.host.there.correct	35	4	7	46	tokens of opp.has.host.there read and judged correct
+2026-12-14	P002	check.opp.has.host.there.read	35	4	7	46	tokens of opp.has.host.there read against their sentence
+2026-12-14	P002	check.opp.has.host.there.red.correct	3	0	3	6	tokens of opp.has.host.there.red read and judged correct
+2026-12-14	P002	check.opp.has.host.there.red.read	3	0	3	6	tokens of opp.has.host.there.red read against their sentence
+2026-12-14	P002	check.opp.has.host.wh_here.correct	15	1	4	20	tokens of opp.has.host.wh_here read and judged correct
+2026-12-14	P002	check.opp.has.host.wh_here.read	15	1	4	20	tokens of opp.has.host.wh_here read against their sentence
+2026-12-14	P002	check.opp.has.host.wh_here.red.correct	5	0	2	7	tokens of opp.has.host.wh_here.red read and judged correct
+2026-12-14	P002	check.opp.has.host.wh_here.red.read	5	0	2	7	tokens of opp.has.host.wh_here.red read against their sentence
+2026-12-14	P002	check.opp.has.ppt.correct	17	2	1	20	tokens of opp.has.ppt read and judged correct
+2026-12-14	P002	check.opp.has.ppt.full.correct	17	2	1	20	tokens of opp.has.ppt.full read and judged correct
+2026-12-14	P002	check.opp.has.ppt.full.read	17	2	1	20	tokens of opp.has.ppt.full read against their sentence
+2026-12-14	P002	check.opp.has.ppt.read	17	2	1	20	tokens of opp.has.ppt read against their sentence
+2026-12-14	P002	check.opp.has.ppt.red.correct	24	7	10	41	tokens of opp.has.ppt.red read and judged correct
+2026-12-14	P002	check.opp.has.ppt.red.read	24	7	10	41	tokens of opp.has.ppt.red read against their sentence
+2026-12-14	P002	check.opp.has.read	17	1	2	20	tokens of opp.has read against their sentence
+2026-12-14	P002	check.opp.has.red.correct	12	0	8	20	tokens of opp.has.red read and judged correct
+2026-12-14	P002	check.opp.has.red.read	12	0	8	20	tokens of opp.has.red read against their sentence
+2026-12-14	P002	check.opp.has.spk.correct	0	0	20	20	tokens of opp.has.spk read and judged correct
+2026-12-14	P002	check.opp.has.spk.read	0	0	20	20	tokens of opp.has.spk read against their sentence
+2026-12-14	P002	check.opp.has.spk.red.correct	0	0	28	28	tokens of opp.has.spk.red read and judged correct
+2026-12-14	P002	check.opp.has.spk.red.read	0	0	28	28	tokens of opp.has.spk.red read against their sentence
+2026-12-14	P002	check.opp.has.wrt.correct	17	1	2	20	tokens of opp.has.wrt read and judged correct
+2026-12-14	P002	check.opp.has.wrt.read	17	1	2	20	tokens of opp.has.wrt read against their sentence
+2026-12-14	P002	check.opp.has.wrt.red.correct	15	2	3	20	tokens of opp.has.wrt.red read and judged correct
+2026-12-14	P002	check.opp.has.wrt.red.read	15	2	3	20	tokens of opp.has.wrt.red read against their sentence
+2026-12-14	P002	check.opp.is.adjp.correct	13	3	4	20	tokens of opp.is.adjp read and judged correct
+2026-12-14	P002	check.opp.is.adjp.full.correct	15	2	3	20	tokens of opp.is.adjp.full read and judged correct
+2026-12-14	P002	check.opp.is.adjp.full.read	15	2	3	20	tokens of opp.is.adjp.full read against their sentence
+2026-12-14	P002	check.opp.is.adjp.read	13	3	4	20	tokens of opp.is.adjp read against their sentence
+2026-12-14	P002	check.opp.is.adjp.red.correct	13	3	4	20	tokens of opp.is.adjp.red read and judged correct
+2026-12-14	P002	check.opp.is.adjp.red.read	13	3	4	20	tokens of opp.is.adjp.red read against their sentence
+2026-12-14	P002	check.opp.is.correct	13	4	3	20	tokens of opp.is read and judged correct
+2026-12-14	P002	check.opp.is.fronted.correct	16	3	1	20	tokens of opp.is.fronted read and judged correct
+2026-12-14	P002	check.opp.is.fronted.full.correct	14	5	1	20	tokens of opp.is.fronted.full read and judged correct
+2026-12-14	P002	check.opp.is.fronted.full.read	14	5	1	20	tokens of opp.is.fronted.full read against their sentence
+2026-12-14	P002	check.opp.is.fronted.read	16	3	1	20	tokens of opp.is.fronted read against their sentence
+2026-12-14	P002	check.opp.is.fronted.red.correct	11	6	3	20	tokens of opp.is.fronted.red read and judged correct
+2026-12-14	P002	check.opp.is.fronted.red.read	11	6	3	20	tokens of opp.is.fronted.red read against their sentence
+2026-12-14	P002	check.opp.is.full.correct	14	4	2	20	tokens of opp.is.full read and judged correct
+2026-12-14	P002	check.opp.is.full.read	14	4	2	20	tokens of opp.is.full read against their sentence
+2026-12-14	P002	check.opp.is.ger.correct	13	5	2	20	tokens of opp.is.ger read and judged correct
+2026-12-14	P002	check.opp.is.ger.full.correct	13	5	2	20	tokens of opp.is.ger.full read and judged correct
+2026-12-14	P002	check.opp.is.ger.full.read	13	5	2	20	tokens of opp.is.ger.full read against their sentence
+2026-12-14	P002	check.opp.is.ger.read	13	5	2	20	tokens of opp.is.ger read against their sentence
+2026-12-14	P002	check.opp.is.ger.red.correct	11	5	4	20	tokens of opp.is.ger.red read and judged correct
+2026-12-14	P002	check.opp.is.ger.red.read	11	5	4	20	tokens of opp.is.ger.red read against their sentence
+2026-12-14	P002	check.opp.is.host.he_she.correct	14	5	1	20	tokens of opp.is.host.he_she read and judged correct
+2026-12-14	P002	check.opp.is.host.he_she.read	14	5	1	20	tokens of opp.is.host.he_she read against their sentence
+2026-12-14	P002	check.opp.is.host.he_she.red.correct	15	3	2	20	tokens of opp.is.host.he_she.red read and judged correct
+2026-12-14	P002	check.opp.is.host.he_she.red.read	15	3	2	20	tokens of opp.is.host.he_she.red read against their sentence
+2026-12-14	P002	check.opp.is.host.it.correct	13	4	3	20	tokens of opp.is.host.it read and judged correct
+2026-12-14	P002	check.opp.is.host.it.read	13	4	3	20	tokens of opp.is.host.it read against their sentence
+2026-12-14	P002	check.opp.is.host.it.red.correct	12	5	3	20	tokens of opp.is.host.it.red read and judged correct
+2026-12-14	P002	check.opp.is.host.it.red.read	12	5	3	20	tokens of opp.is.host.it.red read against their sentence
+2026-12-14	P002	check.opp.is.host.other.correct	14	5	1	20	tokens of opp.is.host.other read and judged correct
+2026-12-14	P002	check.opp.is.host.other.read	14	5	1	20	tokens of opp.is.host.other read against their sentence
+2026-12-14	P002	check.opp.is.host.other.red.correct	13	3	4	20	tokens of opp.is.host.other.red read and judged correct
+2026-12-14	P002	check.opp.is.host.other.red.read	13	3	4	20	tokens of opp.is.host.other.red read against their sentence
+2026-12-14	P002	check.opp.is.host.that.correct	14	4	1	19	tokens of opp.is.host.that read and judged correct
+2026-12-14	P002	check.opp.is.host.that.equivocal	1	0	0	1	tokens of opp.is.host.that read and judged equivocal
+2026-12-14	P002	check.opp.is.host.that.read	15	4	1	20	tokens of opp.is.host.that read against their sentence
+2026-12-14	P002	check.opp.is.host.that.red.correct	9	3	8	20	tokens of opp.is.host.that.red read and judged correct
+2026-12-14	P002	check.opp.is.host.that.red.read	9	3	8	20	tokens of opp.is.host.that.red read against their sentence
+2026-12-14	P002	check.opp.is.host.there.correct	16	3	1	20	tokens of opp.is.host.there read and judged correct
+2026-12-14	P002	check.opp.is.host.there.read	16	3	1	20	tokens of opp.is.host.there read against their sentence
+2026-12-14	P002	check.opp.is.host.there.red.correct	16	1	3	20	tokens of opp.is.host.there.red read and judged correct
+2026-12-14	P002	check.opp.is.host.there.red.read	16	1	3	20	tokens of opp.is.host.there.red read against their sentence
+2026-12-14	P002	check.opp.is.host.wh_here.correct	15	2	3	20	tokens of opp.is.host.wh_here read and judged correct
+2026-12-14	P002	check.opp.is.host.wh_here.read	15	2	3	20	tokens of opp.is.host.wh_here read against their sentence
+2026-12-14	P002	check.opp.is.host.wh_here.red.correct	15	1	4	20	tokens of opp.is.host.wh_here.red read and judged correct
+2026-12-14	P002	check.opp.is.host.wh_here.red.read	15	1	4	20	tokens of opp.is.host.wh_here.red read against their sentence
+2026-12-14	P002	check.opp.is.np_disp.correct	17	2	1	20	tokens of opp.is.np_disp read and judged correct
+2026-12-14	P002	check.opp.is.np_disp.full.correct	18	2	0	20	tokens of opp.is.np_disp.full read and judged correct
+2026-12-14	P002	check.opp.is.np_disp.full.read	18	2	0	20	tokens of opp.is.np_disp.full read against their sentence
+2026-12-14	P002	check.opp.is.np_disp.read	17	2	1	20	tokens of opp.is.np_disp read against their sentence
+2026-12-14	P002	check.opp.is.np_disp.red.correct	17	1	2	20	tokens of opp.is.np_disp.red read and judged correct
+2026-12-14	P002	check.opp.is.np_disp.red.read	17	1	2	20	tokens of opp.is.np_disp.red read against their sentence
+2026-12-14	P002	check.opp.is.np_pred.correct	13	6	1	20	tokens of opp.is.np_pred read and judged correct
+2026-12-14	P002	check.opp.is.np_pred.full.correct	14	6	0	20	tokens of opp.is.np_pred.full read and judged correct
+2026-12-14	P002	check.opp.is.np_pred.full.not-eligible	1	0	0	1	tokens of opp.is.np_pred.full read and judged not-eligible
+2026-12-14	P002	check.opp.is.np_pred.full.read	15	6	0	21	tokens of opp.is.np_pred.full read against their sentence
+2026-12-14	P002	check.opp.is.np_pred.read	13	6	1	20	tokens of opp.is.np_pred read against their sentence
+2026-12-14	P002	check.opp.is.np_pred.red.correct	12	4	4	20	tokens of opp.is.np_pred.red read and judged correct
+2026-12-14	P002	check.opp.is.np_pred.red.read	12	4	4	20	tokens of opp.is.np_pred.red read against their sentence
+2026-12-14	P002	check.opp.is.other.correct	16	4	0	20	tokens of opp.is.other read and judged correct
+2026-12-14	P002	check.opp.is.other.full.correct	16	4	0	20	tokens of opp.is.other.full read and judged correct
+2026-12-14	P002	check.opp.is.other.full.read	16	4	0	20	tokens of opp.is.other.full read against their sentence
+2026-12-14	P002	check.opp.is.other.read	16	4	0	20	tokens of opp.is.other read against their sentence
+2026-12-14	P002	check.opp.is.other.red.correct	13	2	5	20	tokens of opp.is.other.red read and judged correct
+2026-12-14	P002	check.opp.is.other.red.read	13	2	5	20	tokens of opp.is.other.red read against their sentence
+2026-12-14	P002	check.opp.is.pp.correct	16	0	3	19	tokens of opp.is.pp read and judged correct
+2026-12-14	P002	check.opp.is.pp.equivocal	0	1	0	1	tokens of opp.is.pp read and judged equivocal
+2026-12-14	P002	check.opp.is.pp.full.correct	16	0	3	19	tokens of opp.is.pp.full read and judged correct
+2026-12-14	P002	check.opp.is.pp.full.equivocal	0	1	0	1	tokens of opp.is.pp.full read and judged equivocal
+2026-12-14	P002	check.opp.is.pp.full.read	16	1	3	20	tokens of opp.is.pp.full read against their sentence
+2026-12-14	P002	check.opp.is.pp.read	16	1	3	20	tokens of opp.is.pp read against their sentence
+2026-12-14	P002	check.opp.is.pp.red.correct	10	3	7	20	tokens of opp.is.pp.red read and judged correct
+2026-12-14	P002	check.opp.is.pp.red.read	10	3	7	20	tokens of opp.is.pp.red read against their sentence
+2026-12-14	P002	check.opp.is.ppt.correct	19	0	1	20	tokens of opp.is.ppt read and judged correct
+2026-12-14	P002	check.opp.is.ppt.full.correct	19	0	1	20	tokens of opp.is.ppt.full read and judged correct
+2026-12-14	P002	check.opp.is.ppt.full.read	19	0	1	20	tokens of opp.is.ppt.full read against their sentence
+2026-12-14	P002	check.opp.is.ppt.read	19	0	1	20	tokens of opp.is.ppt read against their sentence
+2026-12-14	P002	check.opp.is.ppt.red.correct	14	2	4	20	tokens of opp.is.ppt.red read and judged correct
+2026-12-14	P002	check.opp.is.ppt.red.read	14	2	4	20	tokens of opp.is.ppt.red read against their sentence
+2026-12-14	P002	check.opp.is.read	13	4	3	20	tokens of opp.is read against their sentence
+2026-12-14	P002	check.opp.is.red.correct	11	5	4	20	tokens of opp.is.red read and judged correct
+2026-12-14	P002	check.opp.is.red.read	11	5	4	20	tokens of opp.is.red read against their sentence
+2026-12-14	P002	check.opp.is.spk.correct	0	0	20	20	tokens of opp.is.spk read and judged correct
+2026-12-14	P002	check.opp.is.spk.read	0	0	20	20	tokens of opp.is.spk read against their sentence
+2026-12-14	P002	check.opp.is.spk.red.correct	0	0	20	20	tokens of opp.is.spk.red read and judged correct
+2026-12-14	P002	check.opp.is.spk.red.read	0	0	20	20	tokens of opp.is.spk.red read against their sentence
+2026-12-14	P002	check.opp.is.wrt.correct	16	4	0	20	tokens of opp.is.wrt read and judged correct
+2026-12-14	P002	check.opp.is.wrt.read	16	4	0	20	tokens of opp.is.wrt read against their sentence
+2026-12-14	P002	check.opp.is.wrt.red.correct	14	5	1	20	tokens of opp.is.wrt.red read and judged correct
+2026-12-14	P002	check.opp.is.wrt.red.read	14	5	1	20	tokens of opp.is.wrt.red read against their sentence
+2026-12-14	P002	check.opp.red_any.correct	11	5	4	20	tokens of opp.red_any read and judged correct
+2026-12-14	P002	check.opp.red_any.read	11	5	4	20	tokens of opp.red_any read against their sentence
+2026-12-14	P002	check.ppt_lemma_agree	91	19	38	148	reduced tokens before another past-participle form, read in full: tree lemma agrees/disagrees with the reading
+2026-12-14	P002	check.ppt_lemma_agree.fam.2	41	6	38	85	reduced tokens before another past-participle form, tree lemma agrees/disagrees with the reading, fam.2 family
+2026-12-14	P002	check.ppt_lemma_agree.fam.1	50	13	0	63	reduced tokens before another past-participle form, tree lemma agrees/disagrees with the reading, fam.1 family
+2026-12-14	P002	check.red.bare_s.correct	2	18	0	20	tokens of red.bare_s read and judged correct
+2026-12-14	P002	check.red.bare_s.read	2	18	0	20	tokens of red.bare_s read against their sentence
+2026-12-14	P002	check.red.been.correct	26	7	13	46	tokens of red.been read and judged correct
+2026-12-14	P002	check.red.been.read	26	7	13	46	tokens of red.been read against their sentence
+2026-12-14	P002	check.red.false_start.correct	2	1	23	26	tokens of red.false_start read and judged correct
+2026-12-14	P002	check.red.false_start.read	2	1	23	26	tokens of red.false_start read against their sentence
+2026-12-14	P002	check.red.fronted.correct	32	16	5	53	tokens of red.fronted read and judged correct
+2026-12-14	P002	check.red.fronted.read	32	16	5	53	tokens of red.fronted read against their sentence
+2026-12-14	P002	check.red.got.correct	10	3	10	23	tokens of red.got read and judged correct
+2026-12-14	P002	check.red.got.read	10	3	10	23	tokens of red.got read against their sentence
+2026-12-14	P002	check.red.other.correct	43	9	26	78	tokens of red.other read and judged correct
+2026-12-14	P002	check.red.other.read	43	9	26	78	tokens of red.other read against their sentence
+2026-12-14	P002	check.red.ppt.correct	93	20	40	153	tokens of red.ppt read and judged correct
+2026-12-14	P002	check.red.ppt.read	93	20	40	153	tokens of red.ppt read against their sentence
+2026-12-14	P002	excl.fixed	93	1	3	97	is and has tokens (full or reduced) left out of the opportunity: fixed
+2026-12-14	P002	excl.fixed.that_is	93	1	3	97	is and has tokens left out: fixed, that_is
+2026-12-14	P002	excl.has.nohost.full	109	20	8	137	has tokens left out of the opportunity: nohost
+2026-12-14	P002	excl.has.punct.full	231	15	12	258	has tokens left out of the opportunity: punct
+2026-12-14	P002	excl.has.sibilant.full	525	49	31	605	has tokens left out of the opportunity: sibilant
+2026-12-14	P002	excl.has.stranded.full	10	3	2	15	has tokens left out of the opportunity: stranded
+2026-12-14	P002	excl.is.fixed.full	93	1	3	97	is tokens left out of the opportunity: fixed
+2026-12-14	P002	excl.is.nohost.full	1082	106	60	1248	is tokens left out of the opportunity: nohost
+2026-12-14	P002	excl.is.open.full	32	5	2	39	is tokens left out of the opportunity: open
+2026-12-14	P002	excl.is.punct.full	1566	81	85	1732	is tokens left out of the opportunity: punct
+2026-12-14	P002	excl.is.sibilant.full	3400	362	295	4057	is tokens left out of the opportunity: sibilant
+2026-12-14	P002	excl.is.sibilant.red	0	1	0	1	is tokens left out of the opportunity: sibilant
+2026-12-14	P002	excl.is.stranded.full	158	32	38	228	is tokens left out of the opportunity: stranded
+2026-12-14	P002	excl.nohost	1191	126	68	1385	is and has tokens (full or reduced) left out of the opportunity: nohost
+2026-12-14	P002	excl.nohost.adjunct	112	19	10	141	is and has tokens left out: nohost, adjunct
+2026-12-14	P002	excl.nohost.coordinator	385	37	32	454	is and has tokens left out: nohost, coordinator
+2026-12-14	P002	excl.nohost.initial	104	45	17	166	is and has tokens left out: nohost, initial
+2026-12-14	P002	excl.nohost.preposed_other	590	25	9	624	is and has tokens left out: nohost, preposed_other
+2026-12-14	P002	excl.open	32	5	2	39	is and has tokens (full or reduced) left out of the opportunity: open
+2026-12-14	P002	excl.open.gap	12	2	1	15	is and has tokens left out: open, gap
+2026-12-14	P002	excl.open.than	8	1	0	9	is and has tokens left out: open, than
+2026-12-14	P002	excl.open.wh_multi	12	2	1	15	is and has tokens left out: open, wh_multi
+2026-12-14	P002	excl.punct	1797	96	97	1990	is and has tokens (full or reduced) left out of the opportunity: punct
+2026-12-14	P002	excl.sibilant	3925	412	326	4663	is and has tokens (full or reduced) left out of the opportunity: sibilant
+2026-12-14	P002	excl.stranded	168	35	40	243	is and has tokens (full or reduced) left out of the opportunity: stranded
+2026-12-14	P002	excl.stranded.alt	1	0	0	1	is and has tokens left out: stranded, alt
+2026-12-14	P002	excl.stranded.rnr	1	0	0	1	is and has tokens left out: stranded, rnr
+2026-12-14	P002	lex.has.full	1353	142	85	1580	lexical has (possession, has to): tree category V, or has + infinitival/NP
+2026-12-14	P002	lex.has.full.elig_fixed	1	0	0	1	lexical has by eligibility class
+2026-12-14	P002	lex.has.full.elig_nohost	179	21	12	212	lexical has by eligibility class
+2026-12-14	P002	lex.has.full.elig_ok	832	95	54	981	lexical has by eligibility class
+2026-12-14	P002	lex.has.full.elig_punct	139	4	3	146	lexical has by eligibility class
+2026-12-14	P002	lex.has.full.elig_sibilant	187	17	12	216	lexical has by eligibility class
+2026-12-14	P002	lex.has.full.elig_stranded	15	5	4	24	lexical has by eligibility class
+2026-12-14	P002	opp.all	16109	1875	1550	19534	eligible is and has tokens
+2026-12-14	P002	opp.all.full	14620	1514	970	17104	eligible is and has tokens, full
+2026-12-14	P002	opp.all.red	1489	361	580	2430	eligible is and has tokens, red
+2026-12-14	P002	opp.eq.red	2	1	2	5	eligible reduced 's equivocal between is and has (it's gone, it's expired)
+2026-12-14	P002	opp.has	2182	225	147	2554	eligible has tokens (full or reduced)
+2026-12-14	P002	opp.has.been	788	65	58	911	eligible has tokens, row been: complement headed by past participle been
+2026-12-14	P002	opp.has.been.full	762	58	45	865	eligible has tokens, row been, full
+2026-12-14	P002	opp.has.been.red	26	7	13	46	eligible has tokens, row been, red
+2026-12-14	P002	opp.has.fam.2	970	69	147	1186	eligible has tokens, fam.2 family
+2026-12-14	P002	opp.has.fam.2	947	65	114	1126	eligible has tokens, fam.2 family, full
+2026-12-14	P002	opp.has.fam.2	23	4	33	60	eligible has tokens, fam.2 family, red
+2026-12-14	P002	opp.has.fam.1	1212	156	0	1368	eligible has tokens, fam.1 family
+2026-12-14	P002	opp.has.fam.1	1175	143	0	1318	eligible has tokens, fam.1 family, full
+2026-12-14	P002	opp.has.fam.1	37	13	0	50	eligible has tokens, fam.1 family, red
+2026-12-14	P002	opp.has.fronted	2	2	0	4	eligible has tokens, row fronted: complement fronted before the verb (what's, where's, here's); the subject follows
+2026-12-14	P002	opp.has.fronted.full	2	2	0	4	eligible has tokens, row fronted, full
+2026-12-14	P002	opp.has.fronted.red	0	0	0	0	eligible has tokens, row fronted, red
+2026-12-14	P002	opp.has.full	2122	208	114	2444	eligible has tokens, full
+2026-12-14	P002	opp.has.got	14	5	10	29	eligible has tokens, row got: complement headed by got or gotten
+2026-12-14	P002	opp.has.got.full	4	2	0	6	eligible has tokens, row got, full
+2026-12-14	P002	opp.has.got.red	10	3	10	23	eligible has tokens, row got, red
+2026-12-14	P002	opp.has.host.he_she	138	30	14	182	eligible has tokens after preceding word class he_she
+2026-12-14	P002	opp.has.host.he_she.full	109	20	4	133	eligible has tokens after preceding word class he_she, full
+2026-12-14	P002	opp.has.host.he_she.red	29	10	10	49	eligible has tokens after preceding word class he_she, red
+2026-12-14	P002	opp.has.host.it	225	16	23	264	eligible has tokens after preceding word class it
+2026-12-14	P002	opp.has.host.it.full	207	11	12	230	eligible has tokens after preceding word class it, full
+2026-12-14	P002	opp.has.host.it.red	18	5	11	34	eligible has tokens after preceding word class it, red
+2026-12-14	P002	opp.has.host.other	1608	151	89	1848	eligible has tokens after preceding word class other
+2026-12-14	P002	opp.has.host.other.full	1605	149	85	1839	eligible has tokens after preceding word class other, full
+2026-12-14	P002	opp.has.host.other.red	3	2	4	9	eligible has tokens after preceding word class other, red
+2026-12-14	P002	opp.has.host.that	104	11	7	122	eligible has tokens after preceding word class that
+2026-12-14	P002	opp.has.host.that.full	102	11	4	117	eligible has tokens after preceding word class that, full
+2026-12-14	P002	opp.has.host.that.red	2	0	3	5	eligible has tokens after preceding word class that, red
+2026-12-14	P002	opp.has.host.there	35	4	7	46	eligible has tokens after preceding word class there
+2026-12-14	P002	opp.has.host.there.full	32	4	4	40	eligible has tokens after preceding word class there, full
+2026-12-14	P002	opp.has.host.there.red	3	0	3	6	eligible has tokens after preceding word class there, red
+2026-12-14	P002	opp.has.host.wh_here	72	13	7	92	eligible has tokens after preceding word class wh_here
+2026-12-14	P002	opp.has.host.wh_here.full	67	13	5	85	eligible has tokens after preceding word class wh_here, full
+2026-12-14	P002	opp.has.host.wh_here.red	5	0	2	7	eligible has tokens after preceding word class wh_here, red
+2026-12-14	P002	opp.has.ppt	1378	153	79	1610	eligible has tokens, row ppt: complement headed by another past-participle form (verb, or adjective with participle form)
+2026-12-14	P002	opp.has.ppt.full	1354	146	69	1569	eligible has tokens, row ppt, full
+2026-12-14	P002	opp.has.ppt.red	24	7	10	41	eligible has tokens, row ppt, red
+2026-12-14	P002	opp.has.red	60	17	33	110	eligible has tokens, red
+2026-12-14	P002	opp.has.spk	0	0	73	73	eligible has tokens, spk
+2026-12-14	P002	opp.has.spk.full	0	0	45	45	eligible has tokens, spk, full
+2026-12-14	P002	opp.has.spk.red	0	0	28	28	eligible has tokens, spk, red
+2026-12-14	P002	opp.has.wrt	2182	225	74	2481	eligible has tokens, wrt
+2026-12-14	P002	opp.has.wrt.full	2122	208	69	2399	eligible has tokens, wrt, full
+2026-12-14	P002	opp.has.wrt.red	60	17	5	82	eligible has tokens, wrt, red
+2026-12-14	P002	opp.is	13927	1650	1403	16980	eligible is tokens (full or reduced)
+2026-12-14	P002	opp.is.adjp	3522	459	294	4275	eligible is tokens, row adjp: AdjP not headed by a past-participle form
+2026-12-14	P002	opp.is.adjp.full	3116	364	167	3647	eligible is tokens, row adjp, full
+2026-12-14	P002	opp.is.adjp.red	406	95	127	628	eligible is tokens, row adjp, red
+2026-12-14	P002	opp.is.fam.2	6114	595	1403	8112	eligible is tokens, fam.2 family
+2026-12-14	P002	opp.is.fam.2	5534	454	856	6844	eligible is tokens, fam.2 family, full
+2026-12-14	P002	opp.is.fam.2	580	141	547	1268	eligible is tokens, fam.2 family, red
+2026-12-14	P002	opp.is.fam.1	7813	1055	0	8868	eligible is tokens, fam.1 family
+2026-12-14	P002	opp.is.fam.1	6964	852	0	7816	eligible is tokens, fam.1 family, full
+2026-12-14	P002	opp.is.fam.1	849	203	0	1052	eligible is tokens, fam.1 family, red
+2026-12-14	P002	opp.is.fronted	111	37	18	166	eligible is tokens, row fronted: complement fronted before the verb (what's, where's, here's); the subject follows
+2026-12-14	P002	opp.is.fronted.full	79	21	13	113	eligible is tokens, row fronted, full
+2026-12-14	P002	opp.is.fronted.red	32	16	5	53	eligible is tokens, row fronted, red
+2026-12-14	P002	opp.is.full	12498	1306	856	14660	eligible is tokens, full
+2026-12-14	P002	opp.is.ger	693	171	138	1002	eligible is tokens, row ger: complement headed by a gerund-participle verb
+2026-12-14	P002	opp.is.ger.full	598	140	80	818	eligible is tokens, row ger, full
+2026-12-14	P002	opp.is.ger.red	95	31	58	184	eligible is tokens, row ger, red
+2026-12-14	P002	opp.is.host.he_she	405	124	50	579	eligible is tokens after preceding word class he_she
+2026-12-14	P002	opp.is.host.he_she.full	237	86	17	340	eligible is tokens after preceding word class he_she, full
+2026-12-14	P002	opp.is.host.he_she.red	168	38	33	239	eligible is tokens after preceding word class he_she, red
+2026-12-14	P002	opp.is.host.it	2626	417	414	3457	eligible is tokens after preceding word class it
+2026-12-14	P002	opp.is.host.it.full	1862	210	135	2207	eligible is tokens after preceding word class it, full
+2026-12-14	P002	opp.is.host.it.red	764	207	279	1250	eligible is tokens after preceding word class it, red
+2026-12-14	P002	opp.is.host.other	8887	834	594	10315	eligible is tokens after preceding word class other
+2026-12-14	P002	opp.is.host.other.full	8859	827	579	10265	eligible is tokens after preceding word class other, full
+2026-12-14	P002	opp.is.host.other.red	28	7	15	50	eligible is tokens after preceding word class other, red
+2026-12-14	P002	opp.is.host.that	552	90	157	799	eligible is tokens after preceding word class that
+2026-12-14	P002	opp.is.host.that.full	402	48	33	483	eligible is tokens after preceding word class that, full
+2026-12-14	P002	opp.is.host.that.red	150	42	124	316	eligible is tokens after preceding word class that, red
+2026-12-14	P002	opp.is.host.there	1032	103	134	1269	eligible is tokens after preceding word class there
+2026-12-14	P002	opp.is.host.there.full	810	77	68	955	eligible is tokens after preceding word class there, full
+2026-12-14	P002	opp.is.host.there.red	222	26	66	314	eligible is tokens after preceding word class there, red
+2026-12-14	P002	opp.is.host.wh_here	425	82	54	561	eligible is tokens after preceding word class wh_here
+2026-12-14	P002	opp.is.host.wh_here.full	328	58	24	410	eligible is tokens after preceding word class wh_here, full
+2026-12-14	P002	opp.is.host.wh_here.red	97	24	30	151	eligible is tokens after preceding word class wh_here, red
+2026-12-14	P002	opp.is.np_disp	1034	105	134	1273	eligible is tokens, row np_disp: NP displaced subject of existential there
+2026-12-14	P002	opp.is.np_disp.full	813	80	69	962	eligible is tokens, row np_disp, full
+2026-12-14	P002	opp.is.np_disp.red	221	25	65	311	eligible is tokens, row np_disp, red
+2026-12-14	P002	opp.is.np_pred	3930	467	432	4829	eligible is tokens, row np_pred: NP predicative complement (or object)
+2026-12-14	P002	opp.is.np_pred.full	3466	347	262	4075	eligible is tokens, row np_pred, full
+2026-12-14	P002	opp.is.np_pred.red	464	120	170	754	eligible is tokens, row np_pred, red
+2026-12-14	P002	opp.is.other	783	108	91	982	eligible is tokens, row other: clause, infinitival, AdvP, or not with the complement unsaid
+2026-12-14	P002	opp.is.other.full	740	99	69	908	eligible is tokens, row other, full
+2026-12-14	P002	opp.is.other.red	43	9	22	74	eligible is tokens, row other, red
+2026-12-14	P002	opp.is.pp	763	130	125	1018	eligible is tokens, row pp: PP complement
+2026-12-14	P002	opp.is.pp.full	662	94	53	809	eligible is tokens, row pp, full
+2026-12-14	P002	opp.is.pp.red	101	36	72	209	eligible is tokens, row pp, red
+2026-12-14	P002	opp.is.ppt	3091	173	171	3435	eligible is tokens, row ppt: complement headed by another past-participle form (verb, or adjective with participle form)
+2026-12-14	P002	opp.is.ppt.full	3024	161	143	3328	eligible is tokens, row ppt, full
+2026-12-14	P002	opp.is.ppt.red	67	12	28	107	eligible is tokens, row ppt, red
+2026-12-14	P002	opp.is.red	1429	344	547	2320	eligible is tokens, red
+2026-12-14	P002	opp.is.spk	0	0	758	758	eligible is tokens, spk
+2026-12-14	P002	opp.is.spk.full	0	0	325	325	eligible is tokens, spk, full
+2026-12-14	P002	opp.is.spk.red	0	0	433	433	eligible is tokens, spk, red
+2026-12-14	P002	opp.is.wrt	13927	1650	645	16222	eligible is tokens, wrt
+2026-12-14	P002	opp.is.wrt.full	12498	1306	531	14335	eligible is tokens, wrt, full
+2026-12-14	P002	opp.is.wrt.red	1429	344	114	1887	eligible is tokens, wrt, red
+2026-12-14	P002	opp.red_any	1491	362	582	2435	eligible reduced 's tokens read as is, has, or equivocal
+2026-12-14	P002	probe.A_fused.agree	86	9	5	100	probe A_fused hits judged agree
+2026-12-14	P002	probe.A_fused.candidates	639	49	33	721	hits of probe A_fused flagged for reading by probe_scan.py
+2026-12-14	P002	probe.A_fused.read	86	9	5	100	probe A_fused hits read
+2026-12-14	P002	probe.B_noapos.agree	97	2	1	100	probe B_noapos hits judged agree
+2026-12-14	P002	probe.B_noapos.candidates	194	8	7	209	hits of probe B_noapos flagged for reading by probe_scan.py
+2026-12-14	P002	probe.B_noapos.read	97	2	1	100	probe B_noapos hits read
+2026-12-14	P002	probe.C_does.agree	1	0	8	9	probe C_does hits judged agree
+2026-12-14	P002	probe.C_does.candidates	1	0	8	9	hits of probe C_does flagged for reading by probe_scan.py
+2026-12-14	P002	probe.C_does.read	1	0	8	9	probe C_does hits read
+2026-12-14	P002	probe.D_isnotV.agree	23	1	1	25	probe D_isnotV hits judged agree
+2026-12-14	P002	probe.D_isnotV.candidates	23	1	1	25	hits of probe D_isnotV flagged for reading by probe_scan.py
+2026-12-14	P002	probe.D_isnotV.read	23	1	1	25	probe D_isnotV hits read
+2026-12-14	P002	raw.has.full	2997	295	167	3459	every full has token (auxiliary has; for has, with a participle complement), before any exclusion
+2026-12-14	P002	raw.has.red	60	17	33	110	every reduced has token (auxiliary has; for has, with a participle complement), before any exclusion
+2026-12-14	P002	raw.is.full	18829	1893	1339	22061	every full is token (auxiliary is; for has, with a participle complement), before any exclusion
+2026-12-14	P002	raw.is.red	1429	345	547	2321	every reduced is token (auxiliary is; for has, with a participle complement), before any exclusion
+2026-12-14	P002	red.adjp	406	95	127	628	reduced 's, row adjp: AdjP not headed by a past-participle form
+2026-12-14	P002	red.adjp.is	406	95	127	628	reduced 's, row adjp, verb is
+2026-12-14	P002	red.all	1491	363	582	2436	reduced 's tokens, false starts left out
+2026-12-14	P002	red.all.eq	2	1	2	5	reduced 's tokens read as eq (eq = equivocal between is and has)
+2026-12-14	P002	red.all.has	60	17	33	110	reduced 's tokens read as has (eq = equivocal between is and has)
+2026-12-14	P002	red.all.is	1429	345	547	2321	reduced 's tokens read as is (eq = equivocal between is and has)
+2026-12-14	P002	red.all_tokens	1493	364	605	2462	every reduced 's token labelled a verb (split 's/’s and apostrophe-less s), before exclusions
+2026-12-14	P002	red.bare_s	4	61	1	66	reduced tokens written without the apostrophe (its for it's), split it + s by the trees
+2026-12-14	P002	red.been	26	7	13	46	reduced 's, row been: complement headed by past participle been
+2026-12-14	P002	red.been.has	26	7	13	46	reduced 's, row been, verb has
+2026-12-14	P002	red.false_start	2	1	23	26	reduced 's with no complement: a false start or broken-off clause (it 's ... it 's anyway); verb undecidable, left out
+2026-12-14	P002	red.fam.2	604	146	582	1332	reduced 's tokens, false starts left out, fam.2 family
+2026-12-14	P002	red.fam.2	1	1	2	4	as red.fam.2, verb eq
+2026-12-14	P002	red.fam.2	23	4	33	60	as red.fam.2, verb has
+2026-12-14	P002	red.fam.2	580	141	547	1268	as red.fam.2, verb is
+2026-12-14	P002	red.fam.1	887	217	0	1104	reduced 's tokens, false starts left out, fam.1 family
+2026-12-14	P002	red.fam.1	1	0	0	1	as red.fam.1, verb eq
+2026-12-14	P002	red.fam.1	37	13	0	50	as red.fam.1, verb has
+2026-12-14	P002	red.fam.1	849	204	0	1053	as red.fam.1, verb is
+2026-12-14	P002	red.fronted	32	16	5	53	reduced 's, row fronted: complement fronted before the verb (what's, where's, here's); the subject follows
+2026-12-14	P002	red.fronted.is	32	16	5	53	reduced 's, row fronted, verb is
+2026-12-14	P002	red.ger	95	31	58	184	reduced 's, row ger: complement headed by a gerund-participle verb
+2026-12-14	P002	red.ger.is	95	31	58	184	reduced 's, row ger, verb is
+2026-12-14	P002	red.got	10	3	10	23	reduced 's, row got: complement headed by got or gotten
+2026-12-14	P002	red.got.has	10	3	10	23	reduced 's, row got, verb has
+2026-12-14	P002	red.np_disp	221	25	65	311	reduced 's, row np_disp: NP displaced subject of existential there
+2026-12-14	P002	red.np_disp.is	221	25	65	311	reduced 's, row np_disp, verb is
+2026-12-14	P002	red.np_pred	464	121	170	755	reduced 's, row np_pred: NP predicative complement (or object)
+2026-12-14	P002	red.np_pred.is	464	121	170	755	reduced 's, row np_pred, verb is
+2026-12-14	P002	red.other	43	9	22	74	reduced 's, row other: clause, infinitival, AdvP, or not with the complement unsaid
+2026-12-14	P002	red.other.is	43	9	22	74	reduced 's, row other, verb is
+2026-12-14	P002	red.pp	101	36	72	209	reduced 's, row pp: PP complement
+2026-12-14	P002	red.pp.is	101	36	72	209	reduced 's, row pp, verb is
+2026-12-14	P002	red.ppt	93	20	40	153	reduced 's, row ppt: complement headed by another past-participle form (verb, or adjective with participle form)
+2026-12-14	P002	red.ppt.eq	2	1	2	5	reduced 's, row ppt, verb eq
+2026-12-14	P002	red.ppt.has	24	7	10	41	reduced 's, row ppt, verb has
+2026-12-14	P002	red.ppt.is	67	12	28	107	reduced 's, row ppt, verb is
+2026-12-14	P002	red.spk.all	0	0	463	463	reduced 's tokens, false starts left out, GUM spoken genres
+2026-12-14	P002	red.spk.eq	0	0	2	2	as red.spk.all, verb eq
+2026-12-14	P002	red.spk.has	0	0	28	28	as red.spk.all, verb has
+2026-12-14	P002	red.spk.is	0	0	433	433	as red.spk.all, verb is
+2026-12-14	P002	red.wrt.all	1491	363	119	1973	reduced 's tokens, false starts left out, written text (OANC, EWT, GUM written genres)
+2026-12-14	P002	red.wrt.eq	2	1	0	3	as red.wrt.all, verb eq
+2026-12-14	P002	red.wrt.has	60	17	5	82	as red.wrt.all, verb has
+2026-12-14	P002	red.wrt.is	1429	345	114	1888	as red.wrt.all, verb is
+2026-12-14	P002	sib.has.full	525	49	31	605	has after a word ending in a sibilant spelling, otherwise eligible
+2026-12-14	P002	sib.is.full	3400	362	295	4057	is after a word ending in a sibilant spelling, otherwise eligible
+2026-12-14	P002	sib.is.red	0	1	0	1	is after a word ending in a sibilant spelling, otherwise eligible

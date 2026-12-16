@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -1140,6 +1144,23 @@ One set of endings in three grammatical settings
 <p>The apostrophe in <em>she’ll</em> conventionalises one reduction. Ordinary connected speech can have reduced vowels in words such as <em>to</em>, <em>at</em> and <em>of</em> with no special spelling at all. And <em>Dr</em> may be read aloud as <em>doctor</em> although the written form is shorter. To interpret an apostrophe, shortened spelling or recorded pronunciation, ask what the speaker said, what the written convention marks and what the syntax permits in that position. <a href="punctuation.html#apostrophes-reductions-and-abbreviations">Chapter 20, abbreviations</a></p>
 <p><strong>Sources.</strong> The numbered examples are constructed. The paradigms and pronunciation patterns can be compared with CGEL ch.&nbsp;18, especially §§2–6. Chapter 3 discusses the syntactic distribution of the forms.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {
@@ -1218,7 +1239,7 @@ One set of endings in three grammatical settings
   const custom = mode === 'custom';
   const hasPolarity = !nominal && !custom;
   const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
-    const [context, first, second, third, polarity] = row.cells;
+    const [context, first, second, third, polarity, analysis] = row.cells;
     const form = context?.querySelector('.grouping-form');
     if (!form || !third) return null;
     const dimensions = [first, second, third].map(cell => {
@@ -1228,7 +1249,7 @@ One set of endings in three grammatical settings
       return {value, label: group?.dataset.label || value, detail};
     });
     return {
-      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      context, form, dimensions, polarity: polarity?.textContent.trim(), analysis: analysis?.querySelector('a'),
       item: form.dataset.item === 'true',
       question: hasPolarity && third.textContent.trim() === 'Interrogative',
       offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
@@ -1343,6 +1364,8 @@ One set of endings in three grammatical settings
   readout.setAttribute('aria-atomic', 'true');
   const context = element('p', '', readout);
   const membership = element('p', 'grouping-memberships', readout);
+  const analysis = examples.some(example => example.analysis)
+    ? element('p', 'grouping-analysis', readout) : null;
 
   let selected = 0;
   let view = 0;
@@ -1404,6 +1427,10 @@ One set of endings in three grammatical settings
     context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
     const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
     membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+    if (analysis) {
+      analysis.hidden = !example.analysis;
+      analysis.replaceChildren(...(example.analysis ? [example.analysis.cloneNode(true)] : []));
+    }
   }
 
   function showPolarity() {

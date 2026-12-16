@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -486,54 +490,124 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p><em>How</em> can introduce a report without asking about manner or degree, as in <em>Dev told me how the whole neighbourhood had lost power</em>. In one reading, the report gives the fact of the outage. In another, it explains how it happened. Where the first reading is available, informal <em>how</em> is close to a declarative marker. The same wording can still contain an ordinary constituent interrogative in the second reading.</p>
 <h3 id="choosing-overt-that">2.3 Factors favouring overt or omitted <em>that</em></h3>
 <p>When both forms are available, the licensing head and the kind of text matter. <em>I think</em> and <em>she said</em> commonly introduce bare complements in conversation. A writer can keep <em>that</em> to mark the beginning of a complement whose subject is delayed. Read <em>The inspector reported <span class="constituent-bracket">[</span>that after the test the light went out<span class="constituent-bracket">]</span></em> and then try it with <em>that</em> omitted. The boundary before <em>after the test</em> is easier to recognise with the marker. Without it, a reader can first attach <em>after the test</em> to <em>reported</em>, timing the report instead of the outage.</p>
-<p>In a treebank sample of four common verbs, overt <em>that</em> was less frequent with <em>think</em> than with <em>say</em> in all three source corpora. With all four verbs, overt <em>that</em> was less frequent in the pooled sample when the embedded subject was a personal pronoun. For example, after <em>say</em>, <em>that</em> appeared with 42 of 244 personal-pronoun subjects (17%) and 130 of 332 other subjects (39%). This is a difference in use within a frame where both variants are ordinarily available.</p>
+<p>In the treebank, 69% of the 7,499 tensed declarative complements that directly follow a verb other than <em>be</em> have overt <em>that</em>. The rate depends on the verb. <em>Think</em> has <em>that</em> in 19% of its complements and <em>say</em> in 34%, and <em>think</em> is lower in each source corpus. <em>Know</em>, <em>believe</em>, and <em>mean</em> have it in 55% to 63%, and all other verbs together in 85%. The commonest of these are <em>suggest</em>, <em>show</em>, and <em>note</em>. Both variants occur after <em>think</em>, as in <em>I think I gained three pounds</em> and <em>both observers thought that luteal pigment was present</em>.</p>
+<p>The embedded subject matters too. When it’s a personal pronoun, 41% of the complements have <em>that</em>, and with any other subject 79%, as in <em>Reggie said he will pay us soon</em> beside <em>Legend says that the God Apollo arrived at Delphi by sea</em>. Each of the five verbs shows the same direction, and so does each source. From the other direction, a personal pronoun is subject in 15% of <em>that</em>-clauses and in 49% of bare ones. These are differences in use within a frame where both variants are ordinarily available.</p>
 <details class="frequency-table">
 <summary>
-Overt <i>that</i> in the CGEL treebank snapshot of 7 December 2026
+Overt <i>that</i> after a verb in the treebank of 14 December 2026
 </summary>
 <table>
 <colgroup>
-<col style="width: 20%">
-<col style="width: 26%">
-<col style="width: 26%">
-<col style="width: 26%">
+<col style="width: 4%">
+<col style="width: 9%">
+<col style="width: 8%">
+<col style="width: 7%">
+<col style="width: 8%">
+<col style="width: 15%">
+<col style="width: 14%">
+<col style="width: 16%">
+<col style="width: 15%">
 </colgroup>
 <thead>
 <tr>
-<th>Verb</th>
-<th style="text-align: right;">Embedded subject is a personal pronoun</th>
-<th style="text-align: right;">Other embedded subject</th>
-<th style="text-align: right;">All embedded subjects</th>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">Opportunities</th>
+<th style="text-align: right;">With <em>that</em></th>
+<th style="text-align: right;">P(<em>that</em>)</th>
+<th style="text-align: right;">P(pronoun)</th>
+<th style="text-align: right;">P(<em>that</em> | pronoun)</th>
+<th style="text-align: right;">P(<em>that</em> | other)</th>
+<th style="text-align: right;">P(pronoun | <em>that</em>)</th>
+<th style="text-align: right;">P(pronoun | bare)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><em>say</em></td>
-<td style="text-align: right;">42/244 (17%)</td>
-<td style="text-align: right;">130/332 (39%)</td>
-<td style="text-align: right;">172/576 (30%)</td>
+<td style="text-align: left;"><em>say</em></td>
+<td style="text-align: right;">1,038</td>
+<td style="text-align: right;">348</td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: right;">37%</td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">42%</td>
+<td style="text-align: right;">22%</td>
+<td style="text-align: right;">45%</td>
 </tr>
 <tr>
-<td><em>think</em></td>
-<td style="text-align: right;">24/239 (10%)</td>
-<td style="text-align: right;">50/188 (27%)</td>
-<td style="text-align: right;">74/427 (17%)</td>
+<td style="text-align: left;"><em>think</em></td>
+<td style="text-align: right;">644</td>
+<td style="text-align: right;">125</td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">51%</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">56%</td>
 </tr>
 <tr>
-<td><em>know</em></td>
-<td style="text-align: right;">39/105 (37%)</td>
-<td style="text-align: right;">53/76 (70%)</td>
-<td style="text-align: right;">92/181 (51%)</td>
+<td style="text-align: left;"><em>know</em></td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">49%</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">70%</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">66%</td>
 </tr>
 <tr>
-<td><em>believe</em></td>
-<td style="text-align: right;">14/47 (30%)</td>
-<td style="text-align: right;">74/126 (59%)</td>
-<td style="text-align: right;">88/173 (51%)</td>
+<td style="text-align: left;"><em>believe</em></td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">56%</td>
+<td style="text-align: right;">24%</td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">37%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>mean</em></td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">63%</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">44%</td>
+<td style="text-align: right;">71%</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">44%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other verbs</td>
+<td style="text-align: right;">5,011</td>
+<td style="text-align: right;">4,259</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: right;">90%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">48%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All verbs</td>
+<td style="text-align: right;">7,499</td>
+<td style="text-align: right;">5,199</td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">79%</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">49%</td>
 </tr>
 </tbody>
 </table>
-<p>Each cell gives clauses with overt <em>that</em> out of the retrieved finite declarative complements beginning immediately after the verb and containing an overt subject. The sample comes from 51,053 model-annotated trees from the Open American National Corpus, UD English Web Treebank and Georgetown University Multilayer Corpus. Subject form, text type and other properties of the complement can vary together. The table describes the distribution in the sample.</p>
+<p>An opportunity is a tensed declarative content clause that complements a verb other than <em>be</em>, has an overt subject, and begins immediately after the verb, with or without <em>that</em>. A coordination of clauses counts once, by its first clause. The clause after <em>it seems</em> or <em>it appears</em> is a complement, as <a href="clause-patterns.html#a-subject-with-little-of-its-own-to-say">Chapter 4, §8.3</a> has it, including 24 that the trees label an extraposed subject.</p>
+<p>Left out are clauses after punctuation, mostly direct quotations (369); clauses separated from the verb by other words, such as an object after <em>tell</em> or the particle in <em>point out</em> (1,038, of which 812 have <em>that</em>); interrogatives and clauses with a preposed element (1,425); subject gaps, where <em>that</em> is ordinarily absent (111, none with <em>that</em>); plain-form clauses, mostly mandatives (211); clauses with no subject (16); and 17 uses of <em>I mean</em> or <em>you know</em> that may be discourse markers.</p>
+<p>A pronoun subject is a single nominative or accusative form from the <a href="noun-phrases.html#personal-pronoun-paradigms">personal-pronoun paradigm</a>; <em>there</em> and demonstratives count as other subjects. Twenty tokens were read from the <em>that</em> and bare cells of each named verb and of the other verbs, and all 240 were correct. All 37 bare clauses whose subject begins with <em>that</em> were also read. In 36, <em>that</em> is a demonstrative in the subject (<em>I know that’s vague</em>), and one is equivocal. All 27 clauses recovered from other labels were read and are correct.</p>
+<p>A search of the word strings, ignoring the labels, found 1,090 places where a form of the five verbs is followed by <em>that</em>, and 1,030 where one is followed by a nominative personal pronoun. Every pair the count neither included nor excluded, outside punctuation, was read (99 and 78), and none is a missed complement. Most are objects (<em>could not believe it</em>) or passives (<em>it is known that</em>), and five are discourse-marker uses of <em>I mean</em>. Pairs with <em>there</em> or <em>the</em> gave the same result. Other subjects and verbs weren’t searched this way, so the counts are lower bounds.</p>
+<p>P(<em>that</em>) is 76% in OANC, 43% in EWT, and 45% in GUM. Subject form, text type, and other properties of the complement can vary together.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-content-clauses-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-content-clauses-2026-12-14.tsv">Checked examples</a></p>
 </details>
 <p>A boundary cue and a frequency contrast answer different questions. The example with <em>after the test</em> lets a reader try two attachments. Corpus work asks whether speakers actually prefer one version when relevant circumstances recur. Research on spontaneous speech has also tested the relation between an overt marker and how predictable the next material is. Those comparisons can help explain a preference among licensed forms. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2896231/">Jaeger 2010</a></p>
 <h2 data-example-prefix="content-" id="declarative-content-clause-functions"><span class="secno">3 </span>Where declarative content clauses occur</h2>
@@ -563,6 +637,168 @@ Overt <i>that</i> in the CGEL treebank snapshot of 7 December 2026
 
 </div>
 <p>An initial dummy <em>it</em> also occurs where the postponed clause has a different function. Compare <em>It seemed <span class="constituent-bracket">[</span><span class="constituent-bracket">(</span>that<span class="constituent-bracket">)</span> the shutter had failed<span class="constituent-bracket">]</span></em> and <em><span class="judgement star">*</span><span class="constituent-bracket">[</span>That the shutter had failed<span class="constituent-bracket">]</span> seemed</em>. An ordinary NP subject does not give that sense of <em>seemed</em> either. <em>The failure seemed obvious</em> becomes grammatical with an adjective phrase as predicative complement. In the first example <em>seemed</em> licenses the clause as an internal complement within the VP. The matching subject version of <a class="ref" href="#ex-content-3.1b">[3.1b]</a> establishes an important difference between the constructions. <a href="information-packaging.html#presenting-a-clause-late-with-extraposition">Chapter 16, §9</a></p>
+<p>Of the 927 content clauses in the treebank that could be either subject or extraposed subject, 90% are extraposed. Only 15 of 758 declaratives are subjects, as in <em>That this was not seen at Kings College left the researchers there well behind</em>. Interrogatives are subjects more often: 55% of basic interrogatives, as in <em>Whether anyone will be watching is yet another question</em>, and 35% of constituent interrogatives, as in <em>What caused the resistance in those tumors is not known</em>.</p>
+<p>The treebank has 98 internal complements after dummy <em>it</em> and <em>seem</em>, <em>appear</em>, <em>turn out</em>, or a similar verb, beside 743 extraposed declaratives. <em>That</em> is left out of 17% of the complements, as in <em>It seems the trouble was a software glitch at Network Solutions</em>, but of only 4% of the extraposed subjects, as in <em>It is thought piñatas originated in China</em>, and all 15 subjects have it. From the other direction, 36% of the 47 bare clauses are complements, and 10% of the 809 with <em>that</em>.</p>
+<details class="frequency-table">
+<summary>
+Content clauses as subject, extraposed subject, and internal complement in the treebank of 14 December 2026
+</summary>
+<p>Position by clause type:</p>
+<table>
+<colgroup>
+<col style="width: 12%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 11%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Clause type</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">Subject</th>
+<th style="text-align: right;">Extraposed</th>
+<th style="text-align: right;">P(subject | type)</th>
+<th style="text-align: right;">P(type | subject)</th>
+<th style="text-align: right;">P(type | extraposed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Declarative content clause</td>
+<td style="text-align: right;">758</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">2.0%</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">40%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Basic interrogative</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: right;">2.1%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Constituent interrogative</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">2.8%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All content clauses</td>
+<td style="text-align: right;">927</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">835</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infinitival</td>
+<td style="text-align: right;">1,087</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">1,036</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">55%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">2,014</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">1,871</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exclamative, outside the totals</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Declarative content clauses by function and marker:</p>
+<table>
+<colgroup>
+<col style="width: 9%">
+<col style="width: 8%">
+<col style="width: 12%">
+<col style="width: 5%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Function</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">With <em>that</em></th>
+<th style="text-align: right;">Bare</th>
+<th style="text-align: right;">P(<em>that</em> | function)</th>
+<th style="text-align: right;">P(function | <em>that</em>)</th>
+<th style="text-align: right;">P(function | bare)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Subject</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">15 of 15</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">0 of 47</td>
+</tr>
+<tr>
+<td style="text-align: left;">Extraposed subject</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">713</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: right;">88%</td>
+<td style="text-align: right;">64%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Internal complement</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">83%</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">36%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">856</td>
+<td style="text-align: right;">809</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>The first table takes its clauses from the count in <a href="information-packaging.html#infinitival-subjects-and-the-choice-of-predicate">Chapter 16, §9.2</a>, with that count’s exclusions, among them clauses that allow only one order. A coordination of clauses counts once, by its first clause. <em>Whether</em> or <em>if</em> marks a basic interrogative; <em>if</em> marks 8, 7 of them extraposed. Infinitival interrogatives count as infinitivals. Clauses extraposed from object position, as in <em>found it surprising that …</em>, aren’t counted.</p>
+<p>In the second table, an internal complement is a declarative content clause after dummy <em>it</em> and impersonal <em>seem</em> (38), <em>appear</em> (44), <em>turn out</em> (14), <em>happen</em> (1), or <em>strike</em> (1). It was found from the verb, whatever label the trees give the clause. They label 43 of 98 as extraposed subjects; in OANC, one model family does so for 14 of 49 and the other for 27 of 39. One clause after a fronted phrase is left out, and so are four with no subject (<em>Turns out it was an in-joke</em>). Clauses after <em>be</em> (<em>It’s not that …</em>) aren’t counted.</p>
+<p>Every subject, interrogative, bare clause, and internal complement was read, with 20 extraposed <em>that</em>-clauses chosen by hash rank. All were correct, though one <em>if</em>-clause subject is equivocal. Of the extraposed declaratives, 13 are subjunctive, as in <em>It is important that the rent of land be retained</em>, and 11 more may be; none of the subjects is.</p>
+<p>A search of the word strings for <em>it</em> up to three words before a form of these verbs found 259 places. The 162 not in the first count were all read, and two were complements, now included. Searches for bare clauses after <em>it</em> and an adjective or a passive verb such as <em>thought</em>, by string and by label, found two missed extraposed subjects, as in <em>It’s not clear Albright ever received an explanation</em>, and both are now included. The counts are lower bounds.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-content-clauses-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-content-clauses-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <p>Dummy <em>it</em> can also be object. In <em>Amy found it surprising <span class="constituent-bracket">[</span>that the shutter had failed<span class="constituent-bracket">]</span></em>, <em>surprising</em> is a predicative complement and the content clause is extraposed. Compare <em>Amy found <span class="constituent-bracket">[</span>the delay<span class="constituent-bracket">]</span> surprising</em> with <em><span class="judgement star">*</span>Amy found <span class="constituent-bracket">[</span>that the shutter had failed<span class="constituent-bracket">]</span> surprising</em>. Certain verbs also license a direct clause without an intervening object or predicative complement. <em>I like <span class="constituent-bracket">[</span>that they checked twice<span class="constituent-bracket">]</span></em> and <em>I like it <span class="constituent-bracket">[</span>that they checked twice<span class="constituent-bracket">]</span></em> illustrate two available frames.</p>
 <p>In <em>It’s not <span class="constituent-bracket">[</span>that the repair is expensive<span class="constituent-bracket">]</span>. It is expensive. It’s <span class="constituent-bracket">[</span>that the estimate leaves out the hinges<span class="constituent-bracket">]</span></em>, the speaker accepts that the repair is expensive and rejects cost as the explanation for the objection. Without the middle sentence, readers might infer that the speaker denies the price is high. The continuation shows how the idiom can distinguish the truth of a proposition from its relevance.</p>
 <h3 id="declarative-clause-licensors">3.2 Which heads and constructions license a clause?</h3>
@@ -1185,6 +1421,23 @@ Overt <i>that</i> in the CGEL treebank snapshot of 7 December 2026
 </table>
 <p><strong>Sources.</strong> The scenarios, comparison sentences and passages are constructed for this chapter except where a source is named. Huddleston (2002), ch.&nbsp;11, §§1–4 and 8, covers finite subordination, markers and functions. Its §§5–6 cover interrogative and exclamative content clauses, §7 covers mood, tense and factivity, and §9 covers reporting. <em>When to Say that</em>, a working study by Reynolds, informs the treatment of variation in §2.3. The examples there distinguish the description of the constructions from the corpus estimates under development. <a href="https://doi.org/10.1017/9781316423530.012">CGEL, Chapter 11</a></p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {

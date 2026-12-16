@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -715,6 +719,7 @@ Examples and their classifications
 <p>When a declarative quotation is followed by an attribution in the same written sentence, its terminal full stop normally gives way to a comma. Write <em>“I have the key,” Amy said, and opened the gate</em>, with the full stop after <em>gate</em>. A quoted question can keep its own mark, as in <em>“Have you got the key?” Amy asked, and waited</em>. The question mark shows the force of the quoted utterance. The surrounding sentence continues through the attribution and what follows. <a href="https://doi.org/10.1017/9781316423530.021">Nunberg, Briscoe and Huddleston 2002, ch.&nbsp;20, §6</a></p>
 <h3 id="voices-alterations-and-nested-quotations">4.2 Voices, alterations and nested quotations</h3>
 <p>The quotation marks around <em>“secure”</em> can present the source’s word, mark an expression under discussion, or suggest scepticism. <em>The notice called it “secure”</em> supplies a source for the wording. <em>The “secure” drawer opened with a spoon</em> can invite a contrast between the description and the circumstances. The punctuation alone does little to resolve who used or endorsed the word.</p>
+<p>A quoted phrase can also modify a noun as a unit. In <em>a “no refunds” policy</em>, the quoted NP <em>no refunds</em> is a modifier within the nominal headed by <em>policy</em>. <em>A</em> determines the whole NP and goes with singular <em>policy</em>, while <em>no</em> stays inside the quotation and determines <em>refunds</em>. The closing mark comes before the head noun and shows where the modifier ends. Compare <em>“subject to recall” language</em> in <a href="adjectives-and-adverbs.html#position-and-interpretation">Chapter 6, §3</a>.</p>
 <p>Nested quotations typically alternate double and single marks. Each pair changes the source of the words attributed. Indentation can mark the boundaries of a long block quotation. In dialogue, a speaker label and a new line may instead show each change of voice. Bracketed changes disclose an insertion or alteration, while ellipsis points can indicate omitted source wording. Some styles use brackets around the omission marks to distinguish editorial omission from the source’s own dots. Readers evaluating a quoted denial should be able to tell whether a missing exception was part of the original. A tree of the reporting sentence and an edition’s policy on source alterations answer different questions. <a href="/constructionary/linguist/direct-quotation-001/">Constructionary, direct quotation</a></p>
 <h3 id="editing-quoted-material">4.3 Indicating an omission or addition in a quotation</h3>
 <p>Suppose a log says <em>The north gate, which had been cleaned that morning, opened at six</em>. A writer can shorten the quotation to <em>“The north gate … opened at six”</em> and indicate that part of the wording is missing. The punctuation convention does not identify the omitted words. It also does not represent a syntactic gap in the log, which has a complete supplementary relative. Ellipsis marks in quoted writing and gaps in the grammar are evidence about different objects. <a href="relative-constructions.html">Chapter 12, gaps in relative constructions</a> · <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, pro-forms and ellipsis</a></p>
@@ -806,6 +811,23 @@ Examples and their classifications
 <p>A heading can frame directions without making a full grammatical sentence. Under <em>When the hall is occupied</em>, each of several imperatives can be understood as part of a procedure for that setting. If a second heading <em>At closing time</em> begins after an intentional break, the reader can tell when one frame has ended and the next has begun. In a plain-text copy, indentation or visual grouping may disappear. Explicit wording in the individual sentences can then preserve the distinctions the layout originally supplied. <a href="adjuncts.html#adjunct-scope-and-position">Chapter 8, frames in a passage</a> · <a href="grammar-and-rhetoric.html">Chapter 21, grammar and rhetoric</a></p>
 <p><strong>Sources.</strong> The numbered examples and notices are constructed. CGEL ch.&nbsp;20 treats written units, boundary marks, quotation and word-level punctuation. Local editorial conventions are identified where the choice depends on them.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {
@@ -884,7 +906,7 @@ Examples and their classifications
   const custom = mode === 'custom';
   const hasPolarity = !nominal && !custom;
   const examples = Array.from(source.querySelectorAll('tbody tr'), row => {
-    const [context, first, second, third, polarity] = row.cells;
+    const [context, first, second, third, polarity, analysis] = row.cells;
     const form = context?.querySelector('.grouping-form');
     if (!form || !third) return null;
     const dimensions = [first, second, third].map(cell => {
@@ -894,7 +916,7 @@ Examples and their classifications
       return {value, label: group?.dataset.label || value, detail};
     });
     return {
-      context, form, dimensions, polarity: polarity?.textContent.trim(),
+      context, form, dimensions, polarity: polarity?.textContent.trim(), analysis: analysis?.querySelector('a'),
       item: form.dataset.item === 'true',
       question: hasPolarity && third.textContent.trim() === 'Interrogative',
       offset: form.dataset.offset?.split(',').map(Number) ?? [0, 0, 0]
@@ -1009,6 +1031,8 @@ Examples and their classifications
   readout.setAttribute('aria-atomic', 'true');
   const context = element('p', '', readout);
   const membership = element('p', 'grouping-memberships', readout);
+  const analysis = examples.some(example => example.analysis)
+    ? element('p', 'grouping-analysis', readout) : null;
 
   let selected = 0;
   let view = 0;
@@ -1070,6 +1094,10 @@ Examples and their classifications
     context.replaceChildren(...Array.from(example.context.childNodes, node => node.cloneNode(true)));
     const detail = example.dimensions.map(({detail}, axis) => custom ? axes[axis].name + ': ' + detail : detail);
     membership.textContent = [...detail, example.polarity].filter(Boolean).join(' · ');
+    if (analysis) {
+      analysis.hidden = !example.analysis;
+      analysis.replaceChildren(...(example.analysis ? [example.analysis.cloneNode(true)] : []));
+    }
   }
 
   function showPolarity() {

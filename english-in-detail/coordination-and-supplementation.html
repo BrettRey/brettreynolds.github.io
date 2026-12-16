@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -422,7 +426,89 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p>The two constituents differ in category. The coordination supplies a single predicative complement within the VP, and the copula permits either kind of phrase there. Compare <em>Amy praised the guide and the assistant</em>, with both NPs in a coordination that supplies a direct object within the VP. <em><span class="judgement star">*</span>Amy praised the guide and helpful</em> is unavailable on the corresponding object reading. The adjective has a place in <em>The guide was helpful</em> and <em>The guide was helpful and a good listener</em>, where that place is predicative. The construction limits which coordinates can fill the shared function.</p>
 <p>Two clauses can likewise be comparable in function with different markings of clause type. <em>Amy knew that the meeting had moved and where it was being held</em> has two content clauses within the complement. The first supplies a proposition and the second a question with a known answer. <em>The meeting’s moved, but where will it be held?</em> gives a statement followed by a question. Whole sentences can contain more than one type of clause and perform more than one act. The final question mark can cue the delivery of the last coordinate. <a href="clause-type.html">Chapter 10, clause type</a> · <a href="punctuation.html#written-and-grammatical-units">Chapter 20, terminal marks</a></p>
 <p>A combination can be easier in coordination than on its own. Compare <em>They disagreed as to whether it should be allowed</em> with <em><span class="judgement star">*</span>They disagreed as to <span class="constituent-bracket">[</span>to what extent it should be allowed<span class="constituent-bracket">]</span></em>. In the latter, the second <em>to</em> heads the fronted interrogative PP. <em>They disagreed as to <span class="constituent-bracket">[</span>whether and to what extent it should be allowed<span class="constituent-bracket">]</span></em> separates the prepositions and allows both questions. Whether it should be allowed and how far it should be allowed share the same wording after the two interrogative expressions. <a href="https://doi.org/10.1017/9781316423530.016">Huddleston, Payne and Peterson 2002, ch.&nbsp;15, §3.1</a> · <a href="preposition-phrases.html#preposition-stranding">Chapter 7, stranding</a></p>
-<p>Review of the treebank found 48 clear predicative complements that combine an AdjP and an NP. In <em>boxes are a good size and durable</em>, the NP <em>a good size</em> and the AdjP <em>durable</em> are both available in predicative function within the VP. All eight apparent direct-object cases needed a different analysis or were equivocal. In <em>at a given makespan or better</em>, for example, the coordination is inside a PP. In <em>you get the same camera but quicker</em>, <em>quicker</em> can modify getting the camera, while <em>the same camera</em> is direct object within the VP. These findings concern the retrieved pair of categories and the particular functions compared here. <a href="corpus/structural-studies-51587.tsv">Treebank counts</a></p>
+<p>Of the 2,216 coordinations of phrases in predicative complement function within a VP in the treebank, 173 (8%) have coordinates of different categories, as in <em>Dan is really smart and a hard worker</em> and <em>Keep the chicken upright or on its side</em>. An AdjP and an NP make the commonest pair (101), followed by an AdjP and a PP (48) and an NP and a PP (14).</p>
+<p>Of the 4,072 coordinations of phrases in direct-object function, none was confirmed to have coordinates of different categories. The 14 annotated that way all needed another analysis or were equivocal. In <em>you get the same camera but quicker</em>, <em>quicker</em> can modify getting the camera, while <em>the same camera</em> is direct object within the VP. The coordination in <em>washed his neck and behind his ears</em> joins an NP to a PP naming a further place washed, and is left as equivocal.</p>
+<details class="frequency-table">
+<summary>
+Coordinates of different categories, by function, in the treebank of 14 December 2026
+</summary>
+<table>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 11%">
+<col style="width: 9%">
+<col style="width: 16%">
+<col style="width: 19%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Function of the coordination</th>
+<th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">P(function)</th>
+<th style="text-align: right;">Different categories</th>
+<th style="text-align: right;">P(different | function)</th>
+<th style="text-align: right;">P(function | different)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Predicative complement</td>
+<td style="text-align: right;">2,216</td>
+<td style="text-align: right;">30%</td>
+<td style="text-align: right;">173</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">58%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Direct object</td>
+<td style="text-align: right;">4,072</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 4,072</td>
+<td style="text-align: right;">0 of 296</td>
+</tr>
+<tr>
+<td style="text-align: left;">Adjunct (annotation count)</td>
+<td style="text-align: right;">1,090</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">42%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">7,378</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">296</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">A clause with an AdjP, NP, or PP in predicative position, outside the totals</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">An NP or PP with a clause in another complement, outside the totals</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>A coordination has two or more coordinates and functions as predicative complement or direct object within a VP, or as adjunct. Left out are 57 predicative or object coordinations and 7 adjunct coordinations with a tag such as <em>or not</em>, coordinations of clauses only (111 predicative and 56 object), 161 adjunct coordinations containing a clause, and coordinated heads sharing a dependent, as in <em>very friendly and conscientious</em> (343 predicative and 1,500 object). Counting these heads as like gives a predicative share of 7%.</p>
+<p>A clause joined to an AdjP, NP, or PP in predicative position is left open. Most such coordinations follow <em>be</em>, as in <em>excellent and considered the best in Greece</em>. CGEL lists them under predicative complements, but the book gives passive and progressive <em>be</em> a clause complement (Chapter 3, §2.5). An NP or PP joined to a clause after another verb, as in <em>reported Lewinsky’s name and that her allegations were on tapes</em>, is outside, since the book gives such clauses complement function. <a href="https://doi.org/10.1017/9781316423530.016">Huddleston, Payne and Peterson 2002, ch.&nbsp;15, §3.2</a></p>
+<p>All 217 predicative and 14 object coordinations annotated with different categories were read. Of the predicative ones, 173 were confirmed, 32 were equivocal, and 12 were like, tags, or not predicative. None of the object ones was confirmed. All 20 read from each of the predicative and object like rows were correct, but only 14 of 20 adjunct coordinations with different categories, so the adjunct figures are annotation counts. Counting the equivocal cases gives a predicative share of 9%.</p>
+<p>Three word-string searches, blind to functions and coordinations, looked for an adjective joined to an NP or PP after a copular verb, or an NP joined to a final adjective after another verb. They retrieve 55 of the 173 confirmed cases. Of their 457 other hits, 210 were read, and none was a missed case. The predicative share is 13% in EWT and 7% in OANC and GUM.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-coordination-and-supplementation-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-coordination-and-supplementation-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <h3 id="coordination-of-small-constituents">1.6 Coordination of function words and genitives</h3>
 <p>In <em>one or two mistakes</em> the alternatives concern number. <em>Little or no time</em> similarly coordinates determinatives in a DP within the larger NP. <em>Before and after the inspection</em> can share the NP complement of two coordinated prepositions. Such combinations are common when the two prepositions supply distinguishable relations and license the same complement. A verb that selects a particular preposition can limit the choice. <em>Amy relied on Dev</em> and <em>Amy spoke with Dev</em> are both possible, but <em><span class="judgement star">*</span>Amy relied on and with Dev</em> cannot keep the intended dependence reading just by sharing the NP. <a href="preposition-phrases.html#grammaticised-prepositions">Chapter 7, selection</a></p>
 <p>In <em>Amy can and will check the gate</em>, both auxiliaries can license the clause headed by plain <em>check</em>. In <em>Amy has checked and will check again</em>, the two verbs are in larger VPs with the complements they individually license. A string such as <em>Amy has and will check it</em> can prompt the hearer to supply <em>checked it</em> after <em>has</em>, rather than take plain <em>check</em> as its complement. Independently checking the form licensed by each verb helps distinguish sharing from recovery of different material. <a href="verbs.html#auxiliary-position-do-support">Chapter 3, auxiliary position</a> · <a href="deixis-and-anaphora.html#anaphoric-clauses">Chapter 17, pro-forms and ellipsis</a></p>
@@ -875,6 +961,23 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p>The subject of the check is understood from the surrounding wording. The infinitival specifies the task introduced in object function. In <em>The caretaker still has to check the side gate</em>, the check appears within a construction expressing a requirement. Both can be appropriate in handover notes. <a class="ref" href="#ex-coord-5.4">[5.4]</a> can function first as a count of the tasks remaining and then as an identification. Readers can find the corresponding limit in <em>one remaining task</em>. A colon can also introduce the specification, as in <em>The caretaker has one remaining task: to check the side gate</em>. If the record needs to make every outstanding action easy to find, the same construction can nominate a set and introduce a visible list. <a href="punctuation.html#when-a-colon-projects-an-answer">Chapter 20, colons</a> · <a href="grammar-and-rhetoric.html">Chapter 21, grammar and rhetoric</a></p>
 <p><strong>Sources.</strong> The numbered examples and minutes are constructed. CGEL ch.&nbsp;15, §§1–3, supplies the distinctions among coordinate structure, markers, and varieties of coordination. The argument clusters, delayed right constituents, and end-attached coordinates draw on §4. The account of supplementation draws on §5 and follows <a href="non-finite-clauses.html">Chapter 14</a> for the distinction between clauses and non-clausal predication.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {

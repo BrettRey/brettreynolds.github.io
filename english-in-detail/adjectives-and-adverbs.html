@@ -8,6 +8,10 @@ html{scroll-behavior:auto}
 body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
 .frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
 main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
 .skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
 .skip-to-chapter:focus{transform:none}
 .tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -595,7 +599,95 @@ Some complement frames and the source of their licensing
 </div>
 <p><a class="ref" href="#ex-adj-3.1a">[3.1a]</a> can contrast current members with past members. <a class="ref" href="#ex-adj-3.1b">[3.1b]</a> restricts the group to those in attendance. The difference matters in minutes. The writer of <a class="ref" href="#ex-adj-3.1b">[3.1b]</a> can go on to say <em>Three members were absent</em>. The construction affects which people the report commits the writer to including in the vote.</p>
 <p>The textbook example <em>Let’s do something similar with diagrams of spacetime</em> places <em>similar</em> after <em>something</em>. The AdjP modifies the indefinite pronoun inside the NP <em>something similar</em>. <em>With diagrams of spacetime</em> tells us what the proposed demonstration would use. <a href="corpus/treebank-evidence.tsv">Treebank examples 6.1</a></p>
-<p>The treebank helps identify exceptions to the tendency for an AdjP with a complement to follow the nominal head. Of 46 apparent prenominal cases with a coded complement, many turned out to be compounds such as <em>time dependent</em> or phrases with another structure. Five clear cases contain a comparative with <em>than</em>, such as <em>higher than average prices</em>. One contains an infinitival in compact prenominal use, <em>easy to clean flooring</em>. There are also quoted phrases used as units before a noun, such as <em>“subject to recall” language</em>. Ordinary postpositive AdjPs with lexically selected complements occur in <em>bands similar to those detected in the rat</em> and <em>people so fiercely proud of their identity</em>. The comparison brings out why the type of complement and the construction containing the AdjP both matter. <a href="corpus/structural-studies-51587.tsv">Treebank counts</a></p>
+<p>In the treebank, an AdjP with a complement rarely precedes the noun it modifies. Of 1,628 such AdjPs modifying a noun, at least 14 come before it (0.9%), as in <em>higher than average prices</em> and <em>easy to clean flooring</em>. The rest follow it, as in <em>bars reminiscent of those in Europe or America</em> and <em>a people so fiercely proud of their identity</em>. In 11 of the 14, the complement is <em>than</em> with a short standard, as in <em>a slower than exponential rate</em>.</p>
+<p>Most AdjPs with a complement don’t modify a noun at all. Of 11,030, 71% are predicative, as in <em>You should be ashamed of yourself</em>, and 9% are supplements. A complement occurs in about 1 in 10,000 attributive AdjPs, against 77% of postpositive AdjPs after a noun and 38% of predicative AdjPs.</p>
+<details class="frequency-table">
+<summary>
+AdjPs with and without a complement, by function, in the treebank of 14 December 2026
+</summary>
+<table>
+<colgroup>
+<col style="width: 19%">
+<col style="width: 17%">
+<col style="width: 30%">
+<col style="width: 9%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Function of the AdjP</th>
+<th style="text-align: right;">With a complement</th>
+<th style="text-align: right;">Share of AdjPs with a complement</th>
+<th style="text-align: right;">All AdjPs</th>
+<th style="text-align: right;">Share with a complement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Attributive, before a noun</td>
+<td style="text-align: right;">at least 14</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">136,102</td>
+<td style="text-align: right;">1 in 10,000</td>
+</tr>
+<tr>
+<td style="text-align: left;">Postpositive, after a noun</td>
+<td style="text-align: right;">1,614</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">2,084</td>
+<td style="text-align: right;">77%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Postpositive, after a pronoun or fused head</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;">27%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Predicative</td>
+<td style="text-align: right;">7,872</td>
+<td style="text-align: right;">71%</td>
+<td style="text-align: right;">20,736</td>
+<td style="text-align: right;">38%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Supplement</td>
+<td style="text-align: right;">967</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">1,820</td>
+<td style="text-align: right;">53%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other</td>
+<td style="text-align: right;">462</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">5,000</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">11,030</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">166,112</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Hyphenated forms before a noun, such as <em>hard-to-reach</em>, outside the totals</td>
+<td style="text-align: right;">at least 21</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>A token is an AdjP in any function, with a coordination of AdjPs counted once. A complement is a dependent annotated as one, including the object of <em>worth</em> and one licensed by <em>too</em>, <em>so</em>, or a comparative. Left out are 65 AdjPs whose only complement is a gap and 463 whose head is a preposition in that use (<a href="preposition-phrases.html#preposition-adjective-verb">Chapter 7, §2.2</a>), such as causal <em>due</em> and <em>close</em> with a <em>to</em>-PP. <em>Such</em> with an <em>as</em>-standard counts (<a href="comparative-constructions.html#non-scalar-governors-and-standards">Chapter 13, §3.6</a>); without the 469 cases of <em>such as</em> after a noun, the attributive share is 1.2% of 1,159.</p>
+<p>All 62 attributive AdjPs annotated with a complement were read, and 12 are kept. One is a hyphenated form and goes in the hyphenated row, and 4 quoted or titled units, such as <em>“subject to recall” language</em>, are left out. The other 45 have no complement: compounds such as <em>a time dependent decrease</em>, ranges such as <em>low to moderate levels</em>, and <em>than</em>-phrases that belong to <em>more</em>, as in <em>more for commercial than military gain</em>.</p>
+<p>The other cells are annotation counts. From each, 20 tokens were read, and any headed by a preposition were set aside. For attributive and predicative AdjPs without a complement, 20 of 20 were correct; for postpositive AdjPs after a noun, 18 of 20; for predicative AdjPs with a complement, 18 of 19; for supplements with a complement, 16 of 17; and for “Other”, 12 of 16. Most of the rest are equivocal, as when <em>in size</em> in <em>massive in size</em> may be an adjunct.</p>
+<p>A search of the sentence text that ignores the labels looked before nouns for an adjective with <em>than</em> or an infinitival, for <em>than</em>, <em>as</em>, or <em>to</em> in a modifier, and for hyphenated forms. It found 2 attributive cases annotated as modifiers of a numeral, as in <em>greater than 90% reduction</em>, which are added, and the hyphenated forms in the table, such as <em>a larger-than-life character</em>. Counting those gives 35 of 1,649 (2.1%). Participles such as <em>related</em> in <em>systemic issues related to these accountability failures</em> are annotated as verbs and aren’t counted.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p><a href="corpus/counts-adjectives-and-adverbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-adjectives-and-adverbs-2026-12-14.tsv">Checked examples</a></p>
+</details>
 <h3 id="use-outside-the-nominal">3.2 Predicative complements, adjuncts and supplements</h3>
 <p>A predicative complement may describe the subject, as in <em>The latch felt hot</em>, or the object, as in <em>Amy found the latch hot</em>. In <em>Amy painted the latch red</em>, the AdjP describes a result. In <em>Amy carried the latch home loose</em>, <em>loose</em> can instead describe its state during transport. A supplement such as <em>exhausted after the climb</em> may have a more detached relation to the clause.</p>
 <p><span id="adjp-plus"></span>An AdjP can also head a supplement with its own external complement. In <em>Amy crept downstairs, <span class="constituent-bracket">[</span>both children asleep<span class="constituent-bracket">]</span></em>, the AdjP <em>asleep</em> heads the supplement, and the NP <em>both children</em> is the expression it describes. The whole supplement is an <strong>AdjP⁺</strong>. Compare <em>both children were asleep</em>, where the VP <em>were asleep</em> heads a clause. <a href="glossary.html#plus-phrase">Glossary</a> · <a href="non-finite-clauses.html#clause-and-adjective-phrase">Chapter 14, §9.1</a></p>
@@ -1068,6 +1160,23 @@ Look up an adjective or adverb construction
 </details>
 <p><strong>Sources.</strong> The examples illustrate the analysis. They are constructed or adapted from the comparisons in the studies cited in the relevant sections. The <em>fancy Italian restaurant</em> example comes from Berg and Lohmann. The dress contrast adapts Glass’s examples. The scenarios for <em>fake concert</em> paraphrase Ross, Kim and Davidson’s experiment. CGEL ch.&nbsp;6, §§1–4, treats adjective diagnostics, AdjP structure and restrictions on adjective position. §§5–7 treat the limits of the adverb category, AdvP complementation and modification, linear position, degree and focusing. The linked English Constructionary entries supply additional comparisons.</p>
 </main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
   const button = document.querySelector('#toggle-all');
   const items = [...document.querySelectorAll('details.example')];
   if (!items.length) {

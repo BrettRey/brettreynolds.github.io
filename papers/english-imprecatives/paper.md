@@ -2,7 +2,7 @@
 title: "Damn him to hell, fuck me for giving a shit, thank you for coming: How Far Generalizations Reach in English"
 author: "Brett Reynolds"
 year: "2026"
-status: "Under review at English Language and Linguistics"
+status: "Submitted to English Language and Linguistics"
 submitted: "2026-11-24"
 canonical_url: "https://ling.auf.net/lingbuzz/010557"
 preprint_date: "2026-11-24"

@@ -82,7 +82,7 @@ const papers = [
     slug: "truth-tracking-profiles",
     title: "Truth-Tracking Profiles: What Large Language Models Participate In",
     shortTitle: "Truth-Tracking Profiles",
-    status: "Preprint",
+    status: "Submitted to Synthese",
     year: "2026",
     sourceTex: "papers/retarget/truth-tracking-profiles/main.tex",
     bibliography: ["papers/retarget/truth-tracking-profiles/references.bib"],
@@ -124,7 +124,7 @@ const papers = [
     slug: "effective-without-warrant",
     title: "Effective without warrant: Causal-normative networks and the social life of status",
     shortTitle: "Effective without warrant",
-    status: "Under review at Synthese",
+    status: "Preprint",
     year: "2026",
     sourceTex: "papers/queue/effective-without-warrant/main.tex",
     bibliography: ["papers/queue/effective-without-warrant/references-standalone.bib"],
@@ -136,7 +136,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {Effective without warrant: Causal-normative networks and the social life of status},
   year = {2026},
-  note = {Preprint, PhilArchive; under review at Synthese},
+  note = {Preprint, PhilArchive},
   url = {https://philarchive.org/rec/REYEWW}
 }
 `,
@@ -145,7 +145,7 @@ const papers = [
     slug: "what-do-we-mean-by-language",
     title: "What do we mean by language? A pluralist map for the language sciences",
     shortTitle: "What do we mean by language?",
-    status: "Under review at Language Sciences",
+    status: "Submitted to Language Sciences",
     year: "2026",
     sourceTex: "papers/queue/what-do-we-mean-by-language/main.tex",
     bibliography: ["papers/queue/what-do-we-mean-by-language/references.bib", "papers/queue/what-do-we-mean-by-language/references-local.bib"],
@@ -160,7 +160,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {What Do We Mean by Language? A Pluralist Map for the Language Sciences},
   year = {2026},
-  note = {Preprint, LingBuzz/009947 and PhilArchive; under review at Language Sciences},
+  note = {Preprint, LingBuzz/009947 and PhilArchive},
   url = {https://philarchive.org/rec/REYWDW}
 }
 `,
@@ -169,7 +169,7 @@ const papers = [
     slug: "english-determinatives-as-nouns",
     title: "English determinatives as nouns",
     shortTitle: "English determinatives as nouns",
-    status: "Under review at English Language and Linguistics",
+    status: "Preprint",
     year: "2026",
     sourceTex: "papers/queue/determinatives-as-nouns/main.tex",
     bibliography: ["papers/queue/determinatives-as-nouns/references.bib", "papers/queue/determinatives-as-nouns/references-local.bib"],
@@ -181,7 +181,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {English Determinatives as Nouns},
   year = {2026},
-  note = {Preprint, LingBuzz/009939; under review at English Language and Linguistics},
+  note = {Preprint, LingBuzz/009939},
   url = {https://lingbuzz.net/lingbuzz/009939}
 }
 `,
@@ -372,7 +372,7 @@ const papers = [
     slug: "english-countability",
     title: "The homeostatic maintenance of English countability: Bidirectional inference and the stability of grammatical clusters",
     shortTitle: "The homeostatic maintenance of English countability",
-    status: "Under review at Linguistics",
+    status: "Preprint",
     year: "2025",
     sourceTex: "papers/queue/countability/main.tex",
     bibliography: ["papers/queue/countability/references.bib", "papers/queue/countability/references-local.bib"],
@@ -384,7 +384,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {The Homeostatic Maintenance of English Countability: Bidirectional Inference and the Stability of Grammatical Clusters},
   year = {2025},
-  note = {Preprint, LingBuzz/009537; under review at Linguistics},
+  note = {Preprint, LingBuzz/009537},
   url = {https://ling.auf.net/lingbuzz/009537}
 }
 `,
@@ -393,7 +393,7 @@ const papers = [
     slug: "definiteness-and-deitality",
     title: "Definiteness and Deitality in English: A Projectibility-First Account",
     shortTitle: "Definiteness and deitality in English",
-    status: "Under review at Journal of Linguistics",
+    status: "Preprint",
     year: "2025",
     sourceTex: "papers/queue/definiteness-and-deitality/Claude.tex",
     bibliography: [
@@ -410,7 +410,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {Definiteness and Deitality in English: A Projectibility-First Account},
   year = {2025},
-  note = {Preprint, LingBuzz/009369; under review at Journal of Linguistics},
+  note = {Preprint, LingBuzz/009369},
   url = {https://ling.auf.net/lingbuzz/009369}
 }
 `,
@@ -447,7 +447,7 @@ const papers = [
     slug: "how-to-study-boundary-phenomena",
     title: "Measuring Stable Diagnostic Ambiguity: A Quantitative Workflow for Small-n Grammatical Boundary Phenomena",
     shortTitle: "Measuring stable diagnostic ambiguity",
-    status: "Under review at Journal of Quantitative Linguistics",
+    status: "Revise and resubmit, Journal of Quantitative Linguistics",
     year: "2025",
     sourceTex: "papers/queue/reciprocals-boundary-phenomena/main.tex",
     bibliography: [
@@ -462,7 +462,7 @@ const papers = [
   author = {Reynolds, Brett},
   title = {Measuring Stable Diagnostic Ambiguity: A Quantitative Workflow for Small-n Grammatical Boundary Phenomena},
   year = {2025},
-  note = {Preprint, LingBuzz/009294; under review at Journal of Quantitative Linguistics},
+  note = {Preprint, LingBuzz/009294},
   url = {https://ling.auf.net/lingbuzz/009294}
 }
 `,
@@ -681,7 +681,7 @@ ${items}
 }
 
 function renderStatus(status) {
-  const underReviewMatch = status.match(/^(Under review at )(.+)$/);
+  const underReviewMatch = status.match(/^(Under review at |Submitted to |Revise and resubmit, )(.+)$/);
   if (underReviewMatch) {
     return `${escapeHtml(underReviewMatch[1])}<em>${escapeHtml(underReviewMatch[2])}</em>`;
   }

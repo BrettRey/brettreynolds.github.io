@@ -2,7 +2,7 @@
 title: "What do we mean by language? A pluralist map for the language sciences"
 author: "Brett Reynolds"
 year: "2026"
-status: "Under review at Language Sciences"
+status: "Submitted to Language Sciences"
 canonical_url: "https://philarchive.org/rec/REYWDW"
 website_url: "https://brettreynolds.ca/papers/what-do-we-mean-by-language/"
 markdown_url: "https://brettreynolds.ca/papers/what-do-we-mean-by-language/paper.md"

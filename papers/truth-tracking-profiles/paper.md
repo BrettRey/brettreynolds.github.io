@@ -2,7 +2,7 @@
 title: "Grounding Without Corrective Control: Truth-Tracking Profiles for Large Language Models"
 author: "Brett Reynolds"
 year: "2026"
-status: "Under review at Synthese"
+status: "Submitted to Synthese"
 canonical_url: "https://philarchive.org/rec/REYTPW"
 website_url: "https://brettreynolds.ca/papers/truth-tracking-profiles/"
 markdown_url: "https://brettreynolds.ca/papers/truth-tracking-profiles/paper.md"

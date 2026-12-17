@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rot check for the homepage Open questions section.
+"""Rot check for the research page Open questions section.
 
 Runs from a PostToolUse hook whenever the personal-website homepage is edited.
 Nothing here can decide whether a question is still open; only Brett can. What
@@ -19,7 +19,7 @@ import re
 import sys
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
-INDEX = SITE / "index.html"
+INDEX = SITE / "research.html"
 PUBS = SITE / "publications.html"
 
 STALE_AFTER_DAYS = 90
@@ -43,7 +43,7 @@ def main() -> int:
     html = INDEX.read_text(encoding="utf-8", errors="replace")
 
     if 'id="open-questions"' not in html:
-        print("[openq] WARNING: the Open questions section is gone from index.html.")
+        print("[openq] WARNING: the Open questions section is gone from research.html.")
         print("[openq] If that was deliberate, drop this hook. If not, restore it.")
         return 0
 
@@ -96,7 +96,7 @@ def main() -> int:
     for q in questions:
         print(f"[openq]   * {q}")
     print("[openq] For each: still open? still the right defeat condition?")
-    print("[openq] When re-reviewed, update the OPENQ-REVIEWED stamp in index.html.")
+    print("[openq] When re-reviewed, update the OPENQ-REVIEWED stamp in research.html.")
     return 0
 
 

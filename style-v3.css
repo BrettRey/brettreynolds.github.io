@@ -348,9 +348,9 @@ footer {
 .fieldfocus a { text-decoration: underline; text-underline-offset: 0.14em; }
 .anchor { display: block; height: 0; }
 
-#f-ai:target     ~ .matrix tbody:not(.whole) td:not(:nth-child(1)),
+#f-ai:target     ~ .matrix tbody:not(.whole) td:not(:nth-child(3)),
 #f-phil:target   ~ .matrix tbody:not(.whole) td:not(:nth-child(2)),
-#f-gram:target   ~ .matrix tbody:not(.whole) td:not(:nth-child(3)) { opacity: 0.25; }
+#f-gram:target   ~ .matrix tbody:not(.whole) td:not(:nth-child(1)) { opacity: 0.25; }
 
 /* ---- Publication state: a workflow fact, not an epistemic grade (v7) ---- */
 .state {

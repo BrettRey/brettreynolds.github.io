@@ -818,6 +818,7 @@ ${companionEntries ? `${companionEntries}\n` : ""}- [English Constructionary](ht
 
 ## Human-Facing Pages
 
+- [Research and open questions](https://brettreynolds.ca/research.html) — English grammar, philosophy of science and AI evaluation.
 - [Publications](${baseUrl}/publications.html): Full publication list.
 - [Essays](${baseUrl}/essays.html): Human-facing essays and talks.
 - [Why I Work This Way](${baseUrl}/why-i-work-this-way.html): An essay on speed, projectibility-first research, and agentic Codex/Claude Code-style systems as workspace infrastructure for science and philosophy.

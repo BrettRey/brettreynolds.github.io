@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -704,21 +707,13 @@ How the reference of <i>they</i> is established
 <summary>
 Functions of reflexive pronouns in the treebank of 14 December 2026
 </summary>
+<p>All reflexives, by use and function, over all three sources:</p>
 <table>
-<colgroup>
-<col style="width: 18%">
-<col style="width: 12%">
-<col style="width: 26%">
-<col style="width: 19%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Use and function</th>
 <th style="text-align: right;">Reflexives</th>
 <th style="text-align: right;">P(function | reflexive)</th>
-<th style="text-align: right;">Personal pronouns</th>
-<th style="text-align: right;">P(reflexive | pronoun)</th>
 </tr>
 </thead>
 <tbody>
@@ -726,86 +721,156 @@ Functions of reflexive pronouns in the treebank of 14 December 2026
 <td style="text-align: left;">Direct object within VP</td>
 <td style="text-align: right;">601</td>
 <td style="text-align: right;">43%</td>
-<td style="text-align: right;">6,519</td>
-<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Indirect object within VP</td>
 <td style="text-align: right;">22</td>
 <td style="text-align: right;">1.6%</td>
-<td style="text-align: right;">674</td>
-<td style="text-align: right;">3%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement within PP</td>
 <td style="text-align: right;">256</td>
 <td style="text-align: right;">18%</td>
-<td style="text-align: right;">2,971</td>
-<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Predicative complement within VP</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">1 of 1,392</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">All complement uses</td>
 <td style="text-align: right;">880</td>
 <td style="text-align: right;">63%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Modifier within NP or nominal</td>
 <td style="text-align: right;">396</td>
 <td style="text-align: right;">28%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Adjunct within VP</td>
 <td style="text-align: right;">101</td>
 <td style="text-align: right;">7%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">In an ascriptive supplement or <em>as</em>-PP</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">9 of 1,392</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">All emphatic uses</td>
 <td style="text-align: right;">506</td>
 <td style="text-align: right;">36%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Other functions</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">6 of 1,392</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">All reflexives</td>
 <td style="text-align: right;">1,392</td>
 <td style="text-align: right;">100%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>The counts take every reflexive form in the trees, 3 of them written as two words, as in <em>Do your self a favor</em>. About 1 in 1,300 words is a reflexive. The book title <em>Life Itself</em> is left out. The pronoun column counts <em>I</em>, <em>me</em>, <em>we</em>, <em>us</em>, <em>you</em>, <em>he</em>, <em>him</em>, <em>she</em>, <em>her</em>, <em>it</em>, <em>they</em>, <em>them</em>, and the reflexive forms in each function.</p>
+<p>Personal pronouns as direct object, indirect object, or complement within a PP, reflexives included, over all three sources:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Function</th>
+<th style="text-align: right;">Personal pronouns</th>
+<th style="text-align: right;">P(function)</th>
+<th style="text-align: right;">Reflexives</th>
+<th style="text-align: right;">P(reflexive | function)</th>
+<th style="text-align: right;">P(function | reflexive)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Direct object within VP</td>
+<td style="text-align: right;">6,519</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">601</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">68%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Indirect object within VP</td>
+<td style="text-align: right;">674</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">2.5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement within PP</td>
+<td style="text-align: right;">2,971</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">29%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All three functions</td>
+<td style="text-align: right;">10,164</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">879</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>P(reflexive | function) in each source:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Function</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Direct object within VP</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Indirect object within VP</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">7 of 247</td>
+<td style="text-align: right;">3 of 88</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement within PP</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All three functions</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+<p>The counts take every reflexive form in the trees, 3 of them written as two words, as in <em>Do your self a favor</em>. About 1 in 1,300 words is a reflexive. The book title <em>Life Itself</em> is left out. In the second and third tables, the personal pronouns are <em>I</em>, <em>me</em>, <em>we</em>, <em>us</em>, <em>you</em>, <em>he</em>, <em>him</em>, <em>she</em>, <em>her</em>, <em>it</em>, <em>they</em>, <em>them</em>, and the reflexive forms, and the second table’s P(function | reflexive) is taken over the 879 reflexives in those three functions, not all 1,392.</p>
 <p>Emphatic uses follow <a href="https://doi.org/10.1017/9781316423530.018">Stirling and Huddleston 2002, ch.&nbsp;17, §3.2</a>. A clause-final emphatic reflexive whose antecedent is the subject, as in <em>try the steps themselves</em>, is an adjunct within the VP even where the annotation attaches it to the phrase before it. Reflexives in ascriptive supplements, as in <em>itself savage in many respects</em>, and in <em>as</em>-PPs, as in <em>As a proud Scot myself</em>, are counted apart. All 28 annotated as supplements, subjects, predicative complements, or other functions were read and assigned by use, as were 5 NP modifiers. Most other functions are subjects, as in <em>myself and other customers</em>.</p>
 <p>Every token in the smaller rows was read, and 20 from each larger row. All were correct but two. In <em>committing yourself a full open-water course</em>, which lacks <em>to</em>, <em>yourself</em> may not be an indirect object, and in <em>by the way I feel myself</em>, <em>myself</em> may be the object of <em>feel</em>. Samples of 20 pronouns in each base were correct, but 2 of the 20 indirect objects are in defective text.</p>
 <p>A search of the sentence text for the reflexive spellings, as one word or two, found 1,394, the 1,392 counted and the 2 left out. It found no <em>themself</em>, <em>ourself</em>, <em>hisself</em>, or <em>theirselves</em>. Screens for NP modifiers whose head doesn’t agree with the reflexive, direct objects that might be emphatic, reflexives after a comma, dash, or bracket or in an <em>as</em>-PP, and reflexives in unusual positions were read in full, and beyond the 5 NP modifiers they found nothing to change.</p>
-<p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
+<p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-deixis-and-anaphora-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-deixis-and-anaphora-2026-12-14.tsv">Checked examples</a></p>
 </details>
 <h3 id="reflexives-licensed-by-a-noun-or-by-a-discourse-perspective">3.3 Reflexives licensed by a noun or by a discourse perspective</h3>

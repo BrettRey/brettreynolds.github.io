@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -630,298 +633,355 @@ The treebank of 14 December 2026 by source
 <summary>
 Reduced <i>’s</i> as <i>is</i> or <i>has</i> in the treebank of 14 December 2026
 </summary>
-<p>Which verb a reduced <em>’s</em> realises, and how often each verb is reduced, where reduction is possible:</p>
-<table>
+<p>Where reduction is possible, by verb, over all three sources:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
 <thead>
 <tr>
-<th style="text-align: left;">Measure</th>
-<th style="text-align: right;">Count</th>
-<th style="text-align: right;">Out of</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(verb)</th>
+<th style="text-align: right;">As <em>’s</em></th>
+<th style="text-align: right;">P(<em>’s</em> | verb)</th>
+<th style="text-align: right;">P(verb | <em>’s</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">P(<em>is</em> | <em>’s</em>)</td>
+<td style="text-align: left;"><em>is</em></td>
+<td style="text-align: right;">16,980</td>
+<td style="text-align: right;">87%</td>
 <td style="text-align: right;">2,320</td>
-<td style="text-align: right;">2,435</td>
+<td style="text-align: right;">14%</td>
 <td style="text-align: right;">95%</td>
 </tr>
 <tr>
-<td style="text-align: left;">P(<em>has</em> | <em>’s</em>)</td>
-<td style="text-align: right;">110</td>
-<td style="text-align: right;">2,435</td>
-<td style="text-align: right;">5%</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>’s</em> undecided between the two</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">2,435</td>
-<td style="text-align: right;">5 of 2,435</td>
-</tr>
-<tr>
-<td style="text-align: left;">P(<em>’s</em> | <em>is</em>)</td>
-<td style="text-align: right;">2,320</td>
-<td style="text-align: right;">16,980</td>
-<td style="text-align: right;">14%</td>
-</tr>
-<tr>
-<td style="text-align: left;">P(<em>’s</em> | <em>has</em>)</td>
-<td style="text-align: right;">110</td>
+<td style="text-align: left;"><em>has</em></td>
 <td style="text-align: right;">2,554</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">110</td>
 <td style="text-align: right;">4%</td>
-</tr>
-</tbody>
-</table>
-<p>By what follows the verb, with a dash where only the other verb is counted:</p>
-<table>
-<colgroup>
-<col style="width: 13%">
-<col style="width: 13%">
-<col style="width: 13%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: left;">What follows</th>
-<th style="text-align: right;"><em>is</em> as <em>’s</em></th>
-<th style="text-align: right;"><em>is</em> in full</th>
-<th style="text-align: right;">Share as <em>’s</em></th>
-<th style="text-align: right;"><em>has</em> as <em>’s</em></th>
-<th style="text-align: right;"><em>has</em> in full</th>
-<th style="text-align: right;">Share as <em>’s</em></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">NP, predicative complement</td>
-<td style="text-align: right;">754</td>
-<td style="text-align: right;">4,075</td>
-<td style="text-align: right;">16%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">NP after <em>there</em></td>
-<td style="text-align: right;">311</td>
-<td style="text-align: right;">962</td>
-<td style="text-align: right;">24%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">Adjective not of past-participle form</td>
-<td style="text-align: right;">628</td>
-<td style="text-align: right;">3,647</td>
-<td style="text-align: right;">15%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">PP</td>
-<td style="text-align: right;">209</td>
-<td style="text-align: right;">809</td>
-<td style="text-align: right;">21%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">Gerund-participial clause</td>
-<td style="text-align: right;">184</td>
-<td style="text-align: right;">818</td>
-<td style="text-align: right;">18%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">Past-participle form, verb or adjective, other than <em>been</em> or <em>got</em></td>
-<td style="text-align: right;">107</td>
-<td style="text-align: right;">3,328</td>
-<td style="text-align: right;">3%</td>
-<td style="text-align: right;">41</td>
-<td style="text-align: right;">1,569</td>
-<td style="text-align: right;">2.5%</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>been</em></td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">46</td>
-<td style="text-align: right;">865</td>
 <td style="text-align: right;">5%</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>got</em>, <em>gotten</em></td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">23</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">79%</td>
-</tr>
-<tr>
-<td style="text-align: left;">Clause, infinitival, or other</td>
-<td style="text-align: right;">74</td>
-<td style="text-align: right;">908</td>
-<td style="text-align: right;">8%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-</tr>
-<tr>
-<td style="text-align: left;">Fronted or omitted complement (<em>here’s</em>, <em>what’s</em>, <em>so is</em>)</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;">113</td>
-<td style="text-align: right;">32%</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0 of 4</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">2,320</td>
-<td style="text-align: right;">14,660</td>
-<td style="text-align: right;">14%</td>
-<td style="text-align: right;">110</td>
-<td style="text-align: right;">2,444</td>
-<td style="text-align: right;">4%</td>
+<td style="text-align: right;">19,534</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">2,430</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>’s</em> undecided between <em>is</em> and <em>has</em>, outside the totals</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>By the host and by source:</p>
-<table>
+<p>By verb and what follows it, over the same tokens:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 14%">
-<col style="width: 13%">
-<col style="width: 10%">
-<col style="width: 15%">
-<col style="width: 13%">
-<col style="width: 10%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th style="text-align: left;">Host or source</th>
-<th style="text-align: right;">All <em>is</em></th>
+<th style="text-align: left;">Verb and what follows</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(verb, what follows)</th>
 <th style="text-align: right;">As <em>’s</em></th>
-<th style="text-align: right;">Share</th>
-<th style="text-align: right;">All <em>has</em></th>
-<th style="text-align: right;">As <em>’s</em></th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: right;">P(<em>’s</em> | verb, what follows)</th>
+<th style="text-align: right;">P(verb, what follows | <em>’s</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><em>it</em></td>
-<td style="text-align: right;">3,457</td>
-<td style="text-align: right;">1,250</td>
-<td style="text-align: right;">36%</td>
-<td style="text-align: right;">264</td>
-<td style="text-align: right;">34</td>
+<td style="text-align: left;"><em>is</em>, NP predicative complement</td>
+<td style="text-align: right;">4,829</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">754</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">31%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em>, NP after <em>there</em></td>
+<td style="text-align: right;">1,273</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">311</td>
+<td style="text-align: right;">24%</td>
 <td style="text-align: right;">13%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><em>he</em>, <em>she</em></td>
-<td style="text-align: right;">579</td>
-<td style="text-align: right;">239</td>
-<td style="text-align: right;">41%</td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">49</td>
-<td style="text-align: right;">27%</td>
+<td style="text-align: left;"><em>is</em>, adjective not of past-participle form</td>
+<td style="text-align: right;">4,275</td>
+<td style="text-align: right;">22%</td>
+<td style="text-align: right;">628</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">26%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><em>that</em></td>
-<td style="text-align: right;">799</td>
-<td style="text-align: right;">316</td>
-<td style="text-align: right;">40%</td>
-<td style="text-align: right;">122</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">5 of 122</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>there</em></td>
-<td style="text-align: right;">1,269</td>
-<td style="text-align: right;">314</td>
-<td style="text-align: right;">25%</td>
-<td style="text-align: right;">46</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">6 of 46</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>here</em> or an interrogative or relative word</td>
-<td style="text-align: right;">561</td>
-<td style="text-align: right;">151</td>
-<td style="text-align: right;">27%</td>
-<td style="text-align: right;">92</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">7 of 92</td>
-</tr>
-<tr>
-<td style="text-align: left;">Any other host</td>
-<td style="text-align: right;">10,315</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">0.5%</td>
-<td style="text-align: right;">1,848</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">9 of 1,848</td>
-</tr>
-<tr>
-<td style="text-align: left;">OANC</td>
-<td style="text-align: right;">13,927</td>
-<td style="text-align: right;">1,429</td>
-<td style="text-align: right;">10%</td>
-<td style="text-align: right;">2,182</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">2.7%</td>
-</tr>
-<tr>
-<td style="text-align: left;">EWT</td>
-<td style="text-align: right;">1,650</td>
-<td style="text-align: right;">344</td>
+<td style="text-align: left;"><em>is</em>, PP</td>
+<td style="text-align: right;">1,018</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">209</td>
 <td style="text-align: right;">21%</td>
-<td style="text-align: right;">225</td>
-<td style="text-align: right;">17</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em>, gerund-participial clause</td>
+<td style="text-align: right;">1,002</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">184</td>
+<td style="text-align: right;">18%</td>
 <td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td style="text-align: left;">GUM</td>
-<td style="text-align: right;">1,403</td>
-<td style="text-align: right;">547</td>
-<td style="text-align: right;">39%</td>
-<td style="text-align: right;">147</td>
-<td style="text-align: right;">33</td>
-<td style="text-align: right;">22%</td>
-</tr>
-<tr>
-<td style="text-align: left;">GUM, spoken genres</td>
-<td style="text-align: right;">758</td>
-<td style="text-align: right;">433</td>
-<td style="text-align: right;">57%</td>
-<td style="text-align: right;">73</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">38%</td>
-</tr>
-<tr>
-<td style="text-align: left;">All written text</td>
-<td style="text-align: right;">16,222</td>
-<td style="text-align: right;">1,887</td>
-<td style="text-align: right;">12%</td>
-<td style="text-align: right;">2,481</td>
-<td style="text-align: right;">82</td>
+<td style="text-align: left;"><em>is</em>, past-participle form, verb or adjective, other than <em>been</em> or <em>got</em></td>
+<td style="text-align: right;">3,435</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">107</td>
 <td style="text-align: right;">3%</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em>, clause, infinitival, or other</td>
+<td style="text-align: right;">982</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em>, fronted or omitted complement (<em>here’s</em>, <em>what’s</em>, <em>so is</em>)</td>
+<td style="text-align: right;">166</td>
+<td style="text-align: right;">0.8%</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">32%</td>
+<td style="text-align: right;">2.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em>, past-participle form, verb or adjective, other than <em>been</em> or <em>got</em></td>
+<td style="text-align: right;">1,610</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">1.7%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em>, <em>been</em></td>
+<td style="text-align: right;">911</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">1.9%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em>, <em>got</em> or <em>gotten</em></td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">79%</td>
+<td style="text-align: right;">0.9%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em>, fronted or omitted complement</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4 of 19,534</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 4</td>
+<td style="text-align: right;">0 of 2,430</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">19,534</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">2,430</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
-<p>A token is a finite <em>is</em> or <em>has</em>, in full or as <em>’s</em>. <em>Is</em> covers every use of primary <em>be</em>, and <em>has</em> counts as the perfect auxiliary, <em>has got</em> included. Lexical <em>has</em> (1,580) and the single words <em>isn’t</em> (166) and <em>hasn’t</em> (43) are outside the universe. The 66 typed without an apostrophe, as in <em>its</em> for <em>it’s</em>, count as reduced.</p>
+<p>By verb and the host before it, over the same tokens:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Verb and host</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(verb, host)</th>
+<th style="text-align: right;">As <em>’s</em></th>
+<th style="text-align: right;">P(<em>’s</em> | verb, host)</th>
+<th style="text-align: right;">P(verb, host | <em>’s</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>is</em> after <em>it</em></td>
+<td style="text-align: right;">3,457</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">1,250</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">51%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em> after <em>he</em>, <em>she</em></td>
+<td style="text-align: right;">579</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em> after <em>that</em></td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">316</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em> after <em>there</em></td>
+<td style="text-align: right;">1,269</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">314</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em> after <em>here</em> or an interrogative or relative word</td>
+<td style="text-align: right;">561</td>
+<td style="text-align: right;">2.9%</td>
+<td style="text-align: right;">151</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>is</em> after any other host</td>
+<td style="text-align: right;">10,315</td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.5%</td>
+<td style="text-align: right;">2.1%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after <em>it</em></td>
+<td style="text-align: right;">264</td>
+<td style="text-align: right;">1.4%</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">1.4%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after <em>he</em>, <em>she</em></td>
+<td style="text-align: right;">182</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">2.0%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after <em>that</em></td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5 of 122</td>
+<td style="text-align: right;">5 of 2,430</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after <em>there</em></td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">0.2%</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6 of 46</td>
+<td style="text-align: right;">6 of 2,430</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after <em>here</em> or an interrogative or relative word</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">0.5%</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7 of 92</td>
+<td style="text-align: right;">7 of 2,430</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em> after any other host</td>
+<td style="text-align: right;">1,848</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9 of 1,848</td>
+<td style="text-align: right;">9 of 2,430</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">19,534</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">2,430</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>P(<em>’s</em> | verb) in each source, in GUM’s spoken genres, and in all written text:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+<th style="text-align: right;">GUM spoken genres</th>
+<th style="text-align: right;">All written text</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>is</em></td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">21%</td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">57%</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>has</em></td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">22%</td>
+<td style="text-align: right;">38%</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">37%</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">11%</td>
+</tr>
+</tbody>
+</table>
+<p>A token is a finite <em>is</em> or <em>has</em>, in full or as <em>’s</em>. <em>Is</em> covers every use of primary <em>be</em>, and <em>has</em> counts as the perfect auxiliary, <em>has got</em> included. Lexical <em>has</em> (1,580) and the single words <em>isn’t</em> (166) and <em>hasn’t</em> (43) are outside the universe. The 66 typed without an apostrophe, as in <em>its</em> for <em>it’s</em>, count as reduced. The 5 undecided tokens, all before a past-participle form other than <em>been</em> or <em>got</em>, bring the reduced tokens to 2,435.</p>
 <p>Reduction needs a host: a subject, a relative or interrogative word, <em>here</em>, <em>there</em>, or connective <em>so</em>, <em>neither</em>, or <em>nor</em>. Left out are tokens with no such host, after a coordinator, a central adjunct, or another preposed phrase (1,385), full forms after punctuation (1,990), stranded forms (243), <em>that is</em> meaning ‘that is to say’ (97), and tokens after a sibilant, such as <em>this</em> or <em>which</em> (4,663), where <em>’s</em> appears once (<em>this’s likely the explanation</em>). So are 39 the book leaves open, after <em>than</em> or a longer interrogative phrase or before a gap (<em>how difficult it is to make such judgments</em>).</p>
 <p>All reduced tokens in the rows for past-participle forms, <em>been</em>, <em>got</em>, clauses, and fronted or omitted complements, or after other hosts, were read, as were 26 broken off before any complement and left out. Elsewhere, 20 tokens a cell, chosen by hash rank, were read. All were correct but a <em>that is</em> meaning ‘that is to say’, which prompted the exclusion above, a <em>has</em> cited as a word, and three of unclear analysis, left in. The trees’ own <em>be</em> or <em>have</em> never conflicts with the verb assigned by rule or by reading.</p>
 <p>Searches of the text that ignore the trees’ verb labels found no missed verb. They read 100 of 721 unsplit words in <em>’s</em> where a verb could stand, 100 of 209 unsplit <em>its</em>, and all 25 <em>is</em> and <em>has</em> the trees don’t treat as verbs. The existential shares in <a href="information-packaging.html#dummy-and-locative-there">Chapter 16</a> count every singular present-tense <em>be</em> in an existential, inverted, negative, and stranded forms included.</p>

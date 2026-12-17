@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -1310,24 +1313,60 @@ Verb agreement with a plural displaced subject in the treebank of 14 December 20
 <summary>
 Clausal subjects and extraposed subjects in the treebank of 14 December 2026
 </summary>
-<p>Position by clause type:</p>
+<p>By clause type, over all 2,014 clauses:</p>
 <table>
 <colgroup>
-<col style="width: 12%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 11%">
-<col style="width: 18%">
-<col style="width: 18%">
-<col style="width: 21%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Clause type</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;">Subject</th>
-<th style="text-align: right;">Extraposed</th>
+<th style="text-align: right;">P(type)</th>
 <th style="text-align: right;">P(subject | type)</th>
+<th style="text-align: right;">P(extraposed | type)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Declarative content clause</td>
+<td style="text-align: right;">758</td>
+<td style="text-align: right;">38%</td>
+<td style="text-align: right;">2.0%</td>
+<td style="text-align: right;">all but 15 of 758</td>
+</tr>
+<tr>
+<td style="text-align: left;">Finite interrogative clause</td>
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">46%</td>
+<td style="text-align: right;">54%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infinitival</td>
+<td style="text-align: right;">1,087</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">95%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">2,014</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">93%</td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by position:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Clause type</th>
 <th style="text-align: right;">P(type | subject)</th>
 <th style="text-align: right;">P(type | extraposed)</th>
 </tr>
@@ -1335,69 +1374,99 @@ Clausal subjects and extraposed subjects in the treebank of 14 December 2026
 <tbody>
 <tr>
 <td style="text-align: left;">Declarative content clause</td>
-<td style="text-align: right;">758</td>
-<td style="text-align: right;">15</td>
-<td style="text-align: right;">743</td>
-<td style="text-align: right;">2.0%</td>
 <td style="text-align: right;">10%</td>
 <td style="text-align: right;">40%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Finite interrogative clause</td>
-<td style="text-align: right;">169</td>
-<td style="text-align: right;">77</td>
-<td style="text-align: right;">92</td>
-<td style="text-align: right;">46%</td>
 <td style="text-align: right;">54%</td>
 <td style="text-align: right;">5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Infinitival</td>
-<td style="text-align: right;">1,087</td>
-<td style="text-align: right;">51</td>
-<td style="text-align: right;">1,036</td>
-<td style="text-align: right;">5%</td>
 <td style="text-align: right;">36%</td>
 <td style="text-align: right;">55%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">2,014</td>
-<td style="text-align: right;">143</td>
-<td style="text-align: right;">1,871</td>
-<td style="text-align: right;">7%</td>
 <td style="text-align: right;">100%</td>
 <td style="text-align: right;">100%</td>
 </tr>
 <tr>
-<td style="text-align: left;">Gerund-participial, outside the totals</td>
-<td style="text-align: right;">1,048</td>
-<td style="text-align: right;">1,030</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">all but 18</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<td style="text-align: left;">Clauses</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">1,871</td>
 </tr>
 </tbody>
 </table>
-<p>Position by length in words:</p>
+<p>By length in words, over the same clauses:</p>
 <table>
 <colgroup>
-<col style="width: 7%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 11%">
 <col style="width: 20%">
 <col style="width: 20%">
-<col style="width: 23%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Length</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;">Subject</th>
-<th style="text-align: right;">Extraposed</th>
+<th style="text-align: right;">P(length)</th>
 <th style="text-align: right;">P(subject | length)</th>
+<th style="text-align: right;">P(extraposed | length)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1–5</td>
+<td style="text-align: right;">224</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">87%</td>
+</tr>
+<tr>
+<td style="text-align: left;">6–10</td>
+<td style="text-align: right;">574</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">89%</td>
+</tr>
+<tr>
+<td style="text-align: left;">11–15</td>
+<td style="text-align: right;">522</td>
+<td style="text-align: right;">26%</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">94%</td>
+</tr>
+<tr>
+<td style="text-align: left;">16–20</td>
+<td style="text-align: right;">349</td>
+<td style="text-align: right;">17%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">96%</td>
+</tr>
+<tr>
+<td style="text-align: left;">21 or more</td>
+<td style="text-align: right;">345</td>
+<td style="text-align: right;">17%</td>
+<td style="text-align: right;">6 of 345</td>
+<td style="text-align: right;">all but 6 of 345</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">2,014</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">93%</td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by position:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Length</th>
 <th style="text-align: right;">P(length | subject)</th>
 <th style="text-align: right;">P(length | extraposed)</th>
 </tr>
@@ -1405,62 +1474,43 @@ Clausal subjects and extraposed subjects in the treebank of 14 December 2026
 <tbody>
 <tr>
 <td style="text-align: left;">1–5</td>
-<td style="text-align: right;">224</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">196</td>
-<td style="text-align: right;">13%</td>
 <td style="text-align: right;">20%</td>
 <td style="text-align: right;">10%</td>
 </tr>
 <tr>
 <td style="text-align: left;">6–10</td>
-<td style="text-align: right;">574</td>
-<td style="text-align: right;">62</td>
-<td style="text-align: right;">512</td>
-<td style="text-align: right;">11%</td>
 <td style="text-align: right;">43%</td>
 <td style="text-align: right;">27%</td>
 </tr>
 <tr>
 <td style="text-align: left;">11–15</td>
-<td style="text-align: right;">522</td>
-<td style="text-align: right;">33</td>
-<td style="text-align: right;">489</td>
-<td style="text-align: right;">6%</td>
 <td style="text-align: right;">23%</td>
 <td style="text-align: right;">26%</td>
 </tr>
 <tr>
 <td style="text-align: left;">16–20</td>
-<td style="text-align: right;">349</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">335</td>
-<td style="text-align: right;">4%</td>
 <td style="text-align: right;">10%</td>
 <td style="text-align: right;">18%</td>
 </tr>
 <tr>
 <td style="text-align: left;">21 or more</td>
-<td style="text-align: right;">345</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">339</td>
-<td style="text-align: right;">6 of 345</td>
 <td style="text-align: right;">6 of 143</td>
 <td style="text-align: right;">18%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">2,014</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
 <td style="text-align: right;">143</td>
 <td style="text-align: right;">1,871</td>
-<td style="text-align: right;">7%</td>
-<td style="text-align: right;">100%</td>
-<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
 <p>A clause counts if it is subject or extraposed subject after dummy <em>it</em>; a coordination counts once. Infinitival interrogatives such as <em>whom to interview</em> count as infinitivals. Length is in orthographic words, within the trees’ clause boundaries. Left out as allowing only one order are 69 clauses after subject–auxiliary inversion, 44 after <em>seem</em>, <em>appear</em>, and similar verbs (<a href="clause-patterns.html#a-subject-with-little-of-its-own-to-say">Chapter 4, §8.3</a>), 34 subjects of specifying <em>be</em> (<em>To think is to forget a difference</em>) or of a verb with a content-clause complement (<a href="https://doi.org/10.1017/9781316423530.017">Ward et al.&nbsp;2002, ch.&nbsp;16, §7.1</a>), and 22 others, such as <em>it may be that</em>.</p>
-<p>Also left out are 65 after a fronted phrase, as in <em>how difficult it is to …</em>, where none is a subject in the trees and a declarative subject is ungrammatical (<a href="https://doi.org/10.1017/9781316423530.012">Huddleston 2002, ch.&nbsp;11, §8.3</a>); 4 exclamatives; 51 phrases that aren’t clausal subjects; and 7 equivocal cases. Gerund-participials, whose extraposition is restricted (<a href="#extraposition-and-right-dislocation">§9.5</a>), are outside the totals.</p>
+<p>Also left out are 65 after a fronted phrase, as in <em>how difficult it is to …</em>, where none is a subject in the trees and a declarative subject is ungrammatical (<a href="https://doi.org/10.1017/9781316423530.012">Huddleston 2002, ch.&nbsp;11, §8.3</a>); 4 exclamatives; 51 phrases that aren’t clausal subjects; and 7 equivocal cases. Gerund-participials, whose extraposition is restricted (<a href="#extraposition-and-right-dislocation">§9.5</a>), are outside the totals; all but 18 of the 1,048 are subjects.</p>
 <p>All 143 subjects were read, with every interrogative, every clause with <em>unclear</em> or <em>difficult</em>, and every exclusion except inversion (21 of 69 read). The extraposed declaratives and infinitivals are annotation counts. Twenty were read from each, from each length band, and from the gerund-participial subjects, and all 120 were correct. The clause boundaries sometimes take in a final phrase of the main clause.</p>
 <p>A search of the word strings for <em>it</em>, a verb such as <em>be</em> or <em>take</em>, and an introducer such as <em>that</em>, <em>to</em>, or <em>whether</em> found 1,342 places outside the count. Of 100 read, 2 were missed extraposed infinitivals, now included with others found by searching the trees’ structure. Searches for clauses opening with these words gave no missed subject in 222 read. The counts are lower bounds, but at the rate found the share stays at 93%.</p>
 <p>The share extraposed is 93% in OANC, 95% in EWT, and 90% in GUM, and 93% for each model family.</p>

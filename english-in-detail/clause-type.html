@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -589,158 +592,148 @@ Examples and their classifications
 <summary>
 The five major clause types among main clauses in the treebank of 14 December 2026
 </summary>
-<p>Main clauses by clause type:</p>
-<table>
+<p>Main clauses by clause type, over all three sources; each row gives P(final mark | clause type):</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 13%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
 </colgroup>
 <thead>
 <tr>
-<th>Clause type</th>
-<th style="text-align: right;">OANC</th>
-<th style="text-align: right;">EWT</th>
-<th style="text-align: right;">GUM</th>
-<th style="text-align: right;">All</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: left;">Clause type</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">P(clause type)</th>
+<th style="text-align: right;">P(question mark | clause type)</th>
+<th style="text-align: right;">P(full stop | clause type)</th>
+<th style="text-align: right;">P(exclamation mark | clause type)</th>
+<th style="text-align: right;">P(no final mark | clause type)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Declarative</td>
-<td style="text-align: right;">83,122</td>
-<td style="text-align: right;">9,183</td>
-<td style="text-align: right;">7,223</td>
+<td style="text-align: left;">Declarative</td>
 <td style="text-align: right;">99,528</td>
 <td style="text-align: right;">93%</td>
+<td style="text-align: right;">0.2%</td>
+<td style="text-align: right;">84%</td>
+<td style="text-align: right;">0.7%</td>
+<td style="text-align: right;">15%</td>
 </tr>
 <tr>
-<td>Basic interrogative</td>
-<td style="text-align: right;">673</td>
-<td style="text-align: right;">360</td>
-<td style="text-align: right;">174</td>
+<td style="text-align: left;">Basic interrogative</td>
 <td style="text-align: right;">1,207</td>
 <td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">3 of 1,207</td>
+<td style="text-align: right;">6%</td>
 </tr>
 <tr>
-<td>Constituent interrogative</td>
-<td style="text-align: right;">852</td>
-<td style="text-align: right;">209</td>
-<td style="text-align: right;">176</td>
+<td style="text-align: left;">Constituent interrogative</td>
 <td style="text-align: right;">1,237</td>
 <td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">2.3%</td>
+<td style="text-align: right;">3 of 1,237</td>
+<td style="text-align: right;">7%</td>
 </tr>
 <tr>
-<td>Imperative</td>
-<td style="text-align: right;">3,071</td>
-<td style="text-align: right;">942</td>
-<td style="text-align: right;">656</td>
+<td style="text-align: left;">Imperative</td>
 <td style="text-align: right;">4,669</td>
 <td style="text-align: right;">4%</td>
+<td style="text-align: right;">6 of 4,669</td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">29%</td>
 </tr>
 <tr>
-<td>Exclamative</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;">Exclamative</td>
 <td style="text-align: right;">11</td>
 <td style="text-align: right;">1 in 9,700</td>
+<td style="text-align: right;">0 of 11</td>
+<td style="text-align: right;">1 of 11</td>
+<td style="text-align: right;">6 of 11</td>
+<td style="text-align: right;">4 of 11</td>
 </tr>
 <tr>
-<td>All five</td>
-<td style="text-align: right;">87,728</td>
-<td style="text-align: right;">10,694</td>
-<td style="text-align: right;">8,230</td>
+<td style="text-align: left;">All five</td>
 <td style="text-align: right;">106,652</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Interrogative tags, outside the totals</td>
-<td style="text-align: right;">19</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">33</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td><em>Thank you</em> with no subject, outside the totals</td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">29</td>
-<td style="text-align: right;">15</td>
-<td style="text-align: right;">56</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Non-finite clauses standing alone or in quotation marks, outside the totals</td>
-<td style="text-align: right;">353</td>
-<td style="text-align: right;">76</td>
-<td style="text-align: right;">63</td>
-<td style="text-align: right;">492</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Minor constructions, headings, and other clauses set aside by reading, outside the totals</td>
-<td style="text-align: right;">109</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">27</td>
-<td style="text-align: right;">158</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">2.2%</td>
+<td style="text-align: right;">81%</td>
+<td style="text-align: right;">0.7%</td>
+<td style="text-align: right;">16%</td>
 </tr>
 </tbody>
 </table>
-<p>The same clauses by their own final mark:</p>
+<p>The same clauses; each column gives P(clause type | final mark):</p>
 <table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr>
-<th>Clause type</th>
-<th style="text-align: right;">?</th>
-<th style="text-align: right;">.</th>
-<th style="text-align: right;">!</th>
-<th style="text-align: right;">No final mark of its own</th>
+<th style="text-align: left;">Clause type</th>
+<th style="text-align: right;">P(clause type | question mark)</th>
+<th style="text-align: right;">P(clause type | full stop)</th>
+<th style="text-align: right;">P(clause type | exclamation mark)</th>
+<th style="text-align: right;">P(clause type | no final mark)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Declarative</td>
-<td style="text-align: right;">160</td>
-<td style="text-align: right;">83,584</td>
-<td style="text-align: right;">657</td>
-<td style="text-align: right;">15,127</td>
+<td style="text-align: left;">Declarative</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: right;">86%</td>
+<td style="text-align: right;">91%</td>
 </tr>
 <tr>
-<td>Basic interrogative</td>
-<td style="text-align: right;">1,100</td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">68</td>
+<td style="text-align: left;">Basic interrogative</td>
+<td style="text-align: right;">46%</td>
+<td style="text-align: right;">1 in 2,400</td>
+<td style="text-align: right;">3 of 767</td>
+<td style="text-align: right;">0.4%</td>
 </tr>
 <tr>
-<td>Constituent interrogative</td>
-<td style="text-align: right;">1,122</td>
-<td style="text-align: right;">29</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">83</td>
+<td style="text-align: left;">Constituent interrogative</td>
+<td style="text-align: right;">47%</td>
+<td style="text-align: right;">1 in 3,000</td>
+<td style="text-align: right;">3 of 767</td>
+<td style="text-align: right;">0.5%</td>
 </tr>
 <tr>
-<td>Imperative</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">3,202</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: right;">1,363</td>
+<td style="text-align: left;">Imperative</td>
+<td style="text-align: right;">6 of 2,388</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td>Exclamative</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">4</td>
+<td style="text-align: left;">Exclamative</td>
+<td style="text-align: right;">0 of 2,388</td>
+<td style="text-align: right;">1 of 86,852</td>
+<td style="text-align: right;">6 of 767</td>
+<td style="text-align: right;">4 of 16,645</td>
 </tr>
 <tr>
-<td>All five</td>
+<td style="text-align: left;">All five</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
 <td style="text-align: right;">2,388</td>
 <td style="text-align: right;">86,852</td>
 <td style="text-align: right;">767</td>
@@ -748,8 +741,75 @@ The five major clause types among main clauses in the treebank of 14 December 20
 </tr>
 </tbody>
 </table>
-<p>The clauses are those of main-clause status: main clauses, each coordinate counted separately, and clauses in supplements and direct quotations. Left out are 175,509 clauses inside other clauses, 759 set off only by a comma, and 5,911 non-finite supplements. The constituent interrogatives include 113 with <em>be</em> between two NPs and 52 non-finite ones (<em>Why not …?</em>, <em>How to …</em>), both left out of the count in §2.1, and 6 found by reading here. Questions without an auxiliary (<em>Anyone know a release date?</em>) count as interrogatives.</p>
-<p>A clause has a final mark of its own when the mark follows its last word and doesn’t belong to a quotation, title, or later phrase. Non-final coordinates have none. Declaratives asking a question are counted only when written with a question mark, so 114 is a lower bound. Of the 160 declaratives with one, 20 end in a tag word, 17 in an embedded question, and 9 transcribe a rise in speech.</p>
+<p>The same clauses by source; each row gives P(clause type | source):</p>
+<table>
+<colgroup>
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">P(source)</th>
+<th style="text-align: right;">P(declarative | source)</th>
+<th style="text-align: right;">P(basic interrogative | source)</th>
+<th style="text-align: right;">P(constituent interrogative | source)</th>
+<th style="text-align: right;">P(imperative | source)</th>
+<th style="text-align: right;">P(exclamative | source)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">OANC</td>
+<td style="text-align: right;">87,728</td>
+<td style="text-align: right;">82%</td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">0.8%</td>
+<td style="text-align: right;">1.0%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">1 in 8,800</td>
+</tr>
+<tr>
+<td style="text-align: left;">EWT</td>
+<td style="text-align: right;">10,694</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">86%</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">2.0%</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">0 of 10,694</td>
+</tr>
+<tr>
+<td style="text-align: left;">GUM</td>
+<td style="text-align: right;">8,230</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">88%</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">1 of 8,230</td>
+</tr>
+<tr>
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">106,652</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">93%</td>
+<td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">1 in 9,700</td>
+</tr>
+</tbody>
+</table>
+<p>The clauses are those of main-clause status: main clauses, each coordinate counted separately, and clauses in supplements and direct quotations. Left out are 175,509 clauses inside other clauses, 759 set off only by a comma, and 5,911 non-finite supplements. Also outside the totals are 33 interrogative tags, 56 subjectless uses of <em>Thank you</em>, 492 non-finite clauses standing alone or quoted, and 158 minor constructions, headings, and others set aside by reading. The constituent interrogatives include 113 with <em>be</em> between two NPs and 52 non-finite ones (<em>Why not …?</em>, <em>How to …</em>), both left out of the count in §2.1, and 6 found by reading here. Questions without an auxiliary (<em>Anyone know a release date?</em>) count as interrogatives.</p>
+<p>A clause has a final mark of its own when the mark follows its last word and doesn’t belong to a quotation, title, or later phrase. Non-final coordinates have none. Among clauses with a final mark of their own, a question mark ends 97% of the 1,139 basic interrogatives and 0.2% of the 84,401 declaratives. Declaratives asking a question are counted only when written with a question mark, so 114 is a lower bound. Of the 160 declaratives with one, 20 end in a tag word, 17 in an embedded question, and 9 transcribe a rise in speech.</p>
 <p>The declarative, basic interrogative, and imperative rows are annotation counts. Of 20 from each, chosen by hash rank, 20, 20, and 18 were correct; the other 2 were titles. Every declarative and imperative ending in a question mark was read (241 and 32), as were every basic interrogative without one (142), every possible tag (74), and every exclamative. Reading moved to the imperatives 14 of the 59 clauses annotated as present-tense declaratives with no subject, as in <em>don’t let the pictures fool you</em>.</p>
 <p>Text searches independent of the annotation looked for question marks, initial auxiliaries and verbs, exclamative shapes, and tags. Of the 2,707 question marks, 252 closed none of the clauses typed from the annotation; of 100 of these read, 59 ended minor constructions such as <em>What if …?</em> or verbless questions. Reading the hits found 3 clauses missing from the trees, now added, so the counts are close to complete.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
@@ -830,142 +890,222 @@ The five major clause types among main clauses in the treebank of 14 December 20
 <summary>
 Inversion by the function of the interrogative phrase in the treebank of 14 December 2026
 </summary>
-<p>Constituent interrogative main clauses by the function of the interrogative phrase:</p>
-<table>
+<p>Constituent interrogative main clauses in which inversion can apply, by the function of the interrogative phrase:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 27%">
-<col style="width: 36%">
-<col style="width: 36%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th>Function of the interrogative phrase</th>
+<th style="text-align: left;">Function of the interrogative phrase</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">P(function)</th>
 <th style="text-align: right;">With inversion</th>
-<th style="text-align: right;">Without inversion</th>
+<th style="text-align: right;">P(inversion | function)</th>
+<th style="text-align: right;">P(function | inversion)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Subject of a lower clause</td>
+<td style="text-align: left;">Subject of a lower clause</td>
 <td style="text-align: right;">5</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">5 of 847</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5 of 5</td>
+<td style="text-align: right;">5 of 842</td>
 </tr>
 <tr>
-<td>Displaced subject after <em>there</em></td>
+<td style="text-align: left;">Displaced subject after <em>there</em></td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">7 of 847</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7 of 7</td>
+<td style="text-align: right;">7 of 842</td>
 </tr>
 <tr>
-<td>Object</td>
+<td style="text-align: left;">Object</td>
+<td style="text-align: right;">212</td>
+<td style="text-align: right;">25%</td>
 <td style="text-align: right;">210</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">all but 2 of 212</td>
+<td style="text-align: right;">25%</td>
 </tr>
 <tr>
-<td>Predicative complement</td>
+<td style="text-align: left;">Predicative complement</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">11%</td>
 <td style="text-align: right;">88</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">all but 1 of 89</td>
+<td style="text-align: right;">10%</td>
 </tr>
 <tr>
-<td>Other complement of the verb</td>
+<td style="text-align: left;">Other complement of the verb</td>
 <td style="text-align: right;">46</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5%</td>
 </tr>
 <tr>
-<td>Complement of a stranded preposition</td>
+<td style="text-align: left;">Complement of a stranded preposition</td>
 <td style="text-align: right;">43</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5%</td>
 </tr>
 <tr>
-<td>Adjunct other than <em>how come</em></td>
+<td style="text-align: left;">Adjunct other than <em>how come</em></td>
+<td style="text-align: right;">445</td>
+<td style="text-align: right;">53%</td>
 <td style="text-align: right;">443</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">all but 2 of 445</td>
+<td style="text-align: right;">53%</td>
 </tr>
 <tr>
-<td>All of these</td>
+<td style="text-align: left;">All of these</td>
+<td style="text-align: right;">847</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">842</td>
-<td style="text-align: right;">5</td>
+<td style="text-align: right;">all but 5 of 847</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
-<td>Subject of the main clause, outside the totals</td>
-<td style="text-align: right;"></td>
+<td style="text-align: left;">Subject of the main clause, outside the totals</td>
 <td style="text-align: right;">216</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
-<td><em>How come</em>, outside the totals</td>
+<td style="text-align: left;"><em>How come</em>, outside the totals</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">1 of 3</td>
+<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>The same clauses by interrogative word:</p>
-<table>
+<p>All the clauses, subject questions included, by interrogative word:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
 <thead>
 <tr>
-<th>Interrogative word</th>
+<th style="text-align: left;">Interrogative word</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">P(word)</th>
 <th style="text-align: right;">Subject of the main clause</th>
-<th style="text-align: right;">Other function</th>
+<th style="text-align: right;">P(subject | word)</th>
+<th style="text-align: right;">P(word | subject)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><em>who</em>, <em>whom</em></td>
+<td style="text-align: left;"><em>who</em>, <em>whom</em></td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">8%</td>
 <td style="text-align: right;">66</td>
-<td style="text-align: right;">15</td>
+<td style="text-align: right;">81%</td>
+<td style="text-align: right;">31%</td>
 </tr>
 <tr>
-<td><em>what</em></td>
+<td style="text-align: left;"><em>what</em></td>
+<td style="text-align: right;">379</td>
+<td style="text-align: right;">36%</td>
 <td style="text-align: right;">110</td>
-<td style="text-align: right;">269</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">51%</td>
 </tr>
 <tr>
-<td><em>whatever</em></td>
+<td style="text-align: left;"><em>whatever</em></td>
 <td style="text-align: right;">4</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">4 of 1,066</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4 of 4</td>
+<td style="text-align: right;">4 of 216</td>
 </tr>
 <tr>
-<td><em>which</em></td>
+<td style="text-align: left;"><em>which</em></td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">2.5%</td>
 <td style="text-align: right;">18</td>
-<td style="text-align: right;">9</td>
+<td style="text-align: right;">67%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td><em>how</em></td>
+<td style="text-align: left;"><em>how</em></td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">30%</td>
 <td style="text-align: right;">18</td>
-<td style="text-align: right;">306</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td><em>why</em></td>
-<td style="text-align: right;">0</td>
+<td style="text-align: left;"><em>why</em></td>
 <td style="text-align: right;">167</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 167</td>
+<td style="text-align: right;">0 of 216</td>
 </tr>
 <tr>
-<td><em>where</em></td>
-<td style="text-align: right;">0</td>
+<td style="text-align: left;"><em>where</em></td>
 <td style="text-align: right;">61</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 61</td>
+<td style="text-align: right;">0 of 216</td>
 </tr>
 <tr>
-<td><em>whither</em></td>
-<td style="text-align: right;">0</td>
+<td style="text-align: left;"><em>whither</em></td>
 <td style="text-align: right;">1</td>
+<td style="text-align: right;">1 of 1,066</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 1</td>
+<td style="text-align: right;">0 of 216</td>
 </tr>
 <tr>
-<td><em>when</em></td>
-<td style="text-align: right;">0</td>
+<td style="text-align: left;"><em>when</em></td>
 <td style="text-align: right;">19</td>
-</tr>
-<tr>
-<td><em>how come</em></td>
+<td style="text-align: right;">1.8%</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">3</td>
+<td style="text-align: right;">0 of 19</td>
+<td style="text-align: right;">0 of 216</td>
 </tr>
 <tr>
-<td>All</td>
+<td style="text-align: left;"><em>how come</em></td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3 of 1,066</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 3</td>
+<td style="text-align: right;">0 of 216</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">1,066</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">216</td>
-<td style="text-align: right;">850</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
 <p>The clauses are finite constituent interrogative main clauses, including those in supplements and direct quotations. Left out are 2,426 interrogative clauses inside other clauses; 41 set off from a preceding clause only by a comma, which may be quotations or subordinate clauses; 113 with <em>be</em> between two NPs whose subject the tests of <a href="#subject-or-predicative-complement">§2.5</a> leave undecided; 55 without a finite verb, as in <em>Why not …?</em>; and 107 that reading set aside, mostly relatives, headings, exclamatives, and subordinate clauses.</p>
-<p>The function is that of the position the phrase is linked to, in the main clause or a lower one. <em>Where</em> and <em>when</em> are complements with <em>be</em>, <em>put</em>, and verbs of motion (<a href="#choosing-an-interrogative-word">§2.6</a>), and <em>how many</em> and <em>how much</em> count under <em>how</em>. Inversion can’t apply when the phrase is itself the subject, and <a href="#why-and-how-come">§2.3</a> rules it out after <em>how come</em>, so those rows stand outside the totals. The <em>how come</em> question with inversion is a quotation in which <em>did we wind up</em> follows the interrupting <em>they ask</em>.</p>
+<p>The function is that of the position the phrase is linked to, in the main clause or a lower one. <em>Where</em> and <em>when</em> are complements with <em>be</em>, <em>put</em>, and verbs of motion (<a href="#choosing-an-interrogative-word">§2.6</a>), and <em>how many</em> and <em>how much</em> count under <em>how</em>. Inversion can’t apply when the phrase is itself the subject, and <a href="#why-and-how-come">§2.3</a> rules it out after <em>how come</em>, so those rows stand outside the first table’s totals. The <em>how come</em> question with inversion is a quotation in which <em>did we wind up</em> follows the interrupting <em>they ask</em>.</p>
 <p>Every clause in the smaller cells was read. The cells of 50 or more are annotation counts: 20 from each, chosen by hash rank, were read, along with every clause without a final question mark or with an exclamation mark (131). The first readings led to corrections for <em>only when</em>, existential <em>there</em>, and stranded prepositions; after them, all 67 sampled clauses ending in a question mark were correct.</p>
 <p>A search of the text, independent of the annotation, looked for an interrogative word at the start of a sentence or after a comma, colon, or dash, followed by a question mark or, within four words, by an auxiliary and a pronoun. Of the 169 hits the annotation-based search had missed, 129 were read, and only 1, an equivocal case, might be a missed question. Reading 98 clauses the annotation placed inside other clauses recovered 2, so the counts are close to complete.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
@@ -1030,122 +1170,162 @@ What the verb forms rule out
 <summary>
 The verb before the subject in interrogative main clauses in the treebank of 14 December 2026
 </summary>
-<p>Interrogative main clauses that allow inversion, by the verb before the subject:</p>
+<p>Interrogative main clauses that allow inversion, by the verb before the subject; each row gives P(clause type | verb):</p>
 <table>
 <colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
-<th>Verb before the subject</th>
-<th style="text-align: right;">Basic interrogative</th>
-<th style="text-align: right;">Constituent interrogative</th>
-<th style="text-align: right;">All</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: left;">Verb before the subject</th>
+<th style="text-align: right;">Clauses</th>
+<th style="text-align: right;">P(verb)</th>
+<th style="text-align: right;">P(basic interrogative | verb)</th>
+<th style="text-align: right;">P(constituent interrogative | verb)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Supportive <em>do</em></td>
-<td style="text-align: right;">321</td>
-<td style="text-align: right;">352</td>
+<td style="text-align: left;">Supportive <em>do</em></td>
 <td style="text-align: right;">673</td>
 <td style="text-align: right;">33%</td>
+<td style="text-align: right;">48%</td>
+<td style="text-align: right;">52%</td>
 </tr>
 <tr>
-<td><em>Be</em></td>
-<td style="text-align: right;">414</td>
-<td style="text-align: right;">215</td>
+<td style="text-align: left;"><em>Be</em></td>
 <td style="text-align: right;">629</td>
 <td style="text-align: right;">31%</td>
+<td style="text-align: right;">66%</td>
+<td style="text-align: right;">34%</td>
 </tr>
 <tr>
-<td>Modal auxiliary</td>
-<td style="text-align: right;">395</td>
-<td style="text-align: right;">250</td>
+<td style="text-align: left;">Modal auxiliary</td>
 <td style="text-align: right;">645</td>
 <td style="text-align: right;">31%</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: right;">39%</td>
 </tr>
 <tr>
-<td>Perfect <em>have</em></td>
-<td style="text-align: right;">62</td>
-<td style="text-align: right;">23</td>
+<td style="text-align: left;">Perfect <em>have</em></td>
 <td style="text-align: right;">85</td>
 <td style="text-align: right;">4%</td>
+<td style="text-align: right;">73%</td>
+<td style="text-align: right;">27%</td>
 </tr>
 <tr>
-<td><em>Have got</em></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;"><em>Have got</em></td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">2 of 2,055</td>
+<td style="text-align: right;">1 of 2</td>
+<td style="text-align: right;">1 of 2</td>
 </tr>
 <tr>
-<td>Possessive <em>have</em> without <em>got</em></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;">Possessive <em>have</em> without <em>got</em></td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">2 of 2,055</td>
+<td style="text-align: right;">1 of 2</td>
+<td style="text-align: right;">1 of 2</td>
 </tr>
 <tr>
-<td>No auxiliary (<em>Anyone know …?</em>)</td>
-<td style="text-align: right;">13</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;">No auxiliary (<em>Anyone know …?</em>)</td>
 <td style="text-align: right;">14</td>
-<td style="text-align: right;">14 of 2,055</td>
+<td style="text-align: right;">0.7%</td>
+<td style="text-align: right;">13 of 14</td>
+<td style="text-align: right;">1 of 14</td>
 </tr>
 <tr>
-<td>Subject first (<em>what kind of newborn fish you have?</em>)</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">5</td>
+<td style="text-align: left;">Subject first (<em>what kind of newborn fish you have?</em>)</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">5 of 2,055</td>
+<td style="text-align: right;">0 of 5</td>
+<td style="text-align: right;">5 of 5</td>
 </tr>
 <tr>
-<td>All</td>
-<td style="text-align: right;">1,207</td>
-<td style="text-align: right;">848</td>
+<td style="text-align: left;">All</td>
 <td style="text-align: right;">2,055</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Interrogative phrase as subject, outside the totals</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">216</td>
-<td style="text-align: right;">216</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td><em>Be</em> between two NPs, outside the totals</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">113</td>
-<td style="text-align: right;">113</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Non-finite, <em>how come</em>, or in situ, outside the totals</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">59%</td>
+<td style="text-align: right;">41%</td>
 </tr>
 </tbody>
 </table>
-<p>The same clauses by source, as shares of each source’s clauses:</p>
+<p>The same clauses; each column gives P(verb | clause type):</p>
 <table>
 <colgroup>
-<col style="width: 20%">
-<col style="width: 26%">
-<col style="width: 26%">
-<col style="width: 26%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr>
-<th>Verb before the subject</th>
+<th style="text-align: left;">Verb before the subject</th>
+<th style="text-align: right;">P(verb | basic interrogative)</th>
+<th style="text-align: right;">P(verb | constituent interrogative)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Supportive <em>do</em></td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">42%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Be</em></td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Modal auxiliary</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">29%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perfect <em>have</em></td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">2.7%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Have got</em></td>
+<td style="text-align: right;">1 of 1,207</td>
+<td style="text-align: right;">1 of 848</td>
+</tr>
+<tr>
+<td style="text-align: left;">Possessive <em>have</em> without <em>got</em></td>
+<td style="text-align: right;">1 of 1,207</td>
+<td style="text-align: right;">1 of 848</td>
+</tr>
+<tr>
+<td style="text-align: left;">No auxiliary (<em>Anyone know …?</em>)</td>
+<td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">1 of 848</td>
+</tr>
+<tr>
+<td style="text-align: left;">Subject first (<em>what kind of newborn fish you have?</em>)</td>
+<td style="text-align: right;">0 of 1,207</td>
+<td style="text-align: right;">5 of 848</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
+<td style="text-align: right;">1,207</td>
+<td style="text-align: right;">848</td>
+</tr>
+</tbody>
+</table>
+<p>P(verb | source) for the three commonest verbs, over each source’s clauses (1,249, 497, and 309):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verb before the subject</th>
 <th style="text-align: right;">OANC</th>
 <th style="text-align: right;">EWT</th>
 <th style="text-align: right;">GUM</th>
@@ -1153,44 +1333,26 @@ The verb before the subject in interrogative main clauses in the treebank of 14 
 </thead>
 <tbody>
 <tr>
-<td>Supportive <em>do</em></td>
+<td style="text-align: left;">Supportive <em>do</em></td>
 <td style="text-align: right;">32%</td>
 <td style="text-align: right;">29%</td>
 <td style="text-align: right;">43%</td>
 </tr>
 <tr>
-<td><em>Be</em></td>
+<td style="text-align: left;"><em>Be</em></td>
 <td style="text-align: right;">31%</td>
 <td style="text-align: right;">31%</td>
 <td style="text-align: right;">28%</td>
 </tr>
 <tr>
-<td>Modal auxiliary</td>
+<td style="text-align: left;">Modal auxiliary</td>
 <td style="text-align: right;">33%</td>
 <td style="text-align: right;">33%</td>
 <td style="text-align: right;">23%</td>
 </tr>
-<tr>
-<td>Perfect <em>have</em></td>
-<td style="text-align: right;">4%</td>
-<td style="text-align: right;">5%</td>
-<td style="text-align: right;">4%</td>
-</tr>
-<tr>
-<td><em>Have got</em>, possessive <em>have</em>, no auxiliary, or subject first</td>
-<td style="text-align: right;">8 of 1,249</td>
-<td style="text-align: right;">8 of 497</td>
-<td style="text-align: right;">7 of 309</td>
-</tr>
-<tr>
-<td>All clauses</td>
-<td style="text-align: right;">1,249</td>
-<td style="text-align: right;">497</td>
-<td style="text-align: right;">309</td>
-</tr>
 </tbody>
 </table>
-<p>The clauses are the basic and constituent interrogatives of §1.2’s table, each coordinate counted separately. Left out are constituent interrogatives in which inversion can’t apply, isn’t expected, or can’t be identified: 216 whose interrogative phrase is the subject, 113 with <em>be</em> between two NPs whose subject <a href="#subject-or-predicative-complement">§2.5</a> leaves undecided, and 60 that are non-finite, use <em>how come</em> (<a href="#why-and-how-come">§2.3</a>), or leave the phrase in situ. The verb before the subject is classed by its form.</p>
+<p>The clauses are the basic and constituent interrogatives of §1.2’s tables, each coordinate counted separately. Left out are constituent interrogatives in which inversion can’t apply, isn’t expected, or can’t be identified: 216 whose interrogative phrase is the subject, 113 with <em>be</em> between two NPs whose subject <a href="#subject-or-predicative-complement">§2.5</a> leaves undecided, and 60 that are non-finite, use <em>how come</em> (<a href="#why-and-how-come">§2.3</a>), or leave the phrase in situ. The verb before the subject is classed by its form.</p>
 <p>A clause has no other auxiliary when every verb but <em>do</em> is lexical. The <em>have</em> of <em>have got</em> is an auxiliary, since <em>has</em> is what precedes the subject in <em>Has Amy got a key?</em> (<a href="verbs.html#negation-inversion-ellipsis-and-emphasis">Chapter 3, §2.1</a>). Of the 59 questions with <em>do</em> and plain <em>have</em>, 6 have <em>have to</em>.</p>
 <p>The first four rows are annotation counts. Of 20 from each, chosen by hash rank, 19, 20, 20, and 19 were correct; the others were a title and a <em>has</em> with no participle. The smaller rows were read in full, as were the 59 with <em>do</em> and <em>have</em> and the 18 subordinate interrogatives annotated as inverted: 5 are, 7 have main-clause form after <em>the question is</em> or a similar phrase (<a href="content-clauses.html#main-form-in-specifying-predication">Chapter 11, §4.6</a>), and 6 are cited questions, titles, or undecided. Of 20 uninverted ones, 17 were interrogatives and 3 undecided.</p>
 <p>Searches independent of the annotation looked for an auxiliary opening a stretch of text before a question mark and for words that open reduced questions (<em>anyone</em>, <em>you</em>, <em>got</em>, <em>seen</em>). Of the 89 auxiliary hits the count doesn’t cover, 1 was a missed <em>be</em> question (<em>So was Darren there last night to meet her</em>) and 6 were questions set off by a comma, which §1.2 leaves out. Of 100 of the 113 other hits, 2 were reduced questions in quoted speech, so the <em>be</em> row and the clauses without inversion (19), an auxiliary (14), or <em>do</em> (12) are lower bounds.</p>

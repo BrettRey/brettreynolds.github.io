@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -459,232 +462,259 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <summary>
 Verb forms, the plain shape, and the past participle in the treebank of 14 December 2026
 </summary>
-<p>Verb words by form:</p>
-<table>
+<p>Verb words by form, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th>Form</th>
-<th style="text-align: right;">Lexical verbs</th>
+<th style="text-align: left;">Form</th>
+<th style="text-align: right;">Verb words</th>
+<th style="text-align: right;">P(form)</th>
 <th style="text-align: right;">Auxiliaries</th>
-<th style="text-align: right;">All</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: right;">P(auxiliary | form)</th>
+<th style="text-align: right;">P(form | auxiliary)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Plain</td>
-<td style="text-align: right;">49,857</td>
-<td style="text-align: right;">10,858</td>
+<td style="text-align: left;">Plain</td>
 <td style="text-align: right;">60,715</td>
 <td style="text-align: right;">19%</td>
+<td style="text-align: right;">10,858</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td>Plain present</td>
-<td style="text-align: right;">19,347</td>
-<td style="text-align: right;">17,838</td>
+<td style="text-align: left;">Plain present</td>
 <td style="text-align: right;">37,185</td>
 <td style="text-align: right;">12%</td>
+<td style="text-align: right;">17,838</td>
+<td style="text-align: right;">48%</td>
+<td style="text-align: right;">14%</td>
 </tr>
 <tr>
-<td>First-person singular present (<em>am</em>)</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">958</td>
+<td style="text-align: left;">First-person singular present (<em>am</em>)</td>
 <td style="text-align: right;">958</td>
 <td style="text-align: right;">0.3%</td>
+<td style="text-align: right;">958</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">0.7%</td>
 </tr>
 <tr>
-<td>Third-person singular present</td>
-<td style="text-align: right;">21,300</td>
-<td style="text-align: right;">29,346</td>
+<td style="text-align: left;">Third-person singular present</td>
 <td style="text-align: right;">50,646</td>
 <td style="text-align: right;">16%</td>
+<td style="text-align: right;">29,346</td>
+<td style="text-align: right;">58%</td>
+<td style="text-align: right;">22%</td>
 </tr>
 <tr>
-<td>Present of a central modal</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">13,374</td>
+<td style="text-align: left;">Present of a central modal</td>
 <td style="text-align: right;">13,374</td>
 <td style="text-align: right;">4%</td>
+<td style="text-align: right;">13,374</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">10%</td>
 </tr>
 <tr>
-<td>Preterite</td>
-<td style="text-align: right;">27,792</td>
-<td style="text-align: right;">19,859</td>
+<td style="text-align: left;">Preterite</td>
 <td style="text-align: right;">47,651</td>
 <td style="text-align: right;">15%</td>
-</tr>
-<tr>
-<td>Irrealis <em>were</em></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">at least 136</td>
-<td style="text-align: right;">at least 136</td>
-<td style="text-align: right;">1 in 2,300</td>
-</tr>
-<tr>
-<td>Preterite of a central modal</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">8,105</td>
-<td style="text-align: right;">8,105</td>
-<td style="text-align: right;">2.5%</td>
-</tr>
-<tr>
-<td>Gerund-participle</td>
-<td style="text-align: right;">25,100</td>
-<td style="text-align: right;">1,147</td>
-<td style="text-align: right;">26,247</td>
-<td style="text-align: right;">8%</td>
-</tr>
-<tr>
-<td>Past participle</td>
-<td style="text-align: right;">45,276</td>
-<td style="text-align: right;">3,176</td>
-<td style="text-align: right;">48,452</td>
+<td style="text-align: right;">19,859</td>
+<td style="text-align: right;">42%</td>
 <td style="text-align: right;">15%</td>
 </tr>
 <tr>
-<td><em>To</em> form</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">25,979</td>
+<td style="text-align: left;">Irrealis <em>were</em></td>
+<td style="text-align: right;">at least 136</td>
+<td style="text-align: right;">at least 1 in 2,300</td>
+<td style="text-align: right;">at least 136</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">at least 0.1%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Preterite of a central modal</td>
+<td style="text-align: right;">8,105</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">8,105</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gerund-participle</td>
+<td style="text-align: right;">26,247</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">1,147</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">0.9%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Past participle</td>
+<td style="text-align: right;">48,452</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">3,176</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">2.4%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>To</em> form</td>
 <td style="text-align: right;">25,979</td>
 <td style="text-align: right;">8%</td>
+<td style="text-align: right;">25,979</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">20%</td>
 </tr>
 <tr>
-<td>Other words tagged as modals (<em>ought</em>, <em>need</em>, <em>dare</em>, <em>better</em>, misspellings)</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">90</td>
+<td style="text-align: left;">Other words tagged as modals (<em>ought</em>, <em>need</em>, <em>dare</em>, <em>better</em>, misspellings)</td>
 <td style="text-align: right;">90</td>
 <td style="text-align: right;">1 in 3,600</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">1 in 1,500</td>
 </tr>
 <tr>
-<td>All</td>
-<td style="text-align: right;">188,672</td>
-<td style="text-align: right;">130,866</td>
+<td style="text-align: left;">All</td>
 <td style="text-align: right;">319,538</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">130,866</td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
-<p>The plain shape of verbs other than <em>be</em>, and past participles, by use:</p>
+<p>The plain shape of verbs other than <em>be</em>, by use:</p>
 <table>
 <colgroup>
-<col style="width: 27%">
-<col style="width: 36%">
-<col style="width: 36%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr>
-<th>Use</th>
+<th style="text-align: left;">Use</th>
 <th style="text-align: right;">Tokens</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: right;">P(use | plain shape)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Plain present</td>
+<td style="text-align: left;">Plain present</td>
 <td style="text-align: right;">24,817</td>
 <td style="text-align: right;">33%</td>
 </tr>
 <tr>
-<td>Plain form after <em>to</em></td>
+<td style="text-align: left;">Plain form after <em>to</em></td>
 <td style="text-align: right;">24,843</td>
 <td style="text-align: right;">33%</td>
 </tr>
 <tr>
-<td>Plain form after a modal</td>
+<td style="text-align: left;">Plain form after a modal</td>
 <td style="text-align: right;">15,465</td>
 <td style="text-align: right;">20%</td>
 </tr>
 <tr>
-<td>Plain form after supportive <em>do</em></td>
+<td style="text-align: left;">Plain form after supportive <em>do</em></td>
 <td style="text-align: right;">4,089</td>
 <td style="text-align: right;">5%</td>
 </tr>
 <tr>
-<td>Plain form in another non-finite clause (<em>let it go</em>, <em>rather than flee</em>)</td>
+<td style="text-align: left;">Plain form in another non-finite clause (<em>let it go</em>, <em>rather than flee</em>)</td>
 <td style="text-align: right;">1,593</td>
 <td style="text-align: right;">2.1%</td>
 </tr>
 <tr>
-<td>Imperative</td>
+<td style="text-align: left;">Imperative</td>
 <td style="text-align: right;">4,776</td>
 <td style="text-align: right;">6%</td>
 </tr>
 <tr>
-<td>Subjunctive shown by the subject or <em>not</em></td>
+<td style="text-align: left;">Subjunctive shown by the subject or <em>not</em></td>
 <td style="text-align: right;">84</td>
 <td style="text-align: right;">0.1%</td>
 </tr>
 <tr>
-<td>Subjunctive or plain present, shape undecided</td>
+<td style="text-align: left;">Subjunctive or plain present, shape undecided</td>
 <td style="text-align: right;">at least 111</td>
-<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">at least 0.1%</td>
 </tr>
 <tr>
-<td>Other: names, titles, mentions, slips</td>
+<td style="text-align: left;">Other: names, titles, mentions, slips</td>
 <td style="text-align: right;">152</td>
 <td style="text-align: right;">0.2%</td>
 </tr>
 <tr>
-<td>All plain shapes</td>
+<td style="text-align: left;">All plain shapes</td>
 <td style="text-align: right;">75,930</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
 </tr>
+</tbody>
+</table>
+<p>Past participles, by use:</p>
+<table>
+<thead>
 <tr>
-<td>Past participle after perfect <em>have</em></td>
+<th style="text-align: left;">Use</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(use | past participle)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">After perfect <em>have</em></td>
 <td style="text-align: right;">10,373</td>
 <td style="text-align: right;">21%</td>
 </tr>
 <tr>
-<td>After <em>be</em></td>
+<td style="text-align: left;">After <em>be</em></td>
 <td style="text-align: right;">24,263</td>
 <td style="text-align: right;">50%</td>
 </tr>
 <tr>
-<td>After <em>get</em></td>
+<td style="text-align: left;">After <em>get</em></td>
 <td style="text-align: right;">176</td>
 <td style="text-align: right;">0.4%</td>
 </tr>
 <tr>
-<td>Heading a modifier in a nominal</td>
+<td style="text-align: left;">Heading a modifier in a nominal</td>
 <td style="text-align: right;">10,350</td>
 <td style="text-align: right;">21%</td>
 </tr>
 <tr>
-<td>Heading a supplement or adjunct</td>
+<td style="text-align: left;">Heading a supplement or adjunct</td>
 <td style="text-align: right;">1,461</td>
 <td style="text-align: right;">3%</td>
 </tr>
 <tr>
-<td>Complement of a preposition</td>
+<td style="text-align: left;">Complement of a preposition</td>
 <td style="text-align: right;">1,194</td>
 <td style="text-align: right;">2.5%</td>
 </tr>
 <tr>
-<td>Complement of another verb (<em>have it repaired</em>)</td>
+<td style="text-align: left;">Complement of another verb (<em>have it repaired</em>)</td>
 <td style="text-align: right;">294</td>
 <td style="text-align: right;">0.6%</td>
 </tr>
 <tr>
-<td>Other</td>
+<td style="text-align: left;">Other</td>
 <td style="text-align: right;">341</td>
 <td style="text-align: right;">0.7%</td>
 </tr>
 <tr>
-<td>All past participles</td>
+<td style="text-align: left;">All past participles</td>
 <td style="text-align: right;">48,452</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
 <p>A token is a verb word in the form its tag gives. Central modals are split into present and preterite, and the 2,987 negative forms such as <em>can’t</em> are in their rows. Irrealis <em>were</em> has <em>I</em> or a third-person singular subject in a remote or related use: the 126 counted in §5.2, 6 more that §5.2 sets aside, and 4 found by searching every <em>were</em> by its subject. The irrealis row is a lower bound. Left out are 95 verb positions with no word and 107 untagged words whose shape fixes no form.</p>
-<p>The rows are annotation counts. Twenty tokens per row of 50 or more were read, through the second table for plain forms, plain presents, and past participles. In the first table only two misspelt <em>may</em> and two attributive gerund-participles were doubtful. Where samples moved tokens, all of that kind were read: 184 plain forms after verbs such as <em>say</em>, 88 of them imperatives; 23 <em>why</em> clauses; 143 the trees placed in no construction; and all 340 plain forms with a subject and no auxiliary.</p>
+<p>The rows are annotation counts. Auxiliary and lexical verb follow the trees’ labels. Twenty tokens per row of 50 or more were read, through the second and third tables for plain forms, plain presents, and past participles. In the first table only two misspelt <em>may</em> and two attributive gerund-participles were doubtful. Where samples moved tokens, all of that kind were read: 184 plain forms after verbs such as <em>say</em>, 88 of them imperatives; 23 <em>why</em> clauses; 143 the trees placed in no construction; and all 340 plain forms with a subject and no auxiliary.</p>
 <p>A search comparing tags with the tree found 106 plain presents in plain-form positions. Of 100 read, 14 were imperatives, 4 plain forms after <em>see</em> or <em>help</em>, and most others presents without a subject, such as <em>Hope you’ll have time to review it today</em>. Of 188 plain presents soon after a mandative word and <em>that</em>, 5 of 100 read were undecided mandatives. Those not read, and any without <em>that</em>, stay with the plain present, so the 111 is a lower bound. No plain form turned up among 32 verbs tagged present or preterite after <em>to</em> or a modal.</p>
 <p>Plain <em>be</em> (9,560) is outside the second table. Imperatives are 5% of the plain shape in OANC, 9% in EWT, and 10% in GUM. Perfects are 20% of past participles in OANC, 39% in EWT, and 34% in GUM.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
@@ -889,186 +919,181 @@ Verb forms, the plain shape, and the past participle in the treebank of 14 Decem
 <summary>
 Central modals in the treebank of 14 December 2026
 </summary>
-<p>Central modals by source, and their share of verb words in a primary form:</p>
+<p>Central modals, over all three sources:</p>
 <table>
 <colgroup>
-<col style="width: 13%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr>
-<th>Modal</th>
-<th style="text-align: right;">OANC</th>
-<th style="text-align: right;">EWT</th>
-<th style="text-align: right;">GUM</th>
-<th style="text-align: right;">All</th>
-<th style="text-align: right;">Share of central modals</th>
+<th style="text-align: left;">Modal</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(modal | central modal)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><em>can</em></td>
-<td style="text-align: right;">4,147</td>
-<td style="text-align: right;">616</td>
-<td style="text-align: right;">483</td>
+<td style="text-align: left;"><em>can</em></td>
 <td style="text-align: right;">5,246</td>
 <td style="text-align: right;">24%</td>
 </tr>
 <tr>
-<td><em>could</em></td>
-<td style="text-align: right;">1,480</td>
-<td style="text-align: right;">256</td>
-<td style="text-align: right;">123</td>
+<td style="text-align: left;"><em>could</em></td>
 <td style="text-align: right;">1,859</td>
 <td style="text-align: right;">9%</td>
 </tr>
 <tr>
-<td><em>may</em></td>
-<td style="text-align: right;">2,003</td>
-<td style="text-align: right;">159</td>
-<td style="text-align: right;">109</td>
+<td style="text-align: left;"><em>may</em></td>
 <td style="text-align: right;">2,271</td>
 <td style="text-align: right;">11%</td>
 </tr>
 <tr>
-<td><em>might</em></td>
-<td style="text-align: right;">931</td>
-<td style="text-align: right;">70</td>
-<td style="text-align: right;">53</td>
+<td style="text-align: left;"><em>might</em></td>
 <td style="text-align: right;">1,054</td>
 <td style="text-align: right;">5%</td>
 </tr>
 <tr>
-<td><em>must</em></td>
-<td style="text-align: right;">829</td>
-<td style="text-align: right;">56</td>
-<td style="text-align: right;">53</td>
+<td style="text-align: left;"><em>must</em></td>
 <td style="text-align: right;">938</td>
 <td style="text-align: right;">4%</td>
 </tr>
 <tr>
-<td><em>shall</em></td>
-<td style="text-align: right;">146</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">14</td>
+<td style="text-align: left;"><em>shall</em></td>
 <td style="text-align: right;">182</td>
 <td style="text-align: right;">0.8%</td>
 </tr>
 <tr>
-<td><em>should</em></td>
-<td style="text-align: right;">1,483</td>
-<td style="text-align: right;">214</td>
-<td style="text-align: right;">122</td>
+<td style="text-align: left;"><em>should</em></td>
 <td style="text-align: right;">1,819</td>
 <td style="text-align: right;">8%</td>
 </tr>
 <tr>
-<td><em>will</em></td>
-<td style="text-align: right;">3,456</td>
-<td style="text-align: right;">921</td>
-<td style="text-align: right;">360</td>
+<td style="text-align: left;"><em>will</em></td>
 <td style="text-align: right;">4,737</td>
 <td style="text-align: right;">22%</td>
 </tr>
 <tr>
-<td><em>would</em></td>
-<td style="text-align: right;">2,542</td>
-<td style="text-align: right;">550</td>
-<td style="text-align: right;">281</td>
+<td style="text-align: left;"><em>would</em></td>
 <td style="text-align: right;">3,373</td>
 <td style="text-align: right;">16%</td>
 </tr>
 <tr>
-<td>All central modals</td>
-<td style="text-align: right;">17,017</td>
-<td style="text-align: right;">2,864</td>
-<td style="text-align: right;">1,598</td>
+<td style="text-align: left;">All central modals</td>
 <td style="text-align: right;">21,479</td>
-<td style="text-align: right;"></td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
-<td>Share of verb words in a primary form</td>
-<td style="text-align: right;">13%</td>
-<td style="text-align: right;">18%</td>
-<td style="text-align: right;">13%</td>
-<td style="text-align: right;">14%</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Verb words in a primary form, outside the totals</td>
-<td style="text-align: right;">130,036</td>
-<td style="text-align: right;">16,144</td>
-<td style="text-align: right;">11,965</td>
-<td style="text-align: right;">158,145</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>Other words tagged as modals (<em>ought</em>, <em>need</em>, <em>dare</em>, <em>better</em>, misspellings), outside the totals</td>
-<td style="text-align: right;">78</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">3</td>
+<td style="text-align: left;">Other words tagged as modals (<em>ought</em>, <em>need</em>, <em>dare</em>, <em>better</em>, misspellings), outside the totals</td>
 <td style="text-align: right;">90</td>
 <td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>The present and preterite partners:</p>
+<p>In each source:</p>
 <table>
 <colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
-<th>Pair</th>
-<th style="text-align: right;">Present</th>
-<th style="text-align: right;">Preterite</th>
-<th style="text-align: right;">Preterite share</th>
-<th style="text-align: right;">Past time in the preterite tokens read</th>
+<th style="text-align: left;">Probability</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+<th style="text-align: right;">All</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><em>can</em>, <em>could</em></td>
-<td style="text-align: right;">5,246</td>
-<td style="text-align: right;">1,859</td>
-<td style="text-align: right;">26%</td>
-<td style="text-align: right;">5 of 20</td>
-</tr>
-<tr>
-<td><em>may</em>, <em>might</em></td>
-<td style="text-align: right;">2,271</td>
-<td style="text-align: right;">1,054</td>
+<td style="text-align: left;">P(<em>will</em> | central modal)</td>
+<td style="text-align: right;">20%</td>
 <td style="text-align: right;">32%</td>
-<td style="text-align: right;">1 of 20</td>
+<td style="text-align: right;">23%</td>
+<td style="text-align: right;">22%</td>
 </tr>
 <tr>
-<td><em>shall</em>, <em>should</em></td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">1,819</td>
-<td style="text-align: right;">91%</td>
-<td style="text-align: right;">0 of 20</td>
-</tr>
-<tr>
-<td><em>will</em>, <em>would</em></td>
-<td style="text-align: right;">4,737</td>
-<td style="text-align: right;">3,373</td>
-<td style="text-align: right;">42%</td>
-<td style="text-align: right;">5 of 20</td>
+<td style="text-align: left;">P(central modal | verb word in a primary form)</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">14%</td>
 </tr>
 </tbody>
 </table>
-<p>A token is a verb word, counted as in the table of verb forms in <a href="#forms-and-uses">§1.1</a>, whose rows for the present and preterite of a central modal give the totals. Each modal includes its contracted and negative forms: <em>will</em> includes 711 <em>’ll</em>, <em>would</em> includes 181 <em>’d</em>, and <em>can</em> includes <em>cannot</em>. Other words tagged as modals, among them <em>ought</em> (§2.5), are outside the totals. The share is out of every verb word in a primary form, from the same table.</p>
-<p>Twenty tokens of each modal other than <em>will</em> and <em>shall</em> were read, chosen by hash rank, and all 140 were modals. So were the 352 <em>will</em> and 182 <em>shall</em> read for §3.7. Every <em>’d</em> tagged as a modal was <em>would</em>. The 80 preterite tokens were also judged for time. Future in the past counts as past time, and so does a modal in a report of an earlier statement or thought, as in §3.1. A past time given only by perfect <em>have</em>, as in <em>could have been solved</em>, doesn’t. Each sentence was read whole; 2 tokens were undecided.</p>
+<p>The present and preterite partners (every central modal but <em>must</em>), over all three sources:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Pair</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(pair)</th>
+<th style="text-align: right;">Preterite</th>
+<th style="text-align: right;">P(preterite | pair)</th>
+<th style="text-align: right;">P(pair | preterite)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>can</em>, <em>could</em></td>
+<td style="text-align: right;">7,105</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">1,859</td>
+<td style="text-align: right;">26%</td>
+<td style="text-align: right;">23%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>may</em>, <em>might</em></td>
+<td style="text-align: right;">3,325</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">1,054</td>
+<td style="text-align: right;">32%</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>shall</em>, <em>should</em></td>
+<td style="text-align: right;">2,001</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">1,819</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>will</em>, <em>would</em></td>
+<td style="text-align: right;">8,110</td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">3,373</td>
+<td style="text-align: right;">42%</td>
+<td style="text-align: right;">42%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All four pairs</td>
+<td style="text-align: right;">20,541</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">8,105</td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Past time in 20 tokens read of each preterite, P(past time | preterite): <em>could</em> 5 of 20, <em>might</em> 1 of 20, <em>should</em> 0 of 20, and <em>would</em> 5 of 20.</p>
+<p>A token is a verb word, counted as in the table of verb forms in <a href="#forms-and-uses">§1.1</a>, whose rows for the present and preterite of a central modal give the totals. Each modal includes its contracted and negative forms: <em>will</em> includes 711 <em>’ll</em>, <em>would</em> includes 181 <em>’d</em>, and <em>can</em> includes <em>cannot</em>. Other words tagged as modals, among them <em>ought</em> (§2.5), are outside the totals. The 158,145 verb words in a primary form come from the same table.</p>
+<p>Twenty tokens of each modal other than <em>will</em> and <em>shall</em> were read, chosen by hash rank, and all 140 were modals. So were the 352 <em>will</em> and 182 <em>shall</em> read for §3.7. Every <em>’d</em> tagged as a modal was <em>would</em>. The counts in §3.7 are 4,686 <em>will</em> and 181 <em>shall</em>. They leave out 35 <em>will</em> with no following verb and 17 <em>will</em> and 1 <em>shall</em> in conditional or temporal adjuncts, and they include 1 <em>with</em> typed for <em>will</em>, which the first table puts among the other words tagged as modals.</p>
+<p>The 80 preterite tokens were also judged for time. With 20 read of each, they give P(past time | preterite) for each modal, but not how the past-time uses divide among the four. Future in the past counts as past time, and so does a modal in a report of an earlier statement or thought, as in §3.1. A past time given only by perfect <em>have</em>, as in <em>could have been solved</em>, doesn’t. Each sentence was read whole; 2 tokens were undecided.</p>
 <p>A search of the words, ignoring the labels, for <em>can</em>, <em>could</em>, <em>may</em>, <em>might</em>, <em>must</em>, <em>should</em>, <em>would</em>, their negative and contracted forms, and <em>ought</em> found 425 words outside the count; §3.7 made the same search for <em>will</em> and <em>shall</em>. Of these, 64 were <em>’d</em> for <em>had</em>, and the rest were months and names (<em>May</em>), abbreviations (<em>CA</em>), nouns (<em>a must</em>, <em>the might of Rome</em>), and mentions of the words themselves. None was a modal. A search of the sentence texts found no <em>mayn’t</em>, <em>mightn’t</em>, <em>mustn’t</em>, <em>shan’t</em>, or <em>oughtn’t</em>. The counts aren’t lower bounds.</p>
-<p>The counts in §3.7 are 4,686 <em>will</em> and 181 <em>shall</em>. They leave out 35 <em>will</em> with no following verb and 17 <em>will</em> and 1 <em>shall</em> in conditional or temporal adjuncts, and they include 1 <em>with</em> typed for <em>will</em>, which this table puts among the other words tagged as modals.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-verbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-verbs-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -1134,96 +1159,164 @@ Central modals in the treebank of 14 December 2026
 <summary>
 The verb that carries <i>not</i> or <i>n’t</i> in tensed clauses without inversion in the treebank of 14 December 2026
 </summary>
+<p>By the verb that carries the negation or would carry it, over all three sources:</p>
 <table style="width:99%;">
 <colgroup>
-<col style="width: 22%">
-<col style="width: 6%">
-<col style="width: 18%">
-<col style="width: 17%">
 <col style="width: 16%">
-<col style="width: 17%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th style="text-align: left;">Verb carrying the negation</th>
-<th style="text-align: right;">Tokens</th>
-<th style="text-align: right;">Share in OANC (5,942)</th>
-<th style="text-align: right;">Share in EWT (1,187)</th>
-<th style="text-align: right;">Share in GUM (786)</th>
-<th style="text-align: right;">Share in all (7,915)</th>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">Tensed verbs</th>
+<th style="text-align: right;">P(verb)</th>
+<th style="text-align: right;">Negated</th>
+<th style="text-align: right;">P(negated | verb)</th>
+<th style="text-align: right;">P(verb | negated)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>Be</em></td>
+<td style="text-align: right;">53,134</td>
+<td style="text-align: right;">34%</td>
 <td style="text-align: right;">2,824</td>
-<td style="text-align: right;">38%</td>
-<td style="text-align: right;">26%</td>
-<td style="text-align: right;">32%</td>
+<td style="text-align: right;">5%</td>
 <td style="text-align: right;">36%</td>
 </tr>
 <tr>
-<td style="text-align: left;">Supportive <em>do</em></td>
-<td style="text-align: right;">2,685</td>
-<td style="text-align: right;">32%</td>
-<td style="text-align: right;">40%</td>
-<td style="text-align: right;">40%</td>
-<td style="text-align: right;">34%</td>
-</tr>
-<tr>
 <td style="text-align: left;">Central modal</td>
+<td style="text-align: right;">20,679</td>
+<td style="text-align: right;">13%</td>
 <td style="text-align: right;">1,938</td>
-<td style="text-align: right;">24%</td>
-<td style="text-align: right;">28%</td>
-<td style="text-align: right;">23%</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;">24%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Perfect <em>have</em>, with <em>have got</em></td>
-<td style="text-align: right;">430</td>
+<td style="text-align: right;">8,872</td>
 <td style="text-align: right;">6%</td>
-<td style="text-align: right;">5%</td>
+<td style="text-align: right;">430</td>
 <td style="text-align: right;">5%</td>
 <td style="text-align: right;">5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Auxiliary <em>need</em></td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">1 in 4,300</td>
 <td style="text-align: right;">25</td>
-<td style="text-align: right;">0.4%</td>
-<td style="text-align: right;">0 of 1,187</td>
-<td style="text-align: right;">0 of 786</td>
+<td style="text-align: right;">69%</td>
 <td style="text-align: right;">0.3%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Ought</em></td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">1 in 4,000</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 39</td>
+<td style="text-align: right;">0 of 7,915</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>Ain’t</em></td>
 <td style="text-align: right;">8</td>
-<td style="text-align: right;">4 of 5,942</td>
-<td style="text-align: right;">4 of 1,187</td>
-<td style="text-align: right;">0 of 786</td>
+<td style="text-align: right;">8 of 154,246</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8 of 8</td>
 <td style="text-align: right;">8 of 7,915</td>
 </tr>
 <tr>
-<td style="text-align: left;"><em>Have</em> with an object, without <em>do</em></td>
+<td style="text-align: left;">Lexical verb, with <em>have</em> before an object, <em>have to</em>, and <em>used to</em></td>
+<td style="text-align: right;">71,478</td>
+<td style="text-align: right;">46%</td>
+<td style="text-align: right;">2,690</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">34%</td>
+</tr>
+<tr>
+<td style="text-align: left;">… with supportive <em>do</em></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">2,685</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">34%</td>
+</tr>
+<tr>
+<td style="text-align: left;">… with <em>have</em> and an object, without <em>do</em></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">3</td>
-<td style="text-align: right;">1 of 5,942</td>
-<td style="text-align: right;">0 of 1,187</td>
-<td style="text-align: right;">2 of 786</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">3 of 7,915</td>
 </tr>
 <tr>
-<td style="text-align: left;">Lexical verb with <em>not</em> after it</td>
+<td style="text-align: left;">… with <em>not</em> after the lexical verb</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">at least 2</td>
-<td style="text-align: right;">2 of 5,942</td>
-<td style="text-align: right;">0 of 1,187</td>
-<td style="text-align: right;">0 of 786</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">2 of 7,915</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">154,246</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">7,915</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
-<p>The universe is every tensed verb negated by <em>n’t</em>, <em>cannot</em>, or a following <em>not</em> in a clause without subject–auxiliary inversion, main or subordinate. It takes the uninverted tokens of the table in <a href="negation.html#verbal-negation">Chapter 9</a> and adds uninverted <em>am</em>, 2 lexical verbs, and <em>hasn’t much</em> and <em>had not much</em>, which Chapter 9 sets aside. Outside it are 177 inverted auxiliaries, 232 imperatives with <em>do</em>, 98 tokens where <em>not</em> may belong to the following phrase (<em>not only … but</em>, <em>not</em> before an infinitival), and 6 with <em>not</em> before an NP or <em>in the least</em> (<em>They have not a rag</em>).</p>
-<p><em>Be</em> counts in all its uses, since this chapter treats it as an auxiliary throughout (§2.1 and §2.5). The <em>do</em> row is the 2,729 negated tensed <em>do</em> of Chapter 9 less the 44 inverted ones. <em>Not</em> in <em>had not much</em> counts as verbal negation, since <em>not much</em> can’t follow a verb as a phrase of its own (<a href="https://doi.org/10.1017/9781316423530.010">Huddleston 2002, ch.&nbsp;9, §3.1</a>).</p>
-<p>Rows under 50 were read whole, and each larger row by a sample of 20, along with all 15 perfect tokens with <em>got</em> or ellipsis. Every token read was correct. Of the 4 with <em>have</em> and <em>not</em> before an NP, 1 is contrastive (<em>has not one but three</em>) and 3 are equivocal.</p>
-<p>Of 100 tokens of <em>not</em> after a tensed lexical verb, 1 is verbal negation (<em>runneth not</em>) and 1 is open (<em>maketh not a boring book</em>). A text search for a verb followed by <em>not</em>, directly or after an object pronoun, found 45 tokens outside the universe, among them those 2 and 1 more of each kind (<em>I kid you not</em>; <em>impressed him not in the least</em>). A search for <em>have</em>, <em>has</em>, or <em>had</em> with <em>not</em> or <em>n’t</em> before a word other than a participle found 17 more, none with an object. So the lexical row is a lower bound.</p>
+<p>By source, the share of each kind of verb that is negated:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>Be</em></td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Central modal</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perfect <em>have</em>, with <em>have got</em></td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Lexical verb</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">7%</td>
+</tr>
+</tbody>
+</table>
+<p>The universe is every tensed verb in a clause without subject–auxiliary inversion, main or subordinate. A verb is negated if it carries <em>n’t</em> (as <em>ain’t</em> always does), is <em>cannot</em>, or is followed by a <em>not</em> that negates it; one in a clause negated only by another word, such as <em>never</em> or <em>no one</em>, isn’t. Both sides leave out inverted verbs (177 negated, 2,588 not) and two contexts where <em>not</em> may belong to what follows: <em>be</em> before infinitival <em>to</em> (37 and 729) and <em>had better</em> or <em>would rather</em> (1 and 23).</p>
+<p>The negated verbs are the uninverted tokens of the table in <a href="negation.html#verbal-negation">Chapter 9</a>, with uninverted <em>am</em>, 2 lexical verbs, and <em>hasn’t much</em> and <em>had not much</em>. <em>Not</em> in <em>had not much</em> is verbal negation, since <em>not much</em> can’t follow a verb as a phrase of its own (<a href="https://doi.org/10.1017/9781316423530.010">Huddleston 2002, ch.&nbsp;9, §3.1</a>). The negated side also leaves out 232 imperatives with <em>do</em>, 59 tokens of <em>not only … but</em>, 1 of <em>not a little</em>, and 6 with <em>not</em> before an NP or <em>in the least</em> (<em>They have not a rag</em>).</p>
+<p><em>Be</em> counts as an auxiliary in all its uses (§2.1 and §2.5), and every tensed <em>do</em> as lexical, since its clause takes supportive <em>do</em> when negated. Supportive <em>do</em> is Chapter 9’s 2,729 negated tensed <em>do</em> less the 44 inverted. Rows under 50 were read whole, and larger rows and sub-types by a sample of 20. Every negated token read in the table was correct; of 303 not negated, 8 are equivocal (<em>gotta</em>, with <em>have</em> left out).</p>
+<p>Of 100 tokens of <em>not</em> after a tensed lexical verb, 1 is verbal negation (<em>runneth not</em>). Text searches for a verb before <em>not</em>, directly or after an object pronoun, and for <em>have</em> with <em>not</em> or <em>n’t</em> before a word other than a participle found 1 more (<em>I kid you not</em>) and no <em>have</em> with an object, so the count of <em>not</em> after a lexical verb is a lower bound.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-verbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-verbs-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -1644,195 +1737,217 @@ Examples and their classifications
 <summary>
 Constructions for future time in the treebank of 14 December 2026
 </summary>
-<p>The four constructions with a following verb, by source:</p>
+<p>Future time, estimated from the tokens read, over all three sources:</p>
 <table>
 <colgroup>
-<col style="width: 11%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
-<th>Construction</th>
-<th style="text-align: right;">OANC</th>
-<th style="text-align: right;">EWT</th>
-<th style="text-align: right;">GUM</th>
-<th style="text-align: right;">All</th>
-<th style="text-align: right;">First-person subject</th>
-<th style="text-align: right;">In questions</th>
+<th style="text-align: left;">Construction</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(construction)</th>
+<th style="text-align: right;">P(future time | construction)</th>
+<th style="text-align: right;">P(construction | future time)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
-<td style="text-align: right;">3,429</td>
-<td style="text-align: right;">907</td>
-<td style="text-align: right;">350</td>
+<td style="text-align: left;"><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
 <td style="text-align: right;">4,686</td>
-<td style="text-align: right;">12%</td>
-<td style="text-align: right;">2.2%</td>
-</tr>
-<tr>
-<td><em>shall</em></td>
-<td style="text-align: right;">145</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">181</td>
-<td style="text-align: right;">27%</td>
-<td style="text-align: right;">6 of 181</td>
-</tr>
-<tr>
-<td><em>be going to</em></td>
-<td style="text-align: right;">80</td>
-<td style="text-align: right;">62</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">202</td>
-<td style="text-align: right;">36%</td>
-<td style="text-align: right;">8%</td>
-</tr>
-<tr>
-<td><em>gonna</em></td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">59</td>
-<td style="text-align: right;">64</td>
-<td style="text-align: right;">61%</td>
-<td style="text-align: right;">3 of 64</td>
-</tr>
-<tr>
-<td>All four</td>
-<td style="text-align: right;">3,657</td>
-<td style="text-align: right;">993</td>
-<td style="text-align: right;">483</td>
-<td style="text-align: right;">5,133</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td><em>Going to</em> with a destination, outside the totals</td>
-<td style="text-align: right;">38</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">68</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td><em>Going to</em> or <em>gonna</em> after <em>was</em> or <em>were</em>, outside the totals</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">17</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">51</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>In conditional or temporal adjuncts, outside the totals</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">29</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td>With no following verb, outside the totals</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">13</td>
-<td style="text-align: right;">39</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-</tbody>
-</table>
-<p>Future time in the tokens read, and estimated shares of future-time uses:</p>
-<table>
-<colgroup>
-<col style="width: 13%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-</colgroup>
-<thead>
-<tr>
-<th>Construction</th>
-<th style="text-align: right;">Read</th>
-<th style="text-align: right;">Future time</th>
-<th style="text-align: right;">Other uses</th>
-<th style="text-align: right;">Undecided</th>
-<th style="text-align: right;">Share of the four’s future-time uses</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
-<td style="text-align: right;">300</td>
-<td style="text-align: right;">250</td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">14</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">84% (75–94%)</td>
 <td style="text-align: right;">93% (91–94%)</td>
 </tr>
 <tr>
-<td><em>shall</em></td>
+<td style="text-align: left;"><em>shall</em></td>
 <td style="text-align: right;">181</td>
-<td style="text-align: right;">64</td>
-<td style="text-align: right;">117</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">35%</td>
 <td style="text-align: right;">1.5% (1.3–1.7%)</td>
 </tr>
 <tr>
-<td><em>be going to</em></td>
-<td style="text-align: right;">24</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;"><em>be going to</em></td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">95% (77–100%)</td>
 <td style="text-align: right;">5% (3–5%)</td>
 </tr>
 <tr>
-<td><em>gonna</em></td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">19</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: left;"><em>gonna</em></td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">95% (77–100%)</td>
 <td style="text-align: right;">1.4% (1.0–1.7%)</td>
 </tr>
 <tr>
-<td><em>Be going to</em> and <em>gonna</em> in OANC</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<td style="text-align: left;">All four</td>
+<td style="text-align: right;">5,133</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">83% (74–92%)</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>P(construction | future time), estimated, in each source (<em>shall</em>, with 14 tokens in GUM, is left out):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Construction</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
+<td style="text-align: right;">96% (95–97%)</td>
+<td style="text-align: right;">92% (91–93%)</td>
+<td style="text-align: right;">69% (65–75%)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>be going to</em> and <em>gonna</em></td>
 <td style="text-align: right;">2.7% (1.9–3%)</td>
-</tr>
-<tr>
-<td><em>Be going to</em> and <em>gonna</em> in EWT</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 <td style="text-align: right;">7% (5–8%)</td>
-</tr>
-<tr>
-<td><em>Be going to</em> and <em>gonna</em> in GUM</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 <td style="text-align: right;">28% (22–32%)</td>
 </tr>
 </tbody>
 </table>
-<p>A token is <em>will</em> or <em>shall</em> followed by a plain-form clause, or <em>going</em> with an infinitival complement or <em>gonna</em> with a following verb, after present-tense <em>be</em> or with <em>be</em> left out (<em>I’m going <span class="constituent-bracket">[</span>to study film this year<span class="constituent-bracket">]</span></em>). Future in the past, with <em>would</em> or after <em>was</em> or <em>were</em>, is left out, and so are uses inside conditional and temporal adjuncts, where future time is normally expressed by the present tense. So is one <em>going to</em> of motion with a purpose (<em>interested in going to see the band</em>), which the second table lists among other uses.</p>
-<p>Future time was judged by reading every <em>shall</em>, 100 <em>will</em> tokens from each source chosen by hash rank, 20 each of <em>be going to</em> and <em>gonna</em>, and the 4 <em>going to</em> tokens without <em>be</em>. Other uses are general tendencies (<em>A ceramic bowl will work best, but plastic works too</em>), standing procedures, present refusals (<em>will not let me rate it one star</em>), and, for <em>shall</em>, rules and direction questions. A guidebook’s prediction about a reader’s visit counts as future time (26 of the 250).</p>
-<p>Each estimate multiplies a count by the share read as future time. The range takes that share’s lower 95% bound and its upper bound with undecided tokens added, and sets each construction’s low figure against the others’ high figures. Person and questions are annotation counts, and all but 7 of the 524 subjects read had the person the trees give. A question is counted when it has inversion or an interrogative subject, so questions with neither are missed. Of 47 checked, 45 were questions, and the other 2, <em>shall we say</em>, are left out.</p>
-<p>A search of the words, ignoring the labels, for <em>will</em>, <em>’ll</em>, <em>won’t</em>, <em>shall</em>, <em>going to</em>, and <em>gonna</em> found 97 words the count had not picked up. Of these, 2 were modal <em>will</em> missing a tag, now added, and 95 were nouns, names, and the like (<em>the will of the people</em>). The sentence texts contain <em>going to</em> 321 times and <em>gonna</em> 80 times, all in the count or its exclusions.</p>
+<p>First-person subjects, over all three sources:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Construction</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(construction)</th>
+<th style="text-align: right;">First-person subject</th>
+<th style="text-align: right;">P(first person | construction)</th>
+<th style="text-align: right;">P(construction | first person)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
+<td style="text-align: right;">4,686</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">560</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">78%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>shall</em></td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>be going to</em></td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>gonna</em></td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All four</td>
+<td style="text-align: right;">5,133</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">720</td>
+<td style="text-align: right;">14%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Questions, over all three sources:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Construction</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(construction)</th>
+<th style="text-align: right;">In questions</th>
+<th style="text-align: right;">P(question | construction)</th>
+<th style="text-align: right;">P(construction | question)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>will</em>, <em>’ll</em>, <em>won’t</em></td>
+<td style="text-align: right;">4,686</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">2.2%</td>
+<td style="text-align: right;">80%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>shall</em></td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6 of 181</td>
+<td style="text-align: right;">6 of 126</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>be going to</em></td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>gonna</em></td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3 of 64</td>
+<td style="text-align: right;">3 of 126</td>
+</tr>
+<tr>
+<td style="text-align: left;">All four</td>
+<td style="text-align: right;">5,133</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>A token is <em>will</em> or <em>shall</em> followed by a plain-form clause, or <em>going</em> with an infinitival complement or <em>gonna</em> with a following verb, after present-tense <em>be</em> or with <em>be</em> left out (<em>I’m going <span class="constituent-bracket">[</span>to study film this year<span class="constituent-bracket">]</span></em>). Future in the past is left out, with <em>would</em> or with 51 <em>going to</em> or <em>gonna</em> after <em>was</em> or <em>were</em>. So are 29 inside conditional and temporal adjuncts (where the present tense normally expresses future time), 39 with no following verb, 68 <em>going to</em> with a destination, and one of motion with a purpose (<em>interested in going to see the band</em>).</p>
+<p>Future time was judged by reading every <em>shall</em>, 100 <em>will</em> tokens from each source chosen by hash rank, 20 each of <em>be going to</em> and <em>gonna</em>, and the 4 <em>going to</em> tokens without <em>be</em>. Uses other than future time are general tendencies (<em>A ceramic bowl will work best, but plastic works too</em>), standing procedures, present refusals (<em>will not let me rate it one star</em>), and, for <em>shall</em>, rules and direction questions. A guidebook’s prediction about a reader’s visit counts as future time (26 of the 250 <em>will</em> tokens read as future time).</p>
+<p>Each estimate multiplies a count by the share read as future time, source by source for <em>will</em>. The range takes that share’s lower 95% bound and its upper bound with undecided tokens added (14 <em>will</em>, 1 <em>be going to</em>, and 1 <em>gonna</em>); for P(construction | future time) it sets each construction’s low figure against the others’ high figures, and vice versa. Person and questions are annotation counts, and all but 7 of the 524 subjects read had the person the trees give. Of 47 counted as questions and checked, 45 were questions, and the other 2, <em>shall we say</em>, are left out.</p>
+<p>A question is counted when it has inversion or an interrogative subject, so questions with neither are missed. A search of the words, ignoring the labels, for <em>will</em>, <em>’ll</em>, <em>won’t</em>, <em>shall</em>, <em>going to</em>, and <em>gonna</em> found 97 words the count had not picked up. Of these, 2 were modal <em>will</em> missing a tag, now added, and 95 were nouns, names, and the like (<em>the will of the people</em>). The sentence texts contain <em>going to</em> 321 times and <em>gonna</em> 80 times, all in the count or its exclusions.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-verbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-verbs-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -2037,86 +2152,73 @@ Verb constructions, situations and viewpoints
 <summary>
 Irrealis <i>were</i> and preterite <i>was</i> with a singular subject in the treebank of 14 December 2026
 </summary>
-<table>
+<p>By construction, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 41%">
-<col style="width: 13%">
-<col style="width: 13%">
-<col style="width: 12%">
-<col style="width: 18%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th style="text-align: left;">Construction or source</th>
+<th style="text-align: left;">Construction</th>
 <th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(construction)</th>
 <th style="text-align: right;"><em>were</em></th>
-<th style="text-align: right;"><em>was</em></th>
-<th style="text-align: right;">P(<em>were</em>)</th>
+<th style="text-align: right;">P(<em>were</em> | construction)</th>
+<th style="text-align: right;">P(construction | <em>were</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Remote conditional</td>
 <td style="text-align: right;">92</td>
+<td style="text-align: right;">96%</td>
 <td style="text-align: right;">83</td>
-<td style="text-align: right;">9</td>
 <td style="text-align: right;">90%</td>
+<td style="text-align: right;">all but 1 of 84</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement of <em>wish</em></td>
 <td style="text-align: right;">4</td>
+<td style="text-align: right;">4 of 96</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">3</td>
 <td style="text-align: right;">1 of 4</td>
+<td style="text-align: right;">1 of 84</td>
 </tr>
 <tr>
 <td style="text-align: left;">Both</td>
 <td style="text-align: right;">96</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">84</td>
-<td style="text-align: right;">12</td>
 <td style="text-align: right;">88%</td>
-</tr>
-<tr>
-<td style="text-align: left;">OANC</td>
-<td style="text-align: right;">85</td>
-<td style="text-align: right;">79</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">93%</td>
-</tr>
-<tr>
-<td style="text-align: left;">EWT</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">3 of 8</td>
-</tr>
-<tr>
-<td style="text-align: left;">GUM</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2 of 3</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>As if</em> or <em>as though</em>, potentially remote, outside the totals</td>
 <td style="text-align: right;">28</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">19</td>
-<td style="text-align: right;">9</td>
 <td style="text-align: right;">68%</td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement of <em>suppose</em>, outside the totals</td>
 <td style="text-align: right;">3</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">1</td>
 <td style="text-align: right;">2 of 3</td>
+<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
 <p>A token is <em>were</em> or <em>was</em>, or its negative, with a first- or third-person singular subject, in a remote conditional (after <em>if</em>, <em>what if</em>, or <em>if only</em>) or a complement of <em>wish</em>. Existential <em>there</em> counts when its displaced subject is singular. The totals leave out 54 conditionals with a past-time or backshifted preterite, as in <em>If there was a theme, it was turning up the heat</em>, and 16 that are undecidable or whose subject, such as <em>he or she</em>, allows either agreement. <em>As if</em> and <em>as though</em> clauses are potentially remote, some counterfactual and some reporting how things looked; all are counted.</p>
 <p>Every token was read against its sentence, and against neighbouring sentences where the sentence alone was undecidable. The trees’ labels reached 410 candidates: <em>was</em> and <em>were</em> under <em>if</em>, <em>as if</em>, <em>as though</em>, <em>unless</em>, <em>like</em>, <em>wish</em>, <em>suppose</em>, or <em>imagine</em>, inverted <em>was</em> and <em>were</em>, and <em>as it were</em>. None of the 33 inverted <em>was</em> tokens is conditional, and no complement of <em>would rather</em> or <em>would sooner</em> contains <em>was</em> or <em>were</em>.</p>
 <p>A search of the sentence text that ignores the labels took every <em>was</em> or <em>were</em> up to 250 characters after <em>if</em>, <em>unless</em>, <em>as though</em>, <em>wish</em>, <em>rather</em>, <em>suppose</em>, or <em>imagine</em>, every <em>I</em>, <em>he</em>, <em>she</em>, or <em>it</em> directly followed by <em>were</em>, and inverted <em>were</em> before a pronoun or capitalised word. It found no further remote token with a singular subject. A remote clause further from its <em>if</em> or <em>wish</em> would be missed, and so would a remote conditional introduced by a word outside the list, such as <em>so long as</em>.</p>
-<p><em>Were</em> directly follows its subject <em>I</em>, <em>he</em>, <em>she</em>, or <em>it</em> 46 times. Of these, 25 are in remote conditionals or <em>wish</em> complements, 7 are <em>as it were</em>, 12 follow <em>as if</em> or <em>as though</em>, and 2 are in clauses that aren’t clearly remote.</p>
+<p>By source, <em>were</em> has 79 of the 85 tokens in OANC, 3 of 8 in EWT, and 2 of 3 in GUM. <em>Were</em> directly follows its subject <em>I</em>, <em>he</em>, <em>she</em>, or <em>it</em> 46 times. Of these, 25 are in remote conditionals or <em>wish</em> complements, 7 are <em>as it were</em>, 12 follow <em>as if</em> or <em>as though</em>, and 2 are in clauses that aren’t clearly remote.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-verbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-verbs-2026-12-14.tsv">Checked examples</a></p>
 </details>

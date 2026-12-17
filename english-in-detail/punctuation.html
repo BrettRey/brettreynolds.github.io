@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -576,56 +579,63 @@ Examples and their classifications
 <summary>
 A comma before the final coordinator, in the treebank of 14 December 2026
 </summary>
-<p>By source:</p>
-<table>
+<p>By source, over all coordinations that offer the choice:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 13%">
-<col style="width: 25%">
-<col style="width: 27%">
-<col style="width: 15%">
-<col style="width: 17%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Source</th>
 <th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">P(source)</th>
 <th style="text-align: right;">With the comma</th>
-<th style="text-align: right;">Without</th>
-<th style="text-align: right;">P(comma)</th>
+<th style="text-align: right;">P(comma | source)</th>
+<th style="text-align: right;">P(source | comma)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">OANC</td>
 <td style="text-align: right;">6,763</td>
+<td style="text-align: right;">90%</td>
 <td style="text-align: right;">5,930</td>
-<td style="text-align: right;">833</td>
 <td style="text-align: right;">88%</td>
+<td style="text-align: right;">94%</td>
 </tr>
 <tr>
 <td style="text-align: left;">EWT</td>
 <td style="text-align: right;">399</td>
+<td style="text-align: right;">5%</td>
 <td style="text-align: right;">163</td>
-<td style="text-align: right;">236</td>
 <td style="text-align: right;">41%</td>
+<td style="text-align: right;">2.6%</td>
 </tr>
 <tr>
 <td style="text-align: left;">GUM</td>
 <td style="text-align: right;">342</td>
+<td style="text-align: right;">5%</td>
 <td style="text-align: right;">212</td>
-<td style="text-align: right;">130</td>
 <td style="text-align: right;">62%</td>
+<td style="text-align: right;">3%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All three</td>
 <td style="text-align: right;">7,504</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">6,305</td>
-<td style="text-align: right;">1,199</td>
 <td style="text-align: right;">84%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;">No coordinator, outside the totals</td>
 <td style="text-align: right;">1,219</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
@@ -636,10 +646,12 @@ A comma before the final coordinator, in the treebank of 14 December 2026
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Semicolons between coordinates, outside the totals</td>
 <td style="text-align: right;">149</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
@@ -650,6 +662,7 @@ A comma before the final coordinator, in the treebank of 14 December 2026
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Read and found not to be lists, outside the totals</td>
@@ -657,132 +670,181 @@ A comma before the final coordinator, in the treebank of 14 December 2026
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
 <p>Within the OANC, by genre:</p>
-<table>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Genre</th>
 <th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">P(genre)</th>
 <th style="text-align: right;">With the comma</th>
-<th style="text-align: right;">Without</th>
-<th style="text-align: right;">P(comma)</th>
+<th style="text-align: right;">P(comma | genre)</th>
+<th style="text-align: right;">P(genre | comma)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Berlitz travel guides</td>
 <td style="text-align: right;">2,059</td>
+<td style="text-align: right;">30%</td>
 <td style="text-align: right;">1,982</td>
-<td style="text-align: right;">77</td>
 <td style="text-align: right;">96%</td>
+<td style="text-align: right;">33%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Government reports</td>
 <td style="text-align: right;">1,125</td>
+<td style="text-align: right;">17%</td>
 <td style="text-align: right;">872</td>
-<td style="text-align: right;">253</td>
 <td style="text-align: right;">78%</td>
+<td style="text-align: right;">15%</td>
 </tr>
 <tr>
 <td style="text-align: left;">OUP non-fiction</td>
 <td style="text-align: right;">906</td>
+<td style="text-align: right;">13%</td>
 <td style="text-align: right;">878</td>
-<td style="text-align: right;">28</td>
 <td style="text-align: right;">97%</td>
+<td style="text-align: right;">15%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Biomedical articles</td>
 <td style="text-align: right;">810</td>
+<td style="text-align: right;">12%</td>
 <td style="text-align: right;">457</td>
-<td style="text-align: right;">353</td>
 <td style="text-align: right;">56%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
 <td style="text-align: left;">PLOS articles</td>
 <td style="text-align: right;">756</td>
+<td style="text-align: right;">11%</td>
 <td style="text-align: right;">737</td>
-<td style="text-align: right;">19</td>
-<td style="text-align: right;">all but 19</td>
+<td style="text-align: right;">all but 19 of 756</td>
+<td style="text-align: right;">12%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>Slate</em></td>
 <td style="text-align: right;">615</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;">555</td>
-<td style="text-align: right;">60</td>
 <td style="text-align: right;">90%</td>
+<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>Verbatim</em></td>
 <td style="text-align: right;">294</td>
+<td style="text-align: right;">4%</td>
 <td style="text-align: right;">273</td>
-<td style="text-align: right;">21</td>
 <td style="text-align: right;">93%</td>
+<td style="text-align: right;">5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">The 9/11 report</td>
 <td style="text-align: right;">167</td>
+<td style="text-align: right;">2.5%</td>
 <td style="text-align: right;">163</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">all but 4</td>
+<td style="text-align: right;">all but 4 of 167</td>
+<td style="text-align: right;">2.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Fiction (one story)</td>
 <td style="text-align: right;">31</td>
+<td style="text-align: right;">0.5%</td>
 <td style="text-align: right;">13</td>
-<td style="text-align: right;">18</td>
 <td style="text-align: right;">42%</td>
+<td style="text-align: right;">0.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All in the OANC</td>
+<td style="text-align: right;">6,763</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5,930</td>
+<td style="text-align: right;">88%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
 <p>Within the EWT, by genre:</p>
-<table>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Genre</th>
 <th style="text-align: right;">Coordinations</th>
+<th style="text-align: right;">P(genre)</th>
 <th style="text-align: right;">With the comma</th>
-<th style="text-align: right;">Without</th>
-<th style="text-align: right;">P(comma)</th>
+<th style="text-align: right;">P(comma | genre)</th>
+<th style="text-align: right;">P(genre | comma)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Reviews</td>
 <td style="text-align: right;">117</td>
+<td style="text-align: right;">29%</td>
 <td style="text-align: right;">59</td>
-<td style="text-align: right;">58</td>
 <td style="text-align: right;">50%</td>
+<td style="text-align: right;">36%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Newsgroups</td>
 <td style="text-align: right;">73</td>
+<td style="text-align: right;">18%</td>
 <td style="text-align: right;">36</td>
-<td style="text-align: right;">37</td>
 <td style="text-align: right;">49%</td>
+<td style="text-align: right;">22%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Email</td>
 <td style="text-align: right;">67</td>
+<td style="text-align: right;">17%</td>
 <td style="text-align: right;">22</td>
-<td style="text-align: right;">45</td>
 <td style="text-align: right;">33%</td>
+<td style="text-align: right;">13%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Answers</td>
 <td style="text-align: right;">66</td>
+<td style="text-align: right;">17%</td>
 <td style="text-align: right;">34</td>
-<td style="text-align: right;">32</td>
 <td style="text-align: right;">52%</td>
+<td style="text-align: right;">21%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Web logs</td>
 <td style="text-align: right;">76</td>
+<td style="text-align: right;">19%</td>
 <td style="text-align: right;">12</td>
-<td style="text-align: right;">64</td>
 <td style="text-align: right;">16%</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All in the EWT</td>
+<td style="text-align: right;">399</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>

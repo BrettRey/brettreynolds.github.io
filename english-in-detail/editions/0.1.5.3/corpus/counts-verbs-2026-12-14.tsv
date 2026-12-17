@@ -1,0 +1,970 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P011	be.after_do	12	6	2	20	be: plain form heading the complement of supportive do
+2026-12-14	P011	be.after_modal	5648	685	369	6702	be: plain form heading the complement of a modal-tagged auxiliary
+2026-12-14	P011	be.after_to	2185	249	167	2601	be: plain form heading the complement of auxiliary to (incl. gonna, gotta)
+2026-12-14	P011	be.imperative	51	23	12	86	be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count)
+2026-12-14	P011	be.nonfinite_other	28	5	9	42	be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...)
+2026-12-14	P011	be.other	8	2	1	11	be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees)
+2026-12-14	P011	be.plain	8018	979	563	9560	plain be (xpos VB), all uses; outside the plain-shape totals because its shape differs from am, are
+2026-12-14	P011	be.present	10808	1471	1089	13368	be: am/are/'re/'m (plain present of be, a different shape)
+2026-12-14	P011	be.read.after_do	12	6	2	20	plain be, after reading: plain form after supportive do
+2026-12-14	P011	be.read.after_modal	5648	685	369	6702	plain be, after reading: plain form after a modal
+2026-12-14	P011	be.read.after_to	2185	249	167	2601	plain be, after reading: plain form after auxiliary to
+2026-12-14	P011	be.read.all	8018	979	563	9560	plain be (equals be.plain), after reading
+2026-12-14	P011	be.read.imperative	52	23	12	87	plain be, after reading: imperative, including quoted imperatives and imperatives with a subject (Everyone stay seated)
+2026-12-14	P011	be.read.moved	86	9	3	98	be tokens whose use changed on reading (census cells and probe verdicts; samples move nothing)
+2026-12-14	P011	be.read.nonfinite_other	28	5	9	42	plain be, after reading: plain form in other plain-form non-finite clauses (after let, help, make, see; rather than; why (not); the specifying construction)
+2026-12-14	P011	be.read.other	8	2	1	11	plain be, after reading: other: names and titles, compounds, mentions of expressions, missing to, defective text
+2026-12-14	P011	be.read.subjunctive	85	9	3	97	plain be, after reading: subjunctive whose form shows it (plain be, a third-person singular subject, or not before the verb without do; fixed formulas such as God bless)
+2026-12-14	P011	be.subj_cand	86	9	3	98	be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read
+2026-12-14	P011	check.be.after_modal.code.ok	18	2	0	20	tokens of be.after_modal given reading code 'ok'
+2026-12-14	P011	check.be.after_modal.correct	18	2	0	20	tokens of be.after_modal judged correct on reading
+2026-12-14	P011	check.be.after_modal.read	18	2	0	20	tokens of be.after_modal read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.be.after_to.code.ok	17	3	0	20	tokens of be.after_to given reading code 'ok'
+2026-12-14	P011	check.be.after_to.correct	17	3	0	20	tokens of be.after_to judged correct on reading
+2026-12-14	P011	check.be.after_to.read	17	3	0	20	tokens of be.after_to read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.be.subj_cand.code.imp	1	0	0	1	tokens of be.subj_cand given reading code 'imp'
+2026-12-14	P011	check.be.subj_cand.code.subj	85	9	3	97	tokens of be.subj_cand given reading code 'subj'
+2026-12-14	P011	check.be.subj_cand.correct	85	9	3	97	tokens of be.subj_cand judged correct on reading
+2026-12-14	P011	check.be.subj_cand.read	86	9	3	98	tokens of be.subj_cand read against their sentence (every token)
+2026-12-14	P011	check.be.subj_cand.wrong	1	0	0	1	tokens of be.subj_cand judged wrong on reading
+2026-12-14	P011	check.form.1sgpres.code.am	10	6	4	20	tokens of form.1sgpres given reading code 'am'
+2026-12-14	P011	check.form.1sgpres.correct	10	6	4	20	tokens of form.1sgpres judged correct on reading
+2026-12-14	P011	check.form.1sgpres.read	10	6	4	20	tokens of form.1sgpres read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.3sg.code.ok	16	1	3	20	tokens of form.3sg given reading code 'ok'
+2026-12-14	P011	check.form.3sg.correct	16	1	3	20	tokens of form.3sg judged correct on reading
+2026-12-14	P011	check.form.3sg.read	16	1	3	20	tokens of form.3sg read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.gerpart.code.attrib	2	0	0	2	tokens of form.gerpart given reading code 'attrib'
+2026-12-14	P011	check.form.gerpart.code.ok	15	3	0	18	tokens of form.gerpart given reading code 'ok'
+2026-12-14	P011	check.form.gerpart.correct	15	3	0	18	tokens of form.gerpart judged correct on reading
+2026-12-14	P011	check.form.gerpart.equivocal	2	0	0	2	tokens of form.gerpart judged equivocal on reading
+2026-12-14	P011	check.form.gerpart.read	17	3	0	20	tokens of form.gerpart read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.irrealis.code.irrealis	123	6	7	136	tokens of form.irrealis given reading code 'irrealis'
+2026-12-14	P011	check.form.irrealis.correct	123	6	7	136	tokens of form.irrealis judged correct on reading
+2026-12-14	P011	check.form.irrealis.read	123	6	7	136	tokens of form.irrealis read against their sentence (every token)
+2026-12-14	P011	check.form.mdother.code.misspelling	1	1	0	2	tokens of form.mdother given reading code 'misspelling'
+2026-12-14	P011	check.form.mdother.code.ok	16	0	2	18	tokens of form.mdother given reading code 'ok'
+2026-12-14	P011	check.form.mdother.correct	16	0	2	18	tokens of form.mdother judged correct on reading
+2026-12-14	P011	check.form.mdother.read	17	1	2	20	tokens of form.mdother read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.mdother.wrong	1	1	0	2	tokens of form.mdother judged wrong on reading
+2026-12-14	P011	check.form.mdpres.code.ok	18	1	1	20	tokens of form.mdpres given reading code 'ok'
+2026-12-14	P011	check.form.mdpres.correct	18	1	1	20	tokens of form.mdpres judged correct on reading
+2026-12-14	P011	check.form.mdpres.read	18	1	1	20	tokens of form.mdpres read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.mdpret.code.ok	13	3	4	20	tokens of form.mdpret given reading code 'ok'
+2026-12-14	P011	check.form.mdpret.correct	13	3	4	20	tokens of form.mdpret judged correct on reading
+2026-12-14	P011	check.form.mdpret.read	13	3	4	20	tokens of form.mdpret read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.pret.code.ok	18	2	0	20	tokens of form.pret given reading code 'ok'
+2026-12-14	P011	check.form.pret.correct	18	2	0	20	tokens of form.pret judged correct on reading
+2026-12-14	P011	check.form.pret.read	18	2	0	20	tokens of form.pret read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.form.to.code.ok	15	4	1	20	tokens of form.to given reading code 'ok'
+2026-12-14	P011	check.form.to.correct	15	4	1	20	tokens of form.to judged correct on reading
+2026-12-14	P011	check.form.to.read	15	4	1	20	tokens of form.to read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.after_prep.code.passive	20	0	0	20	tokens of pp.after_prep given reading code 'passive'
+2026-12-14	P011	check.pp.after_prep.correct	20	0	0	20	tokens of pp.after_prep judged correct on reading
+2026-12-14	P011	check.pp.after_prep.read	20	0	0	20	tokens of pp.after_prep read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.after_verb.code.adj	3	0	0	3	tokens of pp.after_verb given reading code 'adj'
+2026-12-14	P011	check.pp.after_verb.code.passive	9	6	2	17	tokens of pp.after_verb given reading code 'passive'
+2026-12-14	P011	check.pp.after_verb.correct	9	6	2	17	tokens of pp.after_verb judged correct on reading
+2026-12-14	P011	check.pp.after_verb.equivocal	3	0	0	3	tokens of pp.after_verb judged equivocal on reading
+2026-12-14	P011	check.pp.after_verb.read	12	6	2	20	tokens of pp.after_verb read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.be.code.adj	1	0	0	1	tokens of pp.be given reading code 'adj'
+2026-12-14	P011	check.pp.be.code.passive	16	1	2	19	tokens of pp.be given reading code 'passive'
+2026-12-14	P011	check.pp.be.correct	16	1	2	19	tokens of pp.be judged correct on reading
+2026-12-14	P011	check.pp.be.equivocal	1	0	0	1	tokens of pp.be judged equivocal on reading
+2026-12-14	P011	check.pp.be.read	17	1	2	20	tokens of pp.be read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.get.code.attach	0	1	0	1	tokens of pp.get given reading code 'attach'
+2026-12-14	P011	check.pp.get.code.passive	13	6	0	19	tokens of pp.get given reading code 'passive'
+2026-12-14	P011	check.pp.get.correct	13	6	0	19	tokens of pp.get judged correct on reading
+2026-12-14	P011	check.pp.get.equivocal	0	1	0	1	tokens of pp.get judged equivocal on reading
+2026-12-14	P011	check.pp.get.read	13	7	0	20	tokens of pp.get read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.noaux.correct	77	10	5	92	sum over the five no-auxiliary past-participle cells of check.pp.<cell>.correct (20 read from each; correct = passive)
+2026-12-14	P011	check.pp.noaux.equivocal	7	0	0	7	sum over the five no-auxiliary past-participle cells of check.pp.<cell>.equivocal (20 read from each; correct = passive)
+2026-12-14	P011	check.pp.noaux.read	84	10	6	100	sum over the five no-auxiliary past-participle cells of check.pp.<cell>.read (20 read from each; correct = passive)
+2026-12-14	P011	check.pp.noaux.wrong	0	0	1	1	sum over the five no-auxiliary past-participle cells of check.pp.<cell>.wrong (20 read from each; correct = passive)
+2026-12-14	P011	check.pp.nominal.code.attrib	3	0	0	3	tokens of pp.nominal given reading code 'attrib'
+2026-12-14	P011	check.pp.nominal.code.passive	15	1	1	17	tokens of pp.nominal given reading code 'passive'
+2026-12-14	P011	check.pp.nominal.correct	15	1	1	17	tokens of pp.nominal judged correct on reading
+2026-12-14	P011	check.pp.nominal.equivocal	3	0	0	3	tokens of pp.nominal judged equivocal on reading
+2026-12-14	P011	check.pp.nominal.read	18	1	1	20	tokens of pp.nominal read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.other.code.adj	1	0	0	1	tokens of pp.other given reading code 'adj'
+2026-12-14	P011	check.pp.other.code.passive	14	2	2	18	tokens of pp.other given reading code 'passive'
+2026-12-14	P011	check.pp.other.code.perfect	0	0	1	1	tokens of pp.other given reading code 'perfect'
+2026-12-14	P011	check.pp.other.correct	14	2	2	18	tokens of pp.other judged correct on reading
+2026-12-14	P011	check.pp.other.equivocal	1	0	0	1	tokens of pp.other judged equivocal on reading
+2026-12-14	P011	check.pp.other.read	15	2	3	20	tokens of pp.other read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.other.wrong	0	0	1	1	tokens of pp.other judged wrong on reading
+2026-12-14	P011	check.pp.perfect.code.perfect	17	3	0	20	tokens of pp.perfect given reading code 'perfect'
+2026-12-14	P011	check.pp.perfect.correct	17	3	0	20	tokens of pp.perfect judged correct on reading
+2026-12-14	P011	check.pp.perfect.read	17	3	0	20	tokens of pp.perfect read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.supp_adj.code.passive	19	1	0	20	tokens of pp.supp_adj given reading code 'passive'
+2026-12-14	P011	check.pp.supp_adj.correct	19	1	0	20	tokens of pp.supp_adj judged correct on reading
+2026-12-14	P011	check.pp.supp_adj.read	19	1	0	20	tokens of pp.supp_adj read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.pp.supp_prep.correct	39	1	0	40	of those, passive
+2026-12-14	P011	check.pp.supp_prep.read	39	1	0	40	past participles read in the supplement/adjunct and preposition-complement samples (20 each)
+2026-12-14	P011	check.ps.after_do.code.ok	13	3	4	20	tokens of ps.after_do given reading code 'ok'
+2026-12-14	P011	check.ps.after_do.correct	13	3	4	20	tokens of ps.after_do judged correct on reading
+2026-12-14	P011	check.ps.after_do.read	13	3	4	20	tokens of ps.after_do read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.after_modal.code.ok	12	4	4	20	tokens of ps.after_modal given reading code 'ok'
+2026-12-14	P011	check.ps.after_modal.correct	12	4	4	20	tokens of ps.after_modal judged correct on reading
+2026-12-14	P011	check.ps.after_modal.read	12	4	4	20	tokens of ps.after_modal read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.after_to.code.ok	17	1	2	20	tokens of ps.after_to given reading code 'ok'
+2026-12-14	P011	check.ps.after_to.correct	17	1	2	20	tokens of ps.after_to judged correct on reading
+2026-12-14	P011	check.ps.after_to.read	17	1	2	20	tokens of ps.after_to read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.imperative.code.nonfin	0	1	0	1	tokens of ps.imperative given reading code 'nonfin'
+2026-12-14	P011	check.ps.imperative.code.ok	10	7	2	19	tokens of ps.imperative given reading code 'ok'
+2026-12-14	P011	check.ps.imperative.correct	10	7	2	19	tokens of ps.imperative judged correct on reading
+2026-12-14	P011	check.ps.imperative.declcand.code.do	0	0	1	1	tokens of ps.imperative.declcand given reading code 'do'
+2026-12-14	P011	check.ps.imperative.declcand.code.imp	20	19	2	41	tokens of ps.imperative.declcand given reading code 'imp'
+2026-12-14	P011	check.ps.imperative.declcand.code.other	0	0	1	1	tokens of ps.imperative.declcand given reading code 'other'
+2026-12-14	P011	check.ps.imperative.declcand.code.pres	7	13	7	27	tokens of ps.imperative.declcand given reading code 'pres'
+2026-12-14	P011	check.ps.imperative.declcand.correct	20	19	2	41	tokens of ps.imperative.declcand judged correct on reading
+2026-12-14	P011	check.ps.imperative.declcand.read	27	32	11	70	tokens of ps.imperative.declcand read against their sentence (every token)
+2026-12-14	P011	check.ps.imperative.declcand.wrong	7	13	9	29	tokens of ps.imperative.declcand judged wrong on reading
+2026-12-14	P011	check.ps.imperative.read	10	8	2	20	tokens of ps.imperative read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.imperative.why.code.imp	1	0	0	1	tokens of ps.imperative.why given reading code 'imp'
+2026-12-14	P011	check.ps.imperative.why.code.nonfin	17	4	1	22	tokens of ps.imperative.why given reading code 'nonfin'
+2026-12-14	P011	check.ps.imperative.why.correct	1	0	0	1	tokens of ps.imperative.why judged correct on reading
+2026-12-14	P011	check.ps.imperative.why.read	18	4	1	23	tokens of ps.imperative.why read against their sentence (every token)
+2026-12-14	P011	check.ps.imperative.why.wrong	17	4	1	22	tokens of ps.imperative.why judged wrong on reading
+2026-12-14	P011	check.ps.imperative.wrong	0	1	0	1	tokens of ps.imperative judged wrong on reading
+2026-12-14	P011	check.ps.nonfinite_other.code.imp	2	1	0	3	tokens of ps.nonfinite_other given reading code 'imp'
+2026-12-14	P011	check.ps.nonfinite_other.code.ok	13	3	1	17	tokens of ps.nonfinite_other given reading code 'ok'
+2026-12-14	P011	check.ps.nonfinite_other.correct	13	3	1	17	tokens of ps.nonfinite_other judged correct on reading
+2026-12-14	P011	check.ps.nonfinite_other.read	15	4	1	20	tokens of ps.nonfinite_other read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.do	4	0	0	4	tokens of ps.nonfinite_other.unlisted given reading code 'do'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.imp	54	13	21	88	tokens of ps.nonfinite_other.unlisted given reading code 'imp'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.modal	1	1	3	5	tokens of ps.nonfinite_other.unlisted given reading code 'modal'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.nonfin	12	6	0	18	tokens of ps.nonfinite_other.unlisted given reading code 'nonfin'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.other	28	9	3	40	tokens of ps.nonfinite_other.unlisted given reading code 'other'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.pres	1	2	3	6	tokens of ps.nonfinite_other.unlisted given reading code 'pres'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.subj	1	0	0	1	tokens of ps.nonfinite_other.unlisted given reading code 'subj'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.code.to	4	6	12	22	tokens of ps.nonfinite_other.unlisted given reading code 'to'
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.correct	12	6	0	18	tokens of ps.nonfinite_other.unlisted judged correct on reading
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.read	105	37	42	184	tokens of ps.nonfinite_other.unlisted read against their sentence (every token)
+2026-12-14	P011	check.ps.nonfinite_other.unlisted.wrong	93	31	42	166	tokens of ps.nonfinite_other.unlisted judged wrong on reading
+2026-12-14	P011	check.ps.nonfinite_other.wrong	2	1	0	3	tokens of ps.nonfinite_other judged wrong on reading
+2026-12-14	P011	check.ps.other.code.imp	15	0	2	17	tokens of ps.other given reading code 'imp'
+2026-12-14	P011	check.ps.other.code.modal	19	3	1	23	tokens of ps.other given reading code 'modal'
+2026-12-14	P011	check.ps.other.code.nonfin	1	0	0	1	tokens of ps.other given reading code 'nonfin'
+2026-12-14	P011	check.ps.other.code.ok	64	21	12	97	tokens of ps.other given reading code 'ok'
+2026-12-14	P011	check.ps.other.code.pres	0	1	1	2	tokens of ps.other given reading code 'pres'
+2026-12-14	P011	check.ps.other.code.subjx	1	0	0	1	tokens of ps.other given reading code 'subjx'
+2026-12-14	P011	check.ps.other.code.to	0	1	1	2	tokens of ps.other given reading code 'to'
+2026-12-14	P011	check.ps.other.correct	64	21	12	97	tokens of ps.other judged correct on reading
+2026-12-14	P011	check.ps.other.read	100	26	17	143	tokens of ps.other read against their sentence (every token)
+2026-12-14	P011	check.ps.other.wrong	36	5	5	46	tokens of ps.other judged wrong on reading
+2026-12-14	P011	check.ps.present.code.ok	15	0	5	20	tokens of ps.present given reading code 'ok'
+2026-12-14	P011	check.ps.present.correct	15	0	5	20	tokens of ps.present judged correct on reading
+2026-12-14	P011	check.ps.present.read	15	0	5	20	tokens of ps.present read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
+2026-12-14	P011	check.ps.subj_cand.code.imp	6	0	1	7	tokens of ps.subj_cand given reading code 'imp'
+2026-12-14	P011	check.ps.subj_cand.code.modal	1	0	0	1	tokens of ps.subj_cand given reading code 'modal'
+2026-12-14	P011	check.ps.subj_cand.code.other	7	6	0	13	tokens of ps.subj_cand given reading code 'other'
+2026-12-14	P011	check.ps.subj_cand.code.pres	6	12	12	30	tokens of ps.subj_cand given reading code 'pres'
+2026-12-14	P011	check.ps.subj_cand.code.subj	74	9	0	83	tokens of ps.subj_cand given reading code 'subj'
+2026-12-14	P011	check.ps.subj_cand.code.subjx	86	17	2	105	tokens of ps.subj_cand given reading code 'subjx'
+2026-12-14	P011	check.ps.subj_cand.code.tagerr	1	0	0	1	tokens of ps.subj_cand given reading code 'tagerr'
+2026-12-14	P011	check.ps.subj_cand.code.to	1	0	1	2	tokens of ps.subj_cand given reading code 'to'
+2026-12-14	P011	check.ps.subj_cand.correct	74	9	0	83	tokens of ps.subj_cand judged correct on reading
+2026-12-14	P011	check.ps.subj_cand.equivocal	86	17	2	105	tokens of ps.subj_cand judged equivocal on reading
+2026-12-14	P011	check.ps.subj_cand.read	182	44	16	242	tokens of ps.subj_cand read against their sentence (every token)
+2026-12-14	P011	check.ps.subj_cand.wrong	22	18	14	54	tokens of ps.subj_cand judged wrong on reading
+2026-12-14	P011	check.subj_cand_all.read	268	53	19	340	every subject-bearing plain-form candidate read (ps.subj_cand + be.subj_cand)
+2026-12-14	P011	excl.textless	87	6	2	95	V/V_aux nodes with no word (unexpressed copula in web text); left out
+2026-12-14	P011	fam.2	152	165	225	542	first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	19085	1340	3292	23717	third-person singular present (xpos VBZ) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	118600	11340	23244	153184	verb words with a form in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	9788	853	2047	12688	gerund-participle (xpos VBG; includes gonna) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	52	2	7	61	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	37	5	3	45	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	4639	615	1019	6273	present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	2775	381	579	3735	preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	20174	928	2259	23361	past participle (xpos VBN) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	21005	2909	5117	29031	plain form (xpos VB) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	13470	1494	3267	18231	plain present (xpos VBP), less am and 'm in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	17918	1652	3573	23143	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	9505	996	1856	12357	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta) in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	474	17	48	539	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	137	15	14	166	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	20174	928	2259	23361	past participles; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	10160	359	970	11489	past participle heading the complement of auxiliary be (passive be, plus be + participle that may be adjectival such as are gone); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	50	14	16	80	past participle heading the complement of lexical get; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	4899	107	317	5323	past participle heading a modifier in a nominal or NP (a letter written ten years ago, hurriedly written); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	107	31	42	180	past participle elsewhere: main clauses (headlines, notices), predicative complements of seem/become, defective trees; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	3750	362	765	4877	past participle heading the complement of auxiliary have (perfect); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	597	23	87	707	past participle heading a supplement or adjunct of a clause or VP (Born in 1950, ...; compared to ...); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	1207	282	525	2014	plain shape, verbs other than be: plain form heading the complement of supportive do; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	5200	808	1236	7244	plain shape, verbs other than be: plain form heading the complement of a modal-tagged auxiliary; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	9025	974	1847	11846	plain shape, verbs other than be: plain form heading the complement of auxiliary to (incl. gonna, gotta); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	26201	3700	6957	36858	plain shape, verbs other than be; trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	1418	360	671	2449	plain shape, verbs other than be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	499	115	242	856	plain shape, verbs other than be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	44	12	17	73	plain shape, verbs other than be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	8727	1127	2403	12257	plain shape, verbs other than be: plain present (xpos VBP); trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	81	22	16	119	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; trees drafted by a fam.2 model
+2026-12-14	P011	fam.1	199	217	0	416	first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	24363	2566	0	26929	third-person singular present (xpos VBZ) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	145044	21310	0	166354	verb words with a form in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	11786	1773	0	13559	gerund-participle (xpos VBG; includes gonna) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	71	4	0	75	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	41	4	0	45	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	5942	1159	0	7101	present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	3661	709	0	4370	preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	23136	1955	0	25091	past participle (xpos VBN) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	26455	5229	0	31684	plain form (xpos VB) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	16228	2726	0	18954	plain present (xpos VBP), less am and 'm in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	21403	3105	0	24508	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	11759	1863	0	13622	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta) in trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	625	30	0	655	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	89	39	0	128	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	23136	1955	0	25091	past participles; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	12026	748	0	12774	past participle heading the complement of auxiliary be (passive be, plus be + participle that may be adjectival such as are gone); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	49	47	0	96	past participle heading the complement of lexical get; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	4757	270	0	5027	past participle heading a modifier in a nominal or NP (a letter written ten years ago, hurriedly written); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	124	37	0	161	past participle elsewhere: main clauses (headlines, notices), predicative complements of seem/become, defective trees; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	4742	754	0	5496	past participle heading the complement of auxiliary have (perfect); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	724	30	0	754	past participle heading a supplement or adjunct of a clause or VP (Born in 1950, ...; compared to ...); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	1575	495	0	2070	plain shape, verbs other than be: plain form heading the complement of supportive do; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	6737	1455	0	8192	plain shape, verbs other than be: plain form heading the complement of a modal-tagged auxiliary; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	11172	1799	0	12971	plain shape, verbs other than be: plain form heading the complement of auxiliary to (incl. gonna, gotta); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	32482	6590	0	39072	plain shape, verbs other than be; trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	1661	591	0	2252	plain shape, verbs other than be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	666	210	0	876	plain shape, verbs other than be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	56	14	0	70	plain shape, verbs other than be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	10514	2004	0	12518	plain shape, verbs other than be: plain present (xpos VBP); trees drafted by a fam.1 model
+2026-12-14	P011	fam.1	101	22	0	123	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; trees drafted by a fam.1 model
+2026-12-14	P011	form.1sgpres	351	382	225	958	first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are
+2026-12-14	P011	form.1sgpres.aux	351	382	225	958	first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are; auxiliary (V_aux)
+2026-12-14	P011	form.3sg	43448	3906	3292	50646	third-person singular present (xpos VBZ)
+2026-12-14	P011	form.3sg.aux	24418	2715	2213	29346	third-person singular present (xpos VBZ); auxiliary (V_aux)
+2026-12-14	P011	form.3sg.lex	19030	1191	1079	21300	third-person singular present (xpos VBZ); lexical verb (V)
+2026-12-14	P011	form.all	263644	32650	23244	319538	verb words with a form (all rows of the form table)
+2026-12-14	P011	form.all.aux	106856	14253	9757	130866	verb words with a form, auxiliaries
+2026-12-14	P011	form.all.lex	156788	18397	13487	188672	verb words with a form, lexical verbs
+2026-12-14	P011	form.fallback	12	2	14	28	untagged auxiliary given a form by word list (is, are, would ...); included in the form rows
+2026-12-14	P011	form.gerpart	21574	2626	2047	26247	gerund-participle (xpos VBG; includes gonna)
+2026-12-14	P011	form.gerpart.aux	875	131	141	1147	gerund-participle (xpos VBG; includes gonna); auxiliary (V_aux)
+2026-12-14	P011	form.gerpart.lex	20699	2495	1906	25100	gerund-participle (xpos VBG; includes gonna); lexical verb (V)
+2026-12-14	P011	form.irrealis	123	6	7	136	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound
+2026-12-14	P011	form.irrealis.aux	123	6	7	136	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound; auxiliary (V_aux)
+2026-12-14	P011	form.irrealis.basis.P020_equivocal_subject_singular	3	0	1	4	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_fixed_asitwere	6	1	0	7	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_inverted_inv	13	1	0	14	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_open_asif	1	0	1	2	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_open_cond	2	0	0	2	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_remote_asif	14	0	3	17	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_remote_cond	78	3	2	83	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_remote_suppose	2	0	0	2	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_remote_wish	1	0	0	1	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.verifier_census	3	1	0	4	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.in_5_2	115	5	6	126	irrealis were tokens counted in the verbs.md §5.2 passage: 84 in remote conditionals and wish complements, 19 as if/as though, 2 suppose, 14 inverted conditionals, 7 as it were
+2026-12-14	P011	form.irrealis.set_aside_in_5_2	5	0	1	6	irrealis were tokens with a singular subject that §5.2 leaves out of its totals: 2 open conditionals, 3 undecidable between open and remote, 1 defective as-if sentence
+2026-12-14	P011	form.mdother	78	9	3	90	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags
+2026-12-14	P011	form.mdother.aux	78	9	3	90	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags; auxiliary (V_aux)
+2026-12-14	P011	form.mdpres	10581	1774	1019	13374	present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3)
+2026-12-14	P011	form.mdpres.aux	10581	1774	1019	13374	present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3); auxiliary (V_aux)
+2026-12-14	P011	form.mdpret	6436	1090	579	8105	preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3)
+2026-12-14	P011	form.mdpret.aux	6436	1090	579	8105	preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3); auxiliary (V_aux)
+2026-12-14	P011	form.neg	1800	678	509	2987	negative forms (n't, including spellings without the apostrophe, and one-word cannot, which §2.3 lists as a negative present; 76 cannot are split as can + not in the trees and are not here); included in the form rows
+2026-12-14	P011	form.pastpart	43310	2883	2259	48452	past participle (xpos VBN)
+2026-12-14	P011	form.pastpart.aux	2659	300	217	3176	past participle (xpos VBN); auxiliary (V_aux)
+2026-12-14	P011	form.pastpart.lex	40651	2583	2042	45276	past participle (xpos VBN); lexical verb (V)
+2026-12-14	P011	form.plain	47460	8138	5117	60715	plain form (xpos VB)
+2026-12-14	P011	form.plain.aux	9028	1161	669	10858	plain form (xpos VB); auxiliary (V_aux)
+2026-12-14	P011	form.plain.lex	38432	6977	4448	49857	plain form (xpos VB); lexical verb (V)
+2026-12-14	P011	form.plainpres	29698	4220	3267	37185	plain present (xpos VBP), less am and 'm
+2026-12-14	P011	form.plainpres.aux	14318	2039	1481	17838	plain present (xpos VBP), less am and 'm; auxiliary (V_aux)
+2026-12-14	P011	form.plainpres.lex	15380	2181	1786	19347	plain present (xpos VBP), less am and 'm; lexical verb (V)
+2026-12-14	P011	form.pret	39321	4757	3573	47651	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
+2026-12-14	P011	form.pret.aux	16725	1787	1347	19859	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv; auxiliary (V_aux)
+2026-12-14	P011	form.pret.lex	22596	2970	2226	27792	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv; lexical verb (V)
+2026-12-14	P011	form.to	21264	2859	1856	25979	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta)
+2026-12-14	P011	form.to.aux	21264	2859	1856	25979	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta); auxiliary (V_aux)
+2026-12-14	P011	form.untagged	83	2	22	107	verb word with no xpos and a shape that does not fix its form (foreign words, symbols, fragments such as s-, have); outside the form totals
+2026-12-14	P011	form.untagged.aux	13	0	4	17	verb word with no xpos and a shape that does not fix its form (foreign words, symbols, fragments such as s-, have); outside the form totals; auxiliary (V_aux)
+2026-12-14	P011	form.untagged.lex	70	2	18	90	verb word with no xpos and a shape that does not fix its form (foreign words, symbols, fragments such as s-, have); outside the form totals; lexical verb (V)
+2026-12-14	P011	margin.trees	77833	9243	6899	93975	trees in the cache, from margins/trees.tsv
+2026-12-14	P011	margin.verb_nodes	263814	32658	23268	319740	all V and V_aux nodes, from margins/verb-forms.tsv (checked equal to this script's tally, cell by cell)
+2026-12-14	P011	pp.after_prep	1099	47	48	1194	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected)
+2026-12-14	P011	pp.after_prep.aux	0	0	1	1	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected); auxiliaries (been)
+2026-12-14	P011	pp.after_prep.lex	1099	47	47	1193	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected); lexical verbs
+2026-12-14	P011	pp.after_verb	226	54	14	294	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done)
+2026-12-14	P011	pp.after_verb.aux	1	0	0	1	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done); auxiliaries (been)
+2026-12-14	P011	pp.after_verb.lex	225	54	14	293	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done); lexical verbs
+2026-12-14	P011	pp.all	43310	2883	2259	48452	past participles (xpos VBN), all verbs
+2026-12-14	P011	pp.be	22186	1107	970	24263	past participle heading the complement of auxiliary be (passive be, plus be + participle that may be adjectival such as are gone)
+2026-12-14	P011	pp.be.adjlike	892	77	72	1041	pp.be tokens of words often used as adjectives after be (amazed, associated, based, born, closed, committed, concerned, confused, dedicated, disappointed, done, entitled, excited, exhausted, finished, gone, interested, involved, located, married, opposed, pleased, related, satisfied, supposed, surprised, tired, worried); report only
+2026-12-14	P011	pp.be.lex	22186	1107	970	24263	past participle heading the complement of auxiliary be (passive be, plus be + participle that may be adjectival such as are gone); lexical verbs
+2026-12-14	P011	pp.get	99	61	16	176	past participle heading the complement of lexical get
+2026-12-14	P011	pp.get.lex	99	61	16	176	past participle heading the complement of lexical get; lexical verbs
+2026-12-14	P011	pp.noaux	12533	599	508	13640	past participles with no auxiliary and no get: pp.nominal + pp.supp_adj + pp.after_prep + pp.after_verb + pp.other
+2026-12-14	P011	pp.nominal	9656	377	317	10350	past participle heading a modifier in a nominal or NP (a letter written ten years ago, hurriedly written)
+2026-12-14	P011	pp.nominal.lex	9656	377	317	10350	past participle heading a modifier in a nominal or NP (a letter written ten years ago, hurriedly written); lexical verbs
+2026-12-14	P011	pp.other	231	68	42	341	past participle elsewhere: main clauses (headlines, notices), predicative complements of seem/become, defective trees
+2026-12-14	P011	pp.other.aux	2	0	2	4	past participle elsewhere: main clauses (headlines, notices), predicative complements of seem/become, defective trees; auxiliaries (been)
+2026-12-14	P011	pp.other.lex	229	68	40	337	past participle elsewhere: main clauses (headlines, notices), predicative complements of seem/become, defective trees; lexical verbs
+2026-12-14	P011	pp.perfect	8492	1116	765	10373	past participle heading the complement of auxiliary have (perfect)
+2026-12-14	P011	pp.perfect.aux	2656	300	214	3170	past participle heading the complement of auxiliary have (perfect); auxiliaries (been)
+2026-12-14	P011	pp.perfect.lex	5836	816	551	7203	past participle heading the complement of auxiliary have (perfect); lexical verbs
+2026-12-14	P011	pp.supp_adj	1321	53	87	1461	past participle heading a supplement or adjunct of a clause or VP (Born in 1950, ...; compared to ...)
+2026-12-14	P011	pp.supp_adj.lex	1321	53	87	1461	past participle heading a supplement or adjunct of a clause or VP (Born in 1950, ...; compared to ...); lexical verbs
+2026-12-14	P011	probe.aux_string.hits	27	3	2	32	probe aux_string: every hit (see probe.py docstring)
+2026-12-14	P011	probe.aux_string.read	27	3	2	32	probe aux_string hits read
+2026-12-14	P011	probe.aux_string.tag_right	27	3	2	32	probe aux_string hits with verdict tag_right
+2026-12-14	P011	probe.mandative.covert	5	1	1	7	probe mandative hits with verdict covert
+2026-12-14	P011	probe.mandative.hits	160	13	15	188	probe mandative: every hit (see probe.py docstring)
+2026-12-14	P011	probe.mandative.indet	4	1	0	5	probe mandative hits with verdict indet
+2026-12-14	P011	probe.mandative.indicative	77	5	6	88	probe mandative hits with verdict indicative
+2026-12-14	P011	probe.mandative.read	86	7	7	100	probe mandative hits read
+2026-12-14	P011	probe.pp_pret.equivocal	0	1	0	1	probe pp_pret hits with verdict equivocal
+2026-12-14	P011	probe.pp_pret.hits	0	5	3	8	probe pp_pret: every hit (see probe.py docstring)
+2026-12-14	P011	probe.pp_pret.read	0	5	3	8	probe pp_pret hits read
+2026-12-14	P011	probe.pp_pret.tag_right	0	4	3	7	probe pp_pret hits with verdict tag_right
+2026-12-14	P011	probe.shape.hits	18	7	2	27	probe shape: every hit (see probe.py docstring)
+2026-12-14	P011	probe.shape.read	18	7	2	27	probe shape hits read
+2026-12-14	P011	probe.shape.s_form	13	1	2	16	probe shape hits with verdict s_form
+2026-12-14	P011	probe.shape.slip	5	3	0	8	probe shape hits with verdict slip
+2026-12-14	P011	probe.shape.tag_right	0	3	0	3	probe shape hits with verdict tag_right
+2026-12-14	P011	probe.vbd_after_have.hits	3	3	0	6	probe vbd_after_have: every hit (see probe.py docstring)
+2026-12-14	P011	probe.vbd_after_have.read	3	3	0	6	probe vbd_after_have hits read
+2026-12-14	P011	probe.vbd_after_have.tag_right	3	3	0	6	probe vbd_after_have hits with verdict tag_right
+2026-12-14	P011	probe.vbn_after_pron.equivocal	0	0	1	1	probe vbn_after_pron hits with verdict equivocal
+2026-12-14	P011	probe.vbn_after_pron.hits	61	30	23	114	probe vbn_after_pron: every hit (see probe.py docstring)
+2026-12-14	P011	probe.vbn_after_pron.read	52	26	22	100	probe vbn_after_pron hits read
+2026-12-14	P011	probe.vbn_after_pron.tag_right	52	26	21	99	probe vbn_after_pron hits with verdict tag_right
+2026-12-14	P011	probe.vbp_struct.equivocal	1	2	0	3	probe vbp_struct hits with verdict equivocal
+2026-12-14	P011	probe.vbp_struct.hits	24	63	19	106	probe vbp_struct: every hit (see probe.py docstring)
+2026-12-14	P011	probe.vbp_struct.imperative	3	11	0	14	probe vbp_struct hits with verdict imperative
+2026-12-14	P011	probe.vbp_struct.plain_form	0	0	4	4	probe vbp_struct hits with verdict plain_form
+2026-12-14	P011	probe.vbp_struct.read	22	60	18	100	probe vbp_struct hits read
+2026-12-14	P011	probe.vbp_struct.tag_right	18	47	14	79	probe vbp_struct hits with verdict tag_right
+2026-12-14	P011	ps.after_do	2782	777	525	4084	plain shape, verbs other than be: plain form heading the complement of supportive do
+2026-12-14	P011	ps.after_do.lex	2782	777	525	4084	plain shape, verbs other than be: plain form heading the complement of supportive do; lexical verbs
+2026-12-14	P011	ps.after_modal	11937	2263	1236	15436	plain shape, verbs other than be: plain form heading the complement of a modal-tagged auxiliary
+2026-12-14	P011	ps.after_modal.aux	687	85	60	832	plain shape, verbs other than be: plain form heading the complement of a modal-tagged auxiliary; auxiliaries (have, do)
+2026-12-14	P011	ps.after_modal.lex	11250	2178	1176	14604	plain shape, verbs other than be: plain form heading the complement of a modal-tagged auxiliary; lexical verbs
+2026-12-14	P011	ps.after_to	20197	2773	1847	24817	plain shape, verbs other than be: plain form heading the complement of auxiliary to (incl. gonna, gotta)
+2026-12-14	P011	ps.after_to.aux	197	18	6	221	plain shape, verbs other than be: plain form heading the complement of auxiliary to (incl. gonna, gotta); auxiliaries (have, do)
+2026-12-14	P011	ps.after_to.lex	20000	2755	1841	24596	plain shape, verbs other than be: plain form heading the complement of auxiliary to (incl. gonna, gotta); lexical verbs
+2026-12-14	P011	ps.all	58683	10290	6957	75930	plain shape, verbs other than be: plain present (VBP) and plain form (VB)
+2026-12-14	P011	ps.imperative	3079	951	671	4701	plain shape, verbs other than be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count)
+2026-12-14	P011	ps.imperative.aux	110	77	35	222	plain shape, verbs other than be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count); auxiliaries (have, do)
+2026-12-14	P011	ps.imperative.declcand	27	32	11	70	ps.imperative tokens of verbs that often appear without a subject in declaratives (thank, hope, feel, like, guess ...; not look); every token read
+2026-12-14	P011	ps.imperative.lex	2969	874	636	4479	plain shape, verbs other than be: plain form heading a subjectless clause that is a main clause, a supplement, or a fronted quotation (annotation count); lexical verbs
+2026-12-14	P011	ps.imperative.why	18	4	1	23	ps.imperative tokens whose clause has why among its first three words; every token read
+2026-12-14	P011	ps.nonfinite_other	1165	325	242	1732	plain shape, verbs other than be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...)
+2026-12-14	P011	ps.nonfinite_other.aux	7	2	5	14	plain shape, verbs other than be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...); auxiliaries (have, do)
+2026-12-14	P011	ps.nonfinite_other.lex	1158	323	237	1718	plain shape, verbs other than be: plain form heading a plain-form non-finite clause licensed by a lexical verb (let, help, make, see ...), a preposition (than, rather than, but), or the specifying construction (All you can do is take ...); lexical verbs
+2026-12-14	P011	ps.nonfinite_other.unlisted	105	37	42	184	ps.nonfinite_other tokens whose licensor is not let, help, make, have, see, watch, hear, feel, go, come, dare, than, but, except, rather or specifying be (say, tell, wanna, so, why ...); every token read
+2026-12-14	P011	ps.other	100	26	17	143	plain shape, verbs other than be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees)
+2026-12-14	P011	ps.other.aux	8	0	0	8	plain shape, verbs other than be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees); auxiliaries (have, do)
+2026-12-14	P011	ps.other.lex	92	26	17	135	plain shape, verbs other than be: plain form in other positions (quoted clauses inside nominals, compounds, defective trees); lexical verbs
+2026-12-14	P011	ps.present	19241	3131	2403	24775	plain shape, verbs other than be: plain present (xpos VBP)
+2026-12-14	P011	ps.present.aux	3861	950	617	5428	plain shape, verbs other than be: plain present (xpos VBP); auxiliaries (have, do)
+2026-12-14	P011	ps.present.lex	15380	2181	1786	19347	plain shape, verbs other than be: plain present (xpos VBP); lexical verbs
+2026-12-14	P011	ps.read.after_do	2786	777	526	4089	plain shape, verbs other than be, after reading: plain form after supportive do
+2026-12-14	P011	ps.read.after_modal	11958	2267	1240	15465	plain shape, verbs other than be, after reading: plain form after a modal
+2026-12-14	P011	ps.read.after_to	20202	2780	1861	24843	plain shape, verbs other than be, after reading: plain form after auxiliary to
+2026-12-14	P011	ps.read.all	58683	10290	6957	75930	plain shape, verbs other than be (equals ps.all), after reading
+2026-12-14	P011	ps.read.imperative	3133	958	685	4776	plain shape, verbs other than be, after reading: imperative, including quoted imperatives and imperatives with a subject (Everyone stay seated)
+2026-12-14	P011	ps.read.moved	342	109	77	528	ps tokens whose use changed on reading (census cells and probe verdicts; samples move nothing)
+2026-12-14	P011	ps.read.nonfinite_other	1090	298	205	1593	plain shape, verbs other than be, after reading: plain form in other plain-form non-finite clauses (after let, help, make, see; rather than; why (not); the specifying construction)
+2026-12-14	P011	ps.read.other	100	36	16	152	plain shape, verbs other than be, after reading: other: names and titles, compounds, mentions of expressions, missing to, defective text
+2026-12-14	P011	ps.read.present	19248	3147	2422	24817	plain shape, verbs other than be, after reading: plain present
+2026-12-14	P011	ps.read.subj_indet	91	18	2	111	plain shape, verbs other than be, after reading: mandative or other subjunctive candidate whose shape could equally be plain present (plural or first/second-person subject, verb other than be)
+2026-12-14	P011	ps.read.subjunctive	75	9	0	84	plain shape, verbs other than be, after reading: subjunctive whose form shows it (plain be, a third-person singular subject, or not before the verb without do; fixed formulas such as God bless)
+2026-12-14	P011	ps.subj_cand	182	44	16	242	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read
+2026-12-14	P011	ps.subj_cand.aux	1	0	0	1	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; auxiliaries (have, do)
+2026-12-14	P011	ps.subj_cand.lex	181	44	16	241	plain shape, verbs other than be: plain form heading a clause with an overt subject and no auxiliary licensor (mandative and other subjunctive candidates, imperatives with a subject); every token read; lexical verbs
+2026-12-14	P013	lex.could	1480	256	123	1859	central modal could, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	lex.central	17017	2864	1598	21479	all central-modal words (= P011 form.mdpres + form.mdpret)
+2026-12-14	P013	form.mdpret	6436	1090	579	8105	preterite forms (could, might, should, would)
+2026-12-14	P013	fam.1	850	165	0	1015	lex.could in trees drafted by the fam.1 family
+2026-12-14	P013	fam.1	9603	1868	0	11471	lex.central in trees drafted by the fam.1 family
+2026-12-14	P013	lex.should	1483	214	122	1819	central modal should, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	824	139	0	963	lex.should in trees drafted by the fam.1 family
+2026-12-14	P013	lex.will	3456	921	360	4737	central modal will, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	form.mdpres	10581	1774	1019	13374	present forms (can, may, must, shall, will); must as in the book's table
+2026-12-14	P013	fam.1	1975	594	0	2569	lex.will in trees drafted by the fam.1 family
+2026-12-14	P013	contr.will.ll	486	137	88	711	will written 'll (all spellings)
+2026-12-14	P013	fam.2	1481	327	360	2168	lex.will in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	7414	996	1598	10008	lex.central in trees drafted by the fam.2 family
+2026-12-14	P013	lex.can	4147	616	483	5246	central modal can, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.2	1847	212	483	2542	lex.can in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	630	91	123	844	lex.could in trees drafted by the fam.2 family
+2026-12-14	P013	other.misc	1	5	0	6	word tagged MD that is not a central modal: misc (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.all	78	9	3	90	all words tagged MD that are not central modals (= P011 form.mdother); outside the totals
+2026-12-14	P013	fam.1	2300	404	0	2704	lex.can in trees drafted by the fam.1 family
+2026-12-14	P013	lex.would	2542	550	281	3373	central modal would, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	1451	356	0	1807	lex.would in trees drafted by the fam.1 family
+2026-12-14	P013	lex.may	2003	159	109	2271	central modal may, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	1128	107	0	1235	lex.may in trees drafted by the fam.1 family
+2026-12-14	P013	lex.might	931	70	53	1054	central modal might, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	536	49	0	585	lex.might in trees drafted by the fam.1 family
+2026-12-14	P013	contr.would.d	92	39	50	181	would written 'd (tagged MD; every 'd tagged MD was would on the complement check and reading, probe.tsv)
+2026-12-14	P013	lex.must	829	56	53	938	central modal must, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	463	40	0	503	lex.must in trees drafted by the fam.1 family
+2026-12-14	P013	lex.shall	146	22	14	182	central modal shall, every spelling, contracted and negative form (P011 form lists; untagged words given a form by P011's fallback list included)
+2026-12-14	P013	fam.1	76	14	0	90	lex.shall in trees drafted by the fam.1 family
+2026-12-14	P013	other.better	3	3	0	6	word tagged MD that is not a central modal: better (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	fallback.central	3	1	4	8	untagged words given a modal form by P011's fallback list (would 3, should 1, can 1, can't 1, will 1, 'll 1)
+2026-12-14	P013	fam.2	1091	194	281	1566	lex.would in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	395	21	53	469	lex.might in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	659	75	122	856	lex.should in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	875	52	109	1036	lex.may in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	70	8	14	92	lex.shall in trees drafted by the fam.2 family
+2026-12-14	P013	fam.2	366	16	53	435	lex.must in trees drafted by the fam.2 family
+2026-12-14	P013	other.ought	35	1	3	39	word tagged MD that is not a central modal: ought (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.need	36	0	0	36	word tagged MD that is not a central modal: need (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	other.dare	3	0	0	3	word tagged MD that is not a central modal: dare (misc = misspellings and mis-tags: made and maybe for may, with for will, my, most, a); outside the totals, P011 row form.mdother
+2026-12-14	P013	sel.lex.should	15	0	0	15	lex.should in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.central	122	0	0	122	lex.central in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.will	25	0	0	25	lex.will in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.could	18	0	0	18	lex.could in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.might	5	0	0	5	lex.might in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.can	17	0	0	17	lex.can in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.may	9	0	0	9	lex.may in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.would	23	0	0	23	lex.would in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.must	8	0	0	8	lex.must in the 487 construction-selected trees
+2026-12-14	P013	sel.lex.shall	2	0	0	2	lex.shall in the 487 construction-selected trees
+2026-12-14	P013	pair.can_could	5627	872	606	7105	lex.can + lex.could, the present and preterite partners in the book's table
+2026-12-14	P013	pair.may_might	2934	229	162	3325	lex.may + lex.might, the present and preterite partners in the book's table
+2026-12-14	P013	pair.shall_should	1629	236	136	2001	lex.shall + lex.should, the present and preterite partners in the book's table
+2026-12-14	P013	pair.will_would	5998	1471	641	8110	lex.will + lex.would, the present and preterite partners in the book's table
+2026-12-14	P013	text.neg.rare	0	0	0	0	sentence texts matching mayn't, mightn't, mustn't, shan't or oughtn't (regex on t.text, any apostrophe): none found
+2026-12-14	P013	p011.form.plainpres	29698	4220	3267	37185	P011 counts.tsv cell form.plainpres (verbs.md §1.1 table): plain present (xpos VBP), less am and 'm
+2026-12-14	P013	p011.form.1sgpres	351	382	225	958	P011 counts.tsv cell form.1sgpres (verbs.md §1.1 table): first-person singular present of be: am, 'm (xpos VBP); inflection.md §4.1.1 lists it apart from are
+2026-12-14	P013	p011.form.3sg	43448	3906	3292	50646	P011 counts.tsv cell form.3sg (verbs.md §1.1 table): third-person singular present (xpos VBZ)
+2026-12-14	P013	p011.form.mdpres	10581	1774	1019	13374	P011 counts.tsv cell form.mdpres (verbs.md §1.1 table): present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3)
+2026-12-14	P013	p011.form.mdpret	6436	1090	579	8105	P011 counts.tsv cell form.mdpret (verbs.md §1.1 table): preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3)
+2026-12-14	P013	p011.form.pret	39321	4757	3573	47651	P011 counts.tsv cell form.pret (verbs.md §1.1 table): preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
+2026-12-14	P013	p011.form.irrealis	123	6	7	136	P011 counts.tsv cell form.irrealis (verbs.md §1.1 table): irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by readin
+2026-12-14	P013	p011.form.mdother	78	9	3	90	P011 counts.tsv cell form.mdother (verbs.md §1.1 table): tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags
+2026-12-14	P013	base.primary	130036	16144	11965	158145	verb words in a primary form (P011 rows plain present, am, third-person singular present, present and preterite of a central modal, preterite, irrealis were, other words tagged as modals); the base for the modal share
+2026-12-14	P013	join.will.p018	3456	922	360	4738	P018 hits.tsv tokens in its will.* cells (choice universe plus ellipsis and adjunct-clause exclusions)
+2026-12-14	P013	join.will.both	3456	921	360	4737	will tokens in both P018 and lex.will
+2026-12-14	P013	join.will.p018only	0	1	0	1	will tokens in P018 only (for will: the word with typed for will, which P011 and this pattern put in other.misc)
+2026-12-14	P013	join.will.p013only	0	0	0	0	lex.will tokens not in P018
+2026-12-14	P013	join.shall.p018	146	22	14	182	P018 hits.tsv tokens in its shall.* cells (choice universe plus ellipsis and adjunct-clause exclusions)
+2026-12-14	P013	join.shall.both	146	22	14	182	shall tokens in both P018 and lex.shall
+2026-12-14	P013	join.shall.p018only	0	0	0	0	shall tokens in P018 only (for will: the word with typed for will, which P011 and this pattern put in other.misc)
+2026-12-14	P013	join.shall.p013only	0	0	0	0	lex.shall tokens not in P018
+2026-12-14	P013	p018.form.will	3429	907	350	4686	P018 counts.tsv cell form.will (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.will.ellipsis	18	8	9	35	P018 counts.tsv cell out.will.ellipsis (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.will.adjcl	9	7	1	17	P018 counts.tsv cell out.will.adjcl (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.form.shall	145	22	14	181	P018 counts.tsv cell form.shall (verbs.md §3.7.2, printed)
+2026-12-14	P013	p018.out.shall.adjcl	1	0	0	1	P018 counts.tsv cell out.shall.adjcl (verbs.md §3.7.2, printed)
+2026-12-14	P013	p061.w.may.all	150	15	14	179	P061 counts.tsv cell w.may.all (negation.md, printed)
+2026-12-14	P013	p061.w.may.infl	0	0	0	0	P061 counts.tsv cell w.may.infl (negation.md, printed)
+2026-12-14	P013	p061.w.can.infl	517	110	75	702	P061 counts.tsv cell w.can.infl (negation.md, printed)
+2026-12-14	P013	p061.w.will.infl	95	42	15	152	P061 counts.tsv cell w.will.infl (negation.md, printed)
+2026-12-14	P013	p061.w.could.infl	59	22	16	97	P061 counts.tsv cell w.could.infl (negation.md, printed)
+2026-12-14	P013	p061.w.would.infl	51	26	10	87	P061 counts.tsv cell w.would.infl (negation.md, printed)
+2026-12-14	P013	check.lex.can.read	17	3	0	20	tokens of lex.can read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.can.correct	17	3	0	20	tokens of lex.can read and judged correct
+2026-12-14	P013	check.lex.could.read	18	1	1	20	tokens of lex.could read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.could.correct	18	1	1	20	tokens of lex.could read and judged correct
+2026-12-14	P013	time.lex.could.N	13	0	1	14	tokens of lex.could read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.read	72	3	5	80	preterite partners (could, might, should, would) read for time
+2026-12-14	P013	time.pret.N	60	2	5	67	preterite partners read with time code N
+2026-12-14	P013	time.lex.could.U	1	0	0	1	tokens of lex.could read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.U	2	0	0	2	preterite partners read with time code U
+2026-12-14	P013	time.lex.could.P	4	1	0	5	tokens of lex.could read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.pret.P	10	1	0	11	preterite partners read with time code P
+2026-12-14	P013	time.pret.P.backshift	4	0	0	4	preterite partners read as past time through a report (backshift, future in the past after assume, say, think)
+2026-12-14	P013	check.lex.may.read	17	1	2	20	tokens of lex.may read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.may.correct	17	1	2	20	tokens of lex.may read and judged correct
+2026-12-14	P013	check.lex.might.read	20	0	0	20	tokens of lex.might read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.might.correct	20	0	0	20	tokens of lex.might read and judged correct
+2026-12-14	P013	time.lex.might.N	19	0	0	19	tokens of lex.might read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.might.P	1	0	0	1	tokens of lex.might read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.lex.must.read	20	0	0	20	tokens of lex.must read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.must.correct	20	0	0	20	tokens of lex.must read and judged correct
+2026-12-14	P013	check.lex.should.read	19	0	1	20	tokens of lex.should read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.should.correct	19	0	1	20	tokens of lex.should read and judged correct
+2026-12-14	P013	time.lex.should.N	19	0	1	20	tokens of lex.should read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.lex.would.read	15	2	3	20	tokens of lex.would read (first 20 by hash rank sha256('P013:tree_id:idx'))
+2026-12-14	P013	check.lex.would.correct	15	2	3	20	tokens of lex.would read and judged correct
+2026-12-14	P013	time.lex.would.P	5	0	0	5	tokens of lex.would read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.would.N	9	2	3	14	tokens of lex.would read, time code N (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.would.U	1	0	0	1	tokens of lex.would read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.might.U	0	0	0	0	tokens of lex.might read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.should.P	0	0	0	0	tokens of lex.should read, time code P (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	time.lex.should.U	0	0	0	0	tokens of lex.should read, time code U (P past time incl. backshift and future in the past, N none, U undecided)
+2026-12-14	P013	check.central.read	126	7	7	140	central-modal tokens read by this pattern (20 by hash rank for each modal other than will and shall)
+2026-12-14	P013	check.central.correct	126	7	7	140	central-modal tokens read by this pattern and judged correct (modal uses of the modal named)
+2026-12-14	P013	trees	77833	9243	6899	93975	trees in the cache (margins/trees.tsv)
+2026-12-14	P013	check.p018.will.read	127	115	110	352	P018 checked.tsv rows for will (P018 read 300 will.verb by hash rank, all 35 ellipsis and 17 adjunct-clause will, and every shall); its judgement column codes future time, not modality
+2026-12-14	P013	check.p018.will.modal	127	115	110	352	P018 rows for will read as modal will: all of them, per P018/REPORT-final.md, precision (all 300 will were modal will; every shall is modal shall)
+2026-12-14	P013	check.p018.shall.read	146	22	14	182	P018 checked.tsv rows for shall (P018 read 300 will.verb by hash rank, all 35 ellipsis and 17 adjunct-clause will, and every shall); its judgement column codes future time, not modality
+2026-12-14	P013	check.p018.shall.modal	146	22	14	182	P018 rows for shall read as modal shall: all of them, per P018/REPORT-final.md, precision (all 300 will were modal will; every shall is modal shall)
+2026-12-14	P013	probe.d_md_nocomp	6	0	5	11	'd tagged MD whose complement the code did not find (an adverb intervenes): 11 read, all would
+2026-12-14	P013	probe.d_md_nocomp.correct	6	0	5	11	probe d_md_nocomp tokens with verdict correct
+2026-12-14	P013	probe.scan_shape	286	53	22	361	label-free scan: words spelt as can, could, may, might, must, should, would (and negatives, ought, ca) not tagged as modals; all classified, none a modal use (probe.tsv)
+2026-12-14	P013	probe.scan_shape.outside	286	53	22	361	probe scan_shape tokens with verdict outside
+2026-12-14	P013	probe.d_not_md	34	11	19	64	'd not tagged MD (had): 59 with a past-participle complement by code, 5 read (4 had better, 1 had hoped); none would
+2026-12-14	P013	probe.d_not_md.outside	34	11	19	64	probe d_not_md tokens with verdict outside
+2026-12-14	P013	probe.all	320	64	41	425	words with a central-modal shape outside the count (scan_shape + d_not_md), all read or classified by pattern; none is a modal use
+2026-12-14	P013	pair.all4	16188	2808	1545	20541	the four present-preterite pairs together (sum of pair.*; every central modal except must)
+2026-12-14	P013	pret.all4	6436	1090	579	8105	the preterite partners together (lex.could + lex.might + lex.should + lex.would; equals P011 form.mdpret)
+2026-12-14	P014	check.do.lower.have_other.correct	12	4	3	19	read tokens of do.lower.have_other judged correct (checked.tsv)
+2026-12-14	P014	check.do.lower.have_other.equivocal	1	0	0	1	read tokens of do.lower.have_other judged equivocal (checked.tsv)
+2026-12-14	P014	check.do.lower.have_other.read	13	4	3	20	tokens of do.lower.have_other read (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.equivocal	2	1	0	3	read tokens of out.have_not_np judged equivocal (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.read	3	1	0	4	tokens of out.have_not_np read (checked.tsv)
+2026-12-14	P014	check.out.have_not_np.wrong	1	0	0	1	read tokens of out.have_not_np judged wrong (checked.tsv)
+2026-12-14	P014	check.pos.be.correct	14	5	1	20	read tokens of pos.be judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.be.read	14	5	1	20	tokens of pos.be read (four/checked.tsv)
+2026-12-14	P014	check.pos.excl.tokens.correct	75	12	5	92	distinct tokens read in the exclusion cells (pos.out.*) judged correct
+2026-12-14	P014	check.pos.excl.tokens.equivocal	0	0	2	2	distinct tokens read in the exclusion cells (pos.out.*) judged equivocal
+2026-12-14	P014	check.pos.excl.tokens.read	75	12	7	94	distinct tokens read in the exclusion cells (pos.out.*) (four/checked.tsv)
+2026-12-14	P014	check.pos.lexical.correct	18	0	2	20	read tokens of pos.lexical judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.lexical.read	18	0	2	20	tokens of pos.lexical read (four/checked.tsv)
+2026-12-14	P014	check.pos.modal.correct	14	4	2	20	read tokens of pos.modal judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.modal.read	14	4	2	20	tokens of pos.modal read (four/checked.tsv)
+2026-12-14	P014	check.pos.need.correct	11	0	0	11	read tokens of pos.need judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.need.read	11	0	0	11	tokens of pos.need read (four/checked.tsv)
+2026-12-14	P014	check.pos.ought.correct	35	1	3	39	read tokens of pos.ought judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.ought.read	35	1	3	39	tokens of pos.ought read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.beto.correct	15	4	1	20	read tokens of pos.out.beto judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.beto.read	15	4	1	20	tokens of pos.out.beto read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.better.correct	18	5	0	23	read tokens of pos.out.better judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.better.read	18	5	0	23	tokens of pos.out.better read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.inverted.correct	15	2	3	20	read tokens of pos.out.inverted judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.inverted.read	15	2	3	20	tokens of pos.out.inverted read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.nt_other.correct	7	0	0	7	read tokens of pos.out.nt_other judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.nt_other.read	7	0	0	7	tokens of pos.out.nt_other read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.symbol.correct	19	0	1	20	read tokens of pos.out.symbol judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.symbol.read	19	0	1	20	tokens of pos.out.symbol read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.correct	1	1	0	2	read tokens of pos.out.tagged judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.equivocal	0	0	2	2	read tokens of pos.out.tagged judged equivocal (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.read	1	1	2	4	tokens of pos.out.tagged read (four/checked.tsv)
+2026-12-14	P014	check.pos.perf.correct	17	1	2	20	read tokens of pos.perf judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.perf.read	17	1	2	20	tokens of pos.perf read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_other.correct	15	4	1	20	read tokens of pos.sub.be_other judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_other.read	15	4	1	20	tokens of pos.sub.be_other read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_pass.correct	19	1	0	20	read tokens of pos.sub.be_pass judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_pass.read	19	1	0	20	tokens of pos.sub.be_pass read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_prog.correct	15	2	3	20	read tokens of pos.sub.be_prog judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_prog.read	15	2	3	20	tokens of pos.sub.be_prog read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.do.correct	13	4	3	20	read tokens of pos.sub.do judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.do.read	13	4	3	20	tokens of pos.sub.do read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.gotta.equivocal	1	2	5	8	read tokens of pos.sub.gotta judged equivocal (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.gotta.read	1	2	5	8	tokens of pos.sub.gotta read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_caus.correct	4	0	1	5	read tokens of pos.sub.have_caus judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_caus.read	4	0	1	5	tokens of pos.sub.have_caus read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_got.correct	8	2	10	20	read tokens of pos.sub.have_got judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_got.read	8	2	10	20	tokens of pos.sub.have_got read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_lex.correct	14	4	2	20	read tokens of pos.sub.have_lex judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_lex.read	14	4	2	20	tokens of pos.sub.have_lex read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_to.correct	10	8	2	20	read tokens of pos.sub.have_to judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_to.read	10	8	2	20	tokens of pos.sub.have_to read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.lexical.correct	17	0	3	20	read tokens of pos.sub.lexical judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.lexical.read	17	0	3	20	tokens of pos.sub.lexical read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.need_lex.correct	12	7	1	20	read tokens of pos.sub.need_lex judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.need_lex.read	12	7	1	20	tokens of pos.sub.need_lex read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.perf.correct	17	1	2	20	read tokens of pos.sub.perf judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.perf.read	17	1	2	20	tokens of pos.sub.perf read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.used.correct	17	2	1	20	read tokens of pos.sub.used judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.used.read	17	2	1	20	tokens of pos.sub.used read (four/checked.tsv)
+2026-12-14	P014	check.pos.univ.tokens.correct	221	40	34	295	distinct tokens read in the not-negated universe cells judged correct
+2026-12-14	P014	check.pos.univ.tokens.equivocal	1	2	5	8	distinct tokens read in the not-negated universe cells judged equivocal
+2026-12-14	P014	check.pos.univ.tokens.read	222	42	39	303	distinct tokens read in the not-negated universe cells (four/checked.tsv)
+2026-12-14	P014	check.u.aint.correct	4	4	0	8	read tokens of u.aint judged correct (checked.tsv)
+2026-12-14	P014	check.u.aint.read	4	4	0	8	tokens of u.aint read (checked.tsv)
+2026-12-14	P014	check.u.be.correct	17	0	6	23	read tokens of u.be judged correct (checked.tsv)
+2026-12-14	P014	check.u.be.read	17	0	6	23	tokens of u.be read (checked.tsv)
+2026-12-14	P014	check.u.do.correct	11	3	6	20	read tokens of u.do judged correct (checked.tsv)
+2026-12-14	P014	check.u.do.read	11	3	6	20	tokens of u.do read (checked.tsv)
+2026-12-14	P014	check.u.have_nt.correct	1	0	2	3	read tokens of u.have_nt judged correct (checked.tsv)
+2026-12-14	P014	check.u.have_nt.read	1	0	2	3	tokens of u.have_nt read (checked.tsv)
+2026-12-14	P014	check.u.modal.correct	14	4	2	20	read tokens of u.modal judged correct (checked.tsv)
+2026-12-14	P014	check.u.modal.read	14	4	2	20	tokens of u.modal read (checked.tsv)
+2026-12-14	P014	check.u.need_dare.correct	25	0	0	25	read tokens of u.need_dare judged correct (checked.tsv)
+2026-12-14	P014	check.u.need_dare.read	25	0	0	25	tokens of u.need_dare read (checked.tsv)
+2026-12-14	P014	check.u.perf.correct	23	6	6	35	read tokens of u.perf judged correct (checked.tsv)
+2026-12-14	P014	check.u.perf.read	23	6	6	35	tokens of u.perf read (checked.tsv)
+2026-12-14	P014	do.lower.have	148	55	38	241	supportive do whose complement's verb is have (event, possessive and have to alike)
+2026-12-14	P014	do.lower.have_other	123	45	31	199	do + have not followed by infinitival to (possession, event uses)
+2026-12-14	P014	do.lower.have_to	25	10	7	42	do + have whose own complement is infinitival to (have to)
+2026-12-14	P014	do.lower.need	31	7	3	41	supportive do whose complement's verb is need
+2026-12-14	P014	do.lower.none	48	14	9	71	supportive do with no verb in a complement (ellipsis and the like)
+2026-12-14	P014	four.base.aint	4	4	0	8	tensed verbs without inversion of class aint, negated or not (u.aint + pos.aint)
+2026-12-14	P014	four.base.all	127211	15495	11540	154246	all tensed verbs without inversion, negated or not (u.all + pos.all): the universe of the four-probabilities table
+2026-12-14	P014	four.base.be	44273	4937	3924	53134	tensed verbs without inversion of class be, negated or not (u.be + pos.be)
+2026-12-14	P014	four.base.lexical	59112	6913	5453	71478	tensed verbs without inversion of class lexical, negated or not (neg.lexical + pos.lexical)
+2026-12-14	P014	four.base.modal	16507	2671	1501	20679	tensed verbs without inversion of class modal, negated or not (u.modal + pos.modal)
+2026-12-14	P014	four.base.need	36	0	0	36	tensed verbs without inversion of class need, negated or not (u.need_dare + pos.need)
+2026-12-14	P014	four.base.ought	35	1	3	39	tensed verbs without inversion of class ought, negated or not (neg.ought + pos.ought)
+2026-12-14	P014	four.base.perf	7244	969	659	8872	tensed verbs without inversion of class perf, negated or not (u.perf + pos.perf)
+2026-12-14	P014	join.p061.do	1917	481	331	2729	P061 u.do.* tokens (negation.md prints 2,729), inverted ones included
+2026-12-14	P014	margin.trees	77833	9243	6899	93975	trees in the pinned cache (93,975)
+2026-12-14	P014	neg.lexical	1894	476	320	2690	negated verbs whose class is lexical: supportive do, have with an object without do, lexical verb + not (u.do + u.have_nt + u.lex)
+2026-12-14	P014	neg.ought	0	0	0	0	negated ought in the universe: none (u.modal holds no ought; computed)
+2026-12-14	P014	opp.all	1919	476	320	2715	opportunity for do: negation with no other auxiliary available (do, have + NP without do, lexical verb + not, auxiliary need/dare)
+2026-12-14	P014	opp.exc	28	0	2	30	opportunity for do where do is absent: auxiliary need/dare, have + NP, lexical verb + not
+2026-12-14	P014	opp.nond.all	1894	476	320	2690	opportunity for do leaving out auxiliary need and dare
+2026-12-14	P014	opp.nond.exc	3	0	2	5	do absent, leaving out auxiliary need and dare: have + NP, lexical verb + not
+2026-12-14	P014	out.have_not_np	3	1	0	4	have + separate not + NP (have not a rag): open, outside the totals
+2026-12-14	P014	out.imperative	110	82	40	232	imperative do (P061 imp.*): outside the totals
+2026-12-14	P014	out.inverted	130	17	30	177	negated tensed auxiliary before its subject (P061 inverted): outside the totals
+2026-12-14	P014	out.inverted.do	26	5	13	44	inverted negated tensed do (P061 u.do.* with inverted = inv)
+2026-12-14	P014	out.lex_open	1	0	1	2	lexical verb + not before an indefinite NP or in the least (maketh not a boring book): open, outside the totals
+2026-12-14	P014	out.np_open.all	4	1	1	6	have or a lexical verb + not before an NP or in the least: open, outside the totals
+2026-12-14	P014	out.open.all	91	5	2	98	all four P061 open contexts: not only ... but, be + not + to, not a little, had better not
+2026-12-14	P014	out.open.better	0	1	0	1	had better not (P061): outside the totals
+2026-12-14	P014	out.open.nonverbal	1	0	0	1	not a little, not a few, so not and the like (P061): outside the totals
+2026-12-14	P014	out.open.open_beto	35	1	1	37	be + not + to-infinitival (P061 open context): outside the totals
+2026-12-14	P014	out.open.open_only	55	3	1	59	not only ... but (P061 open context): outside the totals
+2026-12-14	P014	pos.aint	0	0	0	0	not-negated ain't: none, since ain't is a negative form (computed)
+2026-12-14	P014	pos.all	121269	14308	10754	146331	all tensed verbs without inversion not negated by not or n't (the new part of the universe)
+2026-12-14	P014	pos.be	42014	4625	3671	50310	tensed verb without inversion, not negated by not or n't; would-be carrier: every use of be
+2026-12-14	P014	pos.lexical	57218	6437	5133	68788	tensed verb without inversion, not negated by not or n't; would-be carrier: lexical verb, have with an object, have to, causative have, used to, lexical need and dare, and tensed do of every kind (emphatic, stranded, lexical)
+2026-12-14	P014	pos.modal	15082	2335	1324	18741	tensed verb without inversion, not negated by not or n't; would-be carrier: central modal (can could may might must shall should will would, 'll, 'd)
+2026-12-14	P014	pos.need	11	0	0	11	tensed verb without inversion, not negated by not or n't; would-be carrier: auxiliary need or dare (V_aux or tagged MD, as P061's auxiliary test), as in need only ask
+2026-12-14	P014	pos.ought	35	1	3	39	tensed verb without inversion, not negated by not or n't; would-be carrier: ought (not a central modal in the book; P013 other.ought)
+2026-12-14	P014	pos.out.all	2649	619	405	3673	all tensed-tagged verbs, not negated, outside the universe (pos.out.*)
+2026-12-14	P014	pos.out.beto	634	54	41	729	be + infinitival to, not negated: outside, as out.open.open_beto
+2026-12-14	P014	pos.out.better	18	5	0	23	had better/best, 'd better, better, would/'d rather/sooner + verb, not negated: outside, as out.open.better
+2026-12-14	P014	pos.out.inverted	1686	554	348	2588	tensed verb before its subject (Prenucleus), not negated: outside, as out.inverted
+2026-12-14	P014	pos.out.nt_other	7	0	0	7	n't forms hosting no P014 token: imperative don't and mentions (P061 imp.nt, men.nt)
+2026-12-14	P014	pos.out.reread	4	0	1	5	token of a read-first subtype moved out by reading (four/pos_reclass.tsv)
+2026-12-14	P014	pos.out.symbol	306	5	13	324	tensed-tagged verb leaves that are not words (=, <, s-): outside
+2026-12-14	P014	pos.out.tagged	1	1	2	4	verb tagged tensed that heads the subjectless complement of an auxiliary (have long have been): not a tensed verb
+2026-12-14	P014	pos.perf	6909	910	623	8442	tensed verb without inversion, not negated by not or n't; would-be carrier: perfect have (have + past participle) and have got
+2026-12-14	P014	pos.reclass.lexical	10	3	8	21	of pos.reclass.read, assigned to lexical
+2026-12-14	P014	pos.reclass.out	4	0	1	5	of pos.reclass.read, assigned to out
+2026-12-14	P014	pos.reclass.perf	19	5	6	30	of pos.reclass.read, assigned to perf
+2026-12-14	P014	pos.reclass.read	33	8	15	56	have with no complement or an unexpected one (have_ell, perf_q), every token read and assigned by hand
+2026-12-14	P014	pos.sub.be_other	25369	3329	2514	31212	not-negated subtype be_other (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.be_pass	14347	587	601	15535	not-negated subtype be_pass (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.be_prog	2298	709	556	3563	not-negated subtype be_prog (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.do	753	193	95	1041	not-negated subtype do (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.gotta	1	2	5	8	not-negated subtype gotta (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_caus	4	0	1	5	not-negated subtype have_caus (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_ell_to_lexical	6	2	7	15	not-negated subtype have_ell>lexical (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.have_ell_to_perf	17	5	6	28	not-negated subtype have_ell>perf (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.have_got	37	10	43	90	not-negated subtype have_got (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_lex	3145	618	316	4079	not-negated subtype have_lex (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_to	321	115	55	491	not-negated subtype have_to (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.lexical	52197	5305	4565	62067	not-negated subtype lexical (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.modal	15082	2335	1324	18741	not-negated subtype modal (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.need_aux	11	0	0	11	not-negated subtype need_aux (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.need_lex	483	167	65	715	not-negated subtype need_lex (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.ought	35	1	3	39	not-negated subtype ought (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.perf	6853	895	574	8322	not-negated subtype perf (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.perf_q_to_lexical	4	1	1	6	not-negated subtype perf_q>lexical (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.perf_q_to_perf	2	0	0	2	not-negated subtype perf_q>perf (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.used	304	34	23	361	not-negated subtype used (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	probe.eth_obj.dup	2	0	0	2	probe eth_obj hits judged dup (probe.tsv)
+2026-12-14	P014	probe.eth_obj.miss	1	0	0	1	probe eth_obj hits judged miss (probe.tsv)
+2026-12-14	P014	probe.eth_obj.not-eligible	28	7	6	41	probe eth_obj hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.eth_obj.open	0	0	1	1	probe eth_obj hits judged open (probe.tsv)
+2026-12-14	P014	probe.eth_obj.read	31	7	7	45	probe eth_obj hits read (probe.tsv)
+2026-12-14	P014	probe.have_np.not-eligible	12	3	2	17	probe have_np hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.have_np.read	12	3	2	17	probe have_np hits read (probe.tsv)
+2026-12-14	P014	probe.lexhost.miss	1	0	0	1	probe lexhost hits judged miss (probe.tsv)
+2026-12-14	P014	probe.lexhost.not-eligible	78	12	8	98	probe lexhost hits judged not-eligible (probe.tsv)
+2026-12-14	P014	probe.lexhost.open	1	0	0	1	probe lexhost hits judged open (probe.tsv)
+2026-12-14	P014	probe.lexhost.read	80	12	8	100	probe lexhost hits read (probe.tsv)
+2026-12-14	P014	recon.all	130202	16219	12018	158439	check: negator hosts + not-negated tensed verbs in and outside the universe + other n't forms
+2026-12-14	P014	recon.fin_xpos	130026	16142	11951	158119	check: V and V_aux leaves tagged VBZ, VBP, VBD or MD (margins/verb-forms.tsv)
+2026-12-14	P014	recon.neghost.out	335	105	73	513	verb leaves hosting a P014 negator token, in the universe (u) or outside it (out)
+2026-12-14	P014	recon.neghost.u	5942	1187	786	7915	verb leaves hosting a P014 negator token, in the universe (u) or outside it (out)
+2026-12-14	P014	sub.aint	4	4	0	8	host subtype aint (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_other	1570	235	180	1985	host subtype be_other (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_pass	537	32	35	604	host subtype be_pass (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.be_prog	152	45	38	235	host subtype be_prog (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.do	1891	476	318	2685	host subtype do (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_ell	7	2	2	11	host subtype have_ell (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_got	2	0	2	4	host subtype have_got (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.have_nt	1	0	2	3	host subtype have_nt (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.lex	2	0	0	2	host subtype lex (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.modal	1425	336	177	1938	host subtype modal (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.need_dare	25	0	0	25	host subtype need_dare (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.perf	326	57	32	415	host subtype perf (classify014.host_type; reclass.tsv)
+2026-12-14	P014	sub.perf_got_ell	9	2	4	15	perfect-have row tokens with got or with the complement ellipted (all read)
+2026-12-14	P014	u.aint	4	4	0	8	negated tensed host without inversion, host class aint
+2026-12-14	P014	u.all	5942	1187	786	7915	all negated tensed hosts without inversion (the universe)
+2026-12-14	P014	u.be	2259	312	253	2824	negated tensed host without inversion, host class be
+2026-12-14	P014	u.do	1891	476	318	2685	negated tensed host without inversion, host class do
+2026-12-14	P014	u.have_nt	1	0	2	3	negated tensed host without inversion, host class have_nt
+2026-12-14	P014	u.lex	2	0	0	2	negated tensed host without inversion, host class lex
+2026-12-14	P014	u.modal	1425	336	177	1938	negated tensed host without inversion, host class modal
+2026-12-14	P014	u.need_dare	25	0	0	25	negated tensed host without inversion, host class need_dare
+2026-12-14	P014	u.perf	335	59	36	430	negated tensed host without inversion, host class perf
+2026-12-14	P018	form.will	3429	907	350	4686	modal will (will, 'll, won't): annotation count (the choice universe)
+2026-12-14	P018	form.all4	3657	993	483	5133	the four forms in the choice universe (sum of form.*)
+2026-12-14	P018	fam.1	1956	582	0	2538	form.will in trees drafted by the fam.1 family
+2026-12-14	P018	fam.1	2076	639	0	2715	form.all4 in trees drafted by the fam.1 family
+2026-12-14	P018	form.will.ll	485	136	85	706	will spelt 'll (contracted)
+2026-12-14	P018	person.auto.will.1	258	229	73	560	form.will by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	form.will.full	2857	730	252	3839	will spelt will (also willl, wil, with typed for will)
+2026-12-14	P018	person.auto.will.3	2524	528	219	3271	form.will by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	fam.2	1473	325	350	2148	form.will in trees drafted by the fam.2 family
+2026-12-14	P018	fam.2	1581	354	483	2418	form.all4 in trees drafted by the fam.2 family
+2026-12-14	P018	form.goingto	80	62	60	202	present or omitted be + going to + clause: annotation count (the choice universe)
+2026-12-14	P018	fam.1	44	42	0	86	form.goingto in trees drafted by the fam.1 family
+2026-12-14	P018	person.auto.goingto.3	46	31	22	99	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	person.auto.will.2	641	144	56	841	form.will by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	out.goingto.motion	38	22	8	68	going to + destination (motion use: PP, stranded to, NP or AdvP complement); outside the totals
+2026-12-14	P018	person.auto.goingto.1	27	21	25	73	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	out.goingto.preterite	18	16	5	39	was/were going to + clause (future in the past); outside the totals
+2026-12-14	P018	form.will.wont	87	41	13	141	will spelt won't or wont
+2026-12-14	P018	out.will.ellipsis	18	8	9	35	will with no verb complement (VP ellipsis, comparative than will, if you will); outside the totals
+2026-12-14	P018	out.will.adjcl	9	7	1	17	will + verb in a conditional or temporal adjunct clause (if, unless, when, before ...); outside the totals
+2026-12-14	P018	form.shall	145	22	14	181	modal shall: annotation count (the choice universe)
+2026-12-14	P018	fam.1	75	14	0	89	form.shall in trees drafted by the fam.1 family
+2026-12-14	P018	person.auto.shall.1	31	8	9	48	form.shall by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	person.auto.will.none	6	6	2	14	form.will by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	person.auto.goingto.2	7	8	13	28	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	person.auto.shall.3	113	13	4	130	form.shall by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	out.gonna.preterite	0	1	11	12	was/were gonna + clause (future in the past); outside the totals
+2026-12-14	P018	person.auto.shall.2	1	1	1	3	form.shall by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	out.goingto.adjcl	6	4	1	11	present be + going to in a conditional or temporal adjunct clause (if you're going to ...); outside the totals
+2026-12-14	P018	out.x.notconstruction	0	1	0	1	annotated as going to + clause with present or no be, but read as a gerund-participial clause of motion with purpose (interested in going to see the band); outside the totals
+2026-12-14	P018	person.auto.goingto.none	0	2	0	2	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	form.gonna	3	2	59	64	present or omitted be + gonna + plain-form clause: annotation count (the choice universe)
+2026-12-14	P018	fam.1	1	1	0	2	form.gonna in trees drafted by the fam.1 family
+2026-12-14	P018	person.auto.gonna.3	2	1	15	18	form.gonna by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	fam.2	2	1	59	62	form.gonna in trees drafted by the fam.2 family
+2026-12-14	P018	person.auto.gonna.1	0	1	38	39	form.gonna by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	fam.2	36	20	60	116	form.goingto in trees drafted by the fam.2 family
+2026-12-14	P018	fam.2	70	8	14	92	form.shall in trees drafted by the fam.2 family
+2026-12-14	P018	form.will.recovered	1	0	1	2	will tokens with no verb form in the trees, found by the label-free probe and added (probe.tsv)
+2026-12-14	P018	out.gonna.nocomp	0	0	4	4	gonna with no complement (truncated speech); outside the totals
+2026-12-14	P018	person.auto.gonna.2	1	0	6	7	form.gonna by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
+2026-12-14	P018	sel.form.will	25	0	0	25	form.will in the 487 construction-selected trees
+2026-12-14	P018	out.shall.adjcl	1	0	0	1	shall + verb in a conditional or temporal adjunct clause; outside the totals
+2026-12-14	P018	sel.form.shall	1	0	0	1	form.shall in the 487 construction-selected trees
+2026-12-14	P018	sel.form.goingto	1	0	0	1	form.goingto in the 487 construction-selected trees
+2026-12-14	P018	out.shall.ellipsis	0	0	0	0	shall with no verb complement; outside the totals
+2026-12-14	P018	out.gonna.adjcl	0	0	0	0	present be + gonna in a conditional or temporal adjunct clause; outside the totals
+2026-12-14	P018	out.goingto.nonfinite	0	0	0	0	non-finite be (be/been) + going to + clause; outside the totals
+2026-12-14	P018	out.gonna.nonfinite	0	0	0	0	non-finite be + gonna; outside the totals
+2026-12-14	P018	person.auto.shall.none	0	0	0	0	form.shall by the person of the subject as computed from the trees; none = no subject found
+2026-12-14	P018	person.auto.gonna.none	0	0	0	0	form.gonna by the person of the subject as computed from the trees; none = no subject found
+2026-12-14	P018	clause.int.will	75	14	12	101	form.will in an interrogative clause with subject-auxiliary inversion (not after nor, neither, only, so, than) or with an interrogative subject in a main clause ending ?; annotation count by rule, see the report
+2026-12-14	P018	clause.int.goingto	5	4	7	16	form.goingto in an interrogative clause with subject-auxiliary inversion (not after nor, neither, only, so, than) or with an interrogative subject in a main clause ending ?; annotation count by rule, see the report
+2026-12-14	P018	clause.int.shall	3	1	2	6	form.shall in an interrogative clause with subject-auxiliary inversion (not after nor, neither, only, so, than) or with an interrogative subject in a main clause ending ?; annotation count by rule, see the report
+2026-12-14	P018	clause.int.gonna	0	0	3	3	form.gonna in an interrogative clause with subject-auxiliary inversion (not after nor, neither, only, so, than) or with an interrogative subject in a main clause ending ?; annotation count by rule, see the report
+2026-12-14	P018	read.will	100	100	100	300	will tokens read (first 100 per source by hash rank sha256('P018:tree_id:idx'))
+2026-12-14	P018	read.will.F	83	88	79	250	will tokens read with time F (F future, G generic or rule, N present or past, U undecided; codebook.txt)
+2026-12-14	P018	read.will.F.p3	63	49	45	157	future-time will read, by person of the subject read in context
+2026-12-14	P018	read.person.n	253	129	142	524	tokens read in the choice cells (will, shall, going to, gonna) with a person read in context
+2026-12-14	P018	read.person.agree	250	126	141	517	... of which the person computed from the trees agrees
+2026-12-14	P018	read.will.F.p2	16	16	14	46	future-time will read, by person of the subject read in context
+2026-12-14	P018	read.will.F.guide	19	3	4	26	future-time will read that are guidebook or review predictions about the reader's later visit
+2026-12-14	P018	read.will.U	7	3	4	14	will tokens read with time U (F future, G generic or rule, N present or past, U undecided; codebook.txt)
+2026-12-14	P018	read.will.F.p1	4	23	20	47	future-time will read, by person of the subject read in context
+2026-12-14	P018	read.will.G	10	6	16	32	will tokens read with time G (F future, G generic or rule, N present or past, U undecided; codebook.txt)
+2026-12-14	P018	read.will.N	0	3	1	4	will tokens read with time N (F future, G generic or rule, N present or past, U undecided; codebook.txt)
+2026-12-14	P018	read.will.X	0	0	0	0	will tokens read with time X
+2026-12-14	P018	read.will.F.p-	0	0	0	0	future-time will read, by person read
+2026-12-14	P018	read.shall	145	22	14	181	shall tokens read (all)
+2026-12-14	P018	read.shall.F	42	10	12	64	shall read as future time (prediction, undertaking, guarantee), outside direction questions
+2026-12-14	P018	read.shall.F.p1	25	7	8	40	future-time shall, by person of the subject read in context
+2026-12-14	P018	read.shall.F.p3	16	2	3	21	future-time shall, by person of the subject read in context
+2026-12-14	P018	read.shall.rule	97	11	0	108	shall stating a rule or requirement (laws, regulations, contracts, standards): outside the totals
+2026-12-14	P018	read.shall.rule.p3	95	11	0	106	rule shall, by person read
+2026-12-14	P018	read.shall.F.p2	1	1	1	3	future-time shall, by person of the subject read in context
+2026-12-14	P018	read.shall.dirq	3	1	2	6	shall in a direction question (Shall I/we ...?, What shall we make of ...?): outside the totals
+2026-12-14	P018	read.shall.rule.p2	2	0	0	2	rule shall, by person read
+2026-12-14	P018	read.shall.other	3	0	0	3	shall read as neither: fixed formula shall we say (2), parenthetical I shall say (1)
+2026-12-14	P018	read.shall.G	0	0	0	0	shall read: G
+2026-12-14	P018	read.shall.U	0	0	0	0	shall read: U
+2026-12-14	P018	read.goingto.sample	8	4	8	20	goingto tokens read: sample (sample = first 20 by hash rank; nobe = every token with no be beyond the 20)
+2026-12-14	P018	read.goingto.sample.F	8	4	7	19	goingto tokens read (sample) with time F
+2026-12-14	P018	read.goingto.F.p3	5	5	2	12	future-time goingto read, by person read
+2026-12-14	P018	read.goingto.F.p1	2	2	4	8	future-time goingto read, by person read
+2026-12-14	P018	read.goingto.F.p2	1	0	1	2	future-time goingto read, by person read
+2026-12-14	P018	read.goingto.sample.U	0	0	1	1	goingto tokens read (sample) with time U
+2026-12-14	P018	read.goingto.nobe	0	4	0	4	goingto tokens read: nobe (sample = first 20 by hash rank; nobe = every token with no be beyond the 20)
+2026-12-14	P018	read.goingto.nobe.X	0	1	0	1	goingto tokens read (nobe) with time X
+2026-12-14	P018	read.goingto.nobe.F	0	3	0	3	goingto tokens read (nobe) with time F
+2026-12-14	P018	read.goingto.sample.G	0	0	0	0	goingto tokens read (sample) with time G
+2026-12-14	P018	read.goingto.sample.X	0	0	0	0	goingto tokens read (sample) with time X
+2026-12-14	P018	read.goingto.nobe.U	0	0	0	0	goingto tokens read (nobe) with time U
+2026-12-14	P018	read.goingto.nobe.G	0	0	0	0	goingto tokens read (nobe) with time G
+2026-12-14	P018	read.goingto.F.p-	0	0	0	0	future-time goingto read, by person read
+2026-12-14	P018	read.gonna.sample	0	0	20	20	gonna tokens read: sample (sample = first 20 by hash rank; nobe = every token with no be beyond the 20)
+2026-12-14	P018	read.gonna.sample.F	0	0	19	19	gonna tokens read (sample) with time F
+2026-12-14	P018	read.gonna.F.p1	0	0	12	12	future-time gonna read, by person read
+2026-12-14	P018	read.gonna.F.p3	0	0	4	4	future-time gonna read, by person read
+2026-12-14	P018	read.gonna.F.p2	0	0	3	3	future-time gonna read, by person read
+2026-12-14	P018	read.gonna.sample.U	0	0	1	1	gonna tokens read (sample) with time U
+2026-12-14	P018	read.gonna.sample.G	0	0	0	0	gonna tokens read (sample) with time G
+2026-12-14	P018	read.gonna.sample.X	0	0	0	0	gonna tokens read (sample) with time X
+2026-12-14	P018	read.gonna.nobe.F	0	0	0	0	gonna tokens read (nobe) with time F
+2026-12-14	P018	read.gonna.nobe.U	0	0	0	0	gonna tokens read (nobe) with time U
+2026-12-14	P018	read.gonna.nobe.G	0	0	0	0	gonna tokens read (nobe) with time G
+2026-12-14	P018	read.gonna.nobe.X	0	0	0	0	gonna tokens read (nobe) with time X
+2026-12-14	P018	read.gonna.nobe	0	0	0	0	gonna tokens read: nobe
+2026-12-14	P018	read.gonna.F.p-	0	0	0	0	future-time gonna read, by person read
+2026-12-14	P018	readout.will.adjcl	9	7	1	17	out.will.adjcl tokens read (all)
+2026-12-14	P018	readout.will.adjcl.N	3	2	0	5	out.will.adjcl tokens read with time N
+2026-12-14	P018	readout.will.adjcl.F	3	4	1	8	out.will.adjcl tokens read with time F
+2026-12-14	P018	readout.will.adjcl.U	1	1	0	2	out.will.adjcl tokens read with time U
+2026-12-14	P018	readout.will.adjcl.G	2	0	0	2	out.will.adjcl tokens read with time G
+2026-12-14	P018	readout.shall.adjcl	1	0	0	1	out.shall.adjcl tokens read (all)
+2026-12-14	P018	readout.shall.adjcl.F	1	0	0	1	out.shall.adjcl tokens read with time F
+2026-12-14	P018	readout.goingto.adjcl	6	4	1	11	out.goingto.adjcl tokens read (all)
+2026-12-14	P018	readout.goingto.adjcl.F	6	4	1	11	out.goingto.adjcl tokens read with time F
+2026-12-14	P018	readout.will.ellipsis	18	8	9	35	out.will.ellipsis tokens read (all)
+2026-12-14	P018	readout.will.ellipsis.F	14	6	5	25	out.will.ellipsis tokens read with time F
+2026-12-14	P018	readout.will.ellipsis.N	3	1	2	6	out.will.ellipsis tokens read with time N
+2026-12-14	P018	readout.will.ellipsis.U	1	1	2	4	out.will.ellipsis tokens read with time U
+2026-12-14	P018	readout.gonna.nocomp	0	0	4	4	out.gonna.nocomp tokens read (all)
+2026-12-14	P018	readout.gonna.nocomp.F	0	0	4	4	out.gonna.nocomp tokens read with time F
+2026-12-14	P018	readout.goingto.preterite	18	16	5	39	out.goingto.preterite tokens read (all)
+2026-12-14	P018	readout.goingto.preterite.F	18	16	5	39	out.goingto.preterite tokens read with time F
+2026-12-14	P018	readout.gonna.preterite	0	1	11	12	out.gonna.preterite tokens read (all)
+2026-12-14	P018	readout.gonna.preterite.F	0	1	11	12	out.gonna.preterite tokens read with time F
+2026-12-14	P018	readout.goingto.motion	38	22	8	68	out.goingto.motion tokens read (all)
+2026-12-14	P018	readout.goingto.motion.X	38	22	8	68	out.goingto.motion tokens read with time X
+2026-12-14	P018	probe.recover	1	0	1	2	modal will found by the label-free probe with no verb form in the trees; added to form.will
+2026-12-14	P018	probe.excluded	75	5	15	95	probe hits that are not modal will or shall: noun will, names (Will Rogers, Tsim Sha Tsui), wont 'habit', a typo for while, German will
+2026-12-14	P018	est.will.pt	2846	798	276	3920	estimated future-time uses of will: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.will.lo	2553	727	245	3525	estimated future-time uses of will: lower bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.will.hi	3240	863	312	4415	estimated future-time uses of will: upper bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.shall.pt	42	10	12	64	estimated future-time uses of shall: point (exact: every shall token read)
+2026-12-14	P018	est.shall.lo	42	10	12	64	estimated future-time uses of shall: lower bound (exact: every shall token read)
+2026-12-14	P018	est.shall.hi	42	10	12	64	estimated future-time uses of shall: upper bound (exact: every shall token read)
+2026-12-14	P018	est.goingto.pt	76	59	57	192	estimated future-time uses of goingto: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.goingto.lo	61	48	46	155	estimated future-time uses of goingto: lower bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.goingto.hi	80	62	60	202	estimated future-time uses of goingto: upper bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.gonna.pt	3	2	56	61	estimated future-time uses of gonna: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.gonna.lo	2	2	45	49	estimated future-time uses of gonna: lower bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.gonna.hi	3	2	59	64	estimated future-time uses of gonna: upper bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.all.pt	2967	869	401	4237	estimated future-time uses of the four forms (sum of point estimates)
+2026-12-14	P018	den.will.lo	2678	801	376	3855	denominator for the lowest share of will: its lower bound plus the others' upper bounds
+2026-12-14	P018	den.will.hi	3345	923	415	4683	denominator for the highest share of will: its upper bound plus the others' lower bounds
+2026-12-14	P018	den.shall.lo	3365	937	443	4745	denominator for the lowest share of shall: its lower bound plus the others' upper bounds
+2026-12-14	P018	den.shall.hi	2658	787	348	3793	denominator for the highest share of shall: its upper bound plus the others' lower bounds
+2026-12-14	P018	den.goingto.lo	3346	923	429	4698	denominator for the lowest share of goingto: its lower bound plus the others' upper bounds
+2026-12-14	P018	den.goingto.hi	2677	801	362	3840	denominator for the highest share of goingto: its upper bound plus the others' lower bounds
+2026-12-14	P018	den.gonna.lo	3364	937	429	4730	denominator for the lowest share of gonna: its lower bound plus the others' upper bounds
+2026-12-14	P018	den.gonna.hi	2659	787	362	3808	denominator for the highest share of gonna: its upper bound plus the others' lower bounds
+2026-12-14	P018	est.goingto+gonna.pt	79	61	113	253	going to and gonna together, point
+2026-12-14	P018	est.goingto+gonna.lo	63	50	91	204	going to and gonna together, lower
+2026-12-14	P018	est.goingto+gonna.hi	83	64	119	266	going to and gonna together, upper
+2026-12-14	P018	den.goingto+gonna.lo	3345	923	415	4683	denominator, lowest share of going to + gonna
+2026-12-14	P018	den.goingto+gonna.hi	2678	801	376	3855	denominator, highest share of going to + gonna
+2026-12-14	P018	out.preterite.all	18	17	16	51	was/were going to or gonna (future in the past), outside the totals
+2026-12-14	P018	out.adjcl.all	16	11	2	29	all four forms in conditional or temporal adjunct clauses, outside the totals
+2026-12-14	P018	out.ellipsis.all	18	8	13	39	will, shall or gonna with no verb complement, outside the totals
+2026-12-14	P018	read.will.GN	10	9	17	36	will read as generic, rule, or present or past (not future)
+2026-12-14	P018	read.shall.notF	103	12	2	117	shall read as not in the choice: rules, direction questions, other
+2026-12-14	P018	read.goingto+gonna.sample	8	4	28	40	going to and gonna sample tokens read
+2026-12-14	P018	read.goingto+gonna.sample.F	8	4	26	38	... read as future time
+2026-12-14	P018	margin.trees	77833	9243	6899	93975	trees by source, from margins/trees.tsv
+2026-12-14	P018	text.goingto	142	105	74	321	occurrences of the string going to in the sentence texts (regex \bgoing\s+to\b, no labels)
+2026-12-14	P018	text.gonna	3	3	74	80	occurrences of the string gonna in the sentence texts (no labels)
+2026-12-14	P018	read.goingto.all	8	8	8	24	going to tokens read: 20 by hash rank plus the 4 with no be
+2026-12-14	P018	read.goingto.F.all	8	7	7	22	... read as future time
+2026-12-14	P018	read.goingto.X.all	0	1	0	1	... read as not the construction (gerund-participial clause of motion with purpose)
+2026-12-14	P018	probe.all	76	5	16	97	words found by the label-free probe outside the candidates
+2026-12-14	P018	check.clause.int.will.correct	14	4	2	20	clause.int.will tokens read for the interrogative rule: correct (clause_checked.tsv)
+2026-12-14	P018	check.clause.int.goingto.correct	5	4	7	16	clause.int.goingto tokens read for the interrogative rule: correct (clause_checked.tsv)
+2026-12-14	P018	check.clause.int.shall.correct	3	1	2	6	clause.int.shall tokens read for the interrogative rule: correct (clause_checked.tsv)
+2026-12-14	P018	check.clause.int.gonna.correct	0	0	3	3	clause.int.gonna tokens read for the interrogative rule: correct (clause_checked.tsv)
+2026-12-14	P018	check.clause.int.shall.wrong	2	0	0	2	clause.int.shall tokens read for the interrogative rule: wrong (clause_checked.tsv)
+2026-12-14	P018	check.clause.int.will.wrong	0	0	0	0	clause.int.will tokens read: wrong
+2026-12-14	P018	check.clause.int.goingto.wrong	0	0	0	0	clause.int.goingto tokens read: wrong
+2026-12-14	P018	check.clause.int.gonna.wrong	0	0	0	0	clause.int.gonna tokens read: wrong
+2026-12-14	P018	check.clause.int.correct	22	9	14	45	tokens read for the interrogative rule and judged questions
+2026-12-14	P018	read.person.disagree	3	3	1	7	subjects read whose person differs from the automatic person
+2026-12-14	P018	check.clause.int.all	24	9	14	47	tokens read for the interrogative rule
+2026-12-14	P018	person.auto.all4.1	316	259	145	720	form.all4 with a first-person subject as computed from the trees (sum of person.auto.<form>.1 over the four forms)
+2026-12-14	P018	clause.int.all4	83	19	24	126	form.all4 in an interrogative clause, by rule, after reading (sum of clause.int.<form> over the four forms)
+2026-12-14	P018	est.all.lo	2658	787	348	3793	estimated future-time uses of the four forms, lower bound (sum of est.<form>.lo)
+2026-12-14	P018	est.all.hi	3365	937	443	4745	estimated future-time uses of the four forms, upper bound (sum of est.<form>.hi)
+2026-12-14	P020	cond_were	78	3	2	83	were(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
+2026-12-14	P020	cond_was	5	3	1	9	was(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
+2026-12-14	P020	wish_were	1	0	0	1	were(n't) with a 1st/3rd-person singular subject in a remote wish construction, by reading
+2026-12-14	P020	wish_was	1	2	0	3	was(n't) with a 1st/3rd-person singular subject in a remote wish construction, by reading
+2026-12-14	P020	rather_were	0	0	0	0	were(n't) with a 1st/3rd-person singular subject in a remote rather construction, by reading
+2026-12-14	P020	rather_was	0	0	0	0	was(n't) with a 1st/3rd-person singular subject in a remote rather construction, by reading
+2026-12-14	P020	suppose_were	2	0	0	2	were(n't) with a 1st/3rd-person singular subject in a remote suppose construction, by reading
+2026-12-14	P020	suppose_was	1	0	0	1	was(n't) with a 1st/3rd-person singular subject in a remote suppose construction, by reading
+2026-12-14	P020	asif_were	14	0	3	17	were(n't) with a 1st/3rd-person singular subject in a remote asif construction, by reading
+2026-12-14	P020	asif_was	1	2	2	5	was(n't) with a 1st/3rd-person singular subject in a remote asif construction, by reading
+2026-12-14	P020	like_were	0	0	0	0	were(n't) with a 1st/3rd-person singular subject in a remote like construction, by reading
+2026-12-14	P020	like_was	0	5	0	5	was(n't) with a 1st/3rd-person singular subject in a remote like construction, by reading
+2026-12-14	P020	cond_opportunity	83	6	3	92	remote cond tokens with a 1st/3rd-person singular subject (were + was)
+2026-12-14	P020	wish_opportunity	2	2	0	4	remote wish tokens with a 1st/3rd-person singular subject (were + was)
+2026-12-14	P020	rather_opportunity	0	0	0	0	remote rather tokens with a 1st/3rd-person singular subject (were + was)
+2026-12-14	P020	suppose_opportunity	3	0	0	3	remote suppose tokens with a 1st/3rd-person singular subject (were + was)
+2026-12-14	P020	annotation_candidates	328	49	33	410	be (was/were) tokens the annotation puts in a trigger construction
+2026-12-14	P020	asif_was_pastmatrix	0	1	1	2	remote as if/as though was with a past matrix or comparison time
+2026-12-14	P020	asif_opportunity	15	2	5	22	remote as if/as though tokens with a 1st/3rd-person singular subject
+2026-12-14	P020	asifall_was	5	2	2	9	was: every readable as if/as though clause with a 1st/3rd-person singular subject (remote, open/evidential, or undecidable between the two), counted as potentially remote
+2026-12-14	P020	asifall_opportunity	20	2	6	28	every readable as if/as though clause with a 1st/3rd-person singular subject (were + was); leaves out 1 defective sentence (d65db9) and plural or you subjects
+2026-12-14	P020	core_was	6	5	1	12	was: remote conditionals (if, what if, if only, unless), wish and would rather combined
+2026-12-14	P020	core_opportunity	85	8	3	96	remote conditionals, wish and would rather: tokens with a 1st/3rd-person singular subject
+2026-12-14	P020	core_was_fam.1	4	3	0	7	core was in trees drafted by a fam.1 model
+2026-12-14	P020	core_opportunity_fam.1	49	4	0	53	core opportunity in trees drafted by a fam.1 model
+2026-12-14	P020	core_was_subj_I	0	3	1	4	core was with subject I (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_opportunity_subj_I	5	4	1	10	core opportunity with subject I
+2026-12-14	P020	excl_notctx_was	109	27	26	162	was tokens excluded as notctx, by reading
+2026-12-14	P020	excl_open_was	46	11	4	61	was tokens excluded as open, by reading
+2026-12-14	P020	corex_open_was	42	6	4	52	was tokens in the headline constructions (conditional, wish, rather) excluded as open
+2026-12-14	P020	excl_notsg_were	196	24	23	243	were tokens excluded as notsg, by reading
+2026-12-14	P020	corex_notsg_were	83	8	8	99	were tokens in the headline constructions (conditional, wish, rather) excluded as notsg
+2026-12-14	P020	annot_cond_notsg	82	8	7	97	annotation candidates under if/unless whose subject is plural, you, or a plural existential
+2026-12-14	P020	inv_was_read	27	5	1	33	inverted was tokens the labels reached (Prenucleus be), all read: none is a conditional
+2026-12-14	P020	like_opportunity	0	5	0	5	counterfactual like-clauses with a 1st/3rd-person singular subject (outside the count)
+2026-12-14	P020	beto_was	0	1	0	1	was + to-infinitival (quasi-modal be) in the core constructions
+2026-12-14	P020	core_were	79	3	2	84	were: remote conditionals (if, what if, if only, unless), wish and would rather combined
+2026-12-14	P020	core_were_fam.1	45	1	0	46	core were in trees drafted by a fam.1 model
+2026-12-14	P020	beto_were	10	1	0	11	were + to-infinitival (quasi-modal be) in the core constructions
+2026-12-14	P020	core_were_subj_he/she/it	15	2	2	19	core were with subject he/she/it (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_opportunity_subj_he/she/it	17	2	2	21	core opportunity with subject he/she/it
+2026-12-14	P020	pronwere_all	46	6	4	56	every I/he/she/it immediately followed by were(n't) that the probes reached (all read)
+2026-12-14	P020	pronwere_remote_cond	19	3	2	24	I/he/she/it + were(n't), read as remote in group cond
+2026-12-14	P020	asif_was_nonpastmatrix	1	1	1	3	remote as if/as though was with a nonpast matrix or comparison time
+2026-12-14	P020	excl_fixed_were	6	1	0	7	were tokens excluded as fixed, by reading
+2026-12-14	P020	pronwere_fixed_asitwere	6	1	0	7	I/he/she/it + were(n't), read as fixed in group asitwere
+2026-12-14	P020	excl_inverted_were	13	1	0	14	were tokens excluded as inverted, by reading
+2026-12-14	P020	excl_equivocal_was	5	1	1	7	was tokens excluded as equivocal, by reading
+2026-12-14	P020	corex_equivocal_was	4	1	0	5	was tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
+2026-12-14	P020	asif_were_pastmatrix	1	0	1	2	remote as if/as though were with a past matrix or comparison time
+2026-12-14	P020	asifall_were	15	0	4	19	were: every readable as if/as though clause with a 1st/3rd-person singular subject (remote, open/evidential, or undecidable between the two), counted as potentially remote
+2026-12-14	P020	pronwere_asifall	10	0	2	12	I/he/she/it + were in any readable as if/as though clause
+2026-12-14	P020	pronwere_remote_asif	9	0	2	11	I/he/she/it + were(n't), read as remote in group asif
+2026-12-14	P020	excl_equivocal_were	12	0	1	13	were tokens excluded as equivocal, by reading
+2026-12-14	P020	core_were_fam.2	34	2	2	38	core were in trees drafted by a fam.2 model
+2026-12-14	P020	core_opportunity_fam.2	36	4	3	43	core opportunity in trees drafted by a fam.2 model
+2026-12-14	P020	core_was_fam.2	2	2	1	5	core was in trees drafted by a fam.2 model
+2026-12-14	P020	core_was_subj_there	0	1	0	1	core was with subject there (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_opportunity_subj_there	11	1	0	12	core opportunity with subject there
+2026-12-14	P020	asif_were_nonpastmatrix	13	0	2	15	remote as if/as though were with a nonpast matrix or comparison time
+2026-12-14	P020	core_was_subj_other	4	1	0	5	core was with subject other (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_opportunity_subj_other	52	1	0	53	core opportunity with subject other
+2026-12-14	P020	ifIyou_were	1	1	0	2	'if I were you'
+2026-12-14	P020	core_were_subj_I	5	1	0	6	core were with subject I (there = existential there with a singular displaced subject)
+2026-12-14	P020	excl_open_were	3	0	1	4	were tokens excluded as open, by reading
+2026-12-14	P020	asifx_open	4	0	1	5	as if/as though clauses that report how things appeared or describe past time (not counterfactual), with a 1st/3rd-person singular subject; left out of the as-if row
+2026-12-14	P020	excl_interrog_was	12	7	1	20	was tokens excluded as interrog, by reading
+2026-12-14	P020	corex_interrog_was	12	7	1	20	was tokens in the headline constructions (conditional, wish, rather) excluded as interrog
+2026-12-14	P020	core_were_subj_there	11	0	0	11	core were with subject there (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_were_subj_other	48	0	0	48	core were with subject other (there = existential there with a singular displaced subject)
+2026-12-14	P020	pronwere_open_asif	1	0	0	1	I/he/she/it + were(n't), read as open in group asif
+2026-12-14	P020	corex_equivocal_were	11	0	0	11	were tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
+2026-12-14	P020	pronwere_notsg_-	8	2	0	10	I/he/she/it + were(n't), read as notsg in group cond
+2026-12-14	P020	pronwere_equivocal_cond	1	0	0	1	I/he/she/it + were(n't), read as equivocal in group cond
+2026-12-14	P020	core_was_subj_he/she/it	2	0	0	2	core was with subject he/she/it (there = existential there with a singular displaced subject)
+2026-12-14	P020	corex_open_were	2	0	0	2	were tokens in the headline constructions (conditional, wish, rather) excluded as open
+2026-12-14	P020	pronwere_open_cond	1	0	0	1	I/he/she/it + were(n't), read as open in group cond
+2026-12-14	P020	pronwere_remote_wish	1	0	0	1	I/he/she/it + were(n't), read as remote in group wish
+2026-12-14	P020	probe_only_hits	184	39	32	255	surface-probe hits that are not annotation candidates (all read): was/were within 80 characters after if, unless, as though, wish, rather, sooner, suppose, supposing, imagine, like, lest, high/about time or it's time; I/he/she/it + were; there + were + a/an/one/no/...; inverted were before a pronoun or capitalised word. probe_long.py adds 80-250 characters (probe_long.tsv). None eligible
+2026-12-14	P020	excl_notctx_?	0	1	0	1	? tokens excluded as notctx, by reading
+2026-12-14	P020	excl_notctx_were	6	0	0	6	were tokens excluded as notctx, by reading
+2026-12-14	P020	excl_time_was	1	0	0	1	was tokens excluded as time, by reading
+2026-12-14	P020	pronwere_sg	38	4	4	46	I/he/she/it + were(n't) with that pronoun as singular subject
+2026-12-14	P020	pronwere_core	20	3	2	25	pronoun + were in remote conditionals and wish/would rather complements
+2026-12-14	P020	pronwere_elsewhere	3	0	0	3	pronoun + were outside remote conditionals, wish, as if and as it were (open or equivocal)
+2026-12-14	P020	pronwere_other	12	0	2	14	pronoun + were outside remote conditionals, wish/would rather complements and as it were
+2026-12-14	P020	pronwere_notremote	2	0	0	2	pronoun + were outside remote conditionals, wish complements, as it were and as if/as though clauses
+2026-12-14	P020	corex_open	44	6	4	54	if-clauses and wish complements with a past-time or backshifted preterite (not remote); the were ones (corex_open_were) are extended uses, Huddleston 2002 ch. 3 §1.7 [33]
+2026-12-14	P020	corex_equivocal	15	1	0	16	if-clauses with the remote or open reading undecidable, or a subject that allows either agreement (or-coordination such as he or she, the number of, -ics nouns, a name resumed by plural they)
+2026-12-14	P020	trees	77833	9243	6899	93975	trees in the bank (margin, counts/patterns/margins/trees.tsv)

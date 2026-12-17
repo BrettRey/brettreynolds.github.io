@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -472,118 +475,241 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <summary>
 Dependents by function and containing phrase in the treebank of 14 December 2026
 </summary>
-<p>Each row gives the share of the dependents inside that phrase in each function.</p>
-<table style="width:99%;">
+<p>Function by containing phrase, over all three sources. Each row gives the share of the dependents inside that phrase in each function:</p>
+<table>
 <colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Containing phrase</th>
-<th style="text-align: right;">Complement</th>
-<th style="text-align: right;">Adjunct or modifier</th>
-<th style="text-align: right;">Determiner</th>
-<th style="text-align: right;">Subject</th>
-<th style="text-align: right;">Other</th>
 <th style="text-align: right;">Dependents</th>
+<th style="text-align: right;">P(phrase)</th>
+<th style="text-align: right;">P(complement | phrase)</th>
+<th style="text-align: right;">P(adjunct or modifier | phrase)</th>
+<th style="text-align: right;">P(determiner | phrase)</th>
+<th style="text-align: right;">P(subject | phrase)</th>
+<th style="text-align: right;">P(other | phrase)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Clause</td>
-<td style="text-align: right;">1 in 5,000</td>
+<td style="text-align: right;">207,067</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">1 in 5,100</td>
 <td style="text-align: right;">14%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">68%</td>
 <td style="text-align: right;">18%</td>
-<td style="text-align: right;">207,067</td>
 </tr>
 <tr>
 <td style="text-align: left;">VP</td>
+<td style="text-align: right;">391,116</td>
+<td style="text-align: right;">23%</td>
 <td style="text-align: right;">77%</td>
 <td style="text-align: right;">22%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">1.4%</td>
-<td style="text-align: right;">391,116</td>
 </tr>
 <tr>
 <td style="text-align: left;">NP</td>
+<td style="text-align: right;">663,240</td>
+<td style="text-align: right;">39%</td>
 <td style="text-align: right;">12%</td>
 <td style="text-align: right;">45%</td>
 <td style="text-align: right;">35%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">8%</td>
-<td style="text-align: right;">663,240</td>
 </tr>
 <tr>
 <td style="text-align: left;">PP</td>
+<td style="text-align: right;">254,320</td>
+<td style="text-align: right;">15%</td>
 <td style="text-align: right;">97%</td>
 <td style="text-align: right;">2.8%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0.3%</td>
-<td style="text-align: right;">254,320</td>
 </tr>
 <tr>
 <td style="text-align: left;">AdjP</td>
+<td style="text-align: right;">28,019</td>
+<td style="text-align: right;">1.6%</td>
 <td style="text-align: right;">42%</td>
 <td style="text-align: right;">55%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">2.4%</td>
-<td style="text-align: right;">28,019</td>
 </tr>
 <tr>
 <td style="text-align: left;">AdvP</td>
+<td style="text-align: right;">5,160</td>
+<td style="text-align: right;">0.3%</td>
 <td style="text-align: right;">15%</td>
 <td style="text-align: right;">83%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">1.5%</td>
-<td style="text-align: right;">5,160</td>
 </tr>
 <tr>
 <td style="text-align: left;">DP</td>
+<td style="text-align: right;">5,962</td>
+<td style="text-align: right;">0.3%</td>
 <td style="text-align: right;">19%</td>
 <td style="text-align: right;">80%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">1.2%</td>
-<td style="text-align: right;">5,962</td>
 </tr>
 <tr>
 <td style="text-align: left;">Coordination</td>
+<td style="text-align: right;">153,958</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">2 of 153,958</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">all but 2 of 153,958</td>
-<td style="text-align: right;">153,958</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other categories</td>
+<td style="text-align: right;">2,160</td>
+<td style="text-align: right;">0.1%</td>
 <td style="text-align: right;">63%</td>
 <td style="text-align: right;">12%</td>
 <td style="text-align: right;">7 of 2,160</td>
 <td style="text-align: right;">10%</td>
 <td style="text-align: right;">16%</td>
-<td style="text-align: right;">2,160</td>
 </tr>
 <tr>
 <td style="text-align: left;">All phrases</td>
+<td style="text-align: right;">1,711,002</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">37%</td>
 <td style="text-align: right;">26%</td>
 <td style="text-align: right;">14%</td>
 <td style="text-align: right;">8%</td>
 <td style="text-align: right;">15%</td>
-<td style="text-align: right;">1,711,002</td>
+</tr>
+</tbody>
+</table>
+<p>Containing phrase by function. Each column takes the dependents in one function and gives the share inside each phrase:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Containing phrase</th>
+<th style="text-align: right;">P(phrase | complement)</th>
+<th style="text-align: right;">P(phrase | adjunct or modifier)</th>
+<th style="text-align: right;">P(phrase | determiner)</th>
+<th style="text-align: right;">P(phrase | subject)</th>
+<th style="text-align: right;">P(phrase | other)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Clause</td>
+<td style="text-align: right;">1 in 16,000</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">all but 206 of 140,245</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td style="text-align: left;">VP</td>
+<td style="text-align: right;">47%</td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;">NP</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">67%</td>
+<td style="text-align: right;">all but 7 of 234,518</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td style="text-align: left;">PP</td>
+<td style="text-align: right;">38%</td>
+<td style="text-align: right;">1.6%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.3%</td>
+</tr>
+<tr>
+<td style="text-align: left;">AdjP</td>
+<td style="text-align: right;">1.8%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.3%</td>
+</tr>
+<tr>
+<td style="text-align: left;">AdvP</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">1.0%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1 in 3,300</td>
+</tr>
+<tr>
+<td style="text-align: left;">DP</td>
+<td style="text-align: right;">0.2%</td>
+<td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1 in 3,500</td>
+</tr>
+<tr>
+<td style="text-align: left;">Coordination</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2 of 441,227</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">61%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other categories</td>
+<td style="text-align: right;">0.2%</td>
+<td style="text-align: right;">1 in 1,800</td>
+<td style="text-align: right;">7 of 234,518</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">0.1%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All phrases</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dependents</td>
+<td style="text-align: right;">641,343</td>
+<td style="text-align: right;">441,227</td>
+<td style="text-align: right;">234,518</td>
+<td style="text-align: right;">140,245</td>
+<td style="text-align: right;">253,669</td>
 </tr>
 </tbody>
 </table>

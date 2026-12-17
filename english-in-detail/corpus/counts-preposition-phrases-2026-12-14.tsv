@@ -492,6 +492,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	r.sup.thatzero	0	1	1	2	outside the totals, strand only: finite supplementary relatives with that
 2026-12-14	P054	r.thatzero	171	88	50	309	integrated relatives with that or no marker and a stranded P
 2026-12-14	P054	trees	77833	9243	6899	93975	trees in the pinned cache (margins/trees.tsv)
+2026-12-14	P054	all.opp.all	947	57	46	1050	four retrofit: all sites where either order is possible, q.opp.all + r.int.opp.all + r.sup.opp.all (the universe of the main table)
+2026-12-14	P054	all.strand	39	26	9	74	four retrofit: stranded sites among all.opp.all, q.strand + r.int.strand + r.sup.strand
 2026-12-14	P055	trees.n	77833	9243	6899	93975	trees in the cache (the corpus paragraph's 93,975)
 2026-12-14	P055	excl.excl_multiword	589	115	65	769	multi-word preposition leaf such as in order, as if, in front (left out; Sec 7.2 combinations)
 2026-12-14	P055	excl.excl_not_sec71	1192	284	87	1563	single-word preposition leaf whose spelling is not a Sec 7.1 entry: a.m., p.m., B.C., vs., elsewhere, everywhere, anywhere, somewhere, nowhere, nearby, inland, downtown, worth and others (left out)
@@ -1066,3 +1068,6 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P055	probe.A.ax.wrong	30	3	0	33	probe A hits of AX words, verdict wrong
 2026-12-14	P055	probe.A.ax.equivocal	9	2	2	13	probe A hits of AX words, verdict equivocal
 2026-12-14	P055	probe.A.ax.correct	0	0	0	0	probe A hits of AX words judged complementless by the book
+2026-12-14	P055	other18.uses	176749	14785	12222	203756	four retrofit: uses of every head outside the eighteen prepositions of Table 1, all.uses minus the w.<p>.uses of those eighteen
+2026-12-14	P055	other18.without	8434	1323	1122	10879	four retrofit: uses without a complement of every head outside the eighteen, all.without minus their w.<p>.without
+2026-12-14	P055	six.uses	8130	1303	1075	10508	four retrofit: uses of the six named heads of Table 2 (out, up, then, now, here, where), all.uses minus other6.uses

@@ -980,3 +980,18 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P082	verify.ante.changed	4	2	0	6	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: changed
 2026-12-14	P082	verify.ante.equivocal	5	2	0	7	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: equivocal
 2026-12-14	P082	verify.ante.read	119	43	17	179	checker's second masked reading of antecedents (ante_verify.tsv), weighted to personal antecedents with that and the collective rows: read
+2026-12-14	P082	R.ppfront.that	0	0	0	0	zero: a fronted-PP relative always has a relative phrase (R.ppfront - R.ppfront.wh)
+2026-12-14	P082	R.ppfront.bare	0	0	0	0	zero: a fronted-PP relative always has a relative phrase (R.ppfront - R.ppfront.wh)
+2026-12-14	P082	R.np.that	0	0	0	0	zero: a relative whose relative phrase is a larger NP always has one (R.np - R.np.wh)
+2026-12-14	P082	R.np.bare	0	0	0	0	zero: a relative whose relative phrase is a larger NP always has one (R.np - R.np.wh)
+2026-12-14	P082	R.odd.that	0	0	0	0	zero: a relative with a misspelt relative word has a relative phrase (R.odd - R.odd.wh)
+2026-12-14	P082	R.odd.bare	0	0	0	0	zero: a relative with a misspelt relative word has a relative phrase (R.odd - R.odd.wh)
+2026-12-14	P082	H.subj.C.bare	0	0	0	0	zero: subject relatives, collective antecedent, with no relative word or that (H.subj.C less its who, which, that cells)
+2026-12-14	P082	H.nonsubj.P.which	0	0	0	0	zero: object or stranded-P relatives, personal antecedent, with which (H.nonsubj.P less its who, that, bare cells)
+2026-12-14	P082	H.nonsubj.C.who	0	0	0	0	zero: object or stranded-P relatives, collective antecedent, with who or whom (H.nonsubj.C less its that, bare cells)
+2026-12-14	P082	H.nonsubj.C.which	0	0	0	0	zero: object or stranded-P relatives, collective antecedent, with which (H.nonsubj.C less its that, bare cells)
+2026-12-14	P082	H.classed	8818	1117	811	10746	sum of H.subj.P + H.subj.C + H.subj.N + H.nonsubj.P + H.nonsubj.C + H.nonsubj.N: subject and object or stranded-preposition integrated relatives whose antecedent is classed (personal, organisation or group, non-personal), relatives
+2026-12-14	P082	H.classed.who	1714	224	113	2051	sum of H.subj.P.who + H.subj.C.who + H.subj.N.who + H.nonsubj.P.who + H.nonsubj.C.who + H.nonsubj.N.who: subject and object or stranded-preposition integrated relatives whose antecedent is classed (personal, organisation or group, non-personal), with who or whom
+2026-12-14	P082	H.classed.which	367	85	60	512	sum of H.subj.P.which + H.subj.C.which + H.subj.N.which + H.nonsubj.P.which + H.nonsubj.C.which + H.nonsubj.N.which: subject and object or stranded-preposition integrated relatives whose antecedent is classed (personal, organisation or group, non-personal), with which
+2026-12-14	P082	H.classed.that	5437	413	430	6280	sum of H.subj.P.that + H.subj.C.that + H.subj.N.that + H.nonsubj.P.that + H.nonsubj.C.that + H.nonsubj.N.that: subject and object or stranded-preposition integrated relatives whose antecedent is classed (personal, organisation or group, non-personal), with that
+2026-12-14	P082	H.classed.bare	1300	395	207	1902	sum of H.subj.P.bare + H.subj.C.bare + H.subj.N.bare + H.nonsubj.P.bare + H.nonsubj.C.bare + H.nonsubj.N.bare: subject and object or stranded-preposition integrated relatives whose antecedent is classed (personal, organisation or group, non-personal), with no relative word or that

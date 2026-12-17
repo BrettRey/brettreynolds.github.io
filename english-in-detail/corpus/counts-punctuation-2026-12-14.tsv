@@ -299,3 +299,9 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P009	check.opp.all.read	40	40	40	120	check.opp.serial.read plus check.opp.none.read
 2026-12-14	P009	check.opp.all.correct	40	40	37	117	check.opp.serial.correct plus check.opp.none.correct
 2026-12-14	P009	check.opp.all.notcorrect	0	0	3	3	opportunity tokens read and judged equivocal or not eligible
+2026-12-14	P009	src.OANC.opp.all	6763	0	0	6763	opp.all in the OANC alone: its OANC column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.EWT.opp.all	0	399	0	399	opp.all in the EWT alone: its EWT column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.GUM.opp.all	0	0	342	342	opp.all in the GUM alone: its GUM column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.OANC.opp.serial	5930	0	0	5930	opp.serial in the OANC alone: its OANC column copied so that the total column holds it (derived from opp.serial; no recount)
+2026-12-14	P009	src.EWT.opp.serial	0	163	0	163	opp.serial in the EWT alone: its EWT column copied so that the total column holds it (derived from opp.serial; no recount)
+2026-12-14	P009	src.GUM.opp.serial	0	0	212	212	opp.serial in the GUM alone: its GUM column copied so that the total column holds it (derived from opp.serial; no recount)

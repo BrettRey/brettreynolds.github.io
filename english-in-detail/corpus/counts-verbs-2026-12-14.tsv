@@ -504,12 +504,71 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P013	probe.d_not_md	34	11	19	64	'd not tagged MD (had): 59 with a past-participle complement by code, 5 read (4 had better, 1 had hoped); none would
 2026-12-14	P013	probe.d_not_md.outside	34	11	19	64	probe d_not_md tokens with verdict outside
 2026-12-14	P013	probe.all	320	64	41	425	words with a central-modal shape outside the count (scan_shape + d_not_md), all read or classified by pattern; none is a modal use
+2026-12-14	P013	pair.all4	16188	2808	1545	20541	the four present-preterite pairs together (sum of pair.*; every central modal except must)
+2026-12-14	P013	pret.all4	6436	1090	579	8105	the preterite partners together (lex.could + lex.might + lex.should + lex.would; equals P011 form.mdpret)
 2026-12-14	P014	check.do.lower.have_other.correct	12	4	3	19	read tokens of do.lower.have_other judged correct (checked.tsv)
 2026-12-14	P014	check.do.lower.have_other.equivocal	1	0	0	1	read tokens of do.lower.have_other judged equivocal (checked.tsv)
 2026-12-14	P014	check.do.lower.have_other.read	13	4	3	20	tokens of do.lower.have_other read (checked.tsv)
 2026-12-14	P014	check.out.have_not_np.equivocal	2	1	0	3	read tokens of out.have_not_np judged equivocal (checked.tsv)
 2026-12-14	P014	check.out.have_not_np.read	3	1	0	4	tokens of out.have_not_np read (checked.tsv)
 2026-12-14	P014	check.out.have_not_np.wrong	1	0	0	1	read tokens of out.have_not_np judged wrong (checked.tsv)
+2026-12-14	P014	check.pos.be.correct	14	5	1	20	read tokens of pos.be judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.be.read	14	5	1	20	tokens of pos.be read (four/checked.tsv)
+2026-12-14	P014	check.pos.excl.tokens.correct	75	12	5	92	distinct tokens read in the exclusion cells (pos.out.*) judged correct
+2026-12-14	P014	check.pos.excl.tokens.equivocal	0	0	2	2	distinct tokens read in the exclusion cells (pos.out.*) judged equivocal
+2026-12-14	P014	check.pos.excl.tokens.read	75	12	7	94	distinct tokens read in the exclusion cells (pos.out.*) (four/checked.tsv)
+2026-12-14	P014	check.pos.lexical.correct	18	0	2	20	read tokens of pos.lexical judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.lexical.read	18	0	2	20	tokens of pos.lexical read (four/checked.tsv)
+2026-12-14	P014	check.pos.modal.correct	14	4	2	20	read tokens of pos.modal judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.modal.read	14	4	2	20	tokens of pos.modal read (four/checked.tsv)
+2026-12-14	P014	check.pos.need.correct	11	0	0	11	read tokens of pos.need judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.need.read	11	0	0	11	tokens of pos.need read (four/checked.tsv)
+2026-12-14	P014	check.pos.ought.correct	35	1	3	39	read tokens of pos.ought judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.ought.read	35	1	3	39	tokens of pos.ought read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.beto.correct	15	4	1	20	read tokens of pos.out.beto judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.beto.read	15	4	1	20	tokens of pos.out.beto read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.better.correct	18	5	0	23	read tokens of pos.out.better judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.better.read	18	5	0	23	tokens of pos.out.better read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.inverted.correct	15	2	3	20	read tokens of pos.out.inverted judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.inverted.read	15	2	3	20	tokens of pos.out.inverted read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.nt_other.correct	7	0	0	7	read tokens of pos.out.nt_other judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.nt_other.read	7	0	0	7	tokens of pos.out.nt_other read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.symbol.correct	19	0	1	20	read tokens of pos.out.symbol judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.symbol.read	19	0	1	20	tokens of pos.out.symbol read (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.correct	1	1	0	2	read tokens of pos.out.tagged judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.equivocal	0	0	2	2	read tokens of pos.out.tagged judged equivocal (four/checked.tsv)
+2026-12-14	P014	check.pos.out.tagged.read	1	1	2	4	tokens of pos.out.tagged read (four/checked.tsv)
+2026-12-14	P014	check.pos.perf.correct	17	1	2	20	read tokens of pos.perf judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.perf.read	17	1	2	20	tokens of pos.perf read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_other.correct	15	4	1	20	read tokens of pos.sub.be_other judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_other.read	15	4	1	20	tokens of pos.sub.be_other read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_pass.correct	19	1	0	20	read tokens of pos.sub.be_pass judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_pass.read	19	1	0	20	tokens of pos.sub.be_pass read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_prog.correct	15	2	3	20	read tokens of pos.sub.be_prog judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.be_prog.read	15	2	3	20	tokens of pos.sub.be_prog read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.do.correct	13	4	3	20	read tokens of pos.sub.do judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.do.read	13	4	3	20	tokens of pos.sub.do read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.gotta.equivocal	1	2	5	8	read tokens of pos.sub.gotta judged equivocal (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.gotta.read	1	2	5	8	tokens of pos.sub.gotta read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_caus.correct	4	0	1	5	read tokens of pos.sub.have_caus judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_caus.read	4	0	1	5	tokens of pos.sub.have_caus read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_got.correct	8	2	10	20	read tokens of pos.sub.have_got judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_got.read	8	2	10	20	tokens of pos.sub.have_got read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_lex.correct	14	4	2	20	read tokens of pos.sub.have_lex judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_lex.read	14	4	2	20	tokens of pos.sub.have_lex read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_to.correct	10	8	2	20	read tokens of pos.sub.have_to judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.have_to.read	10	8	2	20	tokens of pos.sub.have_to read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.lexical.correct	17	0	3	20	read tokens of pos.sub.lexical judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.lexical.read	17	0	3	20	tokens of pos.sub.lexical read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.need_lex.correct	12	7	1	20	read tokens of pos.sub.need_lex judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.need_lex.read	12	7	1	20	tokens of pos.sub.need_lex read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.perf.correct	17	1	2	20	read tokens of pos.sub.perf judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.perf.read	17	1	2	20	tokens of pos.sub.perf read (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.used.correct	17	2	1	20	read tokens of pos.sub.used judged correct (four/checked.tsv)
+2026-12-14	P014	check.pos.sub.used.read	17	2	1	20	tokens of pos.sub.used read (four/checked.tsv)
+2026-12-14	P014	check.pos.univ.tokens.correct	221	40	34	295	distinct tokens read in the not-negated universe cells judged correct
+2026-12-14	P014	check.pos.univ.tokens.equivocal	1	2	5	8	distinct tokens read in the not-negated universe cells judged equivocal
+2026-12-14	P014	check.pos.univ.tokens.read	222	42	39	303	distinct tokens read in the not-negated universe cells (four/checked.tsv)
 2026-12-14	P014	check.u.aint.correct	4	4	0	8	read tokens of u.aint judged correct (checked.tsv)
 2026-12-14	P014	check.u.aint.read	4	4	0	8	tokens of u.aint read (checked.tsv)
 2026-12-14	P014	check.u.be.correct	17	0	6	23	read tokens of u.be judged correct (checked.tsv)
@@ -529,8 +588,18 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P014	do.lower.have_to	25	10	7	42	do + have whose own complement is infinitival to (have to)
 2026-12-14	P014	do.lower.need	31	7	3	41	supportive do whose complement's verb is need
 2026-12-14	P014	do.lower.none	48	14	9	71	supportive do with no verb in a complement (ellipsis and the like)
+2026-12-14	P014	four.base.aint	4	4	0	8	tensed verbs without inversion of class aint, negated or not (u.aint + pos.aint)
+2026-12-14	P014	four.base.all	127211	15495	11540	154246	all tensed verbs without inversion, negated or not (u.all + pos.all): the universe of the four-probabilities table
+2026-12-14	P014	four.base.be	44273	4937	3924	53134	tensed verbs without inversion of class be, negated or not (u.be + pos.be)
+2026-12-14	P014	four.base.lexical	59112	6913	5453	71478	tensed verbs without inversion of class lexical, negated or not (neg.lexical + pos.lexical)
+2026-12-14	P014	four.base.modal	16507	2671	1501	20679	tensed verbs without inversion of class modal, negated or not (u.modal + pos.modal)
+2026-12-14	P014	four.base.need	36	0	0	36	tensed verbs without inversion of class need, negated or not (u.need_dare + pos.need)
+2026-12-14	P014	four.base.ought	35	1	3	39	tensed verbs without inversion of class ought, negated or not (neg.ought + pos.ought)
+2026-12-14	P014	four.base.perf	7244	969	659	8872	tensed verbs without inversion of class perf, negated or not (u.perf + pos.perf)
 2026-12-14	P014	join.p061.do	1917	481	331	2729	P061 u.do.* tokens (negation.md prints 2,729), inverted ones included
 2026-12-14	P014	margin.trees	77833	9243	6899	93975	trees in the pinned cache (93,975)
+2026-12-14	P014	neg.lexical	1894	476	320	2690	negated verbs whose class is lexical: supportive do, have with an object without do, lexical verb + not (u.do + u.have_nt + u.lex)
+2026-12-14	P014	neg.ought	0	0	0	0	negated ought in the universe: none (u.modal holds no ought; computed)
 2026-12-14	P014	opp.all	1919	476	320	2715	opportunity for do: negation with no other auxiliary available (do, have + NP without do, lexical verb + not, auxiliary need/dare)
 2026-12-14	P014	opp.exc	28	0	2	30	opportunity for do where do is absent: auxiliary need/dare, have + NP, lexical verb + not
 2026-12-14	P014	opp.nond.all	1894	476	320	2690	opportunity for do leaving out auxiliary need and dare
@@ -546,6 +615,46 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P014	out.open.nonverbal	1	0	0	1	not a little, not a few, so not and the like (P061): outside the totals
 2026-12-14	P014	out.open.open_beto	35	1	1	37	be + not + to-infinitival (P061 open context): outside the totals
 2026-12-14	P014	out.open.open_only	55	3	1	59	not only ... but (P061 open context): outside the totals
+2026-12-14	P014	pos.aint	0	0	0	0	not-negated ain't: none, since ain't is a negative form (computed)
+2026-12-14	P014	pos.all	121269	14308	10754	146331	all tensed verbs without inversion not negated by not or n't (the new part of the universe)
+2026-12-14	P014	pos.be	42014	4625	3671	50310	tensed verb without inversion, not negated by not or n't; would-be carrier: every use of be
+2026-12-14	P014	pos.lexical	57218	6437	5133	68788	tensed verb without inversion, not negated by not or n't; would-be carrier: lexical verb, have with an object, have to, causative have, used to, lexical need and dare, and tensed do of every kind (emphatic, stranded, lexical)
+2026-12-14	P014	pos.modal	15082	2335	1324	18741	tensed verb without inversion, not negated by not or n't; would-be carrier: central modal (can could may might must shall should will would, 'll, 'd)
+2026-12-14	P014	pos.need	11	0	0	11	tensed verb without inversion, not negated by not or n't; would-be carrier: auxiliary need or dare (V_aux or tagged MD, as P061's auxiliary test), as in need only ask
+2026-12-14	P014	pos.ought	35	1	3	39	tensed verb without inversion, not negated by not or n't; would-be carrier: ought (not a central modal in the book; P013 other.ought)
+2026-12-14	P014	pos.out.all	2649	619	405	3673	all tensed-tagged verbs, not negated, outside the universe (pos.out.*)
+2026-12-14	P014	pos.out.beto	634	54	41	729	be + infinitival to, not negated: outside, as out.open.open_beto
+2026-12-14	P014	pos.out.better	18	5	0	23	had better/best, 'd better, better, would/'d rather/sooner + verb, not negated: outside, as out.open.better
+2026-12-14	P014	pos.out.inverted	1686	554	348	2588	tensed verb before its subject (Prenucleus), not negated: outside, as out.inverted
+2026-12-14	P014	pos.out.nt_other	7	0	0	7	n't forms hosting no P014 token: imperative don't and mentions (P061 imp.nt, men.nt)
+2026-12-14	P014	pos.out.reread	4	0	1	5	token of a read-first subtype moved out by reading (four/pos_reclass.tsv)
+2026-12-14	P014	pos.out.symbol	306	5	13	324	tensed-tagged verb leaves that are not words (=, <, s-): outside
+2026-12-14	P014	pos.out.tagged	1	1	2	4	verb tagged tensed that heads the subjectless complement of an auxiliary (have long have been): not a tensed verb
+2026-12-14	P014	pos.perf	6909	910	623	8442	tensed verb without inversion, not negated by not or n't; would-be carrier: perfect have (have + past participle) and have got
+2026-12-14	P014	pos.reclass.lexical	10	3	8	21	of pos.reclass.read, assigned to lexical
+2026-12-14	P014	pos.reclass.out	4	0	1	5	of pos.reclass.read, assigned to out
+2026-12-14	P014	pos.reclass.perf	19	5	6	30	of pos.reclass.read, assigned to perf
+2026-12-14	P014	pos.reclass.read	33	8	15	56	have with no complement or an unexpected one (have_ell, perf_q), every token read and assigned by hand
+2026-12-14	P014	pos.sub.be_other	25369	3329	2514	31212	not-negated subtype be_other (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.be_pass	14347	587	601	15535	not-negated subtype be_pass (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.be_prog	2298	709	556	3563	not-negated subtype be_prog (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.do	753	193	95	1041	not-negated subtype do (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.gotta	1	2	5	8	not-negated subtype gotta (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_caus	4	0	1	5	not-negated subtype have_caus (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_ell_to_lexical	6	2	7	15	not-negated subtype have_ell>lexical (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.have_ell_to_perf	17	5	6	28	not-negated subtype have_ell>perf (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.have_got	37	10	43	90	not-negated subtype have_got (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_lex	3145	618	316	4079	not-negated subtype have_lex (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.have_to	321	115	55	491	not-negated subtype have_to (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.lexical	52197	5305	4565	62067	not-negated subtype lexical (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.modal	15082	2335	1324	18741	not-negated subtype modal (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.need_aux	11	0	0	11	not-negated subtype need_aux (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.need_lex	483	167	65	715	not-negated subtype need_lex (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.ought	35	1	3	39	not-negated subtype ought (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.perf	6853	895	574	8322	not-negated subtype perf (classify014.host_type with the mapping in four/count.py)
+2026-12-14	P014	pos.sub.perf_q_to_lexical	4	1	1	6	not-negated subtype perf_q>lexical (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.perf_q_to_perf	2	0	0	2	not-negated subtype perf_q>perf (classify014.host_type with the mapping in four/count.py; class by reading, four/pos_reclass.tsv)
+2026-12-14	P014	pos.sub.used	304	34	23	361	not-negated subtype used (classify014.host_type with the mapping in four/count.py)
 2026-12-14	P014	probe.eth_obj.dup	2	0	0	2	probe eth_obj hits judged dup (probe.tsv)
 2026-12-14	P014	probe.eth_obj.miss	1	0	0	1	probe eth_obj hits judged miss (probe.tsv)
 2026-12-14	P014	probe.eth_obj.not-eligible	28	7	6	41	probe eth_obj hits judged not-eligible (probe.tsv)
@@ -557,6 +666,10 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P014	probe.lexhost.not-eligible	78	12	8	98	probe lexhost hits judged not-eligible (probe.tsv)
 2026-12-14	P014	probe.lexhost.open	1	0	0	1	probe lexhost hits judged open (probe.tsv)
 2026-12-14	P014	probe.lexhost.read	80	12	8	100	probe lexhost hits read (probe.tsv)
+2026-12-14	P014	recon.all	130202	16219	12018	158439	check: negator hosts + not-negated tensed verbs in and outside the universe + other n't forms
+2026-12-14	P014	recon.fin_xpos	130026	16142	11951	158119	check: V and V_aux leaves tagged VBZ, VBP, VBD or MD (margins/verb-forms.tsv)
+2026-12-14	P014	recon.neghost.out	335	105	73	513	verb leaves hosting a P014 negator token, in the universe (u) or outside it (out)
+2026-12-14	P014	recon.neghost.u	5942	1187	786	7915	verb leaves hosting a P014 negator token, in the universe (u) or outside it (out)
 2026-12-14	P014	sub.aint	4	4	0	8	host subtype aint (classify014.host_type; reclass.tsv)
 2026-12-14	P014	sub.be_other	1570	235	180	1985	host subtype be_other (classify014.host_type; reclass.tsv)
 2026-12-14	P014	sub.be_pass	537	32	35	604	host subtype be_pass (classify014.host_type; reclass.tsv)
@@ -761,6 +874,10 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P018	check.clause.int.correct	22	9	14	45	tokens read for the interrogative rule and judged questions
 2026-12-14	P018	read.person.disagree	3	3	1	7	subjects read whose person differs from the automatic person
 2026-12-14	P018	check.clause.int.all	24	9	14	47	tokens read for the interrogative rule
+2026-12-14	P018	person.auto.all4.1	316	259	145	720	form.all4 with a first-person subject as computed from the trees (sum of person.auto.<form>.1 over the four forms)
+2026-12-14	P018	clause.int.all4	83	19	24	126	form.all4 in an interrogative clause, by rule, after reading (sum of clause.int.<form> over the four forms)
+2026-12-14	P018	est.all.lo	2658	787	348	3793	estimated future-time uses of the four forms, lower bound (sum of est.<form>.lo)
+2026-12-14	P018	est.all.hi	3365	937	443	4745	estimated future-time uses of the four forms, upper bound (sum of est.<form>.hi)
 2026-12-14	P020	cond_were	78	3	2	83	were(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
 2026-12-14	P020	cond_was	5	3	1	9	was(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
 2026-12-14	P020	wish_were	1	0	0	1	were(n't) with a 1st/3rd-person singular subject in a remote wish construction, by reading

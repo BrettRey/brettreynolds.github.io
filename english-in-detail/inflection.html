@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -1026,217 +1029,224 @@ One set of endings in three grammatical settings
 <summary>
 Reduced and full auxiliaries after an adjacent subject in the treebank of 14 December 2026
 </summary>
-<p>By subject:</p>
-<table>
+<p>By subject, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Subject</th>
 <th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(subject)</th>
 <th style="text-align: right;">Reduced</th>
-<th style="text-align: right;">Share in OANC</th>
-<th style="text-align: right;">Share in EWT</th>
-<th style="text-align: right;">Share in GUM speech</th>
-<th style="text-align: right;">Share in all</th>
-<th style="text-align: right;">Share of all reduced forms</th>
+<th style="text-align: right;">P(reduced | subject)</th>
+<th style="text-align: right;">P(subject | reduced)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Personal pronoun (<em>I</em>, <em>you</em>, <em>he</em>, <em>she</em>, <em>it</em>, <em>we</em>, <em>they</em>)</td>
 <td style="text-align: right;">11,712</td>
+<td style="text-align: right;">26%</td>
 <td style="text-align: right;">4,056</td>
-<td style="text-align: right;">29%</td>
-<td style="text-align: right;">33%</td>
-<td style="text-align: right;">73%</td>
 <td style="text-align: right;">35%</td>
 <td style="text-align: right;">85% to 86%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>there</em></td>
 <td style="text-align: right;">2,401</td>
+<td style="text-align: right;">5%</td>
 <td style="text-align: right;">322</td>
-<td style="text-align: right;">11%</td>
-<td style="text-align: right;">12%</td>
-<td style="text-align: right;">58%</td>
 <td style="text-align: right;">13%</td>
 <td style="text-align: right;">7%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>that</em>, <em>this</em>, <em>these</em>, <em>those</em></td>
 <td style="text-align: right;">1,631</td>
+<td style="text-align: right;">4%</td>
 <td style="text-align: right;">274</td>
-<td style="text-align: right;">11%</td>
-<td style="text-align: right;">17%</td>
-<td style="text-align: right;">52%</td>
 <td style="text-align: right;">17%</td>
 <td style="text-align: right;">6%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Interrogative <em>what</em>, <em>who</em>, <em>which</em></td>
 <td style="text-align: right;">112</td>
+<td style="text-align: right;">0.3%</td>
 <td style="text-align: right;">33</td>
-<td style="text-align: right;">25%</td>
-<td style="text-align: right;">2 of 13</td>
-<td style="text-align: right;">7 of 7</td>
 <td style="text-align: right;">29%</td>
 <td style="text-align: right;">0.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other subject of one word (<em>Santa</em>, <em>everyone</em>)</td>
 <td style="text-align: right;">4,656</td>
+<td style="text-align: right;">11%</td>
 <td style="text-align: right;">33</td>
-<td style="text-align: right;">0.5%</td>
-<td style="text-align: right;">6 of 438</td>
-<td style="text-align: right;">5 of 97</td>
 <td style="text-align: right;">0.7%</td>
 <td style="text-align: right;">0.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Subject of two or more words, not a coordination</td>
 <td style="text-align: right;">22,779</td>
+<td style="text-align: right;">51%</td>
 <td style="text-align: right;">25</td>
-<td style="text-align: right;">1 in 1,700</td>
-<td style="text-align: right;">3 of 1,584</td>
-<td style="text-align: right;">6 of 370</td>
 <td style="text-align: right;">0.1%</td>
 <td style="text-align: right;">0.5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Coordination (<em>Henry and his sailors</em>)</td>
 <td style="text-align: right;">961</td>
+<td style="text-align: right;">2.2%</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">0 of 823</td>
-<td style="text-align: right;">0 of 87</td>
-<td style="text-align: right;">0 of 10</td>
 <td style="text-align: right;">0 of 961</td>
 <td style="text-align: right;">0 of 4,743</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
 <td style="text-align: right;">44,252</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">4,743</td>
-<td style="text-align: right;">7%</td>
-<td style="text-align: right;">18%</td>
-<td style="text-align: right;">51%</td>
 <td style="text-align: right;">11%</td>
 <td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>wh</em> subject that may be interrogative or relative, outside the totals</td>
 <td style="text-align: right;">33</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">8</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 <td style="text-align: right;">8 of 33</td>
 <td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>After a personal pronoun, by verb:</p>
+<p>P(reduced | subject) in OANC, in EWT, and in GUM’s spoken texts:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Subject</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+<th style="text-align: right;">GUM speech</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Personal pronoun</td>
+<td style="text-align: right;">29%</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">73%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any other subject</td>
+<td style="text-align: right;">1.4%</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">23%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">51%</td>
+</tr>
+</tbody>
+</table>
+<p>After a personal pronoun, by verb, over all three sources:</p>
 <table style="width:99%;">
 <colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Verb, after a personal pronoun</th>
 <th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(verb)</th>
 <th style="text-align: right;">Reduced</th>
-<th style="text-align: right;">Share in OANC</th>
-<th style="text-align: right;">Share in EWT</th>
-<th style="text-align: right;">Share in GUM speech</th>
-<th style="text-align: right;">Share in all</th>
+<th style="text-align: right;">P(reduced | verb)</th>
+<th style="text-align: right;">P(verb | reduced)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>is</em> or <em>’s</em></td>
 <td style="text-align: right;">4,029</td>
+<td style="text-align: right;">34%</td>
 <td style="text-align: right;">1,490</td>
-<td style="text-align: right;">31%</td>
-<td style="text-align: right;">45%</td>
-<td style="text-align: right;">85%</td>
+<td style="text-align: right;">37%</td>
 <td style="text-align: right;">37%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>are</em> or <em>’re</em></td>
 <td style="text-align: right;">1,891</td>
+<td style="text-align: right;">16%</td>
 <td style="text-align: right;">649</td>
-<td style="text-align: right;">30%</td>
-<td style="text-align: right;">24%</td>
-<td style="text-align: right;">71%</td>
 <td style="text-align: right;">34%</td>
+<td style="text-align: right;">16%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>am</em> or <em>’m</em></td>
 <td style="text-align: right;">900</td>
+<td style="text-align: right;">8%</td>
 <td style="text-align: right;">493</td>
-<td style="text-align: right;">42%</td>
-<td style="text-align: right;">52%</td>
-<td style="text-align: right;">81%</td>
 <td style="text-align: right;">55%</td>
+<td style="text-align: right;">12%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>has</em> or <em>’s</em></td>
 <td style="text-align: right;">451</td>
+<td style="text-align: right;">4%</td>
 <td style="text-align: right;">84</td>
-<td style="text-align: right;">13%</td>
-<td style="text-align: right;">33%</td>
-<td style="text-align: right;">77%</td>
 <td style="text-align: right;">19%</td>
+<td style="text-align: right;">2.1%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>have</em> or <em>’ve</em></td>
 <td style="text-align: right;">1,262</td>
+<td style="text-align: right;">11%</td>
 <td style="text-align: right;">405</td>
-<td style="text-align: right;">23%</td>
-<td style="text-align: right;">33%</td>
-<td style="text-align: right;">70%</td>
 <td style="text-align: right;">32%</td>
+<td style="text-align: right;">10%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>had</em> or <em>’d</em></td>
 <td style="text-align: right;">431</td>
+<td style="text-align: right;">4%</td>
 <td style="text-align: right;">58</td>
-<td style="text-align: right;">10%</td>
-<td style="text-align: right;">9 of 62</td>
-<td style="text-align: right;">5 of 17</td>
 <td style="text-align: right;">13%</td>
+<td style="text-align: right;">1.4%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>will</em> or <em>’ll</em></td>
 <td style="text-align: right;">1,751</td>
+<td style="text-align: right;">15%</td>
 <td style="text-align: right;">700</td>
-<td style="text-align: right;">43%</td>
-<td style="text-align: right;">28%</td>
-<td style="text-align: right;">60%</td>
 <td style="text-align: right;">40%</td>
+<td style="text-align: right;">17%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>would</em> or <em>’d</em></td>
 <td style="text-align: right;">997</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;">177</td>
-<td style="text-align: right;">15%</td>
-<td style="text-align: right;">14%</td>
-<td style="text-align: right;">48%</td>
 <td style="text-align: right;">18%</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All, after a personal pronoun</td>
+<td style="text-align: right;">11,712</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">4,056</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>

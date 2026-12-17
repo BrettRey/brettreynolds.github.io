@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -496,114 +499,182 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <summary>
 Overt <i>that</i> after a verb in the treebank of 14 December 2026
 </summary>
-<table>
+<p>By verb, over all opportunities:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 4%">
-<col style="width: 9%">
-<col style="width: 8%">
-<col style="width: 7%">
-<col style="width: 8%">
-<col style="width: 15%">
-<col style="width: 14%">
 <col style="width: 16%">
-<col style="width: 15%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Verb</th>
 <th style="text-align: right;">Opportunities</th>
+<th style="text-align: right;">P(verb)</th>
 <th style="text-align: right;">With <em>that</em></th>
-<th style="text-align: right;">P(<em>that</em>)</th>
-<th style="text-align: right;">P(pronoun)</th>
-<th style="text-align: right;">P(<em>that</em> | pronoun)</th>
-<th style="text-align: right;">P(<em>that</em> | other)</th>
-<th style="text-align: right;">P(pronoun | <em>that</em>)</th>
-<th style="text-align: right;">P(pronoun | bare)</th>
+<th style="text-align: right;">P(<em>that</em> | verb)</th>
+<th style="text-align: right;">P(verb | <em>that</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>say</em></td>
 <td style="text-align: right;">1,038</td>
+<td style="text-align: right;">14%</td>
 <td style="text-align: right;">348</td>
 <td style="text-align: right;">34%</td>
-<td style="text-align: right;">37%</td>
-<td style="text-align: right;">19%</td>
-<td style="text-align: right;">42%</td>
-<td style="text-align: right;">22%</td>
-<td style="text-align: right;">45%</td>
+<td style="text-align: right;">7%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>think</em></td>
 <td style="text-align: right;">644</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;">125</td>
 <td style="text-align: right;">19%</td>
-<td style="text-align: right;">51%</td>
-<td style="text-align: right;">10%</td>
-<td style="text-align: right;">29%</td>
-<td style="text-align: right;">27%</td>
-<td style="text-align: right;">56%</td>
+<td style="text-align: right;">2.4%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>know</em></td>
 <td style="text-align: right;">259</td>
+<td style="text-align: right;">3%</td>
 <td style="text-align: right;">143</td>
 <td style="text-align: right;">55%</td>
-<td style="text-align: right;">49%</td>
-<td style="text-align: right;">40%</td>
-<td style="text-align: right;">70%</td>
-<td style="text-align: right;">36%</td>
-<td style="text-align: right;">66%</td>
+<td style="text-align: right;">2.8%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>believe</em></td>
 <td style="text-align: right;">324</td>
+<td style="text-align: right;">4%</td>
 <td style="text-align: right;">183</td>
 <td style="text-align: right;">56%</td>
-<td style="text-align: right;">24%</td>
-<td style="text-align: right;">34%</td>
-<td style="text-align: right;">64%</td>
-<td style="text-align: right;">15%</td>
-<td style="text-align: right;">37%</td>
+<td style="text-align: right;">4%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>mean</em></td>
 <td style="text-align: right;">223</td>
+<td style="text-align: right;">3.0%</td>
 <td style="text-align: right;">141</td>
 <td style="text-align: right;">63%</td>
-<td style="text-align: right;">29%</td>
-<td style="text-align: right;">44%</td>
-<td style="text-align: right;">71%</td>
-<td style="text-align: right;">20%</td>
-<td style="text-align: right;">44%</td>
+<td style="text-align: right;">2.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other verbs</td>
 <td style="text-align: right;">5,011</td>
+<td style="text-align: right;">67%</td>
 <td style="text-align: right;">4,259</td>
 <td style="text-align: right;">85%</td>
-<td style="text-align: right;">18%</td>
-<td style="text-align: right;">61%</td>
-<td style="text-align: right;">90%</td>
-<td style="text-align: right;">13%</td>
-<td style="text-align: right;">48%</td>
+<td style="text-align: right;">82%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All verbs</td>
 <td style="text-align: right;">7,499</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">5,199</td>
 <td style="text-align: right;">69%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>By the subject of the content clause, over all verbs:</p>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Subject of the content clause</th>
+<th style="text-align: right;">Opportunities</th>
+<th style="text-align: right;">P(subject)</th>
+<th style="text-align: right;">With <em>that</em></th>
+<th style="text-align: right;">P(<em>that</em> | subject)</th>
+<th style="text-align: right;">P(subject | <em>that</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Personal pronoun</td>
+<td style="text-align: right;">1,909</td>
 <td style="text-align: right;">25%</td>
+<td style="text-align: right;">781</td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other subject</td>
+<td style="text-align: right;">5,590</td>
+<td style="text-align: right;">75%</td>
+<td style="text-align: right;">4,418</td>
+<td style="text-align: right;">79%</td>
+<td style="text-align: right;">85%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All subjects</td>
+<td style="text-align: right;">7,499</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5,199</td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>P(<em>that</em> | verb), by the subject of the content clause:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verb</th>
+<th style="text-align: right;">Personal pronoun subject</th>
+<th style="text-align: right;">Other subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>say</em></td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">42%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>think</em></td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">29%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>know</em></td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">70%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>believe</em></td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: right;">64%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>mean</em></td>
+<td style="text-align: right;">44%</td>
+<td style="text-align: right;">71%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other verbs</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: right;">90%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All verbs</td>
 <td style="text-align: right;">41%</td>
 <td style="text-align: right;">79%</td>
-<td style="text-align: right;">15%</td>
-<td style="text-align: right;">49%</td>
 </tr>
 </tbody>
 </table>
 <p>An opportunity is a tensed declarative content clause that complements a verb other than <em>be</em>, has an overt subject, and begins immediately after the verb, with or without <em>that</em>. A coordination of clauses counts once, by its first clause. The clause after <em>it seems</em> or <em>it appears</em> is a complement, as <a href="clause-patterns.html#a-subject-with-little-of-its-own-to-say">Chapter 4, §8.3</a> has it, including 24 that the trees label an extraposed subject.</p>
 <p>Left out are clauses after punctuation, mostly direct quotations (369); clauses separated from the verb by other words, such as an object after <em>tell</em> or the particle in <em>point out</em> (1,038, of which 812 have <em>that</em>); interrogatives and clauses with a preposed element (1,425); subject gaps, where <em>that</em> is ordinarily absent (111, none with <em>that</em>); plain-form clauses, mostly mandatives (211); clauses with no subject (16); and 17 uses of <em>I mean</em> or <em>you know</em> that may be discourse markers.</p>
-<p>A pronoun subject is a single nominative or accusative form from the <a href="noun-phrases.html#personal-pronoun-paradigms">personal-pronoun paradigm</a>; <em>there</em> and demonstratives count as other subjects. Twenty tokens were read from the <em>that</em> and bare cells of each named verb and of the other verbs, and all 240 were correct. All 37 bare clauses whose subject begins with <em>that</em> were also read. In 36, <em>that</em> is a demonstrative in the subject (<em>I know that’s vague</em>), and one is equivocal. All 27 clauses recovered from other labels were read and are correct.</p>
+<p>A pronoun subject is a single nominative or accusative form from the <a href="noun-phrases.html#personal-pronoun-paradigms">personal-pronoun paradigm</a>; <em>there</em> and demonstratives count as other subjects. A personal pronoun is subject in 49% of the 2,300 bare complements. Twenty tokens were read from the <em>that</em> and bare cells of each named verb and of the other verbs, and all 240 were correct. All 37 bare clauses whose subject begins with <em>that</em> were also read. In 36, <em>that</em> is a demonstrative in the subject (<em>I know that’s vague</em>), and one is equivocal. All 27 clauses recovered from other labels were read and are correct.</p>
 <p>A search of the word strings, ignoring the labels, found 1,090 places where a form of the five verbs is followed by <em>that</em>, and 1,030 where one is followed by a nominative personal pronoun. Every pair the count neither included nor excluded, outside punctuation, was read (99 and 78), and none is a missed complement. Most are objects (<em>could not believe it</em>) or passives (<em>it is known that</em>), and five are discourse-marker uses of <em>I mean</em>. Pairs with <em>there</em> or <em>the</em> gave the same result. Other subjects and verbs weren’t searched this way, so the counts are lower bounds.</p>
 <p>P(<em>that</em>) is 76% in OANC, 43% in EWT, and 45% in GUM. Subject form, text type, and other properties of the complement can vary together.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
@@ -643,24 +714,74 @@ Overt <i>that</i> after a verb in the treebank of 14 December 2026
 <summary>
 Content clauses as subject, extraposed subject, and internal complement in the treebank of 14 December 2026
 </summary>
-<p>Position by clause type:</p>
+<p>By clause type, over all 2,014 clauses:</p>
 <table>
 <colgroup>
-<col style="width: 12%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 11%">
-<col style="width: 18%">
-<col style="width: 18%">
-<col style="width: 21%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Clause type</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;">Subject</th>
-<th style="text-align: right;">Extraposed</th>
+<th style="text-align: right;">P(type)</th>
 <th style="text-align: right;">P(subject | type)</th>
+<th style="text-align: right;">P(extraposed | type)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Declarative content clause</td>
+<td style="text-align: right;">758</td>
+<td style="text-align: right;">38%</td>
+<td style="text-align: right;">2.0%</td>
+<td style="text-align: right;">all but 15 of 758</td>
+</tr>
+<tr>
+<td style="text-align: left;">Basic interrogative</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Constituent interrogative</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">65%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All content clauses</td>
+<td style="text-align: right;">927</td>
+<td style="text-align: right;">46%</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">90%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infinitival</td>
+<td style="text-align: right;">1,087</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">95%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">2,014</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">93%</td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by position:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Clause type</th>
 <th style="text-align: right;">P(type | subject)</th>
 <th style="text-align: right;">P(type | extraposed)</th>
 </tr>
@@ -668,87 +789,95 @@ Content clauses as subject, extraposed subject, and internal complement in the t
 <tbody>
 <tr>
 <td style="text-align: left;">Declarative content clause</td>
-<td style="text-align: right;">758</td>
-<td style="text-align: right;">15</td>
-<td style="text-align: right;">743</td>
-<td style="text-align: right;">2.0%</td>
 <td style="text-align: right;">10%</td>
 <td style="text-align: right;">40%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Basic interrogative</td>
-<td style="text-align: right;">87</td>
-<td style="text-align: right;">48</td>
-<td style="text-align: right;">39</td>
-<td style="text-align: right;">55%</td>
 <td style="text-align: right;">34%</td>
 <td style="text-align: right;">2.1%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Constituent interrogative</td>
-<td style="text-align: right;">82</td>
-<td style="text-align: right;">29</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;">35%</td>
 <td style="text-align: right;">20%</td>
 <td style="text-align: right;">2.8%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All content clauses</td>
-<td style="text-align: right;">927</td>
-<td style="text-align: right;">92</td>
-<td style="text-align: right;">835</td>
-<td style="text-align: right;">10%</td>
 <td style="text-align: right;">64%</td>
 <td style="text-align: right;">45%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Infinitival</td>
-<td style="text-align: right;">1,087</td>
-<td style="text-align: right;">51</td>
-<td style="text-align: right;">1,036</td>
-<td style="text-align: right;">5%</td>
 <td style="text-align: right;">36%</td>
 <td style="text-align: right;">55%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">2,014</td>
-<td style="text-align: right;">143</td>
-<td style="text-align: right;">1,871</td>
-<td style="text-align: right;">7%</td>
 <td style="text-align: right;">100%</td>
 <td style="text-align: right;">100%</td>
 </tr>
 <tr>
-<td style="text-align: left;">Exclamative, outside the totals</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<td style="text-align: left;">Clauses</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">1,871</td>
 </tr>
 </tbody>
 </table>
-<p>Declarative content clauses by function and marker:</p>
+<p>Declarative content clauses, by function:</p>
 <table>
 <colgroup>
-<col style="width: 9%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 5%">
-<col style="width: 21%">
-<col style="width: 21%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 <col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Function</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;">With <em>that</em></th>
-<th style="text-align: right;">Bare</th>
+<th style="text-align: right;">P(function)</th>
 <th style="text-align: right;">P(<em>that</em> | function)</th>
+<th style="text-align: right;">P(bare | function)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Subject</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">1.8%</td>
+<td style="text-align: right;">15 of 15</td>
+<td style="text-align: right;">0 of 15</td>
+</tr>
+<tr>
+<td style="text-align: left;">Extraposed subject</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">87%</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Internal complement</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">83%</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">856</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by marker:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Function</th>
 <th style="text-align: right;">P(function | <em>that</em>)</th>
 <th style="text-align: right;">P(function | bare)</th>
 </tr>
@@ -756,44 +885,33 @@ Content clauses as subject, extraposed subject, and internal complement in the t
 <tbody>
 <tr>
 <td style="text-align: left;">Subject</td>
-<td style="text-align: right;">15</td>
-<td style="text-align: right;">15</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">15 of 15</td>
 <td style="text-align: right;">1.9%</td>
 <td style="text-align: right;">0 of 47</td>
 </tr>
 <tr>
 <td style="text-align: left;">Extraposed subject</td>
-<td style="text-align: right;">743</td>
-<td style="text-align: right;">713</td>
-<td style="text-align: right;">30</td>
-<td style="text-align: right;">96%</td>
 <td style="text-align: right;">88%</td>
 <td style="text-align: right;">64%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Internal complement</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: right;">81</td>
-<td style="text-align: right;">17</td>
-<td style="text-align: right;">83%</td>
 <td style="text-align: right;">10%</td>
 <td style="text-align: right;">36%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">856</td>
-<td style="text-align: right;">809</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">95%</td>
 <td style="text-align: right;">100%</td>
 <td style="text-align: right;">100%</td>
 </tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
+<td style="text-align: right;">809</td>
+<td style="text-align: right;">47</td>
+</tr>
 </tbody>
 </table>
-<p>The first table takes its clauses from the count in <a href="information-packaging.html#infinitival-subjects-and-the-choice-of-predicate">Chapter 16, §9.2</a>, with that count’s exclusions, among them clauses that allow only one order. A coordination of clauses counts once, by its first clause. <em>Whether</em> or <em>if</em> marks a basic interrogative; <em>if</em> marks 8, 7 of them extraposed. Infinitival interrogatives count as infinitivals. Clauses extraposed from object position, as in <em>found it surprising that …</em>, aren’t counted.</p>
-<p>In the second table, an internal complement is a declarative content clause after dummy <em>it</em> and impersonal <em>seem</em> (38), <em>appear</em> (44), <em>turn out</em> (14), <em>happen</em> (1), or <em>strike</em> (1). It was found from the verb, whatever label the trees give the clause. They label 43 of 98 as extraposed subjects; in OANC, one model family does so for 14 of 49 and the other for 27 of 39. One clause after a fronted phrase is left out, and so are four with no subject (<em>Turns out it was an in-joke</em>). Clauses after <em>be</em> (<em>It’s not that …</em>) aren’t counted.</p>
+<p>The tables by clause type take their clauses from the count in <a href="information-packaging.html#infinitival-subjects-and-the-choice-of-predicate">Chapter 16, §9.2</a>, with that count’s exclusions, among them clauses that allow only one order. A coordination of clauses counts once, by its first clause. <em>Whether</em> or <em>if</em> marks a basic interrogative; <em>if</em> marks 8, 7 of them extraposed. Infinitival interrogatives count as infinitivals. Clauses extraposed from object position, as in <em>found it surprising that …</em>, aren’t counted. Four exclamatives, all extraposed, are outside the totals.</p>
+<p>In the function tables, an internal complement is a declarative content clause after dummy <em>it</em> and impersonal <em>seem</em> (38), <em>appear</em> (44), <em>turn out</em> (14), <em>happen</em> (1), or <em>strike</em> (1). It was found from the verb, whatever label the trees give the clause. They label 43 of 98 as extraposed subjects; in OANC, one model family does so for 14 of 49 and the other for 27 of 39. One clause after a fronted phrase is left out, and so are four with no subject (<em>Turns out it was an in-joke</em>). Clauses after <em>be</em> (<em>It’s not that …</em>) aren’t counted.</p>
 <p>Every subject, interrogative, bare clause, and internal complement was read, with 20 extraposed <em>that</em>-clauses chosen by hash rank. All were correct, though one <em>if</em>-clause subject is equivocal. Of the extraposed declaratives, 13 are subjunctive, as in <em>It is important that the rent of land be retained</em>, and 11 more may be; none of the subjects is.</p>
 <p>A search of the word strings for <em>it</em> up to three words before a form of these verbs found 259 places. The 162 not in the first count were all read, and two were complements, now included. Searches for bare clauses after <em>it</em> and an adjective or a passive verb such as <em>thought</em>, by string and by label, found two missed extraposed subjects, as in <em>It’s not clear Albright ever received an explanation</em>, and both are now included. The counts are lower bounds.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
@@ -982,128 +1100,244 @@ Content clauses as subject, extraposed subject, and internal complement in the t
 <summary>
 <i>Whether</i> and interrogative <i>if</i> in the treebank of 14 December 2026
 </summary>
+<p>By position, over all 759 clauses:</p>
 <table>
 <colgroup>
-<col style="width: 40%">
-<col style="width: 15%">
-<col style="width: 18%">
-<col style="width: 10%">
-<col style="width: 15%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Position of the clause</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;"><em>whether</em></th>
-<th style="text-align: right;"><em>if</em></th>
-<th style="text-align: right;">P(<em>if</em>)</th>
+<th style="text-align: right;">P(position)</th>
+<th style="text-align: right;">P(<em>whether</em> | position)</th>
+<th style="text-align: right;">P(<em>if</em> | position)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Complement of a verb</td>
 <td style="text-align: right;">475</td>
-<td style="text-align: right;">254</td>
-<td style="text-align: right;">221</td>
+<td style="text-align: right;">63%</td>
+<td style="text-align: right;">53%</td>
 <td style="text-align: right;">47%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement of an adjective or a noun</td>
 <td style="text-align: right;">12</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">6</td>
+<td style="text-align: right;">1.6%</td>
+<td style="text-align: right;">6 of 12</td>
 <td style="text-align: right;">6 of 12</td>
 </tr>
 <tr>
 <td style="text-align: left;">Extraposed subject</td>
 <td style="text-align: right;">37</td>
-<td style="text-align: right;">30</td>
-<td style="text-align: right;">7</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">81%</td>
 <td style="text-align: right;">7 of 37</td>
 </tr>
 <tr>
 <td style="text-align: left;">Where both are ordinary</td>
 <td style="text-align: right;">524</td>
-<td style="text-align: right;">290</td>
-<td style="text-align: right;">234</td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">55%</td>
 <td style="text-align: right;">45%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement of a preposition</td>
 <td style="text-align: right;">101</td>
-<td style="text-align: right;">99</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">all but 2 of 101</td>
 <td style="text-align: right;">2 of 101</td>
 </tr>
 <tr>
 <td style="text-align: left;">Specifying predicative or NP supplement</td>
 <td style="text-align: right;">34</td>
-<td style="text-align: right;">34</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">0 of 34</td>
 </tr>
 <tr>
 <td style="text-align: left;">Infinitival</td>
 <td style="text-align: right;">28</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">0 of 28</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>Or not</em> right after the marker</td>
 <td style="text-align: right;">25</td>
-<td style="text-align: right;">25</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;">0 of 25</td>
 </tr>
 <tr>
 <td style="text-align: left;">Subject before the predicator</td>
 <td style="text-align: right;">47</td>
-<td style="text-align: right;">46</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">all but 1 of 47</td>
 <td style="text-align: right;">1 of 47</td>
 </tr>
 <tr>
 <td style="text-align: left;">All positions</td>
 <td style="text-align: right;">759</td>
-<td style="text-align: right;">522</td>
-<td style="text-align: right;">237</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">69%</td>
 <td style="text-align: right;">31%</td>
-</tr>
-<tr>
-<td style="text-align: left;">After <em>let me know</em> or <em>tell me</em>, outside the totals</td>
-<td style="text-align: right;">35</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">32</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr>
-<td style="text-align: left;">Later coordinate after an NP or <em>wh</em>-clause, outside the totals</td>
-<td style="text-align: right;">23</td>
-<td style="text-align: right;">17</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">6 of 23</td>
 </tr>
 </tbody>
 </table>
-<p>Complements of verbs, by verb:</p>
+<p>The same clauses by marker:</p>
 <table>
 <colgroup>
-<col style="width: 7%">
-<col style="width: 11%">
-<col style="width: 13%">
-<col style="width: 7%">
-<col style="width: 11%">
-<col style="width: 27%">
-<col style="width: 21%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Position of the clause</th>
+<th style="text-align: right;">P(position | <em>whether</em>)</th>
+<th style="text-align: right;">P(position | <em>if</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Complement of a verb</td>
+<td style="text-align: right;">49%</td>
+<td style="text-align: right;">93%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement of an adjective or a noun</td>
+<td style="text-align: right;">6 of 522</td>
+<td style="text-align: right;">6 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Extraposed subject</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">7 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Where both are ordinary</td>
+<td style="text-align: right;">56%</td>
+<td style="text-align: right;">all but 3 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement of a preposition</td>
+<td style="text-align: right;">19%</td>
+<td style="text-align: right;">2 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Specifying predicative or NP supplement</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">0 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infinitival</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">0 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>Or not</em> right after the marker</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">0 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">Subject before the predicator</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">1 of 237</td>
+</tr>
+<tr>
+<td style="text-align: left;">All positions</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
+<td style="text-align: right;">522</td>
+<td style="text-align: right;">237</td>
+</tr>
+</tbody>
+</table>
+<p>By verb, over the 475 complements of verbs:</p>
+<table>
 <thead>
 <tr>
 <th style="text-align: left;">Verb</th>
 <th style="text-align: right;">Clauses</th>
-<th style="text-align: right;"><em>whether</em></th>
-<th style="text-align: right;"><em>if</em></th>
-<th style="text-align: right;">P(<em>if</em>)</th>
+<th style="text-align: right;">P(verb)</th>
+<th style="text-align: right;">P(<em>whether</em> | verb)</th>
+<th style="text-align: right;">P(<em>if</em> | verb)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>determine</em></td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">22%</td>
+<td style="text-align: right;">48%</td>
+<td style="text-align: right;">52%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>ask</em></td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>know</em></td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">8 of 44</td>
+<td style="text-align: right;">82%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>see</em></td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">2 of 39</td>
+<td style="text-align: right;">95%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>wonder</em></td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">56%</td>
+<td style="text-align: right;">44%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>test</em></td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">70%</td>
+<td style="text-align: right;">6 of 20</td>
+</tr>
+<tr>
+<td style="text-align: left;">Other verbs</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">33%</td>
+<td style="text-align: right;">82%</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All verbs</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">47%</td>
+</tr>
+</tbody>
+</table>
+<p>The same clauses by marker:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verb</th>
 <th style="text-align: right;">P(verb | <em>whether</em>)</th>
 <th style="text-align: right;">P(verb | <em>if</em>)</th>
 </tr>
@@ -1111,82 +1345,56 @@ Content clauses as subject, extraposed subject, and internal complement in the t
 <tbody>
 <tr>
 <td style="text-align: left;"><em>determine</em></td>
-<td style="text-align: right;">106</td>
-<td style="text-align: right;">51</td>
-<td style="text-align: right;">55</td>
-<td style="text-align: right;">52%</td>
 <td style="text-align: right;">20%</td>
 <td style="text-align: right;">25%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>ask</em></td>
-<td style="text-align: right;">72</td>
-<td style="text-align: right;">29</td>
-<td style="text-align: right;">43</td>
-<td style="text-align: right;">60%</td>
 <td style="text-align: right;">11%</td>
 <td style="text-align: right;">19%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>know</em></td>
-<td style="text-align: right;">44</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">82%</td>
 <td style="text-align: right;">8 of 254</td>
 <td style="text-align: right;">16%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>see</em></td>
-<td style="text-align: right;">39</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">37</td>
-<td style="text-align: right;">95%</td>
 <td style="text-align: right;">2 of 254</td>
 <td style="text-align: right;">17%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>wonder</em></td>
-<td style="text-align: right;">36</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">44%</td>
 <td style="text-align: right;">8%</td>
 <td style="text-align: right;">7%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>test</em></td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">6 of 20</td>
 <td style="text-align: right;">6%</td>
 <td style="text-align: right;">6 of 221</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other verbs</td>
-<td style="text-align: right;">158</td>
-<td style="text-align: right;">130</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">18%</td>
 <td style="text-align: right;">51%</td>
 <td style="text-align: right;">13%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All verbs</td>
-<td style="text-align: right;">475</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clauses</td>
 <td style="text-align: right;">254</td>
 <td style="text-align: right;">221</td>
-<td style="text-align: right;">47%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>A coordination of closed interrogatives counts once, by its first marker. Position is judged from function and form, not from the marker, and infinitivals and clauses with <em>or not</em> right after the marker have their own rows wherever they stand. <a href="https://doi.org/10.1017/9781316423530.012">Huddleston 2002, ch.&nbsp;11, §5.2</a> excludes <em>if</em> from every row between the two totals, though this section cites attested cases of <em>if</em> after a preposition and after specifying <em>be</em>. Left out are 95 exhaustive conditionals (§4.4) and 17 clauses that stand alone, follow an inverted predicative, or coordinate the marker with an interrogative word (<em>whether and how</em>).</p>
-<p>An <em>if</em> counts as interrogative when <em>whether</em> can replace it with the meaning kept. After <em>let me know</em> and <em>tell me</em> the clause can also be a condition, as in <em>Tell me if Chi calls</em>, and 30 of the 32 <em>if</em> clauses there are ambiguous. Adding these frames and three other ambiguous <em>if</em> clauses raises the share where both markers are ordinary to 48%. Where <em>or not</em> comes later in the clause, 8 of the 12 clauses there have <em>if</em>.</p>
+<p>A coordination of closed interrogatives counts once, by its first marker. A later coordinate after an NP, a PP, or a <em>wh</em>-clause is outside the totals (17 with <em>whether</em>, 6 with <em>if</em>). Position is judged from function and form, not from the marker, and infinitivals and clauses with <em>or not</em> right after the marker have their own rows wherever they stand.</p>
+<p><a href="https://doi.org/10.1017/9781316423530.012">Huddleston 2002, ch.&nbsp;11, §5.2</a> excludes <em>if</em> from every row between the two totals of the position tables, though this section cites attested cases of <em>if</em> after a preposition and after specifying <em>be</em>. Left out are 95 exhaustive conditionals (§4.4) and 17 clauses that stand alone, follow an inverted predicative, or coordinate the marker with an interrogative word (<em>whether and how</em>).</p>
+<p>An <em>if</em> counts as interrogative when <em>whether</em> can replace it with the meaning kept. Clauses after <em>let me know</em> and <em>tell me</em> are outside the totals, 3 with <em>whether</em> and 32 with <em>if</em>. The clause there can also be a condition, as in <em>Tell me if Chi calls</em>, and 30 of the 32 <em>if</em> clauses are ambiguous. Adding these frames and three other ambiguous <em>if</em> clauses raises the share where both markers are ordinary to 48%. Where <em>or not</em> comes later in the clause, 8 of the 12 clauses there have <em>if</em>.</p>
 <p>All 283 <em>if</em> tokens labelled subordinators were read, as were the 125 labelled conditional after a licensing word or preposition. Searches ignoring the labels then read 100 of the 861 other <em>if</em> tokens in mid-clause, 62 clause-initial ones near a licensing word, 8 fixed expressions such as <em>if any</em>, 10 under other licensing verbs, 14 right after <em>be</em> or <em>become</em>, and 160 attached to a licensing head or followed by an <em>or</em> alternative. They found 5 missed clauses. The other 2,624 <em>if</em> tokens weren’t read, so the <em>if</em> counts are lower bounds.</p>
-<p>Every <em>whether</em> was found by its spelling. Twenty from each of the verb and preposition rows were read and were correct, and every other <em>whether</em> was read. Where both markers are ordinary, P(<em>if</em>) is 35% in OANC, 83% in EWT, and 86% in GUM.</p>
+<p>Every <em>whether</em> was found by its spelling. Twenty from each of the verb and preposition rows were read and were correct, and every other <em>whether</em> was read. Where both markers are ordinary, 290 clauses have <em>whether</em> and at least 234 have <em>if</em>, and P(<em>if</em>) is 35% in OANC, 83% in EWT, and 86% in GUM.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-content-clauses-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-content-clauses-2026-12-14.tsv">Checked examples</a></p>
 </details>

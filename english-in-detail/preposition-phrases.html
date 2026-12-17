@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -445,237 +448,292 @@ Prepositions without a complement in the treebank of 14 December 2026
 <table style="width:99%;">
 <colgroup>
 <col style="width: 16%">
-<col style="width: 7%">
-<col style="width: 27%">
-<col style="width: 34%">
-<col style="width: 13%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Preposition</th>
 <th style="text-align: right;">Uses</th>
+<th style="text-align: right;">P(preposition)</th>
 <th style="text-align: right;">Without a complement</th>
 <th style="text-align: right;">P(without | preposition)</th>
-<th style="text-align: right;">Left open</th>
+<th style="text-align: right;">P(preposition | without)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>up</em></td>
 <td style="text-align: right;">2,073</td>
+<td style="text-align: right;">0.8%</td>
 <td style="text-align: right;">1,751</td>
 <td style="text-align: right;">84%</td>
-<td style="text-align: right;">42</td>
+<td style="text-align: right;">10%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>down</em></td>
 <td style="text-align: right;">674</td>
+<td style="text-align: right;">0.3%</td>
 <td style="text-align: right;">541</td>
 <td style="text-align: right;">80%</td>
-<td style="text-align: right;">76</td>
+<td style="text-align: right;">3%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>out</em></td>
 <td style="text-align: right;">2,423</td>
+<td style="text-align: right;">0.9%</td>
 <td style="text-align: right;">1,863</td>
 <td style="text-align: right;">77%</td>
-<td style="text-align: right;">61</td>
+<td style="text-align: right;">11%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>off</em></td>
 <td style="text-align: right;">643</td>
+<td style="text-align: right;">0.2%</td>
 <td style="text-align: right;">409</td>
 <td style="text-align: right;">64%</td>
-<td style="text-align: right;">8</td>
+<td style="text-align: right;">2.4%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>below</em></td>
 <td style="text-align: right;">305</td>
+<td style="text-align: right;">0.1%</td>
 <td style="text-align: right;">158</td>
 <td style="text-align: right;">52%</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.9%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>inside</em></td>
 <td style="text-align: right;">197</td>
+<td style="text-align: right;">1 in 1,300</td>
 <td style="text-align: right;">88</td>
 <td style="text-align: right;">45%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.5%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>above</em></td>
 <td style="text-align: right;">483</td>
+<td style="text-align: right;">0.2%</td>
 <td style="text-align: right;">213</td>
 <td style="text-align: right;">44%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.2%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>around</em></td>
 <td style="text-align: right;">971</td>
+<td style="text-align: right;">0.4%</td>
 <td style="text-align: right;">180</td>
 <td style="text-align: right;">19%</td>
-<td style="text-align: right;">10</td>
+<td style="text-align: right;">1.0%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>outside</em></td>
 <td style="text-align: right;">268</td>
+<td style="text-align: right;">0.1%</td>
 <td style="text-align: right;">47</td>
 <td style="text-align: right;">18%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.3%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>over</em></td>
 <td style="text-align: right;">1,823</td>
+<td style="text-align: right;">0.7%</td>
 <td style="text-align: right;">293</td>
 <td style="text-align: right;">16%</td>
-<td style="text-align: right;">18</td>
+<td style="text-align: right;">1.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>behind</em></td>
 <td style="text-align: right;">260</td>
+<td style="text-align: right;">1 in 1,000</td>
 <td style="text-align: right;">36</td>
 <td style="text-align: right;">14%</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.2%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>along</em></td>
 <td style="text-align: right;">765</td>
+<td style="text-align: right;">0.3%</td>
 <td style="text-align: right;">80</td>
 <td style="text-align: right;">10%</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.5%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>before</em></td>
 <td style="text-align: right;">1,254</td>
+<td style="text-align: right;">0.5%</td>
 <td style="text-align: right;">129</td>
 <td style="text-align: right;">10%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>since</em></td>
 <td style="text-align: right;">1,048</td>
+<td style="text-align: right;">0.4%</td>
 <td style="text-align: right;">57</td>
 <td style="text-align: right;">5%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.3%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>across</em></td>
 <td style="text-align: right;">545</td>
+<td style="text-align: right;">0.2%</td>
 <td style="text-align: right;">18</td>
 <td style="text-align: right;">3%</td>
-<td style="text-align: right;">16</td>
+<td style="text-align: right;">0.1%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>through</em></td>
 <td style="text-align: right;">1,415</td>
+<td style="text-align: right;">0.5%</td>
 <td style="text-align: right;">39</td>
 <td style="text-align: right;">2.8%</td>
-<td style="text-align: right;">7</td>
+<td style="text-align: right;">0.2%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>in</em></td>
 <td style="text-align: right;">39,197</td>
+<td style="text-align: right;">15%</td>
 <td style="text-align: right;">557</td>
 <td style="text-align: right;">1.4%</td>
-<td style="text-align: right;">72</td>
+<td style="text-align: right;">3%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>after</em></td>
 <td style="text-align: right;">1,979</td>
+<td style="text-align: right;">0.8%</td>
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">1.4%</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All other prepositions</td>
+<td style="text-align: right;">203,756</td>
+<td style="text-align: right;">78%</td>
+<td style="text-align: right;">10,879</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">260,079</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">17,365</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 </tbody>
 </table>
 <p>Which prepositions head the PPs without a complement:</p>
-<table>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 6%">
-<col style="width: 25%">
-<col style="width: 23%">
-<col style="width: 20%">
-<col style="width: 23%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Head</th>
+<th style="text-align: right;">Uses</th>
+<th style="text-align: right;">P(head)</th>
 <th style="text-align: right;">Without a complement</th>
-<th style="text-align: right;">P(head | without)</th>
-<th style="text-align: right;">Uses of the head</th>
 <th style="text-align: right;">P(without | head)</th>
+<th style="text-align: right;">P(head | without)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>out</em></td>
-<td style="text-align: right;">1,863</td>
-<td style="text-align: right;">11%</td>
 <td style="text-align: right;">2,423</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">1,863</td>
 <td style="text-align: right;">77%</td>
+<td style="text-align: right;">11%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>up</em></td>
-<td style="text-align: right;">1,751</td>
-<td style="text-align: right;">10%</td>
 <td style="text-align: right;">2,073</td>
+<td style="text-align: right;">0.8%</td>
+<td style="text-align: right;">1,751</td>
 <td style="text-align: right;">84%</td>
+<td style="text-align: right;">10%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>then</em></td>
 <td style="text-align: right;">1,627</td>
-<td style="text-align: right;">9%</td>
+<td style="text-align: right;">0.6%</td>
 <td style="text-align: right;">1,627</td>
-<td style="text-align: right;">all</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>now</em></td>
-<td style="text-align: right;">1,605</td>
-<td style="text-align: right;">9%</td>
 <td style="text-align: right;">1,645</td>
-<td style="text-align: right;">all but 40</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">1,605</td>
+<td style="text-align: right;">all but 40 of 1,645</td>
+<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>here</em></td>
 <td style="text-align: right;">1,464</td>
-<td style="text-align: right;">8%</td>
+<td style="text-align: right;">0.6%</td>
 <td style="text-align: right;">1,464</td>
-<td style="text-align: right;">all</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">8%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>where</em></td>
-<td style="text-align: right;">1,255</td>
-<td style="text-align: right;">7%</td>
 <td style="text-align: right;">1,276</td>
-<td style="text-align: right;">all but 21</td>
+<td style="text-align: right;">0.5%</td>
+<td style="text-align: right;">1,255</td>
+<td style="text-align: right;">all but 21 of 1,276</td>
+<td style="text-align: right;">7%</td>
 </tr>
 <tr>
-<td style="text-align: left;">135 other heads</td>
-<td style="text-align: right;">7,800</td>
-<td style="text-align: right;">45%</td>
+<td style="text-align: left;">These six together</td>
+<td style="text-align: right;">10,508</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">9,565</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">55%</td>
+</tr>
+<tr>
+<td style="text-align: left;">All other heads (135 of them found without a complement)</td>
 <td style="text-align: right;">249,571</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: right;">7,800</td>
 <td style="text-align: right;">3%</td>
+<td style="text-align: right;">45%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">17,365</td>
-<td style="text-align: right;">100%</td>
 <td style="text-align: right;">260,079</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">17,365</td>
 <td style="text-align: right;">7%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>When</em>, <em>where</em>, <em>whenever</em>, and <em>wherever</em> before a finite clause, outside the totals</td>
-<td style="text-align: right;">2,316</td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">2,316</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
-<p>Uses are single-word prepositions from <a href="#one-word-prepositions">§7.1</a> heading a PP, including 2,912 that the trees annotate as AdvPs. A stranded complement counts as a complement (<a href="#preposition-stranding">§4.1</a>), as does a non-finite clause or verbless phrase after <em>when</em>, <em>where</em>, or their <em>-ever</em> forms (<em>when needed</em>). <em>Up</em> in <em>up on the shelf</em> counts as without one (<a class="ref" href="#ex-3.4">[3.4]</a>), as does <em>off</em> in <em>he never slept with the light off</em>, whose NP is the external complement of a <a href="#pp-plus">PP⁺</a>. Left open are 554 uses of a spatial preposition before a PP that may be its complement, as in <em>He got the pictures back to me quickly.</em></p>
-<p>Except in the Left open column, cells under 50 were read in full and corrected. Of 33 <em>after</em> without a complement, 4 had one, as in <em>The jewelry of Rajasthan is much sought after.</em> Of 13 <em>then</em> with a complement, 11 were typing errors for <em>than</em>. Twenty were read from each other cell cited, and all were correct for <em>before</em>, <em>up</em>, <em>out</em>, <em>then</em>, <em>here</em>, and <em>where</em>. So were 19 of 20 for <em>now</em> and 39 of 40 from the remaining cells, pooled, but only 44 of 50 for <em>in</em>, whose row is probably slightly high.</p>
+<p>Uses are single-word prepositions from <a href="#one-word-prepositions">§7.1</a> heading a PP, including 2,912 that the trees annotate as AdvPs. A stranded complement counts as a complement (<a href="#preposition-stranding">§4.1</a>), as does a non-finite clause or verbless phrase after <em>when</em>, <em>where</em>, or their <em>-ever</em> forms (<em>when needed</em>). <em>Up</em> in <em>up on the shelf</em> counts as without one (<a class="ref" href="#ex-3.4">[3.4]</a>), as does <em>off</em> in <em>he never slept with the light off</em>, whose NP is the external complement of a <a href="#pp-plus">PP⁺</a>.</p>
+<p>Cells under 50 in the tables were read in full and corrected. Of 33 <em>after</em> without a complement, 4 had one, as in <em>The jewelry of Rajasthan is much sought after.</em> Of 13 <em>then</em> with a complement, 11 were typing errors for <em>than</em>. Twenty were read from each other cell cited, and all were correct for <em>before</em>, <em>up</em>, <em>out</em>, <em>then</em>, <em>here</em>, and <em>where</em>. So were 19 of 20 for <em>now</em> and 39 of 40 from the remaining cells, pooled, but only 44 of 50 for <em>in</em>, whose row is probably slightly high.</p>
 <p>Another 259 uses of mostly transitive prepositions annotated without a complement (<em>referred to</em>) are left out, since none of 62 read clearly lacked one. Uses of table words annotated as nouns, adjectives, or adverbs added 34 more (<em>since then</em>). A sample of 82 for other heads found 2 more, so their counts are approximate in both directions. Fused relatives are counted apart because their modifier can’t be left out.</p>
-<p>The share without a complement is 6% in OANC and 12% in EWT and GUM, and the two model families agree within OANC. <em>Far</em> (402 AdvPs) and <em>further</em> are left as annotated, since it’s open whether they are prepositions in uses such as <em>far away</em>.</p>
+<p>The share without a complement is 6% in OANC and 12% in EWT and GUM, and the two model families agree within OANC. Left open, and not in the tables, are 554 uses of a spatial preposition before a PP that may be its complement, as in <em>He got the pictures back to me quickly.</em> There are enough of them with <em>down</em> (76) and <em>across</em> (16) to change those rows’ shares noticeably. <em>Far</em> (402 AdvPs) and <em>further</em> are left as annotated, since it’s open whether they are prepositions in uses such as <em>far away</em>.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-preposition-phrases-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-preposition-phrases-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -992,107 +1050,103 @@ Prepositions without a complement in the treebank of 14 December 2026
 <summary>
 Preposition placement in the treebank of 14 December 2026
 </summary>
-<table>
+<p>By construction, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 34%">
-<col style="width: 10%">
-<col style="width: 14%">
-<col style="width: 17%">
-<col style="width: 23%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
-<th style="text-align: left;">Construction or source</th>
+<th style="text-align: left;">Construction</th>
 <th style="text-align: right;">Sites</th>
+<th style="text-align: right;">P(construction)</th>
 <th style="text-align: right;">Stranded</th>
-<th style="text-align: right;">Fronted PP</th>
-<th style="text-align: right;">Stranded share</th>
+<th style="text-align: right;">P(stranded | construction)</th>
+<th style="text-align: right;">P(construction | stranded)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Constituent interrogative</td>
 <td style="text-align: right;">78</td>
+<td style="text-align: right;">7%</td>
 <td style="text-align: right;">57</td>
-<td style="text-align: right;">21</td>
 <td style="text-align: right;">73%</td>
-</tr>
-<tr>
-<td style="text-align: left;">Interrogative, OANC</td>
-<td style="text-align: right;">44</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">64%</td>
-</tr>
-<tr>
-<td style="text-align: left;">Interrogative, EWT</td>
-<td style="text-align: right;">25</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">84%</td>
-</tr>
-<tr>
-<td style="text-align: left;">Interrogative, GUM</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">8 of 9</td>
+<td style="text-align: right;">77%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Integrated relative with a <em>wh</em> word</td>
 <td style="text-align: right;">749</td>
+<td style="text-align: right;">71%</td>
 <td style="text-align: right;">9</td>
-<td style="text-align: right;">740</td>
 <td style="text-align: right;">9 of 749</td>
-</tr>
-<tr>
-<td style="text-align: left;">Integrated relative, OANC</td>
-<td style="text-align: right;">697</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">693</td>
-<td style="text-align: right;">4 of 697</td>
-</tr>
-<tr>
-<td style="text-align: left;">Integrated relative, EWT</td>
-<td style="text-align: right;">24</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">4 of 24</td>
-</tr>
-<tr>
-<td style="text-align: left;">Integrated relative, GUM</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">27</td>
-<td style="text-align: right;">1 of 28</td>
+<td style="text-align: right;">9 of 74</td>
 </tr>
 <tr>
 <td style="text-align: left;">Supplementary relative with a <em>wh</em> word</td>
 <td style="text-align: right;">223</td>
+<td style="text-align: right;">21%</td>
 <td style="text-align: right;">8</td>
-<td style="text-align: right;">215</td>
 <td style="text-align: right;">8 of 223</td>
+<td style="text-align: right;">8 of 74</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">1,050</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Integrated relative with <em>that</em> or no relative word, outside the totals</td>
 <td style="text-align: right;">309</td>
-<td style="text-align: right;">309</td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;">309</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">Interrogative with <em>what … like</em>, outside the totals</td>
 <td style="text-align: right;">29</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">29</td>
+<td style="text-align: right;">100%</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>P(stranded | construction) in OANC and EWT (GUM has only 9 interrogative sites):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Construction</th>
+<th style="text-align: right;">OANC</th>
+<th style="text-align: right;">EWT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Constituent interrogative</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">84%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Integrated relative with a <em>wh</em> word</td>
+<td style="text-align: right;">4 of 697</td>
+<td style="text-align: right;">4 of 24</td>
 </tr>
 </tbody>
 </table>
 <p>A site is a constituent interrogative or a finite <em>wh</em> relative where a preposition’s complement is, or contains, the <em>wh</em> phrase and either order is possible. The totals leave out sites with one order: 29 with <em>what … like</em>, 10 interrogative clauses complementing a preposition, 9 idioms such as <em>be all about</em>, 2 coordinations, 10 interrogatives and 86 relatives with fixed phrases such as <em>to what extent</em> and <em>the way in which</em>, and 24 relatives whose PP comes from a subject, a partitive, or a larger PP, as in <em>62 articles, of which 35 were kept</em>.</p>
 <p>All 154 interrogative sites in the annotation were read; 16 weren’t sites or were undecidable. All stranded <em>wh</em> relatives were read too. The fronted relatives are annotation counts: 20 of 20 integrated ones checked were correct, and 19 of 20 supplementary ones, the other being undecidable. Of 21 relatives with <em>that</em> or no relative word, 20 were correct and the other was a fused relative. Two fused relatives and one non-finite relative are left out.</p>
 <p>A search of the word strings took each preposition directly before <em>who</em>, <em>whom</em>, <em>whose</em>, <em>which</em>, or <em>what</em> outside a counted site, and each one at the end of a sentence or before punctuation, a pronoun, or a conjunction. Of its 1,076 hits, 492 were read. Two were fronted relatives the labels missed, now in the table (<em>the point at which, or below which, savings should occur</em>; <em>close to which are the remains</em>). None was a missed stranded site, but the search reaches only 57 of the 74 stranded sites counted, so all the counts are lower bounds.</p>
-<p>Two fronted PPs coordinated with another <em>wh</em> phrase, as in <em>Where and to whom do you want it faxed?</em>, are left out because it’s unclear whether they could strand. Counting them, interrogatives strand in 71%. Phrases with <em>how</em>, <em>where</em>, or <em>when</em>, as in <em>How many takes did Kubrick force his actors into</em>, are outside the count.</p>
+<p>Two fronted PPs coordinated with another <em>wh</em> phrase, as in <em>Where and to whom do you want it faxed?</em>, are left out because it’s unclear whether they could strand. Counting them, interrogatives strand in 71%. Phrases with <em>how</em>, <em>where</em>, or <em>when</em>, as in <em>How many takes did Kubrick force his actors into</em>, are outside the count. In GUM, 1 of the 28 integrated relative sites strands.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-preposition-phrases-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-preposition-phrases-2026-12-14.tsv">Checked examples</a></p>
 </details>
@@ -1330,105 +1384,119 @@ Examples and their classifications
 <summary>
 Functions of <i>with</i>-PPs and of all PPs in the treebank of 14 December 2026
 </summary>
+<p>Dependent PPs by function and containing phrase, over all three sources:</p>
 <table style="width:99%;">
 <colgroup>
-<col style="width: 47%">
-<col style="width: 17%">
-<col style="width: 10%">
-<col style="width: 13%">
-<col style="width: 10%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Function and containing phrase</th>
+<th style="text-align: right;">PPs</th>
+<th style="text-align: right;">P(function)</th>
 <th style="text-align: right;"><em>with</em>-PPs</th>
-<th style="text-align: right;">Share</th>
-<th style="text-align: right;">All PPs</th>
-<th style="text-align: right;">Share</th>
+<th style="text-align: right;">P(<em>with</em> | function)</th>
+<th style="text-align: right;">P(function | <em>with</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Complement in a VP</td>
-<td style="text-align: right;">4,486</td>
-<td style="text-align: right;">34%</td>
 <td style="text-align: right;">59,653</td>
 <td style="text-align: right;">23%</td>
+<td style="text-align: right;">4,486</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">34%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Adjunct in a VP</td>
-<td style="text-align: right;">2,518</td>
-<td style="text-align: right;">19%</td>
 <td style="text-align: right;">48,605</td>
 <td style="text-align: right;">18%</td>
+<td style="text-align: right;">2,518</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">19%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Adjunct in a clause</td>
-<td style="text-align: right;">476</td>
-<td style="text-align: right;">4%</td>
 <td style="text-align: right;">21,505</td>
 <td style="text-align: right;">8%</td>
+<td style="text-align: right;">476</td>
+<td style="text-align: right;">2.2%</td>
+<td style="text-align: right;">4%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement in a nominal</td>
-<td style="text-align: right;">1,408</td>
-<td style="text-align: right;">11%</td>
 <td style="text-align: right;">74,754</td>
 <td style="text-align: right;">28%</td>
+<td style="text-align: right;">1,408</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">11%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Modifier in a nominal</td>
-<td style="text-align: right;">2,375</td>
-<td style="text-align: right;">18%</td>
 <td style="text-align: right;">29,919</td>
 <td style="text-align: right;">11%</td>
+<td style="text-align: right;">2,375</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">18%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement in an AdjP</td>
-<td style="text-align: right;">649</td>
-<td style="text-align: right;">5%</td>
 <td style="text-align: right;">8,909</td>
 <td style="text-align: right;">3%</td>
+<td style="text-align: right;">649</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Complement in a PP</td>
-<td style="text-align: right;">353</td>
-<td style="text-align: right;">2.7%</td>
 <td style="text-align: right;">6,044</td>
 <td style="text-align: right;">2.3%</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">2.7%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Supplement</td>
-<td style="text-align: right;">748</td>
-<td style="text-align: right;">6%</td>
 <td style="text-align: right;">9,016</td>
 <td style="text-align: right;">3%</td>
+<td style="text-align: right;">748</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">6%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other</td>
-<td style="text-align: right;">69</td>
-<td style="text-align: right;">0.5%</td>
 <td style="text-align: right;">6,406</td>
 <td style="text-align: right;">2.4%</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">0.5%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All dependent PPs</td>
-<td style="text-align: right;">13,082</td>
-<td style="text-align: right;">100%</td>
 <td style="text-align: right;">264,811</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">13,082</td>
+<td style="text-align: right;">5%</td>
 <td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Stranded PPs, outside the totals</td>
-<td style="text-align: right;">74</td>
-<td style="text-align: right;"></td>
 <td style="text-align: right;">785</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">9%</td>
 <td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
 <p>A PP counts when it depends on a larger phrase, including one-word PPs such as <em>away</em> that the trees label as AdvPs (§1.2). <em>With</em>-PPs include <em>w/</em> in web text but leave out the 4 uses of <em>what with</em>. Following §7.2, 21 <em>with</em>-PPs in which the trees make <em>together</em> a modifier count as complements of <em>together</em>. Complements in a VP include predicative complements, since the annotation often labels a locative complement after <em>be</em> as predicative. Other includes modifiers in AdjPs and PPs, complements in AdvPs and DPs, gapped remnants, and fragments.</p>
-<p>Each cell was sampled, and the smaller ones were read in full. Complements in a VP were right in 17 of 20, adjuncts in a VP in 16 of 20, complements in a nominal in 18 of 20, and modifiers in a nominal in 17 of 20. The rest were mostly undecidable. <em>With</em>-PPs after <em>do</em>, as in <em>what do I do with the rest</em>, and after verbs such as <em>incubate</em> are split between complements and adjuncts; counting them all one way would put complements in a VP between 32% and 35%.</p>
+<p>Each cell was sampled, and the smaller ones were read in full. Among <em>with</em>-PPs, complements in a VP were right in 17 of 20, adjuncts in a VP in 16 of 20, complements in a nominal in 18 of 20, and modifiers in a nominal in 17 of 20. The rest were mostly undecidable. <em>With</em>-PPs after <em>do</em>, as in <em>what do I do with the rest</em>, and after verbs such as <em>incubate</em> are split between complements and adjuncts; counting them all one way would put complements in a VP between 32% and 35%.</p>
 <p>A string search took each <em>with</em> after a word that normally selects it. Of its 3,068 hits, 158 weren’t coded as complements. Of the 100 read, 28 were missed complements, as in <em>Fill it halfway with books</em> and <em>an interview with Terry Gross</em>. Correcting them and counting the 58 unread as complements would move no share by half a point, but the search covers only the words it lists. Counting fixed expressions like <em>in accordance with</em> as complements in a PP (§3.5.1) would take complements in a nominal to 9% of <em>with</em>-PPs and complements in a PP to 5%.</p>
 <p>In the Open American National Corpus, the largest source annotated by both model families, each family shows the four contrasts given above. The families differ on supplements, at 8% and 4% of <em>with</em>-PPs, and on adjuncts in a VP, at 16% and 20%.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus, the UD English Web Treebank, and the Georgetown University Multilayer Corpus, annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>

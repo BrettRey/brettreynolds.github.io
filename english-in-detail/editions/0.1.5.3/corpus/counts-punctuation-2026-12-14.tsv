@@ -1,0 +1,307 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P009	margin.trees	77833	9243	6899	93975	trees in the pinned cache, from margins/trees.tsv
+2026-12-14	P009	univ.coord3	8420	760	632	9812	Coordination nodes with three or more Coordinate children (each coordination counted once; nested coordinations count separately)
+2026-12-14	P009	mark.final_only	6951	419	364	7734	coordinator (Marker of category Coordinator) on the last coordinate only
+2026-12-14	P009	mark.asyndetic	971	155	93	1219	no coordinator on any coordinate (annotation count)
+2026-12-14	P009	mark.repeated	375	126	138	639	a coordinator on every coordinate after the first, as in red and white and blue (annotation count)
+2026-12-14	P009	mark.other	123	60	37	220	other placements of coordinators, such as a coordinator on a middle coordinate only or on the first (annotation count)
+2026-12-14	P009	fo.earlier_semicolon	139	3	6	148	final-marker coordinations with a semicolon at an earlier boundary
+2026-12-14	P009	fo.earlier_other	12	4	2	18	final-marker coordinations with a dash, colon, slash or similar mark at an earlier boundary
+2026-12-14	P009	fo.earlier_none	13	11	2	26	final-marker coordinations with an earlier boundary unmarked
+2026-12-14	P009	fo.intervening	1	0	0	1	final-marker coordinations where the word before the final coordinator is outside the penultimate coordinate
+2026-12-14	P009	fo.final_semicolon	1	0	0	1	final-marker coordinations with commas earlier and a semicolon before the final coordinator
+2026-12-14	P009	fo.final_other	10	1	0	11	final-marker coordinations with commas earlier and a dash, ellipsis or similar before the final coordinator
+2026-12-14	P009	fo.forced.serial	12	1	1	14	commas earlier; the penultimate coordinate ends in a dependent opened by a comma (a supplement, say), and a comma follows it
+2026-12-14	P009	fo.forced.none	3	0	0	3	as fo.forced.serial but with no comma before the final coordinator
+2026-12-14	P009	fo.forced	15	1	1	17	fo.forced.serial plus fo.forced.none
+2026-12-14	P009	fo.semicolon	140	3	6	149	fo.earlier_semicolon plus fo.final_semicolon
+2026-12-14	P009	excl.other	174	77	42	293	mark.other plus fo.earlier_other, fo.earlier_none, fo.intervening, fo.final_other and fo.forced
+2026-12-14	P009	ann.opp.serial	5925	162	212	6299	opportunity, comma before the final coordinator: coordinator on the last coordinate only, a comma at every earlier boundary, nothing forcing the final comma (annotation count)
+2026-12-14	P009	ann.opp.none	833	236	130	1199	opportunity, no mark before the final coordinator (annotation count)
+2026-12-14	P009	read.out	0	0	11	11	annotated opportunity tokens that the full reading of GUM found not to be lists of three or more (moved outside the totals)
+2026-12-14	P009	read.out.serial	0	0	8	8	read.out with a comma before the coordinator
+2026-12-14	P009	read.out.none	0	0	3	3	read.out without
+2026-12-14	P009	moved.serial	2	1	0	3	tokens annotated in a fully read set-aside cell (fo.earlier_none, fo.earlier_other) that reading moved into the opportunity, comma
+2026-12-14	P009	moved.none	0	0	0	0	as moved.serial, no comma
+2026-12-14	P009	probe.miss.serial	3	0	0	3	lists found by the label-free probe and read as eligible, missing from the opportunity (comma before the coordinator)
+2026-12-14	P009	probe.miss.none	0	0	0	0	as probe.miss.serial, no comma
+2026-12-14	P009	opp.serial	5930	163	212	6305	ann.opp.serial plus moved.serial plus probe.miss.serial
+2026-12-14	P009	opp.none	833	236	130	1199	ann.opp.none plus probe.miss.none
+2026-12-14	P009	opp.all	6763	399	342	7504	opp.serial plus opp.none
+2026-12-14	P009	coord.and.serial	5338	135	189	5662	opportunity by final coordinator (and), serial (annotation count)
+2026-12-14	P009	coord.and.none	744	200	120	1064	opportunity by final coordinator (and), none (annotation count)
+2026-12-14	P009	coord.and.all	6082	335	309	6726	coord.and.serial plus coord.and.none
+2026-12-14	P009	coord.or.serial	562	17	19	598	opportunity by final coordinator (or), serial (annotation count)
+2026-12-14	P009	coord.or.none	72	22	10	104	opportunity by final coordinator (or), none (annotation count)
+2026-12-14	P009	coord.or.all	634	39	29	702	coord.or.serial plus coord.or.none
+2026-12-14	P009	coord.other.serial	30	11	4	45	opportunity by final coordinator (and/or/& etc. pooled as other: but, &, and/or, so, yet, nor, et, as well as, +), serial (annotation count)
+2026-12-14	P009	coord.other.none	17	14	0	31	opportunity by final coordinator (and/or/& etc. pooled as other: but, &, and/or, so, yet, nor, et, as well as, +), none (annotation count)
+2026-12-14	P009	coord.other.all	47	25	4	76	coord.other.serial plus coord.other.none
+2026-12-14	P009	cat.NP.serial	3722	79	139	3940	opportunity, every coordinate of category NP; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.NP.none	493	124	77	694	opportunity, every coordinate of category NP; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.NP.all	4215	203	216	4634	cat.NP.serial plus cat.NP.none
+2026-12-14	P009	cat.nominal.serial	799	7	8	814	opportunity, every coordinate of category nominal; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.nominal.none	123	25	15	163	opportunity, every coordinate of category nominal; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.nominal.all	922	32	23	977	cat.nominal.serial plus cat.nominal.none
+2026-12-14	P009	cat.clause.serial	454	32	27	513	opportunity, every coordinate of category clause; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.clause.none	80	40	12	132	opportunity, every coordinate of category clause; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.clause.all	534	72	39	645	cat.clause.serial plus cat.clause.none
+2026-12-14	P009	cat.VP.serial	304	16	13	333	opportunity, every coordinate of category VP; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.VP.none	29	11	6	46	opportunity, every coordinate of category VP; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.VP.all	333	27	19	379	cat.VP.serial plus cat.VP.none
+2026-12-14	P009	cat.AdjP.serial	326	11	9	346	opportunity, every coordinate of category AdjP; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.AdjP.none	58	21	13	92	opportunity, every coordinate of category AdjP; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.AdjP.all	384	32	22	438	cat.AdjP.serial plus cat.AdjP.none
+2026-12-14	P009	cat.PP.serial	60	0	1	61	opportunity, every coordinate of category PP; gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.PP.none	10	3	2	15	opportunity, every coordinate of category PP; gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.PP.all	70	3	3	76	cat.PP.serial plus cat.PP.none
+2026-12-14	P009	cat.other.serial	265	18	15	298	opportunity, every coordinate of category AdvP/DP/other/mixed (coordinates of different categories are mixed); gapped remnants count as clauses; nested coordinations resolved; serial (annotation count)
+2026-12-14	P009	cat.other.none	40	12	5	57	opportunity, every coordinate of category AdvP/DP/other/mixed (coordinates of different categories are mixed); gapped remnants count as clauses; nested coordinations resolved; none (annotation count)
+2026-12-14	P009	cat.other.all	305	30	20	355	cat.other.serial plus cat.other.none
+2026-12-14	P009	cat.nonclause.serial	5476	131	185	5792	opportunity, coordinates not all clauses, serial
+2026-12-14	P009	cat.nonclause.none	753	196	118	1067	opportunity, coordinates not all clauses, none
+2026-12-14	P009	cat.nonclause.all	6229	327	303	6859	cat.nonclause.serial plus cat.nonclause.none
+2026-12-14	P009	n3.serial	4288	123	148	4559	opportunity with three coordinates, serial (annotation count)
+2026-12-14	P009	n3.none	613	172	96	881	opportunity with three coordinates, none (annotation count)
+2026-12-14	P009	n3.all	4901	295	244	5440	n3.serial plus n3.none
+2026-12-14	P009	n4plus.serial	1642	40	64	1746	opportunity with four or more coordinates, serial (annotation count)
+2026-12-14	P009	n4plus.none	220	64	34	318	opportunity with four or more coordinates, none (annotation count)
+2026-12-14	P009	n4plus.all	1862	104	98	2064	n4plus.serial plus n4plus.none
+2026-12-14	P009	genre.EWT.answers.serial	0	34	0	34	opportunity in EWT documents of genre answers (metadata path or document prefix), serial
+2026-12-14	P009	genre.EWT.answers.none	0	32	0	32	opportunity in EWT documents of genre answers (metadata path or document prefix), none
+2026-12-14	P009	genre.EWT.answers.all	0	66	0	66	genre.EWT.answers serial plus none
+2026-12-14	P009	genre.EWT.email.serial	0	22	0	22	opportunity in EWT documents of genre email (metadata path or document prefix), serial
+2026-12-14	P009	genre.EWT.email.none	0	45	0	45	opportunity in EWT documents of genre email (metadata path or document prefix), none
+2026-12-14	P009	genre.EWT.email.all	0	67	0	67	genre.EWT.email serial plus none
+2026-12-14	P009	genre.EWT.newsgroup.serial	0	36	0	36	opportunity in EWT documents of genre newsgroup (metadata path or document prefix), serial
+2026-12-14	P009	genre.EWT.newsgroup.none	0	37	0	37	opportunity in EWT documents of genre newsgroup (metadata path or document prefix), none
+2026-12-14	P009	genre.EWT.newsgroup.all	0	73	0	73	genre.EWT.newsgroup serial plus none
+2026-12-14	P009	genre.EWT.reviews.serial	0	59	0	59	opportunity in EWT documents of genre reviews (metadata path or document prefix), serial
+2026-12-14	P009	genre.EWT.reviews.none	0	58	0	58	opportunity in EWT documents of genre reviews (metadata path or document prefix), none
+2026-12-14	P009	genre.EWT.reviews.all	0	117	0	117	genre.EWT.reviews serial plus none
+2026-12-14	P009	genre.EWT.weblog.serial	0	12	0	12	opportunity in EWT documents of genre weblog (metadata path or document prefix), serial
+2026-12-14	P009	genre.EWT.weblog.none	0	64	0	64	opportunity in EWT documents of genre weblog (metadata path or document prefix), none
+2026-12-14	P009	genre.EWT.weblog.all	0	76	0	76	genre.EWT.weblog serial plus none
+2026-12-14	P009	genre.GUM.academic.serial	0	0	21	21	opportunity in GUM documents of genre academic (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.academic.none	0	0	11	11	opportunity in GUM documents of genre academic (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.academic.all	0	0	32	32	genre.GUM.academic serial plus none
+2026-12-14	P009	genre.GUM.bio.serial	0	0	21	21	opportunity in GUM documents of genre bio (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.bio.none	0	0	12	12	opportunity in GUM documents of genre bio (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.bio.all	0	0	33	33	genre.GUM.bio serial plus none
+2026-12-14	P009	genre.GUM.conversation.serial	0	0	6	6	opportunity in GUM documents of genre conversation (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.conversation.none	0	0	0	0	opportunity in GUM documents of genre conversation (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.conversation.all	0	0	6	6	genre.GUM.conversation serial plus none
+2026-12-14	P009	genre.GUM.court.serial	0	0	5	5	opportunity in GUM documents of genre court (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.court.none	0	0	0	0	opportunity in GUM documents of genre court (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.court.all	0	0	5	5	genre.GUM.court serial plus none
+2026-12-14	P009	genre.GUM.essay.serial	0	0	19	19	opportunity in GUM documents of genre essay (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.essay.none	0	0	6	6	opportunity in GUM documents of genre essay (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.essay.all	0	0	25	25	genre.GUM.essay serial plus none
+2026-12-14	P009	genre.GUM.fiction.serial	0	0	9	9	opportunity in GUM documents of genre fiction (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.fiction.none	0	0	5	5	opportunity in GUM documents of genre fiction (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.fiction.all	0	0	14	14	genre.GUM.fiction serial plus none
+2026-12-14	P009	genre.GUM.interview.serial	0	0	9	9	opportunity in GUM documents of genre interview (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.interview.none	0	0	10	10	opportunity in GUM documents of genre interview (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.interview.all	0	0	19	19	genre.GUM.interview serial plus none
+2026-12-14	P009	genre.GUM.letter.serial	0	0	4	4	opportunity in GUM documents of genre letter (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.letter.none	0	0	5	5	opportunity in GUM documents of genre letter (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.letter.all	0	0	9	9	genre.GUM.letter serial plus none
+2026-12-14	P009	genre.GUM.news.serial	0	0	18	18	opportunity in GUM documents of genre news (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.news.none	0	0	12	12	opportunity in GUM documents of genre news (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.news.all	0	0	30	30	genre.GUM.news serial plus none
+2026-12-14	P009	genre.GUM.podcast.serial	0	0	1	1	opportunity in GUM documents of genre podcast (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.podcast.none	0	0	3	3	opportunity in GUM documents of genre podcast (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.podcast.all	0	0	4	4	genre.GUM.podcast serial plus none
+2026-12-14	P009	genre.GUM.speech.serial	0	0	14	14	opportunity in GUM documents of genre speech (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.speech.none	0	0	18	18	opportunity in GUM documents of genre speech (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.speech.all	0	0	32	32	genre.GUM.speech serial plus none
+2026-12-14	P009	genre.GUM.textbook.serial	0	0	39	39	opportunity in GUM documents of genre textbook (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.textbook.none	0	0	0	0	opportunity in GUM documents of genre textbook (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.textbook.all	0	0	39	39	genre.GUM.textbook serial plus none
+2026-12-14	P009	genre.GUM.vlog.serial	0	0	3	3	opportunity in GUM documents of genre vlog (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.vlog.none	0	0	1	1	opportunity in GUM documents of genre vlog (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.vlog.all	0	0	4	4	genre.GUM.vlog serial plus none
+2026-12-14	P009	genre.GUM.voyage.serial	0	0	18	18	opportunity in GUM documents of genre voyage (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.voyage.none	0	0	29	29	opportunity in GUM documents of genre voyage (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.voyage.all	0	0	47	47	genre.GUM.voyage serial plus none
+2026-12-14	P009	genre.GUM.whow.serial	0	0	25	25	opportunity in GUM documents of genre whow (metadata path or document prefix), serial
+2026-12-14	P009	genre.GUM.whow.none	0	0	18	18	opportunity in GUM documents of genre whow (metadata path or document prefix), none
+2026-12-14	P009	genre.GUM.whow.all	0	0	43	43	genre.GUM.whow serial plus none
+2026-12-14	P009	genre.OANC.fiction.eggan.serial	13	0	0	13	opportunity in OANC documents of genre fiction/eggan (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.fiction.eggan.none	18	0	0	18	opportunity in OANC documents of genre fiction/eggan (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.fiction.eggan.all	31	0	0	31	genre.OANC.fiction.eggan serial plus none
+2026-12-14	P009	genre.OANC.journal.slate.serial	555	0	0	555	opportunity in OANC documents of genre journal/slate (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.journal.slate.none	60	0	0	60	opportunity in OANC documents of genre journal/slate (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.journal.slate.all	615	0	0	615	genre.OANC.journal.slate serial plus none
+2026-12-14	P009	genre.OANC.journal.verbatim.serial	273	0	0	273	opportunity in OANC documents of genre journal/verbatim (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.journal.verbatim.none	21	0	0	21	opportunity in OANC documents of genre journal/verbatim (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.journal.verbatim.all	294	0	0	294	genre.OANC.journal.verbatim serial plus none
+2026-12-14	P009	genre.OANC.non-fiction.OUP.serial	878	0	0	878	opportunity in OANC documents of genre non-fiction/OUP (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.non-fiction.OUP.none	28	0	0	28	opportunity in OANC documents of genre non-fiction/OUP (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.non-fiction.OUP.all	906	0	0	906	genre.OANC.non-fiction.OUP serial plus none
+2026-12-14	P009	genre.OANC.technical.911report.serial	163	0	0	163	opportunity in OANC documents of genre technical/911report (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.technical.911report.none	4	0	0	4	opportunity in OANC documents of genre technical/911report (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.technical.911report.all	167	0	0	167	genre.OANC.technical.911report serial plus none
+2026-12-14	P009	genre.OANC.technical.biomed.serial	457	0	0	457	opportunity in OANC documents of genre technical/biomed (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.technical.biomed.none	353	0	0	353	opportunity in OANC documents of genre technical/biomed (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.technical.biomed.all	810	0	0	810	genre.OANC.technical.biomed serial plus none
+2026-12-14	P009	genre.OANC.technical.government.serial	872	0	0	872	opportunity in OANC documents of genre technical/government (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.technical.government.none	253	0	0	253	opportunity in OANC documents of genre technical/government (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.technical.government.all	1125	0	0	1125	genre.OANC.technical.government serial plus none
+2026-12-14	P009	genre.OANC.technical.plos.serial	737	0	0	737	opportunity in OANC documents of genre technical/plos (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.technical.plos.none	19	0	0	19	opportunity in OANC documents of genre technical/plos (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.technical.plos.all	756	0	0	756	genre.OANC.technical.plos serial plus none
+2026-12-14	P009	genre.OANC.travel-guides.berlitz.serial	1982	0	0	1982	opportunity in OANC documents of genre travel_guides/berlitz (metadata path or document prefix), serial
+2026-12-14	P009	genre.OANC.travel-guides.berlitz.none	77	0	0	77	opportunity in OANC documents of genre travel_guides/berlitz (metadata path or document prefix), none
+2026-12-14	P009	genre.OANC.travel-guides.berlitz.all	2059	0	0	2059	genre.OANC.travel-guides.berlitz serial plus none
+2026-12-14	P009	model.fam.2	2701	65	212	2978	opportunity in trees drafted by the fam.2 family, serial
+2026-12-14	P009	model.fam.2	370	69	130	569	opportunity in trees drafted by the fam.2 family, none
+2026-12-14	P009	model.fam.1	3229	98	0	3327	opportunity in trees drafted by the fam.1 family, serial
+2026-12-14	P009	model.fam.1	463	167	0	630	opportunity in trees drafted by the fam.1 family, none
+2026-12-14	P009	doc.multi	743	82	81	906	documents with two or more coordinations in the opportunity
+2026-12-14	P009	doc.all_serial	461	18	33	512	of doc.multi, every one has the comma
+2026-12-14	P009	doc.all_none	71	30	13	114	of doc.multi, none has the comma
+2026-12-14	P009	doc.mixed	211	34	35	280	of doc.multi, both variants occur
+2026-12-14	P009	doc.multi.tokens	5840	275	297	6412	opportunity coordinations in doc.multi documents
+2026-12-14	P009	sel.serial	30	0	0	30	opportunity in the 487 construction-selected OANC trees, serial
+2026-12-14	P009	sel.none	3	0	0	3	same, none
+2026-12-14	P009	nosel.serial	5900	163	212	6275	opportunity outside the 487 construction-selected trees, serial
+2026-12-14	P009	nosel.none	830	236	130	1196	same, none
+2026-12-14	P009	withforced.serial	5942	164	213	6319	opp.serial plus fo.forced.serial
+2026-12-14	P009	withforced.all	6778	400	343	7521	opp.all plus fo.forced
+2026-12-14	P009	probe.serial.hits	2926	86	137	3149	label-free list probe (X, Y, and Z with items of 1-4 words): hits
+2026-12-14	P009	probe.serial.covered	2577	57	100	2734	probe.serial hits whose coordinator is the final Marker of a counted coordination of 3+
+2026-12-14	P009	probe.serial.uncovered	349	29	37	415	probe.serial hits not covered
+2026-12-14	P009	probe.none.hits	2358	232	179	2769	label-free list probe (X, Y and Z with items of 1-4 words): hits
+2026-12-14	P009	probe.none.covered	342	102	60	504	probe.none hits whose coordinator is the final Marker of a counted coordination of 3+
+2026-12-14	P009	probe.none.uncovered	2016	130	119	2265	probe.none hits not covered
+2026-12-14	P009	probe.serial.read	81	8	11	100	uncovered probe.serial hits read (first by hash rank)
+2026-12-14	P009	probe.serial.miss	3	0	0	3	of probe.serial.read, verdict miss
+2026-12-14	P009	probe.serial.equivocal	16	1	0	17	of probe.serial.read, verdict equivocal
+2026-12-14	P009	probe.serial.not	62	7	11	80	of probe.serial.read, verdict not
+2026-12-14	P009	probe.none.read	92	3	5	100	uncovered probe.none hits read (first by hash rank)
+2026-12-14	P009	probe.none.miss	0	0	0	0	of probe.none.read, verdict miss
+2026-12-14	P009	probe.none.equivocal	1	0	0	1	of probe.none.read, verdict equivocal
+2026-12-14	P009	probe.none.not	91	3	5	99	of probe.none.read, verdict not
+2026-12-14	P009	probe.none4.read	39	1	0	40	uncovered probe.none4 hits read (first by hash rank)
+2026-12-14	P009	probe.none4.miss	0	0	0	0	of probe.none4.read, verdict miss
+2026-12-14	P009	probe.none4.equivocal	0	0	0	0	of probe.none4.read, verdict equivocal
+2026-12-14	P009	probe.none4.not	39	1	0	40	of probe.none4.read, verdict not
+2026-12-14	P009	probe.none_any.read	128	4	5	137	distinct uncovered no-comma probe hits read in either sample (probe.none.read and probe.none4.read overlap)
+2026-12-14	P009	probe.none_any.miss	0	0	0	0	of probe.none_any.read, verdict miss
+2026-12-14	P009	probe.ewt_serial.read	0	29	0	29	every uncovered EWT hit of probe.serial, read
+2026-12-14	P009	probe.ewt_serial.miss	0	0	0	0	of probe.ewt_serial.read, verdict miss
+2026-12-14	P009	probe.ewt_serial.equivocal	0	5	0	5	of probe.ewt_serial.read, verdict equivocal
+2026-12-14	P009	probe.ewt_serial.not	0	24	0	24	of probe.ewt_serial.read, verdict not
+2026-12-14	P009	probe.ewt_serial.read.fam.2	0	7	0	7	probe.ewt_serial.read in trees drafted by the fam.2 family
+2026-12-14	P009	probe.ewt_serial.read.fam.1	0	22	0	22	probe.ewt_serial.read in trees drafted by the fam.1 family
+2026-12-14	P009	probe.ewt_none.read	0	130	0	130	every uncovered EWT hit of probe.none, read
+2026-12-14	P009	probe.ewt_none.miss	0	0	0	0	of probe.ewt_none.read, verdict miss
+2026-12-14	P009	probe.ewt_none.equivocal	0	2	0	2	of probe.ewt_none.read, verdict equivocal
+2026-12-14	P009	probe.ewt_none.not	0	128	0	128	of probe.ewt_none.read, verdict not
+2026-12-14	P009	probe.ewt_none.read.fam.2	0	40	0	40	probe.ewt_none.read in trees drafted by the fam.2 family
+2026-12-14	P009	probe.ewt_none.read.fam.1	0	90	0	90	probe.ewt_none.read in trees drafted by the fam.1 family
+2026-12-14	P009	probe.ewt_any.read	0	159	0	159	probe.ewt_serial.read plus probe.ewt_none.read
+2026-12-14	P009	probe.ewt_any.miss	0	0	0	0	of probe.ewt_any.read, verdict miss
+2026-12-14	P009	bound.serial.unread	0	0	0	315	probe.serial.uncovered minus probe.serial.read (all sources; total only)
+2026-12-14	P009	bound.serial.extra	0	0	0	9	estimated further serial misses: probe.serial.miss / probe.serial.read x bound.serial.unread, rounded (total only)
+2026-12-14	P009	bound.serial.high	0	0	0	6314	opp.serial plus bound.serial.extra (total only)
+2026-12-14	P009	bound.all.high	0	0	0	7513	opp.all plus bound.serial.extra (total only)
+2026-12-14	P009	probe.none4.uncovered	517	26	27	570	probe.none uncovered hits with four or more items
+2026-12-14	P009	check.fo.earlier_none.read	15	11	2	28	tokens of fo.earlier_none read against their sentences
+2026-12-14	P009	check.fo.earlier_none.correct	13	11	2	26	of check.fo.earlier_none.read, judged correct
+2026-12-14	P009	check.fo.earlier_none.wrong	2	0	0	2	of check.fo.earlier_none.read, judged wrong
+2026-12-14	P009	check.fo.earlier_none.equivocal	0	0	0	0	of check.fo.earlier_none.read, judged equivocal
+2026-12-14	P009	check.fo.earlier_none.not-eligible	0	0	0	0	of check.fo.earlier_none.read, judged not-eligible
+2026-12-14	P009	check.fo.earlier_other.read	12	5	2	19	tokens of fo.earlier_other read against their sentences
+2026-12-14	P009	check.fo.earlier_other.correct	12	4	2	18	of check.fo.earlier_other.read, judged correct
+2026-12-14	P009	check.fo.earlier_other.wrong	0	1	0	1	of check.fo.earlier_other.read, judged wrong
+2026-12-14	P009	check.fo.earlier_other.equivocal	0	0	0	0	of check.fo.earlier_other.read, judged equivocal
+2026-12-14	P009	check.fo.earlier_other.not-eligible	0	0	0	0	of check.fo.earlier_other.read, judged not-eligible
+2026-12-14	P009	check.fo.earlier_semicolon.read	20	0	0	20	tokens of fo.earlier_semicolon read against their sentences
+2026-12-14	P009	check.fo.earlier_semicolon.correct	15	0	0	15	of check.fo.earlier_semicolon.read, judged correct
+2026-12-14	P009	check.fo.earlier_semicolon.wrong	0	0	0	0	of check.fo.earlier_semicolon.read, judged wrong
+2026-12-14	P009	check.fo.earlier_semicolon.equivocal	0	0	0	0	of check.fo.earlier_semicolon.read, judged equivocal
+2026-12-14	P009	check.fo.earlier_semicolon.not-eligible	5	0	0	5	of check.fo.earlier_semicolon.read, judged not-eligible
+2026-12-14	P009	check.fo.final_other.read	10	1	0	11	tokens of fo.final_other read against their sentences
+2026-12-14	P009	check.fo.final_other.correct	10	1	0	11	of check.fo.final_other.read, judged correct
+2026-12-14	P009	check.fo.final_other.wrong	0	0	0	0	of check.fo.final_other.read, judged wrong
+2026-12-14	P009	check.fo.final_other.equivocal	0	0	0	0	of check.fo.final_other.read, judged equivocal
+2026-12-14	P009	check.fo.final_other.not-eligible	0	0	0	0	of check.fo.final_other.read, judged not-eligible
+2026-12-14	P009	check.fo.final_semicolon.read	1	0	0	1	tokens of fo.final_semicolon read against their sentences
+2026-12-14	P009	check.fo.final_semicolon.correct	1	0	0	1	of check.fo.final_semicolon.read, judged correct
+2026-12-14	P009	check.fo.final_semicolon.wrong	0	0	0	0	of check.fo.final_semicolon.read, judged wrong
+2026-12-14	P009	check.fo.final_semicolon.equivocal	0	0	0	0	of check.fo.final_semicolon.read, judged equivocal
+2026-12-14	P009	check.fo.final_semicolon.not-eligible	0	0	0	0	of check.fo.final_semicolon.read, judged not-eligible
+2026-12-14	P009	check.fo.forced.none.read	3	0	0	3	tokens of fo.forced.none read against their sentences
+2026-12-14	P009	check.fo.forced.none.correct	1	0	0	1	of check.fo.forced.none.read, judged correct
+2026-12-14	P009	check.fo.forced.none.wrong	0	0	0	0	of check.fo.forced.none.read, judged wrong
+2026-12-14	P009	check.fo.forced.none.equivocal	2	0	0	2	of check.fo.forced.none.read, judged equivocal
+2026-12-14	P009	check.fo.forced.none.not-eligible	0	0	0	0	of check.fo.forced.none.read, judged not-eligible
+2026-12-14	P009	check.fo.forced.serial.read	12	1	1	14	tokens of fo.forced.serial read against their sentences
+2026-12-14	P009	check.fo.forced.serial.correct	12	1	1	14	of check.fo.forced.serial.read, judged correct
+2026-12-14	P009	check.fo.forced.serial.wrong	0	0	0	0	of check.fo.forced.serial.read, judged wrong
+2026-12-14	P009	check.fo.forced.serial.equivocal	0	0	0	0	of check.fo.forced.serial.read, judged equivocal
+2026-12-14	P009	check.fo.forced.serial.not-eligible	0	0	0	0	of check.fo.forced.serial.read, judged not-eligible
+2026-12-14	P009	check.fo.intervening.read	1	0	0	1	tokens of fo.intervening read against their sentences
+2026-12-14	P009	check.fo.intervening.correct	1	0	0	1	of check.fo.intervening.read, judged correct
+2026-12-14	P009	check.fo.intervening.wrong	0	0	0	0	of check.fo.intervening.read, judged wrong
+2026-12-14	P009	check.fo.intervening.equivocal	0	0	0	0	of check.fo.intervening.read, judged equivocal
+2026-12-14	P009	check.fo.intervening.not-eligible	0	0	0	0	of check.fo.intervening.read, judged not-eligible
+2026-12-14	P009	check.full.opp.none.GUM.read	0	0	133	133	tokens of full.opp.none.GUM read against their sentences
+2026-12-14	P009	check.full.opp.none.GUM.correct	0	0	128	128	of check.full.opp.none.GUM.read, judged correct
+2026-12-14	P009	check.full.opp.none.GUM.wrong	0	0	0	0	of check.full.opp.none.GUM.read, judged wrong
+2026-12-14	P009	check.full.opp.none.GUM.equivocal	0	0	2	2	of check.full.opp.none.GUM.read, judged equivocal
+2026-12-14	P009	check.full.opp.none.GUM.not-eligible	0	0	3	3	of check.full.opp.none.GUM.read, judged not-eligible
+2026-12-14	P009	check.full.opp.serial.GUM.read	0	0	220	220	tokens of full.opp.serial.GUM read against their sentences
+2026-12-14	P009	check.full.opp.serial.GUM.correct	0	0	204	204	of check.full.opp.serial.GUM.read, judged correct
+2026-12-14	P009	check.full.opp.serial.GUM.wrong	0	0	0	0	of check.full.opp.serial.GUM.read, judged wrong
+2026-12-14	P009	check.full.opp.serial.GUM.equivocal	0	0	8	8	of check.full.opp.serial.GUM.read, judged equivocal
+2026-12-14	P009	check.full.opp.serial.GUM.not-eligible	0	0	8	8	of check.full.opp.serial.GUM.read, judged not-eligible
+2026-12-14	P009	check.genre.biomed.read	20	0	0	20	tokens of genre.biomed read against their sentences
+2026-12-14	P009	check.genre.biomed.correct	20	0	0	20	of check.genre.biomed.read, judged correct
+2026-12-14	P009	check.genre.biomed.wrong	0	0	0	0	of check.genre.biomed.read, judged wrong
+2026-12-14	P009	check.genre.biomed.equivocal	0	0	0	0	of check.genre.biomed.read, judged equivocal
+2026-12-14	P009	check.genre.biomed.not-eligible	0	0	0	0	of check.genre.biomed.read, judged not-eligible
+2026-12-14	P009	check.genre.weblog.read	0	20	0	20	tokens of genre.weblog read against their sentences
+2026-12-14	P009	check.genre.weblog.correct	0	20	0	20	of check.genre.weblog.read, judged correct
+2026-12-14	P009	check.genre.weblog.wrong	0	0	0	0	of check.genre.weblog.read, judged wrong
+2026-12-14	P009	check.genre.weblog.equivocal	0	0	0	0	of check.genre.weblog.read, judged equivocal
+2026-12-14	P009	check.genre.weblog.not-eligible	0	0	0	0	of check.genre.weblog.read, judged not-eligible
+2026-12-14	P009	check.mark.asyndetic.read	18	1	1	20	tokens of mark.asyndetic read against their sentences
+2026-12-14	P009	check.mark.asyndetic.correct	10	1	0	11	of check.mark.asyndetic.read, judged correct
+2026-12-14	P009	check.mark.asyndetic.wrong	0	0	0	0	of check.mark.asyndetic.read, judged wrong
+2026-12-14	P009	check.mark.asyndetic.equivocal	1	0	1	2	of check.mark.asyndetic.read, judged equivocal
+2026-12-14	P009	check.mark.asyndetic.not-eligible	7	0	0	7	of check.mark.asyndetic.read, judged not-eligible
+2026-12-14	P009	check.mark.other.read	13	3	4	20	tokens of mark.other read against their sentences
+2026-12-14	P009	check.mark.other.correct	3	1	1	5	of check.mark.other.read, judged correct
+2026-12-14	P009	check.mark.other.wrong	1	0	0	1	of check.mark.other.read, judged wrong
+2026-12-14	P009	check.mark.other.equivocal	4	0	1	5	of check.mark.other.read, judged equivocal
+2026-12-14	P009	check.mark.other.not-eligible	5	2	2	9	of check.mark.other.read, judged not-eligible
+2026-12-14	P009	check.mark.repeated.read	10	4	6	20	tokens of mark.repeated read against their sentences
+2026-12-14	P009	check.mark.repeated.correct	7	2	5	14	of check.mark.repeated.read, judged correct
+2026-12-14	P009	check.mark.repeated.wrong	0	0	0	0	of check.mark.repeated.read, judged wrong
+2026-12-14	P009	check.mark.repeated.equivocal	2	0	0	2	of check.mark.repeated.read, judged equivocal
+2026-12-14	P009	check.mark.repeated.not-eligible	1	2	1	4	of check.mark.repeated.read, judged not-eligible
+2026-12-14	P009	check.opp.none.read	20	20	20	60	tokens of opp.none read against their sentences
+2026-12-14	P009	check.opp.none.correct	20	20	19	59	of check.opp.none.read, judged correct
+2026-12-14	P009	check.opp.none.wrong	0	0	0	0	of check.opp.none.read, judged wrong
+2026-12-14	P009	check.opp.none.equivocal	0	0	0	0	of check.opp.none.read, judged equivocal
+2026-12-14	P009	check.opp.none.not-eligible	0	0	1	1	of check.opp.none.read, judged not-eligible
+2026-12-14	P009	check.opp.serial.read	20	20	20	60	tokens of opp.serial read against their sentences
+2026-12-14	P009	check.opp.serial.correct	20	20	18	58	of check.opp.serial.read, judged correct
+2026-12-14	P009	check.opp.serial.wrong	0	0	0	0	of check.opp.serial.read, judged wrong
+2026-12-14	P009	check.opp.serial.equivocal	0	0	2	2	of check.opp.serial.read, judged equivocal
+2026-12-14	P009	check.opp.serial.not-eligible	0	0	0	0	of check.opp.serial.read, judged not-eligible
+2026-12-14	P009	check.full.opp.GUM.read	0	0	353	353	check.full.opp.serial.GUM.read plus check.full.opp.none.GUM.read: GUM's annotated opportunity read in full
+2026-12-14	P009	check.full.opp.GUM.equivocal	0	0	10	10	of check.full.opp.GUM.read, judged equivocal
+2026-12-14	P009	check.full.opp.GUM.not-eligible	0	0	11	11	of check.full.opp.GUM.read, judged not-eligible
+2026-12-14	P009	check.opp.all.read	40	40	40	120	check.opp.serial.read plus check.opp.none.read
+2026-12-14	P009	check.opp.all.correct	40	40	37	117	check.opp.serial.correct plus check.opp.none.correct
+2026-12-14	P009	check.opp.all.notcorrect	0	0	3	3	opportunity tokens read and judged equivocal or not eligible
+2026-12-14	P009	src.OANC.opp.all	6763	0	0	6763	opp.all in the OANC alone: its OANC column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.EWT.opp.all	0	399	0	399	opp.all in the EWT alone: its EWT column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.GUM.opp.all	0	0	342	342	opp.all in the GUM alone: its GUM column copied so that the total column holds it (derived from opp.all; no recount)
+2026-12-14	P009	src.OANC.opp.serial	5930	0	0	5930	opp.serial in the OANC alone: its OANC column copied so that the total column holds it (derived from opp.serial; no recount)
+2026-12-14	P009	src.EWT.opp.serial	0	163	0	163	opp.serial in the EWT alone: its EWT column copied so that the total column holds it (derived from opp.serial; no recount)
+2026-12-14	P009	src.GUM.opp.serial	0	0	212	212	opp.serial in the GUM alone: its GUM column copied so that the total column holds it (derived from opp.serial; no recount)

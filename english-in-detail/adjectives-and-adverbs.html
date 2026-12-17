@@ -142,6 +142,9 @@ table{font-variant-numeric:lining-nums tabular-nums}
 @media screen and (max-width:600px){
  main table{font-size:.84em}
  main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
  .valency-table table,.valency-table tbody{display:block}
  .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .valency-table colgroup{display:none}
@@ -605,77 +608,88 @@ Some complement frames and the source of their licensing
 <summary>
 AdjPs with and without a complement, by function, in the treebank of 14 December 2026
 </summary>
-<table>
+<p>AdjPs by function, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 19%">
-<col style="width: 17%">
-<col style="width: 30%">
-<col style="width: 9%">
-<col style="width: 22%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Function of the AdjP</th>
+<th style="text-align: right;">AdjPs</th>
+<th style="text-align: right;">P(function)</th>
 <th style="text-align: right;">With a complement</th>
-<th style="text-align: right;">Share of AdjPs with a complement</th>
-<th style="text-align: right;">All AdjPs</th>
-<th style="text-align: right;">Share with a complement</th>
+<th style="text-align: right;">P(complement | function)</th>
+<th style="text-align: right;">P(function | complement)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">Attributive, before a noun</td>
-<td style="text-align: right;">at least 14</td>
-<td style="text-align: right;">0.1%</td>
 <td style="text-align: right;">136,102</td>
+<td style="text-align: right;">82%</td>
+<td style="text-align: right;">at least 14</td>
 <td style="text-align: right;">1 in 10,000</td>
+<td style="text-align: right;">0.1%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Postpositive, after a noun</td>
-<td style="text-align: right;">1,614</td>
-<td style="text-align: right;">15%</td>
 <td style="text-align: right;">2,084</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">1,614</td>
 <td style="text-align: right;">77%</td>
+<td style="text-align: right;">15%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Postpositive, after a pronoun or fused head</td>
-<td style="text-align: right;">101</td>
-<td style="text-align: right;">0.9%</td>
 <td style="text-align: right;">370</td>
+<td style="text-align: right;">0.2%</td>
+<td style="text-align: right;">101</td>
 <td style="text-align: right;">27%</td>
+<td style="text-align: right;">0.9%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Predicative</td>
-<td style="text-align: right;">7,872</td>
-<td style="text-align: right;">71%</td>
 <td style="text-align: right;">20,736</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">7,872</td>
 <td style="text-align: right;">38%</td>
+<td style="text-align: right;">71%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Supplement</td>
-<td style="text-align: right;">967</td>
-<td style="text-align: right;">9%</td>
 <td style="text-align: right;">1,820</td>
+<td style="text-align: right;">1.1%</td>
+<td style="text-align: right;">967</td>
 <td style="text-align: right;">53%</td>
+<td style="text-align: right;">9%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Other</td>
-<td style="text-align: right;">462</td>
-<td style="text-align: right;">4%</td>
 <td style="text-align: right;">5,000</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">462</td>
 <td style="text-align: right;">9%</td>
+<td style="text-align: right;">4%</td>
 </tr>
 <tr>
 <td style="text-align: left;">All</td>
-<td style="text-align: right;">11,030</td>
-<td style="text-align: right;"></td>
 <td style="text-align: right;">166,112</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">11,030</td>
 <td style="text-align: right;">7%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Hyphenated forms before a noun, such as <em>hard-to-reach</em>, outside the totals</td>
-<td style="text-align: right;">at least 21</td>
 <td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">at least 21</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 </tr>
@@ -908,117 +922,137 @@ Two tests for an adjective with a noun
 <summary>
 Adverbs with and without -ly where both forms are possible, in the treebank of 14 December 2026
 </summary>
-<table>
+<p>By pair, over all three sources:</p>
+<table style="width:99%;">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 23%">
-<col style="width: 18%">
-<col style="width: 35%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Pair and use</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">P(pair)</th>
 <th style="text-align: right;">Without <em>-ly</em></th>
-<th style="text-align: right;">With <em>-ly</em></th>
-<th style="text-align: right;">Share without <em>-ly</em></th>
+<th style="text-align: right;">P(without <em>-ly</em> | pair)</th>
+<th style="text-align: right;">P(pair | without <em>-ly</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><em>real/really</em> before an adjective or adverb</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">42%</td>
 <td style="text-align: right;">at least 4</td>
-<td style="text-align: right;">135</td>
 <td style="text-align: right;">4 of 139</td>
+<td style="text-align: right;">4 of 19</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>quick/quickly</em> after the verb</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">27%</td>
 <td style="text-align: right;">at least 7</td>
-<td style="text-align: right;">81</td>
 <td style="text-align: right;">7 of 88</td>
+<td style="text-align: right;">7 of 19</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>slow/slowly</em> after the verb</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">10%</td>
 <td style="text-align: right;">at least 4</td>
-<td style="text-align: right;">28</td>
 <td style="text-align: right;">4 of 32</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>loud/loudly</em> after the verb</td>
-<td style="text-align: right;">at least 2</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">2 of 9</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>easy/easily</em> after the verb</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: right;">0 of 21</td>
-</tr>
-<tr>
-<td style="text-align: left;"><em>direct/directly</em> after a verb, with literal movement or transfer</td>
-<td style="text-align: right;">at least 2</td>
-<td style="text-align: right;">38</td>
-<td style="text-align: right;">2 of 40</td>
-</tr>
-<tr>
-<td style="text-align: left;">All</td>
-<td style="text-align: right;">at least 19</td>
-<td style="text-align: right;">310</td>
-<td style="text-align: right;">6%</td>
-</tr>
-<tr>
-<td style="text-align: left;">OANC</td>
-<td style="text-align: right;">at least 5</td>
-<td style="text-align: right;">166</td>
-<td style="text-align: right;">5 of 171</td>
-</tr>
-<tr>
-<td style="text-align: left;">EWT</td>
-<td style="text-align: right;">at least 8</td>
-<td style="text-align: right;">74</td>
-<td style="text-align: right;">8 of 82</td>
-</tr>
-<tr>
-<td style="text-align: left;">GUM</td>
-<td style="text-align: right;">at least 6</td>
-<td style="text-align: right;">70</td>
-<td style="text-align: right;">6 of 76</td>
+<td style="text-align: right;">4 of 19</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>slow/slowly</em> with a verb of motion, included above</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">9</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">at least 4</td>
 <td style="text-align: right;">4 of 13</td>
+<td style="text-align: right;">4 of 19</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>loud/loudly</em> after the verb</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9 of 329</td>
+<td style="text-align: right;">at least 2</td>
+<td style="text-align: right;">2 of 9</td>
+<td style="text-align: right;">2 of 19</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>easy/easily</em> after the verb</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 21</td>
+<td style="text-align: right;">0 of 19</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>direct/directly</em> after a verb, with literal movement or transfer</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">at least 2</td>
+<td style="text-align: right;">2 of 40</td>
+<td style="text-align: right;">2 of 19</td>
+</tr>
+<tr>
+<td style="text-align: left;">The five pairs after the verb</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">58%</td>
+<td style="text-align: right;">at least 15</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">15 of 19</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">329</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">at least 19</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">100%</td>
 </tr>
 <tr>
 <td style="text-align: left;">Comparatives after the verb, such as <em>slower</em> and <em>more slowly</em>, outside the totals</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">26</td>
 <td style="text-align: right;">7 of 33</td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>bad/badly</em> and <em>different/differently</em> after the verb, outside the totals</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;"></td>
 <td style="text-align: right;">3</td>
-<td style="text-align: right;">32</td>
 <td style="text-align: right;">3 of 35</td>
+<td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;">The five pairs other than <em>real/really</em>, before the verb or an adjective, outside the totals</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">305</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 305</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>really</em> modifying a verb, clause, or phrase, outside the totals</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">379</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 of 379</td>
 <td style="text-align: right;"></td>
 </tr>
 </tbody>
 </table>
 <p>A token is one use of an adverb from six pairs, where this book or CGEL lets the two forms alternate: <em>real</em> or <em>really</em> before an adjective or adverb, and the others after the verb (<a href="https://doi.org/10.1017/9781316423530.007">Pullum and Huddleston 2002, ch.&nbsp;6, §5.2</a>; <a href="https://doi.org/10.1017/9781316423530.019">Palmer, Huddleston and Pullum 2002, ch.&nbsp;18, §3.2</a>). <em>Direct</em> counts only with literal movement or transfer. Left out are 92 other uses, such as <em>demonstrated directly</em>, and 36 boundary cases, such as <em>the sacred way led directly to the Sanctuary</em> and <em>look directly at her</em>; counting those 36 gives 5%. A repetition (<em>really really good</em>) counts once.</p>
-<p>The bare forms were found in the sentence text, since the trees label 4 of the 19 as adjectives (<em>going kinda slow</em>). All 483 bare tokens outside two contexts were read; samples of the rest, before a noun or after a linking verb, found none, so the bare counts are lower bounds. Left out are <em>go easy on</em>, <em>rest easy</em>, <em>out loud</em>, and the undecidable <em>set a course direct for Manhattan</em>. The <em>-ly</em> counts are annotation counts. Every post-verbal <em>directly</em> and <em>slowly</em> was read, and up to 20 per other cell; 17 of 19 <em>really</em> were degree modifiers.</p>
+<p>The bare forms were found in the sentence text, since the trees label 4 of the 19 as adjectives (<em>going kinda slow</em>). All 483 bare tokens outside two contexts were read; samples of the rest, before a noun or after a linking verb, found none, so the bare counts are lower bounds. Left out are <em>go easy on</em>, <em>rest easy</em>, <em>out loud</em>, and the undecidable <em>set a course direct for Manhattan</em>. The <em>-ly</em> forms among the tokens are annotation counts. Every post-verbal <em>directly</em> and <em>slowly</em> was read, and up to 20 per other cell; 17 of 19 <em>really</em> were degree modifiers.</p>
 <p>No bare form of the six pairs precedes the verb, apart from the undecidable <em>slow evolving proteins</em>, and bare <em>real</em> doesn’t modify verbs. As CGEL notes (ch.&nbsp;18, §3.2), comparatives take the bare form more readily: 7 of 33, as in <em>governments around the world breathed easier</em>, against 9% of 150 for the plain forms of the same four pairs. <em>Bad</em> and <em>different</em> are left out because CGEL’s lists of adverbs without <em>-ly</em> (ch.&nbsp;6, §5.2; ch.&nbsp;18, §3.2) don’t include them, though <em>treat them bad</em> occurs.</p>
+<p>By source, at least 5 of 171 tokens lack <em>-ly</em> in OANC, against at least 8 of 82 in EWT and 6 of 76 in GUM. The tokens without <em>-ly</em> in each pair are too few to split by source.</p>
 <p>The trees are 93,975 sentences from the Open American National Corpus (OANC), the UD English Web Treebank (EWT), and the Georgetown University Multilayer Corpus (GUM), annotated by language models and almost all unreviewed, so the shares describe this annotated sample.</p>
 <p><a href="corpus/counts-adjectives-and-adverbs-2026-12-14.tsv">Treebank counts</a> · <a href="corpus/checked-adjectives-and-adverbs-2026-12-14.tsv">Checked examples</a></p>
 </details>

@@ -447,6 +447,24 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P067	check.p66.insitu.all.notcorrect	2	0	0	2	check.p66.insitu.all.n less check.p66.insitu.all.correct
 2026-12-14	P067	check.basic.noqall.notcorrect	62	56	24	142	check.basic.noqall.n less check.basic.noqall.correct
 2026-12-14	P067	trees	77833	9243	6899	93975	trees in the cache (tb.trees())
+2026-12-14	P067	src.OANC.decl	83122	0	0	83122	type.decl in OANC only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.OANC.basic	673	0	0	673	type.basic in OANC only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.OANC.const	852	0	0	852	type.const in OANC only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.OANC.imp	3071	0	0	3071	type.imp in OANC only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.OANC.excl	10	0	0	10	type.excl in OANC only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.OANC.all	87728	0	0	87728	type.all in OANC only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.decl	0	9183	0	9183	type.decl in EWT only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.basic	0	360	0	360	type.basic in EWT only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.const	0	209	0	209	type.const in EWT only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.imp	0	942	0	942	type.imp in EWT only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.excl	0	0	0	0	type.excl in EWT only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.EWT.all	0	10694	0	10694	type.all in EWT only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.decl	0	0	7223	7223	type.decl in GUM only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.basic	0	0	174	174	type.basic in GUM only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.const	0	0	176	176	type.const in GUM only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.imp	0	0	656	656	type.imp in GUM only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.excl	0	0	1	1	type.excl in GUM only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-14	P067	src.GUM.all	0	0	8230	8230	type.all in GUM only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
 2026-12-14	P069	trees	77833	9243	6899	93975	trees in the cache (93,975: OANC 77,833, EWT 9,243, GUM 6,899)
 2026-12-14	P069	univ.basic	673	360	174	1207	P067 universe, final type basic (join: P067 type.basic)
 2026-12-14	P069	univ.all	1525	569	350	2444	P067's interrogative main clauses (type.basic + type.const)
@@ -627,3 +645,4 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P069	check.emb.inv.sub.read.notcorrect	0	0	0	0	check.emb.inv.sub.read.n less check.emb.inv.sub.read.correct
 2026-12-14	P069	check.dohave.all.read.notcorrect	0	0	0	0	check.dohave.all.read.n less check.dohave.all.read.correct
 2026-12-14	P069	check.emb.inv.notsub.read.notcorrect	5	1	7	13	check.emb.inv.notsub.read.n less check.emb.inv.notsub.read.correct
+2026-12-14	P069	v.uninv.const	0	4	1	5	subject first, constituent interrogatives in the opportunity: v.uninv_lex.const + v.uninv_aux.const (added for the four-probabilities retrofit; equals op.const less the other seven verb cells, and v.uninv.all less v.uninv.basic)

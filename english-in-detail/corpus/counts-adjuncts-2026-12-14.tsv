@@ -351,3 +351,6 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P048	withsup.Other	783	253	617	1653	sensitivity: adjuncts plus supplements in a VP or clause, row Other
 2026-12-14	P048	withsup.PP	60656	6187	5171	72014	sensitivity: adjuncts plus supplements in a VP or clause, row PP
 2026-12-14	P048	withsup.all	113068	12631	10933	136632	sensitivity: adjuncts plus supplements in a VP or clause, all rows
+2026-12-14	P048	dep.plus	718	53	47	818	dependents annotated PP+, NP+, AdjP+, or ClauseAnalogue (sum of those four dep.ann cells); retrofit cell, four/extend_counts.py
+2026-12-14	P048	dep.othercat	127050	10164	7105	144319	dependents of all other categories: dep.all less dep.ch4.PP, dep.ch4.AdvP, dep.ann of Clause, NP, Coordination, DP, AdjP, and dep.plus; equals the sum of the remaining dep.ann cells (Nom, Clause_rel, VP, IntP, PP_strand, AdvP+, and mixed labels); retrofit cell, four/extend_counts.py
+2026-12-14	P048	adj.othercat	0	0	0	0	adjuncts counted in the other categories: adj.all less the eight adjunct rows (IntP and stranded-PP adjuncts were moved to the AdvP and PP rows, relative clauses read and excluded); retrofit cell, four/extend_counts.py

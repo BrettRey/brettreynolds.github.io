@@ -1,0 +1,1073 @@
+snapshot	pattern	cell	OANC	EWT	GUM	total	definition
+2026-12-14	P053	all.adj.VP	40703	4472	3430	48605	all PPs: adjunct in a VP (Mod with a VP parent)
+2026-12-14	P053	all.adj.all	59202	6079	4829	70110	all PPs as adjuncts in a VP or clause
+2026-12-14	P053	all.adj.clause	18499	1607	1399	21505	all PPs: adjunct in a clause (Mod with a Clause or Clause_rel parent)
+2026-12-14	P053	all.comp.AdjP	7742	669	498	8909	all PPs: complement in an AdjP
+2026-12-14	P053	all.comp.PP	5053	554	437	6044	all PPs: complement in a PP (PP parent, including AdvPs relabelled as PPs, as in together with)
+2026-12-14	P053	all.comp.VP	44474	5083	3394	52951	all PPs: complement in a VP (Comp, Comp_ind or Particle with a VP parent; not as-PPs moved to predicative)
+2026-12-14	P053	all.comp.VPpred	50028	5639	3986	59653	all PPs: complement in a VP, predicative complements included (all.comp.VP + all.pred.VP)
+2026-12-14	P053	all.comp.nom	67352	3826	3576	74754	all PPs: complement in a nominal or NP (Comp with a Nom or NP parent)
+2026-12-14	P053	all.dep	228815	19896	16100	264811	dependent PPs (CH4R dep.PP: category PP with a parent and a function other than Head, plus AdvPs relabelled as PPs in shared/advp-to-pp.tsv); equals ../CH4R/counts.tsv dep.PP (asserted)
+2026-12-14	P053	all.mod.nom	26178	2150	1591	29919	all PPs: modifier in a nominal or NP (Mod with a Nom or NP parent)
+2026-12-14	P053	all.notwith	217474	18867	15384	251725	dependent PPs not headed by with (all.dep less with.dep less with.whatwith)
+2026-12-14	P053	all.other	5463	500	443	6406	all PPs: other functions and attachments (modifier in AdjP/PP/AdvP/DP, complement in AdvP/DP, determiner, subject, object, remnant parents (held R6/R11), parentless coordinations, unlinked fronted phrases)
+2026-12-14	P053	all.out.strand	473	190	122	785	stranded PPs (category PP_strand) with a parent, outside the base of dependent PPs
+2026-12-14	P053	all.pred.VP	5554	556	592	6702	all PPs: predicative complement in a VP (PredComp, and as-PPs selected in a VP per an editorial decision of 15 Dec)
+2026-12-14	P053	all.relabelled	2194	310	408	2912	of all.dep, AdvPs counted as PPs (shared/advp-to-pp.tsv decision pp)
+2026-12-14	P053	all.supp	7797	479	740	9016	all PPs: supplement (any anchor)
+2026-12-14	P053	all.vp.compadj	85177	9555	6824	101556	all PPs in a VP as complement or adjunct (all.comp.VP + all.adj.VP)
+2026-12-14	P053	base.trees	77833	9243	6899	93975	trees in the cache (margins/trees.tsv)
+2026-12-14	P053	bound.with.adj.VP.hi	2049	239	191	2479	with.adj.VP if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.adj.VP.lo	2071	239	197	2507	with.adj.VP after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.adj.clause.hi	403	37	36	476	with.adj.clause if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.adj.clause.lo	403	37	36	476	with.adj.clause after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.comp.AdjP.hi	544	83	22	649	with.comp.AdjP if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.comp.AdjP.lo	544	83	22	649	with.comp.AdjP after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.comp.PP.hi	313	25	15	353	with.comp.PP if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.comp.PP.lo	313	25	15	353	with.comp.PP after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.comp.VP.hi	3918	328	234	4480	with.comp.VP if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.comp.VP.lo	3893	328	228	4449	with.comp.VP after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.comp.VPpred.hi	3952	331	243	4526	bound.with.comp.VP.hi + bound.with.pred.VP.hi
+2026-12-14	P053	bound.with.comp.VPpred.lo	3927	331	237	4495	bound.with.comp.VP.lo + bound.with.pred.VP.lo
+2026-12-14	P053	bound.with.comp.nom.hi	1250	150	54	1454	with.comp.nom if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.comp.nom.lo	1227	146	54	1427	with.comp.nom after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.mod.nom.hi	2109	125	97	2331	with.mod.nom if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.mod.nom.lo	2132	129	97	2358	with.mod.nom after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.other.hi	54	9	5	68	with.other if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.other.lo	55	9	5	69	with.other after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.pred.VP.hi	34	3	9	46	with.pred.VP if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.pred.VP.lo	34	3	9	46	with.pred.VP after moving the read sel misses to the book's row
+2026-12-14	P053	bound.with.supp.hi	663	30	53	746	with.supp if every unread sel candidate were also a complement
+2026-12-14	P053	bound.with.supp.lo	665	30	53	748	with.supp after moving the read sel misses to the book's row
+2026-12-14	P053	check.all.adj.VP.correct	17	0	1	18	of check.all.adj.VP.read, judged correct
+2026-12-14	P053	check.all.adj.VP.equivocal	2	0	0	2	of check.all.adj.VP.read, judged equivocal
+2026-12-14	P053	check.all.adj.VP.not-eligible	0	0	0	0	of check.all.adj.VP.read, judged not-eligible
+2026-12-14	P053	check.all.adj.VP.read	19	0	1	20	tokens of all.adj.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.adj.VP.wrong	0	0	0	0	of check.all.adj.VP.read, judged wrong
+2026-12-14	P053	check.all.adj.clause.correct	15	1	4	20	of check.all.adj.clause.read, judged correct
+2026-12-14	P053	check.all.adj.clause.equivocal	0	0	0	0	of check.all.adj.clause.read, judged equivocal
+2026-12-14	P053	check.all.adj.clause.not-eligible	0	0	0	0	of check.all.adj.clause.read, judged not-eligible
+2026-12-14	P053	check.all.adj.clause.read	15	1	4	20	tokens of all.adj.clause read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.adj.clause.wrong	0	0	0	0	of check.all.adj.clause.read, judged wrong
+2026-12-14	P053	check.all.comp.AdjP.correct	13	0	2	15	of check.all.comp.AdjP.read, judged correct
+2026-12-14	P053	check.all.comp.AdjP.equivocal	4	0	0	4	of check.all.comp.AdjP.read, judged equivocal
+2026-12-14	P053	check.all.comp.AdjP.not-eligible	0	0	0	0	of check.all.comp.AdjP.read, judged not-eligible
+2026-12-14	P053	check.all.comp.AdjP.read	18	0	2	20	tokens of all.comp.AdjP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.comp.AdjP.wrong	1	0	0	1	of check.all.comp.AdjP.read, judged wrong
+2026-12-14	P053	check.all.comp.PP.correct	15	0	1	16	of check.all.comp.PP.read, judged correct
+2026-12-14	P053	check.all.comp.PP.equivocal	3	1	0	4	of check.all.comp.PP.read, judged equivocal
+2026-12-14	P053	check.all.comp.PP.not-eligible	0	0	0	0	of check.all.comp.PP.read, judged not-eligible
+2026-12-14	P053	check.all.comp.PP.read	18	1	1	20	tokens of all.comp.PP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.comp.PP.wrong	0	0	0	0	of check.all.comp.PP.read, judged wrong
+2026-12-14	P053	check.all.comp.VP.correct	19	0	0	19	of check.all.comp.VP.read, judged correct
+2026-12-14	P053	check.all.comp.VP.equivocal	0	1	0	1	of check.all.comp.VP.read, judged equivocal
+2026-12-14	P053	check.all.comp.VP.not-eligible	0	0	0	0	of check.all.comp.VP.read, judged not-eligible
+2026-12-14	P053	check.all.comp.VP.read	19	1	0	20	tokens of all.comp.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.comp.VP.wrong	0	0	0	0	of check.all.comp.VP.read, judged wrong
+2026-12-14	P053	check.all.comp.nom.correct	14	3	1	18	of check.all.comp.nom.read, judged correct
+2026-12-14	P053	check.all.comp.nom.equivocal	1	1	0	2	of check.all.comp.nom.read, judged equivocal
+2026-12-14	P053	check.all.comp.nom.not-eligible	0	0	0	0	of check.all.comp.nom.read, judged not-eligible
+2026-12-14	P053	check.all.comp.nom.read	15	4	1	20	tokens of all.comp.nom read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.comp.nom.wrong	0	0	0	0	of check.all.comp.nom.read, judged wrong
+2026-12-14	P053	check.all.mod.nom.correct	15	0	2	17	of check.all.mod.nom.read, judged correct
+2026-12-14	P053	check.all.mod.nom.equivocal	3	0	0	3	of check.all.mod.nom.read, judged equivocal
+2026-12-14	P053	check.all.mod.nom.not-eligible	0	0	0	0	of check.all.mod.nom.read, judged not-eligible
+2026-12-14	P053	check.all.mod.nom.read	18	0	2	20	tokens of all.mod.nom read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.mod.nom.wrong	0	0	0	0	of check.all.mod.nom.read, judged wrong
+2026-12-14	P053	check.all.other.correct	14	1	1	16	of check.all.other.read, judged correct
+2026-12-14	P053	check.all.other.equivocal	4	0	0	4	of check.all.other.read, judged equivocal
+2026-12-14	P053	check.all.other.not-eligible	0	0	0	0	of check.all.other.read, judged not-eligible
+2026-12-14	P053	check.all.other.read	18	1	1	20	tokens of all.other read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.other.wrong	0	0	0	0	of check.all.other.read, judged wrong
+2026-12-14	P053	check.all.pred.VP.correct	19	0	1	20	of check.all.pred.VP.read, judged correct
+2026-12-14	P053	check.all.pred.VP.equivocal	0	0	0	0	of check.all.pred.VP.read, judged equivocal
+2026-12-14	P053	check.all.pred.VP.not-eligible	0	0	0	0	of check.all.pred.VP.read, judged not-eligible
+2026-12-14	P053	check.all.pred.VP.read	19	0	1	20	tokens of all.pred.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.pred.VP.wrong	0	0	0	0	of check.all.pred.VP.read, judged wrong
+2026-12-14	P053	check.all.supp.correct	14	2	3	19	of check.all.supp.read, judged correct
+2026-12-14	P053	check.all.supp.equivocal	0	0	0	0	of check.all.supp.read, judged equivocal
+2026-12-14	P053	check.all.supp.not-eligible	0	0	0	0	of check.all.supp.read, judged not-eligible
+2026-12-14	P053	check.all.supp.read	15	2	3	20	tokens of all.supp read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.all.supp.wrong	1	0	0	1	of check.all.supp.read, judged wrong
+2026-12-14	P053	check.with.adj.VP.correct	13	2	1	16	of check.with.adj.VP.read, judged correct
+2026-12-14	P053	check.with.adj.VP.equivocal	2	0	0	2	of check.with.adj.VP.read, judged equivocal
+2026-12-14	P053	check.with.adj.VP.not-eligible	0	0	0	0	of check.with.adj.VP.read, judged not-eligible
+2026-12-14	P053	check.with.adj.VP.read	17	2	1	20	tokens of with.adj.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.adj.VP.wrong	2	0	0	2	of check.with.adj.VP.read, judged wrong
+2026-12-14	P053	check.with.adj.clause.correct	16	2	1	19	of check.with.adj.clause.read, judged correct
+2026-12-14	P053	check.with.adj.clause.equivocal	0	0	0	0	of check.with.adj.clause.read, judged equivocal
+2026-12-14	P053	check.with.adj.clause.not-eligible	0	0	0	0	of check.with.adj.clause.read, judged not-eligible
+2026-12-14	P053	check.with.adj.clause.read	17	2	1	20	tokens of with.adj.clause read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.adj.clause.wrong	1	0	0	1	of check.with.adj.clause.read, judged wrong
+2026-12-14	P053	check.with.comp.AdjP.correct	17	2	0	19	of check.with.comp.AdjP.read, judged correct
+2026-12-14	P053	check.with.comp.AdjP.equivocal	1	0	0	1	of check.with.comp.AdjP.read, judged equivocal
+2026-12-14	P053	check.with.comp.AdjP.not-eligible	0	0	0	0	of check.with.comp.AdjP.read, judged not-eligible
+2026-12-14	P053	check.with.comp.AdjP.read	18	2	0	20	tokens of with.comp.AdjP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.comp.AdjP.wrong	0	0	0	0	of check.with.comp.AdjP.read, judged wrong
+2026-12-14	P053	check.with.comp.PP.correct	15	4	1	20	of check.with.comp.PP.read, judged correct
+2026-12-14	P053	check.with.comp.PP.equivocal	0	0	0	0	of check.with.comp.PP.read, judged equivocal
+2026-12-14	P053	check.with.comp.PP.not-eligible	0	0	0	0	of check.with.comp.PP.read, judged not-eligible
+2026-12-14	P053	check.with.comp.PP.read	15	4	1	20	tokens of with.comp.PP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.comp.PP.wrong	0	0	0	0	of check.with.comp.PP.read, judged wrong
+2026-12-14	P053	check.with.comp.VP.correct	14	3	0	17	of check.with.comp.VP.read, judged correct
+2026-12-14	P053	check.with.comp.VP.equivocal	3	0	0	3	of check.with.comp.VP.read, judged equivocal
+2026-12-14	P053	check.with.comp.VP.not-eligible	0	0	0	0	of check.with.comp.VP.read, judged not-eligible
+2026-12-14	P053	check.with.comp.VP.read	17	3	0	20	tokens of with.comp.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.comp.VP.wrong	0	0	0	0	of check.with.comp.VP.read, judged wrong
+2026-12-14	P053	check.with.comp.nom.correct	16	2	0	18	of check.with.comp.nom.read, judged correct
+2026-12-14	P053	check.with.comp.nom.equivocal	1	1	0	2	of check.with.comp.nom.read, judged equivocal
+2026-12-14	P053	check.with.comp.nom.not-eligible	0	0	0	0	of check.with.comp.nom.read, judged not-eligible
+2026-12-14	P053	check.with.comp.nom.read	17	3	0	20	tokens of with.comp.nom read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.comp.nom.wrong	0	0	0	0	of check.with.comp.nom.read, judged wrong
+2026-12-14	P053	check.with.mod.nom.correct	13	1	3	17	of check.with.mod.nom.read, judged correct
+2026-12-14	P053	check.with.mod.nom.equivocal	3	0	0	3	of check.with.mod.nom.read, judged equivocal
+2026-12-14	P053	check.with.mod.nom.not-eligible	0	0	0	0	of check.with.mod.nom.read, judged not-eligible
+2026-12-14	P053	check.with.mod.nom.read	16	1	3	20	tokens of with.mod.nom read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.mod.nom.wrong	0	0	0	0	of check.with.mod.nom.read, judged wrong
+2026-12-14	P053	check.with.other.correct	30	7	5	42	of check.with.other.read, judged correct
+2026-12-14	P053	check.with.other.equivocal	19	1	0	20	of check.with.other.read, judged equivocal
+2026-12-14	P053	check.with.other.not-eligible	0	0	0	0	of check.with.other.read, judged not-eligible
+2026-12-14	P053	check.with.other.read	55	9	5	69	tokens of with.other read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.other.wrong	6	1	0	7	of check.with.other.read, judged wrong
+2026-12-14	P053	check.with.pred.VP.correct	33	3	8	44	of check.with.pred.VP.read, judged correct
+2026-12-14	P053	check.with.pred.VP.equivocal	1	0	0	1	of check.with.pred.VP.read, judged equivocal
+2026-12-14	P053	check.with.pred.VP.not-eligible	0	0	0	0	of check.with.pred.VP.read, judged not-eligible
+2026-12-14	P053	check.with.pred.VP.read	34	3	9	46	tokens of with.pred.VP read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.pred.VP.wrong	0	0	1	1	of check.with.pred.VP.read, judged wrong
+2026-12-14	P053	check.with.supp.correct	15	1	3	19	of check.with.supp.read, judged correct
+2026-12-14	P053	check.with.supp.equivocal	1	0	0	1	of check.with.supp.read, judged equivocal
+2026-12-14	P053	check.with.supp.not-eligible	0	0	0	0	of check.with.supp.read, judged not-eligible
+2026-12-14	P053	check.with.supp.read	16	1	3	20	tokens of with.supp read (hash-rank sample of 20, or all under 50)
+2026-12-14	P053	check.with.supp.wrong	0	0	0	0	of check.with.supp.read, judged wrong
+2026-12-14	P053	fam.EWT.fam.2	0	1528	0	1528	all PPs in adj.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	492	0	492	all PPs in adj.clause, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	259	0	259	all PPs in comp.AdjP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	174	0	174	all PPs in comp.PP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	1610	0	1610	all PPs in comp.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	1078	0	1078	all PPs in comp.nom, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	6561	0	6561	dependent PPs, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	735	0	735	all PPs in mod.nom, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	206	0	206	all PPs in other, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	277	0	277	all PPs in pred.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	202	0	202	all PPs in supp, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	110	0	110	with-PPs in adj.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	11	0	11	with-PPs in adj.clause, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	34	0	34	with-PPs in comp.AdjP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	5	0	5	with-PPs in comp.PP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	109	0	109	with-PPs in comp.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	46	0	46	with-PPs in comp.nom, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	385	0	385	with-PPs, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	52	0	52	with-PPs in mod.nom, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	3	0	3	with-PPs in other, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	1	0	1	with-PPs in pred.VP, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.2	0	14	0	14	with-PPs in supp, EWT trees drafted by the fam.2 family
+2026-12-14	P053	fam.EWT.fam.1	0	2944	0	2944	all PPs in adj.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	1115	0	1115	all PPs in adj.clause, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	410	0	410	all PPs in comp.AdjP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	380	0	380	all PPs in comp.PP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	3473	0	3473	all PPs in comp.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	2748	0	2748	all PPs in comp.nom, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	13335	0	13335	dependent PPs, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	1415	0	1415	all PPs in mod.nom, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	294	0	294	all PPs in other, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	279	0	279	all PPs in pred.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	277	0	277	all PPs in supp, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	130	0	130	with-PPs in adj.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	26	0	26	with-PPs in adj.clause, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	49	0	49	with-PPs in comp.AdjP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	20	0	20	with-PPs in comp.PP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	219	0	219	with-PPs in comp.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	96	0	96	with-PPs in comp.nom, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	644	0	644	with-PPs, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	80	0	80	with-PPs in mod.nom, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	6	0	6	with-PPs in other, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	2	0	2	with-PPs in pred.VP, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.EWT.fam.1	0	16	0	16	with-PPs in supp, EWT trees drafted by the fam.1 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	3430	3430	all PPs in adj.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	1399	1399	all PPs in adj.clause, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	498	498	all PPs in comp.AdjP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	437	437	all PPs in comp.PP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	3394	3394	all PPs in comp.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	3576	3576	all PPs in comp.nom, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	16100	16100	dependent PPs, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	1591	1591	all PPs in mod.nom, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	443	443	all PPs in other, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	592	592	all PPs in pred.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	740	740	all PPs in supp, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	200	200	with-PPs in adj.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	36	36	with-PPs in adj.clause, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	22	22	with-PPs in comp.AdjP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	15	15	with-PPs in comp.PP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	225	225	with-PPs in comp.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	50	50	with-PPs in comp.nom, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	716	716	with-PPs, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	101	101	with-PPs in mod.nom, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	5	5	with-PPs in other, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	9	9	with-PPs in pred.VP, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.GUM.fam.2	0	0	53	53	with-PPs in supp, GUM trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	17798	0	0	17798	all PPs in adj.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	7973	0	0	7973	all PPs in adj.clause, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	3468	0	0	3468	all PPs in comp.AdjP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	2356	0	0	2356	all PPs in comp.PP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	20277	0	0	20277	all PPs in comp.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	22656	0	0	22656	fam.OANC.fam.2 + fam.OANC.fam.2
+2026-12-14	P053	fam.OANC.fam.2	29243	0	0	29243	all PPs in comp.nom, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	103199	0	0	103199	dependent PPs, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	12818	0	0	12818	all PPs in mod.nom, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	2538	0	0	2538	all PPs in other, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	2379	0	0	2379	all PPs in pred.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	4349	0	0	4349	all PPs in supp, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	829	0	0	829	with-PPs in adj.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	180	0	0	180	with-PPs in adj.clause, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	225	0	0	225	with-PPs in comp.AdjP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	140	0	0	140	with-PPs in comp.PP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	1752	0	0	1752	with-PPs in comp.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	1771	0	0	1771	fam.OANC.fam.2 + fam.OANC.fam.2
+2026-12-14	P053	fam.OANC.fam.2	490	0	0	490	with-PPs in comp.nom, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	5036	0	0	5036	with-PPs, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	994	0	0	994	with-PPs in mod.nom, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	21	0	0	21	with-PPs in other, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	19	0	0	19	with-PPs in pred.VP, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.2	386	0	0	386	with-PPs in supp, OANC trees drafted by the fam.2 family
+2026-12-14	P053	fam.OANC.fam.1	22905	0	0	22905	all PPs in adj.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	10526	0	0	10526	all PPs in adj.clause, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	4274	0	0	4274	all PPs in comp.AdjP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	2697	0	0	2697	all PPs in comp.PP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	24197	0	0	24197	all PPs in comp.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	27372	0	0	27372	fam.OANC.fam.1 + fam.OANC.fam.1
+2026-12-14	P053	fam.OANC.fam.1	38109	0	0	38109	all PPs in comp.nom, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	125616	0	0	125616	dependent PPs, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	13360	0	0	13360	all PPs in mod.nom, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	2925	0	0	2925	all PPs in other, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	3175	0	0	3175	all PPs in pred.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	3448	0	0	3448	all PPs in supp, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	1249	0	0	1249	with-PPs in adj.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	223	0	0	223	with-PPs in adj.clause, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	319	0	0	319	with-PPs in comp.AdjP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	173	0	0	173	with-PPs in comp.PP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	2135	0	0	2135	with-PPs in comp.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	2150	0	0	2150	fam.OANC.fam.1 + fam.OANC.fam.1
+2026-12-14	P053	fam.OANC.fam.1	726	0	0	726	with-PPs in comp.nom, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	6301	0	0	6301	with-PPs, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	1148	0	0	1148	with-PPs in mod.nom, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	34	0	0	34	with-PPs in other, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	15	0	0	15	with-PPs in pred.VP, OANC trees drafted by the fam.1 family
+2026-12-14	P053	fam.OANC.fam.1	279	0	0	279	with-PPs in supp, OANC trees drafted by the fam.1 family
+2026-12-14	P053	moved.adj.VP->comp.PP	4	0	0	4	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	moved.adj.clause->comp.PP	4	0	0	4	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	moved.other->adj.VP	4	0	0	4	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	moved.other->adj.clause	4	0	0	4	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	moved.other->supp	9	0	4	13	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	moved.supp->comp.PP	9	0	4	13	PPs moved by sites.book_rows (together with: with-PP as complement of together, preposition-phrases.md §7.2)
+2026-12-14	P053	notwith.adj.VP	38625	4232	3230	46087	PPs not headed by with: adjunct in a VP (Mod with a VP parent)
+2026-12-14	P053	notwith.adj.clause	18096	1570	1363	21029	PPs not headed by with: adjunct in a clause (Mod with a Clause or Clause_rel parent)
+2026-12-14	P053	notwith.comp.AdjP	7198	586	476	8260	PPs not headed by with: complement in an AdjP
+2026-12-14	P053	notwith.comp.PP	4740	529	422	5691	PPs not headed by with: complement in a PP (PP parent, including AdvPs relabelled as PPs, as in together with)
+2026-12-14	P053	notwith.comp.VP	40587	4755	3169	48511	PPs not headed by with: complement in a VP (Comp, Comp_ind or Particle with a VP parent; not as-PPs moved to predicative)
+2026-12-14	P053	notwith.comp.nom	66136	3684	3526	73346	PPs not headed by with: complement in a nominal or NP (Comp with a Nom or NP parent)
+2026-12-14	P053	notwith.mod.nom	24036	2018	1490	27544	PPs not headed by with: modifier in a nominal or NP (Mod with a Nom or NP parent)
+2026-12-14	P053	notwith.other	5408	491	438	6337	PPs not headed by with: other functions and attachments (modifier in AdjP/PP/AdvP/DP, complement in AdvP/DP, determiner, subject, object, remnant parents (held R6/R11), parentless coordinations, unlinked fronted phrases)
+2026-12-14	P053	notwith.pred.VP	5520	553	583	6656	PPs not headed by with: predicative complement in a VP (PredComp, and as-PPs selected in a VP per an editorial decision of 15 Dec)
+2026-12-14	P053	notwith.supp	7132	449	687	8268	PPs not headed by with: supplement (any anchor)
+2026-12-14	P053	probe.be.candidates	1	0	2	3	be probe: be (+adverb) + with, coded adjunct or supplement
+2026-12-14	P053	probe.be.correct	1	0	0	1	probe be: hits read with verdict correct
+2026-12-14	P053	probe.be.equivocal	0	0	1	1	probe be: hits read with verdict equivocal
+2026-12-14	P053	probe.be.hits	34	5	9	48	be probe: with-PPs directly after a form of be (+ one adverb)
+2026-12-14	P053	probe.be.read	1	0	2	3	probe be: hits read
+2026-12-14	P053	probe.be.wrong	0	0	1	1	probe be: hits read with verdict wrong
+2026-12-14	P053	probe.ident.candidates	92	38	16	146	identity probe: outside leaves, variant spellings and trees where the regex and leaf counts differ
+2026-12-14	P053	probe.ident.counted	1	4	0	5	probe ident: hits read with verdict counted
+2026-12-14	P053	probe.ident.explained	16	5	0	21	probe ident: hits read with verdict explained
+2026-12-14	P053	probe.ident.outside-name	8	1	0	9	probe ident: hits read with verdict outside-name
+2026-12-14	P053	probe.ident.outside-nonP	0	1	0	1	probe ident: hits read with verdict outside-nonP
+2026-12-14	P053	probe.ident.outside-plus	25	1	0	26	probe ident: hits read with verdict outside-plus
+2026-12-14	P053	probe.ident.outside-root	7	1	2	10	probe ident: hits read with verdict outside-root
+2026-12-14	P053	probe.ident.outside-strand	35	25	14	74	probe ident: hits read with verdict outside-strand
+2026-12-14	P053	probe.ident.read	92	38	16	146	probe ident: hits read
+2026-12-14	P053	probe.sel.candidates	129	13	16	158	sel probe: with-PPs after a selecting word, coded in no complement row
+2026-12-14	P053	probe.sel.equivocal	2	1	0	3	probe sel: hits read with verdict equivocal
+2026-12-14	P053	probe.sel.hits	2706	238	124	3068	sel probe: with-PPs after a listed selecting adjective, noun or verb (probe.py)
+2026-12-14	P053	probe.sel.missed-complement	17	4	7	28	probe sel: hits read with verdict missed-complement
+2026-12-14	P053	probe.sel.not-complement	62	4	3	69	probe sel: hits read with verdict not-complement
+2026-12-14	P053	probe.sel.read	81	9	10	100	probe sel: hits read
+2026-12-14	P053	probe.sel.unread	48	4	6	58	sel probe: candidates not read (beyond the first 100 by hash rank)
+2026-12-14	P053	trees	77833	9243	6899	93975	trees in the 14 December 2026 cache
+2026-12-14	P053	with.adj.VP	2078	240	200	2518	with-PPs: adjunct in a VP (Mod with a VP parent)
+2026-12-14	P053	with.adj.all	2481	277	236	2994	with-PPs as adjuncts in a VP or clause
+2026-12-14	P053	with.adj.clause	403	37	36	476	with-PPs: adjunct in a clause (Mod with a Clause or Clause_rel parent)
+2026-12-14	P053	with.comp.AdjP	544	83	22	649	with-PPs: complement in an AdjP
+2026-12-14	P053	with.comp.PP	313	25	15	353	with-PPs: complement in a PP (PP parent, including AdvPs relabelled as PPs, as in together with)
+2026-12-14	P053	with.comp.PP.q5pp	570	51	26	647	with.comp.PP if every with.q5.comp.nom token were a complement in a PP
+2026-12-14	P053	with.comp.VP	3887	328	225	4440	with-PPs: complement in a VP (Comp, Comp_ind or Particle with a VP parent; not as-PPs moved to predicative)
+2026-12-14	P053	with.comp.VPpred	3921	331	234	4486	with-PPs: complement in a VP, predicative complements included (with.comp.VP + with.pred.VP)
+2026-12-14	P053	with.comp.VPpred.q4adj	3667	329	230	4226	with.comp.VPpred if every with.q4.comp.VP token were an adjunct
+2026-12-14	P053	with.comp.VPpred.q4comp	4041	345	245	4631	with.comp.VPpred if every with.q4.adj.VP token were a complement
+2026-12-14	P053	with.comp.nom	1216	142	50	1408	with-PPs: complement in a nominal or NP (Comp with a Nom or NP parent)
+2026-12-14	P053	with.comp.nom.q5pp	959	116	39	1114	with.comp.nom if every with.q5.comp.nom token were a complement in a PP
+2026-12-14	P053	with.dep	11337	1029	716	13082	with-PPs: dependent PPs headed by the word with (or a P spelled w, w/ or W ith), less what with
+2026-12-14	P053	with.leaves	11416	1058	732	13206	with leaves (with.dep + with.whatwith + with.out.all)
+2026-12-14	P053	with.mod.nom	2142	132	101	2375	with-PPs: modifier in a nominal or NP (Mod with a Nom or NP parent)
+2026-12-14	P053	with.moved.together	17	0	4	21	with-PPs with together as a modifier in the trees, counted as complements in a PP headed by together (§7.2)
+2026-12-14	P053	with.other	55	9	5	69	with-PPs: other functions and attachments (modifier in AdjP/PP/AdvP/DP, complement in AdvP/DP, determiner, subject, object, remnant parents (held R6/R11), parentless coordinations, unlinked fronted phrases)
+2026-12-14	P053	with.out.all	75	29	16	120	with leaves heading no counted with-PP (sum of with.out.*)
+2026-12-14	P053	with.out.name	8	1	0	9	with inside a name or title (Flat N), not a PP
+2026-12-14	P053	with.out.nonP	0	1	0	1	with as a typo for will (V_aux)
+2026-12-14	P053	with.out.plus	25	1	0	26	with-PP heading a PP-plus with an external NP (each with its own treasures), outside the base
+2026-12-14	P053	with.out.root	7	1	2	10	with-PP with no parent (a fragment)
+2026-12-14	P053	with.out.strand	35	25	14	74	stranded with (category PP_strand), outside the Ch4 base of dependent PPs
+2026-12-14	P053	with.pred.VP	34	3	9	46	with-PPs: predicative complement in a VP (PredComp, and as-PPs selected in a VP per an editorial decision of 15 Dec)
+2026-12-14	P053	with.q4.adj.VP	120	14	11	145	with-PPs in adj.VP after one of block, challenge, co-transfect, cotransfect, counterstain, culture, dilute, feed, fix, hybridize, immunize, immunoprecipitate, incubate, infect, inject, label, perfuse, precipitate, pretreat, probe, rinse, stain, supplement, transduce, transfect, treat, vaccinate, wash, or after do (in comp.VP only where the sentence lacks 'to do with' and 'business with'); question 4
+2026-12-14	P053	with.q4.comp.VP	254	2	4	260	with-PPs in comp.VP after one of block, challenge, co-transfect, cotransfect, counterstain, culture, dilute, feed, fix, hybridize, immunize, immunoprecipitate, incubate, infect, inject, label, perfuse, precipitate, pretreat, probe, rinse, stain, supplement, transduce, transfect, treat, vaccinate, wash, or after do (in comp.VP only where the sentence lacks 'to do with' and 'business with'); question 4
+2026-12-14	P053	with.q5.comp.nom	257	26	11	294	with-PPs in comp.nom inside 'P + N + with' with no determiner, P one of in, at, on, out, by, under (in accordance with, in touch with); question 5
+2026-12-14	P053	with.supp	665	30	53	748	with-PPs: supplement (any anchor)
+2026-12-14	P053	with.vp.compadj	5965	568	425	6958	with-PPs in a VP as complement or adjunct (with.comp.VP + with.adj.VP)
+2026-12-14	P053	with.whatwith	4	0	0	4	what with, open under held R9 (fixed unit in the book; DP what + with-PP in the trees); outside the with counts, inside all.dep
+2026-12-14	P054	check.probe.front_part.miss_front	0	0	0	0	recall probe front_part.miss_front (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_part.not_site	93	4	3	100	recall probe front_part.not_site (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_part.pool	138	4	6	148	recall probe front_part.pool (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_part.read	93	4	3	100	recall probe front_part.read (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.dup	1	0	0	1	recall probe front_rel.dup (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.equivocal	0	0	1	1	recall probe front_rel.equivocal (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.miss_front	2	0	0	2	recall probe front_rel.miss_front (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.miss_open	1	1	0	2	recall probe front_rel.miss_open (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.not_site	75	3	8	86	recall probe front_rel.not_site (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.pool	79	4	9	92	recall probe front_rel.pool (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_rel.read	79	4	9	92	recall probe front_rel.read (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_what.miss_front	0	0	0	0	recall probe front_what.miss_front (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_what.not_site	71	13	16	100	recall probe front_what.not_site (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_what.pool	429	82	63	574	recall probe front_what.pool (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.front_what.read	71	13	16	100	recall probe front_what.read (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.miss_front	2	0	0	2	recall probes: fronted sites the labels missed that count in the totals
+2026-12-14	P054	check.probe.pool	841	128	107	1076	recall probes: uncovered hits, all probes (probe_candidates.tsv)
+2026-12-14	P054	check.probe.reach.strand.reached	30	19	8	57	stranded opportunities whose P meets the strand/strand_mid string condition of probe.py (a measure of the probes' reach)
+2026-12-14	P054	check.probe.reach.strand.sites	39	26	9	74	stranded opportunities (q.strand + r.int.strand + r.sup.strand), the base for the probes' reach
+2026-12-14	P054	check.probe.read	388	55	49	492	recall probes: hits read, all probes (probe.tsv)
+2026-12-14	P054	check.probe.strand.miss_excl	0	0	1	1	recall probe strand.miss_excl (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand.miss_front	0	0	0	0	recall probe strand.miss_front (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand.not_site	73	15	11	99	recall probe strand.not_site (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand.pool	122	19	20	161	recall probe strand.pool (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand.read	73	15	12	100	recall probe strand.read (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand_mid.miss_front	0	0	0	0	recall probe strand_mid.miss_front (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand_mid.not_site	72	19	9	100	recall probe strand_mid.not_site (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand_mid.pool	73	19	9	101	recall probe strand_mid.pool (probe.py, probe.tsv)
+2026-12-14	P054	check.probe.strand_mid.read	72	19	9	100	recall probe strand_mid.read (probe.py, probe.tsv)
+2026-12-14	P054	check.q.annot.front.correct	16	4	1	21	precision check on q.annot.front.correct (checked.tsv)
+2026-12-14	P054	check.q.annot.front.read	34	5	2	41	precision check on q.annot.front.read (checked.tsv)
+2026-12-14	P054	check.q.annot.strand.correct	28	21	8	57	precision check on q.annot.strand.correct (checked.tsv)
+2026-12-14	P054	check.q.annot.strand.read	66	32	15	113	precision check on q.annot.strand.read (checked.tsv)
+2026-12-14	P054	check.r.int.front.correct	19	1	0	20	precision check on r.int.front.correct (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.fixed.correct	20	0	0	20	precision check on r.int.front.excl.fixed.correct (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.fixed.read	20	0	0	20	precision check on r.int.front.excl.fixed.read (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.ppcomp.correct	1	0	0	1	precision check on r.int.front.excl.ppcomp.correct (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.ppcomp.read	1	0	0	1	precision check on r.int.front.excl.ppcomp.read (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.subjnp.correct	5	0	0	5	precision check on r.int.front.excl.subjnp.correct (checked.tsv)
+2026-12-14	P054	check.r.int.front.excl.subjnp.read	5	0	0	5	precision check on r.int.front.excl.subjnp.read (checked.tsv)
+2026-12-14	P054	check.r.int.front.read	19	1	0	20	precision check on r.int.front.read (checked.tsv)
+2026-12-14	P054	check.r.int.strand.annot.correct	4	4	1	9	precision check on r.int.strand.annot.correct (checked.tsv)
+2026-12-14	P054	check.r.int.strand.annot.read	4	4	2	10	precision check on r.int.strand.annot.read (checked.tsv)
+2026-12-14	P054	check.r.int.thatzero.correct	5	8	7	20	precision check on r.int.thatzero.correct (checked.tsv)
+2026-12-14	P054	check.r.int.thatzero.read	5	8	8	21	precision check on r.int.thatzero.read (checked.tsv)
+2026-12-14	P054	check.r.sup.front.correct	17	1	1	19	precision check on r.sup.front.correct (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.fixed.correct	12	1	1	14	precision check on r.sup.front.excl.fixed.correct (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.fixed.read	12	1	1	14	precision check on r.sup.front.excl.fixed.read (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.partitive.correct	2	0	0	2	precision check on r.sup.front.excl.partitive.correct (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.partitive.read	2	0	0	2	precision check on r.sup.front.excl.partitive.read (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.subjnp.correct	16	0	0	16	precision check on r.sup.front.excl.subjnp.correct (checked.tsv)
+2026-12-14	P054	check.r.sup.front.excl.subjnp.read	16	0	0	16	precision check on r.sup.front.excl.subjnp.read (checked.tsv)
+2026-12-14	P054	check.r.sup.front.read	18	1	1	20	precision check on r.sup.front.read (checked.tsv)
+2026-12-14	P054	check.r.sup.strand.annot.correct	7	1	0	8	precision check on r.sup.strand.annot.correct (checked.tsv)
+2026-12-14	P054	check.r.sup.strand.annot.read	9	1	0	10	precision check on r.sup.strand.annot.read (checked.tsv)
+2026-12-14	P054	fam.2	7	1	1	9	q.front, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	19	10	9	38	q.opp, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	12	9	8	29	q.strand, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	319	5	27	351	r.int.front, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	320	6	28	354	r.int.opp, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	1	1	1	3	r.int.strand, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	83	0	9	92	r.sup.front, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	85	0	9	94	r.sup.opp, trees drafted by the fam.2 family
+2026-12-14	P054	fam.2	2	0	0	2	r.sup.strand, trees drafted by the fam.2 family
+2026-12-14	P054	fam.1	9	3	0	12	q.front, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	25	15	0	40	q.opp, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	16	12	0	28	q.strand, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	373	15	0	388	r.int.front, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	376	18	0	394	r.int.opp, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	3	3	0	6	r.int.strand, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	115	7	0	122	r.sup.front, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	120	8	0	128	r.sup.opp, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	5	1	0	6	r.sup.strand, trees drafted by the fam.1 family
+2026-12-14	P054	other.cleft-relative	3	1	0	4	other sites from sites.py, not in the choice: cleft-relative
+2026-12-14	P054	other.fused-relative	44	10	12	66	other sites from sites.py, not in the choice: fused-relative
+2026-12-14	P054	other.hollow-or-purpose-infinitival	17	7	1	25	other sites from sites.py, not in the choice: hollow-or-purpose-infinitival
+2026-12-14	P054	other.non-nominal-front	18	4	10	32	other sites from sites.py, not in the choice: non-nominal-front
+2026-12-14	P054	other.preposing-or-other-np-front	6	3	2	11	other sites from sites.py, not in the choice: preposing-or-other-np-front
+2026-12-14	P054	other.right-node-raising	134	6	6	146	other sites from sites.py, not in the choice: right-node-raising
+2026-12-14	P054	other.unclassified	17	6	5	28	other sites from sites.py, not in the choice: unclassified
+2026-12-14	P054	q.annot	100	37	17	154	annotation: all interrogative sites (q.annot.strand + q.annot.front), every one read
+2026-12-14	P054	q.annot.front	34	5	2	41	annotation: PP in Prenucleus of a constituent interrogative containing who/whom/whose/which/what
+2026-12-14	P054	q.annot.strand	66	32	15	113	annotation: stranded P whose gap is linked to a wh NP in Prenucleus of a constituent interrogative (sites.py)
+2026-12-14	P054	q.embedded.front	10	2	0	12	interrogative opportunities, embedded clause (front)
+2026-12-14	P054	q.embedded.opp	32	19	2	53	interrogative opportunities, embedded clause (opp)
+2026-12-14	P054	q.embedded.strand	22	17	2	41	interrogative opportunities, embedded clause (strand)
+2026-12-14	P054	q.excl.idiomcoord	8	1	2	11	interrogative strand-only idioms and coordinations
+2026-12-14	P054	q.excl.notq	11	3	1	15	interrogative-labelled sites that are not interrogative stranding/fronting sites by the book
+2026-12-14	P054	q.excl.onevariant	44	9	7	60	interrogative sites with only one order possible (like + pcomp + idiom + coord + fixed)
+2026-12-14	P054	q.excl.other	12	3	1	16	interrogative-labelled sites left out as not sites by the book or undecidable (wrong + open)
+2026-12-14	P054	q.excl.strandonly	34	9	7	50	interrogative sites that can only strand (like + pcomp + idiom + coord)
+2026-12-14	P054	q.front	16	4	1	21	interrogative opportunities, fronted PP (every site read; both orders possible)
+2026-12-14	P054	q.front.all	16	4	1	21	q.front + q.front.recovered
+2026-12-14	P054	q.front.excl.fixed	10	0	0	10	left out, front only: to what extent/degree, of what use
+2026-12-14	P054	q.front.excl.open	1	0	0	1	left out, open: in what sense (book silent on a stranded counterpart)
+2026-12-14	P054	q.front.excl.wrong	7	1	1	9	left out: not an interrogative by the book (locative inversion, detached relative, fused relative in a PP)
+2026-12-14	P054	q.front.open.recovered	1	1	0	2	open, outside the totals: fronted PP coordinated with other wh phrases (Where and to whom ...), found by the probes; book silent on a stranded counterpart
+2026-12-14	P054	q.front.recovered	0	0	0	0	fronted-PP interrogatives the labels missed, found by the probes (verdict miss_front)
+2026-12-14	P054	q.main.front	6	2	1	9	interrogative opportunities, main clause (front)
+2026-12-14	P054	q.main.opp	12	6	7	25	interrogative opportunities, main clause (opp)
+2026-12-14	P054	q.main.strand	6	4	6	16	interrogative opportunities, main clause (strand)
+2026-12-14	P054	q.opp	44	25	9	78	interrogative opportunities: q.strand + q.front
+2026-12-14	P054	q.opp.all	44	25	9	78	q.opp + q.front.recovered
+2026-12-14	P054	q.opp.withopen	45	26	9	80	q.opp.all + q.front.open.recovered (the interrogative opportunities if the coordinated fronted PPs count)
+2026-12-14	P054	q.p.about.front	0	0	0	0	interrogative opportunities with P = about (front)
+2026-12-14	P054	q.p.about.opp	8	4	1	13	interrogative opportunities with P = about (opp)
+2026-12-14	P054	q.p.about.strand	8	4	1	13	interrogative opportunities with P = about (strand)
+2026-12-14	P054	q.p.for.front	1	0	0	1	interrogative opportunities with P = for (front)
+2026-12-14	P054	q.p.for.opp	4	6	0	10	interrogative opportunities with P = for (opp)
+2026-12-14	P054	q.p.for.strand	3	6	0	9	interrogative opportunities with P = for (strand)
+2026-12-14	P054	q.p.in.front	4	0	1	5	interrogative opportunities with P = in (front)
+2026-12-14	P054	q.p.in.opp	7	1	1	9	interrogative opportunities with P = in (opp)
+2026-12-14	P054	q.p.in.strand	3	1	0	4	interrogative opportunities with P = in (strand)
+2026-12-14	P054	q.p.on.front	1	0	0	1	interrogative opportunities with P = on (front)
+2026-12-14	P054	q.p.on.opp	4	1	1	6	interrogative opportunities with P = on (opp)
+2026-12-14	P054	q.p.on.strand	3	1	1	5	interrogative opportunities with P = on (strand)
+2026-12-14	P054	q.p.other.front	9	2	0	11	interrogative opportunities with P = other (front)
+2026-12-14	P054	q.p.other.opp	14	5	3	22	interrogative opportunities with P = other (opp)
+2026-12-14	P054	q.p.other.strand	5	3	3	11	interrogative opportunities with P = other (strand)
+2026-12-14	P054	q.p.to.front	1	2	0	3	interrogative opportunities with P = to (front)
+2026-12-14	P054	q.p.to.opp	5	5	2	12	interrogative opportunities with P = to (opp)
+2026-12-14	P054	q.p.to.strand	4	3	2	9	interrogative opportunities with P = to (strand)
+2026-12-14	P054	q.p.with.front	0	0	0	0	interrogative opportunities with P = with (front)
+2026-12-14	P054	q.p.with.opp	2	3	1	6	interrogative opportunities with P = with (opp)
+2026-12-14	P054	q.p.with.strand	2	3	1	6	interrogative opportunities with P = with (strand)
+2026-12-14	P054	q.strand	28	21	8	57	interrogative opportunities, stranded (every site read; both orders possible)
+2026-12-14	P054	q.strand.excl.coord	1	1	0	2	left out, strand only: wh shared with a non-P gap across coordination
+2026-12-14	P054	q.strand.excl.idiom	7	0	2	9	left out, strand only: be all about, be on about, be up against, be up to, in the process of
+2026-12-14	P054	q.strand.excl.like	19	5	5	29	left out, strand only: descriptive what ... like (no *Like what is it?*)
+2026-12-14	P054	q.strand.excl.pcomp	7	3	0	10	left out, strand only: interrogative clause as complement of a P (book §4.1 [4.2a]; not *no matter*)
+2026-12-14	P054	q.strand.excl.wrong	4	2	0	6	left out: not an interrogative stranding site by the book (fused relative, exclamative, preposing, worth, gap not linked to the wh phrase)
+2026-12-14	P054	r.front.excl.fixed	81	2	3	86	fixed fronted relative PPs, integrated + supplementary
+2026-12-14	P054	r.front.excl.partsubj	24	0	0	24	front-only relative PPs from a subject NP, a partitive or a larger PP (subjnp + partitive + ppcomp), integrated + supplementary
+2026-12-14	P054	r.inf	88	19	13	120	infinitival integrated relatives
+2026-12-14	P054	r.inf.front	35	1	1	37	outside the totals: infinitival integrated relatives with a fronted PP (all with which/whom)
+2026-12-14	P054	r.inf.strand	53	18	12	83	outside the totals: infinitival integrated relatives with a stranded P (no relative word)
+2026-12-14	P054	r.int.front	692	20	27	739	integrated wh relatives, fronted PP (annotation count after rule exclusions; 20 read)
+2026-12-14	P054	r.int.front.all	693	20	27	740	r.int.front + r.int.front.recovered (the table's fronted count)
+2026-12-14	P054	r.int.front.excl.fixed	69	1	2	72	left out, front only: extent/degree to which, way(s)/manner in which, P which N
+2026-12-14	P054	r.int.front.excl.partitive	0	0	0	0	left out, front only: partitive of which/whom outside a subject (relative-constructions §3)
+2026-12-14	P054	r.int.front.excl.ppcomp	1	0	0	1	left out, front only: from + locative P + which (Pullum & Huddleston 2002 ch. 7 §4.1 [10])
+2026-12-14	P054	r.int.front.excl.subjnp	5	0	0	5	left out, front only: gap inside a subject NP (Pullum & Huddleston 2002 ch. 7 §4.1 [13])
+2026-12-14	P054	r.int.front.recovered	1	0	0	1	fronted-PP integrated wh relatives the labels missed, found by the probes (verdict miss_front)
+2026-12-14	P054	r.int.opp	696	24	28	748	integrated wh relative opportunities: r.int.strand + r.int.front
+2026-12-14	P054	r.int.opp.all	697	24	28	749	r.int.opp + r.int.front.recovered (the table's opportunities)
+2026-12-14	P054	r.int.opp.withthatzero	868	112	78	1058	r.int.opp.all + r.int.thatzero: integrated relatives with a stranded or fronted P, wh relatives where either order is possible plus that/zero relatives (strand only); the denominator in description-and-evidence.md §2 when that/zero relatives are brought in (added by the parent after the independent check)
+2026-12-14	P054	r.int.strand	4	4	1	9	integrated wh relatives, stranded (every site read)
+2026-12-14	P054	r.int.strand.annot	4	4	2	10	annotation: stranded P, gap linked to who/whom/whose/which of a finite integrated relative
+2026-12-14	P054	r.int.strand.excl.coord	0	0	1	1	left out, strand only: relative word shared with non-P gaps across coordination
+2026-12-14	P054	r.int.strand.excl.wrong	0	0	0	0	left out: not a relative stranding site by the book
+2026-12-14	P054	r.int.thatzero	171	88	50	309	outside the totals, strand only: finite integrated relatives with that or no marker and a stranded P
+2026-12-14	P054	r.int.thatzero.excl.fused	0	0	2	2	r.int.thatzero.excl.fused
+2026-12-14	P054	r.int.thatzero.excl.nonfinite	1	0	0	1	r.int.thatzero.excl.nonfinite
+2026-12-14	P054	r.strand.excl	2	0	1	3	stranded wh-relative sites left out by reading
+2026-12-14	P054	r.sup.front	198	7	9	214	supplementary wh relatives, fronted PP (annotation count after rule exclusions; 20 read)
+2026-12-14	P054	r.sup.front.all	199	7	9	215	r.sup.front + r.sup.front.recovered (the table's fronted count)
+2026-12-14	P054	r.sup.front.excl.fixed	12	1	1	14	left out, front only: P which N (at which point, in which case, during which time)
+2026-12-14	P054	r.sup.front.excl.partitive	2	0	0	2	left out, front only: partitive of which/whom outside a subject (relative-constructions §3)
+2026-12-14	P054	r.sup.front.excl.ppcomp	0	0	0	0	left out, front only: from + locative P + which (Pullum & Huddleston 2002 ch. 7 §4.1 [10])
+2026-12-14	P054	r.sup.front.excl.subjnp	16	0	0	16	left out, front only: gap inside a subject NP (Pullum & Huddleston 2002 ch. 7 §4.1 [13])
+2026-12-14	P054	r.sup.front.recovered	1	0	0	1	fronted-PP supplementary wh relatives the labels missed, found by the probes (verdict miss_front)
+2026-12-14	P054	r.sup.opp	205	8	9	222	supplementary wh relative opportunities: r.sup.strand + r.sup.front
+2026-12-14	P054	r.sup.opp.all	206	8	9	223	r.sup.opp + r.sup.front.recovered (the table's opportunities)
+2026-12-14	P054	r.sup.strand	7	1	0	8	supplementary wh relatives, stranded (every site read)
+2026-12-14	P054	r.sup.strand.annot	9	1	0	10	annotation: stranded P, gap linked to who/whom/whose/which of a finite supplementary relative
+2026-12-14	P054	r.sup.strand.excl.coord	0	0	0	0	left out, strand only: relative word shared with non-P gaps across coordination
+2026-12-14	P054	r.sup.strand.excl.wrong	2	0	0	2	left out: prepositional passive or hollow clause inside the relative (the gap is not linked to the relative word)
+2026-12-14	P054	r.sup.thatzero	0	1	1	2	outside the totals, strand only: finite supplementary relatives with that
+2026-12-14	P054	r.thatzero	171	88	50	309	integrated relatives with that or no marker and a stranded P
+2026-12-14	P054	trees	77833	9243	6899	93975	trees in the pinned cache (margins/trees.tsv)
+2026-12-14	P054	all.opp.all	947	57	46	1050	four retrofit: all sites where either order is possible, q.opp.all + r.int.opp.all + r.sup.opp.all (the universe of the main table)
+2026-12-14	P054	all.strand	39	26	9	74	four retrofit: stranded sites among all.opp.all, q.strand + r.int.strand + r.sup.strand
+2026-12-14	P055	trees.n	77833	9243	6899	93975	trees in the cache (the corpus paragraph's 93,975)
+2026-12-14	P055	excl.excl_multiword	589	115	65	769	multi-word preposition leaf such as in order, as if, in front (left out; Sec 7.2 combinations)
+2026-12-14	P055	excl.excl_not_sec71	1192	284	87	1563	single-word preposition leaf whose spelling is not a Sec 7.1 entry: a.m., p.m., B.C., vs., elsewhere, everywhere, anywhere, somewhere, nowhere, nearby, inland, downtown, worth and others (left out)
+2026-12-14	P055	excl.open_ago	278	38	32	348	ago: the book (Sec 4.2) leaves its analysis open; left out
+2026-12-14	P055	excl.excl_not_head	19	0	0	19	preposition not in head function of a PP (left out)
+2026-12-14	P055	univ.in	227361	19714	16108	263183	universe: single-word Sec 7.1 preposition heading a PP (P head of PP, PP_strand, PP+ etc.) plus the head word of each AdvP relabelled pp in shared/advp-to-pp.tsv
+2026-12-14	P055	univ.in.P	225167	19404	15700	260271	universe tokens annotated as P heading a PP
+2026-12-14	P055	rule.with	211134	16726	13835	241695	by the trees and the book-level rules: the preposition has an overt complement (NP, clause, PP, AdjP, AdvP) in any layer of its PP; PP complements of the listed Sec 7.2 kind (and along with, and X of) count here
+2026-12-14	P055	rule.stranded	685	201	136	1022	complement is a gap (PP_strand or a GAP complement): counted as having a complement (book Sec 4.1)
+2026-12-14	P055	rule.without	13203	2379	1798	17380	by the trees: no complement and no gap in any layer of the PP
+2026-12-14	P055	rule.fused	1773	304	239	2316	when, where, whenever, wherever with a finite clause, or the trees' own Head-Prenucleus drawing (VERIFIER: verbless phrases and non-finite clauses now count as complements, class with): a fused relative by the book (relative-constructions.md [5.3]; verbs.md, Call me when Amy arrives), so the preposition has no complement and the clause is a modifier; outside the main totals
+2026-12-14	P055	univ.in.advp	2194	310	408	2912	universe tokens from AdvPs relabelled pp (shared/advp-to-pp.tsv, an editorial decision of 15 December)
+2026-12-14	P055	rule.without_loc	106	27	36	169	a directional modifier (CGEL ch. 7 sec 5.2 (f) list or a word that never takes an NP) followed by a locative PP that the trees make its complement: up on the shelf, out there; without a complement by [3.4], [3.5]
+2026-12-14	P055	read.moved.excl	7	6	1	14	tokens of cells read in full whose reading moved them: to with, to stranded, or out of the count (excl: equivocal or not-eligible)
+2026-12-14	P055	rule.open_pp	425	68	61	554	a spatial preposition whose only complement is a PP other than the locative type and the listed pairs (back to the shelter, down to the post office): the book does not decide whether the PP is complement or modifier; left out
+2026-12-14	P055	rule.without_ext	35	9	3	47	the only complement is an external complement (Comp_ext), as in with the light off: the PP+ has the external complement and the preposition heads the smaller PP with none (book [3.3], #pp-plus); counted without
+2026-12-14	P055	read.moved.without	1	1	0	2	tokens of cells read in full whose reading moved them: to with, to stranded, or out of the count (excl: equivocal or not-eligible)
+2026-12-14	P055	read.moved.with	1	0	1	2	tokens of cells read in full whose reading moved them: to with, to stranded, or out of the count (excl: equivocal or not-eligible)
+2026-12-14	P055	read.moved.stranded	3	0	0	3	tokens of cells read in full whose reading moved them: to with, to stranded, or out of the count (excl: equivocal or not-eligible)
+2026-12-14	P055	recov.without	26	3	5	34	tokens outside the universe (annotated as N, N_pro, Adj, Adv ...) that probes E and F read as prepositions, added to the counts: without (then after since, here, the war is over) or with (up to 5%)
+2026-12-14	P055	recov.with	4	0	1	5	tokens outside the universe (annotated as N, N_pro, Adj, Adv ...) that probes E and F read as prepositions, added to the counts: without (then after since, here, the war is over) or with (up to 5%)
+2026-12-14	P055	all.with	211133	16720	13836	241689	final: overt complement; includes recov.*
+2026-12-14	P055	all.uses	224984	19307	15788	260079	uses = with + stranded + without (open, fused, axcl and read exclusions left out; recovered tokens included)
+2026-12-14	P055	all.stranded	688	201	136	1025	final: stranded complement (gap)
+2026-12-14	P055	all.without	13163	2386	1816	17365	final: no complement (without and without_loc after reading corrections); includes recov.*
+2026-12-14	P055	all.fused	1773	304	239	2316	final: fused relatives (when, where, -ever forms with a relative clause modifier), outside the totals
+2026-12-14	P055	all.axcl	202	32	25	259	final: annotated without a complement but headed by against, although, among, as, at, because, during, for, from, if, including, into, like, of, than, to, under, until or while: left out, since none of the 62 read from these words lacked a complement by the book (probe A)
+2026-12-14	P055	all.excl	7	6	1	14	final: left out after reading (equivocal or not-eligible in a cell read in full)
+2026-12-14	P055	all.open	425	68	61	554	final: open_pp, left out of uses
+2026-12-14	P055	w.before.uses	986	168	100	1254	before: uses (as in all.*)
+2026-12-14	P055	w.before.without	85	27	17	129	before: without (as in all.*)
+2026-12-14	P055	w.before.with	901	141	83	1125	before: with (as in all.*)
+2026-12-14	P055	w.before.stranded	0	0	0	0	before: stranded (as in all.*)
+2026-12-14	P055	w.before.open	0	0	0	0	before: open (as in all.*)
+2026-12-14	P055	w.before.fused	0	0	0	0	before: fused (as in all.*)
+2026-12-14	P055	w.after.uses	1656	198	125	1979	after: uses (as in all.*)
+2026-12-14	P055	w.after.without	20	5	2	27	after: without (as in all.*)
+2026-12-14	P055	w.after.with	1631	193	123	1947	after: with (as in all.*)
+2026-12-14	P055	w.after.stranded	5	0	0	5	after: stranded (as in all.*)
+2026-12-14	P055	w.after.open	0	0	0	0	after: open (as in all.*)
+2026-12-14	P055	w.after.fused	0	0	0	0	after: fused (as in all.*)
+2026-12-14	P055	w.since.uses	878	112	58	1048	since: uses (as in all.*)
+2026-12-14	P055	w.since.without	47	5	5	57	since: without (as in all.*)
+2026-12-14	P055	w.since.with	831	107	53	991	since: with (as in all.*)
+2026-12-14	P055	w.since.stranded	0	0	0	0	since: stranded (as in all.*)
+2026-12-14	P055	w.since.open	0	0	0	0	since: open (as in all.*)
+2026-12-14	P055	w.since.fused	0	0	0	0	since: fused (as in all.*)
+2026-12-14	P055	w.inside.uses	175	16	6	197	inside: uses (as in all.*)
+2026-12-14	P055	w.inside.without	78	9	1	88	inside: without (as in all.*)
+2026-12-14	P055	w.inside.with	97	7	5	109	inside: with (as in all.*)
+2026-12-14	P055	w.inside.stranded	0	0	0	0	inside: stranded (as in all.*)
+2026-12-14	P055	w.inside.open	0	0	0	0	inside: open (as in all.*)
+2026-12-14	P055	w.inside.fused	0	0	0	0	inside: fused (as in all.*)
+2026-12-14	P055	w.outside.uses	219	31	18	268	outside: uses (as in all.*)
+2026-12-14	P055	w.outside.without	24	14	9	47	outside: without (as in all.*)
+2026-12-14	P055	w.outside.with	195	17	9	221	outside: with (as in all.*)
+2026-12-14	P055	w.outside.stranded	0	0	0	0	outside: stranded (as in all.*)
+2026-12-14	P055	w.outside.open	0	0	0	0	outside: open (as in all.*)
+2026-12-14	P055	w.outside.fused	0	0	0	0	outside: fused (as in all.*)
+2026-12-14	P055	w.above.uses	430	35	18	483	above: uses (as in all.*)
+2026-12-14	P055	w.above.without	189	19	5	213	above: without (as in all.*)
+2026-12-14	P055	w.above.with	239	16	13	268	above: with (as in all.*)
+2026-12-14	P055	w.above.stranded	2	0	0	2	above: stranded (as in all.*)
+2026-12-14	P055	w.above.open	0	0	0	0	above: open (as in all.*)
+2026-12-14	P055	w.above.fused	0	0	0	0	above: fused (as in all.*)
+2026-12-14	P055	w.below.uses	248	45	12	305	below: uses (as in all.*)
+2026-12-14	P055	w.below.without	115	34	9	158	below: without (as in all.*)
+2026-12-14	P055	w.below.with	133	11	3	147	below: with (as in all.*)
+2026-12-14	P055	w.below.stranded	0	0	0	0	below: stranded (as in all.*)
+2026-12-14	P055	w.below.open	1	0	0	1	below: open (as in all.*)
+2026-12-14	P055	w.below.fused	0	0	0	0	below: fused (as in all.*)
+2026-12-14	P055	w.behind.uses	220	21	19	260	behind: uses (as in all.*)
+2026-12-14	P055	w.behind.without	32	2	2	36	behind: without (as in all.*)
+2026-12-14	P055	w.behind.with	188	19	17	224	behind: with (as in all.*)
+2026-12-14	P055	w.behind.stranded	0	0	0	0	behind: stranded (as in all.*)
+2026-12-14	P055	w.behind.open	2	0	0	2	behind: open (as in all.*)
+2026-12-14	P055	w.behind.fused	0	0	0	0	behind: fused (as in all.*)
+2026-12-14	P055	w.in.uses	34392	2609	2196	39197	in: uses (as in all.*)
+2026-12-14	P055	w.in.without	380	118	59	557	in: without (as in all.*)
+2026-12-14	P055	w.in.with	33974	2471	2128	38573	in: with (as in all.*)
+2026-12-14	P055	w.in.stranded	38	20	9	67	in: stranded (as in all.*)
+2026-12-14	P055	w.in.open	33	15	24	72	in: open (as in all.*)
+2026-12-14	P055	w.in.fused	0	0	0	0	in: fused (as in all.*)
+2026-12-14	P055	w.out.uses	1837	362	224	2423	out: uses (as in all.*)
+2026-12-14	P055	w.out.without	1398	287	178	1863	out: without (as in all.*)
+2026-12-14	P055	w.out.with	439	75	46	560	out: with (as in all.*)
+2026-12-14	P055	w.out.stranded	0	0	0	0	out: stranded (as in all.*)
+2026-12-14	P055	w.out.open	55	3	3	61	out: open (as in all.*)
+2026-12-14	P055	w.out.fused	0	0	0	0	out: fused (as in all.*)
+2026-12-14	P055	w.up.uses	1546	314	213	2073	up: uses (as in all.*)
+2026-12-14	P055	w.up.without	1267	284	200	1751	up: without (as in all.*)
+2026-12-14	P055	w.up.with	278	30	13	321	up: with (as in all.*)
+2026-12-14	P055	w.up.stranded	1	0	0	1	up: stranded (as in all.*)
+2026-12-14	P055	w.up.open	32	5	5	42	up: open (as in all.*)
+2026-12-14	P055	w.up.fused	0	0	0	0	up: fused (as in all.*)
+2026-12-14	P055	w.down.uses	494	83	97	674	down: uses (as in all.*)
+2026-12-14	P055	w.down.without	379	74	88	541	down: without (as in all.*)
+2026-12-14	P055	w.down.with	115	9	9	133	down: with (as in all.*)
+2026-12-14	P055	w.down.stranded	0	0	0	0	down: stranded (as in all.*)
+2026-12-14	P055	w.down.open	63	9	4	76	down: open (as in all.*)
+2026-12-14	P055	w.down.fused	0	0	0	0	down: fused (as in all.*)
+2026-12-14	P055	w.off.uses	470	109	64	643	off: uses (as in all.*)
+2026-12-14	P055	w.off.without	280	75	54	409	off: without (as in all.*)
+2026-12-14	P055	w.off.with	190	34	10	234	off: with (as in all.*)
+2026-12-14	P055	w.off.stranded	0	0	0	0	off: stranded (as in all.*)
+2026-12-14	P055	w.off.open	6	0	2	8	off: open (as in all.*)
+2026-12-14	P055	w.off.fused	0	0	0	0	off: fused (as in all.*)
+2026-12-14	P055	w.over.uses	1518	157	148	1823	over: uses (as in all.*)
+2026-12-14	P055	w.over.without	217	44	32	293	over: without (as in all.*)
+2026-12-14	P055	w.over.with	1291	113	115	1519	over: with (as in all.*)
+2026-12-14	P055	w.over.stranded	10	0	1	11	over: stranded (as in all.*)
+2026-12-14	P055	w.over.open	9	4	5	18	over: open (as in all.*)
+2026-12-14	P055	w.over.fused	0	0	0	0	over: fused (as in all.*)
+2026-12-14	P055	w.around.uses	759	107	105	971	around: uses (as in all.*)
+2026-12-14	P055	w.around.without	114	36	30	180	around: without (as in all.*)
+2026-12-14	P055	w.around.with	642	70	75	787	around: with (as in all.*)
+2026-12-14	P055	w.around.stranded	3	1	0	4	around: stranded (as in all.*)
+2026-12-14	P055	w.around.open	6	1	3	10	around: open (as in all.*)
+2026-12-14	P055	w.around.fused	0	0	0	0	around: fused (as in all.*)
+2026-12-14	P055	w.along.uses	694	42	29	765	along: uses (as in all.*)
+2026-12-14	P055	w.along.without	61	19	0	80	along: without (as in all.*)
+2026-12-14	P055	w.along.with	632	23	29	684	along: with (as in all.*)
+2026-12-14	P055	w.along.stranded	1	0	0	1	along: stranded (as in all.*)
+2026-12-14	P055	w.along.open	0	0	1	1	along: open (as in all.*)
+2026-12-14	P055	w.along.fused	0	0	0	0	along: fused (as in all.*)
+2026-12-14	P055	w.across.uses	483	25	37	545	across: uses (as in all.*)
+2026-12-14	P055	w.across.without	15	3	0	18	across: without (as in all.*)
+2026-12-14	P055	w.across.with	468	20	36	524	across: with (as in all.*)
+2026-12-14	P055	w.across.stranded	0	2	1	3	across: stranded (as in all.*)
+2026-12-14	P055	w.across.open	15	1	0	16	across: open (as in all.*)
+2026-12-14	P055	w.across.fused	0	0	0	0	across: fused (as in all.*)
+2026-12-14	P055	w.through.uses	1230	88	97	1415	through: uses (as in all.*)
+2026-12-14	P055	w.through.without	28	8	3	39	through: without (as in all.*)
+2026-12-14	P055	w.through.with	1193	79	92	1364	through: with (as in all.*)
+2026-12-14	P055	w.through.stranded	9	1	2	12	through: stranded (as in all.*)
+2026-12-14	P055	w.through.open	6	0	1	7	through: open (as in all.*)
+2026-12-14	P055	w.through.fused	0	0	0	0	through: fused (as in all.*)
+2026-12-14	P055	w.on.uses	9994	1064	813	11871	on: uses (as in all.*)
+2026-12-14	P055	w.on.without	427	73	61	561	on: without (as in all.*)
+2026-12-14	P055	w.on.with	9508	980	735	11223	on: with (as in all.*)
+2026-12-14	P055	w.on.stranded	59	11	17	87	on: stranded (as in all.*)
+2026-12-14	P055	w.on.open	23	4	1	28	on: open (as in all.*)
+2026-12-14	P055	w.on.fused	0	0	0	0	on: fused (as in all.*)
+2026-12-14	P055	w.now.uses	1276	202	167	1645	now: uses (as in all.*)
+2026-12-14	P055	w.now.without	1246	193	166	1605	now: without (as in all.*)
+2026-12-14	P055	w.now.with	30	9	1	40	now: with (as in all.*)
+2026-12-14	P055	w.now.stranded	0	0	0	0	now: stranded (as in all.*)
+2026-12-14	P055	w.now.open	0	0	0	0	now: open (as in all.*)
+2026-12-14	P055	w.now.fused	0	0	0	0	now: fused (as in all.*)
+2026-12-14	P055	w.then.uses	1227	184	216	1627	then: uses (as in all.*)
+2026-12-14	P055	w.then.without	1227	184	216	1627	then: without (as in all.*)
+2026-12-14	P055	w.then.with	0	0	0	0	then: with (as in all.*)
+2026-12-14	P055	w.then.stranded	0	0	0	0	then: stranded (as in all.*)
+2026-12-14	P055	w.then.open	0	0	0	0	then: open (as in all.*)
+2026-12-14	P055	w.then.fused	0	0	0	0	then: fused (as in all.*)
+2026-12-14	P055	w.here.uses	1154	159	151	1464	here: uses (as in all.*)
+2026-12-14	P055	w.here.without	1154	159	151	1464	here: without (as in all.*)
+2026-12-14	P055	w.here.with	0	0	0	0	here: with (as in all.*)
+2026-12-14	P055	w.here.stranded	0	0	0	0	here: stranded (as in all.*)
+2026-12-14	P055	w.here.open	0	0	0	0	here: open (as in all.*)
+2026-12-14	P055	w.here.fused	0	0	0	0	here: fused (as in all.*)
+2026-12-14	P055	w.where.uses	1090	82	104	1276	where: uses (as in all.*)
+2026-12-14	P055	w.where.without	1071	80	104	1255	where: without (as in all.*)
+2026-12-14	P055	w.where.with	19	2	0	21	where: with (as in all.*)
+2026-12-14	P055	w.where.stranded	0	0	0	0	where: stranded (as in all.*)
+2026-12-14	P055	w.where.open	0	0	0	0	where: open (as in all.*)
+2026-12-14	P055	w.where.fused	153	14	19	186	where: fused (as in all.*)
+2026-12-14	P055	w.back.uses	417	157	84	658	back: uses (as in all.*)
+2026-12-14	P055	w.back.without	414	157	84	655	back: without (as in all.*)
+2026-12-14	P055	w.back.with	3	0	0	3	back: with (as in all.*)
+2026-12-14	P055	w.back.stranded	0	0	0	0	back: stranded (as in all.*)
+2026-12-14	P055	w.back.open	85	18	9	112	back: open (as in all.*)
+2026-12-14	P055	w.back.fused	0	0	0	0	back: fused (as in all.*)
+2026-12-14	P055	w.there.uses	259	173	101	533	there: uses (as in all.*)
+2026-12-14	P055	w.there.without	259	173	101	533	there: without (as in all.*)
+2026-12-14	P055	w.there.with	0	0	0	0	there: with (as in all.*)
+2026-12-14	P055	w.there.stranded	0	0	0	0	there: stranded (as in all.*)
+2026-12-14	P055	w.there.open	0	0	0	0	there: open (as in all.*)
+2026-12-14	P055	w.there.fused	0	0	0	0	there: fused (as in all.*)
+2026-12-14	P055	w.when.uses	727	61	53	841	when: uses (as in all.*)
+2026-12-14	P055	w.when.without	385	33	25	443	when: without (as in all.*)
+2026-12-14	P055	w.when.with	342	28	28	398	when: with (as in all.*)
+2026-12-14	P055	w.when.stranded	0	0	0	0	when: stranded (as in all.*)
+2026-12-14	P055	w.when.open	0	0	0	0	when: open (as in all.*)
+2026-12-14	P055	w.when.fused	1581	280	214	2075	when: fused (as in all.*)
+2026-12-14	P055	w.together.uses	371	42	38	451	together: uses (as in all.*)
+2026-12-14	P055	w.together.without	345	41	38	424	together: without (as in all.*)
+2026-12-14	P055	w.together.with	26	1	0	27	together: with (as in all.*)
+2026-12-14	P055	w.together.stranded	0	0	0	0	together: stranded (as in all.*)
+2026-12-14	P055	w.together.open	0	0	0	0	together: open (as in all.*)
+2026-12-14	P055	w.together.fused	0	0	0	0	together: fused (as in all.*)
+2026-12-14	P055	w.whenever.uses	12	2	1	15	whenever: uses (as in all.*)
+2026-12-14	P055	w.whenever.without	2	1	1	4	whenever: without (as in all.*)
+2026-12-14	P055	w.whenever.with	10	1	0	11	whenever: with (as in all.*)
+2026-12-14	P055	w.whenever.stranded	0	0	0	0	whenever: stranded (as in all.*)
+2026-12-14	P055	w.whenever.open	0	0	0	0	whenever: open (as in all.*)
+2026-12-14	P055	w.whenever.fused	27	9	4	40	whenever: fused (as in all.*)
+2026-12-14	P055	w.wherever.uses	5	1	3	9	wherever: uses (as in all.*)
+2026-12-14	P055	w.wherever.without	4	1	1	6	wherever: without (as in all.*)
+2026-12-14	P055	w.wherever.with	1	0	2	3	wherever: with (as in all.*)
+2026-12-14	P055	w.wherever.stranded	0	0	0	0	wherever: stranded (as in all.*)
+2026-12-14	P055	w.wherever.open	0	0	0	0	wherever: open (as in all.*)
+2026-12-14	P055	w.wherever.fused	12	1	2	15	wherever: fused (as in all.*)
+2026-12-14	P055	other6.uses	216854	18004	14713	249571	uses of heads outside the six named rows of Table 2
+2026-12-14	P055	other6.without	5800	1199	801	7800	complementless tokens of heads outside the six named rows of Table 2
+2026-12-14	P055	axcl.than	48	4	5	57	than: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.at	4	5	2	11	at: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.from	8	1	2	11	from: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.although	0	2	0	2	although: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.to	59	8	1	68	to: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.of	40	5	6	51	of: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.like	1	2	4	7	like: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.into	3	1	1	5	into: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.as	7	1	1	9	as: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.for	30	2	2	34	for: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.during	0	1	0	1	during: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.because	0	0	1	1	because: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	axcl.under	2	0	0	2	under: annotated without a complement, left out (see all.axcl)
+2026-12-14	P055	all.without.types	0	0	0	141	number of distinct head words among complementless tokens
+2026-12-14	P055	all.without.never_with	3281	619	526	4426	complementless tokens of heads that never have a complement in the count
+2026-12-14	P055	fn.Comp	1512	441	176	2129	complementless PPs whose maximal phrase has function Comp (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.Particle	4143	920	662	5725	complementless PPs whose maximal phrase has function Particle (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.Mod	5358	774	723	6855	complementless PPs whose maximal phrase has function Mod (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.Prenucleus	1641	144	136	1921	complementless PPs whose maximal phrase has function Prenucleus (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.other	83	22	15	120	complementless PPs whose maximal phrase has function other (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.PredComp	231	69	49	349	complementless PPs whose maximal phrase has function PredComp (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fn.Supplement	169	13	50	232	complementless PPs whose maximal phrase has function Supplement (other: Coordinate, Head-Prenucleus, Subj and the rest)
+2026-12-14	P055	fam.1	123401	12906	0	136307	uses in trees drafted by the fam.1 family
+2026-12-14	P055	fam.1	1002	228	0	1230	out: uses, fam.1 family
+2026-12-14	P055	fam.1	7140	1493	0	8633	complementless uses in trees drafted by the fam.1 family
+2026-12-14	P055	fam.2	101553	6398	15782	123733	uses in trees drafted by the fam.2 family
+2026-12-14	P055	fam.2	5997	890	1811	8698	complementless uses in trees drafted by the fam.2 family
+2026-12-14	P055	fam.2	832	134	224	1190	out: uses, fam.2 family
+2026-12-14	P055	fam.2	641	107	178	926	out: complementless, fam.2 family
+2026-12-14	P055	fam.2	711	118	210	1039	up: uses, fam.2 family
+2026-12-14	P055	fam.2	574	108	198	880	up: complementless, fam.2 family
+2026-12-14	P055	fam.2	460	48	100	608	before: uses, fam.2 family
+2026-12-14	P055	fam.1	756	180	0	936	out: complementless, fam.1 family
+2026-12-14	P055	fam.1	833	196	0	1029	up: uses, fam.1 family
+2026-12-14	P055	fam.1	693	176	0	869	up: complementless, fam.1 family
+2026-12-14	P055	fam.1	526	120	0	646	before: uses, fam.1 family
+2026-12-14	P055	fam.1	39	21	0	60	before: complementless, fam.1 family
+2026-12-14	P055	fam.2	46	6	17	69	before: complementless, fam.2 family
+2026-12-14	P055	cs.uses	1390	0	0	1390	uses in the 487 construction-selected trees
+2026-12-14	P055	cs.without	86	0	0	86	complementless uses in the 487 construction-selected trees
+2026-12-14	P055	cs.before.uses	2	0	0	2	before: uses in construction-selected trees
+2026-12-14	P055	prt.p028	4947	1142	703	6792	P028's labelled particles recomputed: one-word PP, AdvP or AdjP with a listed particle word in Particle, Comp or PredComp function in a VP
+2026-12-14	P055	prt.both	4894	1140	696	6730	P028 particles that are complementless PPs in this count
+2026-12-14	P055	prt.p028_only.adjp	7	2	4	13	P028 particles annotated AdjP (not in this count)
+2026-12-14	P055	prt.p028_only.other	46	0	3	49	P028 particles annotated PP but not complementless here
+2026-12-14	P055	prt.mine_only.notvp	11	1	4	16	complementless PPs in Particle function whose parent is not a VP
+2026-12-14	P055	prt.mine_only.multiword	8	2	4	14	complementless PPs in Particle function with a modifier (right back, back up) and so not one-word phrases (P028 leaves them out)
+2026-12-14	P055	prt.mine_only.unlisted	2	0	0	2	complementless PPs in Particle function whose word is not on P028's particle list (CGEL [25])
+2026-12-14	P055	margin.p028.particles_all	4947	1142	703	6792	margin: P028/counts.tsv particles_all
+2026-12-14	P055	p028.missed.with	2	0	0	2	particles that P028's pair probe found annotated as PPs with an object (mixing in the names, think through a change of major), by their class in this count
+2026-12-14	P055	p054.strand	264	133	74	471	P054's counted stranded tokens (cells with strand or thatzero, exclusions left out)
+2026-12-14	P055	p054.strand.stranded	263	132	74	469	P054 stranded tokens by their class in this count (the preposition is the lexical head of the gap's parent)
+2026-12-14	P055	p054.strand.absent	1	1	0	2	P054 stranded tokens by their class in this count (the preposition is the lexical head of the gap's parent)
+2026-12-14	P055	check.on.with.n	17	3	0	20	tokens of on.with read (checked.tsv)
+2026-12-14	P055	check.on.with.correct	17	3	0	20	tokens of on.with judged correct
+2026-12-14	P055	check.through.with.n	17	0	3	20	tokens of through.with read (checked.tsv)
+2026-12-14	P055	check.through.with.correct	17	0	3	20	tokens of through.with judged correct
+2026-12-14	P055	check.across.without.n	15	3	0	18	tokens of across.without read (checked.tsv)
+2026-12-14	P055	check.across.without.correct	15	3	0	18	tokens of across.without judged correct
+2026-12-14	P055	check.behind.without.n	32	2	2	36	tokens of behind.without read (checked.tsv)
+2026-12-14	P055	check.behind.without.correct	32	2	2	36	tokens of behind.without judged correct
+2026-12-14	P055	check.outside.without.n	23	14	9	46	tokens of outside.without read (checked.tsv)
+2026-12-14	P055	check.outside.without.correct	23	14	9	46	tokens of outside.without judged correct
+2026-12-14	P055	check.now.without.n	14	1	5	20	tokens of now.without read (checked.tsv)
+2026-12-14	P055	check.now.without.correct	13	1	5	19	tokens of now.without judged correct
+2026-12-14	P055	check.in.with.n	18	0	2	20	tokens of in.with read (checked.tsv)
+2026-12-14	P055	check.in.with.correct	18	0	2	20	tokens of in.with judged correct
+2026-12-14	P055	check.over.with.n	17	2	1	20	tokens of over.with read (checked.tsv)
+2026-12-14	P055	check.over.with.correct	17	2	1	20	tokens of over.with judged correct
+2026-12-14	P055	check.then.without.n	12	4	4	20	tokens of then.without read (checked.tsv)
+2026-12-14	P055	check.then.without.correct	12	4	4	20	tokens of then.without judged correct
+2026-12-14	P055	check.before.with.n	16	4	0	20	tokens of before.with read (checked.tsv)
+2026-12-14	P055	check.before.with.correct	16	4	0	20	tokens of before.with judged correct
+2026-12-14	P055	check.after.with.n	18	2	0	20	tokens of after.with read (checked.tsv)
+2026-12-14	P055	check.after.with.correct	18	2	0	20	tokens of after.with judged correct
+2026-12-14	P055	check.pool.with.n	17	2	1	20	tokens of pool.with read (checked.tsv)
+2026-12-14	P055	check.pool.with.correct	17	2	1	20	tokens of pool.with judged correct
+2026-12-14	P055	check.after.without.n	24	6	3	33	tokens of after.without read (checked.tsv)
+2026-12-14	P055	check.after.without.correct	20	5	2	27	tokens of after.without judged correct
+2026-12-14	P055	check.out.without.n	15	4	1	20	tokens of out.without read (checked.tsv)
+2026-12-14	P055	check.out.without.correct	15	4	1	20	tokens of out.without judged correct
+2026-12-14	P055	check.through.without.n	29	8	3	40	tokens of through.without read (checked.tsv)
+2026-12-14	P055	check.through.without.correct	28	8	3	39	tokens of through.without judged correct
+2026-12-14	P055	check.here.without.n	17	2	1	20	tokens of here.without read (checked.tsv)
+2026-12-14	P055	check.here.without.correct	17	2	1	20	tokens of here.without judged correct
+2026-12-14	P055	check.other.without.n	13	3	4	20	tokens of other.without read (checked.tsv)
+2026-12-14	P055	check.other.without.correct	13	3	4	20	tokens of other.without judged correct
+2026-12-14	P055	check.before.without.n	10	6	4	20	tokens of before.without read (checked.tsv)
+2026-12-14	P055	check.before.without.correct	10	6	4	20	tokens of before.without judged correct
+2026-12-14	P055	check.where.without.n	15	2	3	20	tokens of where.without read (checked.tsv)
+2026-12-14	P055	check.where.without.correct	15	2	3	20	tokens of where.without judged correct
+2026-12-14	P055	check.pool.without.n	15	2	3	20	tokens of pool.without read (checked.tsv)
+2026-12-14	P055	check.pool.without.correct	14	2	3	19	tokens of pool.without judged correct
+2026-12-14	P055	check.up.without.n	16	0	4	20	tokens of up.without read (checked.tsv)
+2026-12-14	P055	check.up.without.correct	16	0	4	20	tokens of up.without judged correct
+2026-12-14	P055	check.after.without.not-eligible	1	0	0	1	tokens of after.without judged not-eligible
+2026-12-14	P055	check.behind.without.stale	2	0	0	2	reads of behind.without whose token is no longer in the cell (left out as axcl or moved by a later rule)
+2026-12-14	P055	check.other.without.stale	2	0	0	2	reads of other.without whose token is no longer in the cell (left out as axcl or moved by a later rule)
+2026-12-14	P055	check.after.without.wrong	3	0	1	4	tokens of after.without judged wrong
+2026-12-14	P055	check.now.without.not-eligible	1	0	0	1	tokens of now.without judged not-eligible
+2026-12-14	P055	check.where.without.stale	2	0	0	2	reads of where.without whose token is no longer in the cell (left out as axcl or moved by a later rule)
+2026-12-14	P055	check.pool.without.wrong	1	0	0	1	tokens of pool.without judged wrong
+2026-12-14	P055	check.after.without.equivocal	0	1	0	1	tokens of after.without judged equivocal
+2026-12-14	P055	check.through.without.wrong	1	0	0	1	tokens of through.without judged wrong
+2026-12-14	P055	check.in.without.n	38	7	5	50	tokens of in.without read (checked.tsv)
+2026-12-14	P055	check.in.without.correct	33	7	4	44	tokens of in.without judged correct
+2026-12-14	P055	check.in.without.wrong	1	0	1	2	tokens of in.without judged wrong
+2026-12-14	P055	check.in.without.not-eligible	3	0	0	3	tokens of in.without judged not-eligible
+2026-12-14	P055	check.fused.n	11	3	2	16	tokens of fused read (checked.tsv)
+2026-12-14	P055	check.fused.correct	10	3	2	15	tokens of fused judged correct
+2026-12-14	P055	check.fused.stale	4	0	0	4	reads of fused whose token is no longer in the cell (left out as axcl or moved by a later rule)
+2026-12-14	P055	check.fused.equivocal	1	0	0	1	tokens of fused judged equivocal
+2026-12-14	P055	check.then.with.n	6	6	1	13	tokens of then.with read (checked.tsv)
+2026-12-14	P055	check.then.with.not-eligible	5	5	1	11	tokens of then.with judged not-eligible
+2026-12-14	P055	check.then.with.wrong	1	1	0	2	tokens of then.with judged wrong
+2026-12-14	P055	check.now.with.n	30	9	1	40	tokens of now.with read (checked.tsv)
+2026-12-14	P055	check.now.with.correct	30	9	1	40	tokens of now.with judged correct
+2026-12-14	P055	check.pool.open.n	18	2	0	20	tokens of pool.open read (checked.tsv)
+2026-12-14	P055	check.pool.open.correct	14	2	0	16	tokens of pool.open judged correct
+2026-12-14	P055	check.pool.open.stale	2	0	0	2	reads of pool.open whose token is no longer in the cell (left out as axcl or moved by a later rule)
+2026-12-14	P055	check.pool.open.equivocal	3	0	0	3	tokens of pool.open judged equivocal
+2026-12-14	P055	check.pool.open.wrong	1	0	0	1	tokens of pool.open judged wrong
+2026-12-14	P055	check.in.without.equivocal	1	0	0	1	tokens of in.without judged equivocal
+2026-12-14	P055	check.fused.hp.n	11	1	3	15	tokens of fused.hp read (checked.tsv)
+2026-12-14	P055	check.fused.hp.correct	11	1	3	15	tokens of fused.hp judged correct
+2026-12-14	P055	check.ext.n	35	9	3	47	tokens of ext read (checked.tsv)
+2026-12-14	P055	check.ext.correct	34	9	3	46	tokens of ext judged correct
+2026-12-14	P055	check.ext.equivocal	1	0	0	1	tokens of ext judged equivocal
+2026-12-14	P055	check.where.with.n	19	2	0	21	tokens of where.with read (checked.tsv)
+2026-12-14	P055	check.where.with.correct	19	2	0	21	tokens of where.with judged correct
+2026-12-14	P055	check.across.without.wrong	0	0	0	0	tokens of across.without judged wrong
+2026-12-14	P055	check.across.without.equivocal	0	0	0	0	tokens of across.without judged equivocal
+2026-12-14	P055	check.across.without.not-eligible	0	0	0	0	tokens of across.without judged not-eligible
+2026-12-14	P055	check.across.without.full	0	0	0	1	across.without was read in full (1 = yes)
+2026-12-14	P055	check.after.with.wrong	0	0	0	0	tokens of after.with judged wrong
+2026-12-14	P055	check.after.with.equivocal	0	0	0	0	tokens of after.with judged equivocal
+2026-12-14	P055	check.after.with.not-eligible	0	0	0	0	tokens of after.with judged not-eligible
+2026-12-14	P055	check.after.without.full	0	0	0	1	after.without was read in full (1 = yes)
+2026-12-14	P055	check.before.with.wrong	0	0	0	0	tokens of before.with judged wrong
+2026-12-14	P055	check.before.with.equivocal	0	0	0	0	tokens of before.with judged equivocal
+2026-12-14	P055	check.before.with.not-eligible	0	0	0	0	tokens of before.with judged not-eligible
+2026-12-14	P055	check.before.without.wrong	0	0	0	0	tokens of before.without judged wrong
+2026-12-14	P055	check.before.without.equivocal	0	0	0	0	tokens of before.without judged equivocal
+2026-12-14	P055	check.before.without.not-eligible	0	0	0	0	tokens of before.without judged not-eligible
+2026-12-14	P055	check.behind.without.wrong	0	0	0	0	tokens of behind.without judged wrong
+2026-12-14	P055	check.behind.without.equivocal	0	0	0	0	tokens of behind.without judged equivocal
+2026-12-14	P055	check.behind.without.not-eligible	0	0	0	0	tokens of behind.without judged not-eligible
+2026-12-14	P055	check.behind.without.full	0	0	0	1	behind.without was read in full (1 = yes)
+2026-12-14	P055	check.ext.wrong	0	0	0	0	tokens of ext judged wrong
+2026-12-14	P055	check.ext.not-eligible	0	0	0	0	tokens of ext judged not-eligible
+2026-12-14	P055	check.ext.full	0	0	0	1	ext was read in full (1 = yes)
+2026-12-14	P055	check.fused.wrong	0	0	0	0	tokens of fused judged wrong
+2026-12-14	P055	check.fused.not-eligible	0	0	0	0	tokens of fused judged not-eligible
+2026-12-14	P055	check.fused.hp.wrong	0	0	0	0	tokens of fused.hp judged wrong
+2026-12-14	P055	check.fused.hp.equivocal	0	0	0	0	tokens of fused.hp judged equivocal
+2026-12-14	P055	check.fused.hp.not-eligible	0	0	0	0	tokens of fused.hp judged not-eligible
+2026-12-14	P055	check.here.without.wrong	0	0	0	0	tokens of here.without judged wrong
+2026-12-14	P055	check.here.without.equivocal	0	0	0	0	tokens of here.without judged equivocal
+2026-12-14	P055	check.here.without.not-eligible	0	0	0	0	tokens of here.without judged not-eligible
+2026-12-14	P055	check.in.with.wrong	0	0	0	0	tokens of in.with judged wrong
+2026-12-14	P055	check.in.with.equivocal	0	0	0	0	tokens of in.with judged equivocal
+2026-12-14	P055	check.in.with.not-eligible	0	0	0	0	tokens of in.with judged not-eligible
+2026-12-14	P055	check.now.with.wrong	0	0	0	0	tokens of now.with judged wrong
+2026-12-14	P055	check.now.with.equivocal	0	0	0	0	tokens of now.with judged equivocal
+2026-12-14	P055	check.now.with.not-eligible	0	0	0	0	tokens of now.with judged not-eligible
+2026-12-14	P055	check.now.with.full	0	0	0	1	now.with was read in full (1 = yes)
+2026-12-14	P055	check.now.without.wrong	0	0	0	0	tokens of now.without judged wrong
+2026-12-14	P055	check.now.without.equivocal	0	0	0	0	tokens of now.without judged equivocal
+2026-12-14	P055	check.on.with.wrong	0	0	0	0	tokens of on.with judged wrong
+2026-12-14	P055	check.on.with.equivocal	0	0	0	0	tokens of on.with judged equivocal
+2026-12-14	P055	check.on.with.not-eligible	0	0	0	0	tokens of on.with judged not-eligible
+2026-12-14	P055	check.other.without.wrong	0	0	0	0	tokens of other.without judged wrong
+2026-12-14	P055	check.other.without.equivocal	0	0	0	0	tokens of other.without judged equivocal
+2026-12-14	P055	check.other.without.not-eligible	0	0	0	0	tokens of other.without judged not-eligible
+2026-12-14	P055	check.out.without.wrong	0	0	0	0	tokens of out.without judged wrong
+2026-12-14	P055	check.out.without.equivocal	0	0	0	0	tokens of out.without judged equivocal
+2026-12-14	P055	check.out.without.not-eligible	0	0	0	0	tokens of out.without judged not-eligible
+2026-12-14	P055	check.outside.without.wrong	0	0	0	0	tokens of outside.without judged wrong
+2026-12-14	P055	check.outside.without.equivocal	0	0	0	0	tokens of outside.without judged equivocal
+2026-12-14	P055	check.outside.without.not-eligible	0	0	0	0	tokens of outside.without judged not-eligible
+2026-12-14	P055	check.outside.without.full	0	0	0	1	outside.without was read in full (1 = yes)
+2026-12-14	P055	check.over.with.wrong	0	0	0	0	tokens of over.with judged wrong
+2026-12-14	P055	check.over.with.equivocal	0	0	0	0	tokens of over.with judged equivocal
+2026-12-14	P055	check.over.with.not-eligible	0	0	0	0	tokens of over.with judged not-eligible
+2026-12-14	P055	check.pool.open.not-eligible	0	0	0	0	tokens of pool.open judged not-eligible
+2026-12-14	P055	check.pool.with.wrong	0	0	0	0	tokens of pool.with judged wrong
+2026-12-14	P055	check.pool.with.equivocal	0	0	0	0	tokens of pool.with judged equivocal
+2026-12-14	P055	check.pool.with.not-eligible	0	0	0	0	tokens of pool.with judged not-eligible
+2026-12-14	P055	check.pool.without.equivocal	0	0	0	0	tokens of pool.without judged equivocal
+2026-12-14	P055	check.pool.without.not-eligible	0	0	0	0	tokens of pool.without judged not-eligible
+2026-12-14	P055	check.then.with.correct	0	0	0	0	tokens of then.with judged correct
+2026-12-14	P055	check.then.with.equivocal	0	0	0	0	tokens of then.with judged equivocal
+2026-12-14	P055	check.then.with.full	0	0	0	1	then.with was read in full (1 = yes)
+2026-12-14	P055	check.then.without.wrong	0	0	0	0	tokens of then.without judged wrong
+2026-12-14	P055	check.then.without.equivocal	0	0	0	0	tokens of then.without judged equivocal
+2026-12-14	P055	check.then.without.not-eligible	0	0	0	0	tokens of then.without judged not-eligible
+2026-12-14	P055	check.through.with.wrong	0	0	0	0	tokens of through.with judged wrong
+2026-12-14	P055	check.through.with.equivocal	0	0	0	0	tokens of through.with judged equivocal
+2026-12-14	P055	check.through.with.not-eligible	0	0	0	0	tokens of through.with judged not-eligible
+2026-12-14	P055	check.through.without.equivocal	0	0	0	0	tokens of through.without judged equivocal
+2026-12-14	P055	check.through.without.not-eligible	0	0	0	0	tokens of through.without judged not-eligible
+2026-12-14	P055	check.through.without.full	0	0	0	1	through.without was read in full (1 = yes)
+2026-12-14	P055	check.up.without.wrong	0	0	0	0	tokens of up.without judged wrong
+2026-12-14	P055	check.up.without.equivocal	0	0	0	0	tokens of up.without judged equivocal
+2026-12-14	P055	check.up.without.not-eligible	0	0	0	0	tokens of up.without judged not-eligible
+2026-12-14	P055	check.where.with.wrong	0	0	0	0	tokens of where.with judged wrong
+2026-12-14	P055	check.where.with.equivocal	0	0	0	0	tokens of where.with judged equivocal
+2026-12-14	P055	check.where.with.not-eligible	0	0	0	0	tokens of where.with judged not-eligible
+2026-12-14	P055	check.where.with.full	0	0	0	1	where.with was read in full (1 = yes)
+2026-12-14	P055	check.where.without.wrong	0	0	0	0	tokens of where.without judged wrong
+2026-12-14	P055	check.where.without.equivocal	0	0	0	0	tokens of where.without judged equivocal
+2026-12-14	P055	check.where.without.not-eligible	0	0	0	0	tokens of where.without judged not-eligible
+2026-12-14	P055	probe.A.pop	295	43	31	369	probe A: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.B.pop	143	16	29	188	probe B: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.as.pop	972	145	87	1204	probe C.as: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.far.pop	323	44	35	402	probe C.far: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.further.pop	280	22	7	309	probe C.further: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.like.pop	2	6	61	69	probe C.like: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.next.pop	69	4	7	80	probe C.next: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.once.pop	367	34	19	420	probe C.once: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.so.pop	1251	248	359	1858	probe C.so: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.C.though.pop	98	28	15	141	probe C.though: population (from probe_totals.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.D.pop	852	172	113	1137	probe D: population (from probe_totals_D.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.E.pop	62	24	11	97	probe E: population (from probe_totals_E.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.E.attributive.pop	92	24	3	119	probe E.attributive: population (from probe_totals_E.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.E.flat.pop	52	5	5	62	probe E.flat: population (from probe_totals_E.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.F.pop	31	9	6	46	probe F: population (from probe_totals_F.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.F.listed.pop	90	10	23	123	probe F.listed: population (from probe_totals_F.tsv, written by the probe list scripts)
+2026-12-14	P055	probe.A.read	75	16	9	100	probe A: hits read
+2026-12-14	P055	probe.A.not-eligible	7	4	6	17	probe A: verdict not-eligible
+2026-12-14	P055	probe.A.by.defective	6	2	4	12	probe A: by the book, defective
+2026-12-14	P055	probe.A.wrong	38	3	0	41	probe A: verdict wrong
+2026-12-14	P055	probe.A.by.stranded	15	2	0	17	probe A: by the book, stranded
+2026-12-14	P055	probe.A.by.with	23	1	0	24	probe A: by the book, with
+2026-12-14	P055	probe.A.correct	21	7	1	29	probe A: verdict correct
+2026-12-14	P055	probe.A.by.without	21	7	1	29	probe A: by the book, without
+2026-12-14	P055	probe.A.equivocal	9	2	2	13	probe A: verdict equivocal
+2026-12-14	P055	probe.A.by.equivocal	9	2	2	13	probe A: by the book, equivocal
+2026-12-14	P055	probe.A.by.not-P	1	2	2	5	probe A: by the book, not-P
+2026-12-14	P055	probe.B.read	75	10	15	100	probe B: hits read
+2026-12-14	P055	probe.B.not-missed	65	8	15	88	probe B: verdict not-missed
+2026-12-14	P055	probe.B.by.not-P	46	7	14	67	probe B: by the book, not-P
+2026-12-14	P055	probe.B.by.with	14	1	0	15	probe B: by the book, with
+2026-12-14	P055	probe.B.missed	9	1	0	10	probe B: verdict missed
+2026-12-14	P055	probe.B.by.without	9	1	0	10	probe B: by the book, without
+2026-12-14	P055	probe.B.by.fused	5	0	1	6	probe B: by the book, fused relative
+2026-12-14	P055	probe.B.equivocal	1	1	0	2	probe B: verdict equivocal
+2026-12-14	P055	probe.B.by.equivocal	1	1	0	2	probe B: by the book, equivocal
+2026-12-14	P055	probe.C.though.read	7	1	2	10	probe C.though: hits read
+2026-12-14	P055	probe.C.though.not-missed	7	1	2	10	probe C.though: verdict not-missed
+2026-12-14	P055	probe.C.though.by.not-P	7	1	2	10	probe C.though: by the book, not-P
+2026-12-14	P055	probe.C.as.read	6	3	1	10	probe C.as: hits read
+2026-12-14	P055	probe.C.as.not-missed	6	3	1	10	probe C.as: verdict not-missed
+2026-12-14	P055	probe.C.as.by.not-P	6	3	1	10	probe C.as: by the book, not-P
+2026-12-14	P055	probe.C.so.read	9	0	1	10	probe C.so: hits read
+2026-12-14	P055	probe.C.so.not-missed	9	0	1	10	probe C.so: verdict not-missed
+2026-12-14	P055	probe.C.so.by.not-P	9	0	1	10	probe C.so: by the book, not-P
+2026-12-14	P055	probe.C.far.read	17	2	1	20	probe C.far: hits read
+2026-12-14	P055	probe.C.far.not-missed	4	1	1	6	probe C.far: verdict not-missed
+2026-12-14	P055	probe.C.far.by.not-P	4	1	1	6	probe C.far: by the book, not-P
+2026-12-14	P055	probe.C.far.open	11	1	0	12	probe C.far: verdict open
+2026-12-14	P055	probe.C.far.by.without	11	1	0	12	probe C.far: by the book, without
+2026-12-14	P055	probe.C.far.open-with	2	0	0	2	probe C.far: verdict open-with
+2026-12-14	P055	probe.C.far.by.with	2	0	0	2	probe C.far: by the book, with
+2026-12-14	P055	probe.C.like.read	0	1	9	10	probe C.like: hits read
+2026-12-14	P055	probe.C.like.not-missed	0	1	9	10	probe C.like: verdict not-missed
+2026-12-14	P055	probe.C.like.by.not-P	0	1	9	10	probe C.like: by the book, not-P
+2026-12-14	P055	probe.C.once.read	9	1	0	10	probe C.once: hits read
+2026-12-14	P055	probe.C.once.not-missed	9	1	0	10	probe C.once: verdict not-missed
+2026-12-14	P055	probe.C.once.by.not-P	9	1	0	10	probe C.once: by the book, not-P
+2026-12-14	P055	probe.C.further.read	20	0	0	20	probe C.further: hits read
+2026-12-14	P055	probe.C.further.not-missed	17	0	0	17	probe C.further: verdict not-missed
+2026-12-14	P055	probe.C.further.by.not-P	17	0	0	17	probe C.further: by the book, not-P
+2026-12-14	P055	probe.C.further.open	3	0	0	3	probe C.further: verdict open
+2026-12-14	P055	probe.C.further.by.without	3	0	0	3	probe C.further: by the book, without
+2026-12-14	P055	probe.C.next.read	8	2	0	10	probe C.next: hits read
+2026-12-14	P055	probe.C.next.not-missed	8	2	0	10	probe C.next: verdict not-missed
+2026-12-14	P055	probe.C.next.by.not-P	8	2	0	10	probe C.next: by the book, not-P
+2026-12-14	P055	probe.D.read	69	19	12	100	probe D: hits read
+2026-12-14	P055	probe.D.not-missed	66	16	10	92	probe D: verdict not-missed
+2026-12-14	P055	probe.D.by.not-P	62	16	9	87	probe D: by the book, not-P
+2026-12-14	P055	probe.D.by.left	4	0	1	5	probe D: by the book, left by the shared list
+2026-12-14	P055	probe.D.missed	2	1	2	5	probe D: verdict missed
+2026-12-14	P055	probe.D.by.without	2	1	2	5	probe D: by the book, without
+2026-12-14	P055	probe.D.equivocal	1	2	0	3	probe D: verdict equivocal
+2026-12-14	P055	probe.D.by.equivocal	1	2	0	3	probe D: by the book, equivocal
+2026-12-14	P055	probe.E.read	62	24	11	97	probe E: hits read
+2026-12-14	P055	probe.E.not-missed	52	21	6	79	probe E: verdict not-missed
+2026-12-14	P055	probe.E.by.not-P	52	21	6	79	probe E: by the book, not-P
+2026-12-14	P055	probe.E.missed	4	0	4	8	probe E: verdict missed
+2026-12-14	P055	probe.E.by.without	4	0	4	8	probe E: by the book, without
+2026-12-14	P055	probe.E.missed-with	4	0	1	5	probe E: verdict missed-with
+2026-12-14	P055	probe.E.by.with	4	0	1	5	probe E: by the book, with
+2026-12-14	P055	probe.E.equivocal	2	2	0	4	probe E: verdict equivocal
+2026-12-14	P055	probe.E.by.equivocal	2	2	0	4	probe E: by the book, equivocal
+2026-12-14	P055	probe.E.open	0	1	0	1	probe E: verdict open
+2026-12-14	P055	probe.E.by.open	0	1	0	1	probe E: by the book, open
+2026-12-14	P055	probe.F.read	31	9	6	46	probe F: hits read
+2026-12-14	P055	probe.F.not-missed	7	6	3	16	probe F: verdict not-missed
+2026-12-14	P055	probe.F.by.not-P	7	6	3	16	probe F: by the book, not-P
+2026-12-14	P055	probe.F.missed	22	3	1	26	probe F: verdict missed
+2026-12-14	P055	probe.F.by.without	22	3	1	26	probe F: by the book, without
+2026-12-14	P055	probe.F.equivocal	2	0	2	4	probe F: verdict equivocal
+2026-12-14	P055	probe.F.by.equivocal	2	0	2	4	probe F: by the book, equivocal
+2026-12-14	P055	probe.A.missed	0	0	0	0	probe A: verdict missed
+2026-12-14	P055	probe.A.not-missed	0	0	0	0	probe A: verdict not-missed
+2026-12-14	P055	probe.A.missed-with	0	0	0	0	probe A: verdict missed-with
+2026-12-14	P055	probe.A.open	0	0	0	0	probe A: verdict open
+2026-12-14	P055	probe.B.correct	0	0	0	0	probe B: verdict correct
+2026-12-14	P055	probe.B.wrong	0	0	0	0	probe B: verdict wrong
+2026-12-14	P055	probe.B.not-eligible	0	0	0	0	probe B: verdict not-eligible
+2026-12-14	P055	probe.B.missed-with	0	0	0	0	probe B: verdict missed-with
+2026-12-14	P055	probe.B.open	0	0	0	0	probe B: verdict open
+2026-12-14	P055	probe.D.correct	0	0	0	0	probe D: verdict correct
+2026-12-14	P055	probe.D.wrong	0	0	0	0	probe D: verdict wrong
+2026-12-14	P055	probe.D.not-eligible	0	0	0	0	probe D: verdict not-eligible
+2026-12-14	P055	probe.D.missed-with	0	0	0	0	probe D: verdict missed-with
+2026-12-14	P055	probe.D.open	0	0	0	0	probe D: verdict open
+2026-12-14	P055	probe.E.correct	0	0	0	0	probe E: verdict correct
+2026-12-14	P055	probe.E.wrong	0	0	0	0	probe E: verdict wrong
+2026-12-14	P055	probe.E.not-eligible	0	0	0	0	probe E: verdict not-eligible
+2026-12-14	P055	probe.F.correct	0	0	0	0	probe F: verdict correct
+2026-12-14	P055	probe.F.wrong	0	0	0	0	probe F: verdict wrong
+2026-12-14	P055	probe.F.not-eligible	0	0	0	0	probe F: verdict not-eligible
+2026-12-14	P055	probe.F.missed-with	0	0	0	0	probe F: verdict missed-with
+2026-12-14	P055	probe.F.open	0	0	0	0	probe F: verdict open
+2026-12-14	P055	probe.C.so.open	0	0	0	0	probe C.so: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.so.open-with	0	0	0	0	probe C.so: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.as.open	0	0	0	0	probe C.as: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.as.open-with	0	0	0	0	probe C.as: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.once.open	0	0	0	0	probe C.once: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.once.open-with	0	0	0	0	probe C.once: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.though.open	0	0	0	0	probe C.though: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.though.open-with	0	0	0	0	probe C.though: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.next.open	0	0	0	0	probe C.next: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.next.open-with	0	0	0	0	probe C.next: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.like.open	0	0	0	0	probe C.like: verdict open (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.like.open-with	0	0	0	0	probe C.like: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.C.further.open-with	0	0	0	0	probe C.further: verdict open-with (open: a preposition without a complement by CGEL, not counted; open-with: a preposition with a complement, not counted; not-missed: not a preposition)
+2026-12-14	P055	probe.D.rest.read	60	13	9	82	probe D hits read that are outside the populations of probes E and F
+2026-12-14	P055	probe.D.rest.not-missed	60	12	8	80	probe D hits outside E and F, verdict not-missed
+2026-12-14	P055	probe.D.rest.missed	0	1	1	2	probe D hits outside E and F, verdict missed
+2026-12-14	P055	probe.D.rest.pop	759	139	96	994	probe D population outside the populations of probes E and F (recomputed here)
+2026-12-14	P055	margin.relabel.pp	2194	310	408	2912	margin: rows of shared/advp-to-pp.tsv with decision pp
+2026-12-14	P055	six.without	7363	1187	1015	9565	complementless tokens of the six named rows of Table 2 (out, up, then, now, here, where)
+2026-12-14	P055	w.out.notwithout	439	75	46	560	out: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.up.notwithout	279	30	13	322	up: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.now.notwithout	30	9	1	40	now: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.then.notwithout	0	0	0	0	then: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.here.notwithout	0	0	0	0	here: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.where.notwithout	19	2	0	21	where: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	w.before.notwithout	901	141	83	1125	before: uses with a complement (overt or stranded) = uses - without
+2026-12-14	P055	check.rest.without.n	28	5	7	40	other.without and pool.without reads pooled: n
+2026-12-14	P055	check.rest.without.correct	27	5	7	39	other.without and pool.without reads pooled: correct
+2026-12-14	P055	fused.clause	1672	295	224	2191	fused relatives by what follows the preposition: clause (finite; VERIFIER: non-finite now class with), none (the trees' own Head-Prenucleus drawing), verbless (VERIFIER: now class with, so empty)
+2026-12-14	P055	fused.none	101	9	15	125	fused relatives by what follows the preposition: clause (finite; VERIFIER: non-finite now class with), none (the trees' own Head-Prenucleus drawing), verbless (VERIFIER: now class with, so empty)
+2026-12-14	P055	fused.verbless	0	0	0	0	fused relatives: verbless
+2026-12-14	P055	alt.all.without	14936	2690	2055	19681	if fused relatives counted as PPs without a complement: all.without + all.fused
+2026-12-14	P055	alt.all.uses	226757	19611	16027	262395	if fused relatives counted: all.uses + all.fused
+2026-12-14	P055	alt.when.without	1966	313	239	2518	if fused relatives counted: w.when.without + w.when.fused
+2026-12-14	P055	alt.where.without	1224	94	123	1441	if fused relatives counted: w.where.without + w.where.fused
+2026-12-14	P055	alt.whenever.without	29	10	5	44	if fused relatives counted: w.whenever.without + w.whenever.fused
+2026-12-14	P055	alt.wherever.without	16	2	3	21	if fused relatives counted: w.wherever.without + w.wherever.fused
+2026-12-14	P055	other6.types	0	0	0	135	distinct heads among complementless tokens outside the six named rows of Table 2
+2026-12-14	P055	probe.A.ax.read	46	8	8	62	probe A hits read whose word is in tables.AX (the words left out as axcl)
+2026-12-14	P055	probe.A.ax.not-eligible	7	3	6	16	probe A hits of AX words, verdict not-eligible
+2026-12-14	P055	probe.A.ax.wrong	30	3	0	33	probe A hits of AX words, verdict wrong
+2026-12-14	P055	probe.A.ax.equivocal	9	2	2	13	probe A hits of AX words, verdict equivocal
+2026-12-14	P055	probe.A.ax.correct	0	0	0	0	probe A hits of AX words judged complementless by the book
+2026-12-14	P055	other18.uses	176749	14785	12222	203756	four retrofit: uses of every head outside the eighteen prepositions of Table 1, all.uses minus the w.<p>.uses of those eighteen
+2026-12-14	P055	other18.without	8434	1323	1122	10879	four retrofit: uses without a complement of every head outside the eighteen, all.without minus their w.<p>.without
+2026-12-14	P055	six.uses	8130	1303	1075	10508	four retrofit: uses of the six named heads of Table 2 (out, up, then, now, here, where), all.uses minus other6.uses

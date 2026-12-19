@@ -1,4 +1,4 @@
-// CGEL claim catalogue: filters on the index page. Progressive enhancement:
+// CGEL commentary: filters on the index page. Progressive enhancement:
 // without this script the full list is shown in CGEL page order.
 (function () {
   const form = document.querySelector('form.filters');

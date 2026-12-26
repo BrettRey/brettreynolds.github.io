@@ -1,16 +1,16 @@
 {
   "id": "CG-3505",
-  "topic": "Multiple exclusive disjunction needs an exactly-one definition",
-  "assessment": "Argument gap",
+  "topic": "Exclusive disjunction of three alternatives can be defined in two ways",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 15,
     "section": "2.2.1",
     "page": "1294–1296"
   },
-  "claim": "CGEL defines exclusive disjunction for two propositions. For [18ii] it says that negating \"just one of them\" would mean all three, any two, or none.",
-  "finding": "Iterated binary exclusive disjunction is true when one or all three disjuncts are true, and its negation is true when two or none are. The argument assumes an n-ary \"exactly one\" operator that isn't defined.",
-  "proposed_wording": "State that the exclusive analysis of [18i] is taken as \"exactly one of the alternatives\", and note that the iterated binary version fails as well.",
+  "claim": "CGEL defines exclusive disjunction for two propositions on p. 1294. For the three alternatives in [18] it uses “just one of them”, and says that negating this would mean all three, any two, or none.",
+  "finding": "There are two ways to extend the two-place definition to three alternatives. One is “just one of them”, which CGEL uses on p. 1296. The other is to apply the two-place connective twice, which gives a statement that's true when one or all three alternatives hold. Its negation is true when two or none hold. CGEL's argument succeeds on both, because [18ii] means that none of the three will be appointed.",
+  "proposed_wording": "Add that applying the two-place connective twice gives a different result from “just one of them”, and that it fails for [18ii] as well.",
   "related": "p. 1294 Inclusive and exclusive disjunction; p. 1296 [18] and discussion",
   "semantic_inference": true,
   "condition": "None",
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 1294, Inclusive and exclusive disjunction",
       "example": "“It is true if and only if exactly one of “P” and “Q” is true.”",
-      "establishes": "Exclusive disjunction is defined only for two propositions.",
+      "establishes": "The definition on p. 1294 is for two propositions. On p. 1296 CGEL considers the interpretation where exactly one of three alternatives holds.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -36,11 +36,5 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-3505/",
-  "ai_check": {
-    "result": "withdraw",
-    "kind": "answered elsewhere",
-    "readers": 1,
-    "reason": "P. 1296 states the proposition being negated in words, ‘that they will appoint just one of them’, so the exactly-one reading is explicit and nothing depends on iterating the binary operator."
-  }
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-3505/"
 }

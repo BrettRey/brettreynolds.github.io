@@ -1,6 +1,6 @@
 {
   "id": "CG-6498",
-  "topic": "[56] confounds discourse familiarity with end-weight",
+  "topic": "Both infelicitous long passives have a personal pronoun in the <i>by</i> phrase",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,12 +8,12 @@
     "section": "10.2",
     "page": 1444
   },
-  "claim": "CGEL attributes the infelicity of [56ii] to a discourse-new subject paired with a discourse-old NP in the by phrase.",
-  "finding": "In [56ii] the subject is a heavy appositive NP, <i>The current mayor, Angela Cooke</i>, and the by phrase holds the light pronoun <i>him</i>. End-weight disfavours that order on its own. In [56i] the light subject <i>she</i> precedes the heavier <i>George Hendricks</i>, so weight and familiarity line up in both examples.",
-  "proposed_wording": "Add a control in which the two NPs are of similar weight, e.g. after <i>George Hendricks will take office next month</i>, test <i>#Angela Cooke will be succeeded by Hendricks</i>.",
-  "related": "p. 1444 §10.2 [56] and discussion",
+  "claim": "CGEL says that what makes [56ii] and [57ii] infelicitous is a subject that's less familiar in the discourse than the NP after <i>by</i>.",
+  "finding": "The NP after <i>by</i> is a personal pronoun in both, <i>him</i> in [56ii] and <i>me</i> in [57ii], and the subject is heavier in each. CGEL says on p. 1371 that heavy constituents tend to be new and that old entities are often referred to by pronouns, but that weight and familiarity are distinct. These examples don't separate them. For inversion, [4ii] on p. 1386 does better, because its discourse-old NP is <i>all of the pots</i>, not a pronoun.",
+  "proposed_wording": "Add an example in which the discourse-old NP is a full NP about as heavy as the subject, and report the judgment, e.g. <i>George Hendricks will take office next month. Angela Cooke will be succeeded by Hendricks.</i>",
+  "related": "p. 1444 §10.2 [56], [57] and discussion; cf. p. 1371 §2 on weight and p. 1386 §5.2 [4]",
   "semantic_inference": false,
-  "condition": "Sufficient",
+  "condition": "Diagnostic only",
   "internal_tension": false,
   "family": "Information packaging",
   "evidence": [
@@ -21,18 +21,26 @@
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1444 [56ii]",
-      "example": "“#The current mayor, Angela Cooke, will be succeeded by him.”",
-      "establishes": "A heavy discourse-new subject is paired with a light discourse-old pronoun.",
+      "locator": "p. 1444 [56ii], [57ii]",
+      "example": "<i>The current mayor, Angela Cooke, will be succeeded by him.</i> / <i>A press conference will be held by me at 3 p.m. today.</i>",
+      "establishes": "Each example marked infelicitous pairs a heavier, discourse-new subject with a pronoun after <i>by</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1371 §2",
+      "example": "“Nevertheless weight and familiarity are distinct concepts”",
+      "establishes": "CGEL itself keeps the two factors apart.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 1444 [56ii]",
-      "example": "<i>George Hendricks will take office next month. #Angela Cooke will be succeeded by Hendricks.</i>",
-      "establishes": "With weight balanced, this isolates discourse familiarity.",
+      "example": "<i>George Hendricks will take office next month. Angela Cooke will be succeeded by Hendricks.</i>",
+      "establishes": "This keeps the new + old order but has no pronoun and little difference in weight. Its status needs to be tested.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

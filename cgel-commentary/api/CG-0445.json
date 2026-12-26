@@ -1,6 +1,6 @@
 {
   "id": "CG-0445",
-  "topic": "The consequence in conditional <i>or</i> can be a welcome fallback",
+  "topic": "Conditional <i>or</i> needn't present the second coordinate as less desirable",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,21 +8,39 @@
     "section": "2.2.4",
     "page": 1304
   },
-  "claim": "The construction presents the second alternative as less desirable in all cases.",
-  "finding": "Urgency and threat explain that preference in the examples. In an offer with a fallback, the second clause can specify what happens if the first option is declined while explicitly making both outcomes welcome.",
-  "proposed_wording": "State the preference for threats and urgent directives, and give a neutral or favourable fallback context.",
-  "related": "p. 1304 [36] and discussion of preference",
+  "claim": "CGEL says that with <i>or</i> in its conditional use “the second coordinate is always presented as the less desirable alternative”.",
+  "finding": "That fits [36], where the second coordinate is a missed train, lateness, or dismissal. In inferential uses it plays no part. <i>It must have rained, or the ground wouldn't be wet</i> has the remote conditional reading of [36ii], but the second clause gives a reason for believing the first, not an outcome to be avoided. An offer with a fallback can also make both alternatives welcome, as in <i>Phone me tonight, or I'll call you in the morning</i>.",
+  "proposed_wording": "Say that the second coordinate is typically presented as the less desirable alternative in directives, threats, and statements of practical necessity, as in [36], but not in inferential uses or in offers with a fallback.",
+  "related": "p. 1303 §2.2.4 [36]; p. 1304, discussion of preference",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
   "family": "Coordination and supplementation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Chapter 15 audit, 1 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1304 [36] and discussion of preference",
-      "example": "<i>Finish the test now or you’ll get another hour tomorrow. Either option works for me.</i>",
+      "locator": "p. 1303 §2.2.4 [36ii]",
+      "example": "<i>I left early or I would have missed my train.</i>",
+      "establishes": "CGEL's remote example, whose conditional pattern the inferential cases share.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-6ff1d9c6e5252b85ec58",
+      "example": "The radius of curvature of the depressions in the monkey <i>must have been greater than that of the balls or they would not pile in the first place</i>.",
+      "establishes": "Conditional <i>or</i> supports an inference, and the second alternative isn't presented as less desirable.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "example": "<i>Phone me tonight, or I'll call you in the morning. Either is fine.</i>",
+      "establishes": "The second coordinate states what follows if the first isn't realized, and the speaker is content with both.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

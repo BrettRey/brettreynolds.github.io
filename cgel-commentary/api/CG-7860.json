@@ -9,8 +9,8 @@
     "page": 896
   },
   "claim": "CGEL says that in the parenthetical construction the anchor is syntactically a main clause.",
-  "finding": "A parenthetical can interrupt a subordinate clause: <i>She said that the bridge was, I think, quite safe</i>. Here <i>I think</i> attaches within the content clause, which stays subordinate to <i>said</i>. The claim holds for unembedded anchors like those in [14b].",
-  "proposed_wording": "Say that the anchor is not subordinate to the parenthetical, and allow that it may be embedded in a larger clause.",
+  "finding": "A parenthetical can also attach to a clause that is itself subordinate. In <i>She has a brother who is, I think, a dentist</i> the anchor is a relative clause: what <i>I think</i> qualifies is that he's a dentist, not that she has a brother. CGEL's claim holds for unembedded anchors like those in [14b].",
+  "proposed_wording": "Say that the anchor isn't subordinate to the parenthetical, and allow that it may be subordinate within a larger clause.",
   "related": "p. 896 §5.3, below [14]",
   "semantic_inference": false,
   "condition": "None",
@@ -19,11 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 896",
-      "example": "<i>She said that the bridge was, I think, quite safe.</i>",
-      "establishes": "A parenthetical can attach within a subordinate content clause.",
+      "locator": "p. 896 §5.3",
+      "example": "<i>She has a brother who is, I think, a dentist.</i>",
+      "establishes": "A parenthetical can have a relative clause as its anchor.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-f5762c61a176c83f5457 (Open American National Corpus)",
+      "example": "The first (<i>to which most of us know the answer, I suppose</i>, but that makes it no less legitimate) is, What is the nautical term for the left and right sides of a boat?",
+      "establishes": "A parenthetical is attested with a supplementary relative clause as its anchor.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

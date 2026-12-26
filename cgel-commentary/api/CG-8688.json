@@ -8,22 +8,31 @@
     "section": "5",
     "page": 1751
   },
-  "claim": "CGEL says [1iii] shows that dashes don't insulate the interpolation, because plural <i>were</i> agrees with <i>the book</i> together with the interpolation.",
-  "finding": "Singular agreement with a dash-set addition is also normal: <i>My father – and his father before him – was a farmer</i>; <i>The book – and the movie – was strongly condemned</i>. Dashes allow the interpolation to count in the host but don't require it. [1iii] shows only that dashes needn't insulate.",
-  "proposed_wording": "Say that dashes, unlike parentheses, permit the interpolation to count in the host, as with <i>were</i> in [1iii], while singular agreement treating it as an aside remains possible.",
-  "related": "p. 1750–1751 §5 [1iii] and discussion",
+  "claim": "CGEL says [1iii] shows that dashes don't insulate the interpolation, because plural <i>were</i> agrees with <i>the book</i> together with the interpolation. On p. 1361 it says of <i>The manager – and her secretary – have been charged</i> that <i>have</i> would have to be replaced by <i>has</i> if the supplement were omitted.",
+  "finding": "Singular agreement is also found when the interpolation is present, as in the attested example whose subject is <i>Ruddy's book</i> plus a dash-set addition, with the verb <i>is</i>. So a dash-set addition can count towards agreement but needn't. [1iii] shows only that dashes don't have to insulate.",
+  "proposed_wording": "Say that dashes, unlike parentheses, allow the interpolation to count in the host, as with <i>were</i> in [1iii], but that singular agreement, treating it as an aside, is also possible.",
+  "related": "p. 1750–1751 §5 [1iii] and discussion; p. 1361 Ch. 15 §5.2 [33]",
   "semantic_inference": false,
   "condition": "None",
   "internal_tension": false,
   "family": "Punctuation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "variant of p. 1750 [1iii]",
-      "example": "<i>The book – and the movie – was strongly condemned by the Legion of Decency.</i>",
-      "establishes": "Singular agreement with the dash-set addition is acceptable.",
+      "locator": "sent_id llm-cgel-e3779931d3c7eb237b18",
+      "example": "<i>Ruddy's book--and the entire movement he has helped create--is utterly preposterous.</i>",
+      "establishes": "Published prose has singular agreement across a dash-set addition introduced by <i>and</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1361 Ch. 15 §5.2 [33]",
+      "example": "<i>The manager – and her secretary – have been charged with defamation.</i>",
+      "establishes": "Chapter 15 also mentions only the plural when the supplement is present.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {

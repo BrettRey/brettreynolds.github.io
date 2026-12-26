@@ -1,6 +1,6 @@
 {
   "id": "CG-6901",
-  "topic": "Optional plural suffixes in parentheses can create agreement dilemmas",
+  "topic": "Agreement can depend on a parenthesised plural suffix",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 1748
   },
   "claim": "Footnote 16 says the only systematic exception to the omissibility of a parenthesised element is the choice between <i>a</i> and <i>an</i> before it.",
-  "finding": "An optional inflectional suffix, as in [1vii], also makes words outside the parentheses depend on it: <i>this/these file(s)</i>, <i>The file(s) checked out has/have to be approved</i>. [1vii] avoids the problem only because <i>must</i> shows no agreement.",
-  "proposed_wording": "Add to footnote 16 that a determinative or verb agreeing with a noun marked <i>(s)</i> faces the same choice. Note that [1vii] sidesteps it with a non-agreeing modal.",
+  "finding": "An optional plural suffix, as in [1vii], is another systematic exception. In <i>The precise role(s) of any of the identified genes … remain to be elucidated</i>, the plural verb depends on the <i>(s)</i>, and dropping it leaves <i>*The precise role … remain</i>. Other writers let the singular decide, as in <i>a factor(s) required for reprogramming of donor nuclei is removed</i>. [1vii] avoids the choice only because <i>any</i> and <i>must</i> go with either number.",
+  "proposed_wording": "Add to footnote 16 that a determiner or verb agreeing with a noun marked <i>(s)</i> sometimes agrees with the plural form and so depends on the parenthesised suffix. Note that [1vii] avoids the issue with <i>any</i> and <i>must</i>.",
   "related": "p. 1748 §4 n. 16 and [1vii]",
   "semantic_inference": false,
   "condition": "None",
@@ -23,15 +23,25 @@
       "url": null,
       "locator": "p. 1748 §4 [1vii]",
       "example": "<i>Any file(s) checked out must be approved by the librarian.</i>",
-      "establishes": "The printed example uses a modal that shows no agreement.",
+      "establishes": "The printed example uses <i>any</i> and a modal, neither of which shows number.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "example": "<i>The file(s) checked out has/have to be approved by the librarian.</i>",
-      "establishes": "Neither <i>has</i> nor <i>have</i> suits both readings of <i>file(s)</i>.",
+      "locator": "sent_id llm-cgel-42d7ac6e68074fa4c74d",
+      "example": "<i>The precise role(s) of any of the identified genes in the intracellular survival of mycobacteria remain to be elucidated.</i>",
+      "establishes": "The verb agrees with the plural, so the parenthesised suffix can't be omitted.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-b83657b048ad97b3530c",
+      "example": "<i>a factor(s) required for reprogramming of donor nuclei is removed with the pronuclei from recipient zygotes</i>",
+      "establishes": "Here the determiner and verb agree with the singular, as CGEL's generalization predicts.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,17 +1,17 @@
 {
   "id": "CG-2380",
-  "topic": "From-less to marks endpoints in X to Y frames",
+  "topic": "Endpoint <i>to</i> without <i>from</i> follows a pattern",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 8,
     "section": "7.1",
-    "page": 703
+    "page": "702–703"
   },
-  "claim": "<i>Until</i>/<i>till</i> is the usual endpoint preposition, with <i>to</i> largely restricted to constructions that also contain a <i>from</i> phrase, as in <i>She was in hospital until</i>/∗<i>to Thursday</i>.",
-  "finding": "<i>To</i> marks an endpoint without <i>from</i> in the paired frame <i>X to Y</i> (<i>We're open 9 to 5</i>, <i>I work Monday to Friday</i>) and with nouns denoting an end (<i>She stayed to the end</i>). The restriction holds for <i>to</i> with a single time NP, as in the starred example.",
-  "proposed_wording": "Restate: without a <i>from</i> phrase, endpoint <i>to</i> occurs in the frame <i>X to Y</i> and with nouns like <i>end</i>, but not with a single time NP.",
-  "related": "p. 703 §7.1, Starting-point and endpoint prepositions",
+  "claim": "CGEL says endpoint <i>to</i> is “largely restricted to constructions containing a <i>from</i> phrase as well”, with the contrast <i>She was in hospital until</i>/∗<i>to Thursday</i> (p. 703). Page 708 says it's “hardly used except in combination with <i>from</i>”.",
+  "finding": "The exceptions are regular, and neither page describes them. <i>To</i> marks an endpoint without <i>from</i> in the paired frame <i>X to Y</i> (<i>We're open 9 to 5</i>, <i>I work Monday to Friday</i>), with nouns denoting an end (CGEL's own <i>Do we have to stay to the end?</i>, p. 205), and in <i>to this day</i>. The restriction holds for <i>to</i> with a single clock or calendar NP, as in the starred example.",
+  "proposed_wording": "Restate: without a <i>from</i> phrase, endpoint <i>to</i> occurs in the frame <i>X to Y</i>, with nouns like <i>end</i>, and in <i>to this day</i>, but not normally with a single clock or calendar NP.",
+  "related": "pp. 702–703 §7.1, Starting-point and endpoint prepositions; p. 708 §7.3, Realisation of terminal-point duration elements; p. 205",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -27,12 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 703 §7.1",
-      "example": "<i>She stayed to the end.</i>",
-      "establishes": "Endpoint <i>to</i> without <i>from</i> with an end-denoting NP.",
+      "locator": "p. 205",
+      "example": "<i>Do we have to stay to the end?</i>",
+      "establishes": "CGEL itself uses endpoint <i>to</i> without <i>from</i> with an end-denoting NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-56d4c84c3a5ce6d6a00c",
+      "example": "<i>The mirror is kept to this day at the Shinto shrine of Ise-Shima.</i>",
+      "establishes": "<i>To this day</i> gives the endpoint of a duration with no <i>from</i> phrase.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

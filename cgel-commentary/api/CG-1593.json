@@ -1,6 +1,6 @@
 {
   "id": "CG-1593",
-  "topic": "Generic numerous relies on a collective head",
+  "topic": "Generic numerous isn't the quantificational numerous",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,21 +9,30 @@
     "page": 393
   },
   "claim": "CGEL says determinatives like <i>various</i> don't allow a generic interpretation, while adjectival <i>numerous</i> does: <i>Numerous tiger populations are dangerous</i> can mean populations with large numbers of tigers are dangerous.",
-  "finding": "The generic reading uses a sense of <i>numerous</i>, 'having many members', that is available only with a collective head like <i>population</i>. With a non-collective head, <i>Numerous tigers are dangerous</i> has no generic reading, so the test doesn't separate adjectives from determinatives.",
-  "proposed_wording": "Control the head: compare <i>various</i> and <i>numerous</i> with non-collective heads, or use an adjective whose sense stays constant.",
-  "related": "p. 393 §7.10 tiger populations discussion",
+  "finding": "The generic reading belongs to the sense 'having many members', which needs a collective head like <i>population</i>. In the sense 'many', which is the one comparable to <i>various</i>, <i>numerous</i> has no generic reading either: <i>Numerous tigers are dangerous</i> isn't about tigers in general. CGEL treats <i>numerous</i> as an adjective there too (p. 353), so an adjective of quantity fails the test just as <i>various</i> does.",
+  "proposed_wording": "Rest the contrast with <i>numerous</i> on the partitive (<i>certain of the delegates</i>), and drop the generic test or say that it separates property senses from quantificational ones, not adjectives from determinatives.",
+  "related": "p. 393 §7.10, <i>tiger populations</i> discussion; p. 353 §3.4 [68iii]; p. 358 §5 on adjectives that express quantification",
   "semantic_inference": true,
   "condition": "Diagnostic only",
   "internal_tension": false,
   "family": "Quantification and alternatives",
   "evidence": [
     {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 353 §3.4(b)",
+      "example": "<i>numerous objections</i>",
+      "establishes": "CGEL counts quantificational <i>numerous</i> as an adjective.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "p. 393",
       "example": "<i>Numerous tigers are dangerous.</i>",
-      "establishes": "Numerous lacks a generic reading when the head isn't collective.",
+      "establishes": "In the sense 'many', adjectival <i>numerous</i> has no generic reading.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

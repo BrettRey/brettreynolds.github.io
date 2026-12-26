@@ -9,8 +9,8 @@
     "page": 1749
   },
   "claim": "CGEL says non-integrable parenthesised elements must follow their anchor. It contrasts [1ii] with a starred example in which the parenthesis precedes <i>Southern liberals</i>.",
-  "finding": "Main-clause comments that point forward, often with cataphoric <i>this</i>, precede the constituent they concern: <i>She married (and this will surprise you) a Republican</i>; <i>He owns (I'm not making this up) eleven cats</i>. The starred example also separates <i>of</i> from its object, so it doesn't isolate the effect of order.",
-  "proposed_wording": "Restrict the constraint to elements that comment back on an anchor. Test it with a control that doesn't split a preposition from its complement, such as <i>The committee included (there are still a few around) Southern liberals</i>.",
+  "finding": "Main-clause comments that point forward precede the material they concern: <i>She married (and this will surprise you) a Republican</i>; <i>My point is just that (here comes my contribution to Western thought) evolutionary psychology needn't … be used to excuse evildoers</i>. The starred example fails for other reasons. Its <i>a few</i> needs <i>Southern liberals</i> as antecedent, and the parenthesis separates <i>of</i> from its object.",
+  "proposed_wording": "Restrict the constraint to elements that comment back on an anchor, or that contain an anaphor to it, and say that comments pointing forward precede what they concern.",
   "related": "p. 1749 §4, Linear position, and [1ii]",
   "semantic_inference": true,
   "condition": "Distributional restriction",
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 1749 §4, Linear position",
       "example": "∗ <i>The committee included a group of (there are still a few around) Southern liberals.</i>",
-      "establishes": "The test example both reverses the order and strands <i>of</i>.",
+      "establishes": "The test example has <i>a few</i> before its antecedent and also separates <i>of</i> from its object.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -32,6 +32,15 @@
       "url": null,
       "example": "<i>She married (and this will surprise you) a Republican.</i>",
       "establishes": "A main-clause comment can precede the constituent it concerns.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-a192afcf22adfe249002",
+      "example": "<i>My point is just that (here comes my contribution to Western thought) evolutionary psychology needn't, as Gould fears, be used to excuse evildoers as victims of biology.</i>",
+      "establishes": "A non-integrable main clause in parentheses precedes the clause it comments on.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

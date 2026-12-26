@@ -1,6 +1,6 @@
 {
   "id": "CG-2819",
-  "topic": "The answer conditions aren't cancellable implicatures",
+  "topic": "Page 913 calls implicatures what p. 900 calls premises",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,12 +9,12 @@
     "page": 913
   },
   "claim": "CGEL says the answer in [34] implicates that United is a team, and the answer in [38i] implicates that calling the police is doing something.",
-  "finding": "These propositions can't be cancelled. <i>United, which isn't a team</i> doesn't work as an answer to <i>Which team do you support?</i> They are conditions on something counting as an answer, closer to entailment or presupposition than to implicature, and the term blurs semantics and pragmatics.",
-  "proposed_wording": "Replace <i>implicates</i> with wording that presents these as conditions on answerhood, for example <i>is an answer only if</i> United is a team.",
-  "related": "p. 913 §7.10(c), discussion of [38]; p. 914 discussion of [39]",
+  "finding": "By default, CGEL's <i>implicature</i> means conversational implicature (p. 39), and p. 40 says that the possibility of cancellation is an essential feature of those. These propositions can't be cancelled while the reply still counts as a true answer: <i>United, which isn't a team</i> doesn't properly answer <i>Which team do you support?</i> Page 900 describes the same relation differently. There, interpreting a response as an answer adds “whatever additional premise is needed”, such as “Mikhail Gorbachov is/was a Soviet president”. That account fits [34] and [38i] better than implicature does.",
+  "proposed_wording": "Replace <i>implicates</i> with the terms of §6.3: the answer in [34] needs the additional premise “United is a team”, and the answer in [38i] needs the premise “For me to call the police is for me to do something”.",
+  "related": "p. 913 §7.10(c), discussion of [38]; p. 914 discussion of [39]; p. 900 §6.3 [9]; p. 39–40 Ch. 1, §5.3",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
@@ -32,7 +32,25 @@
       "url": null,
       "locator": "cancellation test",
       "example": "<i>Which team do you support? – #United, which isn't a team.</i>",
-      "establishes": "The proposition can't be cancelled, so it isn't an implicature.",
+      "establishes": "The proposition can't be denied while the reply still counts as a true answer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 900 §6.3, discussion of [9]",
+      "example": "“If you interpret a response as an answer you add to its content whatever additional premise is needed for the presupposition to be entailed.”",
+      "establishes": "The same kind of proposition is treated as a premise that goes with taking the reply as an answer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 40 Ch. 1, §5.3",
+      "example": "“The possibility of cancellation is an essential feature of conversational implicatures.”",
+      "establishes": "CGEL’s own test for the default sense of <i>implicature</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "CG-4380",
-  "topic": "The frequency comparison of -hood and -dom is unsupported",
+  "topic": "A count doesn't show <i>·hood</i> to be much less frequent than <i>·dom</i>",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 1701
   },
   "claim": "The text says <i>·hood</i> is much less frequently used than <i>·dom</i>.",
-  "finding": "No measure is given, and it's unclear whether types, tokens or new coinages are meant. <i>Childhood</i>, <i>likelihood</i> and <i>neighbourhood</i> are very frequent, and coinages like <i>personhood</i> and <i>statehood</i> are common.",
-  "proposed_wording": "State whether the comparison concerns types, tokens or recent coinages, and support it, or drop it.",
+  "finding": "No measure is given, and a count doesn't bear the claim out. In about 110,000 sentences, words in <i>·hood</i> have roughly 370 tokens and words in <i>·dom</i> roughly 400, and more than nine in ten of the <i>·dom</i> tokens are <i>freedom</i>, <i>kingdom</i>, or <i>wisdom</i>. <i>·Hood</i> has at least as many different words in the sample, among them <i>childhood</i>, <i>likelihood</i>, <i>adulthood</i>, <i>nationhood</i>, and <i>statehood</i>. <i>·Dom</i> may still be the more productive in new coinages, but that's a different claim.",
+  "proposed_wording": "Read “Though perhaps less often used than <i>·dom</i> in new words, it's still available for them”, or drop the comparison.",
   "related": "p. 1701 §5.7.2(f)",
   "semantic_inference": false,
   "condition": "None",
@@ -18,12 +18,12 @@
   "family": "Lexical word-formation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "p. 1701 §5.7.2(f)",
-      "example": "<i>childhood</i>, <i>likelihood</i>, <i>neighbourhood</i>, <i>personhood</i>",
-      "establishes": "<i>·hood</i> words are frequent, so the comparison needs a defined measure.",
+      "locator": "109,939 sentences; case-insensitive count of word forms in the text lines, 22 December 2026",
+      "example": "<i>freedom(s)</i> 186, <i>kingdom(s)</i> 131, <i>wisdom</i> 53; <i>neighbo(u)rhood(s)</i> 126, <i>childhood(s)</i> 90, <i>nationhood</i> 31, <i>adulthood</i> 16",
+      "establishes": "The two suffixes have similar totals, and those for <i>·dom</i> depend on three words.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

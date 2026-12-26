@@ -1,28 +1,47 @@
 {
   "id": "CG-0662",
-  "topic": "Parenthesized material can supply a term used in later discourse",
+  "topic": "A term introduced in parentheses can be used in later sentences",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 20,
     "section": "4",
-    "page": "1748–1750"
+    "page": 1750
   },
-  "claim": "The insulation account extends from local agreement and dependency to a star on later use of a term introduced in parentheses.",
-  "finding": "Definitions in parentheses can establish terminology for later sentences. The loss of that information on removing parentheses has a different consequence from a subject–verb agreement failure in the same clause.",
-  "proposed_wording": "Keep the local grammatical contrasts. Describe introduction of a term as a separate question about whether the text prepares the reader for its later use.",
-  "related": "p. 1748 §4 [1] and n. 16, p. 1750 [4iv]",
+  "claim": "CGEL says the main text can't depend on parenthesised material for its well-formedness or interpretation. It stars [4iv], where <i>agglutinating</i> is introduced in parentheses and used in the next sentence.",
+  "finding": "CGEL regularly does what [4iv] is starred for. On p. 1625 it writes <i>The immediate constituents (ICs) of un·gentle·man·ly</i> and then uses <i>the ICs of gentlemanly</i> in the next sentence, and on p. 216 it introduces <i>S</i> and <i>O</i> in parentheses and uses them in the text that follows. The later sentences are hard to understand without the parenthesised term, but they aren't ill-formed. That differs from the agreement failure in [4i].",
+  "proposed_wording": "Keep [4i–iii] as evidence that the main clause can't depend grammatically on parenthesised material. Drop the star on [4iv], and say that a term introduced in parentheses can be used in later sentences.",
+  "related": "p. 1750 §4 [4iv] and discussion; p. 1748 §4; p. 1625 Ch. 19; p. 216 Ch. 4",
   "semantic_inference": true,
   "condition": "Diagnostic only",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Punctuation",
   "evidence": [
     {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1625",
+      "example": "“The immediate constituents (ICs) of <i>un·gentle·man·ly</i>, for example, are <i>un</i> + <i>gentlemanly</i>”; “the ICs of <i>gentlemanly</i>”",
+      "establishes": "CGEL introduces a term in parentheses and relies on it in later text.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 216",
+      "example": "“The default type of internal core complement is an object (O). Whereas all canonical clauses contain an S, they may or may not contain an O”",
+      "establishes": "The next sentence depends for its interpretation on a label introduced in parentheses.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
       "role": "Constructed control",
-      "source": "Chapter 20 audit, 1 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
       "locator": "A matched term-introduction control",
-      "example": "<i>These languages (here called “agglutinating”) occur on several continents. Agglutinating languages are also found in this region.</i>",
+      "example": "<i>These languages (here called ‘agglutinating’) occur on several continents. Agglutinating languages are also found in this region.</i>",
+      "establishes": "The sequence is acceptable with a term introduced in parentheses, as in [4iv].",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

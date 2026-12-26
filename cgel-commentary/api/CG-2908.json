@@ -1,6 +1,6 @@
 {
   "id": "CG-2908",
-  "topic": "Noun morphology is confounded with frequency and factivity in omission of that",
+  "topic": "Noun morphology is confounded with frequency and factivity in omission of <i>that</i>",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 954
   },
   "claim": "CGEL says omission of <i>that</i> in the complement of a noun is unlikely with a morphologically complex noun like <i>insinuation</i>, and contrasts this with simple <i>fact</i>.",
-  "finding": "The single contrast confounds morphological complexity with frequency and with the factivity of <i>fact</i>. A frequent complex noun and a rare simple one are needed to show that complexity is the operative factor.",
-  "proposed_wording": "Compare frequent complex nouns (<i>the suggestion you'd left</i>, <i>the assumption he'd come</i>) with a less frequent simple noun (<i>the hunch he'd won</i>), or present complexity as one correlate among several.",
+  "finding": "The one contrast confounds morphological complexity with frequency and with the factivity of <i>fact</i>. Common complex nouns such as <i>possibility</i>, <i>likelihood</i>, <i>feeling</i>, and <i>impression</i> take bare clauses readily, as in <i>I got the impression he was lying</i>. So complexity may not be what makes omission unlikely after <i>insinuation</i>.",
+  "proposed_wording": "Say that omission is unlikely with a less common noun like <i>insinuation</i>, but quite possible with <i>fact</i> and with common derived nouns such as <i>possibility</i>, <i>feeling</i>, and <i>impression</i>.",
   "related": "p. 954 §3.1 discussion of [7iic]",
   "semantic_inference": false,
   "condition": "Diagnostic only",
@@ -27,11 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "example": "<i>the assumption he'd come</i> / <i>the hunch he'd won</i>",
-      "establishes": "These would separate morphological complexity from frequency.",
+      "locator": "sent_id llm-cgel-2b4978b7ae7d3184fe4d",
+      "example": "<i>There is always the possibility they could jam us up</i>",
+      "establishes": "A bare content clause follows a morphologically complex noun.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-23a56ca089aec52ce88e",
+      "example": "<i>opting for the direct route improves the likelihood you will arrive at your destination</i>",
+      "establishes": "A bare content clause follows another derived noun.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

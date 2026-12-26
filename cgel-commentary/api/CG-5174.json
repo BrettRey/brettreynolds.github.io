@@ -1,6 +1,6 @@
 {
   "id": "CG-5174",
-  "topic": "NP-level not takes only bottom-of-scale superlatives",
+  "topic": "NP-level <i>not</i> with superlatives needs a scalar reading",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 437
   },
   "claim": "CGEL says that as a peripheral modifier in NP structure, <i>not</i> is found with superlatives, as in [4iv].",
-  "finding": "It occurs only with superlatives at the bottom of a scale, giving litotes: <i>not the least of my worries</i>, <i>not the slightest chance</i>. Other superlatives reject it: <i>∗Not the tallest tree fell in the storm</i>.",
-  "proposed_wording": "Restrict NP-level <i>not</i> to minimal superlatives such as <i>least</i> and <i>slightest</i>.",
-  "related": "p. 437 §13(b) [4iv] and 'Absolute negation' paragraph",
+  "finding": "The superlative has to mark the end of a scale the speaker is reasoning from. With a minimal superlative the result is understatement: <i>not the least of my worries</i>. With a maximal one it means “not even”, a rather literary use: <i>Not the strongest man alive could lift it</i>. A superlative that merely identifies something is out: *<i>Not the tallest tree fell in the storm</i>. The two good types also differ in polarity, since the first leaves the clause positive and the second makes it negative.",
+  "proposed_wording": "Say that <i>not</i> is found with superlatives that mark the end of a scale, giving either understatement (<i>not the least of my worries</i>) or, in literary style, the sense “not even” (<i>Not the strongest man alive could lift it</i>).",
+  "related": "p. 437 §13(b) [4iv] and 'Absolute negation' paragraph; p. 809 Ch. 9, §3.1(e)",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -28,11 +28,20 @@
     },
     {
       "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "maximal superlative",
+      "example": "<i>Not the strongest man alive could lift it, could he?</i>",
+      "establishes": "A maximal superlative takes <i>not</i> in the sense “not even”, and the tag shows that the clause is negative.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "constructed",
       "example": "<i>∗[Not the tallest tree] fell in the storm.</i>",
-      "establishes": "A non-minimal superlative doesn't accept NP-level <i>not</i>.",
+      "establishes": "A superlative with no scalar reading doesn't accept NP-level <i>not</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

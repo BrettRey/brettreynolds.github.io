@@ -1,17 +1,17 @@
 {
   "id": "CG-0349",
-  "topic": "A bound-variable complement contributes to an inference under its quantifier",
-  "assessment": "Qualification",
+  "topic": "With <i>know</i>, a bound-variable complement still yields a quantified entailment",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 11,
     "section": "7.4",
     "page": 1011
   },
-  "claim": "The text says an open proposition with a bound variable cannot itself satisfy the standalone definitions of entailment and presupposition.",
-  "finding": "The open proposition alone has no truth value. With the same quantifier and each boy’s assigned referent, the positive sentence with <i>know</i> entails that every boy was being watched. Presupposition projection with a bound variable is a further question.",
-  "proposed_wording": "Distinguish the standalone open proposition from the proposition obtained by taking the quantified sentence as a whole.",
-  "related": "p. 1011 §7.4, bound pronouns [50]",
+  "claim": "CGEL says that in <i>Every boy knew that he was being watched</i>, with <i>he</i> bound by <i>every boy</i>, the content clause expresses an open proposition with no truth value, so it can't satisfy the definitions of entailment and presupposition in [33].",
+  "finding": "That's right of the content clause taken alone, but the entailing property of <i>know</i> still shows at the level of the whole sentence. <i>Every boy knew that he was being watched</i> entails that every boy was being watched. <i>Every boy believed that he was being watched</i> doesn't. The contrast between entailing and non-entailing governors therefore carries over to quantified examples, though CGEL's definitions don't state it.",
+  "proposed_wording": "Add: The effect of the governor can still be seen in the sentence as a whole. [50i] with <i>know</i> entails “Every boy was being watched”, whereas the version with <i>believe</i> doesn't.",
+  "related": "p. 1011 §7.4 [50]; p. 1008 [42ia], [42iva]",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -23,6 +23,15 @@
       "url": null,
       "locator": "p. 1011 §7.4, bound pronouns [50]",
       "example": "<i>Every boy knew that he was being watched.</i> entails <i>Every boy was being watched.</i>",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 1011 [50i]",
+      "example": "<i>Every boy believed that he was being watched.</i>",
+      "establishes": "With a non-entailing governor, the quantified entailment disappears.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

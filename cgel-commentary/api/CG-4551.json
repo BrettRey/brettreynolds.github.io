@@ -8,8 +8,8 @@
     "section": "4.3.2",
     "page": 1659
   },
-  "claim": "With names of countries and other locations, the chapter says the adjective is used in past-participial compounds when one is readily available: <i>French-based</i> but <i>Guernsey-based</i>.",
-  "finding": "<i>US-based</i>, <i>UK-based</i> and <i>China-based</i> are commoner in print than <i>American-based</i>, <i>British-based</i> and <i>Chinese-based</i>, although the adjectives are readily available. The text's own <i>Paris/Parisian-based</i> already shows a choice.",
+  "claim": "With names of countries, and to some extent other locations, CGEL says the adjective is used in past-participial compounds when one is readily available: <i>French-based</i> but <i>Guernsey-based</i>.",
+  "finding": "<i>US-based</i>, <i>UK-based</i>, and <i>China-based</i> are commoner in print than <i>American-based</i>, <i>British-based</i>, and <i>Chinese-based</i>, although the adjectives are readily available. In the CGEL treebank's 109,939 sentences, country nouns outnumber country adjectives in such compounds by 14 to 1. CGEL's own <i>Paris/Parisian-based</i> already shows a choice, but only for a city.",
   "proposed_wording": "Say that noun forms compete with available adjectives and are often the commoner choice, as in <i>US-based</i>.",
   "related": "p. 1659 §4.3.2 [34ii] and discussion",
   "semantic_inference": false,
@@ -33,6 +33,15 @@
       "locator": "2019 values, unsmoothed",
       "example": "<i>US-based 3.17e-07</i>; <i>American-based 3.66e-08</i>; <i>UK-based 1.66e-07</i>; <i>British-based 3.15e-08</i>; <i>China-based 2.80e-08</i>; <i>Chinese-based 6.75e-09</i>",
       "establishes": "The noun-based forms are commoner in print than their adjectival counterparts, even though the adjectives are readily available."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "109,939 sentences; case-sensitive search of the text lines for a country name or adjective + -based, leaving out two cases of English-based about language, 23 December 2026",
+      "example": "<i>US-based</i> or <i>U.S.-based</i> 10; <i>Britain-based</i>, <i>Canada-based</i>, <i>Germany-based</i>, <i>Italy-based</i>, and <i>British-based</i> 1 each",
+      "establishes": "Noun forms are used where an adjective is readily available, and they're the usual choice in this small sample.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-4551/"

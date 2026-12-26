@@ -1,7 +1,7 @@
 {
   "id": "CG-2792",
-  "topic": "Indefinite answers fit the value criterion poorly",
-  "assessment": "Textual mismatch",
+  "topic": "An answer can give a value less than fully",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 10,
@@ -9,12 +9,12 @@
     "page": 899
   },
   "claim": "An answer to a variable question must be more specific than the presupposition by genuinely providing a value for the variable. [8ii] lists One of the directors wrote the editorial as an answer.",
-  "finding": "<i>One of the directors</i> narrows the range but doesn't name a value, so the criterion puts it closer to <i>Someone wrote the editorial</i> than to <i>Ian wrote the editorial</i>. Either the criterion should admit partial answers or the example needs a comment.",
-  "proposed_wording": "Add that an answer may give a value only partially, by restricting the range, as <i>one of the directors</i> does, and distinguish it from <i>someone</i>, which adds nothing.",
-  "related": "p. 899 §6.3 [8ii] and the paragraph after [6]",
+  "finding": "<i>One of the directors</i> narrows the range without saying who it was, so it isn't obvious in what sense it provides a value and <i>someone</i> doesn't. CGEL's treatment of it as an answer looks right: <i>in August</i> is likewise accepted as an answer to <i>When is she leaving?</i> on p. 905. What separates these from the presupposition is that they're more specific than it, not that they identify a particular person or time.",
+  "proposed_wording": "Add that the value needn't be fully specified: <i>one of the directors</i> counts because it restricts the range further than <i>who</i> already does, while <i>someone</i> doesn't.",
+  "related": "p. 899 §6.3 [8ii] and the paragraph after [6]; p. 905 §7.4, discussion of [10i]",
   "semantic_inference": true,
   "condition": "Necessary",
-  "internal_tension": true,
+  "internal_tension": false,
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
@@ -33,6 +33,15 @@
       "locator": "p. 899 [8ii]",
       "example": "““One of the directors wrote the editorial””",
       "establishes": "An indefinite response is listed as an answer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 905 §7.4, discussion of [10i]",
+      "example": "<i>in August</i>",
+      "establishes": "CGEL accepts an answer that locates the time only within a month.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

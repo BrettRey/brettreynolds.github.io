@@ -1,6 +1,6 @@
 {
   "id": "CG-0656",
-  "topic": "Discourse dependence and semicolon grouping need separate evidence",
+  "topic": "An explanatory relation doesn't show that a second semicolon is at a lower level",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "3.1",
     "page": "1737–1738"
   },
-  "claim": "The discussion rejects a sequence of two semicolons because their clauses are assigned successive levels of elaboration.",
-  "finding": "A clause may explain the one immediately before it while all three clauses occupy parallel written units. The attested example in n. 8 gives a further choice between a sequence of units and a single grouped elaboration. Its discourse relation alone does not determine the punctuation judgment.",
-  "proposed_wording": "Distinguish the hierarchy signalled by punctuation from relations inferred between the clauses. Treat rarity, editing preference and categorical judgments as separate evidence.",
-  "related": "pp. 1737–1738 §3.1, [6iii] and n. 8; compare p. 1742 [17]",
+  "claim": "CGEL stars [6iii] because its third clause explains the second and the second elaborates the first, which puts the second semicolon at a lower level than the first. An attested series with a similar hierarchy is called punctuationally ill-formed in n. 8.",
+  "finding": "Nothing in the punctuation of [6iii] signals the hierarchy. It's inferred from what the clauses say. A series of three clauses with two semicolons is fine in [17i] on p. 1742, and a clause can explain the one before it while all three stay at one level of punctuation. Other texts also have series like the one in n. 8. CGEL says such examples aren't common or systematic enough to invalidate the constraint, but it gives no figures, so the star may record an editing preference.",
+  "proposed_wording": "Distinguish the hierarchy signalled by punctuation from relations inferred between the clauses. Present [6iii] and the example in n. 8 as disfavoured, not ill-formed, unless usage shows that such series are avoided.",
+  "related": "pp. 1737–1738 §3.1, [6iii] and n. 8; compare p. 1742 [17i], [17iv–v]",
   "semantic_inference": true,
   "condition": "Diagnostic only",
   "internal_tension": false,
@@ -29,8 +29,26 @@
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1742 [17iv–v]",
-      "establishes": "The chapter also shows that semicolons can support elaboration.",
+      "locator": "p. 1742 [17i], [17iv–v]",
+      "establishes": "The semicolon allows three clauses at one level, and it also allows an elaborative relation.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-899352d7800b578a0791",
+      "example": "There is a slight difference in the way the straw is prepared, <i>however; for marquetry, the straws are soaked, split and ironed; for egg decoration the straw is not ironed</i>.",
+      "establishes": "The second and third clauses together elaborate the first, as in n. 8.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-0c3b1cebf0ae04ef93c6",
+      "example": "The person at Petsmart is very <i>wrong; in fact it is always a good idea to second guess what most pet store employees tell you; they don't have the best track record</i> regarding giving reliable pet care info.",
+      "establishes": "The third clause explains the second, as in [6iii], in informal web writing.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

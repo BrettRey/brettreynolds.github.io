@@ -1,6 +1,6 @@
 {
   "id": "CG-1364",
-  "topic": "Created objects are goal for build but theme for engrave",
+  "topic": "Created objects are goal with <i>make</i> and <i>build</i> but factitive theme elsewhere",
   "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
@@ -8,15 +8,24 @@
     "section": "8.3.1",
     "page": 317
   },
-  "claim": "CGEL treats the created object of <i>build</i> (<i>a shelter</i>) as goal, the resultant state. For <i>engrave</i> it calls the created representation a factitive theme.",
-  "finding": "Both are entities created by the act, yet they get different roles. <i>Carve</i> appears in both [63ii] and [70i], so its created object is theme in one list and goal in the other.",
-  "proposed_wording": "Use one role for created entities, or state what separates them, such as an expressed source material.",
-  "related": "p. 317 §8.3.1(g); p. 315–316 §8.3.1(d) [62], [63]",
+  "claim": "In §8.3.1(g) CGEL treats the created object of <i>build</i> (<i>a shelter</i>) as goal, the resultant state, and [70i] puts <i>make</i> and <i>carve</i> in the same class. On p. 233 the object of <i>make</i> in <i>They made a hole in the roof</i> is a factitive theme, and §8.3.1(d) uses that role for what's created by engraving.",
+  "finding": "<i>A shelter</i> comes into existence by virtue of the building, so it meets the p. 233 definition of a factitive theme. The goal label brings out the contrast with the source material, but §8.3.1(g) doesn't say how the two roles are related. P. 230 allows one argument to have more than one role.",
+  "proposed_wording": "In §8.3.1(g), say that the object in the [a] examples of [69] is a factitive theme that's also the goal of the change of state, with the source material as its starting point.",
+  "related": "p. 317 §8.3.1(g) [69]–[70]; p. 233 §2.2(h); p. 230 §2.2; pp. 315–316 §8.3.1(d) [62]–[63]",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": true,
   "family": "The clause: complements",
   "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 233 §2.2(h)",
+      "example": "“A factitive theme comes into existence by virtue of the process expressed”",
+      "establishes": "The definition covers the created object of <i>build</i> and <i>make</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -31,8 +40,8 @@
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 317 [70i]",
-      "example": "<i>assemble bake carve cut develop</i>",
-      "establishes": "<i>Carve</i> also classed with goal objects.",
+      "example": "<i>form grow make mould sculpt</i>",
+      "establishes": "<i>Make</i>, the verb used to illustrate the factitive theme on p. 233, is classed here with verbs whose object can be goal.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

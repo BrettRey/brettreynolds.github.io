@@ -1,7 +1,7 @@
 {
   "id": "CG-5984",
-  "topic": "Note 33's antecedent restriction holds in embedded reports but not for possessor antecedents",
-  "assessment": "Argument gap",
+  "topic": "A parenthetical's pronoun can have its antecedent in the report",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 11,
@@ -9,9 +9,9 @@
     "page": 1025
   },
   "claim": "Note 33 says that in a non-embedded report the parenthetical won't normally contain a pronoun whose antecedent is within the report. In <i>The doctor, she said, loved Max</i>, <i>she</i> can't refer to the doctor.",
-  "finding": "Embedded <i>She said the doctor loved Max</i> has the same restriction. In the embedded case the pronoun's position as matrix subject explains it. If the parenthetical isn't superordinate to the report, as p. 1024 maintains, the parallel is left unexplained. Coreference is natural when the antecedent is embedded in the report's subject: <i>Max's mother, he said, was very ill</i>, with <i>he</i> referring to Max. The restriction holds where the antecedent is the subject itself, as in the note's example.",
-  "proposed_wording": "Restrict note 33 to antecedents that are the subject of the report, as in <i>The doctor, she said, loved Max</i>. Note that the restriction matches the embedded construction, and say how the parenthetical analysis accounts for it, for example through an interpretive link between frame and report.",
-  "related": "p. 1025 note 33; p. 1024 §9.1 discussion of [2]; p. 1025 §9.1 note 33",
+  "finding": "The restriction in the note's example depends on <i>the doctor</i> being subject of the report. Coreference is natural when the antecedent is a possessor inside the subject: <i>Max's mother, he said, was very ill</i>, with <i>he</i> referring to Max. The embedded counterpart, <i>He said that Max's mother was very ill</i>, doesn't allow that reading, so the difference also supports the claim on p. 1024 that the frame isn't superordinate to the report. Even a subject antecedent is attested in journalism: <i>Schwartz tries to limit herself to a normal eight-hour work day, she said</i>.",
+  "proposed_wording": "Restrict note 33 to antecedents that are the subject of the report, as in <i>The doctor, she said, loved Max</i>, and say that journalistic prose sometimes allows even these. Add that <i>Max's mother, he said, was very ill</i> allows coreference, while <i>He said that Max's mother was very ill</i> doesn't.",
+  "related": "p. 1025 §9.1 note 33; p. 1024 §9.1 discussion of [2]",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -30,26 +30,27 @@
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
-      "example": "<i>She said the doctor loved Max.</i>",
-      "establishes": "The embedded report has the same restriction on <i>she</i>.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Internal comparison",
-      "source": "CGEL, ninth printing (2016)",
-      "url": null,
       "locator": "p. 1025 §9.1 note 33",
-      "example": "“The doctor, she said, loved Max even though he didn’t love her”",
-      "establishes": "The note's example has the antecedent as subject of the report.",
+      "example": "<i>Max's mother, he said, was very ill.</i>",
+      "establishes": "A possessor antecedent inside the report allows coreference with the parenthetical subject.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 1025 §9.1 note 33",
-      "example": "<i>Max's mother, he said, was very ill.</i>",
-      "establishes": "A possessor antecedent inside the report allows coreference with the parenthetical subject.",
+      "locator": "p. 1025 note 33",
+      "example": "<i>He said that Max's mother was very ill.</i>",
+      "establishes": "In the embedded report, <i>he</i> can't refer to Max, so the two constructions differ.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-4a201fb388c2506c9088 (Open American National Corpus)",
+      "example": "<i>Schwartz tries to limit herself to a normal eight-hour work day, she said, in spite of a heavy demand for indigent legal services in the community.</i>",
+      "establishes": "In a press profile of Schwartz, <i>she</i> refers to Schwartz, the subject of the report.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

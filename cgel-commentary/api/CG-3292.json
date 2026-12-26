@@ -1,6 +1,6 @@
 {
   "id": "CG-3292",
-  "topic": "Obligatory intervening NP shows objecthood only if no subject is required",
+  "topic": "An obligatory intervening NP needn't be a complement of the matrix verb",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,12 +9,12 @@
     "page": 1180
   },
   "claim": "Under (d), the intervening NP after <i>believe</i> can't be omitted even when coreferential with the matrix subject ([30]). The text offers this as evidence that the NP belongs to the matrix clause.",
-  "finding": "The inference depends on p. 1175's claim that no non-finite construction requires a subject. <i>With</i>-absolutes do require one (<i>*With rising, we cut back</i>), so <i>believe</i> could simply select only infinitivals that have a subject.",
-  "proposed_wording": "Add a test that separates objecthood from selection of a subject-bearing infinitival, such as whether the NP can be promoted in the passive, as in [24iii].",
-  "related": "p. 1180 §1.3(d) [30] and discussion; p. 1175 [8] and following paragraph",
+  "finding": "Note 7 supplies a counterexample to the inference: <i>He called for her to be released</i>, but <i>*He called to be released</i>. The NP can't be omitted there, yet CGEL analyses it as belonging to the subordinate clause (p. 1203). So a verb can require its infinitival to have an overt subject, and <i>*Max believed to be in the right</i> doesn't show that the NP after <i>believe</i> is a complement of <i>believe</i>.",
+  "proposed_wording": "Present (d) as consistent with the object analysis and rest the case for <i>believe</i> on the passive, <i>Kim was believed to be in the right</i>.",
+  "related": "pp. 1180–1181 §1.3(d) [30]–[31] and note 7; p. 1203 §3.1.2 [9iia]; p. 1227 §5.2 on <i>call</i>",
   "semantic_inference": false,
-  "condition": "Necessary",
-  "internal_tension": false,
+  "condition": "Sufficient",
+  "internal_tension": true,
   "family": "Non-finite and verbless clauses",
   "evidence": [
     {
@@ -27,12 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "constructed",
-      "example": "<i>With prices rising, we cut back.</i> / *<i>With rising, we cut back.</i>",
-      "establishes": "Some non-finite constructions do require a subject.",
+      "locator": "p. 1181 note 7",
+      "example": "<i>He called for her to be released</i> / <i>*He called to be released</i>",
+      "establishes": "The NP is obligatory although it's subject of the infinitival, not a complement of <i>call</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1203 §3.1.2 [9iia]",
+      "example": "<i>He called for Ed to be sacked.</i>",
+      "establishes": "CGEL groups this with [9ia], where <i>Ed</i> “belongs straightforwardly to the subordinate clause”.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

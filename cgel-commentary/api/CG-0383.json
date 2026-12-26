@@ -1,6 +1,6 @@
 {
   "id": "CG-0383",
-  "topic": "Two temporal adjuncts can coexist at different levels of specificity",
+  "topic": "A clock time doesn't fill the only temporal adjunct slot",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "6.4",
     "page": 1078
   },
-  "claim": "The time expression <i>at six o’clock</i> is used to exclude a second time adjunct within the clause.",
-  "finding": "A specific time of day and a more general occasion can coexist inside the same clause. In the printed example, the point of the time expression may still favour a temporal subordinator analysis. The occupied-slot argument needs an independent control.",
-  "proposed_wording": "Retain the preposition plus content clause option and use differences in temporal scope or coordination to compare the analyses.",
-  "related": "p. 1078 [31i] and following discussion",
+  "claim": "In [31i], <i>When they weren't home at six o'clock I began to get worried</i>, CGEL says that <i>when</i> can't mean “at the time at which”, because <i>at six o'clock</i> already has the temporal adjunct function in the subordinate clause.",
+  "finding": "A clause can have both a clock time and a wider temporal location: <i>They weren't home at six o'clock that day</i>. The wider one can be relativized by <i>when</i>, as in <i>the day when they weren't home at six o'clock</i>. So <i>at six o'clock</i> doesn't block a relative <i>when</i>. The preposition + content clause analysis may still be right for [31i], but the reason has to be its meaning: the worry began once they failed to appear, not on some day when they were out at six.",
+  "proposed_wording": "Rest the analysis of [31i] on its interpretation. Say that <i>at six o'clock</i> excludes a relative <i>when</i> denoting the same point of time, but not one denoting a wider interval.",
+  "related": "p. 1078 [31i] and following discussion; pp. 699–700 on interval and point expressions",
   "semantic_inference": true,
   "condition": "Diagnostic only",
   "internal_tension": false,
@@ -19,10 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Chapter 12 audit, 1 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 1078 [31i] and following discussion",
-      "example": "<i>On the day that they weren’t home at six, I began to get worried.</i>",
+      "locator": "p. 1078 [31i]",
+      "example": "<i>I remember the day when they weren't home at six o'clock.</i>",
+      "establishes": "Relative <i>when</i> co-occurs with a clock time in the same clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 699–700 §6",
+      "example": "<i>Mary arrived yesterday.</i> / <i>Mary arrived at four o'clock.</i>",
+      "establishes": "CGEL distinguishes temporal expressions that denote an interval from those that denote a point of time, so the two needn't compete.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

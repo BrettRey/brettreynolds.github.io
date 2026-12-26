@@ -1,6 +1,6 @@
 {
   "id": "CG-6555",
-  "topic": "No test separates NP modifier from central adjunct in [50i]",
+  "topic": "[50i] could also have <i>herself</i> in central position",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,22 +8,39 @@
     "section": "3.2",
     "page": 1496
   },
-  "claim": "CGEL analyses <i>myself</i> in [49i] and <i>herself</i> in [50i] as modifiers in NP structure. It says clauses without an auxiliary and with a 2nd or 3rd person subject generally allow just two positions.",
-  "finding": "In [50i] the reflexive is in the slot a central adjunct would fill before a lexical verb, and in [49i] it precedes <i>do</i> in the same way. The strings alone don't show that the reflexive is inside the subject NP.",
-  "proposed_wording": "Add a constituency test. With subject-auxiliary inversion, <i>Did the manager herself detect the error?</i>, the reflexive moves with the subject, which shows it is an NP modifier.",
-  "related": "p. 1496 §3.2 [49i], [50i] and discussion",
+  "claim": "CGEL says that in clauses with no auxiliary and a 2nd or 3rd person subject there are generally just two possibilities, and labels <i>herself</i> in [50i] <i>The manager herself detected the error</i> as a modifier in NP structure.",
+  "finding": "With a lexical verb, central position is before the verb (p. 780), which is exactly where <i>herself</i> is in [50i]. So the order alone fits both analyses, and CGEL doesn't say why the central one is excluded. Inversion shows that <i>herself</i> can be inside the subject, as in <i>Did the manager herself detect the error?</i>, but not that it must be. When another adjunct separates it from the subject, as in <i>The manager later herself became a director</i>, it can't be a modifier in the subject NP, though the verb is lexical.",
+  "proposed_wording": "Say that without an auxiliary the order in [50i] doesn't distinguish the NP modifier from a central adjunct, and that central position is clear only when something separates the reflexive from the subject, as in <i>The manager later herself became a director</i>.",
+  "related": "p. 1496 §3.2 [49]–[50] and discussion; p. 780 §20.1 on central position",
   "semantic_inference": false,
   "condition": "Diagnostic only",
   "internal_tension": false,
   "family": "Deixis and anaphora",
   "evidence": [
     {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1496 [50i]",
+      "example": "<i>The manager herself detected the error.</i>",
+      "establishes": "The reflexive is both next to the subject and immediately before a lexical verb.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "p. 1496 [50i]",
       "example": "<i>Did the manager herself detect the error?</i>",
-      "establishes": "Inversion carries <i>herself</i> with the subject, supporting the NP-modifier analysis.",
+      "establishes": "Inversion carries <i>herself</i> with the subject, which shows that it can be an NP modifier.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "example": "<i>The manager later herself became a director.</i>",
+      "establishes": "The reflexive is separated from the subject before a lexical verb, so it's a central adjunct.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

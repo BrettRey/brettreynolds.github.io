@@ -1,16 +1,16 @@
 {
   "id": "CG-0669",
   "topic": "A soft hyphen specifies a discretionary break even when entered manually",
-  "assessment": "Correction",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 20,
     "section": "8.2.1",
     "page": "1759–1760"
   },
-  "claim": "The explanation distinguishes hard and soft hyphens by keyboard entry versus program insertion.",
-  "finding": "A user can explicitly insert a discretionary soft hyphen. Unicode gives it a character whose display depends on line breaking. A permanent visible hyphen remains part of the written word even when a program generates it.",
-  "proposed_wording": "Define the distinction by whether the break and visible mark are conditional. Describe software insertion as one way to supply a discretionary break.",
+  "claim": "CGEL defines hard and soft hyphens by their use in [2]. It then explains the terms by saying that a hard hyphen is introduced by a keystroke and a soft one is inserted by the word-processing program.",
+  "finding": "The definitions in [2] hold, but the explanation of the terms is too simple. A user can explicitly insert a discretionary soft hyphen, and Unicode gives it a character whose display depends on line breaking. A permanent visible hyphen remains part of the written word even when a program generates it.",
+  "proposed_wording": "Keep the definitions in [2], and say that a soft hyphen is usually inserted by the word-processing program, though a writer can also enter one by hand.",
   "related": "pp. 1759–1760 §8.2.1, [2] and discussion",
   "semantic_inference": false,
   "condition": "Distributional restriction",

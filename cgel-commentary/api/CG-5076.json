@@ -1,6 +1,6 @@
 {
   "id": "CG-5076",
-  "topic": "Predicative definites carry no existential presupposition",
+  "topic": "Definites can lack an existential presupposition when nothing is being denied",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,31 +8,49 @@
     "section": "6.1",
     "page": 369
   },
-  "claim": "CGEL says use of the definite article in general presupposes the existence of the entity, and that the presupposition is normally cancelled only when denying what someone has said or suggested.",
-  "finding": "In predicative complements no existence is presupposed and nothing is being denied: <i>Kim hopes to become the first person to swim the Atlantic</i> is fine though no one has done it. The presupposition belongs to referential uses.",
-  "proposed_wording": "Restrict the existential presupposition to referential uses of definite NPs and cross-refer to the non-referential uses treated in §8.",
-  "related": "p. 369 §6.1 Existential presupposition",
+  "claim": "CGEL says that use of the definite article in general presupposes the existence of the entity, that this typically carries over to contexts where existence isn't entailed, and that the presupposition would normally be cancelled only in denying what someone else has said or suggested.",
+  "finding": "The presupposition can also be missing where nothing is denied. CGEL gives such a case itself on p. 404: on the non-specific reading of <i>I want to meet the genius who can solve this equation</i>, the speaker doesn't know that anyone can. Two more follow. A predicative definite needn't presuppose existence, since <i>Is Kim the first person to swim the Atlantic?</i> can be asked by someone who doesn't know whether anyone has. Nor need a subject under future <i>will</i>, since <i>The first person to solve this puzzle will win £100, if anyone does</i> isn't contradictory.",
+  "proposed_wording": "Say that the presupposition can be cancelled in a denial and can also be absent in some non-referential uses, such as non-specific and predicative ones, with a cross-reference to §8.3.",
+  "related": "p. 369 §6.1 Existential presupposition; p. 404 §8.3(e) [10i]",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Definiteness, reference and names",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "constructed",
-      "example": "<i>Kim hopes to become the first person to swim the Atlantic.</i>",
-      "establishes": "A predicative definite needn't presuppose that such a person exists.",
+      "locator": "p. 369, Existential presupposition",
+      "example": "“this would normally only be done in a context where one is denying what has been said or suggested by someone else”",
+      "establishes": "CGEL ties loss of the presupposition to denial.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 369, Existential presupposition",
-      "example": "<i>He can’t have married the daughter of his bank manager: his bank manager doesn’t have a daughter.</i>",
-      "establishes": "CGEL illustrates suspension of the presupposition only by denial.",
+      "locator": "p. 404 [10i]",
+      "example": "<i>I want to meet the genius who can solve this equation.</i>",
+      "establishes": "CGEL allows a non-specific reading on which the speaker doesn't know that anyone fits the description.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Second check of the commentary, 23 December 2026",
+      "url": null,
+      "locator": "predicative complement",
+      "example": "<i>Is Kim the first person to swim the Atlantic?</i>",
+      "establishes": "The question doesn't take it for granted that anyone has swum the Atlantic.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Second check of the commentary, 23 December 2026",
+      "url": null,
+      "locator": "subject under future will",
+      "example": "<i>The first person to solve this puzzle will win £100, if anyone does.</i>",
+      "establishes": "Doubt about existence can be added without a clash and without denying anything.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

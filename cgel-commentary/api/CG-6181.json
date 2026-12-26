@@ -1,6 +1,6 @@
 {
   "id": "CG-6181",
-  "topic": "Raised subjects also occur with like-clauses and predicatives",
+  "topic": "<i>Seem</i> has non-argument subjects without a non-finite complement",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,12 +9,12 @@
     "page": 1195
   },
   "claim": "CGEL says the hope/seem difference shows up syntactically with finite complements because raised subjects are found only with non-finite complements.",
-  "finding": "<i>Seem</i> takes dummy <i>there</i> with a finite clause introduced by <i>like</i> or <i>as if</i>, at least informally: <i>There seems like there's a problem</i>. With a predicative, as in <i>Liz seemed happy</i>, the subject likewise has no role of <i>seem</i>.",
-  "proposed_wording": "Restrict the claim to content-clause complements: a raised subject doesn't occur when <i>seem</i> takes a declarative content clause.",
-  "related": "p. 1195 §2.1(a), closing sentence",
+  "finding": "Elsewhere CGEL gives <i>seem</i> such subjects with other complements. Ch. 11 has <i>Ed seemed as if he was trying to hide his true identity</i> (p. 962), and Ch. 16 has dummy <i>there</i> in <i>There seems little doubt that the fire was started deliberately</i> (p. 1402). Informal <i>There seems like there’s a problem</i> combines the two. What excludes such a subject is the content clause: <i>*Ed seemed that he was trying to hide his true identity</i>.",
+  "proposed_wording": "Replace “raised subjects are found only with non-finite complements” with “a raised subject isn’t possible when <i>seem</i> takes a content clause as complement”.",
+  "related": "p. 1195 §2.1(a), closing sentence; p. 962 Ch. 11, §4.3.1; p. 1402 Ch. 16, [35iv]",
   "semantic_inference": true,
   "condition": "Distributional restriction",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Non-finite and verbless clauses",
   "evidence": [
     {
@@ -33,6 +33,24 @@
       "locator": "p. 1194 [2ii]",
       "example": "<i>It seemed that Liz convinced them.</i>",
       "establishes": "The finite construction that lacks a raised subject is the content-clause one.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 962, Ch. 11, complementation with as if",
+      "example": "<i>Ed seemed as if</i>/∗<i>that he was trying to hide his true identity.</i>",
+      "establishes": "A subject other than <i>it</i> is possible with an <i>as if</i> phrase but not with a content clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1402, Ch. 16 [35iv]",
+      "example": "<i>There seems little doubt that the fire was started deliberately.</i>",
+      "establishes": "Dummy <i>there</i> is subject of <i>seem</i> with no non-finite complement.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

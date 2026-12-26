@@ -1,6 +1,6 @@
 {
   "id": "CG-2183",
-  "topic": "Passive test doesn't show causal from is highly restricted",
+  "topic": "One passive example doesn't show that causal <i>from</i> is highly restricted",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 656
   },
   "claim": "CGEL says causal <i>from</i> (<i>died from malnutrition</i>) is highly restricted. As evidence, it gives the passive ∗<i>The house was destroyed from a tornado</i>.",
-  "finding": "The test probes only the slot where a passive's internalised complement goes, which <i>by</i> fills. Causal <i>from</i> is common with adjectives, nouns and other verbs: <i>red from the cold</i>, <i>exhausted from overwork</i>, <i>damage from the storm</i>. So the evidence supports a restriction in passives, not general rarity.",
-  "proposed_wording": "Restrict the claim: <i>from</i> can't mark the cause in the internalised-complement slot of a passive. Note its productive use with adjectives and nouns of state, as in <i>exhausted from overwork</i> and <i>damage from the storm</i>.",
+  "finding": "The test probes only the slot where a passive's internalised complement goes, which <i>by</i> fills. Causal <i>from</i> is common with nouns, adjectives, and other verbs: <i>damage from the storm</i>, <i>deaths from AIDS</i>, <i>exhausted from overwork</i>, <i>collapsed from exhaustion</i>. So the example shows a restriction in the passive, not that the use as a whole is highly restricted.",
+  "proposed_wording": "Restrict the claim: <i>from</i> doesn't replace <i>by</i> with the cause in a passive clause, but it's freely used for causes with nouns and adjectives, as in <i>damage from the storm</i> and <i>exhausted from overwork</i>.",
   "related": "p. 656 §6.2, paragraph on <i>from</i>",
   "semantic_inference": true,
   "condition": "Distributional restriction",
@@ -22,8 +22,17 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "causal from outside passives",
-      "example": "<i>red from the cold</i>; <i>exhausted from overwork</i>; <i>damage from the storm</i>",
-      "establishes": "Causal <i>from</i> is productive outside the passive.",
+      "example": "<i>damage from the storm</i>; <i>exhausted from overwork</i>; <i>collapsed from exhaustion</i>",
+      "establishes": "Causal <i>from</i> is used freely outside the passive.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-62bd8e9bf8bf39db3118",
+      "example": "Together with the Palazzo dei Priori, the cathedral sustained some <i>damage from Umbria’s 1997 earthquake</i>.",
+      "establishes": "Causal <i>from</i> marks a natural event as cause after a noun, the same role as the tornado in CGEL's passive example.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

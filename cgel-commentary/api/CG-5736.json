@@ -9,14 +9,23 @@
     "page": 824
   },
   "claim": "CGEL says <i>what(so)ever</i> is an NPI meaning \"at all\" only when it is an emphatic postmodifier in NP structure following <i>any</i> or <i>no</i>.",
-  "finding": "Informally, <i>whatsoever</i> occurs as a clause-level adjunct with verbal negation: <i>I don't care whatsoever</i>; <i>It doesn't matter whatsoever</i>. It also follows compound and fused negators: <i>nothing whatsoever</i>, <i>none whatsoever</i>.",
-  "proposed_wording": "Extend the statement to postmodifiers of <i>any</i>, <i>no</i>, their compounds and <i>none</i>, and note an informal adjunct use in clauses with verbal negation.",
-  "related": "p. 824 §4.1, paragraph on what(so)ever",
+  "finding": "<i>Whatsoever</i> also occurs outside NP structure, as an adjunct in a clause with verbal negation: <i>the definition actually isn't tethered whatsoever to any of the intervening superseding cause theories</i>; <i>It doesn't matter whatsoever</i>. Within NPs, it follows <i>nothing</i> and <i>none</i> as well as <i>no</i> and <i>any</i>: <i>nothing whatsoever</i>, <i>none whatsoever</i>.",
+  "proposed_wording": "Extend the statement to postmodifiers of <i>any</i>, <i>no</i>, their compounds, and <i>none</i>, and note an adjunct use of <i>whatsoever</i> in clauses with verbal negation.",
+  "related": "p. 824 §4.1, paragraph on <i>what(so)ever</i>; CG-0211",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
   "family": "Negation and polarity",
   "evidence": [
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-382df5f1ad1036e2b07e",
+      "example": "<i>And in fact, the definition actually isn't tethered whatsoever to any of the intervening superseding cause theories.</i>",
+      "establishes": "<i>Whatsoever</i> occurs as an adjunct in a negative clause, with no <i>any</i> or <i>no</i> before it.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
     {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",

@@ -1,16 +1,16 @@
 {
   "id": "CG-8630",
-  "topic": "Exceed sense isn't shown to be out·'s most frequent use",
-  "assessment": "Argument gap",
+  "topic": "Exceed sense isn't <i>out·</i>'s most frequent use in running text",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 19,
     "section": "5.4",
     "page": 1686
   },
-  "claim": "CGEL says out· means “outside” or “outward” in <i>outcast</i>, <i>outdoor</i>, <i>outhouse</i> and similar words, but that its “most frequent and productive” use has the sense “exceeding/excelling”.",
-  "finding": "Words with locative or directional out· are numerous and common: <i>outbreak</i>, <i>outburst</i>, <i>outcome</i>, <i>outlet</i>, <i>outlook</i>, <i>output</i>, <i>outset</i>. Many of these are nouns related to verb + particle combinations like <i>break out</i>. The exceed sense is clearly the productive one, but nothing supports the claim that it's also the most frequent.",
-  "proposed_wording": "Keep “productive” and drop “most frequent”, or support it with type or token counts.",
+  "claim": "CGEL says <i>out·</i> means “outside” or “outward” in <i>outcast</i>, <i>outdoor</i>, <i>outhouse</i>, and similar words, but that its “most frequent and productive” use has the sense “exceeding/excelling”.",
+  "finding": "The exceed sense is the productive one, but it isn't the most frequent in running text. In about 110,000 sentences, all the exceed-sense verbs together (<i>outnumber</i>, <i>outweigh</i>, <i>outperform</i>, and so on) have fewer than 100 tokens, while <i>outcome(s)</i> alone has 187, <i>output(s)</i> 87, and <i>outbreak(s)</i> 80. If the claim is about the number of different words, it should say so.",
+  "proposed_wording": "Read “But its most productive use is with the sense ‘exceeding/excelling’”, or say that this use yields the largest number of different words, if that's what's meant.",
   "related": "p. 1686 §5.4, Outside, external: out·",
   "semantic_inference": false,
   "condition": "None",
@@ -18,12 +18,21 @@
   "family": "Lexical word-formation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "directional out·",
-      "example": "<i>outbreak</i>, <i>outcome</i>, <i>output</i>, <i>outlook</i>",
-      "establishes": "Common words with the “out(ward)” sense, related to <i>break out</i>, <i>come out</i>, <i>put out</i>, <i>look out</i>.",
+      "locator": "109,939 sentences; case-insensitive count of word forms in the text lines, 22 December 2026",
+      "example": "<i>outcome(s)</i> 187, <i>output(s)</i> 87, <i>outbreak(s)</i> 80, <i>outlet(s)</i> 68; <i>outnumber</i> 17 in all its forms, <i>outweigh</i> 11",
+      "establishes": "Words with the “out(ward)” sense are much more frequent than those with the exceed sense.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1679 §5.2.2 [26]",
+      "example": "<i>outclass</i>, <i>outnumber</i>, <i>outlast</i>, <i>outperform</i>, <i>outweigh</i>",
+      "establishes": "These are the verbs CGEL assigns to the exceed sense.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

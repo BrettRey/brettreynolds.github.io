@@ -1,6 +1,6 @@
 {
   "id": "CG-8592",
-  "topic": "The non-entailment test for dvandvas depends on the predicate",
+  "topic": "The entailment test for dvandvas needs matching frames",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 1648
   },
   "claim": "CGEL separates dvandvas from compounds like <i>secretary-treasurer</i> by entailment. <i>She was born in Alsace-Lorraine</i> doesn't entail that she was born in Alsace and in Lorraine.",
-  "finding": "The failure comes from <i>born in</i>, which locates a single event at one place. With a distributive predicate the dvandva does distribute: <i>Alsace-Lorraine lies west of the Rhine</i> entails the same of Alsace and of Lorraine. The test also compares predicative <i>secretary-treasurer</i> with referential <i>Alsace-Lorraine</i>, so it isn't a minimal contrast between the two compound types.",
-  "proposed_wording": "Base the contrast on what the compound denotes, a union of referents versus one entity of both kinds, and use the same syntactic function and a distributive predicate for both types.",
+  "finding": "The two test sentences aren't parallel. <i>Secretary-treasurer</i> is predicative, while <i>Alsace-Lorraine</i> is inside a locative PP, and there the entailment fails because of <i>born</i>: as CGEL says, she can't have been born in both places. With another predicate the dvandva does distribute. <i>Alsace-Lorraine lies west of the Rhine</i> entails the same of Alsace and of Lorraine. The distinction itself holds, and matching the frames shows it: <i>This region is Alsace-Lorraine</i> doesn't entail <i>This region is Alsace</i>.",
+  "proposed_wording": "Use the predicative frame for both types. <i>She is secretary-treasurer</i> entails <i>She is secretary</i>, but <i>This region is Alsace-Lorraine</i> doesn't entail <i>This region is Alsace</i>.",
   "related": "p. 1648 §4.2.1 [7] and discussion",
   "semantic_inference": true,
   "condition": "Diagnostic only",
@@ -36,10 +36,11 @@
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Constructed for this entry",
       "url": null,
-      "example": "<i>She was born in Alsace and Lorraine.</i>",
-      "establishes": "A syntactic coordination with this predicate shows the same non-entailment, so the result doesn't come from the compound.",
+      "locator": "matched predicative frame",
+      "example": "<i>This region is Alsace-Lorraine.</i>",
+      "establishes": "It doesn't entail <i>This region is Alsace</i>, so the contrast with <i>secretary-treasurer</i> holds when the frame is the same.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

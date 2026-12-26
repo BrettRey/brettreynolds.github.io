@@ -1,36 +1,47 @@
 {
   "id": "CG-0653",
-  "topic": "Capitalization of quoted main clauses depends on their integration and position",
-  "assessment": "Textual mismatch",
+  "topic": "A quoted clause after a preposition such as <i>because</i> also begins in lower case",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 20,
-    "section": "2, 6",
-    "page": "1733–1756"
+    "section": "6",
+    "page": 1756
   },
-  "claim": "The explanation of square brackets says a main-clause quotation requires an initial capital except after a subordinator.",
-  "finding": "The split quotation in [7ii] resumes with lowercase <i>the train</i>, though the new segment itself has main-clause syntax and follows no subordinator. Elsewhere the chapter also allows lower-case cited main-clause questions.",
-  "proposed_wording": "State capitalization as the default for a new independent quoted sentence. Recognize continuations of an interrupted quotation and distinguish them from integrated uses and unquoted cited questions.",
-  "related": "p. 1733 [6], pp. 1754–1755 [7ii]–[8] and p. 1756 [12]",
+  "claim": "CGEL says a quotation with the form of a main clause must begin with a capital letter, except when it follows a subordinator, as in [12iv], where it follows <i>that</i>.",
+  "finding": "CGEL’s subordinators in content clauses are only <i>that</i>, <i>whether</i>, and interrogative <i>if</i>. Words like <i>because</i>, <i>although</i>, and <i>unless</i> are prepositions (p. 1011). Read that way, the exception leaves out quoted clauses that are complements of prepositions, which also begin in lower case, as in the attested sentence cited here. If <i>subordinator</i> is meant in the traditional sense, it departs from the book’s own use of the term.",
+  "proposed_wording": "… begin with a capital letter, except when it is integrated into the matrix as a content clause, following a subordinator, as in [iv], or a preposition such as <i>because</i>.",
+  "related": "p. 1756 §6 [12iii–iv] and discussion; p. 1011 on subordinators and prepositions",
   "semantic_inference": false,
-  "condition": "None",
+  "condition": "Distributional restriction",
   "internal_tension": true,
   "family": "Punctuation",
   "evidence": [
     {
-      "role": "Internal comparison",
+      "role": "Page check",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1754 [7ii]",
-      "example": "<i>the train leaves in half an hour</i>",
+      "locator": "p. 1756 §6",
+      "example": "“except when it follows a subordinator, as in [iv]”",
+      "establishes": "The exception is stated for subordinators only.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1733 [6iia]",
-      "establishes": "The discussion permits initial lower case in the cited question.",
+      "locator": "p. 1011",
+      "example": "“The three subordinators that we have recognised in content clauses, declarative <i>that</i> and closed interrogative <i>whether</i> and <i>if</i>”",
+      "establishes": "<i>Because</i> and similar words aren’t subordinators in CGEL.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-e6d34ef554d52fff53f6",
+      "example": "<i>As many as 30,000, says Kamen, but he's just guessing because \"the numbers are secret.\"</i>",
+      "establishes": "A quotation with main-clause form begins in lower case after the preposition <i>because</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

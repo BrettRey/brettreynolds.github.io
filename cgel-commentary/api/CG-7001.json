@@ -9,8 +9,8 @@
     "page": 1760
   },
   "claim": "Spelling variation with particular compounds is illustrated by <i>startingpoint</i>, <i>starting-point</i> or <i>starting point</i>.",
-  "finding": "Solid <i>startingpoint</i> isn't entered in a standard dictionary such as AHD, so it overstates the variation for this item. <i>Lifestyle</i> wouldn't serve as a three-way replacement either, since current dictionaries give <i>lifestyle</i> and <i>life style</i> but not <i>life-style</i>.",
-  "proposed_wording": "Spelling variation with particular items is illustrated by <i>starting-point</i> or <i>starting point</i>.",
+  "finding": "The hyphenated and separated spellings are both in use, but solid <i>startingpoint</i> isn't an established variant. It has no entry in AHD, and it doesn't occur in the treebank sample cited here. The general point about variation stands, but this item doesn't show variation across all three formats.",
+  "proposed_wording": "Illustrate variation with this item by <i>starting-point</i> or <i>starting point</i> only.",
   "related": "p. 1760 §8.2.2, Compounds",
   "semantic_inference": false,
   "condition": "None",
@@ -35,20 +35,13 @@
       "establishes": "AHD has no entry for solid <i>startingpoint</i>."
     },
     {
-      "role": "Lexicographic evidence",
-      "source": "Dictionary.com, lifestyle",
-      "url": "https://www.dictionary.com/browse/lifestyle",
-      "locator": "headword lifestyle",
-      "example": "<i>lifestyle</i> ... Or <i>life style</i>",
-      "establishes": "The dictionary gives solid and open spellings only. It doesn't list hyphenated <i>life-style</i>."
-    },
-    {
-      "role": "Lexicographic evidence",
-      "source": "American Heritage Dictionary of the English Language, online",
-      "url": "https://ahdictionary.com/word/search.html?q=lifestyle",
-      "locator": "headword lifestyle",
-      "example": "<i>life·style</i>",
-      "establishes": "AHD gives only the solid spelling, with no variants."
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "search of the 109,939 sentence texts, 23 December 2026",
+      "example": "starting point 21 sentences, starting-point 1, startingpoint 0",
+      "establishes": "The separated and hyphenated spellings occur in this sample, and the solid one doesn't.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-7001/"

@@ -9,12 +9,12 @@
     "page": 1062
   },
   "claim": "CGEL says that NPs like <i>no candidate</i> can no more serve as antecedent for a relative pronoun than for a personal pronoun, citing <i>#I have no money; it's on the desk</i>.",
-  "finding": "This holds only for anaphora across clause or sentence boundaries. Within its clause a <i>no</i> NP binds a personal pronoun: <i>No candidate thought she would fail</i>. The comparison needs to name the kind of anaphora it means.",
+  "finding": "This holds only where the pronoun is outside the scope of the quantifier, as across main clauses. Inside its scope, a <i>no</i> NP is a perfectly good antecedent for a personal pronoun: <i>No candidate thought she would fail</i>. CGEL describes this bound variable relation itself on p. 1458, with <i>No one put their hand up</i>, and again on p. 1473. The comparison needs to name the kind of anaphora it means.",
   "proposed_wording": "Restrict the comparison: such NPs can bind a pronoun in their scope but can't serve as antecedent for a pronoun outside it, and a supplementary relative falls outside it.",
-  "related": "p. 1062 §4.1 Analysis, Quantification with no, any, every",
+  "related": "p. 1062 §4.1 Analysis, Quantification with no, any, every; p. 1458; p. 1473 §2.3.2",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Relative constructions and unbounded dependencies",
   "evidence": [
     {
@@ -22,7 +22,7 @@
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 1062, Quantification with no, any, every",
-      "example": "#<i>I have no money</i>; <i>it’s on the desk</i>",
+      "example": "#<i>I have no money</i>; <i>it's on the desk</i>",
       "establishes": "The cited parallel is discourse anaphora across sentences.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
@@ -33,6 +33,15 @@
       "locator": "p. 1062",
       "example": "<i>No candidate thought she would fail.</i>",
       "establishes": "A no-NP can be the antecedent of a bound personal pronoun.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1458",
+      "example": "<i>No one put their hand up.</i>",
+      "establishes": "CGEL treats <i>no one</i> as antecedent of <i>their</i> under a bound variable interpretation, though neither has reference.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,29 +1,38 @@
 {
   "id": "CG-4375",
-  "topic": "The affix does constrain action, state and process readings",
-  "assessment": "Argument gap",
+  "topic": "Some affixes do limit the choice between action, state, and process",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 19,
     "section": "5.7.2",
     "page": 1700
   },
-  "claim": "The text says any distinction between action, state and process is more a matter of context than of any inherent quality of the affixes.",
-  "finding": "De-adjectival nouns in <i>·ness</i> and <i>·ity</i> don't take action or process readings, as <i>*The redness took an hour</i> shows. Nouns in <i>·ation</i> do, as in <i>The translation took a week</i>.",
-  "proposed_wording": "Say that context selects among readings, but the affix and the category of the base limit which readings are available.",
-  "related": "p. 1700 §5.7.2, opening paragraph",
+  "claim": "The section opens by saying that any distinction between action, state, and process is more a matter of context than of any inherent quality of the affixes or processes involved.",
+  "finding": "The entries that follow give some affixes a narrower meaning. P. 1702 says nouns in <i>·ity</i> and <i>·ness</i> have the general meaning “quality/state of being ∼”, and context doesn't normally give them an action or process reading: <i>*The sadness took place yesterday</i>. Nouns in <i>·ation</i> formed from verbs allow it: <i>The evacuation took place yesterday</i>. So the affix and the category of its base decide which readings are available, and context chooses among those.",
+  "proposed_wording": "Say that context selects among the readings of deverbal nouns such as those in <i>·ation</i> and <i>·ing</i>, but that de-adjectival suffixes such as <i>·ness</i> and <i>·ity</i> normally give only quality or state readings.",
+  "related": "p. 1700 §5.7.2, opening paragraph; p. 1702 §5.7.2(i)",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Lexical word-formation",
   "evidence": [
     {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1702 §5.7.2(i)",
+      "example": "“the most common suffixes used in de-adjectival nouns with the general meaning ‘quality/state of being ∼’”",
+      "establishes": "CGEL ties these suffixes to one of the three kinds of meaning.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
       "locator": "p. 1700 §5.7.2",
-      "example": "<i>*The redness took an hour.</i> / <i>The translation took a week.</i>",
-      "establishes": "Nouns with these different affixes don't accept the same readings.",
+      "example": "<i>*The sadness took place yesterday.</i> / <i>The evacuation took place yesterday.</i>",
+      "establishes": "In the same context one noun accepts an event reading and the other doesn't.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

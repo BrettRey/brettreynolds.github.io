@@ -1,6 +1,6 @@
 {
   "id": "CG-0664",
-  "topic": "The dash can mark a break at a coordination boundary",
+  "topic": "A single dash can stand between coordinates",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,9 +8,9 @@
     "section": "5",
     "page": "1750–1751"
   },
-  "claim": "The chapter says dashes are never used to separate coordinates.",
-  "finding": "A single dash occurs before <i>but</i> in [2iv]. The grammatical coordination and the topic-shift function of the dash both apply at the same boundary. This use differs from a dash serving as the regular separator in an open series.",
-  "proposed_wording": "Restrict the negative claim to ordinary series separation and mention that a dash can coincide with a coordinate boundary when it marks a discourse break.",
+  "claim": "CGEL says dashes aren't used to separate coordinates.",
+  "finding": "The dash in [2iv] stands between two coordinates, before <i>but</i>. CGEL explains it as signalling an abrupt change of topic, but it's still the only mark at the coordination boundary. The use isn't limited to changes of topic, as <i>your finances improve - and your newfound confidence could attract new love into your life</i> shows. What dashes don't do is serve as the regular separator in an open-ended series.",
+  "proposed_wording": "Say that dashes aren't the regular separator in a series of coordinates, but that a single dash can stand before a coordinator to set off the last coordinate, as in [2iv].",
   "related": "p. 1750 §5 opening and p. 1751 [2iv]",
   "semantic_inference": true,
   "condition": "Distributional restriction",
@@ -21,8 +21,18 @@
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1751 [2iv]",
+      "locator": "p. 1751 §5 [2iv]",
       "example": "<i>You may be right – but that isn’t what I came here to discuss.</i>",
+      "establishes": "CGEL's own example has a dash between two coordinate clauses.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-cf46c5f7814ae6a82c44",
+      "example": "<i>As a result, your finances improve - and your newfound confidence could attract new love into your life.</i>",
+      "establishes": "A dash (typed as a hyphen) stands before <i>and</i> with no change of topic.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

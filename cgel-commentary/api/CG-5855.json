@@ -1,20 +1,20 @@
 {
   "id": "CG-5855",
-  "topic": "Backgrounding doesn't explain the tag contrast in [15]",
-  "assessment": "Argument gap",
+  "topic": "Constant polarity tags are described differently on p. 922 and p. 895",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 10,
     "section": "8.2",
     "page": 922
   },
-  "claim": "CGEL says the reversed-polarity tag in [15i] seeks agreement with the speaker's attitude. It says the constant-polarity tag in [15ii] would seek acknowledgement of the backgrounded statement component, so it's unusual.",
-  "finding": "The two tags differ only in polarity, and nothing in their form makes one target the attitude and the other the statement. Constant-polarity tags typically present the anchor as inferred or reported (<i>So you're leaving, are you?</i>), which clashes with an exclamative's expression of the speaker's own reaction, whatever its backgrounding.",
-  "proposed_wording": "Test the constant tag after a declarative that expresses the speaker's own strong reaction, such as <i>It was an absolute disaster, was it!</i>. If it's odd there too, the clash comes from the tag's meaning, not from backgrounding.",
-  "related": "p. 922 §8.2 [15] and discussion",
+  "claim": "CGEL says the constant polarity tag in [15ii] would be seeking acknowledgement of the statement component, which is inconsistent with that component's background status.",
+  "finding": "Page 895 describes constant polarity tags the other way round. The anchor repeats or infers something from what the addressee has said, and the speaker accepts it, so it's the speaker who does the acknowledging. Page 895 also gives a different reason why exclamatives lack these tags: they don't readily occur where the proposition derives from the addressee. Neither passage mentions the other's explanation.",
+  "proposed_wording": "Bring the explanation of [15ii] into line with p. 895, or say how seeking acknowledgement relates to an anchor that derives from the addressee.",
+  "related": "p. 922 §8.2 [15] and discussion; p. 895 §5.2 [12–13], on constant polarity tags",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
@@ -23,16 +23,16 @@
       "url": null,
       "locator": "p. 922 [15ii]",
       "example": "<i>?What a disaster it was, was it!</i>",
-      "establishes": "The marked tag has the same content as the reversed tag in [15i].",
+      "establishes": "CGEL explains the oddity by the tag's seeking acknowledgement of a backgrounded component.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 922 §8.2",
-      "example": "<i>So you're leaving, are you?</i>",
-      "establishes": "A constant-polarity tag marks the anchor as inferred, an alternative source of the clash.",
+      "locator": "p. 895 §5.2 [13]",
+      "example": "<i>Jones is coming, is he?</i>",
+      "establishes": "The anchor derives from the addressee, and the speaker accepts it.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

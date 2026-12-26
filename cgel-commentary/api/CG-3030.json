@@ -1,17 +1,17 @@
 {
   "id": "CG-3030",
-  "topic": "Mixed quotation can keep the original speaker's person",
-  "assessment": "Qualification",
+  "topic": "Person inside a mixed quotation keeps the original speaker's viewpoint",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 11,
-    "section": "9.1",
-    "page": 1025
+    "section": "9.2",
+    "page": 1029
   },
-  "claim": "CGEL says person in indirect reports is invariably interpreted relative to the report.",
-  "finding": "Quoted material inside an indirect report, of the kind CGEL shows in [16i], can keep the original deixis: <i>He said that he would 'do whatever I can'</i>, with <i>I</i> referring to the original speaker. The claim holds only for unquoted material.",
-  "proposed_wording": "Restrict \"invariably\" to material that is not quoted, and cross-refer to the blends in [16].",
-  "related": "p. 1025 §9.1 Person, before [5]; p. 1029 [16i]",
+  "claim": "CGEL shows direct quotation inserted into an indirect report in [16i] and says that <i>that</i> and the backshifted tense mark the sentence as an indirect report. It doesn't say what happens to person.",
+  "finding": "Person can split within a single clause. In <i>He said that he could not “allow our national security needs to be held hostage”</i>, <i>he</i> is chosen from the reporter's viewpoint and quoted <i>our</i> from the original speaker's. That follows from CGEL's account of the two modes, but p. 1025 says person is invariably interpreted relative to the report, and [16i] has no personal pronoun in the quoted part to show the difference.",
+  "proposed_wording": "Add to the discussion of [16] that person inside the quoted part is interpreted relative to the original, even when the rest of the clause follows the report.",
+  "related": "p. 1029 §9.2 [16i]; p. 1025 §9.1 Person, before [5]",
   "semantic_inference": false,
   "condition": "None",
   "internal_tension": false,
@@ -27,11 +27,12 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "example": "<i>He said that he would 'do whatever I can'.</i>",
-      "establishes": "Quoted <i>I</i> in an indirect report refers to the original speaker.",
+      "locator": "sent_id llm-cgel-74210de1777465f350be",
+      "example": "<i>Clinton criticized the military bill for including budget gimmicks and pork-barrel projects but said that he could not \"allow our national security needs to be held hostage by this budget battle.\"</i>",
+      "establishes": "Within one reported clause, <i>he</i> follows the report and quoted <i>our</i> follows the original.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

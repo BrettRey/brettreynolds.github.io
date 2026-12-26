@@ -1,49 +1,56 @@
 {
   "id": "CG-3775",
-  "topic": "Pronoun case in coordinations is an unreliable diagnostic of coordinator <i>but</i>",
-  "assessment": "Qualification",
+  "topic": "Nominative after <i>but</i> doesn't show that it's a coordinator",
+  "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
     "chapter": 15,
     "section": "2.5",
     "page": 1312
   },
-  "claim": "CGEL says that after a coordinator a pronoun in the subject \"will take nominative case\", so nominative after <i>but</i> in [59iia] points to a coordinator construal.",
-  "finding": "CGEL's own Ch. 5 (p. 463) shows that case in coordinations doesn't follow the rule for single pronouns: non-standard accusative coordinated subjects occur (<i>Tina and me sat by the window</i>), and nominative <i>I</i> as a final coordinate in non-subject positions (<i>between you and I</i>) is common across a broad range of speakers. So nominative after <i>but</i> in [59iia] doesn't reliably show that <i>but</i> is a coordinator.",
-  "proposed_wording": "Present nominative after <i>but</i> as consistent with a coordinator construal rather than proof of it, and cross-refer to Ch. 5, §16.2.2.",
-  "related": "p. 1312 §2.5, discussion of [59ii]",
+  "claim": "CGEL says that in [59iia], <i>Everyone but I/me was told</i>, the two case forms suggest that <i>but</i> can be construed as either a coordinator or a preposition. The pronoun is nominative after a coordinator because it's part of the subject, and accusative after a preposition.",
+  "finding": "CGEL gives a different account of a parallel nominative on p. 1114. In <i>Everyone other than she had signed the petition</i>, it says, the nominative is motivated by the association with the subject, since <i>other than</i> falls within it. <i>Than</i> is a preposition for CGEL, and nothing there is coordinated. <i>But I</i> in [59iia] also falls within the subject, and is also formal. So the nominative is what we'd expect even if <i>but</i> is always a preposition here.",
+  "proposed_wording": "Say that nominative after <i>but</i> in [59iia] is compatible with a coordinator construal but doesn't require it, since a nominative can also follow a preposition within the subject in formal style, as in <i>Everyone other than she had signed the petition</i> (Ch. 13, §2.2).",
+  "related": "p. 1312 §2.5, discussion of [59iia]; p. 1114 Ch. 13, §2.2(a); p. 461 Ch. 5, §16.2.1 [15]",
   "semantic_inference": false,
   "condition": "Diagnostic only",
   "internal_tension": true,
   "family": "Coordination and supplementation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1312 [59iia]",
-      "example": "<i>Jill and me were told.</i>",
-      "establishes": "A coordinated subject pronoun can be accusative.",
+      "locator": "p. 1114 §2.2(a)",
+      "example": "“nominatives are found (again in formal style) in certain constructions that we would not want to regard as clausal: <i>Everyone other than she had signed the petition</i>”",
+      "establishes": "A nominative occurs after <i>than</i>, a preposition for CGEL, with no clause and no coordination.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 463 Ch. 5 §16.2.2",
-      "example": "“The accusatives in [22] are non-standard and strongly stigmatised, especially the pattern in [ii].”",
-      "establishes": "CGEL itself records accusative coordinated subjects such as <i>Tina and me sat by the window</i>, though as non-standard.",
+      "locator": "p. 1114 §2.2(a)",
+      "example": "“<i>other than</i> falls within the subject, and it is this association with the subject that motivates the nominative case”",
+      "establishes": "CGEL's own explanation of the nominative there doesn't depend on the category of the preceding word.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 463 Ch. 5 §16.2.2",
-      "example": "“Construction [23i] with <i>I</i> as final coordinate is, however, so common in speech and used by so broad a range of speakers”",
-      "establishes": "CGEL itself says nominative final coordinates in non-subject positions (<i>between you and I</i>) are common and standard for many speakers.",
+      "locator": "p. 461 §16.2.1 [15]",
+      "example": "<i>Nobody but she can do it.</i> / <i>*I trust nobody but she.</i>",
+      "establishes": "The nominative after <i>but</i> has the same association with the subject, and the same formal style.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-3775/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-3775/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "mistaken",
+    "readers": 2,
+    "reason": "The evidence doesn’t bear on the inference. P. 463 records nominatives like ‘between you and I’ as a feature of coordinations, so a nominative after ‘but’ still points to a coordinator, and the accusative subjects in [22] could weaken only the step from accusative to preposition. Even that repair is thin, since those accusatives are stigmatised and ‘everyone but me was told’ isn’t.",
+    "reason_to_keep": "The inference failed: nominatives like ‘between you and I’ occur only in coordinations, so they’d support a coordinator. The conclusion has much better support on p. 1114, where CGEL explains nominative she in ‘Everyone other than she had signed’ by its association with the subject, with no coordination."
+  }
 }

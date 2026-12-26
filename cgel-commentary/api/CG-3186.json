@@ -1,17 +1,17 @@
 {
   "id": "CG-3186",
-  "topic": "Implicature, presupposition or entailment for as little as",
-  "assessment": "Textual mismatch",
+  "topic": "The inference from <i>as little as</i> is called an implicature but used against equivalence",
+  "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
     "chapter": 13,
     "section": "4.1.1",
     "page": "1124–1125"
   },
-  "claim": "CGEL says the equality comparisons in [9ii] aren't equivalent, because [9iib] indicates that both Pat and Kim have little money. It explains this by saying <i>much</i> can be used without any implicature that the plain form applies, and then speaks of what <i>How much money do you have?</i> doesn't presuppose.",
-  "finding": "If the inference to little money were only an implicature, [9iia] and [9iib] could still be truth-conditionally equivalent. So the inference can't support the non-equivalence claim. The passage gives one inference three statuses (indicated, implicated, presupposed) without saying which it is.",
-  "proposed_wording": "Give the evaluative inference of <i>as little as</i> and <i>how little</i> one status. Test it for cancellability, e.g. with <i>Pat has as little money as Kim, and both are rich</i>.",
-  "related": "p. 1124 §4.1.1 [9ii] and discussion; p. 1125 discussion of How little money do you have?",
+  "claim": "CGEL says the equality comparisons in [9ii] aren't equivalent, because [9iib] indicates that both Pat and Kim have little money. It connects this with the fact that <i>much</i> can be used without any implicature that the plain form would be applicable.",
+  "finding": "CGEL's implicatures are non-truth-conditional (p. 39), and here it explains equivalence as mutual entailment. If [9iib] only implicates that both have little money, [9iia] and [9iib] can still entail each other. The non-equivalence claim needs an entailment, and the passage never says that the inference is one.",
+  "proposed_wording": "Say whether [9iib] entails that both have little money or only implicates it. If it's an implicature, treat [9iia] and [9iib] as truth-conditionally equivalent. <i>Pat has as little money as Kim, and both are rich</i> would test this.",
+  "related": "p. 1124 §4.1.1 [9ii] and discussion; p. 1125, discussion of <i>How little money do you have?</i>; p. 39 [8]",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": true,
@@ -41,6 +41,15 @@
       "url": null,
       "example": "<i>Pat has as little money as Kim, and both are rich.</i>",
       "establishes": "A cancellability test that would settle whether the inference is entailed.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 39 [8]",
+      "example": "conventional implicature: semantic, non-truth-conditional; conversational implicature: pragmatic, non-truth-conditional",
+      "establishes": "Neither kind of implicature affects truth conditions, so neither can make [9iia] and [9iib] non-equivalent.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

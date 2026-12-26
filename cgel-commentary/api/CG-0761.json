@@ -1,27 +1,56 @@
 {
   "id": "CG-0761",
-  "topic": "Postverbal modifier position should be tested against syntactic integration",
+  "topic": "A frequency adverb can come between a lexical verb and a PP complement",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 3,
     "section": "2.1.5",
-    "page": "101–102"
+    "page": 102
   },
-  "claim": "Central adverbs and floating subject-oriented quantifiers are used as distributional tests for auxiliary status.",
-  "finding": "The book already sets aside supplementary uses in n. 13. The conclusion applies to the controlled integrated placement, and a written search alone could return right-edge adjuncts or inappropriately grouped complements.",
-  "proposed_wording": "State the integration and complement conditions with the diagnostic, and keep the ordering preference for auxiliaries separate from the starred lexical examples.",
-  "related": "pp. 101–102 §2.1.5 [35]–[36], cf. Ch. 8 §1.2",
+  "claim": "CGEL says that with lexical verbs the order in which the adverb follows the verb and precedes its complement is excluded, citing ∗<i>He looks always miserable</i> and ∗<i>They go probably by bus</i>. This is one of its tests for auxiliary status.",
+  "finding": "The order is excluded before an object, and it's poor before a predicative complement, but a frequency adverb can come between a lexical verb and a PP complement: <i>They talk often about politics</i>, <i>She refers frequently to her notes</i>. Ch. 6 is less strict too. Page 575 allows an adjunct immediately after a lexical verb when there's no object, and [20ii] on p. 580 accepts integrated <i>probably</i> between <i>go</i> and <i>with them</i>.",
+  "proposed_wording": "Limit the exclusion to lexical verbs followed by an object or a predicative complement, and use only those cases to test for auxiliary status.",
+  "related": "p. 102 §2.1.5 [35] and discussion; p. 575 Ch. 6 §7.1, after [2]; p. 580 Ch. 6 §7.1 [20ii]; CG-0960 on <i>by bus</i>; CG-2017 on p. 580 [20ii]",
   "semantic_inference": false,
-  "condition": "Diagnostic only",
-  "internal_tension": false,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
   "family": "The verb",
   "evidence": [
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 102 [35] and n. 13",
+      "locator": "p. 575 Ch. 6 §7.1, after [2]",
+      "example": "“Placement in end position immediately after a lexical verb is possible when no object is present”",
+      "establishes": "Ch. 6 ties the exclusion to a following object.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 580 Ch. 6 §7.1 [20ii]",
+      "example": "<i>she will go probably with them</i>, with a tick at this position",
+      "establishes": "CGEL accepts an integrated modal adverb between a lexical verb and a PP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-48a8685ec12a0f4d3cb8",
+      "example": "<i>President Joe Biden and I talk often about our mutual passion for everything you all do.</i>",
+      "establishes": "A frequency adverb comes between lexical <i>talk</i> and its PP complement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 102 §2.1.5 [35]",
+      "example": "<i>She refers frequently to her notes.</i> vs ∗<i>She consults frequently her notes.</i>",
+      "establishes": "The exclusion depends on the kind of complement, not just on the verb being lexical.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

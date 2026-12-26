@@ -1,29 +1,38 @@
 {
   "id": "CG-8589",
-  "topic": "Excluding common newton from word-formation needs an argument",
-  "assessment": "Argument gap",
+  "topic": "Common <i>newton</i> counts as a different word on p. 516 but not on p. 1640",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 19,
     "section": "3.1",
     "page": 1640
   },
-  "claim": "CGEL treats common nouns that arise from new meanings of what are primarily proper nouns, such as <i>newton</i>, <i>pascal</i> and <i>wellington</i>, like the change of secondary class in <i>frighten</i>. It excludes them from conversion and from lexical word-formation.",
-  "finding": "By the criterion given for <i>attempt</i>, common <i>newton</i> differs from proper <i>Newton</i> in inflection (<i>ten newtons</i>) as well as in denotation, so it looks like a different word. The passage gives no reason why this shift doesn't create a new word, and the chapter has a separate section on words based on proper names.",
-  "proposed_wording": "State why the shift from proper to common noun counts as a change of secondary class, or treat newton and wellington under words based on proper names (§5.6).",
-  "related": "p. 1640 §3.1, paragraph on frighten and newton",
+  "claim": "CGEL says there's no reason to treat intransitive <i>frighten</i> as a different word from transitive <i>frighten</i>, so the extension isn't lexical word-formation. “Similarly”, it excludes common nouns that arise from new meanings of what are primarily proper nouns, as with <i>newton</i>, <i>pascal</i>, and <i>wellington</i>.",
+  "finding": "The reason given for <i>frighten</i> doesn't carry over. On p. 516 CGEL takes homonymous proper and common nouns, such as <i>Sandwich</i> and <i>sandwich</i>, to be pairs of different words. Common <i>newton</i> fits that description: Isaac Newton isn't a newton, just as Sandwich isn't a sandwich. If it's a new word, it needs some place in word-formation, even though the primary category doesn't change.",
+  "proposed_wording": "Say that common <i>newton</i> is a different word from the proper noun, as on p. 516, but that it falls outside conversion because conversion is defined by a change of primary category. Then say whether forming it counts as word-formation of another kind.",
+  "related": "p. 1640 §3.1, paragraph on frighten and newton; p. 516 Ch. 5 §20.1, discussion of Sandwich and sandwich",
   "semantic_inference": true,
   "condition": "Sufficient",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Lexical word-formation",
   "evidence": [
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1640 §3.1, discussion of attempt",
-      "example": "“The noun attempt, for example, is a different word from the verb attempt : it has different inflectional properties”",
-      "establishes": "CGEL takes an inflectional difference as evidence for a distinct word.",
+      "locator": "p. 516, Ch. 5 §20.1",
+      "example": "“we take such cases to involve pairs of different words”",
+      "establishes": "CGEL treats a proper noun and the homonymous common noun as two words.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1640 §3.1",
+      "example": "“Also excluded from the domain of conversion, though not from that of word-formation”",
+      "establishes": "CGEL says this only of dephrasal compounds, so <i>newton</i> seems to be left out of word-formation too.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -33,15 +42,6 @@
       "locator": "common noun newton",
       "example": "<i>a force of ten newtons</i>",
       "establishes": "Common newton takes plural inflection as a count noun.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Internal comparison",
-      "source": "CGEL, ninth printing (2016)",
-      "url": null,
-      "locator": "p. 1622, chapter outline",
-      "example": "“5.6 Words based on proper names”",
-      "establishes": "The chapter has a section for word-formation from proper names.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,28 +1,38 @@
 {
   "id": "CG-0654",
-  "topic": "A question or exclamation mark can coexist with a delimiter at another level",
+  "topic": "The comma between a question or exclamation mark and a reporting tag",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 20,
-    "section": "2, 3.2.5, 6",
+    "section": "2, 6",
     "page": "1733–1757"
   },
-  "claim": "The chapter says a delimiter comma is absorbed into a stronger mark when both fall at the same position.",
-  "finding": "The printed examples retain commas in <i>Will he tell them?, she asked</i> and <i>soon, alas!, the casualties began</i>. Here the question or exclamation mark expresses the status of the inner unit and the comma signals the boundary in the host. With quotation marks and a following reporting tag, one editorial convention omits the comma.",
-  "proposed_wording": "State the scope of absorption for medial status marks. Contrast the quoted and unquoted reporting constructions and label the relevant editorial conventions.",
-  "related": "pp. 1733–1734 [7ii], [10ii] and 1757 [15i], cf. p. 1745",
+  "claim": "CGEL says question and exclamation marks can be followed by other marks, and it prints a comma after one in <i>Will he tell them?, she asked</i> [7ii] and <i>Where can she be?, he wondered</i> (p. 1757 [15i]).",
+  "finding": "CGEL's own quoted examples have no such comma: <i>‘F*** off!’ he yelled</i> (p. 1730 [11ii]) and <i>‘You're leaving already?’ she asked</i> (p. 1028). The comma that sets off the reporting tag is dropped when the question or exclamation is in quotation marks. The account of quotation marks combined with other marks (pp. 1754–1756) covers a full stop before a medial tag, two terminals at the end of the matrix, and the placing of commas, but not this case.",
+  "proposed_wording": "Add to §6 that when a quoted question or exclamation is followed by a reporting tag, its own mark stands alone and no comma is added, in contrast with the unquoted pattern in [7ii] and p. 1757 [15i].",
+  "related": "p. 1733 §2 [7ii]; p. 1757 §6 [15i]; p. 1730 [11ii]; pp. 1754–1756 §6; p. 1028",
   "semantic_inference": false,
-  "condition": "Diagnostic only",
-  "internal_tension": false,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
   "family": "Punctuation",
   "evidence": [
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 1733 [7ii] and p. 1734 [10ii]",
-      "establishes": "The two consecutive marks are confirmed in the chapter.",
+      "locator": "p. 1733 [7ii] and p. 1757 [15i]",
+      "example": "<i>Will he tell them?, she asked.</i> / <i>Where can she be?, he wondered.</i>",
+      "establishes": "Without quotation marks, a comma follows the question mark before the reporting tag.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1730 [11ii] and p. 1028",
+      "example": "<i>‘F*** off!’ he yelled</i> / <i>‘You’re leaving already?’ she asked</i>",
+      "establishes": "With quotation marks, no comma separates the question or exclamation from the reporting tag.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -30,8 +40,16 @@
       "source": "Australian Government, Write for your readers",
       "url": "https://www.stylemanual.gov.au/sites/default/files/2024-11/APSC%20Government%20Writing%20Handbook.pdf#page=20",
       "locator": "Punctuation and quotation marks",
-      "example": "<i>‘Isn’t hickory a type of lettuce?’ Desi asked.</i>"
+      "example": "<i>‘Isn’t hickory a type of lettuce?’ Desi asked.</i>",
+      "establishes": "A style guide outside CGEL prints a quoted question before a reporting tag with no comma."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-0654/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-0654/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "mistaken",
+    "readers": 2,
+    "reason": "The entry leaves out CGEL’s condition. P. 1745 says the comma is absorbed when its boundary coincides with that of ‘a larger construction that is marked by a stronger indicator’, but in [7ii] and [10ii] the question or exclamation mark belongs to the inner unit, so the rule never applied. P. 1731 also says these marks can be followed by other punctuation marks.",
+    "reason_to_keep": "P. 1745 limits absorption to a boundary shared with a larger construction marked by a stronger indicator, and p. 1731 says these marks can be followed by others, so the original claim misread CGEL. What survives is that CGEL prints a comma in unquoted [7ii] and p. 1757 [15i], but none in its quoted examples (p. 1730 [11ii], p. 1028), and pp. 1754–1756 don’t mention the difference."
+  }
 }

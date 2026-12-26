@@ -1,6 +1,6 @@
 {
   "id": "CG-4791",
-  "topic": "Condition [26] can fail when the original is a past futurate",
+  "topic": "Condition [26] can fail when the original preterite is modally remote or futurate",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 158
   },
   "claim": "CGEL says condition [26] will always be satisfied with an original simple preterite, because a situation anterior to the original utterance is also anterior to the report.",
-  "finding": "The reasoning assumes the preterite locates the situation in past time. Take a past-futurate original (§4.3.3): <i>The meeting was on Thursday</i>, said on a Monday about the coming Thursday. The meeting is posterior to the original Td. If the report is made on the Saturday, the meeting is anterior to the reporter's Td, so [26] isn't met.",
-  "proposed_wording": "Restrict the claim to an original simple preterite with past time reference.",
-  "related": "p. 158 §6.2.2(e), paragraph before [32]; cf. p. 156 [26]",
+  "finding": "The reasoning assumes that the preterite locates the situation in past time, and two other uses don't. In a modally remote original, <i>If it rained tomorrow, we'd cancel</i>, said on a Monday, the raining is posterior to the original Td. If the report is made on the Saturday, the raining is anterior to the reporter's Td, so the two relations differ and [26] isn't met. The same goes for a past futurate (§4.3.3), such as <i>Originally entries closed tomorrow</i>, though CGEL calls the simple preterite very rare in that use (p. 139). On p. 157 CGEL itself applies [26] to the date of the scheduled event, in discussing [27iib].",
+  "proposed_wording": "Restrict the claim to an original simple preterite with past time reference, which excludes modally remote preterites and past futurates.",
+  "related": "p. 158 §6.2.2(e), paragraph before [32]; cf. p. 156 [26], p. 157 [27ii], pp. 138–139 §4.3.3 [40i]",
   "semantic_inference": true,
   "condition": "Sufficient",
   "internal_tension": false,
@@ -28,11 +28,20 @@
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 158 §6.2.2(e)",
-      "example": "<i>The meeting was on Thursday.</i> (said Monday, reported Saturday)",
+      "locator": "modally remote original",
+      "example": "<i>If it rained tomorrow, we'd cancel.</i> (said Monday, reported Saturday)",
       "establishes": "This is an original simple preterite whose situation is posterior to the original Td and anterior to the report.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 138 [40i]",
+      "example": "<i>Originally entries closed tomorrow, but they've decided to allow another week.</i>",
+      "establishes": "CGEL has its own case of a simple preterite whose scheduled event is posterior to Td.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

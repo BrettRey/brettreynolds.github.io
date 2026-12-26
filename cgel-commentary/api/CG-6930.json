@@ -9,9 +9,9 @@
     "page": 1638
   },
   "claim": "CGEL says the origin of compound verbs as back-formations matters synchronically, because irregular preterite and past participle forms are sometimes unacceptable, as in <i>*He had day-dreamt all morning</i>.",
-  "finding": "Back-formed compound verbs such as <i>spoon-feed</i>, which the same passage cites, and <i>baby-sit</i> keep irregular forms (<i>spoon-fed</i>, <i>baby-sat</i>). Experiments show that speakers prefer regular past tenses for verbs based on nouns (Kim et al. 1991). <i>Day-dream</i> can be referred to the noun <i>daydream</i>, so its noun source, not back-formation, would explain the regular form.",
-  "proposed_wording": "Restate the restriction in terms of verbs based on nouns, and test it against <i>baby-sat</i> and <i>spoon-fed</i>.",
-  "related": "p. 1638 §2.5, day-dream examples and spoon-feed",
+  "finding": "CGEL says only that irregular forms are sometimes unacceptable, but it ties this to back-formation. The back-formed verbs <i>spoon-feed</i>, which the same passage cites, and <i>baby-sit</i> keep irregular forms (<i>spoon-fed</i>, <i>baby-sat</i>). P. 1661 labels <i>daydream</i> as a conversion, and experiments show that speakers prefer regular past tenses for verbs based on nouns (Kim et al. 1991). So its noun source, not back-formation, may be what favours the regular form.",
+  "proposed_wording": "Consider whether the restriction holds for verbs converted from nouns, and note that back-formed <i>baby-sit</i> and <i>spoon-feed</i> keep irregular forms.",
+  "related": "p. 1638 §2.5, day-dream examples and spoon-feed; p. 1661 §4.4 [38i]",
   "semantic_inference": false,
   "condition": "Sufficient",
   "internal_tension": false,
@@ -24,6 +24,15 @@
       "locator": "p. 1638 §2.5",
       "example": "“The compound verb spoon-feed, for example, was formed from spoon-fed”",
       "establishes": "A back-formed verb with an irregular past participle.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1661 §4.4 [38i]",
+      "example": "<i>daydream</i> cv; <i>baby-sit</i> b; <i>spoonfeed</i> b",
+      "establishes": "CGEL itself labels <i>daydream</i> a conversion and the other two back-formations.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -52,5 +61,12 @@
       "establishes": "The generalisation is established in the literature, though Liberman argues the word <i>always</i> overstates it."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-6930/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-6930/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "duplicate",
+    "readers": 2,
+    "reason": "I disagree with keeping it as a separate entry. The new text is accurate, but the points the reader added are already in CG-0607 as it now stands: p. 1661 labels daydream a conversion, so *day-dreamt isn’t evidence about back-formations, and baby-sit and spoonfeed keep irregular forms. All that CG-6930 adds is the experimental finding that speakers prefer regular past tenses for verbs based on nouns (Kim et al. 1991, reported in Huang and Pinker 2010). That should be folded into CG-0607 and CG-6930 retired to it. I haven’t edited either file.",
+    "reason_to_keep": "This is a strong entry that ignored CGEL’s ‘sometimes’ and missed that p. 1661 labels daydream a conversion but baby-sit and spoonfeed back-formations. I added both and softened ‘would explain’ to ‘may be what favours’."
+  }
 }

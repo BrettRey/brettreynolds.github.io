@@ -1,20 +1,20 @@
 {
   "id": "CG-6524",
-  "topic": "Hypothetical reference for the pronoun but not its antecedent is unexplained",
-  "assessment": "Argument gap",
+  "topic": "The pronouns in [31] refer, but by the Chapter 5 definition they shouldn't",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 17,
     "section": "2.3.2",
     "page": 1472
   },
-  "claim": "CGEL says the antecedents in [31] don't have reference, since existence isn't entailed. It also says the envisaged situation makes it possible to refer to the hypothetical entity with the pronoun.",
-  "finding": "The pronoun's entity exists no more than the antecedent's does. In [31i] <i>it</i> is in a conditional consequent, and in [31ii] it's in a clause with <i>could</i>. If <i>it</i> can refer to a hypothetical fish, the text needs to say why <i>a fish</i> can't.",
-  "proposed_wording": "Either treat both antecedent and pronoun as referring within the hypothetical situation, or state the asymmetry: the indefinite introduces the entity and the pronoun picks it up as identifiable.",
-  "related": "p. 1472 §2.3.2(c) [31] and discussion",
+  "claim": "CGEL says the antecedents in [31] don't have reference, since the existence of an actual fish, filing-cabinet, or hole isn't entailed. It then says that the envisaged situation makes it possible to refer to the hypothetical entity, which is what the pronoun does.",
+  "finding": "Chapter 5 defines reference as picking out an independently distinguishable entity in the real world or in some fictional one (p. 399). It says a non-specific NP in the scope of <i>want</i> fails this, because what's wanted exists only in a hypothetical world (p. 404). The fish that <i>it</i> stands for in [31i] is no more independently distinguishable than the one in <i>a fish</i>. Page 404 also gives a pronoun with a non-referential antecedent the same indeterminate use as an NP: <i>he</i> in <i>I wonder which of the boys told her: he must have wanted to embarrass me</i> is equivalent to <i>the boy who told her</i>.",
+  "proposed_wording": "Say that the pronouns in [31] are non-referential too: each is equivalent to a definite description that holds within the hypothetical situation, such as <i>the fish she caught</i>. Otherwise, widen the definition on p. 399 to cover hypothetical entities.",
+  "related": "p. 1472 §2.3.2(c) [31] and discussion; p. 399 Ch. 5 §8.1; p. 404 Ch. 5 §8.3(d)–(e)",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Deixis and anaphora",
   "evidence": [
     {
@@ -23,7 +23,16 @@
       "url": null,
       "locator": "p. 1472 [31i]",
       "example": "<i>If she caught a fish, she will no doubt have given it to her father.</i>",
-      "establishes": "The pronoun's clause is as non-factual as the antecedent's, so entailed existence can't separate them.",
+      "establishes": "The pronoun depends on the same hypothetical fish as its antecedent.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 404 Ch. 5 §8.3(d)",
+      "example": "<i>I wonder which of the boys told her: he must have wanted to embarrass me.</i>",
+      "establishes": "Chapter 5 treats a pronoun linked to a non-referential NP as having indeterminate use, not as referring.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

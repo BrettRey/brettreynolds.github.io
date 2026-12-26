@@ -1,6 +1,6 @@
 {
   "id": "CG-0665",
-  "topic": "An identifying reading can survive parenthesization",
+  "topic": "A gloss in parentheses can identify the referent",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,9 +8,9 @@
     "section": "5",
     "page": 1751
   },
-  "claim": "The chapter takes dashes in <i>Hollywood – the place –</i> to identify a referent and treats parentheses as forcing a merely descriptive reading.",
-  "finding": "In a context contrasting Hollywood as a place with Hollywood as a film industry, the same phrase in parentheses can disambiguate the intended referent. The marks help present the information as an aside or an interpolation.",
-  "proposed_wording": "Distinguish presentation status from the semantic effect a gloss can have on reference. Give a controlled contrast with the same preceding context and both kinds of mark.",
+  "claim": "CGEL says that with parentheses in [1v], <i>the place</i> would give descriptive rather than identifying information, unlike the dashes in <i>Hollywood – the place –</i>.",
+  "finding": "Parentheses are a common way to distinguish two bearers of a name: <i>I grew up in Chicago (the city) and thought seriously about attending “The University”</i>; <i>Superman (the character) is not in</i>. In both, the gloss tells the reader which Chicago or Superman is meant, just as <i>the place</i> does in [1v]. The parentheses present the gloss as an aside, but they don't make it merely descriptive.",
+  "proposed_wording": "Say that parentheses present <i>the place</i> as an aside, while dashes give it more prominence, and that with either mark it can distinguish Hollywood the place from Hollywood the industry.",
   "related": "p. 1751 §5, discussion of [1v]",
   "semantic_inference": true,
   "condition": "Diagnostic only",
@@ -18,11 +18,30 @@
   "family": "Punctuation",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Chapter 20 audit, 1 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "Hold the contrast between the location and industry fixed",
-      "example": "<i>Here I’m talking about Hollywood (the place), where she grew up.</i>",
+      "locator": "sent_id llm-cgel-16c582ebfba84ec13598",
+      "example": "<i>I grew up in Chicago (the city) and thought seriously about attending \"The University\" as it was known in my family</i>",
+      "establishes": "The parenthesised NP distinguishes the city from the university of the same name.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-19810efc9adff009905c",
+      "example": "<i>Superman (the character) is not in, nor is there an entry for Mutt and Jeff.</i>",
+      "establishes": "The parenthesised NP picks out the character from other bearers of the name.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 1751 §5, control on [1v]",
+      "example": "<i>Many of Updike’s descriptions of Hollywood (the place) are nicely observed.</i>",
+      "establishes": "With parentheses the gloss can still exclude Hollywood the industry.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

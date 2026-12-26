@@ -1,20 +1,20 @@
 {
   "id": "CG-5244",
-  "topic": "Variety is number-transparent but missing from the list",
-  "assessment": "Textual mismatch",
+  "topic": "Quantifying <i>variety</i> is missing from the lists",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 5,
     "section": "18.2",
     "page": "503–504"
   },
-  "claim": "CGEL says the clear cases of number-transparent singular nouns are <i>lot</i>, <i>number</i> and <i>couple</i>2, with <i>majority</i> and <i>minority</i> borderline.",
-  "finding": "CGEL's own prose on p. 504 has singular <i>variety</i> with a plural verb, exactly as with <i>number</i>. <i>Variety</i> occurs in the same <i>a</i> + N + <i>of</i> frame as the listed nouns, so that frame doesn't explain its omission.",
-  "proposed_wording": "Add <i>variety</i>, in its quantifying use (<i>a variety of constructions are</i>), to the clear cases of number-transparent nouns.",
-  "related": "p. 503 §18.2 paragraph before [13]; p. 504 §18.3(b) opening sentence",
+  "claim": "CGEL lists the main number-transparent nouns in [57] of §3.3 and the nouns found mostly with an <i>of</i> complement in [12ii] of §18.2. It names <i>lot</i>, <i>number</i>, and <i>couple</i>2 as the clear number-transparent singulars, with <i>majority</i> and <i>minority</i> borderline.",
+  "finding": "<i>Variety</i> is in none of these lists, though CGEL's own prose has it with a plural verb on p. 504 and again on p. 537. It isn't as clear a case as <i>number</i>, since a singular verb also occurs, at least in existentials: <i>there is a wide variety of native plants</i>. That puts it with the less clear-cut nouns in [12ii].",
+  "proposed_wording": "Add <i>variety</i> to [12ii], and note that in its quantifying use (<i>a variety of constructions are</i>) a plural verb is usual but a singular one also occurs.",
+  "related": "p. 503 §18.2 [12ii] and paragraph before [13]; p. 350 §3.3 [57]; p. 504 §18.3(b) opening sentence; p. 537 (Ch. 6)",
   "semantic_inference": false,
   "condition": "None",
-  "internal_tension": true,
+  "internal_tension": false,
   "family": "Number, agreement and predication",
   "evidence": [
     {
@@ -27,12 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 503 list of number-transparent nouns",
-      "example": "<i>A variety of options are available.</i>",
-      "establishes": "<i>Variety</i> takes its verb's number from the oblique, like <i>number</i>.",
+      "locator": "p. 537 (Ch. 6)",
+      "example": "“A variety of other categories are found in this function”",
+      "establishes": "CGEL uses a plural verb with <i>variety</i> as head of the subject NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-10d79c6df2c45ed597bf",
+      "example": "On the outskirts of Rio Gallegos <i>there is a wide variety of native plants</i>",
+      "establishes": "A singular verb occurs with <i>a variety of</i> + plural in an existential.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

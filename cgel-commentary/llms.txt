@@ -1,6 +1,6 @@
 # CGEL commentary
 
-> Verdicts on claims in The Cambridge Grammar of the English Language (Huddleston and Pullum 2002), each tested against the book itself and against usage, by Brett Reynolds. 8671 entries; snapshot 2026-12-19 (828afe0).
+> Notes on claims in The Cambridge Grammar of the English Language (Huddleston and Pullum 2002), most of them drafted with AI and not checked by the author, Brett Reynolds. 8671 entries; snapshot 2026-12-25 (db0974e).
 
 ## How to use this data
 
@@ -9,7 +9,8 @@
 - Verdicts include positive controls and known errata; their proportions don't estimate CGEL's error rate.
 - Text fields may contain <i>...</i> around mentioned forms; the Markdown files render them as *...*.
 - Evidence with `url: null` cites a working note, an unpublished draft or a local copy that isn't online.
-- `reviewed: false` marks an entry drafted with AI assistance that the author hasn't yet checked; treat its verdict as provisional. Large language models served as research and drafting aids throughout.
+- `reviewed: false` marks an entry drafted with AI assistance that the author hasn't checked. Don't report its verdict as his, or as an established error in CGEL.
+- `ai_check` marks an entry that a later AI check would withdraw (`result: withdraw`) or was divided on (`result: readers disagree`), with the reason. Don't use a withdrawn entry as evidence against CGEL.
 
 ## Data
 

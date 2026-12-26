@@ -1,7 +1,7 @@
 {
   "id": "CG-5925",
   "topic": "The forward reference omits restrictions treated in §§5.3.5–6",
-  "assessment": "Textual mismatch",
+  "assessment": "Production error",
   "reviewed": false,
   "cgel": {
     "chapter": 11,
@@ -9,9 +9,9 @@
     "page": 976
   },
   "claim": "After the six-way classification in [16], CGEL says all six categories are permitted in most cases. It says the exceptions are discussed in §§5.3.2–4.",
-  "finding": "Restrictions also arise in the constructions treated in §§5.3.5–6. The ungoverned exhaustive conditional excludes polar questions: compare [7] with <i>*I'm going to see her whether you like it</i>. Surprise predicates exclude infinitivals, as in <i>*I'm amazed what to do</i>.",
+  "finding": "Two of the exceptions come later. Section 5.3.5 lists governors that exclude infinitivals, as in <i>*It was amazing what to offer</i> ([51iib]). Section 5.3.6 says the ungoverned exhaustive conditional excludes polar questions, as in <i>*They will appoint Jones whether he is the best candidate</i> ([63iii]).",
   "proposed_wording": "Read §§5.3.2–6.",
-  "related": "p. 976 §5.3, first paragraph, after [16]",
+  "related": "p. 976 §5.3, first paragraph, after [16]; p. 985 §5.3.5 [51]; p. 990 §5.3.6 [63]",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -21,27 +21,18 @@
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 973 [7]",
-      "example": "<i>I’m going to see her [whether/∗if you like it or not].</i>",
-      "establishes": "The exhaustive conditional uses an alternative question.",
+      "locator": "p. 985 [51iib]",
+      "example": "<i>∗It was amazing what to offer.</i>",
+      "establishes": "Surprise expressions exclude the direction (infinitival) types.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "constructed",
-      "example": "*<i>I'm going to see her whether you like it.</i>",
-      "establishes": "The polar type is excluded from the exhaustive conditional.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "constructed",
-      "example": "*<i>I'm amazed what to do.</i>",
-      "establishes": "The direction (infinitival) types are excluded with surprise predicates.",
+      "locator": "p. 990 [63iii]",
+      "example": "<i>∗They will appoint Jones [whether he is the best candidate].</i>",
+      "establishes": "The polar type is excluded from the ungoverned exhaustive conditional.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

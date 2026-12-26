@@ -1,6 +1,6 @@
 {
   "id": "CG-6592",
-  "topic": "The relative test tracks NP objects, not complement ellipsis",
+  "topic": "The relative test doesn’t match the availability of complement ellipsis",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 1528
   },
   "claim": "CGEL distinguishes lexical verb complement ellipsis from auxiliary-stranding ellipsis partly because only the latter has a supplementary relative counterpart, as in [31].",
-  "finding": "In [31b] which would be an NP object of try. Verbs that take an NP object accept the relative whether or not they allow ellipsis. Attempt bars ellipsis on p. 1527, yet <i>They've asked him to mend the fuse, which he won't even attempt</i> is fine, and refuse, listed in [29i], allows both. So [31] reflects the verbs' NP complementation, not the ellipsis construction.",
-  "proposed_wording": "Restate (a) as depending on whether the verb takes an NP object, or drop it as a diagnostic.",
+  "finding": "The generalisation rests on <i>try</i>, and other verbs don’t follow it. <i>Refuse</i>, listed in [29i] as allowing the ellipsis, also allows the relative: <i>They asked him to resign, which he refused</i>. <i>Attempt</i>, which p. 1527 says bars the ellipsis, allows it too: <i>They’ve asked him to mend the fuse, which he won’t even attempt</i>. If <i>which</i> is an NP object with these verbs, the relative isn’t a counterpart of the ellipsis at all, and its acceptability depends on what NP objects the verb takes. The starred [31b] then shows something about <i>try</i>, not about the ellipsis construction.",
+  "proposed_wording": "Limit (a) to <i>try</i> and verbs shown to behave like it, and note that some verbs allow a supplementary relative with <i>which</i> as object whether or not they allow the ellipsis.",
   "related": "p. 1528 §7.4(a) [31]; p. 1527 [29i] and attempt example",
   "semantic_inference": false,
   "condition": "Diagnostic only",
@@ -18,30 +18,30 @@
   "family": "Deixis and anaphora",
   "evidence": [
     {
-      "role": "Internal comparison",
-      "source": "CGEL, ninth printing (2016)",
-      "url": null,
-      "locator": "p. 1527, discussion after [29]",
-      "example": "<i>∗I don’t know whether I’ll be able to do it by the week-end but I’ll attempt.</i>",
-      "establishes": "Attempt doesn't allow complement ellipsis.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 1528 [31b]",
-      "example": "<i>They've asked him to mend the fuse, which he won't even attempt.</i>",
-      "establishes": "The relative is fine with a verb that bars ellipsis but takes an NP object.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "p. 1528 [31b]",
       "example": "<i>They asked him to resign, which he refused.</i>",
-      "establishes": "An ellipsis-licensing verb from [29i] also has the relative counterpart.",
+      "establishes": "A verb from [29i] that allows the ellipsis also allows the relative.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1527, discussion after [29]",
+      "example": "*<i>I don’t know whether I’ll be able to do it by the week-end but I’ll attempt.</i>",
+      "establishes": "<i>Attempt</i> doesn’t allow complement ellipsis.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 1528 [31b]",
+      "example": "<i>They’ve asked him to mend the fuse, which he won’t even attempt.</i>",
+      "establishes": "The relative is acceptable with a verb that bars the ellipsis.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

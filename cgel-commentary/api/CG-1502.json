@@ -8,10 +8,10 @@
     "section": "3.4",
     "page": 353
   },
-  "claim": "[68i] illustrates numerals greater than one, integral or not, as selecting a plural head.",
-  "finding": "Zero and decimals below one also select plurals: <i>zero errors</i>, <i>0.5 litres</i>, <i>0.3 seconds</i>. Only one (and expressions like <i>half a</i>) selects the singular.",
-  "proposed_wording": "Say that numerals other than one select a plural head.",
-  "related": "p. 353 §3.4(b) [68i] and discussion",
+  "claim": "CGEL describes the numerals in [68i], <i>two</i>, <i>three</i>, <i>one and a half</i>, and <i>2.3</i>, as illustrating numerals greater than one, integral or not, that select a plural head.",
+  "finding": "Being greater than one isn't what matters. Zero and decimals below one also normally take a plural: <i>zero errors</i>, <i>0.5 litres</i>, <i>0.3 seconds</i>. CGEL itself has <i>They made zero errors</i> on p. 387, but it doesn't connect this with the selection rule. The contrast with <i>half an apple</i> hides the point, since there it's <i>an</i>, not <i>half</i>, that selects the singular.",
+  "proposed_wording": "Say that numerals other than <i>one</i> normally select a plural head when the noun is count, including <i>zero</i> and decimals below one, as in <i>zero errors</i> and <i>0.5 litres</i>.",
+  "related": "p. 353 §3.4(b) [68i] and discussion; p. 387 §7.6 [46]",
   "semantic_inference": false,
   "condition": "Sufficient",
   "internal_tension": false,
@@ -19,10 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "example": "<i>0.5 litres</i> / *<i>0.5 litre</i>; <i>zero errors</i>",
-      "establishes": "Values below one select a plural.",
+      "locator": "p. 353 §3.4(b)",
+      "example": "<i>It holds 0.5 litres</i>; <i>It lasted 0.3 seconds</i>",
+      "establishes": "Decimals below one take a plural head.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 387 [46]",
+      "example": "<i>They made zero/no errors.</i>",
+      "establishes": "CGEL accepts a plural head after <i>zero</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "CG-7474",
-  "topic": "Modified so and too allow attributive AdjPs",
+  "topic": "Attributive AdjPs allow so and too when the degree word is itself modified",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 540
   },
   "claim": "CGEL says adjectives modified by <i>so</i> can't be pre-head dependents in NP structure, except as predeterminer before the indefinite article. It says the same holds for the other modifiers allowed in [34iiib].",
-  "finding": "When the degree word is itself modified, attributive use is fine: <i>a not so subtle hint</i>, <i>the not too distant future</i>, <i>an all too common mistake</i>. The restriction holds for unmodified <i>so</i>, <i>too</i>, <i>as</i> and <i>how</i>.",
-  "proposed_wording": "Limit the statement to AdjPs whose degree modifier is itself unmodified. Note <i>not so</i>, <i>not too</i> and <i>all too</i> as exceptions.",
-  "related": "p. 540 §2.4.2 [34] and discussion",
+  "finding": "When the degree word is itself modified, attributive use is fine: <i>a not so subtle hint</i>, <i>the not too distant future</i>, <i>an all too common mistake</i>. P. 552 states the constraint more accurately, as one on AdjPs with <i>initial</i> <i>how</i>, <i>as</i>, <i>so</i>, <i>too</i>, <i>this</i>, or <i>that</i>, but gives no example of this kind.",
+  "proposed_wording": "Limit the statement to AdjPs that begin with <i>so</i> or another of these items, as on p. 552, and note that <i>a not so subtle hint</i> is therefore allowed.",
+  "related": "p. 540 §2.4.2 [34] and discussion; p. 552 §3.3(b) [45]; CG-5171; CG-7488",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -33,6 +33,24 @@
       "locator": "p. 540 §2.4.2",
       "example": "<i>a not so subtle hint</i>, <i>the not too distant future</i>, <i>an all too common mistake</i>",
       "establishes": "A modified degree word allows attributive use.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 552 §3.3(b)",
+      "example": "“Initial <i>how</i>, <i>as</i>, <i>so</i>, <i>too</i>, <i>this</i>, <i>that</i> not permitted”",
+      "establishes": "The later statement restricts only AdjPs that begin with these items.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-d7df7aa5d21dd7492c1d",
+      "example": "<i>At some point in the not so distant future</i>",
+      "establishes": "An attributive AdjP contains <i>so</i> modified by <i>not</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

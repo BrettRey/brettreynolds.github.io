@@ -1,28 +1,38 @@
 {
   "id": "CG-0798",
-  "topic": "A third answer tests whether the question presupposes a two-way obligation",
-  "assessment": "Argument gap",
+  "topic": "The presupposition of <i>Should he go by bus?</i> isn't a tautology",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 3,
     "section": "9.10",
     "page": 205
   },
-  "claim": "The account says <i>Should he go by bus?</i> presupposes that he should either go by bus or not go by bus.",
-  "finding": "Speakers can answer that either choice is acceptable or that the decision is up to him. The presence of a positive and a negative answer does not establish that one choice is obligatory.",
-  "proposed_wording": "Distinguish the possible direct answers from a presupposition. Compare neutral and explicitly urgent choice contexts.",
-  "related": "p. 205 §9.10, Should",
+  "claim": "CGEL says that, because <i>should</i> takes internal negation, <i>Should he go by bus?</i> presupposes that he should do one of two things, go by bus or not go by bus. P. 898 says the presuppositions of polar questions are always tautologies.",
+  "finding": "P. 898 derives the presupposition by joining the two answers with <i>or</i>, here “he should go by bus or he shouldn't”. With internal negation, <i>he shouldn't</i> means that he should refrain, so the two answers aren't contradictories. Both are false if either way is fine. The presupposition therefore isn't a logical truth, and a hearer can reject it, as p. 900 describes for alternative questions.",
+  "proposed_wording": "On p. 898, limit the claim to questions whose negative answer has external negation, and add a cross-reference to §9.10 of Chapter 3 for modals like <i>should</i>.",
+  "related": "p. 205 §9.10, Should; p. 898 §6.2, after [4]; p. 900 §6.4 [10]",
   "semantic_inference": true,
-  "condition": "Diagnostic only",
-  "internal_tension": false,
+  "condition": "None",
+  "internal_tension": true,
   "family": "The verb",
   "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 898 §6.2, after [4]",
+      "example": "“This will always be the case with polar questions: the disjunction of any proposition and its polar opposite is necessarily true.”",
+      "establishes": "The generalisation leaves no room for a polar question with a substantive presupposition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
     {
       "role": "Constructed control",
       "source": "Chapter 3 audit, 2 December 2026",
       "url": null,
       "locator": "Allow a no-preference answer",
       "example": "<i>Should he go by bus? Either way is fine.</i>",
+      "establishes": "The response rejects both answers, which a tautologous presupposition wouldn't allow.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

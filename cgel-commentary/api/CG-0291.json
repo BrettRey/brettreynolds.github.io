@@ -1,28 +1,29 @@
 {
   "id": "CG-0291",
-  "topic": "Disjunction can take scope over the alternative answers",
+  "topic": "The presupposition of an alternative question isn't always the corresponding statement",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 10,
-    "section": "4.4 and 6.1",
-    "page": "869–897"
+    "section": "6.1",
+    "page": 897
   },
-  "claim": "The chapter derives the content of an alternative question from the corresponding declarative disjunction.",
-  "finding": "In a constructed exam scenario, a mixed cohort can satisfy the polar reading of the question even if neither whole-cohort answer is true. The equivalence given for <i>Is it alive or dead?</i> holds for that example.",
+  "claim": "CGEL says the presupposition of an alternative question can be derived simply by taking the corresponding statement, because the disjunction of the answers is logically equivalent to it.",
+  "finding": "The equivalence holds for <i>Is he leaving on Monday or Tuesday?</i>, but it fails when the question contains a quantifier such as <i>every</i>. The answers to the alternative question <i>Did every student pass the written exam or the oral exam?</i> are \"Every student passed the written exam\" and \"Every student passed the oral exam\". The corresponding statement, <i>Every student passed the written exam or the oral exam</i>, can also be true when some students passed only one exam and the rest only the other. Neither answer is true in that case, so the statement is weaker than the disjunction of the answers. The account on p. 869, which takes the content to be a disjunction of the answers, gives the right result.",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
-  "related": "p. 869 §4.4, p. 897 §6.1",
-  "proposed_wording": "Derive the alternatives by interpreting the answers separately before disjoining them. Explain where narrow and wide scope give equivalent results.",
+  "related": "p. 897 §6.1 [1]; p. 869 §4.4, first paragraph",
+  "proposed_wording": "Derive the presupposition from the disjunction of the answers. Add that this is equivalent to the corresponding statement in simple cases like [1], but not when a quantifier such as <i>every</i> can take scope over <i>or</i>.",
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
       "role": "Audit note",
       "source": "Chapter 10 audit, 1 December 2026",
       "url": null,
-      "locator": "p. 869 §4.4, p. 897 §6.1",
+      "locator": "p. 897 §6.1, p. 869 §4.4",
       "example": "<i>Did every student pass the written exam or the oral exam?</i>",
+      "establishes": "The corresponding statement can be true when neither answer is, so it isn't equivalent to the disjunction of the answers.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {

@@ -1,6 +1,6 @@
 {
   "id": "CG-5054",
-  "topic": "Plural transparent numbers takes the definite article",
+  "topic": "Transparent <i>number</i> and <i>numbers</i> can take the definite article",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "3.3",
     "page": 350
   },
-  "claim": "The definite article doesn't occur with number in the number-transparent sense. With the, number indicates a precise number.",
-  "finding": "Plural numbers in the sense of [58i] takes the freely: <i>The huge numbers of tourists who visit each summer are damaging the town</i>. The restriction holds at most for singular number.",
-  "proposed_wording": "Restrict the statement to singular number, and note that plural numbers in the imprecise sense accepts the.",
-  "related": "p. 350 §3.3(a) [58] and following paragraph",
+  "claim": "CGEL says the definite article doesn't occur with <i>number</i> in the number-transparent sense, where it indicates an imprecise number. With <i>the</i>, <i>number</i> indicates a precise number.",
+  "finding": "Plural <i>numbers</i> in the sense of [58i] takes <i>the</i> while the number stays imprecise: <i>the vast numbers of large fish species</i>. Singular <i>number</i> can too when the NP is restrictively modified: in <i>The large number of applicants who were rejected were all over 40</i>, the plural verb shows that <i>number</i> is transparent. CGEL already accepts <i>this number of people</i> ([58ii]) and <i>the couple of mistakes she had made</i> ([58iv]).",
+  "proposed_wording": "Say that transparent <i>number</i> doesn't normally occur with <i>the</i> when the NP has no other modifier, but that plural <i>numbers</i> accepts <i>the</i>, as in <i>the vast numbers of tourists</i>, and so can singular <i>number</i> in a restrictively modified NP.",
+  "related": "p. 350 §3.3(a) [58i], [58ii], [58iv], and following paragraph",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -27,12 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "p. 350 §3.3(a)",
-      "example": "<i>The huge numbers of tourists who visit each summer are damaging the town.</i>",
-      "establishes": "The same sense of numbers occurs with the.",
+      "locator": "sent_id llm-cgel-edd087556a6b4470962d",
+      "example": "<i>The vast numbers of large fish species, including record breaking marlin and bonefish, make for some of the most challenging and thrilling sport-fishing in the world.</i>",
+      "establishes": "Plural <i>numbers</i> occurs with <i>the</i> while indicating an imprecise number.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 350, discussion after [58]",
+      "example": "<i>The large number of applicants who were rejected were all over 40.</i>",
+      "establishes": "Singular <i>number</i> can occur with <i>the</i> and a plural verb in a restrictively modified NP.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "CG-3187",
-  "topic": "Worse need not convey that both are bad",
+  "topic": "<i>Worse</i> and <i>hotter</i> needn't convey bad or hot",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "4.1.1",
     "page": 1125
   },
-  "claim": "CGEL says [10iib] <i>Mine is worse than yours</i> conveys that both are bad. On that basis it says [10iib] entails [10iia] but not conversely.",
-  "finding": "The inference is cancellable: <i>Both essays are excellent, but mine is slightly worse than yours</i> is acceptable. If so, [10iia] and [10iib] are equivalent, and the effect that both are bad is an implicature, not part of what's entailed.",
-  "proposed_wording": "Test the inference for cancellability. If it's cancellable, restate [10ii] as an equivalence, with a defeasible evaluative implicature for <i>worse</i>.",
-  "related": "p. 1125 §4.1.1 [10ii] and discussion",
+  "claim": "CGEL says [10iib] <i>Mine is worse than yours</i> conveys that both are bad, so that it entails [10iia] but not conversely. It says [10iiia] <i>Monday was hotter than Tuesday</i> conveys that both days were relatively hot and [10iiib] <i>Tuesday was colder than Monday</i> that both were relatively cold, so that neither entails the other.",
+  "finding": "For the entailments to fail, these inferences would have to be entailed too, and they needn't hold. <i>Both essays are excellent, but mine is slightly worse than yours</i> is acceptable, and technical prose has <i>There are two heat reservoirs, one hotter than the other</i>, which says nothing about whether either is hot. If the inferences are defeasible, [a] and [b] are equivalent in [10ii] and [10iii], as they are in [10i], and the pairs differ only in how strongly they suggest that the plain form applies.",
+  "proposed_wording": "Treat [a] and [b] as equivalent throughout [10]. Then say that <i>worse</i>, <i>hotter</i>, and <i>colder</i>, unlike <i>older</i> and <i>younger</i>, normally suggest that the plain form applies to both terms.",
+  "related": "p. 1125 §4.1.1 [10ii–iii] and discussion; p. 1125 [12], on <i>less difficult</i>; p. 1124 [9]",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -32,6 +32,15 @@
       "url": null,
       "example": "<i>Both essays are excellent, but mine is slightly worse than yours.</i>",
       "establishes": "The inference that both are bad can be cancelled without contradiction.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-99d17aec67d47fbf579b",
+      "example": "There are two heat reservoirs, one <i>hotter than</i> the other, T1 > T2.",
+      "establishes": "<i>Hotter</i> orders two temperatures without saying that either is hot.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

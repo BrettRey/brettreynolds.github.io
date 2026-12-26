@@ -1,7 +1,7 @@
 {
   "id": "CG-3598",
-  "topic": "Top node of [28] is mislabelled as a coordination",
-  "assessment": "Production error",
+  "topic": "Top node of [28] is labelled a coordination but has no coordinates",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 15,
@@ -9,7 +9,7 @@
     "page": 1345
   },
   "claim": "Diagram [28] labels the top node \"Predicate: VP-coordination\", with a Nucleus that is a VP-coordination and a Postnucleus NP.",
-  "finding": "The top node consists of a nucleus and a postnucleus, not coordinates, so it isn't itself a coordination. Only the nucleus is.",
+  "finding": "The top node consists of a nucleus and a postnucleus, not coordinates, so it isn't itself a coordination. Only the nucleus is. In [32b] on p. 1285, a phrase whose head is an N-coordination is labelled NP, so by that practice this node would be VP.",
   "proposed_wording": "Relabel the top node \"Predicate: VP\".",
   "related": "p. 1345 §4.4 [28]",
   "semantic_inference": false,
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 1345 [28]",
       "example": "“Predicate: VP-coordination”",
-      "establishes": "Corrected reading: Predicate: VP.",
+      "establishes": "The node is labelled a coordination, but its daughters are a nucleus and a postnucleus.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "CG-3465",
-  "topic": "Promise passivises except with an infinitival complement",
+  "topic": "<i>Promise</i> can passivise with complements like <i>to be allowed to leave</i>",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "11",
     "page": 1270
   },
-  "claim": "After [6], CGEL says that tell passivises readily but \"promise does not passivise\".",
-  "finding": "This is too strong as a general statement. <i>Tim was promised a pay rise</i> and <i>Tim was promised that Sue would arrange the interviews</i> are fine. What's excluded is the passive with an infinitival complement, as in [6ii].",
-  "proposed_wording": "Say that promise doesn't passivise in this construction, that is, with an infinitival complement.",
-  "related": "p. 1270 §11 [6] and discussion",
+  "claim": "Discussing the infinitival construction in [6], CGEL says that <i>tell</i> passivises readily but “<i>promise</i> does not passivise”. Its reason is that the antecedent in [6ii] is the complement of <i>by</i>, which isn't a permitted function for a controller.",
+  "finding": "With complements like <i>to be allowed to leave</i>, the understood subject is the recipient of the promise, and the passive is acceptable for many speakers: <i>Pat was promised to be allowed to leave</i>. Pollard and Sag (1994: 285, 309) discuss such examples. They fit CGEL's reason for the star in [6ii], because the controller is now the matrix subject. But they're exceptions to the flat statement. CGEL describes the same kind of reversal, in the active, for <i>ask</i> (p. 1230) and <i>request</i> (p. 1271).",
+  "proposed_wording": "Say that <i>promise</i> doesn't passivise when the one making the promise is the understood subject of the infinitival, as in [6ii]. Add that many speakers accept the passive when the recipient is the understood subject, as in <i>Pat was promised to be allowed to leave</i>.",
+  "related": "p. 1270 §11 [6] and discussion; p. 1230 §5.3 [16]; p. 1271 §11, discussion after [8]",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -23,16 +23,33 @@
       "url": null,
       "locator": "p. 1270 [6ii]",
       "example": "*<i>Tim was promised by Sue [to arrange the interviews].</i>",
-      "establishes": "The unacceptable passive has an infinitival complement.",
+      "establishes": "In the starred passive, the understood subject is the one making the promise.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "example": "<i>Tim was promised a pay rise.</i> <i>Tim was promised that Sue would arrange the interviews.</i>",
-      "establishes": "Promise passivises with an NP or finite complement.",
+      "locator": "p. 1271, after [8]",
+      "example": "<i>We requested them to be allowed to enter the competition</i>",
+      "establishes": "CGEL recognises that <i>to be allowed</i> can reverse the usual choice of controller.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Research source",
+      "source": "Carl Pollard and Ivan A. Sag, 1994, Head-Driven Phrase Structure Grammar, University of Chicago Press",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo3618318.html",
+      "locator": "p. 285, (8b)",
+      "example": "<i>Pat was promised to be allowed to leave.</i>",
+      "establishes": "<i>Promise</i> passivises with an infinitival complement when the recipient is the understood subject. The authors credit the observation to Hust and Brame (1976)."
+    },
+    {
+      "role": "Research source",
+      "source": "Carl Pollard and Ivan A. Sag, 1994, Head-Driven Phrase Structure Grammar, University of Chicago Press",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo3618318.html",
+      "locator": "p. 309, (89)",
+      "example": "“For many speakers, controller shift from subject to object is more acceptable when the matrix verb is passivized”",
+      "establishes": "The passive isn't only possible with this kind of complement: many speakers prefer it to the active."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-3465/"

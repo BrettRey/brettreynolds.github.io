@@ -1,6 +1,6 @@
 {
   "id": "CG-2361",
-  "topic": "Complement tests aren't applied to extent AdvPs",
+  "topic": "Extent AdvPs seem to pass the adjunct test",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "5.3",
     "page": 693
   },
-  "claim": "Among complement realisations, CGEL lists AdvPs: a small number of adverbs, including <i>extensively</i>, express extent, as in <i>The price went up astronomically</i>.",
-  "finding": "Neither licensing nor <i>do so</i> is checked for these AdvPs. <i>Prices rose astronomically; rents did so only modestly</i> seems acceptable, unlike [8], which suggests degree adjuncts (§11). <i>?The price went up extensively</i> is odd, so <i>extensively</i> is a poor example.",
-  "proposed_wording": "Apply the <i>do so</i> test to extent AdvPs. If they pass, treat them as degree adjuncts, not extent complements, and replace <i>extensively</i>.",
-  "related": "p. 693 §5.3 Realisation (b); p. 692 [8]",
+  "claim": "CGEL lists AdvPs among the realisations of extent complements, as in <i>The price went up astronomically</i>.",
+  "finding": "The <i>do so</i> examples in [8] have only NPs, a PP, and <i>even further</i>. With an adverb like <i>modestly</i> the result seems better: <i>Prices rose astronomically; rents did so only modestly</i>. Page 223 says that combining with <i>do so</i> is enough to show that a dependent is an adjunct. And p. 224 says AdvPs in clause structure are in general adjuncts, with exceptions only for verbs such as <i>treat</i> and specifying <i>be</i>.",
+  "proposed_wording": "Apply the <i>do so</i> test to AdvPs like <i>astronomically</i>. If they pass, call them adjuncts of extent, and limit the complement analysis to the NPs and PPs that fail.",
+  "related": "p. 693 §5.3 Realisation (b); p. 692 [8]; pp. 223–224 §1.2(c)–(d)",
   "semantic_inference": false,
   "condition": "Diagnostic only",
   "internal_tension": false,
@@ -19,19 +19,28 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Entry check, 22 December 2026",
       "url": null,
       "example": "<i>Prices rose astronomically; rents did so only modestly.</i>",
-      "establishes": "The AdvP can fall outside <i>do so</i>, unlike the extent elements in [8].",
+      "establishes": "The AdvP seems able to fall outside the antecedent of <i>do so</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 692 [8iii]",
-      "example": "∗ <i>Coles have raised the price by $5, while the corner shop has done so by $8.50.</i>",
-      "establishes": "The PP extents that are treated as complements fail this test.",
+      "locator": "p. 223 §1.2(c)",
+      "example": "“if a dependent (other than the subject) can combine with <i>do so</i> this is sufficient to show that it is an adjunct”",
+      "establishes": "CGEL's own criterion would make such an AdvP an adjunct.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 224 §1.2(d)",
+      "example": "“In general they are adjuncts, but we have noted that they qualify as complements with the few verbs like <i>treat</i> where they are obligatory.”",
+      "establishes": "The Chapter 4 account of AdvPs leaves no place for optional extent complements.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

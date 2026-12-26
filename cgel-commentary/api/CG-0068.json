@@ -1,6 +1,6 @@
 {
   "id": "CG-0068",
-  "topic": "Body-part <i>the</i> also occurs with passive subjects and inside NP complements",
+  "topic": "Body-part <i>the</i> also occurs where the PP depends on a noun or an adjective",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,15 +8,15 @@
     "section": "6.1",
     "page": 370
   },
-  "claim": "In <i>She grabbed me by the arm</i>, the body-part NP and the NP associated with it must be oblique and direct complements of a single verb.",
-  "evidence_summary": "Chapter 8, p. 681 [9iiia], gives <i>He was wounded in the foot</i> as a contact-with-body-part example. The associated NP is the passive subject.",
-  "finding": "Extend the condition to a passive subject corresponding to the active object, or state that the condition holds at that level. In <i>She gave him a kick in the shin</i> and <i>I've got a pain in the back</i>, the PP containing the body-part NP is most naturally inside an NP complement, so the body-part NP isn't a complement of the verb. In the second example the associate is the subject, not a direct complement.",
+  "claim": "In the construction of <i>She grabbed me by the arm</i>, the body-part NP and the NP associated with it are said to be oblique and direct complements, respectively, of a single verb.",
+  "evidence_summary": "The PP containing the body-part NP can depend on a noun (<i>a kick in the shin</i>) or an adjective (<i>blind in the left eye</i>).",
+  "finding": "The two NPs needn't be complements of one verb. In <i>She gave him a kick in the shin</i> and <i>I've got a pain in the back</i>, the PP is most naturally a dependent of the noun. In <i>He is blind in the left eye</i> and <i>She went red in the face</i>, it's a dependent of the adjective, and the associated NP is the adjective's predicand. The associated NP can also be a passive subject, as in CGEL's own <i>He was wounded in the foot</i> (p. 681), so \"direct complement\" has to cover subjects as well as objects.",
   "semantic_inference": false,
   "condition": "Necessary",
   "internal_tension": true,
-  "proposed_wording": "State the condition so that the body-part NP is oblique complement and the associated NP is direct complement (or the corresponding passive subject) of a single verb. Widen it to allow the body-part PP inside a complement NP, with the associate a subject or object of the clause.",
-  "related": "370 [6v]. 681 [9iii]; p. 370 §6.1 [6v] and discussion",
-  "inference": "Must the associated NP be a direct complement in surface structure?",
+  "proposed_wording": "Say that the body-part NP is an oblique in a PP that depends on a verb, noun, or adjective, and that the associated NP is the object or subject of the clause, or the predicand of the adjective.",
+  "related": "p. 370 §6.1 [6v] and discussion; p. 681 Ch. 8, §4.2 [9iii]",
+  "inference": "Must the two NPs be complements of a single verb?",
   "family": "Definiteness, reference and names",
   "evidence": [
     {
@@ -25,7 +25,7 @@
       "url": null,
       "passage": "§6.1, p. 370. “the body-part NP and the NP with which it is associated are respectively oblique and direct complements of a single verb”.",
       "example": "Page 681 [9iiia] <i>He was wounded in the foot</i>, under “Contact with body-part”.",
-      "establishes": "The stated condition excludes the book’s own passive example.",
+      "establishes": "The book's own passive example has a subject as the associated NP, so \"direct complement\" can't mean only the object.",
       "locator": "Section B, item B6.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
@@ -44,7 +44,16 @@
       "url": null,
       "locator": "constructed",
       "example": "<i>I've got a pain in the back.</i>",
-      "establishes": "The associate is the subject, not a direct complement.",
+      "establishes": "The body-part NP is inside the NP <i>a pain in the back</i>, and the associated NP is the subject.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Full extraction pass, 4 December 2026",
+      "url": null,
+      "locator": "p. 370, discussion of [6v]",
+      "example": "<i>He is blind in the left eye.</i>",
+      "establishes": "The PP depends on the adjective <i>blind</i>, whose predicand is the associated NP.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

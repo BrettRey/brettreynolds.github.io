@@ -27,5 +27,11 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-4505/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-4505/",
+  "ai_check": {
+    "result": "withdraw",
+    "kind": "mistaken",
+    "readers": 2,
+    "reason": "P. 1761 [3ix] prints ‘t-shirt’, but this isn’t a misprint. A case-insensitive search of the page text finds 13 instances on eight pages (1340, 1341, 1342, 1442, 1506, 1542, 1730, and 1761), all lower case, with no ‘T-shirt’ anywhere. It’s the book’s settled spelling, and changing [3ix] alone would create an inconsistency. The row’s stated pattern is ‘1st base is letter-name’, which t-shirt fits, and neither the row nor the text around it says anything about the letter’s case. The lower-case form is also in real use: the treebank sentences have 6 lower-case tokens (t-shirt, t-shirts) against 37 with a capital. T-shirt is more usual, but a less usual spelling used consistently isn’t a production error."
+  }
 }

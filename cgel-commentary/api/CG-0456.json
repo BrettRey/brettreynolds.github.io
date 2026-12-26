@@ -1,6 +1,6 @@
 {
   "id": "CG-0456",
-  "topic": "Number-neutral determiners permit familiar mixed-number combinations",
+  "topic": "Familiar pairs like <i>his wife and children</i> coordinate a singular noun with a plural",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "3.6",
     "page": 1335
   },
-  "claim": "The chapter excludes coordination of a singular noun with a plural noun regardless of the determiner.",
-  "finding": "Familiar forms such as <i>the house and grounds</i> weaken the general ban. They admit a shared-determiner interpretation, especially with a unitary description. An analysis that posits an unexpressed second determiner would need independent evidence.",
-  "proposed_wording": "Distinguish constraints imposed by number-sensitive determiners from preferences involving association and order in the number-neutral cases.",
-  "related": "p. 1335 [29] and following paragraph",
+  "claim": "CGEL says that, whatever the determiner, a singular can't coordinate with a plural at the word level: <i>the women and the man</i>, not <i>*the women and man</i>.",
+  "finding": "That's too strong. With a determiner that doesn't select for number, familiar combinations are normal: <i>his wife and children</i>, <i>the house and grounds</i>. The starred example has the plural noun first and two nouns with no special association, so order and association may be what's wrong with it. An analysis that posits an unexpressed second determiner in the good cases would need independent evidence.",
+  "proposed_wording": "With a determiner that doesn't select for number, a singular can coordinate with a plural at the word level where the two are closely associated, as in <i>his wife and children</i>. Otherwise separate determiners are normally needed: <i>the women and the man</i>, not <i>*the women and man</i>.",
+  "related": "p. 1335 §3.6, paragraph after [29]",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -23,6 +23,25 @@
       "url": null,
       "locator": "p. 1335 [29] and following paragraph",
       "example": "<i>The house and grounds are being sold as a single property.</i> / <i>The parents and child were reunited.</i>",
+      "establishes": "A singular and a plural noun coordinate after <i>the</i>, in either order.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-5876e7b4ae84c39100d5",
+      "example": "Now, <i>his wife and kids</i> are in Chennai.",
+      "establishes": "A singular and a plural noun share one genitive determiner.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-21b2362a5fb7ef930d5d",
+      "example": "it can expect help from <i>her mother and sisters</i>",
+      "establishes": "The same pattern occurs in expository prose.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

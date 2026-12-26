@@ -1,6 +1,6 @@
 {
   "id": "CG-1714",
-  "topic": "Quoted clause after <i>question</i> may be appositive, not complement",
+  "topic": "Quoted clause after <i>question</i> behaves like an appositive",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,30 +9,39 @@
     "page": 439
   },
   "claim": "In [3iv] <i>the question ‘Is God dead?’</i> the quoted main clause is a post-head complement. Main clauses occur as complements in direct reported speech or citation.",
-  "finding": "Nouns that license no clausal complement also take quotations: <i>the slogan 'Never again'</i>, <i>the word 'dog'</i>. That suggests the quotation is an integrated appositive of the kind p. 439 sets aside as a modifier (<i>the poet Wordsworth</i>). No test separates the two analyses.",
-  "proposed_wording": "Apply the licensing test. If nouns of saying and naming take quotations whatever their clausal complementation, treat [3iv] as an appositive or argue for complement status.",
-  "related": "p. 439 §14.1 [3iv] and discussion; §14 [1]",
+  "finding": "Page 447 calls a dependent an appositive modifier if it can systematically replace the whole NP in a declarative clause and yield an entailment, as with <i>the verb ‘use’</i>. Citations like [3iv] seem to pass. <i>She asked the question ‘Is God dead?’</i> entails <i>She asked ‘Is God dead?’</i>, and p. 1028's <i>Next week's seminar will be on the topic ‘Does God exist?’</i> entails the version without <i>the topic</i>. Page 448 excludes content clauses by this test but doesn't mention main clauses.",
+  "proposed_wording": "Treat the quoted clause in [3iv] as an integrated appositive, like <i>‘use’</i> in <i>the verb ‘use’</i>, or say why it's a complement although it meets the condition on p. 447.",
+  "related": "p. 439 §14.1 [3iv] and discussion; pp. 447–448 §14.3 [18]; p. 1028 Ch. 11 §9.2",
   "semantic_inference": false,
   "condition": "Diagnostic only",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Licensing and order of dependents",
   "evidence": [
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 439 §14, after [1]",
-      "example": "<i>the poet Wordsworth</i>",
-      "establishes": "CGEL classes integrated appositives as post-head modifiers, not complements.",
+      "locator": "p. 447 §14.3 [18iii]",
+      "example": "<i>[The verb ‘use’] is transitive.</i> / <i>‘Use’ is transitive.</i>",
+      "establishes": "CGEL treats a cited expression after a noun as an appositive modifier because the first entails the second.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1028 §9.2",
+      "example": "<i>Next week’s seminar will be on the topic ‘Does God exist?’</i>",
+      "establishes": "A cited main clause after a noun can replace the whole NP in the same way.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
       "locator": "p. 439 [3iv]",
-      "example": "<i>the slogan 'Never again'</i>",
-      "establishes": "A noun that licenses no clause still takes a quotation, so the quotation's presence doesn't show licensing.",
+      "example": "<i>She asked the question ‘Is God dead?’</i> / <i>She asked ‘Is God dead?’</i>",
+      "establishes": "The first entails the second, so [3iv] seems to meet the condition on p. 447.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

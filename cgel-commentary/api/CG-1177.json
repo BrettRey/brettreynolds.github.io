@@ -9,12 +9,12 @@
     "page": 233
   },
   "claim": "For [9i] the chapter calls the starting-point the source, the endpoint the goal, and the intermediate point (<i>the railway station</i>) the path.",
-  "finding": "A path is normally the route traversed, and it needn't be a point: <i>She ran along the river to the bus-stop</i>, <i>She ran through the tunnel</i>. <i>Via the railway station</i> identifies the route by one point on it, so the definition is narrower than the role.",
-  "proposed_wording": "Define the path as the route between source and goal, which may be identified by an intermediate point, as with <i>via the railway station</i>.",
-  "related": "p. 233 §2.2(i) [9i] and discussion",
+  "finding": "A path is the route traversed, and it needn't be a point between source and goal: <i>She ran along the river to the bus-stop</i>. <i>Via the railway station</i> identifies the route by one point on it. Ch. 8 repeats the definition (“an intermediate location (or indeed more than one)”, p. 680), but then uses the wider notion: in <i>She walked through the forest for eight hours</i> (p. 684) <i>through the forest</i> expresses path, and walking along it is an unbounded activity, with no implication that she reached the end of the forest (p. 685).",
+  "proposed_wording": "Define the path as the route traversed, which may be identified by an intermediate point, as with <i>via the railway station</i>. Make the same change on p. 680.",
+  "related": "p. 233 §2.2(i) [9i] and discussion; p. 680 Ch. 8 §4.1 [3]; pp. 684–685 Ch. 8 §4.3; the same point is made about p. 680 in CG-5546",
   "semantic_inference": true,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "The clause: complements",
   "evidence": [
     {
@@ -24,6 +24,15 @@
       "locator": "p. 233 [9i]",
       "example": "<i>She ran along the river to the bus-stop.</i>",
       "establishes": "A path can be an extended route with no single intermediate point.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 684–685 Ch. 8 §4.3",
+      "example": "<i>She walked through the forest for eight hours.</i>",
+      "establishes": "CGEL calls <i>through the forest</i> a path where there's no source or goal, so the path isn't a point between source and goal.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

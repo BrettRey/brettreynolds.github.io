@@ -1,6 +1,6 @@
 {
   "id": "CG-8438",
-  "topic": "[26ii] adds an emphatic reflexive to the contrast with [26i]",
+  "topic": "An antecedent in earlier discourse isn't enough to allow <i>him</i> in [26ii]",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,21 +8,30 @@
     "section": "3.1.1",
     "page": 1490
   },
-  "claim": "CGEL uses B's reply in [26ii], <i>Well, Paul himself voted for him</i>, to show non-reflexive <i>him</i> coreferential with the subject. Its antecedent is <i>Paul</i> in A's question.",
-  "finding": "B's subject carries emphatic <i>himself</i> and contrastive focus, which [26i] lacks. So the pair differs in more than where the antecedent is. The plain reply <i>Well, Paul voted for him</i> in the same context is needed to show that the discourse antecedent alone licenses <i>him</i>.",
-  "proposed_wording": "Test the plain-subject reply in the context of [26ii], and say whether emphatic <i>himself</i> is needed for <i>him</i> to be acceptable.",
-  "related": "p. 1490 §3.1.1 [26] and comment",
+  "claim": "CGEL says the reason we have <i>him</i> in B's reply in [26ii], <i>Well, Paul himself voted for him</i>, is that its antecedent is the earlier <i>Paul</i> in A's question, not the subject. That <i>him</i> and the subject are coreferential is incidental.",
+  "finding": "The same reasoning would allow <i>him</i> whenever Paul has just been mentioned. But in answer to <i>What happened to Paul?</i>, the reply <i>Paul hurt him</i> can't mean that Paul hurt himself. [26ii] differs because its subject, marked by emphatic <i>himself</i>, is contrasted with other people who might have voted for Paul. <i>Only</i> has a similar effect in [27ii].",
+  "proposed_wording": "Add that an antecedent in earlier discourse isn't sufficient. The non-reflexive is possible in [26ii] because the clause contrasts Paul with others who might have voted for him. Without such a contrast, as in <i>Paul hurt him</i>, the pronoun isn't interpreted as coreferential with the subject, whatever has been mentioned before.",
+  "related": "p. 1490 §3.1.1 [26]–[27] and comment; p. 1484 on <i>Ann blames her for the accident</i>; see also CG-8431 on 1st person pronouns",
   "semantic_inference": true,
   "condition": "Sufficient",
   "internal_tension": false,
   "family": "Deixis and anaphora",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "example": "<i>A: Who voted for Paul? B: Well, Paul voted for him, but I doubt whether many others did.</i>",
-      "establishes": "This minimal variant isolates the discourse antecedent from the emphatic reflexive.",
+      "locator": "p. 1490 [26ii]",
+      "example": "A: <i>Who voted for Paul?</i> B: <i>Well, Paul himself voted for him, but I doubt whether many others did.</i>",
+      "establishes": "The subject has emphatic <i>himself</i> and is contrasted with <i>many others</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "example": "A: <i>What happened to Paul?</i> B: <i>Paul hurt him.</i>",
+      "establishes": "With the same kind of discourse antecedent but no contrast on the subject, <i>him</i> can't be Paul.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

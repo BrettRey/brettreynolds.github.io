@@ -1,17 +1,17 @@
 {
   "id": "CG-0620",
-  "topic": "<i>Tax-deductible</i> has a fiscal-domain interpretation",
+  "topic": "<i>Tax-deductible</i> doesn't match the pattern given for [36]",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 19,
     "section": "4.3.2",
-    "page": 1659
+    "page": "1659–1660"
   },
-  "claim": "The treatment of [36] links the first member of each compound to an object or prepositional complement of the base verb.",
-  "finding": "In the usual expense interpretation, the expense is what one deducts, and the calculation concerns taxable income. The first member <i>tax</i> specifies the domain. Deducting an amount of tax can describe another situation.",
-  "proposed_wording": "Identify the fiscal-domain reading and reserve the direct object analysis for examples such as <i>germ-resistant</i>.",
-  "related": "p. 1659 §4.3.2 [36]",
+  "claim": "CGEL says that the compounds in [36] match constructions with a verb + NP object (<i>resist germs</i>) or a verb + PP (<i>depend on drugs</i>), and so are closely comparable to those in [32]. It adds that the initial noun can represent a semantic argument.",
+  "finding": "A germ-resistant fabric resists germs, but a tax-deductible expense doesn't deduct anything. It's what can be deducted, so the noun modified corresponds to the object of <i>deduct</i>, not its subject. <i>Tax</i> isn't that object either. On the usual reading it gives the domain, as in <i>deductible for tax purposes</i>, which is closer to an adjunct than to an argument.",
+  "proposed_wording": "Treat <i>tax-deductible</i> separately: its head has the passive meaning usual with <i>·able</i> and <i>·ible</i>, and <i>tax</i> gives the domain in which the deduction is made.",
+  "related": "p. 1659–1660 §4.3.2 [36] and discussion; p. 1658 [32]; p. 1707, on the passive meaning of <i>·able</i>",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -22,6 +22,24 @@
       "source": "Internal Revenue Service, Credits and deductions for individuals",
       "url": "https://www.irs.gov/credits-and-deductions-for-individuals",
       "locator": "What is a deduction and deductible expenses"
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1707",
+      "example": "“This corresponds, therefore, to a passive verbal construction.”",
+      "establishes": "CGEL's own account of the central use of <i>·able</i>, which fits <i>deductible</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "Constructed for this entry",
+      "example": "<i>The fabric resists germs.</i> / <i>The expense can be deducted for tax purposes.</i>",
+      "establishes": "The noun modified corresponds to the subject of <i>resist</i> but to the object of <i>deduct</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-0620/"

@@ -9,8 +9,8 @@
     "page": 1731
   },
   "claim": "CGEL treats the slash as word-level punctuation because it is not normally flanked by spaces.",
-  "finding": "The dash can be realised by an em-rule without flanking spaces, yet it is higher-level punctuation, so the criterion isn't sufficient. The slash also links multiword phrases, as in <i>the Hoover Dam/Lake Mead area</i>.",
-  "proposed_wording": "Base the classification on what the slash links, or present it as a mark that operates at both levels.",
+  "finding": "The dash can be realised by an em-rule without flanking spaces (p. 1725), yet it's higher-level punctuation, so the lack of spaces isn't sufficient. Nor does the slash always work inside a word: in <i>El Paso/Ciudad Juarez</i> it links two names of two words each.",
+  "proposed_wording": "Base the classification on what the slash links, or present it as a mark that can link either words or larger units.",
   "related": "p. 1731 §1.5; p. 1725 §1.2 on the dash",
   "semantic_inference": false,
   "condition": "Sufficient",
@@ -27,10 +27,11 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "example": "<i>the Hoover Dam/Lake Mead area</i>",
+      "locator": "sent_id llm-cgel-c07d8b1557f6b0adede2",
+      "example": "In border communities, such as <i>El Paso/Ciudad Juarez</i>, families are spread across the border.",
       "establishes": "The slash links units larger than words.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }

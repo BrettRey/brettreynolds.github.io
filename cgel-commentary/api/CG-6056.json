@@ -1,20 +1,20 @@
 {
   "id": "CG-6056",
-  "topic": "[40vi] doesn't separate a finite complement of P from adjunct status",
-  "assessment": "Argument gap",
+  "topic": "Gaps are fine in the finite complement of <i>like</i> after <i>look</i> or <i>sound</i>",
+  "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
     "chapter": 12,
     "section": "7.3",
     "page": 1092
   },
-  "claim": "CGEL says PPs do not permit a gap within a finite clause that is the complement of the preposition. Its example is [40vi], with <i>because</i>.",
-  "finding": "The PP in [40vi] is a reason adjunct. Earlier in (g), CGEL says gaps in adjunct PPs depend on the semantic type of the adjunct and on the preposition. The example can't show that finiteness of the complement, rather than adjunct status, causes the deviance.",
-  "proposed_wording": "Compare finite and non-finite complements of the same adjunct preposition, as in <i>Which book did you fall asleep after reading?</i> versus <i>*Which book did you fall asleep after she read?</i>. Where possible, also test a complement PP with a finite clause complement.",
-  "related": "p. 1092 §7.3(g) [40vi] and discussion",
+  "claim": "CGEL says PPs do not permit a gap within a finite clause that is the complement of the preposition. Its only example is [40vi], with a <i>because</i> adjunct.",
+  "finding": "The statement holds for adjunct PPs like the one in [40vi], but it fails for some PPs in complement function. <i>What does it look like they're building?</i> is ordinary English, and its gap is inside a finite clause. CGEL analyses <i>like</i> here as a preposition with a content clause complement (p. 608; p. 1158 [59]). Earlier in (g), CGEL itself says that preposition stranding is most generally permitted when the PP is in complement function.",
+  "proposed_wording": "Limit the statement to PPs in adjunct function, as in [vi], and add that a <i>like</i> phrase in complement function can contain such a gap: <i>What does it look like they're building?</i>.",
+  "related": "p. 1092 §7.3(g) [40vi] and discussion; p. 608 (<i>like</i>); p. 962 [23]; p. 1158 §5.6.2 [59]",
   "semantic_inference": false,
-  "condition": "Diagnostic only",
-  "internal_tension": false,
+  "condition": "Distributional restriction",
+  "internal_tension": true,
   "family": "Relative constructions and unbounded dependencies",
   "evidence": [
     {
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 1092 [40vi]",
       "example": "<i>It was this proposal that they sacked me because I criticised.</i>",
-      "establishes": "The only illustration is a reason adjunct.",
+      "establishes": "The only illustration has a PP in adjunct function.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -32,6 +32,24 @@
       "url": null,
       "example": "<i>Which book did you fall asleep after reading?</i> / <i>*Which book did you fall asleep after she read?</i>",
       "establishes": "This pair holds adjunct status constant and varies only finiteness.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1158 §5.6.2 [59ii]",
+      "example": "<i>You look like you need a drink.</i>",
+      "establishes": "CGEL gives <i>like</i> with a finite content clause complement, in a phrase that is complement of <i>look</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Second check, 22 December 2026",
+      "url": null,
+      "locator": "variant of p. 1158 [59]",
+      "example": "<i>What does it look like they’re building?</i>",
+      "establishes": "The gap is object of <i>building</i>, inside the finite clause complement of <i>like</i>, and the question is acceptable.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

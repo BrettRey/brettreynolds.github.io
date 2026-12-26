@@ -1,6 +1,6 @@
 {
   "id": "CG-5571",
-  "topic": "Passive-based object status splits extent NPs token by token",
+  "topic": "Making passivisation decisive for extent NPs conflicts with the <i>have</i> and <i>own</i> argument",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,11 +9,11 @@
     "page": 693
   },
   "claim": "CGEL proposes “to admit extent NPs as object only in those constructions where they can be made subject of a passive”, chiefly definite ones as in <i>The last few miles will have to be walked</i>.",
-  "finding": "This gives <i>walk the last few miles</i> an object and <i>walk three miles</i> none, with the same verb and semantic role. It treats passivisation as sufficient for object status right after recalling that it isn't a necessary and sufficient condition. No other property is shown to pattern with the split.",
-  "proposed_wording": "Give a property besides passivisation that separates object extent NPs from the others, or analyse extent NPs uniformly and treat passivisability as variable.",
-  "related": "p. 693 §5.3 Realisation (c) and discussion of [10]",
+  "finding": "This gives <i>walk the last few miles</i> an object and leaves <i>walk three miles</i> without one if it resists the passive, though the verb and the semantic role are the same. Page 246 says the passive test is a sufficient but not a necessary condition: <i>two yachts</i> is an object after <i>have</i> as well as after <i>own</i>, because nothing else separates them. Page 693 gives no other property that divides <i>walk</i> plus extent NP in this way. <i>For</i> can be added to both: <i>walk for the last few miles</i>, <i>walk for three miles</i>.",
+  "proposed_wording": "Give a property besides passivisation that separates object extent NPs from the others after the same verb, or say why failure to passivise counts against object status here but not with <i>have</i>.",
+  "related": "p. 693 §5.3 Realisation (c) and discussion of [10]; pp. 246–247 §4.1(c) [2]–[3]",
   "semantic_inference": false,
-  "condition": "Sufficient",
+  "condition": "Necessary",
   "internal_tension": false,
   "family": "Complements and adjuncts",
   "evidence": [
@@ -23,16 +23,24 @@
       "url": null,
       "locator": "p. 693 [10iv]",
       "example": "<i>Ed walked the last few miles; Bill rode them on a donkey.</i>",
-      "establishes": "The definite extent NP shares verb type and role with indefinite <i>walk three miles</i>.",
+      "establishes": "The definite extent NP has the same verb and role as the NP in <i>walk three miles</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 246–247 §4.1(c)",
+      "example": "<i>His uncle had two yachts.</i> / *<i>Two yachts were had by his uncle.</i>",
+      "establishes": "CGEL doesn't take failure to passivise as evidence against object status here.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Entry check, 22 December 2026",
       "url": null,
-      "locator": "constructed",
-      "example": "<i>She walked the last few miles.</i> / <i>She walked three miles.</i>",
-      "establishes": "Same verb and role, different function under the proposal.",
+      "example": "<i>She walked for the last few miles.</i> / <i>She walked for three miles.</i>",
+      "establishes": "The possibility of adding <i>for</i> doesn't separate the two NPs.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

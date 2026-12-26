@@ -1,6 +1,6 @@
 {
   "id": "CG-4063",
-  "topic": "Inheritance of irregular forms requires derivation from the verb",
+  "topic": "Verbs converted from nouns are a systematic source of exceptions to irregular inheritance",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "5.4",
     "page": "1609–1610"
   },
-  "claim": "CGEL says a complex verb has irregular forms matching those of the simple verb in final position.",
-  "finding": "Complex verbs converted from nouns stay regular: <i>highlighted</i>, <i>grandstanded</i>, not <i>*grandstood</i>. <i>Inputted</i> and <i>outputted</i> occur beside input and output. Footnote 26 makes this point only for relay.",
-  "proposed_wording": "State that a complex verb inherits irregular forms when it's formed from the verb, not when it's converted from a noun, and generalise footnote 26.",
-  "related": "p. 1609 §5.4 \"Irregular verbs\" and n. 26; p. 1610 \"Exceptions\"",
+  "claim": "CGEL says a complex verb has irregular forms matching those of the simple verb in final position, and that there are “a very small number of exceptions”, naming <i>gainsay</i>, <i>broadcast</i>, <i>telecast</i>, and <i>deepfreeze</i>.",
+  "finding": "The exceptions include a type CGEL doesn't mention: verbs converted from compound nouns. <i>Grandstand</i> is regular (<i>grandstanded</i>, not *<i>grandstood</i>), and <i>spotlight</i> has <i>spotlighted</i> beside <i>spotlit</i>. The note on <i>relay</i> (p. 1609) ties inheritance to a morphological connection with the simple verb, but it isn't applied to these. Conversion from a noun doesn't always block inheritance, though: <i>hamstring</i>, listed in [61], is from the noun and has <i>hamstrung</i>.",
+  "proposed_wording": "Add to the exceptions that verbs converted from compound nouns are often regular, as with <i>grandstanded</i>, or vary, as with <i>spotlighted</i> and <i>spotlit</i>, while <i>hamstring</i> ∼ <i>hamstrung</i> shows that some inherit the irregular forms.",
+  "related": "p. 1609 §5.4 \"Irregular verbs\" and n. 26; p. 1610 [61] and \"Exceptions\"",
   "semantic_inference": false,
   "condition": "Sufficient",
   "internal_tension": false,
@@ -27,13 +27,28 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "denominal complex verbs",
-      "example": "<i>She grandstanded.</i> / <i>*She grandstood.</i>",
-      "establishes": "A final irregular verb string doesn't impose irregular forms on a denominal verb.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
+      "role": "Lexicographic evidence",
+      "source": "American Heritage Dictionary of the English Language, 5th edn (online), s.v. grandstand",
+      "url": "https://ahdictionary.com/word/search.html?q=grandstand",
+      "locator": "s.v. grandstand, noun and verb",
+      "example": "<i>grand·stand·ed</i>, <i>grand·stand·ing</i>, <i>grand·stands</i>",
+      "establishes": "The verb is regular although it ends in <i>stand</i>."
+    },
+    {
+      "role": "Lexicographic evidence",
+      "source": "American Heritage Dictionary of the English Language, 5th edn (online), s.v. spotlight",
+      "url": "https://ahdictionary.com/word/search.html?q=spotlight",
+      "locator": "s.v. spotlight, verb inflections",
+      "example": "<i>spot·light·ed</i> or <i>spot·lit</i>",
+      "establishes": "A verb converted from a compound noun can have both regular and irregular forms."
+    },
+    {
+      "role": "Lexicographic evidence",
+      "source": "American Heritage Dictionary of the English Language, 5th edn (online), s.v. hamstring",
+      "url": "https://ahdictionary.com/word/search.html?q=hamstring",
+      "locator": "s.v. hamstring, verb inflections and sense 1",
+      "example": "<i>ham·strung</i>; “To cut the hamstring of (an animal or a person)”",
+      "establishes": "A verb whose meaning is based on the noun still has the irregular form."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-4063/"

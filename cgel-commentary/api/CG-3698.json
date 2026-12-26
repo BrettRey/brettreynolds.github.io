@@ -9,9 +9,9 @@
     "page": 1406
   },
   "claim": "CGEL says that in [8i], where the matrix verb is <i>be</i> in its specifying sense, the basic version is required.",
-  "finding": "Some specifying clauses with <i>be</i> extrapose freely. Compare <i>That the government lied is my contention</i> with <i>It is my contention that the government lied</i>, and similarly with <i>my belief</i>. Specifying <i>be</i> alone doesn't block extraposition.",
-  "proposed_wording": "Restrict the constraint to the cases it covers, such as interrogative subjects with heads like <i>question</i>. Otherwise explain why <i>contention</i> and <i>belief</i> allow extraposition.",
-  "related": "p. 1406 §7.1 [8i] and discussion",
+  "finding": "Some clauses that look specifying do extrapose. On p. 960 CGEL treats a content clause after <i>my main objection to your article</i> as the value of a variable. The reversed order, <i>That it's too speculative is my main objection to your article</i>, has an extraposed counterpart: <i>It's my main objection to your article that it's too speculative</i>. The same holds for <i>It is my contention that the government lied</i>, though <i>be</i> is arguably ascriptive there. If the extraposed versions are all ascriptive, CGEL doesn't say so or give a way to tell.",
+  "proposed_wording": "Restrict the constraint to cases like [8i], with an interrogative subject and a head such as <i>question</i>. Otherwise, say that <i>be</i> is ascriptive in <i>It's my main objection to your article that it's too speculative</i>, and give the test.",
+  "related": "p. 1406 §7.1 [8i] and discussion; p. 960 Ch. 11 §4.2 on content clauses with specifying <i>be</i>; p. 266 Ch. 4 §5.5.1",
   "semantic_inference": true,
   "condition": "Sufficient",
   "internal_tension": false,
@@ -27,13 +27,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "example": "<i>It is my contention that the government lied.</i>",
-      "establishes": "A specifying clause with be can be extraposed.",
+      "locator": "p. 960",
+      "example": "<i>My main objection to your article remains that it is too speculative.</i>",
+      "establishes": "CGEL takes a content clause with this kind of NP to give the value of a variable.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Second reading, 23 December 2026",
+      "url": null,
+      "locator": "p. 1406 §7.1 [8i]",
+      "example": "<i>It's my main objection to your article that it's too speculative.</i>",
+      "establishes": "A clause with the same NP and an apparently specifying <i>be</i> can be extraposed.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-3698/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-3698/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "mistaken",
+    "readers": 2,
+    "reason": "The entry never shows that ‘It is my contention that the government lied’ is specifying. It reads as ascriptive in CGEL’s sense (pp. 266–268): it can’t answer ‘What is your contention?’, and ‘It became my belief that...’ is fine, so it doesn’t count against the p. 1406 constraint. The real weakness of [8ib], its intervening relative clause, is already in CG-3699.",
+    "reason_to_keep": "An author would reply that ‘It is my contention that...’ has ascriptive ‘be’. The entry now concedes that and uses CGEL’s own specifying NP from p. 960, ‘my main objection to your article’, which also seems to allow extraposition."
+  }
 }

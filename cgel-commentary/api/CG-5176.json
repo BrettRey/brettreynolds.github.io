@@ -1,6 +1,6 @@
 {
   "id": "CG-5176",
-  "topic": "<i>Exclusively</i> isn't confined to predicative NPs",
+  "topic": "Modifiers of composition like <i>all</i> aren't confined to predicative NPs",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,22 +8,40 @@
     "section": "13",
     "page": 438
   },
-  "claim": "The quantifying modifiers in [6] (<i>every inch</i>, <i>all</i>) occur only in NPs functioning as predicative complement. CGEL adds that \"other such modifiers include\" <i>wholly</i>, <i>exclusively</i> and <i>half</i>.",
-  "finding": "<i>Exclusively</i> occurs freely inside non-predicative NPs, as in <i>a diet of exclusively fruit</i>. There it behaves as a focusing modifier. So it doesn't share the predicative restriction that defines this class.",
-  "proposed_wording": "Remove <i>exclusively</i> from the list, or say that only its compositional use (<i>The sweater is exclusively wool</i>) belongs here and that its other uses are focusing.",
-  "related": "p. 438 §13(d) [6] and discussion",
-  "semantic_inference": false,
+  "claim": "The quantifying modifiers in [6], <i>every inch</i> and the <i>all</i> of <i>The sweater is all wool</i>, occur in NPs functioning as predicative complement. CGEL adds that “other such modifiers include” <i>wholly</i>, <i>exclusively</i>, and <i>half</i>.",
+  "finding": "The ones that say what something is made up of also occur in the complement of a preposition: <i>a diet of all meat</i>, <i>a crowd of half tourists, half locals</i>, <i>a diet of exclusively fruit</i>. The <i>all</i> of <i>a diet of all meat</i> has the sense it has in <i>The diet was all meat</i>, not the determiner sense of <i>All meat is taxed</i>. CGEL's starred example has <i>every inch</i>, which does resist such positions. (<i>Exclusively</i> is also listed as a focusing adverb on p. 587, so it's weaker evidence than <i>all</i> and <i>half</i>.)",
+  "proposed_wording": "Limit the predicative restriction to <i>every inch</i>, and say that <i>all</i>, <i>half</i>, <i>wholly</i>, and <i>exclusively</i>, when they indicate composition, also occur in NPs functioning as complement of a preposition, as in <i>a diet of all meat</i>.",
+  "related": "p. 438 §13(d) [6] and discussion; p. 587 [41]; CG-1711",
+  "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
   "family": "Licensing and order of dependents",
   "evidence": [
     {
       "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 438 [6ii] pattern",
+      "example": "<i>a diet of all meat</i>; <i>a crowd of half tourists, half locals</i>",
+      "establishes": "<i>All</i> and <i>half</i> indicate composition in NPs that are complements of a preposition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "p. 438 §13(d)",
       "example": "<i>a diet of exclusively fruit</i>",
-      "establishes": "<i>Exclusively</i> occurs in an NP that is the complement of a preposition, not a predicative.",
+      "establishes": "<i>Exclusively</i> occurs in an NP that is the complement of a preposition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 587 §7.3.1 [41]",
+      "example": "<i>exclusively</i>",
+      "establishes": "CGEL also lists <i>exclusively</i> as a restrictive focusing adverb, and those modify NPs in any function.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

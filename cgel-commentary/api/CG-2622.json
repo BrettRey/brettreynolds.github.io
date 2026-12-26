@@ -1,6 +1,6 @@
 {
   "id": "CG-2622",
-  "topic": "<i>Barely</i> entails, not implicates, a non-zero lower bound",
+  "topic": "<i>Barely</i> seems to entail, not implicate, a non-zero lower bound",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "3.3",
     "page": 816
   },
-  "claim": "CGEL says the approximate negators in general entail that the upper bound is not high but only implicate that the lower bound is not zero.",
-  "finding": "<i>Barely</i> entails the positive. <i>#She barely passed; in fact she didn't pass</i> is contradictory, and the page's own <i>He was barely intelligible</i> entails some intelligibility.",
-  "proposed_wording": "Narrow the generalisation, noting that <i>barely</i> entails the non-zero lower bound.",
-  "related": "p. 816 §3.3(a), first paragraph",
+  "claim": "CGEL says that in general the approximate negators entail that the upper bound is not high but only implicate that the lower bound is not zero.",
+  "finding": "The case is argued on p. 817 with <i>few</i>, and <i>barely</i> behaves differently. <i>Few passed; in fact, none did</i> is coherent, but <i>#She barely passed; in fact, she didn't pass</i> is contradictory. CGEL says a “not zero” implicature can be strengthened into an entailment by other features of the clause, such as a following <i>when</i> (p. 817), and that <i>She's barely alive</i> seems to say that she is alive (p. 820). It doesn't say that <i>barely</i> itself might contribute the entailment.",
+  "proposed_wording": "Restrict the argument on p. 817 to <i>few</i> and the items shown to pattern with it. Note that <i>barely</i> resists denial of the non-zero lower bound even without a following <i>when</i>.",
+  "related": "p. 816 §3.3(a), first paragraph; p. 817 [34]–[35]; p. 820 [43ii]; CG-2628",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -19,20 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 23 December 2026",
       "url": null,
       "locator": "p. 816 §3.3(a)",
-      "example": "<i>#She barely passed; in fact she didn't pass.</i>",
-      "establishes": "The positive component of <i>barely</i> can't be cancelled.",
+      "example": "<i>#She barely passed; in fact, she didn't pass.</i> / <i>Few passed; in fact, none did.</i>",
+      "establishes": "The non-zero component can be denied with <i>few</i> but not with <i>barely</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 816 §3.3, paragraph after [31]",
-      "example": "<i>He was barely intelligible</i>",
-      "establishes": "The page's example entails some intelligibility.",
+      "locator": "p. 820 [43ii]",
+      "example": "<i>She’s barely alive.</i>",
+      "establishes": "CGEL says this seems to be saying that she is alive, though only just, but treats the matter as one of implicature strength.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

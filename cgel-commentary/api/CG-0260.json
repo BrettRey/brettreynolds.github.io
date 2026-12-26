@@ -8,13 +8,13 @@
     "section": "3.1",
     "page": 547
   },
-  "claim": "The chapter describes a two-complement AdjP as highly exceptional when discussing <i>due</i>.",
-  "finding": "In <i>grateful to you for your help</i>, the PPs express distinct target and reason arguments.",
+  "claim": "CGEL says that adding a <i>by</i> or <i>from</i> phrase to <i>due (to) you</i> “results in a highly exceptional AdjP containing two complements”.",
+  "finding": "Adjectives with two PP complements aren't exceptional: <i>grateful to you for your help</i>, <i>responsible to the president for security</i>, <i>angry with Kim about the delay</i>. CGEL's own lists give <i>answerable</i> and <i>responsible</i> under both <i>for</i> and <i>to</i> (pp. 544–545), and <i>angry</i>, <i>annoyed</i>, and <i>cross</i> under both <i>about</i> and <i>with</i> (pp. 543, 545), and each pair can occur together. What's unusual about <i>due</i> is an NP complement combined with a PP one.",
   "semantic_inference": false,
   "condition": "Distributional restriction",
-  "internal_tension": false,
-  "related": "p. 547, §3.1, end of Due",
-  "proposed_wording": "Narrow the observation to the combination of recipient and source or agent licensed by <i>due</i>.",
+  "internal_tension": true,
+  "related": "p. 547, §3.1, end of Due; pp. 543–545 [6], [12], [22], [26]",
+  "proposed_wording": "Say that <i>due</i> is exceptional in allowing an NP complement (<i>you</i>) together with a PP complement, and note that some adjectives readily take two PP complements, as in <i>responsible to the president for security</i>.",
   "family": "Adjectives and adverbs",
   "evidence": [
     {
@@ -23,6 +23,24 @@
       "url": null,
       "locator": "p. 547, §3.1, end of Due",
       "example": "<i>Grateful to you for your help.</i>",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 544–545 [12], [22]",
+      "example": "<i>answerable</i>, <i>responsible</i>",
+      "establishes": "Both adjectives are listed with <i>for</i> complements and with <i>to</i> complements.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-6506f385b200d8163cf9",
+      "example": "the proposed plan makes them <i>accountable to one central LSNY board for decisions like staffing and budgets</i>",
+      "establishes": "An ordinary AdjP has a <i>to</i> complement and a <i>for</i> complement.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

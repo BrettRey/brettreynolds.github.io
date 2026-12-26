@@ -1,6 +1,6 @@
 {
   "id": "CG-2972",
-  "topic": "Or not doesn't follow whether with non-polar alternatives",
+  "topic": "<i>Or not</i> can't follow <i>whether</i> in all subordinate closed interrogatives",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 990
   },
   "claim": "CGEL says the ungoverned conditional, like all subordinate closed interrogatives, allows <i>or not</i> to follow <i>whether</i>, as in [64].",
-  "finding": "This holds only when the alternatives are a proposition and its negation. With non-polar coordinates, <i>or not</i> is excluded in both governed and ungoverned clauses. CGEL's own [63i] gives <i>*They will attend the meeting whether or not it is in Paris or in Bonn</i>.",
-  "proposed_wording": "Restrict the claim to closed interrogatives whose alternatives are polar, as in [63ii] and [64].",
-  "related": "p. 990 §5.3.6 [63i], [64] and discussion",
+  "finding": "This holds only when the alternatives are a proposition and its negation. When an or-coordination already supplies two other alternatives, as in [63i], adding <i>or not</i> is excluded on that reading: *<i>They will attend the meeting whether or not it is in Paris or in Bonn</i>. The same goes for governed clauses. By CGEL's own account on pp. 983–984, <i>or not</i> is also excluded after <i>doubt</i>. So “all” is too strong, though [64] still shows that the two constructions behave alike.",
+  "proposed_wording": "Restrict the claim to closed interrogatives that express polar-alternative questions, as in [63ii] and [64], and except those governed by <i>doubt</i>.",
+  "related": "p. 990 §5.3.6 [63i], [64] and discussion; pp. 983–984 §5.3.3 [45–46]",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 990 [63i]",
       "example": "<i>They will attend the meeting [whether it is in Paris or in Bonn.)</i>",
-      "establishes": "The ungoverned conditional has non-polar alternatives that won't take <i>or not</i>.",
+      "establishes": "The ungoverned conditional can have non-polar alternatives. Adding <i>or not</i> after <i>whether</i> here gives a string that's excluded on the alternative reading.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -32,9 +32,25 @@
       "url": null,
       "locator": "p. 990 §5.3.6 [64]",
       "example": "*<i>I don't know whether or not it's in Paris or in Bonn.</i>",
-      "establishes": "The restriction holds in the governed construction too.",
+      "establishes": "On the alternative reading the restriction holds in complement clauses too. The string is possible only if <i>in Paris or in Bonn</i> is a single polar option.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 983 §5.3.3, after [45]",
+      "example": "*<i>I doubt whether he wrote it or not.</i>",
+      "establishes": "CGEL itself excludes an alternative-question or-coordination after <i>doubt</i>, so <i>or not</i> isn't available in all subordinate closed interrogatives.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-2972/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-2972/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "answered elsewhere",
+    "readers": 2,
+    "reason": "P. 871 introduces or not next to whether as a possibility for embedded polar-alternative questions, which is the restriction the entry asks for, so only a loose ‘all’ on p. 990 remains. The finding also misreports [63i]: the printed example is the unstarred whether it is in Paris or in Bonn, with no or not.",
+    "reason_to_keep": "The ‘all’ on p. 990 is too strong, but the entry credited CGEL’s [63i] with a starred string that isn’t there. I corrected that, limited the star to the alternative reading, and added CGEL’s own doubt exception from pp. 983–984."
+  }
 }

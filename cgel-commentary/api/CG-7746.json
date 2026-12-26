@@ -1,7 +1,7 @@
 {
   "id": "CG-7746",
   "topic": "<i>Inside</i> and <i>inside of</i> also head non-bounding duration adjuncts",
-  "assessment": "Qualification",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 8,
@@ -9,14 +9,23 @@
     "page": 709
   },
   "claim": "CGEL says non-bounding duration adjuncts have the form of PPs with <i>in</i> or <i>within</i> as head and a temporal NP as complement.",
-  "finding": "<i>Inside</i>, and especially in AmE <i>inside of</i>, also head such adjuncts: <i>He promised to arrive inside an hour</i>, <i>Our aim is to get the whole job finished inside of a week</i>. The inventory on p. 709 names only <i>in</i> and <i>within</i>.",
-  "proposed_wording": "Add <i>inside</i> and <i>inside of</i> (especially AmE) to the heads of non-bounding duration adjuncts.",
-  "related": "p. 709 §7.4 [23] and preceding text",
+  "finding": "The inventory on p. 709 names only <i>in</i> and <i>within</i>, but p. 639 says that <i>inside of</i> commonly occurs with time periods and gives <i>She'd finished inside of a week</i>, which is this kind of adjunct. <i>Inside</i> with an NP complement works the same way: <i>He promised to arrive inside an hour</i>.",
+  "proposed_wording": "Add <i>inside</i> and <i>inside of</i> to the heads of non-bounding duration adjuncts, with a cross-reference to p. 639.",
+  "related": "p. 709 §7.4 [23] and preceding text; p. 639 Ch. 7 §5.1 on <i>inside of</i>",
   "semantic_inference": false,
   "condition": "None",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Time, aspect and duration",
   "evidence": [
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 639 §5.1",
+      "example": "<i>She'd finished inside of a week</i>",
+      "establishes": "CGEL itself gives an accomplishment clause with a time-to-completion PP headed by <i>inside</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
     {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",

@@ -28,6 +28,10 @@ body.cc { max-width: 48rem; padding-top: 1.25rem; }
 .cc .verdict.strong { color: var(--link); }
 .cc .verdict-line { max-width: var(--measure); margin: .2rem 0 1.4rem; }
 .cc .flag { font-variant: small-caps; letter-spacing: .06em; color: var(--meta); white-space: nowrap; border: 1px solid var(--rule); border-radius: 2px; padding: 0 .3rem; font-size: var(--t-meta); }
+.cc .flag.warn { color: var(--text, inherit); border-color: currentColor; }
+.cc .ai-check { max-width: var(--measure); margin: -.4rem 0 1.6rem; padding: .5rem 0 .5rem .9rem; border-left: 3px solid currentColor; }
+.cc .ai-check p { margin: 0 0 .5rem; }
+.cc .ai-check p:last-child { margin-bottom: 0; }
 .cc .unreviewed-note { max-width: var(--measure); margin: -.6rem 0 1.4rem; padding: .35rem 0 .35rem .9rem; border-left: 3px solid var(--rule); color: var(--meta); }
 
 .cc blockquote.proposed { max-width: var(--measure); margin: .3rem 0 1rem; padding: .3rem 0 .3rem .9rem; border-left: 3px solid var(--link); }

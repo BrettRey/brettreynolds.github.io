@@ -1,6 +1,6 @@
 {
   "id": "CG-8682",
-  "topic": "Short parentheticals like I think often go without commas",
+  "topic": "Short parentheticals such as <i>I think</i> can go without a comma",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "3.2.5",
     "page": 1745
   },
-  "claim": "CGEL says that with parentheticals and vocatives delimiting punctuation is required.",
-  "finding": "Short parentheticals such as <i>I think</i>, <i>I suppose</i> and <i>you know</i> commonly appear unpunctuated, especially in light style: <i>That is I think a mistake.</i> For these the requirement is too strong.",
-  "proposed_wording": "Say that parentheticals are usually delimited, but that short ones such as <i>I think</i> can go unpunctuated in light style.",
-  "related": "p. 1745 §3.2.5, Types of delimited element; [24ii], [25iv]",
+  "claim": "CGEL says that delimiting punctuation is required with parentheticals and vocatives.",
+  "finding": "In informal writing short parentheticals such as <i>I think</i>, <i>I guess</i>, and <i>I believe</i> occur without any mark, especially at the end of the clause, as in <i>This was in my third year of Biology study I think.</i> Edited prose normally has the comma, but the requirement isn't absolute.",
+  "proposed_wording": "Say that parentheticals are normally delimited, but that short ones such as <i>I think</i> can go unpunctuated in informal writing.",
+  "related": "p. 1745 §3.2.5, Types of delimited element; p. 1744 [24ii]; p. 1745 [25iv]; p. 896 Ch. 10 §5.3",
   "semantic_inference": false,
   "condition": "Necessary",
   "internal_tension": false,
@@ -27,12 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "p. 1745 §3.2.5",
-      "example": "<i>That is I think a mistake.</i>",
-      "establishes": "A short parenthetical is acceptable without commas.",
+      "locator": "sent_id llm-cgel-86a20cd9680c0e757341",
+      "example": "<i>This was in my third year of Biology study I think.</i>",
+      "establishes": "A final parenthetical <i>I think</i> has no comma before it.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "sent_id llm-cgel-8e4af3f118f6dc1d2784",
+      "example": "<i>The reason the body gets that hot, is like to kill the germs or whatever I think.</i>",
+      "establishes": "A second informal example of the same pattern.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

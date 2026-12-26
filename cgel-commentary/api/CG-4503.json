@@ -1,6 +1,6 @@
 {
   "id": "CG-4503",
-  "topic": "Many verb-plus-particle compounds are written solid",
+  "topic": "Verb-plus-particle compounds are often written solid",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 1761
   },
   "claim": "Type [3iii], with an intransitive preposition as second base, is listed among types where hyphens are found in most or a high proportion of cases.",
-  "finding": "Many common words of this type are written solid: <i>breakdown</i>, <i>takeover</i>, <i>setback</i>, <i>layout</i>. Hyphenation varies by item, so a high proportion is doubtful for the type.",
-  "proposed_wording": "Say type [iii] is often hyphenated, but many established items are solid, as in <i>breakdown</i> and <i>takeover</i>.",
-  "related": "p. 1761 §8.2.2 [3iii]",
+  "finding": "CGEL’s own list of these compounds in Chapter 19 has solid <i>breakthrough</i>, <i>pullover</i>, <i>runabout</i>, and <i>runaway</i> beside the hyphenated ones. In a treebank of 109,939 sentences, much of it American, the 13 compounds that CGEL hyphenates on p. 1654 or p. 1761 are solid 48 times and hyphenated 10 times. Leaving out <i>lookout</i>, the commonest, the figures are 21 and 9. So hyphens aren’t the usual choice for this type in such texts.",
+  "proposed_wording": "Say that type [iii] is often hyphenated, especially in BrE, but that many established items are usually solid, as in <i>breakdown</i>, <i>breakthrough</i>, and <i>takeover</i>.",
+  "related": "p. 1761 §8.2.2 [3iii]; p. 1760 §8.2.2, Compounds; p. 1654 §4.2.2 [20]",
   "semantic_inference": false,
   "condition": "None",
   "internal_tension": false,
@@ -33,6 +33,24 @@
       "locator": "solid items of the same type",
       "example": "<i>breakdown, takeover, setback, layout</i>",
       "establishes": "Common members of type [iii] are written solid.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1654 §4.2.2 [20]",
+      "example": "<i>breakthrough</i>, <i>pullover</i>, <i>runabout</i>, <i>runaway</i>; <i>drop-out</i>, <i>look-out</i>, <i>take-off</i>",
+      "establishes": "Four of the fifteen compounds that CGEL lists for this type are printed solid.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "109,939 sentences; search of the text lines, ignoring case, for the singular and plural of the 13 compounds CGEL hyphenates in [20] on p. 1654 and [3iii] on p. 1761, 23 December 2026",
+      "example": "Solid and hyphenated: <i>lookout</i> 27 and 1; <i>dropout</i> 8 and 1; <i>buildup</i> 5 and 2; <i>takeoff</i> 5 and 0; <i>standoff</i> 3 and 1; <i>phone-in</i> 0 and 2; <i>run-up</i> 0 and 2; <i>sit-in</i> 0 and 1",
+      "establishes": "The solid spelling is the commoner one overall in this sample, though some items keep the hyphen.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

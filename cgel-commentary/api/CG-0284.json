@@ -1,6 +1,6 @@
 {
   "id": "CG-0284",
-  "topic": "An open question can specify a finite set of answers",
+  "topic": "A question with a closed set of answers can be an open question",
   "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
@@ -8,21 +8,39 @@
     "section": "1, 4.2 and 4.5",
     "page": "853–873"
   },
-  "claim": "The introduction contrasts closed questions with questions that have any number of possible answers. Section 4.2 states that variable questions are expressed by open interrogatives.",
-  "finding": "Section 4.5 treats <i>Which of the two proposals suits you better?</i> as a variable question with two candidate values. The variable echoes on p. 855 can have imperative or closed interrogative form.",
+  "claim": "Page 853 defines a closed question as “one with a closed set of answers” and calls a question open because it has any number of possible answers. Page 867 limits closed questions to the polar and alternative kinds and says variable questions are open questions.",
+  "finding": "Page 873 allows that a variable question can limit its possible values, as in <i>Which of the two proposals suits you better?</i>. That question has a closed set of two answers, so it's closed by the definition on p. 853 but open by the classification on p. 867, and its form is an open interrogative. Saying that the answers are only prototypically unlimited describes the case but leaves the definition on p. 853 as it was.",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": true,
-  "related": "pp. 853, 855 [7i–ii], 867 and 872–873",
-  "proposed_wording": "Define the question types by how the answers are specified. Say that open interrogatives characteristically express variable questions, with a cross-reference to the echo construction.",
+  "related": "p. 853 §1, after [2]; p. 867 §4.2 [4i]; pp. 872–873 §4.5, Answers to variable questions",
+  "proposed_wording": "Define the two by how the answers are given. The answers to a closed question are given by the question itself, as a proposition and its opposite or as a set of alternatives. The answers to an open question are found by supplying a value for a variable. The set is usually open-ended, but the question can limit it, as in <i>Which of the two proposals suits you better?</i>.",
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
       "role": "Audit note",
       "source": "Chapter 10 audit, 1 December 2026",
       "url": null,
-      "locator": "pp. 853, 855 [7i–ii], 867 and 872–873",
+      "locator": "pp. 853, 867 and 872–873",
       "example": "<i>Which of the two proposals suits you better?</i>",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 853 §1, after [2]",
+      "example": "“A closed question is one with a closed set of answers”",
+      "establishes": "The definition turns on the size of the set of answers.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 867 §4.2, after [4]",
+      "example": "“Variable questions are open questions”",
+      "establishes": "The classification turns on the kind of question, whatever the size of the set.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

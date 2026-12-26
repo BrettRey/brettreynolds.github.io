@@ -1,6 +1,6 @@
 {
   "id": "CG-6899",
-  "topic": "Misparsing also explains the comma after initial however",
+  "topic": "Misparsing also explains the comma after initial <i>however</i>",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,9 +8,9 @@
     "section": "3.2.5",
     "page": 1747
   },
-  "claim": "The higher frequency of commas after initial <i>however</i> than after <i>thus</i> is related to prosody, since initial <i>however</i> is characteristically prosodically detached.",
-  "finding": "Without a comma, initial <i>however</i> can be read as the degree or manner adverb <i>in whatever way</i>, as in <i>However we should consider some alternatives</i>. <i>thus</i> has no such reading. Factor [27v], possible misparsing, therefore predicts the same contrast, and the pair can't isolate prosody.",
-  "proposed_wording": "Use a pair of connectives that differ in prosody but not in their potential for misparsing, or note that misparsing also favours the comma with <i>however</i>.",
+  "claim": "CGEL uses [33i–ii] to illustrate a correlation between delimiting commas and prosody. Initial <i>however</i> is characteristically detached in speech and <i>thus</i> isn't, and commas are very much more frequent with <i>however</i>.",
+  "finding": "Initial position doesn't isolate prosody. Without a comma, <i>however</i> can also be read as “in whatever way”, as in <i>However we should consider some alternatives, the outcome will be the same</i>. <i>Thus</i> doesn't invite a comparable misreading, so factor [27v] predicts the same contrast. A medial pair is a better test, because no such misreading arises there, and it supports CGEL: directly after an auxiliary or <i>be</i>, <i>however</i> usually has commas and <i>thus</i> rarely does.",
+  "proposed_wording": "Add that the comma after initial <i>however</i> also forestalls misparsing, and illustrate the prosodic effect with a medial pair such as <i>We should, however, consider some alternatives</i> and <i>The original proposal is thus still the best</i>.",
   "related": "p. 1747 §3.2.5 [33] and discussion; p. 1746 [27v]",
   "semantic_inference": true,
   "condition": "Diagnostic only",
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "constructed",
       "example": "<i>However we should consider some alternatives, the outcome will be the same.</i>",
-      "establishes": "Initial however without a comma can begin an adjunct meaning in whatever way.",
+      "establishes": "Initial <i>however</i> without a comma can begin an adjunct meaning “in whatever way”.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -32,7 +32,16 @@
       "url": null,
       "locator": "p. 1747 [33i]",
       "example": "“That is probably true. However, we should consider some alternatives.”",
-      "establishes": "The example used to support the prosodic account.",
+      "establishes": "The example used to illustrate the correlation with prosody.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "string search of the 109,939 sentence texts, 22 December 2026",
+      "example": "Directly after an auxiliary or <i>be</i>, <i>however</i> has a comma on both sides in 40 sentences and on neither in 5. <i>Thus</i> has a comma on both sides in 1 and on neither in 37.",
+      "establishes": "The contrast holds in medial position, where the “in whatever way” misreading doesn't arise.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

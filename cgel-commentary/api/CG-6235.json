@@ -1,6 +1,6 @@
 {
   "id": "CG-6235",
-  "topic": "Not all 3Aii cognition verbs allow a matrix passive",
+  "topic": "<i>Gather</i> resists the matrix passive said to be always possible in Class 3Aii",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,12 +9,12 @@
     "page": 1234
   },
   "claim": "CGEL says matrix passives are always possible with the [34i] verbs and tend to be more frequent than actives.",
-  "finding": "Some [34i] verbs resist the matrix passive: <i>*She was gathered to be the new manager</i>; <i>?He was intuited to be lying</i>; <i>?He was surmised to be lying</i>.",
-  "proposed_wording": "Replace ‘always possible’ with ‘possible with most of these verbs’, and mark <i>gather</i>, <i>intuit</i> and <i>surmise</i> as exceptions.",
-  "related": "p. 1234 §5.4 discussion of [34i]",
+  "finding": "<i>Gather</i>, listed in [34i], resists the matrix passive: <i>∗She was gathered to be the new manager</i>. In Ch. 11 CGEL itself marks <i>gather</i> as not passivising with a finite complement (<i>∗It is gathered that it was an accident</i>, p. 959). <i>Intuit</i> is doubtful too (<i>?He was intuited to be lying</i>), though its active isn't much better.",
+  "proposed_wording": "Replace ‘always possible’ with ‘almost always possible’, and mark <i>gather</i> –P in [34i], as on p. 959.",
+  "related": "p. 1234 §5.4 discussion of [34i]; p. 1233 [34i]; p. 959 §4.2",
   "semantic_inference": false,
   "condition": "Distributional restriction",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Non-finite and verbless clauses",
   "evidence": [
     {
@@ -22,8 +22,17 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "matrix passive",
-      "example": "*<i>She was gathered to be the new manager.</i>",
-      "establishes": "Gather lacks the matrix passive.",
+      "example": "<i>∗She was gathered to be the new manager.</i>",
+      "establishes": "<i>Gather</i> lacks the matrix passive.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 959 §4.2",
+      "example": "<i>∗It is gathered that it was an accident.</i>",
+      "establishes": "CGEL stars the passive of <i>gather</i> with a finite complement and annotates the verb –P.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

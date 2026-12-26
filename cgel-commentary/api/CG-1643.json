@@ -1,6 +1,6 @@
 {
   "id": "CG-1643",
-  "topic": "Quantificational adjuncts can quantify objects",
+  "topic": "The quantificational adjunct <i>each</i> can quantify an object",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -9,9 +9,9 @@
     "page": 413
   },
   "claim": "CGEL says the quantificational adjuncts in [13] serve to quantify the subject.",
-  "finding": "The same items quantify objects: <i>I like them both</i>, <i>She gave them each a copy</i>, <i>I've read them all</i>.",
-  "proposed_wording": "Say the adjuncts typically quantify the subject and note that they also quantify a pronoun object.",
-  "related": "p. 413 §9.2(c) [13] and discussion",
+  "finding": "<i>Each</i> can also quantify an object when a second object follows: <i>She gave the boys each a copy</i>, <i>We paid them each ten dollars</i>. <i>I like them both</i> and <i>I've read them all</i> aren't further cases on CGEL's account, because pp. 427–428 treat <i>them both</i> and <i>them all</i> as compound pronouns. That treatment leaves out <i>each</i> and objects with common noun heads.",
+  "proposed_wording": "Say that the adjuncts normally quantify the subject, and note that <i>each</i> can quantify an object that's followed by another object, as in <i>She gave the boys each a copy</i>.",
+  "related": "p. 413 §9.2(c) [13] and discussion; pp. 427–428 §10.1.1 [6]–[7]",
   "semantic_inference": true,
   "condition": "Necessary",
   "internal_tension": false,
@@ -19,11 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Second reading, 23 December 2026",
       "url": null,
       "locator": "p. 413 [13]",
-      "example": "<i>She gave them each a copy.</i>",
-      "establishes": "<i>Each</i> quantifies the object <i>them</i>.",
+      "example": "<i>She gave the boys each a copy.</i>",
+      "establishes": "<i>Each</i> quantifies the object <i>the boys</i>. The object has a common noun as head, so this can’t be a compound pronoun like <i>them all</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "pp. 427–428 §10.1.1 [6]–[7]",
+      "example": "<i>This applies to them all.</i>",
+      "establishes": "CGEL takes object <i>them all</i> and <i>them both</i> to be compound pronouns, so these don’t count against the statement on p. 413.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

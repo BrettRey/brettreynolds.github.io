@@ -1,6 +1,6 @@
 {
   "id": "CG-2915",
-  "topic": "The second part of [15iii] may be a main clause",
+  "topic": "The clause in [15iii] isn't shown to be a complement of <i>be</i>",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "4.2",
     "page": "959–960"
   },
-  "claim": "CGEL treats [15iii] as a content clause complement of <i>be</i>. With two intonation groups, <i>that</i> is hardly possible, the order can't be reversed, and the clause is presented as new information.",
-  "finding": "These properties suggest that on this reading the second part is a main clause following a discourse frame, not a complement of <i>be</i>. The frame can also lose its determiner (<i>Thing is, he can't afford the rent</i>), which an ordinary subject NP can't. The text doesn't consider this analysis.",
-  "proposed_wording": "Test whether the second part allows main-clause-only forms, as in <i>The problem is, what do we do now?</i>. If it does, analyse the frame and the following clause as separate clauses on this reading.",
-  "related": "p. 959 §4.2 [15iii]; p. 960 discussion of [15iii]",
+  "claim": "CGEL lists [15iii] under complements of <i>be</i>. It says that with two intonation groups <i>that</i> is hardly possible, the order can't be reversed, and the clause is presented as new information rather than specifying the value of a variable.",
+  "finding": "If the clause doesn't specify a value, it isn't clear what its relation to <i>be</i> is, and CGEL doesn't say. The properties listed are also what we'd expect if <i>he can't afford the rent</i> were a main clause and <i>the fact is</i> a backgrounded frame. Page 953 makes a similar comparison between <i>I think</i> and a parenthetical, and <i>the fact is</i> can itself be parenthetical: <i>He can't, the fact is, afford the rent</i>. The text doesn't consider this alternative.",
+  "proposed_wording": "Say what function the clause has on this reading. Either argue that it's a complement of <i>be</i> in a use that isn't specifying, or note that it may be a main clause, with <i>the fact is</i> comparable to the parentheticals in Ch. 10, §5.3.",
+  "related": "p. 959 §4.2 [15iii]; p. 960 discussion of [15iii]; p. 953 on [7ia]; pp. 895–896 (Ch. 10, §5.3)",
   "semantic_inference": false,
   "condition": "Diagnostic only",
   "internal_tension": false,
@@ -27,21 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts",
       "url": null,
-      "locator": "p. 959 [15iii]",
-      "example": "<i>The problem is, what do we do now?</i>",
-      "establishes": "The second part allows interrogative main-clause order, which a content clause doesn't.",
+      "locator": "sent_id llm-cgel-de54193e41bfa2f6577e",
+      "example": "<i>The thing is, you still get high quality service at nicely discounted rates!</i>",
+      "establishes": "The comma sets off the frame, and the clause that follows carries the message.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "locator": "p. 959 [15iii]",
-      "example": "<i>Thing is, he can't afford the rent.</i>",
-      "establishes": "The frame can omit its determiner, unlike a subject NP.",
+      "locator": "p. 960, discussion of [15iii]",
+      "example": "<i>He can't, the fact is, afford the rent.</i>",
+      "establishes": "<i>The fact is</i> can interrupt the clause, as parentheticals do.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

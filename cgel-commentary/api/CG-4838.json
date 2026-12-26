@@ -1,17 +1,17 @@
 {
   "id": "CG-4838",
-  "topic": "Strong lexical modals commonly take external negation",
-  "assessment": "Qualification",
+  "topic": "The survey of lexical modals doesn't mention the negation of <i>have to</i>",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 3,
-    "section": "9.10",
-    "page": 204
+    "section": "9.11",
+    "page": "205–206"
   },
-  "claim": "CGEL states a general tendency for strong or medium modals to take internal negation and for weak modals to take external negation. Pages 206 and 208 apply this generalisation to quasi-modal <i>be</i> and to <i>want</i>.",
-  "finding": "The tendency holds for the auxiliaries but not for strong lexical modals. <i>You don't have to go</i>, <i>It isn't necessary for you to go</i> and <i>You aren't obliged to go</i> all have external negation, meaning roughly <i>needn't</i>. The listed exceptions cover only auxiliary items and specific constructions.",
-  "proposed_wording": "Restrict the generalisation to modal auxiliaries, or add strong lexical <i>have to</i>, <i>necessary</i> and <i>obliged</i> to the exceptions alongside <i>need</i>.",
-  "related": "p. 204 §9.10 [65] and exceptions (a); p. 206 §9.11(a); p. 207 §9.11(a); p. 208 §9.11(b)",
+  "claim": "The tendency in §9.10 for strong modals to take internal negation is stated for modal auxiliaries. §9.11 applies it to quasi-modal <i>be</i> and comments on negation with <i>bound</i>, <i>supposed</i>, <i>want</i>, and <i>willing</i>. It compares <i>have to</i> with <i>must</i> but says nothing about negation.",
+  "finding": "<i>You don't have to go</i> has external negation, like <i>You needn't go</i>, while <i>You mustn't go</i> has internal negation. That's what p. 176 leads us to expect, since a matrix <i>not</i> marks external negation with lexical modals. But it's one of the main differences between <i>must</i> and <i>have to</i>, and the comparison on p. 206 mentions only objectivity, dynamic necessity, and the epistemic use.",
+  "proposed_wording": "Add to §9.11(a) that <i>have to</i> takes external negation, so <i>You don't have to go</i> means “needn't”, not “mustn't”.",
+  "related": "pp. 205–206 §9.11(a) [66]; p. 204 §9.10 [65]; p. 176 §9.2.1",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -19,19 +19,20 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary check, 22 December 2026",
       "url": null,
-      "example": "<i>You don't have to go.</i>",
-      "establishes": "Strong deontic have to takes external negation: it isn't necessary that you go.",
+      "locator": "constructed",
+      "example": "<i>You don't have to go.</i> / <i>You mustn't go.</i>",
+      "establishes": "<i>Have to</i> takes external negation (“it isn't necessary that you go”), and <i>must</i> takes internal negation (“it's necessary that you not go”).",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 207 §9.11(a)",
-      "example": "<i>You’re not bound to answer</i>",
-      "establishes": "CGEL itself records a strong lexical modal with readily available external negation.",
+      "locator": "p. 176 §9.2.1",
+      "example": "“a <i>not</i> in the matrix clause marks external negation”",
+      "establishes": "CGEL's general rule for lexical modals predicts the pattern, but §9.11 doesn't apply it to <i>have to</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,20 +1,20 @@
 {
   "id": "CG-0921",
   "topic": "But and correlative both … and allow only two coordinates",
-  "assessment": "Qualification",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 2,
     "section": "15",
     "page": 66
   },
-  "claim": "CGEL gives as a distinctive property of coordination that there is no grammatical limit to the number of coordinates in a single construction.",
-  "finding": "That holds for <i>and</i> and <i>or</i> but not for every coordinator. <i>But</i> links just two coordinates (<i>*poor but happy but tired</i>), and correlative <i>both … and</i> is likewise limited to two (<i>*both Kim and Pat and Lee</i>). <i>But</i> appears in [1i].",
-  "proposed_wording": "Restrict the statement to <i>and</i> and <i>or</i>. Note that <i>but</i> and correlative <i>both</i> allow only two coordinates.",
-  "related": "p. 66 §15 [1] and discussion",
+  "claim": "CGEL gives as a distinctive property of coordination that there is no grammatical limit to the number of coordinates that may combine in a single construction.",
+  "finding": "The statement covers coordination in general, and <i>but</i> is one of the three coordinators the section has just named and illustrated, in [1i]. Ch. 15 says that <i>but</i>, unlike <i>and</i>, is restricted to binary coordination (p. 1312), and that <i>both</i> occurs only in constructions with just two coordinates (p. 1305). So the grammar does set a limit in these two cases.",
+  "proposed_wording": "Say that coordinations marked by <i>and</i> or <i>or</i> have no grammatical limit on the number of coordinates, and that <i>but</i> and correlative <i>both</i> are restricted to two, with a cross-reference to pp. 1305 and 1312.",
+  "related": "p. 66 §15 [1i] and last paragraph on coordination; pp. 1305 and 1312",
   "semantic_inference": false,
   "condition": "Distributional restriction",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Syntactic overview",
   "evidence": [
     {
@@ -27,14 +27,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "p. 66 §15",
-      "example": "<i>*both Kim and Pat and Lee</i>",
-      "establishes": "Correlative <i>both</i> blocks a third coordinate.",
+      "locator": "p. 1312 [57ii], Restriction to binary structures",
+      "example": "<i>*Kim is Irish but Pat is Welsh but Jo is Scottish.</i>",
+      "establishes": "CGEL itself says <i>but</i> is restricted to binary coordination.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1305 §2.3 [39iia], Binary and multiple coordination",
+      "example": "<i>*I both locked the doors and set the alarm and informed the police.</i>",
+      "establishes": "CGEL itself limits correlative <i>both</i> to two coordinates.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-0921/"
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-0921/",
+  "ai_check": {
+    "result": "readers disagree",
+    "kind": "answered elsewhere",
+    "readers": 2,
+    "reason": "P. 1312 [57] says but is restricted to binary coordination, and p. 1305 [39] says both occurs with just two coordinates, each with starred examples. P. 1289 presents the unlimited number as a property of prototypical coordinators, and the entry cites none of these pages.",
+    "reason_to_keep": "Page 66 states without exception that coordination has no limit on the number of coordinates, just after naming ‘but’. Pages 1312 [57] and 1305 [39] restrict ‘but’ and ‘both’ to two, so this is a mismatch between passages. I now cite CGEL’s own starred examples."
+  }
 }

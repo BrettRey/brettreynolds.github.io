@@ -9,8 +9,8 @@
     "page": "875–876"
   },
   "claim": "CGEL says single-variable questions have only singulary answers. Pairing information goes beyond the answer, as the contrast in [23] is meant to show.",
-  "finding": "With a universally quantified subject, a single-variable question has a pair-list reading. <i>Which book did every student read?</i> can be answered by <i>Kim read Emma and Pat read Middlemarch</i>. Applying the [23] test, <i>I know that the students read Emma and Middlemarch, but I don't know which book every student read</i> is coherent on that reading, so pairing is part of the answer.",
-  "proposed_wording": "Restrict the claim to single-variable questions without a quantifier taking scope over the interrogative phrase. Note that <i>every</i> and similar quantifiers allow pair-list answers.",
+  "finding": "With a universally quantified NP, a single-variable question has a pair-list reading. <i>Which book did each student read?</i> can be answered by <i>Kim read 'Emma' and Pat read 'Middlemarch'</i>. On that reading the [23] test gives the opposite result from [23i]: <i>I know that the students read 'Emma' and 'Middlemarch', but I don't know which book each student read</i> is coherent. The same goes for [23i] itself if <i>these books</i> is replaced by <i>each of these books</i>. So pairing is part of the answer, though there's only one interrogative phrase.",
+  "proposed_wording": "Restrict the claim to single-variable questions without a quantifier taking scope over the interrogative phrase. Note that <i>each</i> and <i>every</i> allow answers that give a list of pairs.",
   "related": "p. 875 §4.5, Multiple answer vs multiple response; p. 876 [23]",
   "semantic_inference": true,
   "condition": "None",
@@ -31,8 +31,17 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "after p. 876 [23]",
-      "example": "<i>I know that the students read Emma and Middlemarch, but I don't know which book every student read.</i>",
+      "example": "<i>I know that the students read 'Emma' and 'Middlemarch', but I don't know which book each student read.</i>",
       "establishes": "The sentence is coherent on the pair-list reading, so the pairing belongs to the answer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "p. 876 [23i], with each of these books",
+      "example": "<i>I know that she bought these books at Heffer's and Dillon's, but I don't know where she bought each of these books.</i>",
+      "establishes": "Changing <i>these books</i> to a universally quantified NP removes the contradiction that CGEL finds in [23i].",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "CG-3270",
-  "topic": "Ban on wh relatives doesn't show the superlative isn't an NP",
+  "topic": "Ban on wh relatives doesn't show that the superlative phrase isn't an NP",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -9,12 +9,12 @@
     "page": 1169
   },
   "claim": "CGEL argues that the phrases headed by <i>lowest</i> and <i>efficiently</i> in [24] aren't NPs, partly because wh relatives aren't permitted: <i>*the lowest which it has been for years</i>.",
-  "finding": "In [24i] the relativised element is predicative complement of <i>be</i>. Wh relatives are excluded there even with an NP antecedent: <i>She's not the dancer that she was</i> vs <i>*She's not the dancer who she was</i>. The ban follows from the gap's function, not from the category of the antecedent.",
-  "proposed_wording": "Drop the wh test, or control for it by comparing an NP antecedent whose gap is also predicative complement.",
-  "related": "p. 1169 §6.3.4 [24] and discussion",
+  "finding": "Ch. 12 gives two factors that disfavour wh relatives even when the antecedent is nominal. After a superlative there's “a very strong preference” for the non-wh type, especially in fused-head NPs such as <i>the biggest (that) I've ever seen</i>. When the relativised element is an ascriptive predicative complement, <i>which</i> is “virtually impossible” (p. 1054). Both apply to [24i], so <i>*the lowest which it has been for years</i> would be bad even if <i>the lowest</i> were an NP.",
+  "proposed_wording": "Drop the wh test and rest the point on the equivalent term comparisons, <i>lower than it has been for ten years</i> and <i>more efficiently than it has ever worked before</i>, where an NP analysis isn't available.",
+  "related": "p. 1169 §6.3.4 [24] and discussion; p. 1054 Ch. 12 (f)–(g) [65]–[66]; p. 1060 Ch. 12, superlative AdjPs and AdvPs with <i>that</i> relatives",
   "semantic_inference": false,
   "condition": "Diagnostic only",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Comparative constructions",
   "evidence": [
     {
@@ -27,11 +27,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "example": "<i>She's not the dancer that she was.</i> / *<i>She's not the dancer who she was.</i>",
-      "establishes": "Wh relatives are barred with a predicative gap even when the antecedent is an NP.",
+      "locator": "p. 1054 Ch. 12 (f) [65iii]",
+      "example": "<i>That fish is the biggest [(that) I've ever seen].</i>",
+      "establishes": "CGEL treats this as a fused-head NP, and it still very strongly disfavours a wh relative.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1054 Ch. 12 (g) [66i]",
+      "example": "<i>He's no longer the trustworthy friend [(that) he was in those days].</i>",
+      "establishes": "<i>Which</i> is “virtually impossible” with a predicative gap, even though the antecedent is nominal.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

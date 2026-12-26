@@ -1,21 +1,21 @@
 {
   "id": "CG-0217",
-  "topic": "The willingness entailment in [4i]",
+  "topic": "The entailments claimed for <i>willing</i> and <i>allow</i>",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
     "chapter": 9,
     "section": "5",
-    "page": 840
+    "page": "840–841"
   },
-  "claim": "The text says <i>I’m not willing to be included</i> entails <i>I’m willing to not be included</i>.",
-  "evidence_summary": "A speaker who rejects both offered outcomes and requests a delay is unwilling to be included and is also unwilling to be excluded. Chapter 3 p. 208 distinguishes scope over willingness from scope inside its complement.",
-  "finding": "The inference requires a premise that the speaker accepts at least one of the outcomes.",
+  "claim": "The text says that in the weak cases the matrix negation entails the subordinate one: <i>I'm not willing to be included</i> entails <i>I'm willing to not be included</i> ([4i]), and <i>He didn't allow me to go</i> entails <i>He allowed me not to go</i> ([5i]).",
+  "evidence_summary": "A speaker who rejects both outcomes and asks for a delay isn't willing to be included and isn't willing to be left out. An official who must approve either attendance or exemption, and defers both decisions, hasn't allowed me to go and hasn't allowed me not to go.",
+  "finding": "The entailment holds for <i>possible</i> in [6i], because if it isn't possible that he's alive, it must be possible that he isn't. <i>Willing</i> and <i>allow</i> need a further premise: that I'm willing to accept at least one of the outcomes, or that at least one has been permitted. The text sees this gap with <i>advise</i>, noting that [5iia] is consistent with his not having offered any advice at all, but it doesn't raise it for <i>allow</i>. The entailment is safer where <i>allow</i> has the causative sense described on p. 208, since not letting someone go leaves them not going.",
   "semantic_inference": true,
   "condition": "Sufficient",
   "internal_tension": false,
-  "related": "208 §9.11(c), 840 [4i], 841 [5i]",
-  "proposed_wording": "State the premise explicitly if the example is meant to assume it, or remove the unqualified entailment.",
+  "related": "p. 840 [4i]; p. 841 [5i], [5iia], and [6i]; p. 208 Ch. 3 §9.11(c)",
+  "proposed_wording": "Restrict the entailment to [6i]. For [4i] and [5i], say that the inference assumes that the speaker is willing to accept one of the outcomes, or that one of them has been permitted.",
   "family": "Negation and polarity",
   "evidence": [
     {
@@ -26,6 +26,16 @@
       "example": "A speaker who rejects both offered outcomes and requests a delay is unwilling to be included and is also unwilling to be excluded. Chapter 3 p. 208 distinguishes scope over willingness from scope inside its complement.",
       "establishes": "The inference requires a premise that the speaker accepts at least one of the outcomes.",
       "locator": "p. 840",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Audit note",
+      "source": "Chapter 9 audit, 1 December 2026",
+      "url": null,
+      "passage": "Chapter 9, §5, p. 841.",
+      "example": "An official who must approve either attendance or exemption defers both decisions. Neither permission has been given.",
+      "establishes": "Withholding permission for one outcome entails granting permission for the other only when the two permissions exhaust the possibilities.",
+      "locator": "p. 841",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -1,17 +1,17 @@
 {
   "id": "CG-7785",
-  "topic": "Most is upward entailing only in its predicate argument",
-  "assessment": "Qualification",
+  "topic": "Direction of entailment can also be tested on the restrictor, where <i>most</i> and <i>no</i> differ",
+  "assessment": "Extension",
   "reviewed": false,
   "cgel": {
     "chapter": 9,
     "section": "3.3",
     "page": 818
   },
-  "claim": "CGEL asks whether a quantifier's entailments work downward, “as with negative no”, or upward, “as with positive most”. It calls the quantified NP in [37] upward entailing.",
-  "finding": "The tests in [37] and [38] vary only material in the predicate, so they show the direction of entailment in that argument alone. In its restrictor, <i>most</i> is neither upward nor downward entailing: <i>Most horses are calm</i> and <i>Most animals are calm</i> entail neither way. So calling <i>most</i> itself upward entailing is incomplete, while <i>no</i> is downward entailing in both arguments.",
-  "proposed_wording": "State that the direction of entailment is assessed on the predicate the quantified NP combines with. Note that <i>most</i> isn't monotone in its restrictor.",
-  "related": "p. 818 §3.3 [37], [38] and discussion",
+  "claim": "CGEL defines direction of entailment for quantified NPs by varying the predicate. It calls the quantified NPs in [37] and [38ib–iib] upward entailing, and then uses the test to group the quantifiers: <i>few</i> patterns like <i>no</i>, and <i>a few</i> like <i>most</i>.",
+  "finding": "For the quantifier itself, the restrictor can be varied too, and the results differ. <i>No</i> is downward entailing there as well: <i>No animals are calm</i> entails <i>No horses are calm</i>. <i>Most</i> is neither: <i>Most animals are calm</i> and <i>Most horses are calm</i> entail neither way. <i>Every</i> is downward entailing in its restrictor but upward entailing in the predicate. The distinction matters for §4.4, because NPIs occur in the restrictor of <i>every</i> (CG-5754).",
+  "proposed_wording": "Add that the test in [36]–[38] gives the direction for the predicate, and that a quantifier can behave differently in its restrictor, as <i>most</i> and <i>every</i> do.",
+  "related": "p. 818 §3.3 [37], [38] and discussion; p. 837 §4.4 [37]; CG-5754",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -23,16 +23,16 @@
       "url": null,
       "locator": "p. 818 [37iii]",
       "example": "<i>Most people can afford to keep a horse.</i>",
-      "establishes": "The scale in [37] varies an NP inside the VP, not the restrictor of most.",
+      "establishes": "The scale in [37] varies an NP inside the VP, not the restrictor of <i>most</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
-      "locator": "restrictor of most",
+      "locator": "restrictor of the quantifier",
       "example": "<i>Most horses are calm</i> / <i>Most animals are calm</i>",
-      "establishes": "Neither sentence entails the other, so most is non-monotone in its restrictor.",
+      "establishes": "Neither sentence entails the other, so <i>most</i> is neither upward nor downward entailing in its restrictor.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

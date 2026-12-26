@@ -9,21 +9,21 @@
     "page": 580
   },
   "claim": "CGEL says duration, aspectuality and frequency adjuncts are similar to temporal location adjuncts, except that they're less likely to be in front position.",
-  "finding": "Members of these types also differ in central and end position. Duration <i>long</i> rejects central position: <i>I won't stay long</i>, <i>*I won't long stay</i>. Frequency <i>never</i> rejects end position: <i>He never visits her</i>, <i>*He visits her never</i>.",
-  "proposed_wording": "Note lexical differences within these types, e.g. that <i>long</i> is end-only and <i>never</i> is central-only.",
-  "related": "p. 580 §7.1 [18ii–iv] and discussion",
+  "finding": "Members of these types also differ in central and end position. In affirmative clauses, duration <i>long</i> takes central position and rejects the end: <i>I've long realised it</i>, <i>*I've realised it long</i>. In non-affirmative ones it goes at the end: <i>She didn't stay long</i>. CGEL itself gives this pattern on p. 569. Frequency <i>never</i> rejects end position: <i>He never visits her</i>, <i>*He visits her never</i>.",
+  "proposed_wording": "Note lexical differences within these types, e.g. that end-position <i>long</i> is mostly restricted to non-affirmative contexts (p. 569), and that <i>never</i> doesn't occur in end position.",
+  "related": "p. 580 §7.1 [18ii–iv] and discussion; p. 569 §5.2; p. 708",
   "semantic_inference": false,
   "condition": "Distributional restriction",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Adjectives and adverbs",
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Second check, 23 December 2026",
       "url": null,
-      "locator": "duration long",
-      "example": "<i>I won't stay long</i> vs <i>*I won't long stay</i>",
-      "establishes": "This duration adverb rejects central position.",
+      "locator": "constructed contrast",
+      "example": "<i>I've long realised it</i> vs <i>*I've realised it long</i>",
+      "establishes": "In affirmative clauses this duration adverb takes central position and rejects end position.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -33,6 +33,15 @@
       "locator": "frequency never",
       "example": "<i>He never visits her</i> vs <i>*He visits her never</i>",
       "establishes": "This frequency adverb rejects end position.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 569, after [17]",
+      "example": "<i>She didn't stay long</i>, <i>*She stayed long</i>, <i>I had long realised that it was dangerous</i>",
+      "establishes": "CGEL describes a positional split for <i>long</i> that the p. 580 generalisation leaves out.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

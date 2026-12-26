@@ -1,7 +1,7 @@
 {
   "id": "CG-3184",
-  "topic": "Analytic more with short before a complement",
-  "assessment": "Qualification",
+  "topic": "<i>Short</i> is said to exclude analytic <i>more</i>, but p. 1583 allows it",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 13,
@@ -9,12 +9,12 @@
     "page": 1123
   },
   "claim": "CGEL says lexemes like <i>short</i> inflect and exclude analytic <i>more</i>, except in metalinguistic comparison, as in [2ib] <i>This is more short than that</i>.",
-  "finding": "Analytic <i>more</i> is natural with <i>short</i> when the adjective takes a complement, as in <i>We're more short of staff than ever</i>. The exclusion holds for <i>short</i> without a complement, not generally.",
-  "proposed_wording": "Say that <i>short</i> excludes analytic <i>more</i> in simple uses. Note that it accepts analytic <i>more</i> when followed by a complement such as <i>of staff</i>.",
-  "related": "p. 1123 §4.1.1 [2i] and discussion",
+  "finding": "Ch. 18, §3.2, which this passage refers to, is weaker. P. 1583 says that most monosyllables allow analytic forms, and that the inflectional forms are “very much more usual” with common adjectives such as <i>short</i>. That's a strong preference, not exclusion. Analytic <i>more</i> is easiest with <i>short</i> when a complement follows, as in <i>We're more short of staff than ever</i>.",
+  "proposed_wording": "Say that lexemes like <i>short</i> strongly prefer inflection, and that analytic <i>more</i> is found chiefly in metalinguistic comparison and before a complement, as in <i>more short of staff than ever</i>.",
+  "related": "p. 1123 §4.1.1 [2i] and discussion; p. 1583 §3.2(a)",
   "semantic_inference": false,
   "condition": "Distributional restriction",
-  "internal_tension": false,
+  "internal_tension": true,
   "family": "Comparative constructions",
   "evidence": [
     {
@@ -22,16 +22,26 @@
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 1123 [2ib]",
-      "example": "<i>This is more</i> a <i>short than that.</i>",
-      "establishes": "CGEL stars analytic more with short in the simple frame.",
+      "example": "<i>∗This is more short than that.</i>",
+      "establishes": "CGEL stars analytic <i>more</i> with <i>short</i> in the simple frame.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1583 §3.2(a)",
+      "example": "the inflectional forms are very much more usual with such common adjectives as <i>big</i>, <i>large</i>, <i>small</i> … <i>short</i>",
+      "establishes": "CGEL states a preference here, not an exclusion.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
+      "locator": "p. 1123 [2i]",
       "example": "<i>We're more short of staff than ever.</i>",
-      "establishes": "Analytic more is acceptable with short when it takes a complement.",
+      "establishes": "Analytic <i>more</i> is acceptable with <i>short</i> when it takes a complement.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

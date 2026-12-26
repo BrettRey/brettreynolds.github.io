@@ -1,6 +1,6 @@
 {
   "id": "CG-6169",
-  "topic": "Call isn't the only verb blocking omission of for plus NP",
+  "topic": "<i>Call</i> isn’t the only verb with a <i>for</i>-complex but no simple construction",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "1.3",
     "page": 1181
   },
-  "claim": "CGEL says that in the for construction for + NP can normally be omitted ([31]). Note 7 gives call as the exception.",
-  "finding": "<i>Watch for</i> and <i>listen for</i> behave the same way. Compare <i>Watch for the lights to change</i> but <i>*Watch to change</i>, and <i>Listen for the bell to ring</i> but <i>*Listen to ring</i>. The exception is a small class, not a single verb.",
-  "proposed_wording": "Replace “An exception is call” with “Exceptions include call, watch and listen”.",
-  "related": "p. 1181 §1.3 note 7 and [31]",
+  "claim": "CGEL says that <i>for</i> + NP can normally be omitted in the <i>for</i> construction ([31]), and note 7 gives <i>call</i> as the exception. P. 1227 is stronger: <i>call</i> is “the only verb appearing in <i>for</i>-complex but not simple constructions”.",
+  "finding": "<i>Listen</i> and <i>watch</i> behave the same way. <i>He listened for his name to be called</i> is fine, but <i>*He listened to be called</i> isn’t. <i>They watched for there to be a break in the traffic</i> is fine too, and dummy <i>there</i> shows that <i>for</i> introduces a clause. But <i>*He watched to be waved through</i> can’t mean that he was watching for a signal to go. The exception is a small class, not a single verb.",
+  "proposed_wording": "In note 7, replace “An exception is <i>call</i>” with “Exceptions include <i>call</i>, <i>listen</i>, and <i>watch</i>”. On p. 1227, drop “the only verb” and add <i>listen</i> and <i>watch</i> as <i>for</i>-complex verbs without a simple construction.",
+  "related": "p. 1181 §1.3 note 7 and [31]; p. 1227 §5.1, Omissions; p. 1183 [39] on dummy <i>there</i> after <i>for</i>",
   "semantic_inference": false,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -27,12 +27,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
       "url": null,
-      "locator": "watch for, listen for",
-      "example": "<i>Watch for the lights to change</i> / <i>*Watch to change</i>; <i>Listen for the bell to ring</i> / <i>*Listen to ring</i>",
-      "establishes": "Other verbs pattern with call.",
+      "locator": "p. 1227 §5.1, Omissions",
+      "example": "“<i>call</i>, the only verb appearing in <i>for</i>-complex but not simple constructions”",
+      "establishes": "CGEL states the restriction as unique to call.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "listen for",
+      "example": "<i>He listened for his name to be called.</i> / <i>*He listened to be called.</i>",
+      "establishes": "Listen takes the for-complex but not the simple construction.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "watch for",
+      "example": "<i>They watched for there to be a break in the traffic.</i> / <i>*He watched to be waved through.</i>",
+      "establishes": "Watch takes a for clause, as dummy there shows, but not the simple construction with the same sense.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

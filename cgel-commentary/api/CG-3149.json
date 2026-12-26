@@ -1,6 +1,6 @@
 {
   "id": "CG-3149",
-  "topic": "Equal has scalar uses but is classed only as non-scalar",
+  "topic": "Adjectival equal has scalar uses but is classed only as non-scalar",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "1.3",
     "page": 1104
   },
-  "claim": "[15ii] lists <i>equal to/with</i> among the non-scalar equality governors. The text notes scalar affinities for <i>same</i> with gradable nouns but not for <i>equal</i>.",
-  "finding": "Adjectival <i>equal</i> typically compares magnitudes on a dimension, as in <i>equal in size</i> or <i>equal to the task</i>. Footnote 3 credits the noun and verb <i>equal</i> with the lower-bound reading of scalar equality. The table treats the item as purely non-scalar.",
-  "proposed_wording": "Note that <i>equal</i>, like <i>same</i>, has uses with scalar affinities. Alternatively, list it under scalar equality as well.",
-  "related": "p. 1104 §1.3 [15ii] and following paragraph; p. 1101 fn 3",
+  "claim": "[15ii] lists adjectival <i>equal to/with</i> among the non-scalar equality governors. The next paragraph notes scalar affinities for <i>same</i> with gradable nouns but not for <i>equal</i>.",
+  "finding": "Adjectival <i>equal</i> typically compares positions on a scale, as in <i>equal in size</i>, and that's how p. 1099 defines scalar comparison. It can also have the lower-bound reading that p. 1139 uses to separate scalar equality from <i>same</i>: <i>No one on the team is equal to her in skill</i> excludes anyone better, and someone <i>equal to the task</i> may be more than able to do it. Footnote 3 on p. 1101 notes that reading only for the noun and the verb <i>equal</i>.",
+  "proposed_wording": "Note that adjectival <i>equal</i> compares positions on a scale and can mean \"at least equal\", as in <i>No one on the team is equal to her in skill</i>. Alternatively, list it under scalar equality as well.",
+  "related": "p. 1104 §1.3 [15ii] and following paragraph; p. 1101 fn 3; p. 1099, scalar vs non-scalar; p. 1139 §5.1, blurring of the distinction",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": true,
@@ -27,12 +27,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
+      "role": "Internal comparison",
+      "source": "CGEL, ninth printing (2016)",
+      "url": null,
+      "locator": "p. 1139 §5.1",
+      "example": "“The scalar equality expressed by <i>as (. . . as)</i> means “at least equal”, but that is not the meaning of <i>same</i>”",
+      "establishes": "CGEL uses the lower bound to separate scalar from non-scalar equality.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "constructed",
       "example": "<i>The two rooms are equal in size.</i>",
-      "establishes": "Equal compares positions on a size scale.",
+      "establishes": "The adjective compares positions on a scale of size, though here the equality is exact.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Constructed control",
+      "source": "Commentary check, 22 December 2026",
+      "url": null,
+      "locator": "constructed",
+      "example": "<i>No one on the team is equal to her in skill.</i>",
+      "establishes": "This is naturally taken to exclude teammates who are better, as with <i>No one on the team is as skilled as she is</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

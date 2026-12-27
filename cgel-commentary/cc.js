@@ -22,7 +22,7 @@
         && (!chapter.value || li.dataset.chapter === chapter.value)
         && (!family.value || li.dataset.family === family.value)
         && (!review.value || li.dataset.review === review.value)
-        && (!aicheck.value || li.dataset.aicheck === aicheck.value)
+        && (!aicheck || !aicheck.value || li.dataset.aicheck === aicheck.value)
         && terms.every((t) => li.dataset.text.includes(t));
       li.hidden = !ok;
       if (ok) shown += 1;
@@ -30,14 +30,14 @@
     status.textContent = `${shown} of ${items.length} entries`;
     if (push) {
       const url = new URL(location.href);
-      for (const [k, el] of [['q', q], ['verdict', verdict], ['chapter', chapter], ['family', family], ['review', review], ['aicheck', aicheck]]) {
+      for (const [k, el] of [['q', q], ['verdict', verdict], ['chapter', chapter], ['family', family], ['review', review], ['aicheck', aicheck]].filter((x) => x[1])) {
         if (el.value) url.searchParams.set(k, el.value); else url.searchParams.delete(k);
       }
       history.replaceState(null, '', url);
     }
   }
   const params = new URL(location.href).searchParams;
-  for (const [k, el] of [['q', q], ['verdict', verdict], ['chapter', chapter], ['family', family], ['review', review], ['aicheck', aicheck]]) {
+  for (const [k, el] of [['q', q], ['verdict', verdict], ['chapter', chapter], ['family', family], ['review', review], ['aicheck', aicheck]].filter((x) => x[1])) {
     if (params.get(k)) el.value = params.get(k);
   }
   form.addEventListener('input', () => apply(true));

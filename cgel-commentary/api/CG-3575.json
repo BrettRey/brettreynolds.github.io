@@ -1,7 +1,7 @@
 {
   "id": "CG-3575",
   "topic": "Reference <i>iib</i> means example [25iib], not the label Type iib",
-  "assessment": "Production error",
+  "assessment": "Textual mismatch",
   "reviewed": false,
   "cgel": {
     "chapter": 15,
@@ -9,8 +9,8 @@
     "page": 1332
   },
   "claim": "Table entry [25vb] reads \"pre-empted by iib\". The text then says <i>Kim's and your letters</i> has the structure indicated in [iib].",
-  "finding": "Both references are to example [25iib], <i>[Kim's and your] letters</i>, which is Type iia. The same table labels row iii \"Type iib\", so readers can easily take the reference as the type label.",
-  "proposed_wording": "Write \"pre-empted by [iib] (Type iia)\" in the table, and \"the structure indicated in [25iib]\" in the text.",
+  "finding": "Both references are to example [25iib], <i>[Kim's and your] letters</i>, which is Type iia, and both are correct. But the same table labels row iii \"Type iib\", so readers can easily take the entry in the table as the type label.",
+  "proposed_wording": "Write \"pre-empted by [25iib] (Type iia)\" in the table.",
   "related": "p. 1332 §3.4(c) [25vb] and final sentence of the section",
   "semantic_inference": false,
   "condition": "None",
@@ -27,11 +27,5 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-3575/",
-  "ai_check": {
-    "result": "withdraw",
-    "kind": "mistaken",
-    "readers": 2,
-    "reason": "Both references are right. On p. 1332 [25iib] is [Kim’s and your] letters, which is the example that pre-empts [vb] and has the structure the text describes. The page image shows type labels in small capitals after the word ‘Type’ (Type IIB), and example numbers in lower case (‘[iib]’, ‘iib’). The bracketed [iib] in the text is CGEL’s ordinary form. Nothing is misprinted or misdirected."
-  }
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-3575/"
 }

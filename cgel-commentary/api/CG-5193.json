@@ -1,6 +1,6 @@
 {
   "id": "CG-5193",
-  "topic": "Teardrop and raindrop aren't semantically equivalent",
+  "topic": "Teardrop and raindrop may not be semantically equivalent",
   "assessment": "Argument gap",
   "reviewed": false,
   "cgel": {
@@ -8,9 +8,9 @@
     "section": "14.4",
     "page": 450
   },
-  "claim": "CGEL offers <i>teardrop</i> ∼ <i>raindrop</i> among N + N pairs whose semantic relations seem “both transparent and equivalent” but which fail coordination, so the failure must be syntactic.",
-  "finding": "<i>Tear</i> is a count noun denoting a drop, so a <i>teardrop</i> is a drop that is a tear. <i>Rain</i> is non-count, and a <i>raindrop</i> is a portion of rain. The relations differ, so the failure of *<i>tear and raindrops</i> has a possible semantic explanation.",
-  "proposed_wording": "Drop [27iii] or replace it with a pair whose first elements are of the same countability and stand in the same relation to the head.",
+  "claim": "CGEL offers <i>teardrop</i> ∼ <i>raindrop</i> among N + N pairs whose semantic relations seem “both transparent and equivalent” but which fail coordination. CGEL argues that a syntactic distinction is needed if semantics can't explain the failures.",
+  "finding": "<i>Tear</i> normally denotes a single drop, so a <i>teardrop</i> is a drop that is a tear. <i>Rain</i> denotes the substance, so a <i>raindrop</i> is a portion of rain. The relations differ, so the failure of *<i>tear and raindrops</i> has a possible semantic explanation.",
+  "proposed_wording": "Drop [27iii] or replace it with a pair whose first elements stand in the same relation to the head.",
   "related": "p. 450 §14.4 [27iii] and discussion",
   "semantic_inference": true,
   "condition": "Diagnostic only",
@@ -19,19 +19,13 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "source": "Commentary corrections, 26 December 2026",
       "url": null,
       "locator": "p. 450 [27iii]",
-      "example": "<i>a tear rolled down her cheek</i> / *<i>a rain fell on the window</i>",
-      "establishes": "<i>Tear</i> denotes an individual drop, <i>rain</i> doesn't, so the two compounds relate their parts differently.",
+      "example": "<i>a tear rolled down her cheek</i> / #<i>a rain fell on the window</i> (with <i>a rain</i> intended to denote a single drop)",
+      "establishes": "<i>Tear</i> can denote an individual drop and <i>rain</i> can't, which supports different relations in the two compounds.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
-  "url": "https://brettreynolds.ca/cgel-commentary/CG-5193/",
-  "ai_check": {
-    "result": "withdraw",
-    "kind": "mistaken",
-    "readers": 1,
-    "reason": "A difference in countability doesn’t block this coordination: on the same page CGEL accepts ‘cutlery and wine-glass boxes’, which is non-count plus count. In both compounds in [27iii] the first element says what the drop consists of. If this goes, the pointer to it in CG-0084 needs changing."
-  }
+  "url": "https://brettreynolds.ca/cgel-commentary/CG-5193/"
 }

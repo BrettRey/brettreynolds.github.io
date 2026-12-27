@@ -1,6 +1,6 @@
 {
   "id": "CG-6903",
-  "topic": "Forward-pointing parenthesised comments can precede their anchor",
+  "topic": "Parenthesized main-clause comments needn't follow their anchor",
   "assessment": "Qualification",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "4",
     "page": 1749
   },
-  "claim": "CGEL says non-integrable parenthesised elements must follow their anchor. It contrasts [1ii] with a starred example in which the parenthesis precedes <i>Southern liberals</i>.",
-  "finding": "Main-clause comments that point forward precede the material they concern: <i>She married (and this will surprise you) a Republican</i>; <i>My point is just that (here comes my contribution to Western thought) evolutionary psychology needn't … be used to excuse evildoers</i>. The starred example fails for other reasons. Its <i>a few</i> needs <i>Southern liberals</i> as antecedent, and the parenthesis separates <i>of</i> from its object.",
-  "proposed_wording": "Restrict the constraint to elements that comment back on an anchor, or that contain an anaphor to it, and say that comments pointing forward precede what they concern.",
-  "related": "p. 1749 §4, Linear position, and [1ii]",
+  "claim": "CGEL says non-integrable parenthesized elements must follow their anchor. It contrasts [1ii] with a starred example in which the parenthesis precedes <i>Southern liberals</i>.",
+  "finding": "Main-clause comments that point forward precede the material they concern: <i>She married (and this will surprise you) a Republican</i>; <i>My point is just that (here comes my contribution to Western thought) evolutionary psychology needn't … be used to excuse evildoers</i>. P. 1355 says that a supplement can interrupt its anchor when the anchor is a main clause, and these comments also interrupt the clause they comment on. The starred example has other problems. Its <i>a few</i> needs <i>Southern liberals</i> as antecedent, and the parenthesis separates <i>of</i> from its object.",
+  "proposed_wording": "Restrict the constraint to elements that comment back on an anchor, or that contain an anaphor to it, and say that a comment on a whole clause can interrupt it and point forward to what follows.",
+  "related": "p. 1749 §4, Linear position; p. 1748 [1ii]; p. 1355 §5.1, Linear position",
   "semantic_inference": true,
   "condition": "Distributional restriction",
   "internal_tension": false,
@@ -31,7 +31,7 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "example": "<i>She married (and this will surprise you) a Republican.</i>",
-      "establishes": "A main-clause comment can precede the constituent it concerns.",
+      "establishes": "A main-clause comment can interrupt the clause it comments on, ahead of the part it points to.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -40,7 +40,7 @@
       "url": null,
       "locator": "sent_id llm-cgel-a192afcf22adfe249002",
       "example": "<i>My point is just that (here comes my contribution to Western thought) evolutionary psychology needn't, as Gould fears, be used to excuse evildoers as victims of biology.</i>",
-      "establishes": "A non-integrable main clause in parentheses precedes the clause it comments on.",
+      "establishes": "A non-integrable main clause in parentheses comes after <i>that</i> and before the rest of the content clause it comments on.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

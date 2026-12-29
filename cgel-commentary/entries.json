@@ -3,8 +3,8 @@
   "author": "Brett Reynolds",
   "url": "https://brettreynolds.ca/cgel-commentary/",
   "snapshot": {
-    "date": "2026-12-27",
-    "commit": "ba83853",
+    "date": "2026-12-29",
+    "commit": "0eaf481",
     "dirty_data": false
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
@@ -55177,15 +55177,14 @@
       "id": "CG-1935",
       "topic": "Adjectives in -able can also take <i>by</i> phrases",
       "assessment": "Correction",
-      "reviewed": false,
       "cgel": {
         "chapter": 6,
         "section": "3.1",
         "page": 543
       },
       "claim": "CGEL says the adjective + <i>by</i> construction is confined to adjectives that derive from past participles in their passive use.",
-      "finding": "Adjectives in <i>-able</i> and <i>-ible</i> with passive meaning can take <i>by</i> phrases in which the NP corresponds to an active subject (pp. 1428 and 1707): <i>readable by most computers</i>, <i>accessible by anyone with a password</i>. CGEL's own prose has <i>readily usable by non-specialists</i> (p. 13) and <i>identifiable by the addressee</i> (p. 1470). None of these adjectives comes from a past participle. Passive meaning isn't enough, though. <i>Dependable</i>, <i>disposable</i>, and <i>laughable</i> leave out the preposition of the verb (p. 1707), and Kayne (1984: 141) rejects a <i>by</i> phrase after each of them. But a 1953 patent has <i>easily disposable by the consumer</i>.",
-      "proposed_wording": "Allow the construction also with adjectives in <i>-able</i> and <i>-ible</i> that correspond to a passive. Add that those that leave out the preposition of the verb, like <i>dependable</i>, tend to resist the <i>by</i> phrase.",
+      "finding": "Adjectives in <i>-able</i> and <i>-ible</i> with passive meaning can take <i>by</i> phrases in which the NP corresponds to an active subject (pp. 1428 and 1707): <i>readable by most computers</i>, <i>accessible by anyone with a password</i>. I take these to be complements, like the <i>by</i> phrase in a passive. CGEL's own prose has <i>readily usable by non-specialists</i> (p. 13) and <i>identifiable by the addressee</i> (p. 1470). None of these adjectives comes from a past participle. Passive meaning doesn't guarantee the phrase, though. Kayne (1984: 141) rejects it after <i>dependable</i>, <i>disposable</i>, and <i>laughable</i>, which leave out the preposition of the verb (p. 1707), but a 1953 patent has <i>easily disposable by the consumer</i>. Whether the missing preposition is the reason is open.",
+      "proposed_wording": "Allow the construction also with adjectives in <i>-able</i> and <i>-ible</i> that correspond to a passive, though not all of these take the <i>by</i> phrase.",
       "related": "p. 543 §3.1 [9]–[10] and comment; pp. 13, 1470, 1707",
       "semantic_inference": true,
       "condition": "Necessary",
@@ -167244,14 +167243,13 @@
       "id": "CG-6028",
       "topic": "Wh infinitival relative phrases can be preposition plus PP",
       "assessment": "Correction",
-      "reviewed": false,
       "cgel": {
         "chapter": 12,
         "section": "5",
         "page": 1067
       },
       "claim": "Restriction [2i] requires the relative phrase in a wh infinitival relative to consist of preposition + NP.",
-      "finding": "A preposition with a PP complement also occurs: <i>the ideal wall from behind which to shoot</i>, <i>a ledge from under which to watch the birds</i>. Here <i>behind which</i> is a PP complement of <i>from</i>. The examples the restriction is meant to exclude have an NP or a stranded preposition, so the generalization is that the relative phrase must be a preposition with its complement.",
+      "finding": "A preposition with a PP complement also occurs: <i>the ideal wall from behind which to shoot</i>, <i>a ledge from under which to watch the birds</i>. Here <i>behind which</i> is a PP complement of <i>from</i>. The examples the restriction is meant to exclude have an NP or a stranded preposition, so it can be widened to a preposition with its complement and still exclude them. That may be too narrow too. It excludes <i>whereby</i> and <i>wherein</i>, which are single prepositions for CGEL (p. 1051) but turn up in edited prose, as in <i>the means whereby to protect or promote his own economic interests</i> (<i>OBG Ltd v Allan</i> [2007] UKHL 21, para. 164). It also excludes <i>a place where to sleep</i>, which is rare on the web and in academic prose, and Kayne (2017: 80) calls infinitival relatives with <i>where</i> “at best marginal”.",
       "proposed_wording": "Restate [2i] as: the relative phrase must consist of a preposition and its complement (typically an NP, but also a PP, as in <i>from behind which</i>).",
       "related": "p. 1067 §5 [2i] and discussion",
       "semantic_inference": false,
@@ -167269,12 +167267,46 @@
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 630 [10ii]",
+          "example": "<i>From under which couch did you rescue the pen?</i>",
+          "establishes": "CGEL has a fronted preposition with a PP complement in an interrogative, and says that the whole PP has to be fronted.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
           "role": "Constructed control",
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "locator": "p. 1067 [2i]",
           "example": "<i>This is the ideal wall from behind which to shoot.</i>",
           "establishes": "A preposition + PP relative phrase occurs in a wh infinitival relative.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Oliver Bennett (2011), “Zadar: This Ancient City Has Some Capital Sights”, The Independent",
+          "url": "https://www.independent.co.uk/travel/europe/zadar-this-ancient-city-has-some-capital-sights-2367618.html",
+          "locator": "9 October 2011",
+          "example": "<i>a place from where to explore the Dalmatian coast and its islands</i>",
+          "establishes": "<i>From where</i>, a preposition with a PP complement, occurs in an infinitival relative."
+        },
+        {
+          "role": "Attestation",
+          "source": "William Steele (2017), “Constructing the Construction State: Cement and Postwar Japan”, The Asia-Pacific Journal: Japan Focus 15(11)",
+          "url": "https://doi.org/10.1017/S1557466017013584",
+          "locator": "p. 8",
+          "example": "<i>the ideal material out of which to construct a new Japan stripped of its past</i>",
+          "establishes": "<i>Out of which</i>, where <i>of which</i> is a PP complement of <i>out</i>, occurs in an infinitival relative."
+        },
+        {
+          "role": "Research source",
+          "source": "Richard S. Kayne (2017), “The syntax of wherewithal”, Wellington Working Papers in Linguistics 23, 77–86",
+          "url": null,
+          "locator": "p. 80",
+          "example": "“at best marginal”",
+          "establishes": "Kayne doubts infinitival relatives with <i>where</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],

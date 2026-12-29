@@ -807,6 +807,8 @@ ${entries}
 
 ## Project Pages
 
+- [What counts as enough? Cooperation and the identification of the relevant group](https://philarchive.org/rec/REYWCA-2): PhilArchive preprint, 29 December 2026. How many volunteers are enough? Parfit gives one number two jobs. [Proofs and checks](https://doi.org/10.5281/zenodo.25764943)
+
 - [What Relative Tolerance Costs](https://github.com/BrettRey/what-relative-tolerance-costs-lean) — Lean 4 supplement, 14 December 2026. Proofs for the unpublished working paper, including a counterexample to the original cutoff claim in [A Hyperreal Model of Sorites Tolerance](https://philarchive.org/rec/REYAHM) (2025, correction dated 13 December 2026).
 
 - [How nine centuries slunk out of a regression: Frequency and the half-life of English irregular verbs](https://lingbuzz.net/lingbuzz/010616). Submitted to Journal of Language Evolution, 16 December 2026. Omitting *slink* shortens the observation period for eight other verbs by nine centuries. [Code, data and computational supplement](https://github.com/BrettRey/irregular-verb-reconstruction).

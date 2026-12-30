@@ -254,9 +254,9 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P086	x.adv	3	0	0	3	read as an adverb (the road winds higher)
 2026-12-14	P086	x.noun	0	0	0	0	read as a noun
 2026-12-14	P086	x.equivocal	7	0	0	7	undecidable between graded adjective and another reading
-2026-12-14	P086	x.lexical	205	16	14	235	earlier 'before', later 'afterwards', latest 'most recent': lexicalised, no analytic counterpart (CGEL ch. 3 9.8.4, ch. 8 6.3; latest by analogy)
+2026-12-14	P086	x.lexical	205	16	14	235	earlier 'before', later 'afterwards', latest 'most recent': lexicalized, no analytic counterpart (CGEL ch. 3 9.8.4, ch. 8 6.3; latest by analogy)
 2026-12-14	P086	x.idiom	1	1	0	2	at your earliest convenience, at the latest
-2026-12-14	P086	x.time_eq	5	2	0	7	earlier, later undecidable between the lexicalised use and a comparison of time (bounds)
+2026-12-14	P086	x.time_eq	5	2	0	7	earlier, later undecidable between the lexicalized use and a comparison of time (bounds)
 2026-12-14	P086	x.other	1	0	0	1	read as not a graded adjective for another reason (note in checked.tsv)
 2026-12-14	P086	x.all	299	31	19	349	all exclusions from the universe
 2026-12-14	P086	x.rest	16	0	0	16	exclusions other than names, more than, more or less, intensive most and metalinguistic comparison
@@ -576,9 +576,9 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P086	probe.more_vrest.hits	12	1	0	13	probe more_vrest: all hits (see probe.py)
 2026-12-14	P086	probe.vpart.hits	18	0	1	19	probe vpart: all hits (see probe.py)
 2026-12-14	P088	annot.linked.rejected	23	4	0	27	phrases the trees attach on the governor's path, rejected by reading
-2026-12-14	P088	base.diff_all	921	50	82	1053	word tokens of different or differently
-2026-12-14	P088	base.different	904	49	81	1034	word tokens of different (any function, with or without a standard)
-2026-12-14	P088	base.differently	17	1	1	19	word tokens of differently
+2026-12-14	P088	base.diff_all	1021	50	82	1153	word tokens of different or differently; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	base.different	1003	49	81	1133	word tokens of different (any function, with or without a standard); corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	base.differently	18	1	1	20	word tokens of differently; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	base.same	1082	116	59	1257	word tokens of same or selfsame (any function, with or without a standard)
 2026-12-14	P088	check.all.correct	111	13	11	135	of those, correct
 2026-12-14	P088	check.all.read	112	13	11	136	every token reread against the whole sentence
@@ -608,14 +608,14 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P088	diff.differently	2	1	0	3	standards of differently (within the diff cells)
 2026-12-14	P088	diff.excl.comparative	2	0	0	2	than that a scalar comparative also governs: different [fewer?] ... than (bracketed insertion) and a lower X and a different Y than (shared standard, verifier 16 Dec); from not available; left out
 2026-12-14	P088	diff.excl.mention	3	0	0	3	different from/than/to cited as forms in a usage note (one sentence); left out
-2026-12-14	P088	diff.np.from	59	3	7	69	different(ly) + from-PP standard, complement NP (incl. fused relative) or gerund-participial; read
+2026-12-14	P088	diff.np.from	60	3	7	70	different(ly) + from-PP standard, complement NP (incl. fused relative) or gerund-participial; read; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	diff.np.from.fused	1	0	1	2	of diff.np.from: complement is a fused relative (what ...)
 2026-12-14	P088	diff.np.fused	1	1	1	3	fused-relative complements in the different choice
 2026-12-14	P088	diff.np.ger	2	0	0	2	gerund-participial complements in the different choice
-2026-12-14	P088	diff.np.than	11	2	2	15	different(ly) + than-PP standard with NP or gerund-participial complement; read
+2026-12-14	P088	diff.np.than	12	2	2	16	different(ly) + than-PP standard with NP or gerund-participial complement; read; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	diff.np.than.fused	0	1	0	1	of diff.np.than: complement is a fused relative (what ...)
 2026-12-14	P088	diff.np.to	3	0	0	3	different(ly) + comparative to-PP with NP complement; read (experiencer to-PPs left out)
-2026-12-14	P088	diff.np.total	73	5	9	87	different(ly) + from/than/to + NP or gerund-participial clause: the choice
+2026-12-14	P088	diff.np.total	75	5	9	89	different(ly) + from/than/to + NP or gerund-participial clause: the choice; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	diff.out.than.PP	1	0	0	1	different + than + PP (different for X than for Y)
 2026-12-14	P088	diff.out.than.clause	1	0	1	2	different + than + comparative clause, finite or reduced (than expected; than it did then)
 2026-12-14	P088	diff.out.total	2	0	1	3	than + clause or PP: only than possible (CGEL ch13 5.4)
@@ -631,15 +631,15 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P088	diff.pos.postpositive.than	1	0	0	1	diff.pos.postpositive.than
 2026-12-14	P088	diff.pos.postpositive.to	1	0	0	1	diff.pos.postpositive.to
 2026-12-14	P088	diff.pos.postpositive.total	10	0	1	11	diff.np.total, governor postpositive (from the tree, checked by reading)
-2026-12-14	P088	diff.pos.predicative.from	43	2	5	50	diff.pos.predicative.from
-2026-12-14	P088	diff.pos.predicative.than	1	1	0	2	diff.pos.predicative.than
+2026-12-14	P088	diff.pos.predicative.from	44	2	5	51	diff.pos.predicative.from; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	diff.pos.predicative.than	2	1	0	3	diff.pos.predicative.than; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	diff.pos.predicative.to	2	0	0	2	diff.pos.predicative.to
-2026-12-14	P088	diff.pos.predicative.total	46	3	5	54	diff.np.total, governor predicative (from the tree, checked by reading)
-2026-12-14	P088	diff.pos.predpost.from	53	3	6	62	diff.np from: predicative, postpositive or adverb
-2026-12-14	P088	diff.pos.predpost.than	2	1	0	3	diff.np than: predicative, postpositive or adverb
+2026-12-14	P088	diff.pos.predicative.total	48	3	5	56	diff.np.total, governor predicative (from the tree, checked by reading); corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	diff.pos.predpost.from	54	3	6	63	diff.np from: predicative, postpositive or adverb; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	diff.pos.predpost.than	3	1	0	4	diff.np than: predicative, postpositive or adverb; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	diff.pos.predpost.to	3	0	0	3	diff.np to: predicative, postpositive or adverb
-2026-12-14	P088	diff.pos.predpost.total	58	4	6	68	diff.np total: predicative, postpositive or adverb
-2026-12-14	P088	diff.std.total	75	5	10	90	different(ly) with any overt comparative complement
+2026-12-14	P088	diff.pos.predpost.total	60	4	6	70	diff.np total: predicative, postpositive or adverb; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	diff.std.total	77	5	10	92	different(ly) with any overt comparative complement; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	fam.2	25	1	7	33	model-family split: fam.2
 2026-12-14	P088	fam.2	8	0	2	10	model-family split: fam.2
 2026-12-14	P088	fam.2	2	0	0	2	model-family split: fam.2
@@ -650,10 +650,10 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P088	fam.2	23	4	4	31	model-family split: fam.2
 2026-12-14	P088	fam.2	0	1	0	1	model-family split: fam.2
 2026-12-14	P088	fam.2	38	7	7	52	same.ch.total, fam.2 family
-2026-12-14	P088	fam.1	34	2	0	36	model-family split: fam.1
-2026-12-14	P088	fam.1	3	2	0	5	model-family split: fam.1
+2026-12-14	P088	fam.1	35	2	0	37	model-family split: fam.1; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
+2026-12-14	P088	fam.1	4	2	0	6	model-family split: fam.1; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	fam.1	1	0	0	1	model-family split: fam.1
-2026-12-14	P088	fam.1	38	4	0	42	diff.np.total, trees drafted by the fam.1 family
+2026-12-14	P088	fam.1	40	4	0	44	diff.np.total, trees drafted by the fam.1 family; corrected 29 Dec: tokens with letters lost in the source (dierent, diVerent) now counted
 2026-12-14	P088	fam.1	11	0	0	11	model-family split: fam.1
 2026-12-14	P088	fam.1	42	6	0	48	same.ch.rel, fam.1 family
 2026-12-14	P088	fam.1	18	3	0	21	model-family split: fam.1
@@ -702,3 +702,63 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P088	same.out.total	112	10	15	137	as-standards with no relative alternative
 2026-12-14	P088	same.std.total	203	23	22	248	same with an overt standard (equivocal left out)
 2026-12-14	P088	sel.same.out.as.NP	2	0	0	2	in construction-selected trees: same.out.as.NP
+2026-12-29	P088	annot.linked.rejected	23	4	0	27	phrases the trees attach on the governor's path, rejected by reading
+2026-12-29	P088	base.diff_all	1021	50	82	1153	word tokens of different or differently; includes the 100 with letters missing or wrong in the source (dierent, diVerent). Recounted on the treebank of 29 December: no phrase its trees attach to same or different is outside the candidates read, so the readings stand
+2026-12-29	P088	base.different	1003	49	81	1133	word tokens of different (any function, with or without a standard)
+2026-12-29	P088	base.differently	18	1	1	20	word tokens of differently
+2026-12-29	P088	base.same	1082	116	59	1257	word tokens of same or selfsame (any function, with or without a standard)
+2026-12-29	P088	diff.excl.comparative	2	0	0	2	than that a scalar comparative also governs: different [fewer?] ... than (bracketed insertion) and a lower X and a different Y than (shared standard, verifier 16 Dec); from not available; left out
+2026-12-29	P088	diff.excl.mention	3	0	0	3	different from/than/to cited as forms in a usage note (one sentence); left out
+2026-12-29	P088	diff.np.from	60	3	7	70	different(ly) + from-PP standard, complement NP (incl. fused relative) or gerund-participial; read
+2026-12-29	P088	diff.np.from.fused	1	0	1	2	of diff.np.from: complement is a fused relative (what ...)
+2026-12-29	P088	diff.np.fused	1	1	1	3	fused-relative complements in the different choice
+2026-12-29	P088	diff.np.ger	2	0	0	2	gerund-participial complements in the different choice
+2026-12-29	P088	diff.np.than	12	2	2	16	different(ly) + than-PP standard with NP or gerund-participial complement; read
+2026-12-29	P088	diff.np.than.fused	0	1	0	1	of diff.np.than: complement is a fused relative (what ...)
+2026-12-29	P088	diff.np.to	3	0	0	3	different(ly) + comparative to-PP with NP complement; read (experiencer to-PPs left out)
+2026-12-29	P088	diff.np.total	75	5	9	89	different(ly) + from/than/to + NP or gerund-participial clause: the choice
+2026-12-29	P088	diff.out.than.PP	1	0	0	1	different + than + PP (different for X than for Y)
+2026-12-29	P088	diff.out.than.clause	1	0	1	2	different + than + comparative clause, finite or reduced (than expected; than it did then)
+2026-12-29	P088	diff.out.total	2	0	1	3	than + clause or PP: only than possible (CGEL ch13 5.4)
+2026-12-29	P088	diff.pos.adverb.from	2	1	0	3	diff.pos.adverb.from
+2026-12-29	P088	diff.pos.adverb.than	0	0	0	0	diff.pos.adverb.than
+2026-12-29	P088	diff.pos.adverb.to	0	0	0	0	diff.pos.adverb.to
+2026-12-29	P088	diff.pos.adverb.total	2	1	0	3	diff.np.total, governor adverb (from the tree, checked by reading)
+2026-12-29	P088	diff.pos.attributive.from	6	0	1	7	diff.pos.attributive.from
+2026-12-29	P088	diff.pos.attributive.than	9	1	2	12	diff.pos.attributive.than
+2026-12-29	P088	diff.pos.attributive.to	0	0	0	0	diff.pos.attributive.to
+2026-12-29	P088	diff.pos.attributive.total	15	1	3	19	diff.np.total, governor attributive (from the tree, checked by reading)
+2026-12-29	P088	diff.pos.postpositive.from	8	0	1	9	diff.pos.postpositive.from
+2026-12-29	P088	diff.pos.postpositive.than	1	0	0	1	diff.pos.postpositive.than
+2026-12-29	P088	diff.pos.postpositive.to	1	0	0	1	diff.pos.postpositive.to
+2026-12-29	P088	diff.pos.postpositive.total	10	0	1	11	diff.np.total, governor postpositive (from the tree, checked by reading)
+2026-12-29	P088	diff.pos.predicative.from	44	2	5	51	diff.pos.predicative.from
+2026-12-29	P088	diff.pos.predicative.than	2	1	0	3	diff.pos.predicative.than
+2026-12-29	P088	diff.pos.predicative.to	2	0	0	2	diff.pos.predicative.to
+2026-12-29	P088	diff.pos.predicative.total	48	3	5	56	diff.np.total, governor predicative (from the tree, checked by reading)
+2026-12-29	P088	diff.pos.predpost.from	54	3	6	63	diff.np from: predicative, postpositive or adverb
+2026-12-29	P088	diff.pos.predpost.than	3	1	0	4	diff.np than: predicative, postpositive or adverb
+2026-12-29	P088	diff.pos.predpost.to	3	0	0	3	diff.np to: predicative, postpositive or adverb
+2026-12-29	P088	diff.pos.predpost.total	60	4	6	70	diff.np total: predicative, postpositive or adverb
+2026-12-29	P088	diff.std.total	77	5	10	92	different(ly) with any overt comparative complement
+2026-12-29	P088	same.as.total	131	10	16	157	every as-standard of same
+2026-12-29	P088	same.ch.as	19	0	1	20	same + noun head + as + comparative clause (finite, inverted or reduced passive); read
+2026-12-29	P088	same.ch.as.inverted	5	0	0	5	same.ch.as.inverted
+2026-12-29	P088	same.ch.as.q2alt	12	0	1	13	same.ch.as without the inverted and reduced as-clauses (alternative answer to the question for the author)
+2026-12-29	P088	same.ch.as.reduced	2	0	0	2	same.ch.as.reduced
+2026-12-29	P088	same.ch.as.relform	7	0	0	7	as-clauses in a form a relative cannot take (inverted, reduced passive); open question for the author
+2026-12-29	P088	same.ch.rel	72	13	6	91	integrated relative standard after same + noun head
+2026-12-29	P088	same.ch.rel.bare	25	5	2	32	same + noun head + integrated bare relative; read; lower bound (relatives further from same, or not labelled as relatives, may be missed)
+2026-12-29	P088	same.ch.rel.that	46	7	4	57	same + noun head + integrated that-relative; read
+2026-12-29	P088	same.ch.rel.who	1	1	0	2	same + noun head + integrated who-relative; read
+2026-12-29	P088	same.ch.total	91	13	7	111	same + noun head + clausal standard: as + comparative clause or integrated relative
+2026-12-29	P088	same.ch.total.q2alt	84	13	7	104	same.ch.total without the inverted and reduced as-clauses (alternative answer to the question for the author)
+2026-12-29	P088	same.equivocal	2	0	0	2	relative whose attachment to the same-nominal is unclear (coordination; those same); left out
+2026-12-29	P088	same.out.as.NP	84	9	14	107	same + as + NP (incl. fused relative): no relative alternative
+2026-12-29	P088	same.out.as.NP.fused	1	1	0	2	of same.out.as.NP: fused relative complement
+2026-12-29	P088	same.out.as.PP	18	1	0	19	same + as + PP (as before, as in X, as for Y): no relative alternative
+2026-12-29	P088	same.out.as.clause_nohead	1	0	1	2	predicative the same + as + clause, no noun head: no relative alternative
+2026-12-29	P088	same.out.as.ger	8	0	0	8	same + as + gerund-participial clause: no relative alternative
+2026-12-29	P088	same.out.as.quote	1	0	0	1	same + as + quoted sentence
+2026-12-29	P088	same.out.total	112	10	15	137	as-standards with no relative alternative
+2026-12-29	P088	same.std.total	203	23	22	248	same with an overt standard (equivocal left out)

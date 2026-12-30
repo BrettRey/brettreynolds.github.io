@@ -335,7 +335,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P032	probe.P6.D	269	8	12	289	probe.P6 read with verdict D: as annotated; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
 2026-12-14	P032	probe.P6.E	6	0	0	6	probe.P6 read with verdict E: equivocal; each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
 2026-12-14	P032	probe.P6.N	198	5	11	214	probe.P6 read with verdict N: inside a name (open); each token's reading by the book is in probe.tsv (P2 N: 33 inside names, 27 descriptive genitives; P1 O: measure phrases and ranges)
-2026-12-14	P032	probe.P6.hits	473	13	23	509	probe.P6 hits (det.gennp before a capitalised word)
+2026-12-14	P032	probe.P6.hits	473	13	23	509	probe.P6 hits (det.gennp before a capitalized word)
 2026-12-14	P032	probe.P6.read	473	13	23	509	probe.P6 hits read (all up to 100, else the first 100 by hash rank)
 2026-12-14	P032	recovered.P033.perspro	2	0	0	2	determiners outside any Det label, found by P033 and added to det.row.perspro
 2026-12-14	P032	recovered.all	15	3	1	19	determiners the trees don't label Det, added by reading (probes P1, P2, P3, P5, the genitive converse, and P033)
@@ -487,7 +487,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P038	of.scanned	42313	2098	2330	46741	of-PPs scanned: an of-PP in Comp or Mod function in a nominal reached from an NP by Head links.
 2026-12-14	P038	bin.g.core	3649	277	170	4096	Genitive core: bare proper-name possessor, single lower-case common-noun head, no of-PP in the host nominal, not own.
 2026-12-14	P038	bin.g.x.notname	3532	156	174	3862	Genitive possessor not a bare name: common NPs, pronoun-headed, modified or coordinated names, plain years.
-2026-12-14	P038	bin.g.x.head_cap	627	15	32	674	Genitive with a capitalised head: mostly names such as Hadrian's Wall or a head that is itself a name.
+2026-12-14	P038	bin.g.x.head_cap	627	15	32	674	Genitive with a capitalized head: mostly names such as Hadrian's Wall or a head that is itself a name.
 2026-12-14	P038	bin.g.x.head_not_noun	389	18	29	436	Genitive whose host head is not a single common noun: a name, a title, or a coordination.
 2026-12-14	P038	bin.g.x.bivalent	286	14	16	316	Genitive whose host nominal also has an of-PP (X's N of Y): bivalent, left out.
 2026-12-14	P038	bin.g.x.initial_common	84	1	4	89	One-word sentence-initial possessor that is mostly lower-case elsewhere (Today, Children).
@@ -498,7 +498,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P038	bin.o.x.det_a	399	33	33	465	Name object but the determiner is a or an.
 2026-12-14	P038	bin.o.x.det_other	210	11	8	229	Name object but another determinative (this, each, most, one).
 2026-12-14	P038	bin.o.x.det_gen	170	8	13	191	Name object but the determiner is a genitive (his portrait of the Virgin).
-2026-12-14	P038	bin.o.x.head_cap	1186	57	97	1340	Name object with a capitalised head: mostly names (the Battle of Salamis, the University of Louvain).
+2026-12-14	P038	bin.o.x.head_cap	1186	57	97	1340	Name object with a capitalized head: mostly names (the Battle of Salamis, the University of Louvain).
 2026-12-14	P038	bin.o.x.head_not_noun	145	9	7	161	Name object with a coordinated head or a name as head.
 2026-12-14	P038	bin.o.x.appos_list	340	16	13	369	Head on the appositive list (city, town, state, case...): the city of Genoa.
 2026-12-14	P038	bin.o.x.partitive_list	89	3	8	100	Head on the partitive list (rest, part, whole...): the rest of Europe.
@@ -685,9 +685,9 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P038	probe.o.surface.unread	303	14	13	330	Probe o.surface hits the scan never reached, verdict unread (probe.tsv).
 2026-12-14	P038	probe.g.surface.unscanned	199	30	14	243	Probe g.surface hits the scan never reached (all in probe.tsv).
 2026-12-14	P038	probe.o.surface.unscanned	495	23	15	533	Probe o.surface hits the scan never reached (all in probe.tsv).
-2026-12-14	P038	probe.g.surface.hits	4246	322	205	4773	g.surface hits: a capitalised word ending in 's or s' (not a contraction) before a lower-case word, or a separate 's after a capitalised word.
+2026-12-14	P038	probe.g.surface.hits	4246	322	205	4773	g.surface hits: a capitalized word ending in 's or s' (not a contraction) before a lower-case word, or a separate 's after a capitalized word.
 2026-12-14	P038	probe.g.surface.core	3418	258	158	3834	g.surface hits that are g.core tokens.
-2026-12-14	P038	probe.o.surface.hits	4943	235	228	5406	o.surface hits: the + one to three lower-case words + of + optional the + capitalised word.
+2026-12-14	P038	probe.o.surface.hits	4943	235	228	5406	o.surface hits: the + one to three lower-case words + of + optional the + capitalized word.
 2026-12-14	P038	probe.o.surface.core	2366	118	134	2618	o.surface hits that are o.core tokens.
 2026-12-14	P038	cs.g.core	25	0	0	25	g.core tokens in the 487 construction-selected OANC trees.
 2026-12-14	P038	cs.read.g.core	1	0	0	1	Read g.core tokens in the construction-selected trees.
@@ -843,3 +843,190 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P039	opp2.loose.fam.1	4	0	0	4	comp.loose.opp tokens by model family
 2026-12-14	P039	opp2.loose.np	8	0	0	8	comp.loose.opp tokens with an NP genitive (np) or a genitive pronoun (pron)
 2026-12-14	P039	opp2.loose.pron	1	0	0	1	comp.loose.opp tokens with an NP genitive (np) or a genitive pronoun (pron)
+2026-12-28	P032	six.all.noun	2184	200	150	2534	determinative all; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.all.of	244	59	38	341	determinative all; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.all.ind	270	45	37	352	determinative all; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.all.out.mod	297	38	38	373	determinative all; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.all.out.float	182	34	44	260	determinative all; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-28	P032	six.all.out.fixed	232	36	33	301	determinative all; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-28	P032	six.all.out.nounless	87	9	6	102	determinative all; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-28	P032	six.all.out.other	1	0	2	3	determinative all; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-28	P032	six.any.noun	1177	236	85	1498	determinative any; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.any.of	91	17	8	116	determinative any; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.any.ind	32	6	3	41	determinative any; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.any.out.mod	36	8	6	50	determinative any; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.any.out.nounless	9	0	0	9	determinative any; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-28	P032	six.any.out.other	7	0	0	7	determinative any; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-28	P032	six.both.noun	357	19	15	391	determinative both; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.both.of	42	5	7	54	determinative both; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.both.ind	133	13	6	152	determinative both; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.both.out.mod	275	14	12	301	determinative both; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.both.out.correlative	650	33	22	705	determinative both; left out: both paired with and
+2026-12-28	P032	six.both.out.float	34	13	4	51	determinative both; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-28	P032	six.both.out.nounless	2	0	0	2	determinative both; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-28	P032	six.both.out.other	35	4	0	39	determinative both; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-28	P032	six.each.noun	1087	43	31	1161	determinative each; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.each.of	163	10	9	182	determinative each; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.each.ind	103	2	1	106	determinative each; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.each.out.mod	18	1	0	19	determinative each; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.each.out.float	35	3	0	38	determinative each; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-28	P032	six.most.noun	609	25	38	672	determinative most; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.most.of	342	29	20	391	determinative most; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.most.ind	69	0	3	72	determinative most; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.most.out.mod	565	29	30	624	determinative most; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.most.out.superlative	909	43	52	1004	determinative most; left out: most after the
+2026-12-28	P032	six.most.out.fixed	31	4	3	38	determinative most; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-28	P032	six.most.out.other	3	0	0	3	determinative most; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-28	P032	six.some.noun	1547	247	164	1958	determinative some; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-28	P032	six.some.of	440	47	30	517	determinative some; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-28	P032	six.some.ind	222	19	12	253	determinative some; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-28	P032	six.some.out.mod	111	11	3	125	determinative some; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-28	P032	six.some.out.fixed	2	1	0	3	determinative some; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-28	P032	six.check.noun				40	random uses from six.*.noun read by eye (ordered by sha256 of "six|sentence id|token index"); 40 right
+2026-12-28	P032	six.check.independent				40	random uses from six.*.of and six.*.ind read by eye (same ordering); 39 right, 1 all doubtful (all carefully choreographed for utmost safety, perhaps apart from its NP)
+2026-12-28	P032	six.read				94	uses in the first column moved out after reading: 55 both paired with and, 36 all or both in a predicative NP, 3 all inside a nominal
+2026-12-28	P032	det28.DP	177531	14668	11626	203825	determiners by the book in the treebank of 28 December: DPs (a determinative as head), with 8 that the trees mark as modifiers (move P1)
+2026-12-28	P032	det28.genpro	15465	2618	1819	19902	determiners by the book in the treebank of 28 December: genitive pronouns, with thy, ur, yo, and misspellings
+2026-12-28	P032	det28.gennp	8295	489	408	9192	determiners by the book in the treebank of 28 December: genitive NPs, marked with an apostrophe or not, with 1 that the trees mark as modifier
+2026-12-28	P032	det28.PP	746	78	90	914	determiners by the book in the treebank of 28 December: PPs of quantity (over 100, about 40), with 3 that the trees put in other functions
+2026-12-28	P032	det28.Coordination	469	26	15	510	determiners by the book in the treebank of 28 December: coordinations (one or two, his or her)
+2026-12-28	P032	det28.perspro	39	17	31	87	determiners by the book in the treebank of 28 December: we, us, you before a nominal, with 2 that the trees miss (P033)
+2026-12-28	P032	det28.total	202545	17896	13989	234430	determiners by the book: the six rows
+2026-12-28	P032	det28.open.range	244	45	14	303	marked Det, open: numeral ranges (four to six weeks, 3 - 5 days)
+2026-12-28	P032	det28.open.temporal	38	16	14	68	marked Det, open: day names or tomorrow before morning, afternoon, evening, night
+2026-12-28	P032	det28.open.measure	51	0	10	61	marked Det, open: measure phrases (2 μl water, equal parts maple sugar)
+2026-12-28	P032	det28.open.sign	55	0	0	55	marked Det, open: numerals after a sign (> 3, ~36, ± 2)
+2026-12-28	P032	det28.open.name	121	3	10	134	marked Det, open: genitives in titles and similar names (Schindler’s List, Today’s Papers), read; 7 of them equivocal
+2026-12-28	P032	det28.open.quantity	17	9	3	29	marked Det, open: a couple, a dozen, a lotta, a number of, four score
+2026-12-28	P032	det28.open.approx	6	1	0	7	marked Det, open: about every, just about every
+2026-12-28	P032	det28.open.whatsize	0	3	0	3	marked Det, open: what size, what color
+2026-12-28	P032	det28.excl.measuregen	12	0	0	12	marked Det, left out: measure genitives with no other determiner (ten days’ travel), modifiers
+2026-12-28	P032	det28.excl.notdet	4	0	5	9	marked Det, left out: empty nodes, foreign or misanalysed words
+2026-12-28	P032	det28.marked				235097	phrases the trees mark Det or Det+Mod: total + open + left out - 14 added
+2026-12-28	P032	det28.dp.all				241872	DPs in any function but head, less 4,076 of more, most, less, least before an adjective or adverb
+2026-12-28	P032	det28.dp.analytic				4076	more, most, less, least before an adjective or adverb
+2026-12-28	P032	det28.genpro.det				19950	genitive pronouns in standard spelling in determiner function, alone (19,833) or in a coordination (117)
+2026-12-28	P032	det28.genpro.nondet				134	genitive pronouns as subject of a gerund-participial, independent, oblique, or predicative, by reading
+2026-12-28	P032	det28.genpro.all				20084	the two rows above
+2026-12-28	P032	det28.gennp.det				9276	genitive NPs marked with an apostrophe in determiner function, alone or in a coordination (126)
+2026-12-28	P032	det28.gennp.attrib				611	genitives in modifier function in a nominal (women’s movement), those in names included
+2026-12-28	P032	det28.gennp.other				139	genitive NPs as subject of a gerund-participial (23), independent (103), oblique (6), or predicative (7), as read on 14 December
+2026-12-28	P032	det28.gennp.all				10038	gennp.det + gennp.attrib + 12 measure genitives + gennp.other
+2026-12-28	P032	det28.pp.all				267902	PPs in any function but head, as in Chapter 2
+2026-12-28	P032	det28.check.DP				20	of 20 read, correct by the book
+2026-12-28	P032	det28.check.genpro				20	of 20 read, correct by the book
+2026-12-28	P032	det28.check.gennp				19	of 20 read, correct by the book
+2026-12-28	P032	det28.check.PP				19	of 20 read, correct by the book; the other (about every tenth car) moved to det28.open.approx
+2026-12-28	P032	det28.check.Coordination				20	of 20 read, correct by the book
+2026-12-28	P039	indep28	112	15	6	133	independent genitives with an earlier antecedent, all still analysed as independent on 28 December
+2026-12-28	P039	indep28.new_read				321	genitive forms outside determiner and modifier function on 28 December that weren’t among the 441 read before, all read: none is an opportunity
+2026-12-28	P039	comp28.cand				619	genitive + noun whose head repeats an earlier head noun, 28 December (72 with its)
+2026-12-28	P039	comp28.opp				72	repeats where an independent genitive would serve: the 64 of opp.comp and 8 others read again (all NP genitives); the earlier reading had 9 others
+2026-12-28	P038	g28.core	3753	280	190	4223	genitive core on 28 December: a proper name as genitive determiner (article, title, or adjective inside the name allowed), a lower-case common noun as single head, no of-PP, not own; 75 one-word sentence-initial common words left out
+2026-12-28	P038	o28.core	2549	126	144	2819	of core on 28 December: the + lower-case common noun + of + proper name, one of-PP; left out are 397 with a head that names the bearer’s kind (city, town, state, case, island, port, name, title, and the like) and 100 with a partitive head (rest, part, whole, half, majority, corner, and the like)
+2026-12-28	P038	g28.read				198	tokens of the 200 read on 14 December that are among the candidates of 28 December
+2026-12-28	P038	g28.read.OPP.ORG				19	of those, coded OPP.ORG
+2026-12-28	P038	g28.read.OPP.PLACE				65	of those, coded OPP.PLACE
+2026-12-28	P038	g28.read.OPP.PER				91	of those, coded OPP.PER
+2026-12-28	P038	g28.read.EQ.PER				7	of those, coded EQ.PER
+2026-12-28	P038	g28.read.NOTNAME				6	of those, coded NOTNAME
+2026-12-28	P038	g28.read.EQ.PLACE				1	of those, coded EQ.PLACE
+2026-12-28	P038	g28.read.QN.ORG				2	of those, coded QN.ORG
+2026-12-28	P038	g28.read.HEADX				1	of those, coded HEADX
+2026-12-28	P038	g28.read.REL				2	of those, coded REL
+2026-12-28	P038	g28.read.OPP.OTHER				3	of those, coded OPP.OTHER
+2026-12-28	P038	g28.read.QN.PER				1	of those, coded QN.PER
+2026-12-28	P038	o28.read				196	tokens of the 200 read on 14 December that are among the candidates of 28 December
+2026-12-28	P038	o28.read.NOTNAME				45	of those, coded NOTNAME
+2026-12-28	P038	o28.read.OPP.PLACE				65	of those, coded OPP.PLACE
+2026-12-28	P038	o28.read.EQ.ORG				2	of those, coded EQ.ORG
+2026-12-28	P038	o28.read.APPOS				9	of those, coded APPOS
+2026-12-28	P038	o28.read.OPP.PER				24	of those, coded OPP.PER
+2026-12-28	P038	o28.read.REL				6	of those, coded REL
+2026-12-28	P038	o28.read.OPP.ORG				11	of those, coded OPP.ORG
+2026-12-28	P038	o28.read.EQ.OTHER				5	of those, coded EQ.OTHER
+2026-12-28	P038	o28.read.EQ.PLACE				4	of those, coded EQ.PLACE
+2026-12-28	P038	o28.read.OPP.OTHER				13	of those, coded OPP.OTHER
+2026-12-28	P038	o28.read.WRONG				1	of those, coded WRONG
+2026-12-28	P038	o28.read.QN.OTHER				3	of those, coded QN.OTHER
+2026-12-28	P038	o28.read.QN.ORG				2	of those, coded QN.ORG
+2026-12-28	P038	o28.read.QN.PLACE				2	of those, coded QN.PLACE
+2026-12-28	P038	o28.read.POSDEP				4	of those, coded POSDEP
+2026-12-28	P038	g28.fresh				33	opportunities in 40 other genitives of g28.core, read as a check
+2026-12-28	P038	o28.fresh				25	opportunities in 40 other of-PPs of o28.core, read as a check
+2026-12-29	P032	six.all.noun	2184	198	149	2531	determinative all; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.all.of	244	59	38	341	determinative all; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.all.ind	270	44	37	351	determinative all; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.all.out.mod	302	41	39	382	determinative all; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.all.out.float	184	34	44	262	determinative all; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-29	P032	six.all.out.fixed	232	36	33	301	determinative all; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-29	P032	six.all.out.nounless	90	11	7	108	determinative all; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-29	P032	six.all.out.other	2	1	2	5	determinative all; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-29	P032	six.any.noun	1171	236	83	1490	determinative any; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.any.of	91	17	8	116	determinative any; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.any.ind	31	6	3	40	determinative any; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.any.out.mod	32	8	6	46	determinative any; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.any.out.nounless	19	0	2	21	determinative any; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-29	P032	six.any.out.other	8	0	0	8	determinative any; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-29	P032	six.both.noun	352	19	15	386	determinative both; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.both.of	42	5	7	54	determinative both; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.both.ind	133	13	6	152	determinative both; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.both.out.mod	274	14	12	300	determinative both; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.both.out.float	34	12	4	50	determinative both; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-29	P032	six.both.out.correlative	644	33	22	699	determinative both; left out: both paired with and
+2026-12-29	P032	six.both.out.nounless	1	0	0	1	determinative both; left out: determiner or modifier in an NP headed by another determinative or by an adjective, with no noun (all this, any other)
+2026-12-29	P032	six.both.out.other	50	5	1	56	determinative both; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-29	P032	six.each.noun	1087	43	31	1161	determinative each; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.each.of	163	10	9	182	determinative each; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.each.ind	103	2	1	106	determinative each; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.each.out.mod	18	1	0	19	determinative each; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.each.out.float	35	3	0	38	determinative each; left out: modifier apart from the NP it relates to (we all suffer), or all inside a predicative NP (they were all men)
+2026-12-29	P032	six.most.noun	610	25	38	673	determinative most; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.most.of	342	29	20	391	determinative most; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.most.ind	69	0	3	72	determinative most; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.most.out.mod	564	29	30	623	determinative most; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.most.out.superlative	909	43	52	1004	determinative most; left out: most after the
+2026-12-29	P032	six.most.out.fixed	31	4	3	38	determinative most; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-29	P032	six.most.out.other	3	0	0	3	determinative most; left out: outside an NP or in a coordination of determinatives before a noun (few if any ways), or annotated in some other way
+2026-12-29	P032	six.some.noun	1547	247	164	1958	determinative some; with a noun: the DP is determiner in an NP headed by a noun, or, for all and both, comes before another determiner in such an NP
+2026-12-29	P032	six.some.of	440	47	30	517	determinative some; independent with an of-PP: the DP heads an NP with no noun, and that NP has an of-PP as dependent
+2026-12-29	P032	six.some.ind	222	19	12	253	determinative some; other independent: the DP heads an NP with no noun and no of-PP
+2026-12-29	P032	six.some.out.mod	111	11	3	125	determinative some; left out: modifier of an adjective, adverb, numeral, determinative, preposition, or verb, or other modifier inside a nominal
+2026-12-29	P032	six.some.out.fixed	2	1	0	3	determinative some; left out: fixed phrases (at all, after all, above all, in all, all in all, first/best/most of all, once and for all, for all I know, and all, all told, at most, for the most part, and then some)
+2026-12-29	P032	six.reread				64	uses whose column changed between 28 and 29 December, all read; 5 of them put in another column than the trees give: 3 both paired with and, 1 all before the, 1 all in a title
+2026-12-29	P032	det29.DP	177558	14682	11618	203858	determiners by the book in the treebank of 29 December: DPs (a determinative as head), with 2 that the trees mark as modifiers
+2026-12-29	P032	det29.genpro	15470	2618	1819	19907	determiners by the book in the treebank of 29 December: genitive pronouns, with thy, ur, yo, and misspellings
+2026-12-29	P032	det29.gennp	8291	490	408	9189	determiners by the book in the treebank of 29 December: genitive NPs, marked with an apostrophe or not, with 1 that the trees mark as modifier
+2026-12-29	P032	det29.PP	768	82	88	938	determiners by the book in the treebank of 29 December: PPs of quantity (over 100, about 40)
+2026-12-29	P032	det29.Coordination	477	26	15	518	determiners by the book in the treebank of 29 December: coordinations (one or two, his or her)
+2026-12-29	P032	det29.perspro	39	17	31	87	determiners by the book in the treebank of 29 December: we, us, you before a nominal
+2026-12-29	P032	det29.total	202603	17915	13979	234497	determiners by the book: the six rows
+2026-12-29	P032	det29.open.range	242	42	14	298	marked Det, open: numeral ranges (four to six weeks, 3 - 5 days)
+2026-12-29	P032	det29.open.temporal	37	16	14	67	marked Det, open: day names or tomorrow before morning, afternoon, evening, night
+2026-12-29	P032	det29.open.measure	62	0	14	76	marked Det, open: measure phrases (2 μl water, equal parts maple sugar)
+2026-12-29	P032	det29.open.sign	54	0	0	54	marked Det, open: numerals after a sign (> 3, ~36, ± 2)
+2026-12-29	P032	det29.open.name	119	3	8	130	marked Det, open: genitives in titles and similar names (Schindler’s List, Today’s Papers), read; 7 of them equivocal
+2026-12-29	P032	det29.open.quantity	15	9	3	27	marked Det, open: a couple, a dozen, a lotta, a number of, four score
+2026-12-29	P032	det29.open.approx	6	1	0	7	marked Det, open: about every, just about every
+2026-12-29	P032	det29.open.whatsize	0	3	0	3	marked Det, open: what size, what color
+2026-12-29	P032	det29.excl.measuregen	4	0	0	4	marked Det, left out: measure genitives with no other determiner (ten days’ travel), modifiers
+2026-12-29	P032	det29.excl.notdet	3	0	5	8	marked Det, left out: empty nodes, foreign or misanalysed words
+2026-12-29	P032	det29.marked				235168	phrases the trees mark Det or Det+Mod: total + open + left out - 3 added
+2026-12-29	P032	det29.dp.all				241968	DPs in any function but head (246,129, as in Chapter 2), less 4,073 of more, most, less, least before an adjective or adverb and the 88 of det29.open.sign, .quantity, and .approx
+2026-12-29	P032	det29.dp.analytic				4073	more, most, less, least before an adjective or adverb
+2026-12-29	P032	det29.genpro.det				19956	genitive pronouns in standard spelling in determiner function, alone (19,839) or in a coordination (117)
+2026-12-29	P032	det29.genpro.nondet				135	genitive pronouns as subject of a gerund-participial, independent, oblique, or predicative: the 134 read before and their in their commencing operations
+2026-12-29	P032	det29.genpro.all				20091	the two rows above
+2026-12-29	P032	det29.gennp.det				9267	genitive NPs marked with an apostrophe in determiner function, alone or in a coordination (120)
+2026-12-29	P032	det29.gennp.attrib				650	genitives in modifier function in a nominal (women’s movement), those in names included
+2026-12-29	P032	det29.gennp.other				139	genitive NPs as subject of a gerund-participial (23), independent (103), oblique (6), or predicative (7), as read on 14 December
+2026-12-29	P032	det29.gennp.all				10060	gennp.det + gennp.attrib + 4 measure genitives + gennp.other
+2026-12-29	P032	det29.pp.all				268043	PPs in any function but head, as in Chapter 2
+2026-12-29	P039	indep29	112	15	6	133	independent genitives with an earlier antecedent, all still analysed as independent on 29 December
+2026-12-29	P039	comp29.cand				637	genitive + noun whose head repeats an earlier head noun, 29 December (77 with its)
+2026-12-29	P039	comp29.new_read				20	of those, not among the hits of 28 December, all read: one is an opportunity recorded on 14 December that the search of 28 December missed (their chute), and none is new
+2026-12-29	P039	comp29.opp	55	11	7	73	repeats where an independent genitive would serve: the 64 of opp.comp and the 9 of comp.loose.opp, each found again on 29 December (their in their true names, not counted in comp28.opp, included)
+2026-12-29	P038	g29.core	3717	279	191	4187	genitive core on 29 December: a proper name as genitive determiner (article, title, or adjective inside the name allowed), a lower-case common noun as single head, no of-PP, not own; 75 one-word sentence-initial common words left out
+2026-12-29	P038	o29.core	2534	127	142	2803	of core on 29 December: the + lower-case common noun + of + proper name, one of-PP; left out are 411 with a head that names the bearer’s kind (city, town, state, case, island, port, name, title, and the like) and 100 with a partitive head (rest, part, whole, half, majority, corner, and the like)
+2026-12-29	P038	g29.read				198	tokens of the 200 read on 14 December that are among the candidates of 29 December, coded as in g28.read.*
+2026-12-29	P038	o29.read				195	tokens of the 200 read on 14 December that are among the candidates of 29 December, coded as in o28.read.* but with 64 OPP.PLACE

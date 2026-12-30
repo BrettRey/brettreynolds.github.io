@@ -351,7 +351,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	check.probe.strand_mid.not_site	72	19	9	100	recall probe strand_mid.not_site (probe.py, probe.tsv)
 2026-12-14	P054	check.probe.strand_mid.pool	73	19	9	101	recall probe strand_mid.pool (probe.py, probe.tsv)
 2026-12-14	P054	check.probe.strand_mid.read	72	19	9	100	recall probe strand_mid.read (probe.py, probe.tsv)
-2026-12-14	P054	check.q.annot.front.correct	16	4	1	21	precision check on q.annot.front.correct (checked.tsv)
+2026-12-14	P054	check.q.annot.front.correct	15	4	1	20	precision check on q.annot.front.correct (checked.tsv)
 2026-12-14	P054	check.q.annot.front.read	34	5	2	41	precision check on q.annot.front.read (checked.tsv)
 2026-12-14	P054	check.q.annot.strand.correct	28	21	8	57	precision check on q.annot.strand.correct (checked.tsv)
 2026-12-14	P054	check.q.annot.strand.read	66	32	15	113	precision check on q.annot.strand.read (checked.tsv)
@@ -386,8 +386,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	fam.2	83	0	9	92	r.sup.front, trees drafted by the fam.2 family
 2026-12-14	P054	fam.2	85	0	9	94	r.sup.opp, trees drafted by the fam.2 family
 2026-12-14	P054	fam.2	2	0	0	2	r.sup.strand, trees drafted by the fam.2 family
-2026-12-14	P054	fam.1	9	3	0	12	q.front, trees drafted by the fam.1 family
-2026-12-14	P054	fam.1	25	15	0	40	q.opp, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	8	3	0	11	q.front, trees drafted by the fam.1 family
+2026-12-14	P054	fam.1	24	15	0	39	q.opp, trees drafted by the fam.1 family
 2026-12-14	P054	fam.1	16	12	0	28	q.strand, trees drafted by the fam.1 family
 2026-12-14	P054	fam.1	373	15	0	388	r.int.front, trees drafted by the fam.1 family
 2026-12-14	P054	fam.1	376	18	0	394	r.int.opp, trees drafted by the fam.1 family
@@ -410,22 +410,22 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	q.embedded.strand	22	17	2	41	interrogative opportunities, embedded clause (strand)
 2026-12-14	P054	q.excl.idiomcoord	8	1	2	11	interrogative strand-only idioms and coordinations
 2026-12-14	P054	q.excl.notq	11	3	1	15	interrogative-labelled sites that are not interrogative stranding/fronting sites by the book
-2026-12-14	P054	q.excl.onevariant	44	9	7	60	interrogative sites with only one order possible (like + pcomp + idiom + coord + fixed)
+2026-12-14	P054	q.excl.onevariant	45	9	7	61	interrogative sites with only one order possible (like + pcomp + idiom + coord + fixed)
 2026-12-14	P054	q.excl.other	12	3	1	16	interrogative-labelled sites left out as not sites by the book or undecidable (wrong + open)
 2026-12-14	P054	q.excl.strandonly	34	9	7	50	interrogative sites that can only strand (like + pcomp + idiom + coord)
-2026-12-14	P054	q.front	16	4	1	21	interrogative opportunities, fronted PP (every site read; both orders possible)
-2026-12-14	P054	q.front.all	16	4	1	21	q.front + q.front.recovered
-2026-12-14	P054	q.front.excl.fixed	10	0	0	10	left out, front only: to what extent/degree, of what use
+2026-12-14	P054	q.front	15	4	1	20	interrogative opportunities, fronted PP (every site read; both orders possible)
+2026-12-14	P054	q.front.all	15	4	1	20	q.front + q.front.recovered
+2026-12-14	P054	q.front.excl.fixed	11	0	0	11	left out, front only: to what extent/degree, of what use, under what conditions
 2026-12-14	P054	q.front.excl.open	1	0	0	1	left out, open: in what sense (book silent on a stranded counterpart)
 2026-12-14	P054	q.front.excl.wrong	7	1	1	9	left out: not an interrogative by the book (locative inversion, detached relative, fused relative in a PP)
 2026-12-14	P054	q.front.open.recovered	1	1	0	2	open, outside the totals: fronted PP coordinated with other wh phrases (Where and to whom ...), found by the probes; book silent on a stranded counterpart
 2026-12-14	P054	q.front.recovered	0	0	0	0	fronted-PP interrogatives the labels missed, found by the probes (verdict miss_front)
-2026-12-14	P054	q.main.front	6	2	1	9	interrogative opportunities, main clause (front)
-2026-12-14	P054	q.main.opp	12	6	7	25	interrogative opportunities, main clause (opp)
+2026-12-14	P054	q.main.front	5	2	1	8	interrogative opportunities, main clause (front)
+2026-12-14	P054	q.main.opp	11	6	7	24	interrogative opportunities, main clause (opp)
 2026-12-14	P054	q.main.strand	6	4	6	16	interrogative opportunities, main clause (strand)
-2026-12-14	P054	q.opp	44	25	9	78	interrogative opportunities: q.strand + q.front
-2026-12-14	P054	q.opp.all	44	25	9	78	q.opp + q.front.recovered
-2026-12-14	P054	q.opp.withopen	45	26	9	80	q.opp.all + q.front.open.recovered (the interrogative opportunities if the coordinated fronted PPs count)
+2026-12-14	P054	q.opp	43	25	9	77	interrogative opportunities: q.strand + q.front
+2026-12-14	P054	q.opp.all	43	25	9	77	q.opp + q.front.recovered
+2026-12-14	P054	q.opp.withopen	44	26	9	79	q.opp.all + q.front.open.recovered (the interrogative opportunities if the coordinated fronted PPs count)
 2026-12-14	P054	q.p.about.front	0	0	0	0	interrogative opportunities with P = about (front)
 2026-12-14	P054	q.p.about.opp	8	4	1	13	interrogative opportunities with P = about (opp)
 2026-12-14	P054	q.p.about.strand	8	4	1	13	interrogative opportunities with P = about (strand)
@@ -438,8 +438,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	q.p.on.front	1	0	0	1	interrogative opportunities with P = on (front)
 2026-12-14	P054	q.p.on.opp	4	1	1	6	interrogative opportunities with P = on (opp)
 2026-12-14	P054	q.p.on.strand	3	1	1	5	interrogative opportunities with P = on (strand)
-2026-12-14	P054	q.p.other.front	9	2	0	11	interrogative opportunities with P = other (front)
-2026-12-14	P054	q.p.other.opp	14	5	3	22	interrogative opportunities with P = other (opp)
+2026-12-14	P054	q.p.other.front	8	2	0	10	interrogative opportunities with P = other (front)
+2026-12-14	P054	q.p.other.opp	13	5	3	21	interrogative opportunities with P = other (opp)
 2026-12-14	P054	q.p.other.strand	5	3	3	11	interrogative opportunities with P = other (strand)
 2026-12-14	P054	q.p.to.front	1	2	0	3	interrogative opportunities with P = to (front)
 2026-12-14	P054	q.p.to.opp	5	5	2	12	interrogative opportunities with P = to (opp)
@@ -492,7 +492,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P054	r.sup.thatzero	0	1	1	2	outside the totals, strand only: finite supplementary relatives with that
 2026-12-14	P054	r.thatzero	171	88	50	309	integrated relatives with that or no marker and a stranded P
 2026-12-14	P054	trees	77833	9243	6899	93975	trees in the pinned cache (margins/trees.tsv)
-2026-12-14	P054	all.opp.all	947	57	46	1050	four retrofit: all sites where either order is possible, q.opp.all + r.int.opp.all + r.sup.opp.all (the universe of the main table)
+2026-12-14	P054	all.opp.all	946	57	46	1049	four retrofit: all sites where either order is possible, q.opp.all + r.int.opp.all + r.sup.opp.all (the universe of the main table)
 2026-12-14	P054	all.strand	39	26	9	74	four retrofit: stranded sites among all.opp.all, q.strand + r.int.strand + r.sup.strand
 2026-12-14	P055	trees.n	77833	9243	6899	93975	trees in the cache (the corpus paragraph's 93,975)
 2026-12-14	P055	excl.excl_multiword	589	115	65	769	multi-word preposition leaf such as in order, as if, in front (left out; Sec 7.2 combinations)

@@ -646,3 +646,648 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P069	check.dohave.all.read.notcorrect	0	0	0	0	check.dohave.all.read.n less check.dohave.all.read.correct
 2026-12-14	P069	check.emb.inv.notsub.read.notcorrect	5	1	7	13	check.emb.inv.notsub.read.n less check.emb.inv.notsub.read.correct
 2026-12-14	P069	v.uninv.const	0	4	1	5	subject first, constituent interrogatives in the opportunity: v.uninv_lex.const + v.uninv_aux.const (added for the four-probabilities retrofit; equals op.const less the other seven verb cells, and v.uninv.all less v.uninv.basic)
+2026-12-29	P066	adjunct.all	326	51	68	445	linked to an adjunct (why, how, when, where of time, place, reason, manner, degree) (with and without inversion)
+2026-12-29	P066	adjunct.inv	326	49	68	443	linked to an adjunct (why, how, when, where of time, place, reason, manner, degree); with subject-auxiliary inversion
+2026-12-29	P066	adjunct.uninv	0	2	0	2	linked to an adjunct (why, how, when, where of time, place, reason, manner, degree); without inversion
+2026-12-29	P066	check.adjunct.inv.correct	30	12	13	55	read tokens of rule cell adjunct.inv judged correct
+2026-12-29	P066	check.adjunct.inv.equivocal	0	1	0	1	read tokens of rule cell adjunct.inv judged equivocal
+2026-12-29	P066	check.adjunct.inv.not-eligible	2	0	0	2	read tokens of rule cell adjunct.inv judged not-eligible
+2026-12-29	P066	check.adjunct.inv.read	32	13	13	58	read tokens of rule cell adjunct.inv
+2026-12-29	P066	check.adjunct.uninv.correct	0	2	0	2	read tokens of rule cell adjunct.uninv judged correct
+2026-12-29	P066	check.adjunct.uninv.not-eligible	15	2	3	20	read tokens of rule cell adjunct.uninv judged not-eligible
+2026-12-29	P066	check.adjunct.uninv.read	15	4	3	22	read tokens of rule cell adjunct.uninv
+2026-12-29	P066	check.comp.inv.correct	30	11	4	45	read tokens of rule cell comp.inv judged correct
+2026-12-29	P066	check.comp.inv.read	30	11	4	45	read tokens of rule cell comp.inv
+2026-12-29	P066	check.comp.uninv.not-eligible	3	1	1	5	read tokens of rule cell comp.uninv judged not-eligible
+2026-12-29	P066	check.comp.uninv.read	3	1	1	5	read tokens of rule cell comp.uninv
+2026-12-29	P066	check.dsubj.inv.correct	5	1	1	7	read tokens of rule cell dsubj.inv judged correct
+2026-12-29	P066	check.dsubj.inv.read	5	1	1	7	read tokens of rule cell dsubj.inv
+2026-12-29	P066	check.how_come.inv.correct	1	0	0	1	read tokens of rule cell how_come.inv judged correct
+2026-12-29	P066	check.how_come.inv.read	1	0	0	1	read tokens of rule cell how_come.inv
+2026-12-29	P066	check.how_come.uninv.correct	2	0	0	2	read tokens of rule cell how_come.uninv judged correct
+2026-12-29	P066	check.how_come.uninv.read	2	0	0	2	read tokens of rule cell how_come.uninv
+2026-12-29	P066	check.object.inv.correct	17	11	6	34	read tokens of rule cell object.inv judged correct
+2026-12-29	P066	check.object.inv.not-eligible	1	0	0	1	read tokens of rule cell object.inv judged not-eligible
+2026-12-29	P066	check.object.inv.read	18	11	6	35	read tokens of rule cell object.inv
+2026-12-29	P066	check.object.uninv.correct	0	2	0	2	read tokens of rule cell object.uninv judged correct
+2026-12-29	P066	check.object.uninv.equivocal	1	0	2	3	read tokens of rule cell object.uninv judged equivocal
+2026-12-29	P066	check.object.uninv.not-eligible	7	1	3	11	read tokens of rule cell object.uninv judged not-eligible
+2026-12-29	P066	check.object.uninv.read	8	3	5	16	read tokens of rule cell object.uninv
+2026-12-29	P066	check.out.comma.correct	26	0	13	39	read tokens of rule cell out.comma judged correct
+2026-12-29	P066	check.out.comma.read	26	0	13	39	read tokens of rule cell out.comma
+2026-12-29	P066	check.out.embedded.correct	43	23	26	92	read tokens of rule cell out.embedded judged correct
+2026-12-29	P066	check.out.embedded.equivocal	1	0	1	2	read tokens of rule cell out.embedded judged equivocal
+2026-12-29	P066	check.out.embedded.not-eligible	2	0	1	3	read tokens of rule cell out.embedded judged not-eligible
+2026-12-29	P066	check.out.embedded.read	48	24	28	100	read tokens of rule cell out.embedded
+2026-12-29	P066	check.out.embedded.wrong	2	1	0	3	read tokens of rule cell out.embedded judged wrong
+2026-12-29	P066	check.pp_comp.inv.correct	27	8	8	43	read tokens of rule cell pp_comp.inv judged correct
+2026-12-29	P066	check.pp_comp.inv.read	27	8	8	43	read tokens of rule cell pp_comp.inv
+2026-12-29	P066	check.pp_comp.uninv.not-eligible	2	0	0	2	read tokens of rule cell pp_comp.uninv judged not-eligible
+2026-12-29	P066	check.pp_comp.uninv.read	2	0	0	2	read tokens of rule cell pp_comp.uninv
+2026-12-29	P066	check.predcomp.inv.correct	16	5	8	29	read tokens of rule cell predcomp.inv judged correct
+2026-12-29	P066	check.predcomp.inv.read	16	5	8	29	read tokens of rule cell predcomp.inv
+2026-12-29	P066	check.predcomp.uninv.correct	0	0	1	1	read tokens of rule cell predcomp.uninv judged correct
+2026-12-29	P066	check.predcomp.uninv.not-eligible	9	1	0	10	read tokens of rule cell predcomp.uninv judged not-eligible
+2026-12-29	P066	check.predcomp.uninv.read	9	1	1	11	read tokens of rule cell predcomp.uninv
+2026-12-29	P066	check.sample_q.correct	44	10	13	67	... of which judged correct
+2026-12-29	P066	check.sample_q.read	44	10	13	67	hash-rank samples of the eligible cells of 50 or more, clauses ending in a question mark
+2026-12-29	P066	check.subj_emb.inv.correct	3	1	1	5	read tokens of rule cell subj_emb.inv judged correct
+2026-12-29	P066	check.subj_emb.inv.read	3	1	1	5	read tokens of rule cell subj_emb.inv
+2026-12-29	P066	check.subj_main.correct	21	14	3	38	read tokens of rule cell subj_main judged correct
+2026-12-29	P066	check.subj_main.equivocal	2	0	0	2	read tokens of rule cell subj_main judged equivocal
+2026-12-29	P066	check.subj_main.not-eligible	16	2	11	29	read tokens of rule cell subj_main judged not-eligible
+2026-12-29	P066	check.subj_main.read	39	16	14	69	read tokens of rule cell subj_main
+2026-12-29	P066	check.x.copular.correct	18	6	2	26	read tokens of rule cell x.copular judged correct
+2026-12-29	P066	check.x.copular.not-eligible	1	0	0	1	read tokens of rule cell x.copular judged not-eligible
+2026-12-29	P066	check.x.copular.read	38	10	3	51	read tokens of rule cell x.copular
+2026-12-29	P066	check.x.copular.wrong	19	4	1	24	read tokens of rule cell x.copular judged wrong
+2026-12-29	P066	check.x.exclamative.correct	2	0	1	3	read tokens of rule cell x.exclamative judged correct
+2026-12-29	P066	check.x.exclamative.read	2	0	1	3	read tokens of rule cell x.exclamative
+2026-12-29	P066	check.x.insitu.correct	2	0	0	2	read tokens of rule cell x.insitu judged correct
+2026-12-29	P066	check.x.insitu.equivocal	1	0	0	1	read tokens of rule cell x.insitu judged equivocal
+2026-12-29	P066	check.x.insitu.not-eligible	2	0	0	2	read tokens of rule cell x.insitu judged not-eligible
+2026-12-29	P066	check.x.insitu.read	5	0	0	5	read tokens of rule cell x.insitu
+2026-12-29	P066	check.x.nonfinite.correct	15	3	10	28	read tokens of rule cell x.nonfinite judged correct
+2026-12-29	P066	check.x.nonfinite.not-eligible	1	1	1	3	read tokens of rule cell x.nonfinite judged not-eligible
+2026-12-29	P066	check.x.nonfinite.read	19	4	11	34	read tokens of rule cell x.nonfinite
+2026-12-29	P066	check.x.nonfinite.wrong	3	0	0	3	read tokens of rule cell x.nonfinite judged wrong
+2026-12-29	P066	check.x.nosubj.read	2	0	0	2	read tokens of rule cell x.nosubj
+2026-12-29	P066	check.x.nosubj.wrong	2	0	0	2	read tokens of rule cell x.nosubj judged wrong
+2026-12-29	P066	check.x.unlinked.not-eligible	0	0	1	1	read tokens of rule cell x.unlinked judged not-eligible
+2026-12-29	P066	check.x.unlinked.read	1	0	1	2	read tokens of rule cell x.unlinked
+2026-12-29	P066	check.x.unlinked.wrong	1	0	0	1	read tokens of rule cell x.unlinked judged wrong
+2026-12-29	P066	check.x.verbless.correct	1	1	0	2	read tokens of rule cell x.verbless judged correct
+2026-12-29	P066	check.x.verbless.not-eligible	1	0	0	1	read tokens of rule cell x.verbless judged not-eligible
+2026-12-29	P066	check.x.verbless.read	2	1	0	3	read tokens of rule cell x.verbless
+2026-12-29	P066	choice.all	575	137	134	846	order open to choice (eligible clauses except subj_main and how_come)
+2026-12-29	P066	choice.fam.2	261	50	134	445	order open to choice, trees drafted by the fam.2 family
+2026-12-29	P066	choice.fam.1	314	87	0	401	order open to choice, trees drafted by the fam.1 family
+2026-12-29	P066	choice.inv	575	133	133	841	order open to choice: interrogative phrase neither the subject of the clause nor how come; with inversion
+2026-12-29	P066	choice.inv.fam.2	261	49	133	443	order open to choice (not subject, not how come), inv, trees drafted by the fam.2 family
+2026-12-29	P066	choice.inv.fam.1	314	84	0	398	order open to choice (not subject, not how come), inv, trees drafted by the fam.1 family
+2026-12-29	P066	choice.uninv	0	4	1	5	order open to choice; without inversion
+2026-12-29	P066	choice.uninv.fam.2	0	1	1	2	order open to choice (not subject, not how come), uninv, trees drafted by the fam.2 family
+2026-12-29	P066	choice.uninv.fam.1	0	3	0	3	order open to choice (not subject, not how come), uninv, trees drafted by the fam.1 family
+2026-12-29	P066	comp.all	30	11	4	45	linked to another complement within the VP (locative, goal or temporal where/when, how much with cost, ...) (with and without inversion)
+2026-12-29	P066	comp.inv	30	11	4	45	linked to another complement within the VP (locative, goal or temporal where/when, how much with cost, ...); with subject-auxiliary inversion
+2026-12-29	P066	comp.uninv	0	0	0	0	linked to another complement within the VP (locative, goal or temporal where/when, how much with cost, ...); without inversion
+2026-12-29	P066	dsubj.all	5	1	1	7	linked to the displaced subject of an existential clause (How many ... are there) (with and without inversion)
+2026-12-29	P066	dsubj.inv	5	1	1	7	linked to the displaced subject of an existential clause (How many ... are there); with subject-auxiliary inversion
+2026-12-29	P066	dsubj.uninv	0	0	0	0	linked to the displaced subject of an existential clause (How many ... are there); without inversion
+2026-12-29	P066	elig.all	741	169	155	1065	eligible constituent interrogative main clauses
+2026-12-29	P066	elig.fam.2	336	60	155	551	eligible tokens in trees drafted by the fam.2 family
+2026-12-29	P066	elig.fam.1	405	109	0	514	eligible tokens in trees drafted by the fam.1 family
+2026-12-29	P066	elig.inv	576	133	133	842	eligible clauses with inversion
+2026-12-29	P066	elig.uninv	165	36	22	223	eligible clauses without inversion (incl. subj_main)
+2026-12-29	P066	emb.read	48	24	28	100	clauses placed inside another clause by the annotation (status embedded) that were read: all 25 with inversion, all ending in a question mark, and those the probe pointed to
+2026-12-29	P066	emb.recovered	2	1	0	3	... of which read as eligible main clauses and counted
+2026-12-29	P066	how_come.all	3	0	0	3	how come, an adjunct with no gap (clause-type.md [2.5]) (with and without inversion)
+2026-12-29	P066	how_come.inv	1	0	0	1	how come, an adjunct with no gap (clause-type.md [2.5]); with subject-auxiliary inversion
+2026-12-29	P066	how_come.uninv	2	0	0	2	how come, an adjunct with no gap (clause-type.md [2.5]); without inversion
+2026-12-29	P066	nonsubj.all	578	137	134	849	non-subject interrogative phrase (all eligible except subj_main)
+2026-12-29	P066	nonsubj.fam.2	264	50	134	448	non-subject, trees drafted by the fam.2 family
+2026-12-29	P066	nonsubj.fam.1	314	87	0	401	non-subject, trees drafted by the fam.1 family
+2026-12-29	P066	nonsubj.inv	576	133	133	842	non-subject interrogative phrase, with inversion
+2026-12-29	P066	nonsubj.inv.fam.2	262	49	133	444	non-subject interrogative phrase, inv, trees drafted by the fam.2 family
+2026-12-29	P066	nonsubj.inv.fam.1	314	84	0	398	non-subject interrogative phrase, inv, trees drafted by the fam.1 family
+2026-12-29	P066	nonsubj.uninv	2	4	1	7	non-subject interrogative phrase, without inversion
+2026-12-29	P066	nonsubj.uninv.fam.2	2	1	1	4	non-subject interrogative phrase, uninv, trees drafted by the fam.2 family
+2026-12-29	P066	nonsubj.uninv.fam.1	0	3	0	3	non-subject interrogative phrase, uninv, trees drafted by the fam.1 family
+2026-12-29	P066	noq.read	61	32	34	127	tokens read because the clause has no final question mark or has an exclamation mark (beyond the all/sample20 reads)
+2026-12-29	P066	object.all	129	49	34	212	linked to a direct or indirect object (one, How much is a single executive worth?, to the complement of worth) (with and without inversion)
+2026-12-29	P066	object.inv	129	47	34	210	linked to a direct or indirect object (one, How much is a single executive worth?, to the complement of worth); with subject-auxiliary inversion
+2026-12-29	P066	object.uninv	0	2	0	2	linked to a direct or indirect object (one, How much is a single executive worth?, to the complement of worth); without inversion
+2026-12-29	P066	out.comma	27	0	14	41	clause in complement function set off only by a comma: quotation or embedded clause, open (outside the universe)
+2026-12-29	P066	out.embedded	1794	326	293	2413	interrogative content clause (outside the universe); the 25 with inversion were read: reported inversion (clause-type.md §6.2), cited questions and titles used as names
+2026-12-29	P066	pp_comp.all	27	8	8	43	linked to the complement of a stranded preposition (incl. where ... from, where being a PP) (with and without inversion)
+2026-12-29	P066	pp_comp.inv	27	8	8	43	linked to the complement of a stranded preposition (incl. where ... from, where being a PP); with subject-auxiliary inversion
+2026-12-29	P066	pp_comp.uninv	0	0	0	0	linked to the complement of a stranded preposition (incl. where ... from, where being a PP); without inversion
+2026-12-29	P066	predcomp.all	55	16	18	89	linked to a predicative complement (incl. what/who + be + personal or demonstrative pronoun, clause-type.md [2.10]) (with and without inversion)
+2026-12-29	P066	predcomp.inv	55	16	17	88	linked to a predicative complement (incl. what/who + be + personal or demonstrative pronoun, clause-type.md [2.10]); with subject-auxiliary inversion
+2026-12-29	P066	predcomp.uninv	0	0	1	1	linked to a predicative complement (incl. what/who + be + personal or demonstrative pronoun, clause-type.md [2.10]); without inversion
+2026-12-29	P066	probe.covered	3	0	0	3	probe misses read as covered
+2026-12-29	P066	probe.equivocal	0	1	0	1	probe misses read as equivocal
+2026-12-29	P066	probe.hits	898	188	185	1271	label-free probe hits (all)
+2026-12-29	P066	probe.misses	124	18	27	169	probe hits whose interrogative word is in no candidate phrase
+2026-12-29	P066	probe.not-eligible	91	16	19	126	probe misses read as not-eligible
+2026-12-29	P066	probe.read	94	17	19	130	probe hits not covered by any candidate, read (first 100 by hash rank)
+2026-12-29	P066	probe.unread	30	1	8	39	probe misses beyond the first 100 by hash rank, not read
+2026-12-29	P066	subj.all	166	33	22	221	interrogative phrase linked to a subject (main or lower clause)
+2026-12-29	P066	subj_emb.all	3	1	1	5	interrogative phrase is linked to the subject of a lower clause, as in What do you think is the proper protocol (with and without inversion)
+2026-12-29	P066	subj_emb.inv	3	1	1	5	interrogative phrase is linked to the subject of a lower clause, as in What do you think is the proper protocol; with subject-auxiliary inversion
+2026-12-29	P066	subj_emb.uninv	0	0	0	0	interrogative phrase is linked to the subject of a lower clause, as in What do you think is the proper protocol; without inversion
+2026-12-29	P066	subj_main	163	32	21	216	interrogative phrase is subject of the interrogative clause (no inversion possible: the subject is the phrase at the front)
+2026-12-29	P066	trees	77833	9243	6899	93975	trees in the bank (margins/trees.tsv)
+2026-12-29	P066	universe.all	920	218	199	1337	constituent interrogative candidates with main-clause status (main, supplement, quoted)
+2026-12-29	P066	word.how.all	227	49	48	324	eligible tokens whose interrogative word is how (whom with who)
+2026-12-29	P066	word.how.nonsubj	212	48	46	306	eligible tokens whose interrogative word is how, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.how.subj	15	1	2	18	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.how_come.all	3	0	0	3	eligible tokens whose interrogative word is how_come (whom with who)
+2026-12-29	P066	word.how_come.nonsubj	3	0	0	3	eligible tokens whose interrogative word is how_come, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.how_come.subj	0	0	0	0	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.what.all	248	65	65	378	eligible tokens whose interrogative word is what (whom with who)
+2026-12-29	P066	word.what.nonsubj	167	53	48	268	eligible tokens whose interrogative word is what, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.what.subj	81	12	17	110	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.whatever.all	4	0	0	4	eligible tokens whose interrogative word is whatever (whom with who)
+2026-12-29	P066	word.whatever.nonsubj	0	0	0	0	eligible tokens whose interrogative word is whatever, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.whatever.subj	4	0	0	4	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.when.all	10	4	5	19	eligible tokens whose interrogative word is when (whom with who)
+2026-12-29	P066	word.when.nonsubj	10	4	5	19	eligible tokens whose interrogative word is when, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.when.subj	0	0	0	0	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.where.all	44	13	4	61	eligible tokens whose interrogative word is where (whom with who)
+2026-12-29	P066	word.where.nonsubj	44	13	4	61	eligible tokens whose interrogative word is where, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.where.subj	0	0	0	0	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.which.all	19	4	4	27	eligible tokens whose interrogative word is which (whom with who)
+2026-12-29	P066	word.which.nonsubj	4	1	4	9	eligible tokens whose interrogative word is which, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.which.subj	15	3	0	18	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.whither.all	0	0	1	1	eligible tokens whose interrogative word is whither (whom with who)
+2026-12-29	P066	word.whither.nonsubj	0	0	1	1	eligible tokens whose interrogative word is whither, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.whither.subj	0	0	0	0	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.who.all	60	18	3	81	eligible tokens whose interrogative word is who (whom with who)
+2026-12-29	P066	word.who.nonsubj	12	2	1	15	eligible tokens whose interrogative word is who, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.who.subj	48	16	2	66	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	word.why.all	126	16	25	167	eligible tokens whose interrogative word is why (whom with who)
+2026-12-29	P066	word.why.nonsubj	126	16	25	167	eligible tokens whose interrogative word is why, phrase not the subject of the interrogative clause
+2026-12-29	P066	word.why.subj	0	0	0	0	... of which the phrase is subject of the interrogative clause
+2026-12-29	P066	x.all	179	49	44	272	candidates in the universe excluded or set aside
+2026-12-29	P066	x.copular	77	26	10	113	who/what/which (+ noun) + finite copular be + a full NP: either NP can be subject (clause-type.md §2.5), set aside
+2026-12-29	P066	x.embedded	36	4	6	46	read as an interrogative content clause, not a main clause
+2026-12-29	P066	x.equivocal	4	0	1	5	interrogative, but the function or the order cannot be decided from the sentence
+2026-12-29	P066	x.exclamative	10	0	1	11	exclamative clause (What a ..., what or how phrase read as exclamative, incl. 2 literary exclamatives with inversion, clause-type.md §5.3)
+2026-12-29	P066	x.fragment	1	1	2	4	incomplete or defective text, function or order undecidable
+2026-12-29	P066	x.heading	6	2	2	10	subordinate-form interrogative standing alone as a title or heading (How the West was won); open, book silent
+2026-12-29	P066	x.insitu	2	0	0	2	interrogative phrase in place, not at the front (You did what?)
+2026-12-29	P066	x.noaux	0	0	1	1	a subject but no finite verb (What you doing), inversion not applicable
+2026-12-29	P066	x.nonfinite	32	13	10	55	infinitival or plain-form constituent interrogative (What to do, Why bother), inversion not applicable
+2026-12-29	P066	x.nosubj	0	0	0	0	rule cell: no subject found (read and reassigned)
+2026-12-29	P066	x.notinterrog	8	2	11	21	not an interrogative clause: relative, fused relative or other misanalysis, or a text fragment
+2026-12-29	P066	x.other	70	10	24	104	set aside on reading: not interrogative, headings, exclamatives, fragments, embedded, verbless, in situ, no auxiliary, equivocal
+2026-12-29	P066	x.unlinked	0	0	0	0	rule cell: no gap linked (read and reassigned)
+2026-12-29	P066	x.verbless	3	1	0	4	no verb (Why not, What about ...)
+2026-12-29	P067	ann.basic	659	355	168	1182	units of rule class basic in the universe, before reading
+2026-12-29	P067	ann.const	818	195	165	1178	units of rule class const in the universe, before reading
+2026-12-29	P067	ann.const_nf	32	13	10	55	units of rule class const_nf in the universe, before reading
+2026-12-29	P067	ann.decl	82806	9189	7201	99196	units of rule class decl in the universe, before reading
+2026-12-29	P067	ann.decl_inv	255	26	14	295	units of rule class decl_inv in the universe, before reading
+2026-12-29	P067	ann.excl	10	0	1	11	units of rule class excl in the universe, before reading
+2026-12-29	P067	ann.imp	3064	939	657	4660	units of rule class imp in the universe, before reading
+2026-12-29	P067	ann.imp_subj	18	9	5	32	units of rule class imp_subj in the universe, before reading
+2026-12-29	P067	ann.may	3	1	1	5	units of rule class may in the universe, before reading
+2026-12-29	P067	ann.nonfin	6646	327	508	7481	units of rule class nonfin in the universe, before reading
+2026-12-29	P067	ann.p66.embedded	36	4	6	46	units of rule class p66.embedded in the universe, before reading
+2026-12-29	P067	ann.p66.equivocal	3	0	0	3	units of rule class p66.equivocal in the universe, before reading
+2026-12-29	P067	ann.p66.fragment	0	1	2	3	units of rule class p66.fragment in the universe, before reading
+2026-12-29	P067	ann.p66.heading	5	2	2	9	units of rule class p66.heading in the universe, before reading
+2026-12-29	P067	ann.p66.insitu	2	0	0	2	units of rule class p66.insitu in the universe, before reading
+2026-12-29	P067	ann.p66.noaux	0	0	1	1	units of rule class p66.noaux in the universe, before reading
+2026-12-29	P067	ann.p66.verbless	2	1	0	3	units of rule class p66.verbless in the universe, before reading
+2026-12-29	P067	ann.tag	55	7	16	78	units of rule class tag in the universe, before reading
+2026-12-29	P067	ann.thank	12	30	15	57	units of rule class thank in the universe, before reading
+2026-12-29	P067	ann.unk	42	1	8	51	units of rule class unk in the universe, before reading
+2026-12-29	P067	bq.excl	1	2	1	4	of bq.read: exclamatory questions with ! or .
+2026-12-29	P067	bq.q	5	0	2	7	of bq.read: the ? goes with a quoted or comma-set-off question that ends the clause
+2026-12-29	P067	bq.question	5	13	3	21	of bq.read: questions written with a full stop or no mark
+2026-12-29	P067	bq.read	32	38	10	80	basic interrogatives (rule class basic) ending in . or !, or in no mark of their own and not a non-final coordinate: all read
+2026-12-29	P067	bq.reclass	19	5	1	25	of bq.read: read as another class (inversion after so, nor, neither: declarative; optative may; inverted conditionals; fragments)
+2026-12-29	P067	bq.request	2	19	3	24	of bq.read, plus 1 read in from inversion after so: requests (Could you please ...) with a full stop or !
+2026-12-29	P067	check.basic.noq.correct	13	33	9	55	of check.basic.noq.n, read as the class the rule gave
+2026-12-29	P067	check.basic.noq.n	32	38	10	80	units of rule class basic read (noq)
+2026-12-29	P067	check.basic.noq.notcorrect	19	5	1	25	check.basic.noq.n less check.basic.noq.correct
+2026-12-29	P067	check.basic.noq.to.decl	17	2	1	20	of check.basic.noq.n, read as decl
+2026-12-29	P067	check.basic.noq.to.minor	1	2	0	3	of check.basic.noq.n, read as minor
+2026-12-29	P067	check.basic.noq.to.other	1	1	0	2	of check.basic.noq.n, read as other
+2026-12-29	P067	check.basic.noq_coord.correct	26	17	10	53	of check.basic.noq_coord.n, read as the class the rule gave
+2026-12-29	P067	check.basic.noq_coord.n	28	17	13	58	units of rule class basic read (noq_coord)
+2026-12-29	P067	check.basic.noq_coord.notcorrect	2	0	3	5	check.basic.noq_coord.n less check.basic.noq_coord.correct
+2026-12-29	P067	check.basic.noq_coord.to.decl	2	0	0	2	of check.basic.noq_coord.n, read as decl
+2026-12-29	P067	check.basic.noq_coord.to.other	0	0	3	3	of check.basic.noq_coord.n, read as other
+2026-12-29	P067	check.basic.noqall.n	60	55	23	138	check.basic.noq.n + check.basic.noq_coord.n: every basic interrogative without a ? of its own
+2026-12-29	P067	check.basic.noqall.notcorrect	60	55	23	138	check.basic.noqall.n less check.basic.noqall.correct
+2026-12-29	P067	check.basic.sample20.correct	12	6	2	20	of check.basic.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.basic.sample20.n	12	6	2	20	units of rule class basic read (sample20)
+2026-12-29	P067	check.basic.sample20.notcorrect	0	0	0	0	check.basic.sample20.n less check.basic.sample20.correct
+2026-12-29	P067	check.const_nf.all.correct	30	13	9	52	of check.const_nf.all.n, read as the class the rule gave
+2026-12-29	P067	check.const_nf.all.n	32	13	10	55	units of rule class const_nf read (all)
+2026-12-29	P067	check.const_nf.all.notcorrect	2	0	1	3	check.const_nf.all.n less check.const_nf.all.correct
+2026-12-29	P067	check.const_nf.all.to.heading	1	0	1	2	of check.const_nf.all.n, read as heading
+2026-12-29	P067	check.const_nf.all.to.notmain	1	0	0	1	of check.const_nf.all.n, read as notmain
+2026-12-29	P067	check.decl.q.correct	90	74	68	232	of check.decl.q.n, read as the class the rule gave
+2026-12-29	P067	check.decl.q.n	91	76	71	238	units of rule class decl read (q)
+2026-12-29	P067	check.decl.q.notcorrect	1	2	3	6	check.decl.q.n less check.decl.q.correct
+2026-12-29	P067	check.decl.q.to.basic	1	1	0	2	of check.decl.q.n, read as basic
+2026-12-29	P067	check.decl.q.to.other	0	1	0	1	of check.decl.q.n, read as other
+2026-12-29	P067	check.decl.q.to.tag	0	0	3	3	of check.decl.q.n, read as tag
+2026-12-29	P067	check.decl.sample20.correct	16	3	1	20	of check.decl.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.decl.sample20.n	16	3	1	20	units of rule class decl read (sample20)
+2026-12-29	P067	check.decl.sample20.notcorrect	0	0	0	0	check.decl.sample20.n less check.decl.sample20.correct
+2026-12-29	P067	check.decl.subjectless.correct	9	27	5	41	of check.decl.subjectless.n, read as the class the rule gave
+2026-12-29	P067	check.decl.subjectless.n	14	37	5	56	units of rule class decl read (subjectless)
+2026-12-29	P067	check.decl.subjectless.notcorrect	5	10	0	15	check.decl.subjectless.n less check.decl.subjectless.correct
+2026-12-29	P067	check.decl.subjectless.to.imp	4	10	0	14	of check.decl.subjectless.n, read as imp
+2026-12-29	P067	check.decl.subjectless.to.other	1	0	0	1	of check.decl.subjectless.n, read as other
+2026-12-29	P067	check.decl_inv.q.n	1	1	0	2	units of rule class decl_inv read (q)
+2026-12-29	P067	check.decl_inv.q.notcorrect	1	1	0	2	check.decl_inv.q.n less check.decl_inv.q.correct
+2026-12-29	P067	check.decl_inv.q.to.basic	1	1	0	2	of check.decl_inv.q.n, read as basic
+2026-12-29	P067	check.decl_inv.sample20.correct	17	2	1	20	of check.decl_inv.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.decl_inv.sample20.n	17	2	1	20	units of rule class decl_inv read (sample20)
+2026-12-29	P067	check.decl_inv.sample20.notcorrect	0	0	0	0	check.decl_inv.sample20.n less check.decl_inv.sample20.correct
+2026-12-29	P067	check.excl.all.correct	10	0	1	11	of check.excl.all.n, read as the class the rule gave
+2026-12-29	P067	check.excl.all.n	10	0	1	11	units of rule class excl read (all)
+2026-12-29	P067	check.excl.all.notcorrect	0	0	0	0	check.excl.all.n less check.excl.all.correct
+2026-12-29	P067	check.imp.q.correct	4	4	2	10	of check.imp.q.n, read as the class the rule gave
+2026-12-29	P067	check.imp.q.n	13	11	6	30	units of rule class imp read (q)
+2026-12-29	P067	check.imp.q.notcorrect	9	7	4	20	check.imp.q.n less check.imp.q.correct
+2026-12-29	P067	check.imp.q.to.basic	1	1	2	4	of check.imp.q.n, read as basic
+2026-12-29	P067	check.imp.q.to.const	1	1	1	3	of check.imp.q.n, read as const
+2026-12-29	P067	check.imp.q.to.other	7	5	1	13	of check.imp.q.n, read as other
+2026-12-29	P067	check.imp.sample20.correct	12	5	1	18	of check.imp.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.imp.sample20.n	14	5	1	20	units of rule class imp read (sample20)
+2026-12-29	P067	check.imp.sample20.notcorrect	2	0	0	2	check.imp.sample20.n less check.imp.sample20.correct
+2026-12-29	P067	check.imp.sample20.to.heading	2	0	0	2	of check.imp.sample20.n, read as heading
+2026-12-29	P067	check.imp_subj.all.n	18	9	5	32	units of rule class imp_subj read (all)
+2026-12-29	P067	check.imp_subj.all.notcorrect	18	9	5	32	check.imp_subj.all.n less check.imp_subj.all.correct
+2026-12-29	P067	check.imp_subj.all.to.basic	2	1	0	3	of check.imp_subj.all.n, read as basic
+2026-12-29	P067	check.imp_subj.all.to.decl	5	5	3	13	of check.imp_subj.all.n, read as decl
+2026-12-29	P067	check.imp_subj.all.to.imp	4	0	1	5	of check.imp_subj.all.n, read as imp
+2026-12-29	P067	check.imp_subj.all.to.minor	3	2	1	6	of check.imp_subj.all.n, read as minor
+2026-12-29	P067	check.imp_subj.all.to.notmain	3	1	0	4	of check.imp_subj.all.n, read as notmain
+2026-12-29	P067	check.imp_subj.all.to.other	1	0	0	1	of check.imp_subj.all.n, read as other
+2026-12-29	P067	check.may.all.n	3	1	1	5	units of rule class may read (all)
+2026-12-29	P067	check.may.all.notcorrect	3	1	1	5	check.may.all.n less check.may.all.correct
+2026-12-29	P067	check.may.all.to.basic	2	0	0	2	of check.may.all.n, read as basic
+2026-12-29	P067	check.may.all.to.minor	1	1	1	3	of check.may.all.n, read as minor
+2026-12-29	P067	check.nonfin.sample20.correct	12	2	1	15	of check.nonfin.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.nonfin.sample20.n	14	3	3	20	units of rule class nonfin read (sample20)
+2026-12-29	P067	check.nonfin.sample20.notcorrect	2	1	2	5	check.nonfin.sample20.n less check.nonfin.sample20.correct
+2026-12-29	P067	check.nonfin.sample20.to.heading	1	1	2	4	of check.nonfin.sample20.n, read as heading
+2026-12-29	P067	check.nonfin.sample20.to.minor	1	0	0	1	of check.nonfin.sample20.n, read as minor
+2026-12-29	P067	check.p66.equivocal.all.n	3	0	0	3	units of rule class p66.equivocal read (all)
+2026-12-29	P067	check.p66.equivocal.all.notcorrect	3	0	0	3	check.p66.equivocal.all.n less check.p66.equivocal.all.correct
+2026-12-29	P067	check.p66.equivocal.all.to.other	3	0	0	3	of check.p66.equivocal.all.n, read as other
+2026-12-29	P067	check.p66.fragment.all.correct	0	1	2	3	of check.p66.fragment.all.n, read as the class the rule gave
+2026-12-29	P067	check.p66.fragment.all.n	0	1	2	3	units of rule class p66.fragment read (all)
+2026-12-29	P067	check.p66.fragment.all.notcorrect	0	0	0	0	check.p66.fragment.all.n less check.p66.fragment.all.correct
+2026-12-29	P067	check.p66.insitu.all.n	2	0	0	2	units of rule class p66.insitu read (all)
+2026-12-29	P067	check.p66.insitu.all.notcorrect	2	0	0	2	check.p66.insitu.all.n less check.p66.insitu.all.correct
+2026-12-29	P067	check.p66.insitu.all.to.const	2	0	0	2	of check.p66.insitu.all.n, read as const
+2026-12-29	P067	check.p66.noaux.all.n	0	0	1	1	units of rule class p66.noaux read (all)
+2026-12-29	P067	check.p66.noaux.all.notcorrect	0	0	1	1	check.p66.noaux.all.n less check.p66.noaux.all.correct
+2026-12-29	P067	check.p66.noaux.all.to.const	0	0	1	1	of check.p66.noaux.all.n, read as const
+2026-12-29	P067	check.p66.verbless.all.correct	2	0	0	2	of check.p66.verbless.all.n, read as the class the rule gave
+2026-12-29	P067	check.p66.verbless.all.n	2	1	0	3	units of rule class p66.verbless read (all)
+2026-12-29	P067	check.p66.verbless.all.notcorrect	0	1	0	1	check.p66.verbless.all.n less check.p66.verbless.all.correct
+2026-12-29	P067	check.p66.verbless.all.to.heading	0	1	0	1	of check.p66.verbless.all.n, read as heading
+2026-12-29	P067	check.probe.aux.by.basic	2	0	0	2	probe aux: read hits by what the book makes of them (basic)
+2026-12-29	P067	check.probe.aux.by.const	1	0	0	1	probe aux: read hits by what the book makes of them (const)
+2026-12-29	P067	check.probe.aux.by.heading	2	0	0	2	probe aux: read hits by what the book makes of them (heading)
+2026-12-29	P067	check.probe.aux.hits	378	223	113	714	probe aux: hits (see probe.py)
+2026-12-29	P067	check.probe.aux.missed	0	0	0	0	probe aux: missed (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.aux.read	5	0	0	5	probe aux: uncovered hits read (first 100 by hash rank)
+2026-12-29	P067	check.probe.aux.uncovered	5	0	0	5	probe aux: hits whose owning unit is not of the class looked for (and not read with it)
+2026-12-29	P067	check.probe.excl.by.const	2	4	3	9	probe excl: read hits by what the book makes of them (const)
+2026-12-29	P067	check.probe.excl.by.minor	4	3	0	7	probe excl: read hits by what the book makes of them (minor)
+2026-12-29	P067	check.probe.excl.by.notmain	5	0	1	6	probe excl: read hits by what the book makes of them (notmain)
+2026-12-29	P067	check.probe.excl.hits	16	7	4	27	probe excl: hits (see probe.py)
+2026-12-29	P067	check.probe.excl.missed	0	0	0	0	probe excl: missed (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.excl.read	11	7	4	22	probe excl: uncovered hits read (first 100 by hash rank)
+2026-12-29	P067	check.probe.excl.uncovered	11	7	4	22	probe excl: hits whose owning unit is not of the class looked for (and not read with it)
+2026-12-29	P067	check.probe.excl2.by.not	10	3	3	16	probe excl2: read hits by what the book makes of them (not)
+2026-12-29	P067	check.probe.excl2.hits	12	3	3	18	probe excl2: hits (see probe.py)
+2026-12-29	P067	check.probe.excl2.missed	0	0	0	0	probe excl2: missed (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.excl2.read	10	3	3	16	probe excl2: uncovered hits read (first 100 by hash rank)
+2026-12-29	P067	check.probe.excl2.uncovered	10	3	3	16	probe excl2: hits whose owning unit is not of the class looked for (and not read with it)
+2026-12-29	P067	check.probe.imp.by.decl	0	2	2	4	probe imp: read hits by what the book makes of them (decl)
+2026-12-29	P067	check.probe.imp.by.heading	7	1	0	8	probe imp: read hits by what the book makes of them (heading)
+2026-12-29	P067	check.probe.imp.by.imp	1	2	0	3	probe imp: read hits by what the book makes of them (imp)
+2026-12-29	P067	check.probe.imp.by.marker	1	0	0	1	probe imp: read hits by what the book makes of them (marker)
+2026-12-29	P067	check.probe.imp.by.not	69	8	4	81	probe imp: read hits by what the book makes of them (not)
+2026-12-29	P067	check.probe.imp.by.notmain	2	1	0	3	probe imp: read hits by what the book makes of them (notmain)
+2026-12-29	P067	check.probe.imp.hits	1652	454	239	2345	probe imp: hits (see probe.py)
+2026-12-29	P067	check.probe.imp.missed	0	0	0	0	probe imp: missed (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.imp.read	80	14	6	100	probe imp: uncovered hits read (first 100 by hash rank)
+2026-12-29	P067	check.probe.imp.uncovered	187	35	14	236	probe imp: hits whose owning unit is not of the class looked for (and not read with it)
+2026-12-29	P067	check.probe.q.by.basic	5	0	3	8	probe q: read hits by what the book makes of them (basic)
+2026-12-29	P067	check.probe.q.by.const	14	3	2	19	probe q: read hits by what the book makes of them (const)
+2026-12-29	P067	check.probe.q.by.decl	0	1	0	1	probe q: read hits by what the book makes of them (decl)
+2026-12-29	P067	check.probe.q.by.equivocal	1	0	0	1	probe q: read hits by what the book makes of them (equivocal)
+2026-12-29	P067	check.probe.q.by.heading	6	0	0	6	probe q: read hits by what the book makes of them (heading)
+2026-12-29	P067	check.probe.q.by.minor	42	10	6	58	probe q: read hits by what the book makes of them (minor)
+2026-12-29	P067	check.probe.q.by.nonfin	0	2	0	2	probe q: read hits by what the book makes of them (nonfin)
+2026-12-29	P067	check.probe.q.by.open_ell	2	0	1	3	probe q: read hits by what the book makes of them (open_ell)
+2026-12-29	P067	check.probe.q.by.other	2	0	0	2	probe q: read hits by what the book makes of them (other)
+2026-12-29	P067	check.probe.q.hits	1674	618	415	2707	probe q: hits (see probe.py)
+2026-12-29	P067	check.probe.q.missed	0	1	0	1	probe q: read hits that are a clause of the class looked for with no unit (added)
+2026-12-29	P067	check.probe.q.read	72	16	12	100	probe q: uncovered hits read (first 100 by hash rank)
+2026-12-29	P067	check.probe.q.uncovered	162	63	27	252	probe q: hits whose owning unit is not of the class looked for (and not read with it)
+2026-12-29	P067	check.probe.tagc.hits	10	1	9	20	probe tagc: hits (see probe.py)
+2026-12-29	P067	check.probe.tagc.missed	0	0	0	0	probe tagc: missed (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.tagc.read	0	0	0	0	probe tagc: read (see probe.py; zero if absent)
+2026-12-29	P067	check.probe.tagc.uncovered	0	0	0	0	probe tagc: uncovered (see probe.py; zero if absent)
+2026-12-29	P067	check.tag.all.correct	19	2	9	30	of check.tag.all.n, read as the class the rule gave
+2026-12-29	P067	check.tag.all.n	55	7	16	78	units of rule class tag read (all)
+2026-12-29	P067	check.tag.all.notcorrect	36	5	7	48	check.tag.all.n less check.tag.all.correct
+2026-12-29	P067	check.tag.all.to.basic	25	5	5	35	of check.tag.all.n, read as basic
+2026-12-29	P067	check.tag.all.to.decl	3	0	0	3	of check.tag.all.n, read as decl
+2026-12-29	P067	check.tag.all.to.minor	2	0	1	3	of check.tag.all.n, read as minor
+2026-12-29	P067	check.tag.all.to.notmain	5	0	0	5	of check.tag.all.n, read as notmain
+2026-12-29	P067	check.tag.all.to.other	1	0	1	2	of check.tag.all.n, read as other
+2026-12-29	P067	check.thank.sample20.correct	2	11	6	19	of check.thank.sample20.n, read as the class the rule gave
+2026-12-29	P067	check.thank.sample20.n	2	12	6	20	units of rule class thank read (sample20)
+2026-12-29	P067	check.thank.sample20.notcorrect	0	1	0	1	check.thank.sample20.n less check.thank.sample20.correct
+2026-12-29	P067	check.thank.sample20.to.imp	0	1	0	1	of check.thank.sample20.n, read as imp
+2026-12-29	P067	check.unk.all.n	42	1	8	51	units of rule class unk read (all)
+2026-12-29	P067	check.unk.all.notcorrect	42	1	8	51	check.unk.all.n less check.unk.all.correct
+2026-12-29	P067	check.unk.all.to.decl	10	0	1	11	of check.unk.all.n, read as decl
+2026-12-29	P067	check.unk.all.to.nonfin	1	0	0	1	of check.unk.all.n, read as nonfin
+2026-12-29	P067	check.unk.all.to.other	31	1	7	39	of check.unk.all.n, read as other
+2026-12-29	P067	const.added	33	14	11	58	constituent interrogatives found here beyond p066.join: non-finite (Why not ...?, How to ...?), whatever happened, why not + plain-form verb read as imperative, in situ
+2026-12-29	P067	const.added.nonfin	30	13	9	52	of const.added: non-finite (P066's x.nonfinite)
+2026-12-29	P067	const.added.other	3	1	2	6	const.added less const.added.nonfin: found by reading (whatever happened 4, why not + verb 3, in situ 2, who as subject with a full stop 1, whither 1, where you going 1)
+2026-12-29	P067	const.added.rest	3	1	2	6	const.added.other less const.added.p066miss: why not + verb 3, in situ 2, where you going 1
+2026-12-29	P067	dq.all	44	56	60	160	declaratives ending in a ? of their own after reading (= mark.decl.q)
+2026-12-29	P067	dq.else	46	19	8	73	of dq.read: the ? belongs to a quotation, title, parenthetical or appended phrase
+2026-12-29	P067	dq.emb	5	11	1	17	of dq.read: the ? goes with an embedded question (I wonder if ...?, the question is ...?)
+2026-12-29	P067	dq.question	35	42	37	114	of dq.read: declaratives asking a question (dq, including web post titles)
+2026-12-29	P067	dq.read	91	76	71	238	declaratives (rule class decl) with a final ? of their own: all read
+2026-12-29	P067	dq.reclass	1	2	3	6	of dq.read: read as another class (whatever happened 4 const, invariant tag 3, auxiliary-less question 2, notation 1)
+2026-12-29	P067	dq.rise	0	0	9	9	of dq.read: spoken narrative with rising intonation transcribed as ?
+2026-12-29	P067	dq.tag	4	3	13	20	of dq.read: declarative followed by a tag word that is no clause (right?, no?, okay?)
+2026-12-29	P067	fam.2.all	39373	3832	8221	51426	type.all by annotating model family
+2026-12-29	P067	fam.2.basic	274	144	174	592	type.basic by annotating model family
+2026-12-29	P067	fam.2.const	388	76	176	640	type.const by annotating model family
+2026-12-29	P067	fam.2.decl	37298	3260	7216	47774	type.decl by annotating model family
+2026-12-29	P067	fam.2.excl	5	0	1	6	type.excl by annotating model family
+2026-12-29	P067	fam.2.imp	1408	352	654	2414	type.imp by annotating model family
+2026-12-29	P067	fam.1.all	48312	6889	0	55201	type.all by annotating model family
+2026-12-29	P067	fam.1.basic	398	216	0	614	type.basic by annotating model family
+2026-12-29	P067	fam.1.const	463	133	0	596	type.const by annotating model family
+2026-12-29	P067	fam.1.decl	45793	5949	0	51742	type.decl by annotating model family
+2026-12-29	P067	fam.1.excl	5	0	0	5	type.excl by annotating model family
+2026-12-29	P067	fam.1.imp	1653	591	0	2244	type.imp by annotating model family
+2026-12-29	P067	iq.else	2	1	1	4	of iq.read: the ? belongs to another phrase
+2026-12-29	P067	iq.imp	2	3	1	6	of iq.read: imperatives used with a final ? (requests and suggestions)
+2026-12-29	P067	iq.read	13	11	6	30	imperatives (rule class imp) with a final ? of their own: all read
+2026-12-29	P067	iq.reclass	9	7	4	20	of iq.read: read as another class (Remember ...? equivocal, echo, auxiliary-less Want to ...?, why not + verb as constituent interrogative, mentions, fragments)
+2026-12-29	P067	mark.all.bang	292	410	67	769	all five types, own final mark bang
+2026-12-29	P067	mark.all.fin	75705	8165	6250	90120	all five types with a final mark of their own
+2026-12-29	P067	mark.all.none	11980	2556	1971	16507	all five types with no final mark of their own
+2026-12-29	P067	mark.all.q	1484	541	365	2390	all five types, own final mark q
+2026-12-29	P067	mark.all.stop	73929	7214	5818	86961	all five types, own final mark stop
+2026-12-29	P067	mark.basic.bang	1	2	0	3	type.basic whose own final mark is bang (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.basic.fin	645	336	157	1138	type.basic with a final mark of its own (. ? or !)
+2026-12-29	P067	mark.basic.none	27	24	17	68	type.basic whose own final mark is none (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.basic.notq	6	31	2	39	type.basic whose own final mark is . or ! (mark.basic.stop + mark.basic.bang)
+2026-12-29	P067	mark.basic.q	639	305	155	1099	type.basic whose own final mark is q (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.basic.stop	5	29	2	36	type.basic whose own final mark is stop (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.const.bang	2	1	0	3	type.const whose own final mark is bang (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.const.fin	809	193	156	1158	type.const with a final mark of its own (. ? or !)
+2026-12-29	P067	mark.const.none	42	16	20	78	type.const whose own final mark is none (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.const.notq	10	16	7	33	type.const whose own final mark is . or ! (mark.const.stop + mark.const.bang)
+2026-12-29	P067	mark.const.q	799	177	149	1125	type.const whose own final mark is q (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.const.stop	8	15	7	30	type.const whose own final mark is stop (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.decl.bang	238	371	50	659	type.decl whose own final mark is bang (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.decl.fin	71997	7046	5474	84517	type.decl with a final mark of its own (. ? or !)
+2026-12-29	P067	mark.decl.none	11094	2163	1742	14999	type.decl whose own final mark is none (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.decl.notq	71953	6990	5414	84357	type.decl whose own final mark is . or ! (mark.decl.stop + mark.decl.bang)
+2026-12-29	P067	mark.decl.q	44	56	60	160	type.decl whose own final mark is q (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.decl.stop	71715	6619	5364	83698	type.decl whose own final mark is stop (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.excl.bang	6	0	0	6	type.excl whose own final mark is bang (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.excl.fin	7	0	0	7	type.excl with a final mark of its own (. ? or !)
+2026-12-29	P067	mark.excl.none	3	0	1	4	type.excl whose own final mark is none (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.excl.notq	7	0	0	7	type.excl whose own final mark is . or ! (mark.excl.stop + mark.excl.bang)
+2026-12-29	P067	mark.excl.q	0	0	0	0	type.excl with own final mark q
+2026-12-29	P067	mark.excl.stop	1	0	0	1	type.excl whose own final mark is stop (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.imp.bang	45	36	17	98	type.imp whose own final mark is bang (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.imp.fin	2247	590	463	3300	type.imp with a final mark of its own (. ? or !)
+2026-12-29	P067	mark.imp.none	814	353	191	1358	type.imp whose own final mark is none (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.imp.notq	2245	587	462	3294	type.imp whose own final mark is . or ! (mark.imp.stop + mark.imp.bang)
+2026-12-29	P067	mark.imp.q	2	3	1	6	type.imp whose own final mark is q (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	mark.imp.stop	2200	551	445	3196	type.imp whose own final mark is stop (q ?, stop ., bang !, none: no final mark of its own: a comma, a later clause, a quotation, or nothing)
+2026-12-29	P067	out.comma	608	39	106	753	clauses set off from a preceding clause only by a comma (out.comma rule class: may be quotations, reported questions, or subordinate clauses), excluded
+2026-12-29	P067	out.embedded	142055	18575	12333	172963	clause units inside other clauses (subordinate), excluded
+2026-12-29	P067	out.heading	9	4	5	18	headings, titles and slogans read as such
+2026-12-29	P067	out.minor	11	5	3	19	minor constructions read: optative may, fixed subjunctives (Be that as it may, God forbid), verbless clauses (What a ...!, How ironic that ...)
+2026-12-29	P067	out.nonfin	351	79	63	493	non-finite clauses standing as main clauses (headings, captions, fragments), annotation count
+2026-12-29	P067	out.nonfin_supp	6291	247	442	6980	non-finite clauses in supplement function (not main clauses; excluded, not an outside row)
+2026-12-29	P067	out.notmain	45	5	6	56	clauses read as subordinate (inverted conditionals, mandative and concessive subjunctives, subordinate interrogatives quoted as names)
+2026-12-29	P067	out.open_ell	0	0	0	0	questions without an auxiliary before the subject or without a subject (Seen any shepherds ...?, Anyone know ...?, Want to ...?)
+2026-12-29	P067	out.other	46	9	14	69	unclassifiable: broken off, foreign, notation (p < 0.01), repetitions, equivocal readings
+2026-12-29	P067	out.rest	100	18	25	143	out.heading + out.notmain + out.other
+2026-12-29	P067	out.setaside	111	23	28	162	out.minor + out.open_ell + out.heading + out.notmain + out.other: clauses that reading set aside (minor constructions, questions without an auxiliary, headings, subordinate clauses, unclassifiable text)
+2026-12-29	P067	out.tag	19	2	12	33	interrogative tags and interrogative parentheticals (are you?, shall we say), §7; invariant tags read as tags
+2026-12-29	P067	out.thank	12	29	15	56	thank you / thank you for ... with no subject (rule class thank; 19 of 20 read were the formula)
+2026-12-29	P067	p066.copular	77	26	10	113	of p066.join: be between two NPs, function undecided (outside P066's 1,060)
+2026-12-29	P067	p066.elig	741	169	155	1065	of p066.join: P066's eligible clauses (its 1,060)
+2026-12-29	P067	p066.join	818	195	165	1178	constituent interrogatives joined from P066 (elig.* and x.copular)
+2026-12-29	P067	probe.added	1	1	1	3	probe hits read as a missed clause of one of the five types (no unit in the trees) and added to type.* and mark.*
+2026-12-29	P067	sel.all	556	0	0	556	type.all in the 487 construction-selected OANC trees
+2026-12-29	P067	sel.basic	9	0	0	9	type.basic in the 487 construction-selected OANC trees
+2026-12-29	P067	sel.const	5	0	0	5	type.const in the 487 construction-selected OANC trees
+2026-12-29	P067	sel.decl	529	0	0	529	type.decl in the 487 construction-selected OANC trees
+2026-12-29	P067	sel.imp	13	0	0	13	type.imp in the 487 construction-selected OANC trees
+2026-12-29	P067	src.EWT.all	0	10721	0	10721	type.all in EWT only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.EWT.basic	0	360	0	360	type.basic in EWT only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.EWT.const	0	209	0	209	type.const in EWT only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.EWT.decl	0	9209	0	9209	type.decl in EWT only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.EWT.excl	0	0	0	0	type.excl in EWT only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.EWT.imp	0	943	0	943	type.imp in EWT only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.all	0	0	8221	8221	type.all in GUM only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.basic	0	0	174	174	type.basic in GUM only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.const	0	0	176	176	type.const in GUM only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.decl	0	0	7216	7216	type.decl in GUM only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.excl	0	0	1	1	type.excl in GUM only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.GUM.imp	0	0	654	654	type.imp in GUM only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.all	87685	0	0	87685	type.all in OANC only (all five types clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.basic	672	0	0	672	type.basic in OANC only (basic interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.const	851	0	0	851	type.const in OANC only (constituent interrogative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.decl	83091	0	0	83091	type.decl in OANC only (declarative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.excl	10	0	0	10	type.excl in OANC only (exclamative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	src.OANC.imp	3061	0	0	3061	type.imp in OANC only (imperative clauses of main-clause status in that source), as a cell of its own for the source x clause type table (added for the four-probabilities retrofit; no recount)
+2026-12-29	P067	trees	77833	9243	6899	93975	trees in the cache (tb.trees())
+2026-12-29	P067	type.all	87685	10721	8221	106627	all five major types (sum of type.*)
+2026-12-29	P067	type.basic	672	360	174	1206	basic interrogative clauses of main-clause status (main, supplement, quoted; constituent interrogatives as joined from P066), after reading, plus probe hits read as missed
+2026-12-29	P067	type.const	851	209	176	1236	constituent interrogative clauses of main-clause status (main, supplement, quoted; constituent interrogatives as joined from P066), after reading, plus probe hits read as missed
+2026-12-29	P067	type.decl	83091	9209	7216	99516	declarative clauses of main-clause status (main, supplement, quoted; constituent interrogatives as joined from P066), after reading, plus probe hits read as missed
+2026-12-29	P067	type.excl	10	0	1	11	exclamative clauses of main-clause status (main, supplement, quoted; constituent interrogatives as joined from P066), after reading, plus probe hits read as missed
+2026-12-29	P067	type.imp	3061	943	654	4658	imperative clauses of main-clause status (main, supplement, quoted; constituent interrogatives as joined from P066), after reading, plus probe hits read as missed
+2026-12-29	P069	be.aux	102	43	26	171	be.prog + be.pass + be.beto
+2026-12-29	P069	be.beto	12	0	1	13	be before the subject, by use from the complement (annotation): beto
+2026-12-29	P069	be.cop	254	87	55	396	be before the subject, by use from the complement (annotation): cop
+2026-12-29	P069	be.cop_exist	286	110	62	458	be.cop + be.exist
+2026-12-29	P069	be.exist	32	23	7	62	be before the subject, by use from the complement (annotation): exist
+2026-12-29	P069	be.pass	34	3	5	42	be before the subject, by use from the complement (annotation): pass
+2026-12-29	P069	be.prog	56	40	20	116	be before the subject, by use from the complement (annotation): prog
+2026-12-29	P069	check.dohave.all.read.correct	26	21	12	59	of check.dohave.all.read.n, judged correct
+2026-12-29	P069	check.dohave.all.read.n	26	21	12	59	tokens of dohave.all.read read (checked.tsv)
+2026-12-29	P069	check.dohave.all.read.notcorrect	0	0	0	0	check.dohave.all.read.n less check.dohave.all.read.correct
+2026-12-29	P069	check.emb.inv.notsub.read.equiv	0	0	1	1	of check.emb.inv.notsub.read.n, judged equiv
+2026-12-29	P069	check.emb.inv.notsub.read.mainform	2	0	5	7	of check.emb.inv.notsub.read.n, judged mainform
+2026-12-29	P069	check.emb.inv.notsub.read.n	5	1	7	13	tokens of emb.inv.notsub.read read (checked.tsv)
+2026-12-29	P069	check.emb.inv.notsub.read.notcorrect	5	1	7	13	check.emb.inv.notsub.read.n less check.emb.inv.notsub.read.correct
+2026-12-29	P069	check.emb.inv.notsub.read.quote	3	1	1	5	of check.emb.inv.notsub.read.n, judged quote
+2026-12-29	P069	check.emb.inv.sub.read.correct	1	1	3	5	of check.emb.inv.sub.read.n, judged correct
+2026-12-29	P069	check.emb.inv.sub.read.n	1	1	3	5	tokens of emb.inv.sub.read read (checked.tsv)
+2026-12-29	P069	check.emb.inv.sub.read.notcorrect	0	0	0	0	check.emb.inv.sub.read.n less check.emb.inv.sub.read.correct
+2026-12-29	P069	check.emb.uninv.sample20.correct	14	2	1	17	of check.emb.uninv.sample20.n, judged correct
+2026-12-29	P069	check.emb.uninv.sample20.equivocal	3	0	0	3	of check.emb.uninv.sample20.n, judged equivocal
+2026-12-29	P069	check.emb.uninv.sample20.n	17	2	1	20	tokens of emb.uninv.sample20 read (checked.tsv)
+2026-12-29	P069	check.emb.uninv.sample20.notcorrect	3	0	0	3	check.emb.uninv.sample20.n less check.emb.uninv.sample20.correct
+2026-12-29	P069	check.v.be.all.sample20.correct	15	5	0	20	of check.v.be.all.sample20.n, judged correct
+2026-12-29	P069	check.v.be.all.sample20.n	15	5	0	20	tokens of v.be.all.sample20 read (checked.tsv)
+2026-12-29	P069	check.v.be.all.sample20.notcorrect	0	0	0	0	check.v.be.all.sample20.n less check.v.be.all.sample20.correct
+2026-12-29	P069	check.v.do.all.sample20.correct	9	6	4	19	of check.v.do.all.sample20.n, judged correct
+2026-12-29	P069	check.v.do.all.sample20.n	10	6	4	20	tokens of v.do.all.sample20 read (checked.tsv)
+2026-12-29	P069	check.v.do.all.sample20.not-eligible	1	0	0	1	of check.v.do.all.sample20.n, judged not-eligible
+2026-12-29	P069	check.v.do.all.sample20.notcorrect	1	0	0	1	check.v.do.all.sample20.n less check.v.do.all.sample20.correct
+2026-12-29	P069	check.v.havegot.all.read.correct	1	0	1	2	of check.v.havegot.all.read.n, judged correct
+2026-12-29	P069	check.v.havegot.all.read.n	1	0	1	2	tokens of v.havegot.all.read read (checked.tsv)
+2026-12-29	P069	check.v.havegot.all.read.notcorrect	0	0	0	0	check.v.havegot.all.read.n less check.v.havegot.all.read.correct
+2026-12-29	P069	check.v.modal.all.sample20.correct	12	6	2	20	of check.v.modal.all.sample20.n, judged correct
+2026-12-29	P069	check.v.modal.all.sample20.n	12	6	2	20	tokens of v.modal.all.sample20 read (checked.tsv)
+2026-12-29	P069	check.v.modal.all.sample20.notcorrect	0	0	0	0	check.v.modal.all.sample20.n less check.v.modal.all.sample20.correct
+2026-12-29	P069	check.v.noaux.all.read.correct	6	3	5	14	of check.v.noaux.all.read.n, judged correct
+2026-12-29	P069	check.v.noaux.all.read.n	6	3	5	14	tokens of v.noaux.all.read read (checked.tsv)
+2026-12-29	P069	check.v.noaux.all.read.notcorrect	0	0	0	0	check.v.noaux.all.read.n less check.v.noaux.all.read.correct
+2026-12-29	P069	check.v.perf.all.sample20.correct	11	5	3	19	of check.v.perf.all.sample20.n, judged correct
+2026-12-29	P069	check.v.perf.all.sample20.equivocal	0	1	0	1	of check.v.perf.all.sample20.n, judged equivocal
+2026-12-29	P069	check.v.perf.all.sample20.n	11	6	3	20	tokens of v.perf.all.sample20 read (checked.tsv)
+2026-12-29	P069	check.v.perf.all.sample20.notcorrect	0	1	0	1	check.v.perf.all.sample20.n less check.v.perf.all.sample20.correct
+2026-12-29	P069	check.v.posshave.all.read.correct	1	1	0	2	of check.v.posshave.all.read.n, judged correct
+2026-12-29	P069	check.v.posshave.all.read.n	1	1	0	2	tokens of v.posshave.all.read read (checked.tsv)
+2026-12-29	P069	check.v.posshave.all.read.notcorrect	0	0	0	0	check.v.posshave.all.read.n less check.v.posshave.all.read.correct
+2026-12-29	P069	check.v.uninv_aux.all.read.correct	0	2	0	2	of check.v.uninv_aux.all.read.n, judged correct
+2026-12-29	P069	check.v.uninv_aux.all.read.n	0	2	0	2	tokens of v.uninv_aux.all.read read (checked.tsv)
+2026-12-29	P069	check.v.uninv_aux.all.read.notcorrect	0	0	0	0	check.v.uninv_aux.all.read.n less check.v.uninv_aux.all.read.correct
+2026-12-29	P069	check.v.uninv_lex.all.read.correct	0	2	1	3	of check.v.uninv_lex.all.read.n, judged correct
+2026-12-29	P069	check.v.uninv_lex.all.read.n	0	2	1	3	tokens of v.uninv_lex.all.read read (checked.tsv)
+2026-12-29	P069	check.v.uninv_lex.all.read.notcorrect	0	0	0	0	check.v.uninv_lex.all.read.n less check.v.uninv_lex.all.read.correct
+2026-12-29	P069	dohave.all	26	21	12	59	supportive do + plain have, all read: dohave.stative + dohave.haveto
+2026-12-29	P069	dohave.haveto	3	3	0	6	supportive do + plain have, read: haveto
+2026-12-29	P069	dohave.stative	23	18	12	53	supportive do + plain have, read: stative
+2026-12-29	P069	emb.inv.annot	7	2	10	19	P066 out.embedded (final cell) annotated inverted, all read
+2026-12-29	P069	emb.inv.equiv	0	0	1	1	P066 out.embedded, annotated inverted, read: equiv (sub = subordinate interrogative with inversion; mainform = main-clause form after specifying be; quote = cited question or title; main = a main clause misfiled; equiv = undecided)
+2026-12-29	P069	emb.inv.mainform	2	0	5	7	P066 out.embedded, annotated inverted, read: mainform (sub = subordinate interrogative with inversion; mainform = main-clause form after specifying be; quote = cited question or title; main = a main clause misfiled; equiv = undecided)
+2026-12-29	P069	emb.inv.notsub	6	1	7	14	P066 out.embedded annotated inverted but read as not a subordinate interrogative with inversion
+2026-12-29	P069	emb.inv.quote	4	1	1	6	P066 out.embedded, annotated inverted, read: quote (sub = subordinate interrogative with inversion; mainform = main-clause form after specifying be; quote = cited question or title; main = a main clause misfiled; equiv = undecided)
+2026-12-29	P069	emb.inv.quote_equiv	4	1	2	7	emb.inv.quote + emb.inv.equiv: titles, cited questions, and undecided
+2026-12-29	P069	emb.inv.sub	1	1	3	5	P066 out.embedded, annotated inverted, read: sub (sub = subordinate interrogative with inversion; mainform = main-clause form after specifying be; quote = cited question or title; main = a main clause misfiled; equiv = undecided)
+2026-12-29	P069	emb.op	1278	250	222	1750	subordinate constituent interrogatives, finite, phrase not subject: emb.uninv + emb.inv.sub
+2026-12-29	P069	emb.uninv	1277	249	219	1745	P066 out.embedded, finite, phrase not subject, subject before the verb (annotation count)
+2026-12-29	P069	fam.2.do	180	50	132	362	v.do.all, trees drafted by the other model family
+2026-12-29	P069	fam.2.op	535	194	309	1038	op.all, trees drafted by the other model family
+2026-12-29	P069	fam.1.do	215	95	0	310	v.do.all, trees drafted by one of the two model families
+2026-12-29	P069	fam.1.op	712	303	0	1015	op.all, trees drafted by one of the two model families
+2026-12-29	P069	inv.all	1241	490	303	2034	inverted (an auxiliary before the subject), all
+2026-12-29	P069	inv.basic	666	357	170	1193	inverted (an auxiliary before the subject), basic
+2026-12-29	P069	inv.const	575	133	133	841	inverted (an auxiliary before the subject), const
+2026-12-29	P069	inv.lexaux.all	845	344	171	1360	inverted with an auxiliary other than do or possessive have: be + modal + perf + havegot
+2026-12-29	P069	lex.all	399	150	135	684	clauses with no auxiliary other than do: supportive do, possessive have alone, reduced with do understood, subject first with a lexical verb
+2026-12-29	P069	lex.all.basic	160	103	65	328	lex.all, basic
+2026-12-29	P069	lex.all.const	239	47	70	356	lex.all, const
+2026-12-29	P069	lex.do	395	145	132	672	lexical-only clauses: do
+2026-12-29	P069	lex.do.basic	157	100	63	320	lex.do, basic
+2026-12-29	P069	lex.do.const	238	45	69	352	lex.do, const
+2026-12-29	P069	lex.noaux_do	3	2	2	7	lexical-only clauses: noaux_do
+2026-12-29	P069	lex.notdo	4	5	3	12	lex.all less lex.do
+2026-12-29	P069	lex.posshave	1	1	0	2	lexical-only clauses: posshave
+2026-12-29	P069	lex.uninv_lex	0	2	1	3	lexical-only clauses: uninv_lex
+2026-12-29	P069	modal.can	111	74	26	211	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.could	39	22	6	67	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.dare	1	0	0	1	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.may	2	2	0	4	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.might	20	0	1	21	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.must	6	0	0	6	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.shall	2	1	1	4	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.should	68	23	10	101	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.will	72	16	7	95	modal before the subject, by lexeme (form)
+2026-12-29	P069	modal.would	88	27	19	134	modal before the subject, by lexeme (form)
+2026-12-29	P069	noaux.be	1	0	2	3	no auxiliary; understood auxiliary be by the verb form ([75])
+2026-12-29	P069	noaux.do	3	2	2	7	no auxiliary; understood auxiliary do by the verb form ([75])
+2026-12-29	P069	noaux.have	2	1	1	4	no auxiliary; understood auxiliary have by the verb form ([75])
+2026-12-29	P069	noinv.all	6	7	6	19	no auxiliary before the subject, all
+2026-12-29	P069	noinv.basic	6	3	4	13	no auxiliary before the subject, basic
+2026-12-29	P069	noinv.const	0	4	2	6	no auxiliary before the subject, const
+2026-12-29	P069	op.all	1247	497	309	2053	opportunity for inversion: op.basic + op.const
+2026-12-29	P069	op.basic	672	360	174	1206	opportunity: every basic interrogative
+2026-12-29	P069	op.const	575	137	135	847	opportunity: constituent interrogatives whose phrase is not the main-clause subject (finite, not how come, not in situ)
+2026-12-29	P069	out.all	276	72	41	389	univ.all less op.all
+2026-12-29	P069	out.copular	77	26	10	113	be between two NPs; subject undecided by the tests of §2.5 (P066 x.copular)
+2026-12-29	P069	out.howcome	3	0	0	3	how come (§2.3: no inversion)
+2026-12-29	P069	out.insitu	2	0	0	2	interrogative phrase in situ
+2026-12-29	P069	out.nonfin	31	14	10	55	non-finite constituent interrogatives (Why not ...?, How to ...; P067 52 + why not + verb 3)
+2026-12-29	P069	out.rest	36	14	10	60	out.nonfin + out.howcome + out.insitu
+2026-12-29	P069	out.subj	163	32	21	216	constituent interrogatives whose phrase is the main-clause subject (no inversion possible)
+2026-12-29	P069	poss.all	25	19	13	57	possessive have before the subject or after supportive do: poss.do + poss.havegot + poss.have
+2026-12-29	P069	poss.do	23	18	12	53	possessive (stative) have with supportive do
+2026-12-29	P069	poss.have	1	1	0	2	possessive have alone before the subject
+2026-12-29	P069	poss.havegot	1	0	1	2	possessive have got, have before the subject
+2026-12-29	P069	poss.noaux_do	1	0	0	1	reduced possessive question with plain have (Anyone have ...?)
+2026-12-29	P069	poss.noaux_got	1	0	1	2	reduced possessive question with got (Anybody got ...?)
+2026-12-29	P069	poss.notdo	2	1	1	4	poss.havegot + poss.have
+2026-12-29	P069	probe.auxfirst_q.comma	2	1	3	6	probe auxfirst_q: verdict comma
+2026-12-29	P069	probe.auxfirst_q.covered	5	0	0	5	probe auxfirst_q: verdict covered
+2026-12-29	P069	probe.auxfirst_q.fragment	0	0	2	2	probe auxfirst_q: verdict fragment
+2026-12-29	P069	probe.auxfirst_q.hits	719	298	170	1187	probe auxfirst_q: all hits (probe.py)
+2026-12-29	P069	probe.auxfirst_q.mainform	7	2	3	12	probe auxfirst_q: verdict mainform
+2026-12-29	P069	probe.auxfirst_q.missed	0	1	0	1	probe auxfirst_q: verdict missed
+2026-12-29	P069	probe.auxfirst_q.n	66	7	17	90	probe auxfirst_q: hits read
+2026-12-29	P069	probe.auxfirst_q.not_q	24	2	0	26	probe auxfirst_q: verdict not_q
+2026-12-29	P069	probe.auxfirst_q.outside	8	0	0	8	probe auxfirst_q: verdict outside
+2026-12-29	P069	probe.auxfirst_q.quote	5	0	0	5	probe auxfirst_q: verdict quote
+2026-12-29	P069	probe.auxfirst_q.tag	15	1	9	25	probe auxfirst_q: verdict tag
+2026-12-29	P069	probe.auxfirst_q.uncovered	66	7	17	90	probe auxfirst_q: hits not covered by a counted clause of the kind looked for
+2026-12-29	P069	probe.dofirst.hits	170	85	64	319	probe dofirst: all hits (probe.py)
+2026-12-29	P069	probe.dofirst.mainform	1	0	0	1	probe dofirst: verdict mainform
+2026-12-29	P069	probe.dofirst.n	10	0	2	12	probe dofirst: hits read
+2026-12-29	P069	probe.dofirst.not_q	4	0	0	4	probe dofirst: verdict not_q
+2026-12-29	P069	probe.dofirst.outside	1	0	0	1	probe dofirst: verdict outside
+2026-12-29	P069	probe.dofirst.quote	2	0	0	2	probe dofirst: verdict quote
+2026-12-29	P069	probe.dofirst.tag	2	0	2	4	probe dofirst: verdict tag
+2026-12-29	P069	probe.dofirst.uncovered	10	0	2	12	probe dofirst: hits not covered by a counted clause of the kind looked for
+2026-12-29	P069	probe.reduced.covered	1	1	1	3	probe reduced: verdict covered
+2026-12-29	P069	probe.reduced.decl	13	7	20	40	probe reduced: verdict decl
+2026-12-29	P069	probe.reduced.hits	38	29	57	124	probe reduced: all hits (probe.py)
+2026-12-29	P069	probe.reduced.n	31	22	47	100	probe reduced: hits read
+2026-12-29	P069	probe.reduced.not_q	14	4	24	42	probe reduced: verdict not_q
+2026-12-29	P069	probe.reduced.reduced_missed	1	0	1	2	probe reduced: verdict reduced_missed
+2026-12-29	P069	probe.reduced.remember	2	3	1	6	probe reduced: verdict remember
+2026-12-29	P069	probe.reduced.uncovered	32	27	53	112	probe reduced: hits not covered by a counted clause of the kind looked for
+2026-12-29	P069	probe.reduced.verbless	0	7	0	7	probe reduced: verdict verbless
+2026-12-29	P069	sel.do	1	0	0	1	v.do.all in the construction-selected trees
+2026-12-29	P069	sel.op	11	0	0	11	op.all in the 487 construction-selected OANC trees
+2026-12-29	P069	trees	77833	9243	6899	93975	trees in the cache (93,975: OANC 77,833, EWT 9,243, GUM 6,899)
+2026-12-29	P069	univ.all	1523	569	350	2442	P067's interrogative main clauses (type.basic + type.const)
+2026-12-29	P069	univ.basic	672	360	174	1206	P067 universe, final type basic (join: P067 type.basic)
+2026-12-29	P069	univ.const	851	209	176	1236	P067 universe, final type const (join: P067 type.const)
+2026-12-29	P069	v.be.all	388	153	88	629	be, all interrogatives in the opportunity
+2026-12-29	P069	v.be.basic	244	112	58	414	be, basic interrogatives in the opportunity
+2026-12-29	P069	v.be.const	144	41	30	215	be, constituent interrogatives in the opportunity
+2026-12-29	P069	v.do.all	395	145	132	672	supportive do, all interrogatives in the opportunity
+2026-12-29	P069	v.do.basic	157	100	63	320	supportive do, basic interrogatives in the opportunity
+2026-12-29	P069	v.do.const	238	45	69	352	supportive do, constituent interrogatives in the opportunity
+2026-12-29	P069	v.have.all	49	27	13	89	have before the subject: perf + havegot + posshave
+2026-12-29	P069	v.havegot.all	1	0	1	2	possessive have got, all interrogatives in the opportunity
+2026-12-29	P069	v.havegot.basic	0	0	1	1	possessive have got, basic interrogatives in the opportunity
+2026-12-29	P069	v.havegot.const	1	0	0	1	possessive have got, constituent interrogatives in the opportunity
+2026-12-29	P069	v.modal.all	409	165	70	644	a modal auxiliary, all interrogatives in the opportunity
+2026-12-29	P069	v.modal.basic	234	122	39	395	a modal auxiliary, basic interrogatives in the opportunity
+2026-12-29	P069	v.modal.const	175	43	31	249	a modal auxiliary, constituent interrogatives in the opportunity
+2026-12-29	P069	v.noaux.all	6	3	5	14	no auxiliary (reduced question, CGEL ch. 17 7.8.1 [75]), all interrogatives in the opportunity
+2026-12-29	P069	v.noaux.basic	6	3	4	13	no auxiliary (reduced question, CGEL ch. 17 7.8.1 [75]), basic interrogatives in the opportunity
+2026-12-29	P069	v.noaux.const	0	0	1	1	no auxiliary (reduced question, CGEL ch. 17 7.8.1 [75]), constituent interrogatives in the opportunity
+2026-12-29	P069	v.noinv.all	6	7	6	19	noaux + uninv_aux + uninv_lex
+2026-12-29	P069	v.otherhave.all	2	1	1	4	possessive have before the subject: havegot + posshave
+2026-12-29	P069	v.othernone.all	8	8	7	23	possessive have (with or without got) before the subject, or no auxiliary before it: v.otherhave.all + v.noinv.all
+2026-12-29	P069	v.perf.all	47	26	12	85	perfect have, all interrogatives in the opportunity
+2026-12-29	P069	v.perf.basic	31	22	9	62	perfect have, basic interrogatives in the opportunity
+2026-12-29	P069	v.perf.const	16	4	3	23	perfect have, constituent interrogatives in the opportunity
+2026-12-29	P069	v.posshave.all	1	1	0	2	possessive have without do or got, all interrogatives in the opportunity
+2026-12-29	P069	v.posshave.basic	0	1	0	1	possessive have without do or got, basic interrogatives in the opportunity
+2026-12-29	P069	v.posshave.const	1	0	0	1	possessive have without do or got, constituent interrogatives in the opportunity
+2026-12-29	P069	v.uninv.all	0	4	1	5	subject first: uninv_aux + uninv_lex
+2026-12-29	P069	v.uninv.basic	0	0	0	0	basic interrogatives with the subject first: v.uninv_lex.basic + v.uninv_aux.basic (no such cells: 0)
+2026-12-29	P069	v.uninv.const	0	4	1	5	subject first, constituent interrogatives in the opportunity: v.uninv_lex.const + v.uninv_aux.const (added for the four-probabilities retrofit; equals op.const less the other seven verb cells, and v.uninv.all less v.uninv.basic)
+2026-12-29	P069	v.uninv_aux.all	0	2	0	2	subject first, auxiliary after it, all interrogatives in the opportunity
+2026-12-29	P069	v.uninv_aux.const	0	2	0	2	subject first, auxiliary after it, constituent interrogatives in the opportunity
+2026-12-29	P069	v.uninv_lex.all	0	2	1	3	subject first, lexical verb only, all interrogatives in the opportunity
+2026-12-29	P069	v.uninv_lex.const	0	2	1	3	subject first, lexical verb only, constituent interrogatives in the opportunity

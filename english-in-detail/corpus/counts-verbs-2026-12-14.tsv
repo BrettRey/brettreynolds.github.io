@@ -39,9 +39,9 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P011	check.form.gerpart.correct	15	3	0	18	tokens of form.gerpart judged correct on reading
 2026-12-14	P011	check.form.gerpart.equivocal	2	0	0	2	tokens of form.gerpart judged equivocal on reading
 2026-12-14	P011	check.form.gerpart.read	17	3	0	20	tokens of form.gerpart read against their sentence (first 20 by hash rank sha256(P011:cell:tree_id:idx))
-2026-12-14	P011	check.form.irrealis.code.irrealis	123	6	7	136	tokens of form.irrealis given reading code 'irrealis'
-2026-12-14	P011	check.form.irrealis.correct	123	6	7	136	tokens of form.irrealis judged correct on reading
-2026-12-14	P011	check.form.irrealis.read	123	6	7	136	tokens of form.irrealis read against their sentence (every token)
+2026-12-14	P011	check.form.irrealis.code.irrealis	124	6	7	137	tokens of form.irrealis given reading code 'irrealis'
+2026-12-14	P011	check.form.irrealis.correct	124	6	7	137	tokens of form.irrealis judged correct on reading
+2026-12-14	P011	check.form.irrealis.read	124	6	7	137	tokens of form.irrealis read against their sentence (every token)
 2026-12-14	P011	check.form.mdother.code.misspelling	1	1	0	2	tokens of form.mdother given reading code 'misspelling'
 2026-12-14	P011	check.form.mdother.code.ok	16	0	2	18	tokens of form.mdother given reading code 'ok'
 2026-12-14	P011	check.form.mdother.correct	16	0	2	18	tokens of form.mdother judged correct on reading
@@ -174,14 +174,14 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P011	fam.2	19085	1340	3292	23717	third-person singular present (xpos VBZ) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	118600	11340	23244	153184	verb words with a form in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	9788	853	2047	12688	gerund-participle (xpos VBG; includes gonna) in trees drafted by a fam.2 model
-2026-12-14	P011	fam.2	52	2	7	61	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	53	2	7	62	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	37	5	3	45	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	4639	615	1019	6273	present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	2775	381	579	3735	preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	20174	928	2259	23361	past participle (xpos VBN) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	21005	2909	5117	29031	plain form (xpos VB) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	13470	1494	3267	18231	plain present (xpos VBP), less am and 'm in trees drafted by a fam.2 model
-2026-12-14	P011	fam.2	17918	1652	3573	23143	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv in trees drafted by a fam.2 model
+2026-12-14	P011	fam.2	17917	1652	3573	23142	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	9505	996	1856	12357	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta) in trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	474	17	48	539	past participle heading the complement of a preposition (as stated, when asked, with X removed, than expected); trees drafted by a fam.2 model
 2026-12-14	P011	fam.2	137	15	14	166	past participle heading the complement of another lexical verb (had it fixed, found it abandoned, want it done); trees drafted by a fam.2 model
@@ -244,19 +244,19 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P011	form.gerpart	21574	2626	2047	26247	gerund-participle (xpos VBG; includes gonna)
 2026-12-14	P011	form.gerpart.aux	875	131	141	1147	gerund-participle (xpos VBG; includes gonna); auxiliary (V_aux)
 2026-12-14	P011	form.gerpart.lex	20699	2495	1906	25100	gerund-participle (xpos VBG; includes gonna); lexical verb (V)
-2026-12-14	P011	form.irrealis	123	6	7	136	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound
-2026-12-14	P011	form.irrealis.aux	123	6	7	136	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound; auxiliary (V_aux)
+2026-12-14	P011	form.irrealis	124	6	7	137	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound
+2026-12-14	P011	form.irrealis.aux	124	6	7	137	irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by reading (irrealis_were.tsv; P020 readings plus the verifier's census of every were by subject); a lower bound; auxiliary (V_aux)
 2026-12-14	P011	form.irrealis.basis.P020_equivocal_subject_singular	3	0	1	4	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_fixed_asitwere	6	1	0	7	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_inverted_inv	13	1	0	14	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_open_asif	1	0	1	2	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_open_cond	2	0	0	2	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_remote_asif	14	0	3	17	irrealis were by basis of the reading (irrealis_were.tsv)
-2026-12-14	P011	form.irrealis.basis.P020_remote_cond	78	3	2	83	irrealis were by basis of the reading (irrealis_were.tsv)
+2026-12-14	P011	form.irrealis.basis.P020_remote_cond	79	3	2	84	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_remote_suppose	2	0	0	2	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.P020_remote_wish	1	0	0	1	irrealis were by basis of the reading (irrealis_were.tsv)
 2026-12-14	P011	form.irrealis.basis.verifier_census	3	1	0	4	irrealis were by basis of the reading (irrealis_were.tsv)
-2026-12-14	P011	form.irrealis.in_5_2	115	5	6	126	irrealis were tokens counted in the verbs.md §5.2 passage: 84 in remote conditionals and wish complements, 19 as if/as though, 2 suppose, 14 inverted conditionals, 7 as it were
+2026-12-14	P011	form.irrealis.in_5_2	116	5	6	127	irrealis were tokens counted in the verbs.md §5.2 passage: 85 in remote conditionals and wish complements, 19 as if/as though, 2 suppose, 14 inverted conditionals, 7 as it were
 2026-12-14	P011	form.irrealis.set_aside_in_5_2	5	0	1	6	irrealis were tokens with a singular subject that §5.2 leaves out of its totals: 2 open conditionals, 3 undecidable between open and remote, 1 defective as-if sentence
 2026-12-14	P011	form.mdother	78	9	3	90	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags
 2026-12-14	P011	form.mdother.aux	78	9	3	90	tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags; auxiliary (V_aux)
@@ -274,8 +274,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P011	form.plainpres	29698	4220	3267	37185	plain present (xpos VBP), less am and 'm
 2026-12-14	P011	form.plainpres.aux	14318	2039	1481	17838	plain present (xpos VBP), less am and 'm; auxiliary (V_aux)
 2026-12-14	P011	form.plainpres.lex	15380	2181	1786	19347	plain present (xpos VBP), less am and 'm; lexical verb (V)
-2026-12-14	P011	form.pret	39321	4757	3573	47651	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
-2026-12-14	P011	form.pret.aux	16725	1787	1347	19859	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv; auxiliary (V_aux)
+2026-12-14	P011	form.pret	39320	4757	3573	47650	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
+2026-12-14	P011	form.pret.aux	16724	1787	1347	19858	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv; auxiliary (V_aux)
 2026-12-14	P011	form.pret.lex	22596	2970	2226	27792	preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv; lexical verb (V)
 2026-12-14	P011	form.to	21264	2859	1856	25979	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta)
 2026-12-14	P011	form.to.aux	21264	2859	1856	25979	to form: auxiliary to (lemma to, no xpos; includes the na/ta of gon-na, got-ta); auxiliary (V_aux)
@@ -436,8 +436,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P013	p011.form.3sg	43448	3906	3292	50646	P011 counts.tsv cell form.3sg (verbs.md §1.1 table): third-person singular present (xpos VBZ)
 2026-12-14	P013	p011.form.mdpres	10581	1774	1019	13374	P011 counts.tsv cell form.mdpres (verbs.md §1.1 table): present of a central modal by word (can, may, shall, will, must and their contracted and negative forms; book §2.3)
 2026-12-14	P013	p011.form.mdpret	6436	1090	579	8105	P011 counts.tsv cell form.mdpret (verbs.md §1.1 table): preterite of a central modal by word (could, might, should, would, 'd and negative forms; book §2.3)
-2026-12-14	P013	p011.form.pret	39321	4757	3573	47651	P011 counts.tsv cell form.pret (verbs.md §1.1 table): preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
-2026-12-14	P013	p011.form.irrealis	123	6	7	136	P011 counts.tsv cell form.irrealis (verbs.md §1.1 table): irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by readin
+2026-12-14	P013	p011.form.pret	39320	4757	3573	47650	P011 counts.tsv cell form.pret (verbs.md §1.1 table): preterite (xpos VBD), less the irrealis were tokens of irrealis_were.tsv
+2026-12-14	P013	p011.form.irrealis	124	6	7	137	P011 counts.tsv cell form.irrealis (verbs.md §1.1 table): irrealis were: were (xpos VBD) with I or a third-person singular subject in a remote or extended irrealis use, by readin
 2026-12-14	P013	p011.form.mdother	78	9	3	90	P011 counts.tsv cell form.mdother (verbs.md §1.1 table): tagged MD but not a central modal: ought 39, need/needn't 36, dare 3, better 6, and 6 misspellings or mis-tags
 2026-12-14	P013	base.primary	130036	16144	11965	158145	verb words in a primary form (P011 rows plain present, am, third-person singular present, present and preterite of a central modal, preterite, irrealis were, other words tagged as modals); the base for the modal share
 2026-12-14	P013	join.will.p018	3456	922	360	4738	P018 hits.tsv tokens in its will.* cells (choice universe plus ellipsis and adjunct-clause exclusions)
@@ -706,7 +706,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P018	fam.1	44	42	0	86	form.goingto in trees drafted by the fam.1 family
 2026-12-14	P018	person.auto.goingto.3	46	31	22	99	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
 2026-12-14	P018	person.auto.will.2	641	144	56	841	form.will by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
-2026-12-14	P018	out.goingto.motion	38	22	8	68	going to + destination (motion use: PP, stranded to, NP or AdvP complement); outside the totals
+2026-12-14	P018	out.goingto.motion	38	22	8	68	going to + destination (motion use: PP, stranded to, NP or AdvP complement), 67 tokens, and 1 in the road name Going to the Sun Road; outside the totals
 2026-12-14	P018	person.auto.goingto.1	27	21	25	73	form.goingto by the person of the subject as computed from the trees (p018lib.person_of); none = no subject found
 2026-12-14	P018	out.goingto.preterite	18	16	5	39	was/were going to + clause (future in the past); outside the totals
 2026-12-14	P018	form.will.wont	87	41	13	141	will spelt won't or wont
@@ -823,7 +823,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P018	readout.goingto.motion.X	38	22	8	68	out.goingto.motion tokens read with time X
 2026-12-14	P018	probe.recover	1	0	1	2	modal will found by the label-free probe with no verb form in the trees; added to form.will
 2026-12-14	P018	probe.excluded	75	5	15	95	probe hits that are not modal will or shall: noun will, names (Will Rogers, Tsim Sha Tsui), wont 'habit', a typo for while, German will
-2026-12-14	P018	est.will.pt	2846	798	276	3920	estimated future-time uses of will: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
+2026-12-14	P018	est.will.pt	2846	798	277	3921	estimated future-time uses of will: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
 2026-12-14	P018	est.will.lo	2553	727	245	3525	estimated future-time uses of will: lower bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
 2026-12-14	P018	est.will.hi	3240	863	312	4415	estimated future-time uses of will: upper bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
 2026-12-14	P018	est.shall.pt	42	10	12	64	estimated future-time uses of shall: point (exact: every shall token read)
@@ -835,7 +835,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P018	est.gonna.pt	3	2	56	61	estimated future-time uses of gonna: point = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
 2026-12-14	P018	est.gonna.lo	2	2	45	49	estimated future-time uses of gonna: lower bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
 2026-12-14	P018	est.gonna.hi	3	2	59	64	estimated future-time uses of gonna: upper bound = form count x share read as future (pt); x Wilson 95% lower bound of future (lo); x Wilson upper bound of future + undecided (hi); will by source, going to and gonna from the pooled sample, be-less going to tokens counted as read
-2026-12-14	P018	est.all.pt	2967	869	401	4237	estimated future-time uses of the four forms (sum of point estimates)
+2026-12-14	P018	est.all.pt	2967	869	402	4238	estimated future-time uses of the four forms (sum of point estimates)
 2026-12-14	P018	den.will.lo	2678	801	376	3855	denominator for the lowest share of will: its lower bound plus the others' upper bounds
 2026-12-14	P018	den.will.hi	3345	923	415	4683	denominator for the highest share of will: its upper bound plus the others' lower bounds
 2026-12-14	P018	den.shall.lo	3365	937	443	4745	denominator for the lowest share of shall: its lower bound plus the others' upper bounds
@@ -878,8 +878,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P018	clause.int.all4	83	19	24	126	form.all4 in an interrogative clause, by rule, after reading (sum of clause.int.<form> over the four forms)
 2026-12-14	P018	est.all.lo	2658	787	348	3793	estimated future-time uses of the four forms, lower bound (sum of est.<form>.lo)
 2026-12-14	P018	est.all.hi	3365	937	443	4745	estimated future-time uses of the four forms, upper bound (sum of est.<form>.hi)
-2026-12-14	P020	cond_were	78	3	2	83	were(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
-2026-12-14	P020	cond_was	5	3	1	9	was(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
+2026-12-14	P020	cond_were	79	3	2	84	were(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
+2026-12-14	P020	cond_was	6	3	1	10	was(n't) with a 1st/3rd-person singular subject in a remote cond construction, by reading
 2026-12-14	P020	wish_were	1	0	0	1	were(n't) with a 1st/3rd-person singular subject in a remote wish construction, by reading
 2026-12-14	P020	wish_was	1	2	0	3	was(n't) with a 1st/3rd-person singular subject in a remote wish construction, by reading
 2026-12-14	P020	rather_were	0	0	0	0	were(n't) with a 1st/3rd-person singular subject in a remote rather construction, by reading
@@ -890,7 +890,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	asif_was	1	2	2	5	was(n't) with a 1st/3rd-person singular subject in a remote asif construction, by reading
 2026-12-14	P020	like_were	0	0	0	0	were(n't) with a 1st/3rd-person singular subject in a remote like construction, by reading
 2026-12-14	P020	like_was	0	5	0	5	was(n't) with a 1st/3rd-person singular subject in a remote like construction, by reading
-2026-12-14	P020	cond_opportunity	83	6	3	92	remote cond tokens with a 1st/3rd-person singular subject (were + was)
+2026-12-14	P020	cond_opportunity	85	6	3	94	remote cond tokens with a 1st/3rd-person singular subject (were + was)
 2026-12-14	P020	wish_opportunity	2	2	0	4	remote wish tokens with a 1st/3rd-person singular subject (were + was)
 2026-12-14	P020	rather_opportunity	0	0	0	0	remote rather tokens with a 1st/3rd-person singular subject (were + was)
 2026-12-14	P020	suppose_opportunity	3	0	0	3	remote suppose tokens with a 1st/3rd-person singular subject (were + was)
@@ -899,8 +899,8 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	asif_opportunity	15	2	5	22	remote as if/as though tokens with a 1st/3rd-person singular subject
 2026-12-14	P020	asifall_was	5	2	2	9	was: every readable as if/as though clause with a 1st/3rd-person singular subject (remote, open/evidential, or undecidable between the two), counted as potentially remote
 2026-12-14	P020	asifall_opportunity	20	2	6	28	every readable as if/as though clause with a 1st/3rd-person singular subject (were + was); leaves out 1 defective sentence (d65db9) and plural or you subjects
-2026-12-14	P020	core_was	6	5	1	12	was: remote conditionals (if, what if, if only, unless), wish and would rather combined
-2026-12-14	P020	core_opportunity	85	8	3	96	remote conditionals, wish and would rather: tokens with a 1st/3rd-person singular subject
+2026-12-14	P020	core_was	7	5	1	13	was: remote conditionals (if, what if, if only, unless), wish and would rather combined
+2026-12-14	P020	core_opportunity	87	8	3	98	remote conditionals, wish and would rather: tokens with a 1st/3rd-person singular subject
 2026-12-14	P020	core_was_fam.1	4	3	0	7	core was in trees drafted by a fam.1 model
 2026-12-14	P020	core_opportunity_fam.1	49	4	0	53	core opportunity in trees drafted by a fam.1 model
 2026-12-14	P020	core_was_subj_I	0	3	1	4	core was with subject I (there = existential there with a singular displaced subject)
@@ -914,7 +914,7 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	inv_was_read	27	5	1	33	inverted was tokens the labels reached (Prenucleus be), all read: none is a conditional
 2026-12-14	P020	like_opportunity	0	5	0	5	counterfactual like-clauses with a 1st/3rd-person singular subject (outside the count)
 2026-12-14	P020	beto_was	0	1	0	1	was + to-infinitival (quasi-modal be) in the core constructions
-2026-12-14	P020	core_were	79	3	2	84	were: remote conditionals (if, what if, if only, unless), wish and would rather combined
+2026-12-14	P020	core_were	80	3	2	85	were: remote conditionals (if, what if, if only, unless), wish and would rather combined
 2026-12-14	P020	core_were_fam.1	45	1	0	46	core were in trees drafted by a fam.1 model
 2026-12-14	P020	beto_were	10	1	0	11	were + to-infinitival (quasi-modal be) in the core constructions
 2026-12-14	P020	core_were_subj_he/she/it	15	2	2	19	core were with subject he/she/it (there = existential there with a singular displaced subject)
@@ -925,21 +925,21 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	excl_fixed_were	6	1	0	7	were tokens excluded as fixed, by reading
 2026-12-14	P020	pronwere_fixed_asitwere	6	1	0	7	I/he/she/it + were(n't), read as fixed in group asitwere
 2026-12-14	P020	excl_inverted_were	13	1	0	14	were tokens excluded as inverted, by reading
-2026-12-14	P020	excl_equivocal_was	5	1	1	7	was tokens excluded as equivocal, by reading
-2026-12-14	P020	corex_equivocal_was	4	1	0	5	was tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
+2026-12-14	P020	excl_equivocal_was	4	1	1	6	was tokens excluded as equivocal, by reading
+2026-12-14	P020	corex_equivocal_was	3	1	0	4	was tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
 2026-12-14	P020	asif_were_pastmatrix	1	0	1	2	remote as if/as though were with a past matrix or comparison time
 2026-12-14	P020	asifall_were	15	0	4	19	were: every readable as if/as though clause with a 1st/3rd-person singular subject (remote, open/evidential, or undecidable between the two), counted as potentially remote
 2026-12-14	P020	pronwere_asifall	10	0	2	12	I/he/she/it + were in any readable as if/as though clause
 2026-12-14	P020	pronwere_remote_asif	9	0	2	11	I/he/she/it + were(n't), read as remote in group asif
-2026-12-14	P020	excl_equivocal_were	12	0	1	13	were tokens excluded as equivocal, by reading
-2026-12-14	P020	core_were_fam.2	34	2	2	38	core were in trees drafted by a fam.2 model
-2026-12-14	P020	core_opportunity_fam.2	36	4	3	43	core opportunity in trees drafted by a fam.2 model
-2026-12-14	P020	core_was_fam.2	2	2	1	5	core was in trees drafted by a fam.2 model
+2026-12-14	P020	excl_equivocal_were	11	0	1	12	were tokens excluded as equivocal, by reading
+2026-12-14	P020	core_were_fam.2	35	2	2	39	core were in trees drafted by a fam.2 model
+2026-12-14	P020	core_opportunity_fam.2	38	4	3	45	core opportunity in trees drafted by a fam.2 model
+2026-12-14	P020	core_was_fam.2	3	2	1	6	core was in trees drafted by a fam.2 model
 2026-12-14	P020	core_was_subj_there	0	1	0	1	core was with subject there (there = existential there with a singular displaced subject)
 2026-12-14	P020	core_opportunity_subj_there	11	1	0	12	core opportunity with subject there
 2026-12-14	P020	asif_were_nonpastmatrix	13	0	2	15	remote as if/as though were with a nonpast matrix or comparison time
-2026-12-14	P020	core_was_subj_other	4	1	0	5	core was with subject other (there = existential there with a singular displaced subject)
-2026-12-14	P020	core_opportunity_subj_other	52	1	0	53	core opportunity with subject other
+2026-12-14	P020	core_was_subj_other	5	1	0	6	core was with subject other (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_opportunity_subj_other	54	1	0	55	core opportunity with subject other
 2026-12-14	P020	ifIyou_were	1	1	0	2	'if I were you'
 2026-12-14	P020	core_were_subj_I	5	1	0	6	core were with subject I (there = existential there with a singular displaced subject)
 2026-12-14	P020	excl_open_were	3	0	1	4	were tokens excluded as open, by reading
@@ -947,16 +947,16 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	excl_interrog_was	12	7	1	20	was tokens excluded as interrog, by reading
 2026-12-14	P020	corex_interrog_was	12	7	1	20	was tokens in the headline constructions (conditional, wish, rather) excluded as interrog
 2026-12-14	P020	core_were_subj_there	11	0	0	11	core were with subject there (there = existential there with a singular displaced subject)
-2026-12-14	P020	core_were_subj_other	48	0	0	48	core were with subject other (there = existential there with a singular displaced subject)
+2026-12-14	P020	core_were_subj_other	49	0	0	49	core were with subject other (there = existential there with a singular displaced subject)
 2026-12-14	P020	pronwere_open_asif	1	0	0	1	I/he/she/it + were(n't), read as open in group asif
-2026-12-14	P020	corex_equivocal_were	11	0	0	11	were tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
+2026-12-14	P020	corex_equivocal_were	10	0	0	10	were tokens in the headline constructions (conditional, wish, rather) excluded as equivocal
 2026-12-14	P020	pronwere_notsg_-	8	2	0	10	I/he/she/it + were(n't), read as notsg in group cond
 2026-12-14	P020	pronwere_equivocal_cond	1	0	0	1	I/he/she/it + were(n't), read as equivocal in group cond
 2026-12-14	P020	core_was_subj_he/she/it	2	0	0	2	core was with subject he/she/it (there = existential there with a singular displaced subject)
 2026-12-14	P020	corex_open_were	2	0	0	2	were tokens in the headline constructions (conditional, wish, rather) excluded as open
 2026-12-14	P020	pronwere_open_cond	1	0	0	1	I/he/she/it + were(n't), read as open in group cond
 2026-12-14	P020	pronwere_remote_wish	1	0	0	1	I/he/she/it + were(n't), read as remote in group wish
-2026-12-14	P020	probe_only_hits	184	39	32	255	surface-probe hits that are not annotation candidates (all read): was/were within 80 characters after if, unless, as though, wish, rather, sooner, suppose, supposing, imagine, like, lest, high/about time or it's time; I/he/she/it + were; there + were + a/an/one/no/...; inverted were before a pronoun or capitalised word. probe_long.py adds 80-250 characters (probe_long.tsv). None eligible
+2026-12-14	P020	probe_only_hits	184	39	32	255	surface-probe hits that are not annotation candidates (all read): was/were within 80 characters after if, unless, as though, wish, rather, sooner, suppose, supposing, imagine, like, lest, high/about time or it's time; I/he/she/it + were; there + were + a/an/one/no/...; inverted were before a pronoun or capitalized word. probe_long.py adds 80-250 characters (probe_long.tsv). None eligible
 2026-12-14	P020	excl_notctx_?	0	1	0	1	? tokens excluded as notctx, by reading
 2026-12-14	P020	excl_notctx_were	6	0	0	6	were tokens excluded as notctx, by reading
 2026-12-14	P020	excl_time_was	1	0	0	1	was tokens excluded as time, by reading
@@ -966,5 +966,5 @@ snapshot	pattern	cell	OANC	EWT	GUM	total	definition
 2026-12-14	P020	pronwere_other	12	0	2	14	pronoun + were outside remote conditionals, wish/would rather complements and as it were
 2026-12-14	P020	pronwere_notremote	2	0	0	2	pronoun + were outside remote conditionals, wish complements, as it were and as if/as though clauses
 2026-12-14	P020	corex_open	44	6	4	54	if-clauses and wish complements with a past-time or backshifted preterite (not remote); the were ones (corex_open_were) are extended uses, Huddleston 2002 ch. 3 §1.7 [33]
-2026-12-14	P020	corex_equivocal	15	1	0	16	if-clauses with the remote or open reading undecidable, or a subject that allows either agreement (or-coordination such as he or she, the number of, -ics nouns, a name resumed by plural they)
+2026-12-14	P020	corex_equivocal	13	1	0	14	if-clauses with the remote or open reading undecidable, or a subject that allows either agreement (the number of, -ics nouns, a name resumed by plural they)
 2026-12-14	P020	trees	77833	9243	6899	93975	trees in the bank (margin, counts/patterns/margins/trees.tsv)

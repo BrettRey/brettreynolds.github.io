@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="site-theme.js"></script><link rel="stylesheet" href="reader-theme.css"><link rel="stylesheet" href="fonts.css"><style>
+
+
+:root{--serif:"EB Garamond",Garamond,Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Inconsolata,Menlo,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px/1.42 var(--serif);font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.frame{max-width:1180px;margin:auto;padding:40px 38px 80px;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,800px);gap:clamp(32px,5vw,72px)}
+main{min-width:0}
+.section-citation{margin:0 0 1.2rem;color:var(--sub);font:.9rem/1.45 var(--sans)}
+.section-citation summary{cursor:pointer;color:var(--accent)}
+.section-citation textarea{display:block;width:100%;padding:.4rem;margin:.35rem 0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.section-citation button{font:inherit}
+.skip-to-chapter{position:fixed;top:.6rem;left:.6rem;z-index:30;transform:translateY(-160%);padding:.45rem .8rem;background:var(--paper);border:2px solid var(--accent);border-radius:4px;font:1rem var(--sans)}
+.skip-to-chapter:focus{transform:none}
+.tree-text-alternative{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.book-title{margin:0 0 .4em;font:small-caps .87em/1.3 var(--serif);letter-spacing:.025em;color:var(--sub)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,65px);letter-spacing:-.035em;margin:0 0 .45em}
+h2{position:relative;font-size:1.48em;letter-spacing:.025em;margin:1.05em 0 .42em;font-variant-caps:small-caps}
+h3{font-size:1.18em;letter-spacing:.018em;margin:1.2em 0 .35em;font-variant-caps:small-caps}
+h4{font-size:1.03em;margin:1em 0 .25em}
+h2 .secno{position:absolute;right:100%;padding-right:.6em;white-space:nowrap;font-variant-numeric:lining-nums}
+h2 em,h3 em,h4 em,.mention,.olang{font-style:italic;font-variant-caps:normal;letter-spacing:normal}
+.term,main p>strong{font-variant-caps:small-caps;font-weight:400}
+.ipa{font-family:"Charis SIL",var(--serif)}
+.judgement{font-size:.75em;vertical-align:super;font-style:normal}
+.judgement.star{font-family:var(--serif);font-size:1.7em;line-height:0;vertical-align:-.315em;font-feature-settings:"sups" 1}
+.gap{display:inline-block;inline-size:1.5em;border-bottom:.4pt solid;vertical-align:baseline;line-height:0}
+q{quotes:"“" "”" "‘" "’"}
+p{margin:.72em 0}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:.07em}
+.ref{text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+button,summary,a{touch-action:manipulation}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.side{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto;align-self:start;border-top:2px solid var(--accent);padding-top:.85em}
+.nav-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4em;margin-bottom:.7em}
+.navtitle{font:600 .77em var(--sans);color:var(--sub);margin:0}
+.side ol,.printnav ol{list-style:none;padding:0;margin:0}
+.side li{margin:0}
+.side a{display:block;padding:.38em .25em .38em 0;font:.78em/1.3 var(--sans);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side .book-contents{font-weight:600;padding-top:0;margin-bottom:.6em}
+.side .has-subsections{position:relative}
+.side .has-subsections>a{padding-right:1.5em}
+.side .has-subsections summary{position:absolute;top:0;right:0;width:1.35em;padding:.28em 0;cursor:pointer;color:var(--accent);text-align:center}
+.side .subsections{columns:1;margin-left:.55em;padding-left:.55em;border-left:1px solid var(--line)}
+.side .subsections a{font-size:.72em}
+.side .subsections .subentry{margin-left:.65em}
+#toggle-all{font:normal .77em var(--sans);color:var(--accent);border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.55em .8em;margin:.85em 0 .4em;cursor:pointer}
+.printnav{display:none}
+.example{margin:.88em 0;border:1px solid var(--line);border-radius:4px;background:var(--paper);scroll-margin-top:15px}
+.example summary{display:flex;align-items:baseline;gap:.65em;cursor:pointer;padding:.5em .72em;list-style:none}
+.example summary::-webkit-details-marker{display:none}
+.example summary::after{content:"Tree  +";font:.69em var(--sans);white-space:nowrap;align-self:center;color:var(--accent);margin-left:auto}
+.example[open] summary::after{content:"Tree  −"}
+.ex-num{font:normal .85em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.example-alias{position:absolute}
+.ex-sentence{font-weight:400;line-height:1.27}
+.example:has(.relative-link-track) summary{display:grid;grid-template-columns:1fr auto;gap:0 .65em}
+.example:has(.relative-link-track) summary::after{grid-area:1/2}
+.ex-sentence:has(.relative-link-track){grid-area:2/1/3/-1;min-width:0;overflow-x:auto}
+.relative-link-track{display:inline-block;position:relative;white-space:nowrap;padding:.65em .12em .8em}
+.relative-link-track svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relative-link-track path{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.relative-link-track .possessed-link{stroke:var(--sub);stroke-dasharray:3 3}
+.relative-context{display:block;margin-bottom:1.1em}
+.relative-possessed{text-decoration:underline dotted;text-underline-offset:.14em}
+.relative-antecedent,.relative-word{background:var(--pressed)}
+@media(max-width:470px){.relative-link-track{font-size:.93em}}
+.u1,.u2{text-decoration-line:underline;text-decoration-thickness:.05em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.u2{text-decoration-style:double}
+.valency-table :is(.u1,.u2){white-space:nowrap}
+.constituent-bracket{font-style:normal}
+pre{background:var(--wash);margin:0;padding:.8em .95em;color:var(--ink);font:15px/1.26 var(--mono);overflow-x:auto;tab-size:4;font-variant-ligatures:none;white-space:pre}
+pre code{font:inherit;white-space:inherit}
+.diagram-tools,.diagram-scroll{display:none}
+.has-diagram[data-mode] .diagram-tools{display:flex;gap:4px;align-items:center;padding:7px 12px;background:var(--tools)}
+.diagram-tools button{font:12px var(--sans);background:transparent;border:1px solid transparent;border-radius:3px;color:var(--sub);padding:4px 10px;cursor:pointer}
+.diagram-tools button[aria-pressed=true]{color:var(--accent);border-color:var(--pressed-line);background:var(--pressed)}
+.has-diagram[data-mode=diagram]>.diagram-scroll{display:block;overflow-x:auto;padding:4px 8px 9px;border-top:1px solid var(--line)}
+.has-diagram[data-mode=diagram]>pre{display:none}
+.diagram-scroll svg{display:block;margin:0 auto;max-width:none;background:var(--paper)}
+.diagram-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.diagram-scroll .branch{stroke:var(--branch);stroke-width:1.25;fill:none}
+.diagram-scroll .terminal-branch{stroke:var(--terminal);stroke-width:1;fill:none}
+.diagram-scroll text{text-anchor:middle;fill:var(--ink)}
+.diagram-scroll .category{font:400 20px var(--serif)}
+.diagram-scroll .relation{font:14px var(--sans);fill:var(--ink)}
+.diagram-scroll .word{font:italic 22px var(--serif)}
+.diagram-scroll .lex{font:14px var(--serif);fill:var(--sub)}
+.example[open] summary{border-bottom:1px solid var(--line)}
+@media screen{
+ .tree-comparison{container-type:inline-size;display:flex;flex-wrap:wrap;gap:.55em;margin:.88em 0;align-items:flex-start}
+ .tree-comparison>.example{flex:1 1 100%;min-width:0;margin:0}
+ .tree-comparison.relative-arc-comparison>.example{flex-basis:100%}
+ @container (min-width:780px){
+  .tree-comparison>.example{flex:1 1 0}
+  .tree-comparison>.example:nth-child(2){flex-grow:1.12}
+  .tree-comparison summary{min-height:3.8em}
+  .tree-comparison pre{font-size:13px;padding:.7em .35em}
+ }
+}
+table{width:100%;margin:1em 0;border-collapse:collapse;font-size:.93em;line-height:1.32}
+th,td{vertical-align:top;text-align:left;padding:.45em .55em;border-bottom:1px solid var(--line)}
+th{font-weight:500;border-top:1.25px solid var(--ink)}
+table{font-variant-numeric:lining-nums tabular-nums}
+:is(.frequency-table,.chapter-table){margin:.8em 0}
+:is(.frequency-table,.chapter-table) summary{padding:.2em 0;cursor:pointer;color:var(--accent)}
+:is(.frequency-table,.chapter-table) table{margin-top:.4em}
+.caption{font-style:italic}
+.grammar-map{margin:1.35em 0;border-top:1px solid var(--ink);font-size:.91em}
+.grammar-map figcaption{padding:.55em 0 .65em;line-height:1.3}
+.grammar-map figcaption b{font:600 .72em var(--sans);font-variant-numeric:lining-nums;color:var(--accent);margin-inline-end:.65em;white-space:nowrap}
+.grammar-map figcaption strong{font-size:1.12em;font-weight:500}
+.grammar-map figcaption span{display:block;margin-top:.25em;color:var(--sub)}
+.grammar-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:.5em}
+.grammar-map-panel{background:var(--wash);border:1px solid var(--line);padding:.6em .7em;min-width:0;break-inside:avoid}
+.grammar-map-panel p{font-size:.88em;line-height:1.3;margin:.35em 0 0;color:var(--sub)}
+.grammar-map-panel .map-label{font:600 .79em/1.3 var(--sans);margin:0 0 .45em;color:var(--accent);text-wrap:wrap}
+.grammar-map :is(.map-branches,.map-branches ul,.map-chains){list-style:none;margin:0;padding:0;line-height:1.3}
+.map-branches li{position:relative;padding:.12em 0 .12em 1.05em}
+.map-branches li::before,.map-branches li::after{content:"";position:absolute;inset-inline-start:0}
+.map-branches li::before{top:0;bottom:0;border-inline-start:1px solid var(--branch)}
+.map-branches li::after{top:.78em;width:.75em;border-top:1px solid var(--branch)}
+.map-branches li:last-child::before{bottom:auto;height:.78em}
+.map-chains li{display:flex;flex-wrap:wrap;gap:.16em .42em;padding:.19em 0;align-items:baseline}
+.map-chains li span{white-space:nowrap}
+.map-chains .map-arrow{color:var(--accent)}
+.grammar-map .map-credit{font-size:.79em;color:var(--sub);margin:.55em 0 0}
+.construction-note{border-inline-start:2px solid var(--accent);padding:.1em 0 .1em 1em;margin:1em 0;break-inside:avoid}
+.construction-note p{margin:.3em 0}
+.construction-note strong em{font-variant-caps:normal}
+.construction-guide table{table-layout:fixed}
+.construction-guide th:nth-child(1){width:26%}
+.construction-guide th:nth-child(2){width:50%}
+.construction-guide th:nth-child(3){width:24%}
+@media screen and (max-width:600px){.construction-guide table{font-size:.82em}.construction-guide th:nth-child(1){width:28%}.construction-guide th:nth-child(2){width:47%}.construction-guide th:nth-child(3){width:25%}}
+@media screen and (max-width:600px){
+ main table{font-size:.84em}
+ main th,main td{padding:.36em .3em;overflow-wrap:anywhere;hyphens:auto}
+ .frequency-table table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(90deg,var(--paper) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 40%,transparent),transparent) right center/12px 100% no-repeat scroll}
+ .frequency-table th,.frequency-table td{overflow-wrap:normal;hyphens:manual}
+ .frequency-table td:not(:first-child){white-space:nowrap}
+ .valency-table table,.valency-table tbody{display:block}
+ .valency-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .valency-table colgroup{display:none}
+ .valency-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2em .7em;border-top:1px solid var(--line);padding:.55em 0}
+ .valency-table td{padding:0;border:0}
+ .valency-table td:first-child{font-weight:600}
+ .valency-table td:nth-child(2),.valency-table td:nth-child(3){grid-column:1/-1}
+ .valency-table td:nth-child(2)::before{content:"VP complements · ";color:var(--sub)}
+ .valency-table td:nth-child(4){grid-area:1/2}
+ .valency-table td:nth-child(4)::before{content:"Valency ";}
+}
+
+@media(max-width:840px){.frame{display:block;padding:20px 22px 45px}.side{position:static;max-height:none;border:0;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.side ol{columns:2;column-gap:1.2em}.side li{break-inside:avoid}.side a{font-size:.73em}pre{font-size:14px}body{font-size:20px}h2 .secno{position:static;padding-right:.45em}}
+@media(max-width:470px){.side ol{columns:1}.frame{padding:16px}.side a{padding:.19em 0}.example summary{align-items:flex-start}.example summary::after{font-size:.63em}}
+/* Chromium clips items in its page margins. Reserve the number gutter inside
+   the page and restore it as main padding to preserve the house text measure. */
+@page{size:letter;margin:1in 1in 1.25in .9in;
+ @top-left{font:10pt "EB Garamond",serif;font-variant-caps:small-caps;vertical-align:bottom;padding:0 0 .28in .35in}
+ @top-right{content:counter(page);font:10pt "EB Garamond",serif;vertical-align:bottom;padding-bottom:.28in}
+}
+@page:left{margin-right:1.25in;margin-left:.65in}
+@media print{
+ :root{--paper:#fff;--wash:#fafafa}
+ body{background:white;font-size:12pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .frame{display:block;max-width:none;padding:0}
+ main{padding-left:.35in}
+ .side,.skip-to-chapter{display:none}
+ h1{font-size:25pt;letter-spacing:0;margin:0 0 3.4mm}
+ h2{font-size:15pt;margin:4.5mm 0 1.35mm} h2 .secno{position:absolute;padding-right:.65em}
+ h3{font-size:12pt;margin:4.2mm 0 1.1mm}
+ h4{font-size:12pt;margin:3.3mm 0 1mm}
+ h1,h2,h3,h4{break-after:avoid}
+ p{margin:1.8mm 0 2.35mm;widows:3;orphans:3}
+ a{color:var(--accent)}
+ .printnav{display:block;border-top:.6pt solid var(--line);border-bottom:.6pt solid var(--line);padding:2.1mm 0;margin:2.5mm 0 3.5mm;break-inside:avoid}
+ .printnav ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm;row-gap:1mm}
+ .printnav a{font:10pt/1.18 var(--serif);text-decoration:none}
+ .printnav li{font-size:9pt;line-height:1.15}
+ .example{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0 3mm;border:none;border-radius:0;background:transparent}
+ .example summary{cursor:default;padding:.8mm 0 1.1mm;gap:2.2mm;break-after:avoid;border:none!important}
+ .example summary::after{display:none}
+ .has-diagram .diagram-tools,.has-diagram .diagram-scroll{display:none!important}
+ .has-diagram>pre{display:block!important}
+ .has-diagram.print-branching .diagram-scroll{display:block!important;overflow:visible;padding:0;border:0}
+ .print-branching .diagram-scroll svg{width:var(--print-tree-width);height:auto}
+ .has-diagram.print-branching>pre{display:none!important}
+ .ex-num{font-size:10pt}
+ .ex-sentence{font-size:12.3pt}
+ pre{white-space:pre;overflow:visible;background:var(--wash);border-left:.65pt solid #a7a7a7;padding:1.7mm 2.2mm;font-family:var(--mono);font-size:var(--tree-size,10.5pt);line-height:1.26;break-inside:avoid}
+ table{font-size:10.2pt;margin:2.3mm 0 3mm}
+ :is(.frequency-table,.chapter-table)::details-content{content-visibility:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{padding:1.35mm 1.9mm}
+}
+</style><script type="text/plain" id="embedded-font-license">Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script><title>Chapter 19 Lexical word formation — English in Detail</title><style>@page{@top-left{content:"Chapter 19 Lexical word formation"}}</style><link rel="canonical" href="https://brettreynolds.ca/english-in-detail/editions/0.2/word-formation.html">
+<link rel="icon" href="brand/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#1a1214">
+<meta property="og:title" content="Chapter 19 Lexical word formation — English in Detail">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettreynolds.ca/english-in-detail/editions/0.2/word-formation.html">
+<meta property="og:image" content="https://brettreynolds.ca/english-in-detail/editions/0.2/brand/social/EiD-social-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="English in Detail, with a cropped lowercase g.">
+</head><body><a class="skip-to-chapter" href="#chapter-text">Skip to chapter text</a><div class="frame"><nav class="side" aria-label="Chapter sections"><a class="book-contents" href="index.html">Book contents · 0.2</a><a href="word-index.html">Index of words</a><a href="subject-index.html">Index of subjects</a><a href="description-and-evidence.html#using-example-annotations">Evidence and example notation</a><div class="nav-heading"><p class="navtitle">Chapter contents</p><span data-theme-control=""></span></div><ol><li class="has-subsections"><a href="#word-structure">1 Bases, affixes, and the size of the unit</a><details><summary aria-label="Subsections of 1 Bases, affixes, and the size of the unit" title="Subsections of 1 Bases, affixes, and the size of the unit"></summary><ol class="subsections"><li><a href="#lexemes-and-forms">1.1 Inflection and the formation of new lexemes</a></li><li><a href="#the-order-of-morphological-operations">1.2 The order of combination</a></li><li><a href="#free-bound-and-combining-forms">1.3 Free, bound, and combining forms</a></li><li><a href="#productivity-established-meaning-and-context">1.4 Productivity, established meaning, and context</a></li><li><a href="#productivity-and-conventional-meaning">1.5 Recognizing a pattern in a new word</a></li></ol></details></li><li class="has-subsections"><a href="#compounds">2 Compounds and noun modification</a><details><summary aria-label="Subsections of 2 Compounds and noun modification" title="Subsections of 2 Compounds and noun modification"></summary><ol class="subsections"><li><a href="#interpretation-and-headedness">2.1 Compound heads and their contribution to meaning</a></li><li><a href="#more-than-one-diagnostic">2.2 Distinguishing compounds from syntactic modification</a></li><li><a href="#noun-compounds-with-an-internal-argument">2.3 Noun compounds with an internal argument</a></li><li class="subentry"><a href="#ing-words-before-nouns">2.3.1 An -ing word before a noun</a></li><li><a href="#adjective-and-verb-compounds">2.4 Adjective and verb compounds</a></li><li class="subentry"><a href="#hyphenated-modifiers">2.4.1 Hyphenated modifiers before a noun</a></li><li><a href="#compound-reference-and-heads">2.5 Compounds with and without a semantic head</a></li><li><a href="#learned-combining-forms">2.6 Learned combining forms</a></li></ol></details></li><li class="has-subsections"><a href="#conversion">3 Conversion and the relations among lexemes</a><details><summary aria-label="Subsections of 3 Conversion and the relations among lexemes" title="Subsections of 3 Conversion and the relations among lexemes"></summary><ol class="subsections"><li><a href="#same-base-shape-different-grammatical-category">3.1 Same base shape, different grammatical category</a></li><li><a href="#what-changes-when-conversion-applies">3.2 What changes when conversion applies?</a></li><li><a href="#conversion-and-implicit-relations">3.3 Meaning relations in conversion to verbs</a></li></ol></details></li><li class="has-subsections"><a href="#derivation">4 Derivational constructions</a><details><summary aria-label="Subsections of 4 Derivational constructions" title="Subsections of 4 Derivational constructions"></summary><ol class="subsections"><li><a href="#some-recurrent-operations">4.1 Recurrent derivations and restrictions on their bases</a></li><li><a href="#nominalisation-and-what-is-left-implicit">4.2 Nominalization and what is left implicit</a></li><li><a href="#how-derivational-families-are-related">4.3 Competing derivations within word families</a></li><li><a href="#negative-reversative-and-opposed">4.4 Negation, reversal, removal, and opposition</a></li><li><a href="#nominalisation-with-and-without-an-event-interpretation">4.5 Nominalization with and without an event interpretation</a></li><li><a href="#stress-and-base-shape-in-derivation">4.6 Changes in stress, sound, and spelling under derivation</a></li><li><a href="#derived-adjectives-and-participles">4.7 Adjectives with a shape shared by a participle</a></li></ol></details></li><li class="has-subsections"><a href="#other-word-formation">5 Other routes to new words</a><details><summary aria-label="Subsections of 5 Other routes to new words" title="Subsections of 5 Other routes to new words"></summary><ol class="subsections"><li><a href="#shortening-recombination-and-changed-pronunciation">5.1 Shortening, recombination, and changed pronunciation</a></li><li><a href="#numbers-names-and-multipliers">5.2 Numbers, names, and multipliers</a></li><li><a href="#shortened-forms-in-the-grammar">5.3 Abbreviations and shortenings as spoken words</a></li></ol></details></li><li class="has-subsections"><a href="#word-formation-in-text">6 Word choice across a passage</a><details><summary aria-label="Subsections of 6 Word choice across a passage" title="Subsections of 6 Word choice across a passage"></summary><ol class="subsections"><li><a href="#introducing-a-compound-in-a-report">6.1 Naming an established event or process</a></li></ol></details></li></ol><button id="toggle-all" type="button">Show all trees</button></nav><main id="chapter-text" tabindex="-1"><p class="book-title"><a href="index.html">English in Detail</a> · A Reference Grammar</p><h1 id="word-formation">Chapter 19 Lexical word formation</h1><nav class="printnav" aria-label="Chapter contents for print"><ol><li><a href="#word-structure">1 Bases, affixes, and the size of the unit</a></li><li><a href="#compounds">2 Compounds and noun modification</a></li><li><a href="#conversion">3 Conversion and the relations among lexemes</a></li><li><a href="#derivation">4 Derivational constructions</a></li><li><a href="#other-word-formation">5 Other routes to new words</a></li><li><a href="#word-formation-in-text">6 Word choice across a passage</a></li></ol></nav>
+<p>A speaker hearing <em>relockable</em> for the first time can use a familiar pattern to identify its base and infer what it means. The conventional meaning of <em>blackbird</em> also requires knowing what kind the word names. A description of word formation accounts for what speakers can build now and how established words acquire more specific meanings.</p>
+<h2 data-example-prefix="formation-" id="word-structure"><span class="secno">1 </span>Bases, affixes, and the size of the unit</h2>
+<h3 id="lexemes-and-forms">1.1 Inflection and the formation of new lexemes</h3>
+<p><em>Lock</em>, <em>locks</em>, <em>locked</em>, and <em>locking</em> can realize forms of one verb lexeme. <em>Unlock</em>, <em>locker</em>, and <em>lockable</em> are distinct lexemes built from related bases. <em>Lockers</em> includes derivation and inflection. The noun-forming <em>-er</em> creates the lexeme <em>locker</em>, and plural <em>-s</em> realizes a form of that noun. The function of an affix and its position in the word can be described separately. <a href="inflection.html">Chapter 18</a></p>
+<h3 id="the-order-of-morphological-operations">1.2 The order of combination</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-1.1a" style="--print-tree-width: 184.5px;"><summary><span class="ex-num">[1.1a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span><span class="constituent-bracket">[</span>unlock<span class="constituent-bracket">]</span>able<span class="constituent-bracket">]</span></em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1a"><ul><li>Adjective<ul><li>Base, V<ul><li>Prefix, affix: un- (affix)</li><li>Base, V: lock (verb)</li></ul></li><li>Suffix, affix: -able (affix)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1a"><svg width="205" height="250" viewBox="0 0 205 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.1a diagram-desc-formation-1.1a"><title id="diagram-title-formation-1.1a">Constituent tree for example 1.1a</title><desc id="diagram-desc-formation-1.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="118.34395980834961" y1="36" x2="70.5469741821289" y2="58"></line><line class="branch" x1="118.34395980834961" y1="36" x2="166.1409454345703" y2="58"></line><line class="branch" x1="70.5469741821289" y1="105" x2="38.69798278808594" y2="127"></line><line class="branch" x1="70.5469741821289" y1="105" x2="102.39596557617188" y2="127"></line><line class="terminal-branch" x1="38.69798278808594" y1="174" x2="38.69798278808594" y2="190"></line><line class="terminal-branch" x1="102.39596557617188" y1="174" x2="102.39596557617188" y2="190"></line><line class="terminal-branch" x1="166.1409454345703" y1="105" x2="166.1409454345703" y2="190"></line></g><g><text x="118.34395980834961" y="28" class="category">Adjective</text><text x="70.5469741821289" y="74" class="relation">Base:</text><text x="70.5469741821289" y="97" class="category">V</text><text x="38.69798278808594" y="143" class="relation">Prefix:</text><text x="38.69798278808594" y="166" class="category">affix</text><text x="38.69798278808594" y="213" class="word">un-</text><text x="38.69798278808594" y="232" class="lex">(affix)</text><text x="102.39596557617188" y="143" class="relation">Base:</text><text x="102.39596557617188" y="166" class="category">V</text><text x="102.39596557617188" y="213" class="word">lock</text><text x="102.39596557617188" y="232" class="lex">(verb)</text><text x="166.1409454345703" y="74" class="relation">Suffix:</text><text x="166.1409454345703" y="97" class="category">affix</text><text x="166.1409454345703" y="213" class="word">-able</text><text x="166.1409454345703" y="232" class="lex">(affix)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Adjective
+├─ Base · V
+│  ├─ Prefix · affix   un- (affix)
+│  └─ Base · V   lock (verb)
+└─ Suffix · affix   -able (affix)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-1.1b" style="--print-tree-width: 184.5px;"><summary><span class="ex-num">[1.1b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>un<span class="constituent-bracket">[</span>lockable<span class="constituent-bracket">]</span><span class="constituent-bracket">]</span></em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.1b"><ul><li>Adjective<ul><li>Prefix, affix: un- (affix)</li><li>Base, Adj<ul><li>Base, V: lock (verb)</li><li>Suffix, affix: -able (affix)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.1b"><svg width="205" height="250" viewBox="0 0 205 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.1b diagram-desc-formation-1.1b"><title id="diagram-title-formation-1.1b">Constituent tree for example 1.1b</title><desc id="diagram-desc-formation-1.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="86.48321914672852" y1="36" x2="38.69798278808594" y2="58"></line><line class="branch" x1="86.48321914672852" y1="36" x2="134.2684555053711" y2="58"></line><line class="terminal-branch" x1="38.69798278808594" y1="105" x2="38.69798278808594" y2="190"></line><line class="branch" x1="134.2684555053711" y1="105" x2="102.39596557617188" y2="127"></line><line class="branch" x1="134.2684555053711" y1="105" x2="166.1409454345703" y2="127"></line><line class="terminal-branch" x1="102.39596557617188" y1="174" x2="102.39596557617188" y2="190"></line><line class="terminal-branch" x1="166.1409454345703" y1="174" x2="166.1409454345703" y2="190"></line></g><g><text x="86.48321914672852" y="28" class="category">Adjective</text><text x="38.69798278808594" y="74" class="relation">Prefix:</text><text x="38.69798278808594" y="97" class="category">affix</text><text x="38.69798278808594" y="213" class="word">un-</text><text x="38.69798278808594" y="232" class="lex">(affix)</text><text x="134.2684555053711" y="74" class="relation">Base:</text><text x="134.2684555053711" y="97" class="category">Adj</text><text x="102.39596557617188" y="143" class="relation">Base:</text><text x="102.39596557617188" y="166" class="category">V</text><text x="102.39596557617188" y="213" class="word">lock</text><text x="102.39596557617188" y="232" class="lex">(verb)</text><text x="166.1409454345703" y="143" class="relation">Suffix:</text><text x="166.1409454345703" y="166" class="category">affix</text><text x="166.1409454345703" y="213" class="word">-able</text><text x="166.1409454345703" y="232" class="lex">(affix)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Adjective
+├─ Prefix · affix   un- (affix)
+└─ Base · Adj
+   ├─ Base · V   lock (verb)
+   └─ Suffix · affix   -able (affix)</code></pre></details>
+
+</div>
+<p>The two readings of <em>unlockable</em> depend on which base <em>un-</em> takes. In <a class="ref" href="#ex-formation-1.1a">[1.1a]</a> it attaches to <em>lock</em> to form a verb, and <em>-able</em> derives the adjective meaning ‘can be unlocked’. In <a class="ref" href="#ex-formation-1.1b">[1.1b]</a> it attaches to the adjective <em>lockable</em>, giving ‘can’t be locked’. The spelling allows both structures. In instructions, those two paraphrases clarify what <em>These drawers are unlockable</em> is intended to say.</p>
+<p>A base can contain more than one identifiable part. The noun <em>resealability</em> has the adjective <em>resealable</em> as its base. Within that adjective, <em>-able</em> combines with the verb <em>reseal</em>, which contains <em>re-</em> and <em>seal</em>. The difference between <em>-able</em> and <em>-ability</em> illustrates a change in form associated with adding an affix. A sequence of letters that happens to match a familiar affix may have no such status. <em>Corner</em> can’t in its ordinary noun sense be built from <em>corn</em> by the productive agentive <em>-er</em> construction.</p>
+<h3 id="free-bound-and-combining-forms">1.3 Free, bound, and combining forms</h3>
+<p>A <strong>free base</strong> can also occur as a word. Both bases in <em>bookshop</em> are free. The initial element in <em>biography</em> is the combining form <em>bio-</em>, which recurs in <em>biology</em>, <em>biodiversity</em>, and other words. Some non-final elements later occur independently, or happen to coincide with a free word, so each pattern needs its own evidence.</p>
+<p>A <strong>bound base</strong> occurs only in larger words. The contrast between <em>durable</em> and <em>durability</em> supports a relation in the lexicon without providing a free word <em>dure</em> for most contemporary speakers. In productive deverbal formations with <em>-able</em>, as in <em>washable</em> and <em>reclaspable</em>, the base is an available verb. The restriction belongs to the <em>-able</em> pattern. Other constructions take bound forms, as in <em>bio-</em> in <em>biography</em>. Historical segmentation can suggest a comparison, but evidence for a current analysis comes from how the parts recur and what speakers can make with them.</p>
+<p><em>Unkindness</em> can be parsed as <em>unkind</em> plus <em>-ness</em>. The adjective <em>unkind</em> is independently available, and <em>-ness</em> forms nouns from adjectives. Negative <em>un-</em> usually attaches to adjectives and only rarely to nouns, so this grouping is more likely than <em>un-</em> plus <em>kindness</em>. In <em>ingratitude</em>, the prefix <em>in-</em> attaches directly to the noun <em>gratitude</em>. The corresponding adjective is <em>ungrateful</em>.</p>
+<details class="example has-diagram print-branching" id="ex-formation-1.2" style="--print-tree-width: 533.7px;"><summary><span class="ex-num">[1.2]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The unkindness of the remark<span class="constituent-bracket">]</span> troubled Chi.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 1.2"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N (derivative)<ul><li>Base, Adj<ul><li>Prefix, affix: un- (affix)</li><li>Base, Adj: kind (adjective)</li></ul></li><li>Suffix, affix: -ness (affix)</li></ul></li><li>Complement, PP: of the remark (PP)</li></ul></li></ul></li><li>Head, VP: troubled Chi (VP)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 1.2"><svg width="593" height="457" viewBox="0 0 593 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-1.2 diagram-desc-formation-1.2"><title id="diagram-title-formation-1.2">Constituent tree for example 1.2</title><desc id="diagram-desc-formation-1.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="354.1813004016876" y1="36" x2="186.50498056411743" y2="58"></line><line class="branch" x1="354.1813004016876" y1="36" x2="521.8576202392578" y2="58"></line><line class="branch" x1="186.50498056411743" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="186.50498056411743" y1="105" x2="312.8780107498169" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="397"></line><line class="branch" x1="312.8780107498169" y1="174" x2="235.99431037902832" y2="196"></line><line class="branch" x1="312.8780107498169" y1="174" x2="389.76171112060547" y2="196"></line><line class="branch" x1="235.99431037902832" y1="243" x2="181.99585342407227" y2="265"></line><line class="branch" x1="235.99431037902832" y1="243" x2="289.9927673339844" y2="265"></line><line class="branch" x1="181.99585342407227" y1="312" x2="145.96188354492188" y2="334"></line><line class="branch" x1="181.99585342407227" y1="312" x2="218.02982330322266" y2="334"></line><line class="terminal-branch" x1="145.96188354492188" y1="381" x2="145.96188354492188" y2="397"></line><line class="terminal-branch" x1="218.02982330322266" y1="381" x2="218.02982330322266" y2="397"></line><line class="terminal-branch" x1="289.9927673339844" y1="312" x2="289.9927673339844" y2="397"></line><line class="terminal-branch" x1="389.76171112060547" y1="243" x2="389.76171112060547" y2="397"></line><line class="terminal-branch" x1="521.8576202392578" y1="105" x2="521.8576202392578" y2="397"></line></g><g><text x="354.1813004016876" y="28" class="category">Clause</text><text x="186.50498056411743" y="74" class="relation">Subject:</text><text x="186.50498056411743" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="420" class="word">The</text><text x="60.13195037841797" y="439" class="lex">(determinative)</text><text x="312.8780107498169" y="143" class="relation">Head:</text><text x="312.8780107498169" y="166" class="category">Nom</text><text x="235.99431037902832" y="212" class="relation">Head:</text><text x="235.99431037902832" y="235" class="category">N (derivative)</text><text x="181.99585342407227" y="281" class="relation">Base:</text><text x="181.99585342407227" y="304" class="category">Adj</text><text x="145.96188354492188" y="350" class="relation">Prefix:</text><text x="145.96188354492188" y="373" class="category">affix</text><text x="145.96188354492188" y="420" class="word">un-</text><text x="145.96188354492188" y="439" class="lex">(affix)</text><text x="218.02982330322266" y="350" class="relation">Base:</text><text x="218.02982330322266" y="373" class="category">Adj</text><text x="218.02982330322266" y="420" class="word">kind</text><text x="218.02982330322266" y="439" class="lex">(adjective)</text><text x="289.9927673339844" y="281" class="relation">Suffix:</text><text x="289.9927673339844" y="304" class="category">affix</text><text x="289.9927673339844" y="420" class="word">-ness</text><text x="289.9927673339844" y="439" class="lex">(affix)</text><text x="389.76171112060547" y="212" class="relation">Complement:</text><text x="389.76171112060547" y="235" class="category">PP</text><text x="389.76171112060547" y="420" class="word">of the remark</text><text x="389.76171112060547" y="439" class="lex">(PP)</text><text x="521.8576202392578" y="74" class="relation">Head:</text><text x="521.8576202392578" y="97" class="category">VP</text><text x="521.8576202392578" y="420" class="word">troubled Chi</text><text x="521.8576202392578" y="439" class="lex">(VP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Head · N (derivative)
+│     │  ├─ Base · Adj
+│     │  │  ├─ Prefix · affix   un- (affix)
+│     │  │  └─ Base · Adj   kind (adjective)
+│     │  └─ Suffix · affix   -ness (affix)
+│     └─ Complement · PP   of the remark (PP)
+└─ Head · VP   troubled Chi (VP)</code></pre></details>
+
+<p>The tree separates the internal morphology of the word from the dependents it licenses as a noun. <em>Of the remark</em> is a complement within the nominal, licensed by the noun <em>unkindness</em>. It’s absent from the word formation. The corresponding adjective can be predicative in <em>The remark was unkind</em>. In the NP, the head noun expresses the judgment and its complement names the remark. In the clause, the predicative complement expresses the judgment and the subject names the remark.</p>
+<h3 id="productivity-established-meaning-and-context">1.4 Productivity, established meaning, and context</h3>
+<p>A pattern is productive to the extent that speakers can use it with new eligible bases (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §1.3</a>). Someone fitting a temporary clasp can describe it as <em>reclaspable</em> without ever having used that word before. A conventional noun can keep pieces of a pattern that speakers can no longer extend straightforwardly. <em>Bishopric</em> and <em>kingdom</em> are established, while new territory names made on the first pattern are difficult to interpret as ordinary formations. A dictionary entry records some facts about established usage, including specialized senses. It gives limited evidence about how readily speakers can build with pieces of the same word.</p>
+<p>Context can make a new formation interpretable by identifying the problem it solves. At a bicycle repair station, <em>mud-proof</em> might have a clear reading as ‘resistant to splashes of mud’. The base describes what the equipment is protected against. The same reader can recognize <em>waterproof</em> as an established expression with familiar uses, which can be more specific than simply ‘protected from water’. If the first word is newly used in that setting, one example establishes the local interpretation. Extension to unfamiliar bases or other contexts calls for further evidence.</p>
+<h3 id="productivity-and-conventional-meaning">1.5 Recognizing a pattern in a new word</h3>
+<p>Suppose a maintenance team starts putting coloured tags on keys. <em>Re-tag the rear-gate key</em> can be understood on first hearing as an instruction to tag it again. The pre-existing verb and a recurrent use of <em>re-</em> give the hearer a basis for the interpretation. <em>Return the rear-gate key</em> has an established meaning that involves giving it back or taking it to its prior place. There needn’t have been any earlier act described by the verb <em>turn</em>. The same sequence of letters can occur in a newly formed word and in a long-established one with a specialized meaning.</p>
+<p>Testing a pattern means varying the bases and specifying the interpretation. <em>A re-tagging issue</em> and <em>a re-numbering issue</em> can be understood in settings with tags and numbers already in place. <em>Re-open</em>, <em>re-fit</em>, and <em>re-cover</em> show other kinds of operation that can be repeated or undone and done again. A set of similar new formations supports the analysis better than a very large count of one familiar word. The frequency of <em>return</em> is evidence about use of that word. It doesn’t give an estimate of how often speakers coin a new verb with <em>re-</em>. <a href="description-and-evidence.html#counting-eligible-constructions">Chapter 1, counting eligible constructions</a></p>
+<h2 data-example-prefix="formation-" id="compounds"><span class="secno">2 </span>Compounds and noun modification</h2>
+<h3 id="interpretation-and-headedness">2.1 Compound heads and their contribution to meaning</h3>
+<details class="example has-diagram print-branching" id="ex-formation-2.1" style="--print-tree-width: 473.40000000000003px;"><summary><span class="ex-num">[2.1]</span><span class="ex-sentence"><em>Dev found a <span class="constituent-bracket">[</span>key ring<span class="constituent-bracket">]</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.1"><ul><li>Clause<ul><li>Subject, NP: Dev (proper noun)</li><li>Head, VP<ul><li>Head, V: found (verb)</li><li>Direct object, NP<ul><li>Determiner, DP: a (determinative)</li><li>Head, Nom<ul><li>Head, N (compound)<ul><li>Dependent base, N: key (noun)</li><li>Head base, N: ring (noun)</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.1"><svg width="526" height="457" viewBox="0 0 526 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-2.1 diagram-desc-formation-2.1"><title id="diagram-title-formation-2.1">Constituent tree for example 2.1</title><desc id="diagram-desc-formation-2.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="146.34331607818604" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="146.34331607818604" y1="36" x2="235.19368171691895" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="397"></line><line class="branch" x1="235.19368171691895" y1="105" x2="145.6038818359375" y2="127"></line><line class="branch" x1="235.19368171691895" y1="105" x2="324.7834815979004" y2="127"></line><line class="terminal-branch" x1="145.6038818359375" y1="174" x2="145.6038818359375" y2="397"></line><line class="branch" x1="324.7834815979004" y1="174" x2="236.35381317138672" y2="196"></line><line class="branch" x1="324.7834815979004" y1="174" x2="413.21315002441406" y2="196"></line><line class="terminal-branch" x1="236.35381317138672" y1="243" x2="236.35381317138672" y2="397"></line><line class="branch" x1="413.21315002441406" y1="243" x2="413.21315002441406" y2="265"></line><line class="branch" x1="413.21315002441406" y1="312" x2="356.0427017211914" y2="334"></line><line class="branch" x1="413.21315002441406" y1="312" x2="470.3835983276367" y2="334"></line><line class="terminal-branch" x1="356.0427017211914" y1="381" x2="356.0427017211914" y2="397"></line><line class="terminal-branch" x1="470.3835983276367" y1="381" x2="470.3835983276367" y2="397"></line></g><g><text x="146.34331607818604" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="420" class="word">Dev</text><text x="57.492950439453125" y="439" class="lex">(proper noun)</text><text x="235.19368171691895" y="74" class="relation">Head:</text><text x="235.19368171691895" y="97" class="category">VP</text><text x="145.6038818359375" y="143" class="relation">Head:</text><text x="145.6038818359375" y="166" class="category">V</text><text x="145.6038818359375" y="420" class="word">found</text><text x="145.6038818359375" y="439" class="lex">(verb)</text><text x="324.7834815979004" y="143" class="relation">Direct object:</text><text x="324.7834815979004" y="166" class="category">NP</text><text x="236.35381317138672" y="212" class="relation">Determiner:</text><text x="236.35381317138672" y="235" class="category">DP</text><text x="236.35381317138672" y="420" class="word">a</text><text x="236.35381317138672" y="439" class="lex">(determinative)</text><text x="413.21315002441406" y="212" class="relation">Head:</text><text x="413.21315002441406" y="235" class="category">Nom</text><text x="413.21315002441406" y="281" class="relation">Head:</text><text x="413.21315002441406" y="304" class="category">N (compound)</text><text x="356.0427017211914" y="350" class="relation">Dependent base:</text><text x="356.0427017211914" y="373" class="category">N</text><text x="356.0427017211914" y="420" class="word">key</text><text x="356.0427017211914" y="439" class="lex">(noun)</text><text x="470.3835983276367" y="350" class="relation">Head base:</text><text x="470.3835983276367" y="373" class="category">N</text><text x="470.3835983276367" y="420" class="word">ring</text><text x="470.3835983276367" y="439" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Dev (proper noun)
+└─ Head · VP
+   ├─ Head · V   found (verb)
+   └─ Direct object · NP
+      ├─ Determiner · DP   a (determinative)
+      └─ Head · Nom
+         └─ Head · N (compound)
+            ├─ Dependent base · N   key (noun)
+            └─ Head base · N   ring (noun)</code></pre></details>
+
+<p>A key ring is a kind of ring. The left element supplies an association with keys that speakers learn in the compound. Similar noun–noun combinations can express different relations (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.1</a>). A <em>coffee cup</em> is used for coffee, a <em>paper cup</em> is made of paper, and a <em>trophy cup</em> can be awarded as a trophy. Their interpretation depends on the components and the conventional use of the combination.</p>
+<p>Many compounds are headed, with the whole belonging to the same category as a constituent. <em>Red-hot</em> is an adjective and <em>snow-white</em> uses a noun base to specify the standard of comparison. <em>Pickpocket</em> names a person and lacks an internal noun designating that person. The whole compound determines number and syntactic distribution.</p>
+<p><span id="coordinative-compounds"></span></p>
+<p>In a <strong>coordinative compound</strong>, the bases contribute on a more equal footing. A <em>singer-songwriter</em> is one person with both roles, and the compound takes the plural <em>singer-songwriters</em>. A compound such as <em>Austria-Hungary</em> names a political unit with two parts. The two readings differ. <em>Singer-songwriter</em> combines descriptions of the same person, while the territorial name combines names of parts. Compare <em>key ring</em>, which ordinarily names a kind of ring, and the syntactic coordination <em>two singers and three songwriters</em>, which has an overt coordinator and counts members of each group separately. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston (2002), ch.&nbsp;19, §4.2.1</a></p>
+<h3 id="more-than-one-diagnostic">2.2 Distinguishing compounds from syntactic modification</h3>
+<p>Use several kinds of evidence to distinguish a compound from syntactic modification. Meaning gives one clue. <em>Darkroom</em> names a room for developing photographs, and <em>dark room</em> can describe any room without much light. Pronunciation and spelling can help, and a compound can contain a written space. Another clue is what can modify the first element. <em>A very dark room</em> has ordinary modification of an adjective. In the compound, <em>dark</em> can’t take <em>very</em> (<em><span class="judgement star">*</span>a very darkroom</em>). The distribution, meaning, pronunciation, and writing each bear on a different property of the expression. <a href="noun-phrases.html#np-dependents-and-case">Chapter 5</a> · <a href="punctuation.html#word-level-punctuation">Chapter 20</a></p>
+<p><span id="grouping-three-words"></span>When two words stand before a noun in a nominal, a further question is which two of the three belong together more closely. In the treebank, when all three are nouns, it’s the first two in 74% of cases, as in <em>This, to me, is a power that is inherent in science fiction movies</em>. When the first is an adjective and the second a noun, it’s usually the last two, as in <em>original cable cars</em>, and the first two in only 18%, as in <em>domestic violence cases</em>. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.9</a> · <a href="description-and-evidence.html#shares-checked-by-sampling">How these shares were checked</a></p>
+<p>Stress also separates a compound noun from the verb + preposition sequence it matches. <em>A check-in</em>, <em>a pile-up</em>, and <em>a write-off</em> have their main stress on the verb base. In <em>The guests checked in</em>, <em>Six cars piled up</em>, and <em>The bank wrote the loan off</em>, the preposition is stressed more strongly. Noun and verb <em>record</em> differ in stress in the same way (<a href="#shortening-recombination-and-changed-pronunciation">§5.1</a>). Unlike <em>record</em>, though, <em>write off</em> is two words in the clause, and an object can come between them. In the noun the two form a single word, so <em>write-off</em> is a compound rather than a converted verb. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.2</a></p>
+<h3 id="noun-compounds-with-an-internal-argument">2.3 Noun compounds with an internal argument</h3>
+<details class="example has-diagram print-branching" id="ex-formation-2.2" style="--print-tree-width: 467.1px;"><summary><span class="ex-num">[2.2]</span><span class="ex-sentence"><em>The <span class="constituent-bracket">[</span>window cleaner<span class="constituent-bracket">]</span> arrived at six.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 2.2"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N (compound)<ul><li>Dependent base, N: window (noun)</li><li>Head base, N<ul><li>Base, V: clean (verb)</li><li>Suffix, affix: -er (affix)</li></ul></li></ul></li></ul></li></ul></li><li>Head, VP: arrived at six (VP)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 2.2"><svg width="519" height="457" viewBox="0 0 519 457" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-2.2 diagram-desc-formation-2.2"><title id="diagram-title-formation-2.2">Constituent tree for example 2.2</title><desc id="diagram-desc-formation-2.2">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="298.8260688781738" y1="36" x2="153.10149383544922" y2="58"></line><line class="branch" x1="298.8260688781738" y1="36" x2="444.55064392089844" y2="58"></line><line class="branch" x1="153.10149383544922" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="153.10149383544922" y1="105" x2="246.07103729248047" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="397"></line><line class="branch" x1="246.07103729248047" y1="174" x2="246.07103729248047" y2="196"></line><line class="branch" x1="246.07103729248047" y1="243" x2="179.82083892822266" y2="265"></line><line class="branch" x1="246.07103729248047" y1="243" x2="312.3212356567383" y2="265"></line><line class="terminal-branch" x1="179.82083892822266" y1="312" x2="179.82083892822266" y2="397"></line><line class="branch" x1="312.3212356567383" y1="312" x2="279.4757537841797" y2="334"></line><line class="branch" x1="312.3212356567383" y1="312" x2="345.1667175292969" y2="334"></line><line class="terminal-branch" x1="279.4757537841797" y1="381" x2="279.4757537841797" y2="397"></line><line class="terminal-branch" x1="345.1667175292969" y1="381" x2="345.1667175292969" y2="397"></line><line class="terminal-branch" x1="444.55064392089844" y1="105" x2="444.55064392089844" y2="397"></line></g><g><text x="298.8260688781738" y="28" class="category">Clause</text><text x="153.10149383544922" y="74" class="relation">Subject:</text><text x="153.10149383544922" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="420" class="word">The</text><text x="60.13195037841797" y="439" class="lex">(determinative)</text><text x="246.07103729248047" y="143" class="relation">Head:</text><text x="246.07103729248047" y="166" class="category">Nom</text><text x="246.07103729248047" y="212" class="relation">Head:</text><text x="246.07103729248047" y="235" class="category">N (compound)</text><text x="179.82083892822266" y="281" class="relation">Dependent base:</text><text x="179.82083892822266" y="304" class="category">N</text><text x="179.82083892822266" y="420" class="word">window</text><text x="179.82083892822266" y="439" class="lex">(noun)</text><text x="312.3212356567383" y="281" class="relation">Head base:</text><text x="312.3212356567383" y="304" class="category">N</text><text x="279.4757537841797" y="350" class="relation">Base:</text><text x="279.4757537841797" y="373" class="category">V</text><text x="279.4757537841797" y="420" class="word">clean</text><text x="279.4757537841797" y="439" class="lex">(verb)</text><text x="345.1667175292969" y="350" class="relation">Suffix:</text><text x="345.1667175292969" y="373" class="category">affix</text><text x="345.1667175292969" y="420" class="word">-er</text><text x="345.1667175292969" y="439" class="lex">(affix)</text><text x="444.55064392089844" y="74" class="relation">Head:</text><text x="444.55064392089844" y="97" class="category">VP</text><text x="444.55064392089844" y="420" class="word">arrived at six</text><text x="444.55064392089844" y="439" class="lex">(VP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     └─ Head · N (compound)
+│        ├─ Dependent base · N   window (noun)
+│        └─ Head base · N
+│           ├─ Base · V   clean (verb)
+│           └─ Suffix · affix   -er (affix)
+└─ Head · VP   arrived at six (VP)</code></pre></details>
+
+<p>The sense of <em>window</em> corresponds to an object within the VP headed by <em>clean</em> in <em>Someone cleans windows</em>. The compound packages the role in the first base and derives a category for the whole expression. A <em>window cleaner</em> can be a person or a substance. The arriving expression in <a class="ref" href="#ex-formation-2.2">[2.2]</a> favours a person, though an appropriate delivery context could make the product the one that arrived. Compare <em>a cleaner for windows</em>, in which the PP is a dependent in a nominal headed by the noun <em>cleaner</em>.</p>
+<p>In <em>office cleaner</em>, <em>office</em> can supply what is cleaned. In <em>office chair</em>, the relation might be location or purpose. The similarity of the two N + N strings gives little basis for assigning the same relation. <a href="/constructionary/linguist/synthetic-noun-compound-001/">Constructionary, synthetic noun compounds</a></p>
+<p>The tree in <a class="ref" href="#ex-formation-2.2">[2.2]</a> groups <em>clean</em> with <em>-er</em>, so that <em>window</em> combines with the noun <em>cleaner</em>. The free noun <em>cleaner</em> favours that grouping but doesn’t exclude the alternative, in which <em>window</em> and <em>clean</em> combine first and <em>-er</em> is added to the result. CGEL uses paraphrases like ‘someone who cleans windows’ to support the grouping in <a class="ref" href="#ex-formation-2.2">[2.2]</a>. I think they fit the alternative better, because their verb and object form a unit and <em>someone who</em> corresponds to <em>-er</em>. The argument from a free noun gives no help with <em>concertgoer</em>, whose <em>goer</em> is rarely used alone. <a href="https://brettreynolds.ca/cgel-commentary/CG-0615/">CGEL commentary, CG-0615</a> · <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.2, pp.&nbsp;1652–1654</a></p>
+<p>Words such as <em>first-timer</em>, <em>double-decker</em>, and <em>out-of-towner</em> have a clearer structure. The suffix attaches to the whole of <em>first time</em>, <em>double deck</em>, or <em>out of town</em>. <em>First</em> in <em>first-timer</em> modifies <em>time</em>, since a first-timer is doing something for the first time, and an out-of-towner is someone from out of town. These words are derivatives whose base is a phrase, rather than compounds with an <em>-er</em> noun as head. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.2</a></p>
+<p>A form related to <em>window cleaner</em> can denote an activity, as in <em>window cleaning costs money</em>. <em>Cleaning the windows costs money</em> has a VP as subject, with the gerund-participle <em>cleaning</em> as head and <em>the windows</em> as direct object. <em>The cleaning of the windows costs money</em> has an NP as subject, in which the noun <em>cleaning</em> takes an <em>of</em>-PP as complement. Compound, VP, and derived noun allow different dependents and patterns of modification. <a href="non-finite-clauses.html">Chapter 14, non-finite constructions</a> · <a href="/constructionary/linguist/deverbal-ing-nominal-001/">Constructionary, deverbal <em>-ing</em> nominals</a></p>
+<p>A noun + <em>-ing</em> sequence can also belong to a verb. In <em>We spent half the shift strawberry-picking and the rest packing boxes</em>, <em>strawberry-picking</em> follows <em>spend</em> and an NP of time. That position admits a gerund-participial VP but not an NP (<em>spent the morning repainting the shed</em>, <em><span class="judgement star">*</span>spent the morning the repainting of the shed</em>). So <em>strawberry-picking</em> is best taken there as the gerund-participle of a verb, heading a VP, with <em>strawberry</em> incorporated as the verb’s first part.</p>
+<p><em>Dev went strawberry-picking</em> is weaker evidence for a verb, because <em>go</em> in this use takes only a limited range of <em>-ing</em> forms. It allows <em>went swimming</em> and <em>went looking for the dog</em>, but not <em><span class="judgement star">*</span>went repainting the shed</em>. Some verbs of this kind, <em>strawberry-picking</em> among them, are defective, with no form but the gerund-participle (CGEL, p.&nbsp;1661), so there’s no <em><span class="judgement star">*</span>Dev strawberry-picked all morning</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.4</a></p>
+<h4 id="ing-words-before-nouns">2.3.1 An <em>-ing</em> word before a noun</h4>
+<p>An <em>-ing</em> word before a noun can be a noun, a verb, or an adjective. To tell a noun from a verb, ask whether the thing named by the next noun does what the <em>-ing</em> word says. In <em>running water</em>, the water runs, so <em>running</em> is a verb and heads a VP. In <em>walking shoes</em>, the shoes don’t walk. <em>Walking</em> names the activity they’re for, and it’s a noun, as <em>tennis</em> is in <em>tennis shoes</em>.</p>
+<p>An adjective passes the tests in <a href="non-finite-clauses.html#non-finite-clauses-after-nominals">Chapter 14, §8.3</a>, as <em>tiring</em> does in <em>a very tiring climb</em> and <em>The climb seemed tiring</em>. If the word isn’t a noun, a meaning that has split from the verb’s makes it an adjective too, even if it doesn’t take <em>very</em>. A <em>running commentary</em> keeps pace with events, and nothing in it runs. <a href="https://doi.org/10.1017/9781316423530.007">Pullum and Huddleston 2002, ch.&nbsp;6, §2.4.3, p.&nbsp;541</a></p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Category</th>
+<th>What shows it</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noun</td>
+<td>It names an activity or its result, and the thing named by the next noun doesn’t do it.</td>
+<td><em>walking shoes</em>, <em>cooking equipment</em>, <em>closing time</em></td>
+</tr>
+<tr>
+<td>Verb</td>
+<td>The thing named by the next noun does it, and the word fails the tests for an adjective.</td>
+<td><em>running water</em>, <em>passing cars</em>, <em>growing costs</em></td>
+</tr>
+<tr>
+<td>Adjective</td>
+<td>It takes <em>very</em>, follows <em>seem</em>, or has a meaning the verb lacks without being a noun.</td>
+<td><em>a tiring climb</em>, <em>a running commentary</em>, <em>the opening sentence</em></td>
+</tr>
+</tbody>
+</table>
+<p>One form can belong in two rows. <em>Opening</em> is an adjective meaning ‘first’ in <em>the opening sentence</em>, but it’s a noun in <em>opening hours</em>. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.3</a></p>
+<p>Taking <em>walking</em> as a noun in <em>walking shoes</em> is a choice among analyses that CGEL allows. CGEL treats one word of this kind as a noun (p.&nbsp;449) and others as verbal bases in compounds (p.&nbsp;1651), and it says that some words fit more than one pattern. This book uses the noun for all of them.</p>
+<p>Compounds in <em>-ing</em> divide in a similar way. A guidebook calls a town <em>one of Madeira’s boat-building centers</em>. Those are places for boat-building, so the compound names an activity, and it’s a noun. In <em>berry-producing shrubs</em>, the shrubs produce the berries, and the compound is an adjective. CGEL has compounds of both kinds, nouns on p.&nbsp;1654 and adjectives on p.&nbsp;1658. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.4</a></p>
+<h3 id="adjective-and-verb-compounds">2.4 Adjective and verb compounds</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Examples</th>
+<th>Contributions of the bases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noun + adjective</td>
+<td><em>rust-resistant</em>, <em>sugar-free</em></td>
+<td>Specifies the resistance target or absent material</td>
+</tr>
+<tr>
+<td>Adjective + adjective</td>
+<td><em>pale-green</em>, <em>red-hot</em></td>
+<td>Qualifies the right base, by shade or intensity</td>
+</tr>
+<tr>
+<td>Noun + participial base</td>
+<td><em>wind-powered</em>, <em>hand-written</em></td>
+<td>Supplies the source or means of an action</td>
+</tr>
+<tr>
+<td>Measure expressions</td>
+<td><em>two metres wide</em>, <em>two-metre-wide</em>, <em>a two-year term</em></td>
+<td>The NP <em>two metres</em> modifies <em>wide</em> in the syntax. The compound adjectives <em>two-metre-wide</em> and <em>two-year</em> have a singular measure noun.</td>
+</tr>
+<tr>
+<td>Adjective + verb</td>
+<td><em>dry-clean</em>, <em>deep-fry</em></td>
+<td>Forms a conventional verb of a procedure</td>
+</tr>
+<tr>
+<td>Noun + verb</td>
+<td><em>handwash</em>, <em>proofread</em></td>
+<td>Forms a verb with a conventional relation between its parts</td>
+</tr>
+</tbody>
+</table>
+<p>The spacing and hyphenation of the examples vary by style and position. <em>The pole is two metres long</em> has a measure NP before the adjective. <em>A two-metre-long pole</em> packages the measure inside an adjective compound, and <em>metre</em> is singular there. The inflectional contrast survives some variation in the written mark. <em>Amy dry-cleaned the jacket</em> inflects the compound verb. Compare <em>Amy patted the jacket dry</em>, where <em>dry</em> is a separate, resultative AdjP. In the compound, the sense concerns the procedure used. <a href="inflection.html">Chapter 18</a> · <a href="punctuation.html#word-level-punctuation">Chapter 20, word-level punctuation</a></p>
+<p>In the first row of the table, the noun matches a complement the adjective can take in a phrase. <em>Rust-resistant</em> is close to <em>resistant to rust</em>, and <em>sugar-free</em> to <em>free of sugar</em>. Some adjectives that take such complements hardly ever form compounds. Amy can be <em>ashamed of the mess</em> or <em>afraid of heights</em>, but <em><span class="judgement star">*</span>mess-ashamed</em> and <em><span class="judgement star">*</span>height-afraid</em> aren’t available.</p>
+<p>A <em>power-hungry</em> councillor isn’t thereby hungry, and a <em>colour-blind</em> referee isn’t blind. In compounds like these, whose noun stands in for a complement, the bare adjective usually doesn’t follow from the compound. It does follow when the noun names a standard of comparison. A <em>pitch-dark</em> night is dark, and <em>snow-white</em> sheets are white. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.3.1</a></p>
+<p>Some compounds have a whole phrase as their source. <em>Out-of-date information</em> admits a three-word sequence as the source of an attributive adjective, and <em>the information is out of date</em> can express the same property with a PP.</p>
+<h4 id="hyphenated-modifiers">2.4.1 Hyphenated modifiers before a noun</h4>
+<p>A hyphen shows which words before a noun go together. It doesn’t say what category they make. When the last word inside the hyphens is a noun, the whole modifier is usually a noun too, as in <em>a front-page story</em> and <em>a late-night encounter</em>. In <em>end-of-season prices</em>, the head of the modifier is <em>end</em>, so that’s a noun as well. CGEL describes modifiers of this kind as noun-headed (p.&nbsp;1762).</p>
+<p>A number with a unit makes an adjective instead. In <em>a 45-minute trip</em>, <em>minute</em> is singular, although the trip takes <em>45 minutes</em>. <em>45-minute</em> isn’t an ordinary nominal, and CGEL (p.&nbsp;1660) takes such expressions as compound adjectives. An ordinal is different. <em>Seventeenth-century</em> in <em>a seventeenth-century farmhouse</em> says which century, not how long, and it’s a noun like <em>front-page</em>.</p>
+<p>Two other kinds are adjectives. <em>Low-key</em> passes a test for adjectives in <em>It’s a much more low-key place</em>. <em>Low-rise</em> in <em>a low-rise block</em> isn’t an ordinary nominal, because no noun <em>rise</em> with a suitable sense heads it. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.5</a></p>
+<p><em>Very</em> isn’t enough by itself. In <em>a very late-night snack</em>, <em>very</em> can modify <em>late</em> alone, as it does in <em>very late nights</em>. For <em>north</em> in <em>the north door</em>, see <a href="punctuation.html#compass-words">Chapter 20, §5.7</a>.</p>
+<h3 id="compound-reference-and-heads">2.5 Compounds with and without a semantic head</h3>
+<p><em>A key ring</em> is a kind of ring, and <em>a garden gate</em> is a kind of gate. The right-hand base gives a class that the compound further restricts.</p>
+<p><em>Pickpocket</em> names a person. It’s assembled from a verb and a noun, and the person named is neither an act of picking nor a kind of pocket. The term <strong>exocentric</strong> can be used for this relation between the referent of the compound and what its parts denote. The whole word has the distribution of a noun, including a regular plural <em>pickpockets</em>. Its external distribution and the semantic contributions of its bases are both relevant to the analysis.</p>
+<p>Some compound nouns describe people through one feature. <em>A redhead</em> normally designates a person with red hair. <em>Red hair</em> describes the property itself, and <em>a red-headed child</em> makes the class of person explicit. <em>A red head</em> can describe an actual head by colour and allows independent modification, as in <em>a bright red head against a dark background</em>. The context and distribution can support different structures for identical or similar sequences of sounds. A solid or divided spelling is a conventional cue. It’s especially useful when the meanings might otherwise be confused. <a href="punctuation.html#compound-spelling-and-grouping">Chapter 20, compounds in writing</a></p>
+<p>Some compounds of this kind end in a plural noun, as <em>bossy-boots</em> and <em>goody-two-shoes</em> do. Each usually names a single person, and it then takes singular determiners and singular agreement. <em>Dev is such a bossy-boots</em> has the singular count pattern <em>such a</em>, and <em>That goody-two-shoes has told the supervisor</em> has singular <em>that</em> and <em>has</em>. The <em>-s</em> belongs to <em>boots</em> or <em>shoes</em> inside the word, so the form of the final base doesn’t fix the number of the whole compound. <a href="noun-phrases.html#plural-marking-and-measures">Chapter 5, singular and plural</a> · <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §4.2.1</a></p>
+<h3 id="learned-combining-forms">2.6 Learned combining forms</h3>
+<p><em>Thermometer</em>, <em>thermostat</em>, and <em>thermography</em> have a recurring base associated with heat. <em>Barometer</em> and <em>speedometer</em> extend the set of instrument names with a form based on <em>meter</em>. Some of these pieces can occur as independent words or have a related independent form. Others, such as <em>thermo-</em> in these examples, are normally bound. The vowel written <em>o</em> before <em>graph</em> in <em>photograph</em>, <em>photomicrograph</em>, and <em>photographic</em> is part of the established word-building pattern. The bases and affixes enter complete English lexemes with the syntax and inflection of their respective categories.</p>
+<p>A recognizable combination can acquire a narrower meaning than its bases predict. <em>Microphone</em> is a device for receiving sound. <em>Microscope</em> uses a related first element and is an instrument for viewing. A reader can recognize that the words belong to families without having to compute their established functions from the parts. In an unfamiliar technical term, a first occurrence can pair the word with a plain description. The word’s transparent parts can then help readers remember the term once the intended meaning is known.</p>
+<h2 data-example-prefix="formation-" id="conversion"><span class="secno">3 </span>Conversion and the relations among lexemes</h2>
+<h3 id="same-base-shape-different-grammatical-category">3.1 Same base shape, different grammatical category</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-3.1a" style="--print-tree-width: 329.40000000000003px;"><summary><span class="ex-num">[3.1a]</span><span class="ex-sentence"><em>Amy found a <span class="u1">bottle</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1a"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V: found (verb)</li><li>Direct object, NP<ul><li>Determiner, DP: a (determinative)</li><li>Head, Nom: bottle (noun)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1a"><svg width="366" height="319" viewBox="0 0 366 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-3.1a diagram-desc-formation-3.1a"><title id="diagram-title-formation-3.1a">Constituent tree for example 3.1a</title><desc id="diagram-desc-formation-3.1a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="135.2798900604248" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="135.2798900604248" y1="36" x2="213.06682968139648" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="259"></line><line class="branch" x1="213.06682968139648" y1="105" x2="145.6038818359375" y2="127"></line><line class="branch" x1="213.06682968139648" y1="105" x2="280.52977752685547" y2="127"></line><line class="terminal-branch" x1="145.6038818359375" y1="174" x2="145.6038818359375" y2="259"></line><line class="branch" x1="280.52977752685547" y1="174" x2="236.35381317138672" y2="196"></line><line class="branch" x1="280.52977752685547" y1="174" x2="324.7057418823242" y2="196"></line><line class="terminal-branch" x1="236.35381317138672" y1="243" x2="236.35381317138672" y2="259"></line><line class="terminal-branch" x1="324.7057418823242" y1="243" x2="324.7057418823242" y2="259"></line></g><g><text x="135.2798900604248" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="282" class="word">Amy</text><text x="57.492950439453125" y="301" class="lex">(proper noun)</text><text x="213.06682968139648" y="74" class="relation">Head:</text><text x="213.06682968139648" y="97" class="category">VP</text><text x="145.6038818359375" y="143" class="relation">Head:</text><text x="145.6038818359375" y="166" class="category">V</text><text x="145.6038818359375" y="282" class="word">found</text><text x="145.6038818359375" y="301" class="lex">(verb)</text><text x="280.52977752685547" y="143" class="relation">Direct object:</text><text x="280.52977752685547" y="166" class="category">NP</text><text x="236.35381317138672" y="212" class="relation">Determiner:</text><text x="236.35381317138672" y="235" class="category">DP</text><text x="236.35381317138672" y="282" class="word">a</text><text x="236.35381317138672" y="301" class="lex">(determinative)</text><text x="324.7057418823242" y="212" class="relation">Head:</text><text x="324.7057418823242" y="235" class="category">Nom</text><text x="324.7057418823242" y="282" class="word">bottle</text><text x="324.7057418823242" y="301" class="lex">(noun)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V   found (verb)
+   └─ Direct object · NP
+      ├─ Determiner · DP   a (determinative)
+      └─ Head · Nom   bottle (noun)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-3.1b" style="--print-tree-width: 309.6px;"><summary><span class="ex-num">[3.1b]</span><span class="ex-sentence"><em>Amy <span class="u1">bottled</span> the juice.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 3.1b"><ul><li>Clause<ul><li>Subject, NP: Amy (proper noun)</li><li>Head, VP<ul><li>Head, V (preterite): bottled (verb)</li><li>Direct object, NP: the juice (NP)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 3.1b"><svg width="344" height="250" viewBox="0 0 344 250" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-3.1b diagram-desc-formation-3.1b"><title id="diagram-title-formation-3.1b">Constituent tree for example 3.1b</title><desc id="diagram-desc-formation-3.1b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="141.41636848449707" y1="36" x2="57.492950439453125" y2="58"></line><line class="branch" x1="141.41636848449707" y1="36" x2="225.33978652954102" y2="58"></line><line class="terminal-branch" x1="57.492950439453125" y1="105" x2="57.492950439453125" y2="190"></line><line class="branch" x1="225.33978652954102" y1="105" x2="168.30584716796875" y2="127"></line><line class="branch" x1="225.33978652954102" y1="105" x2="282.3737258911133" y2="127"></line><line class="terminal-branch" x1="168.30584716796875" y1="174" x2="168.30584716796875" y2="190"></line><line class="terminal-branch" x1="282.3737258911133" y1="174" x2="282.3737258911133" y2="190"></line></g><g><text x="141.41636848449707" y="28" class="category">Clause</text><text x="57.492950439453125" y="74" class="relation">Subject:</text><text x="57.492950439453125" y="97" class="category">NP</text><text x="57.492950439453125" y="213" class="word">Amy</text><text x="57.492950439453125" y="232" class="lex">(proper noun)</text><text x="225.33978652954102" y="74" class="relation">Head:</text><text x="225.33978652954102" y="97" class="category">VP</text><text x="168.30584716796875" y="143" class="relation">Head:</text><text x="168.30584716796875" y="166" class="category">V (preterite)</text><text x="168.30584716796875" y="213" class="word">bottled</text><text x="168.30584716796875" y="232" class="lex">(verb)</text><text x="282.3737258911133" y="143" class="relation">Direct object:</text><text x="282.3737258911133" y="166" class="category">NP</text><text x="282.3737258911133" y="213" class="word">the juice</text><text x="282.3737258911133" y="232" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   Amy (proper noun)
+└─ Head · VP
+   ├─ Head · V (preterite)   bottled (verb)
+   └─ Direct object · NP   the juice (NP)</code></pre></details>
+
+</div>
+<p>The noun <em>bottle</em> gives the verb in <a class="ref" href="#ex-formation-3.1b">[3.1b]</a> a ready interpretation involving a container. The verb can take <em>-ed</em> and a direct object, whereas the noun can take a determiner and plural <em>-s</em>. Other noun-to-verb patterns involve removal (<em>skin the fruit</em>) or the use of an instrument (<em>brush the floor</em>). The direction of formation can be clear from the available meaning and historical evidence in some cases. For a pair such as noun and verb <em>answer</em>, the contemporary distributions establish two uses even when a claim about which came first requires a separate inquiry.</p>
+<h3 id="what-changes-when-conversion-applies">3.2 What changes when conversion applies?</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Source relation</th>
+<th>Example</th>
+<th>Evidence about the category in use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noun and verb, with a container reading</td>
+<td><em>a bottle / bottled the juice</em></td>
+<td>Count determination compared with verbal tense and object</td>
+</tr>
+<tr>
+<td>Noun and verb, with provision or removal</td>
+<td><em>a label / labelled the box</em>, <em>the skin / skinned the fruit</em></td>
+<td>The object gets a label or has a skin removed</td>
+</tr>
+<tr>
+<td>Verb and noun, with act, event, or result</td>
+<td><em>to reply / two replies</em>, <em>to cut / a cut</em></td>
+<td>The event or result can be counted and modified as nominal</td>
+</tr>
+<tr>
+<td>Adjective and verb, with change of state</td>
+<td><em>a dry towel / dried the towel</em></td>
+<td>The adjective grades and modifies nouns, and the verb inflects for tense</td>
+</tr>
+<tr>
+<td>Noun and adjective, from fruit to colour</td>
+<td><em>peeled an orange / a very orange dress</em></td>
+<td>The fruit noun takes <em>an</em> as determiner. The colour adjective takes <em>very</em> as a degree modifier.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Empty</em> as verb can be transitive in <em>Amy emptied the tank</em> or intransitive in <em>The tank emptied</em>. The adjective can be predicative (<em>The tank was empty</em>) and can enter an ordinary degree contrast (<em>almost empty</em>). Making a verb available opens positions for dependents within a VP.</p>
+<p>A word newly used as a verb can have a restricted set of those positions and a context-dependent interpretation. <em>Pocket the receipt</em> has an obvious location reading. <em>Pocket the difference</em> is interpreted conventionally as keeping the extra money for oneself. An account of conversion needs both the lexical meanings and the syntax of the resulting word.</p>
+<p>Conversion from adjective to noun typically gives a count noun. <em>Two hopefuls</em> has a plural ending, and <em>a complete unknown</em> has the indefinite article. In <em>the elderly</em>, by contrast, the adjective heads the nominal without becoming a noun. It still takes degree modification (<em>the very elderly</em>), but neither a plural ending (<em><span class="judgement star">*</span>the elderlies</em>) nor <em>a</em>. <a href="noun-phrases.html#fused-head-distribution">Chapter 5, adjectives in independent NPs</a></p>
+<p>A few nouns converted from adjectives occur normally or only in the plural, as in <em>Pack the essentials</em> and <em>a shelf of sundries</em>. Their <em>-s</em> is still the plural inflection, and they take plural agreement (<em>The essentials are in the blue bag</em>). <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §3.3</a></p>
+<p>Two forms can look related without supporting the same direction of formation. <em>A run</em> has several meanings recoverable from running, including a journey or attempt. <em>A walk</em> can denote an itinerary as well as the act. A separate inquiry about which word was recorded first can illuminate the history. It can’t by itself resolve whether modern speakers interpret an unfamiliar token by relating the noun and verb.</p>
+<p>The corpus supplies <em>Many people e-mail her</em> and <em>in an e-mail</em>. The first <em>e-mail</em> heads a VP and takes <em>her</em> as direct object within it. The second heads the nominal in an NP with the determiner <em>an</em>. The spelling stays the same while the distribution and the relation to the message change. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.1</a></p>
+<h3 id="conversion-and-implicit-relations">3.3 Meaning relations in conversion to verbs</h3>
+<p><em>To bottle juice</em> can mean putting juice in bottles. <em>To skin a peach</em> means removing its skin. <em>To email Eve</em> can mean sending Eve a message by a particular means, and <em>to referee a match</em> means acting in the capacity of a referee. The verbal constructions differ in what an object contributes. The noun base is compatible with several recurrent relations, so a putative conversion analysis should specify the one that works in the example.</p>
+<p>A new verb may be interpretable in a setting that makes one of those relations salient. In an unfamiliar setting the same use can leave the intended action open.</p>
+<p>One can also compare nouns with their related verbs. <em>A reply</em> can be an act or the message produced by replying. <em>A cut</em> can be an action, a mark, or an injury that results from it. <em>A break</em> can be a period when an activity is interrupted. The plural and determiner give evidence for the noun category in <em>two replies</em> and <em>the break</em>. The noun and verb may both have several established senses. The direction in which one lexeme historically arose from another calls for different evidence from the analysis of what each word now licenses or denotes.</p>
+<h2 data-example-prefix="formation-" id="derivation"><span class="secno">4 </span>Derivational constructions</h2>
+<h3 id="some-recurrent-operations">4.1 Recurrent derivations and restrictions on their bases</h3>
+<p>The tables here and in §4.3 include some formations that CGEL analyses as compounds. It treats <em>micro-</em> as a combining form, <em>over-</em> as a prepositional base even where it expresses excess, and <em>like</em> as the second base in <em>childlike</em> (pp.&nbsp;1678, 1684, 1711).</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Examples</th>
+<th>Possible contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person or instrument noun</td>
+<td><em>teacher, opener</em></td>
+<td>Does or enables the activity.</td>
+</tr>
+<tr>
+<td>Event or state nominalization</td>
+<td><em>inspection, readiness</em></td>
+<td>Treats an event or state as nominal content.</td>
+</tr>
+<tr>
+<td>Adjective from verb</td>
+<td><em>washable, readable</em></td>
+<td>Gives a disposition or possibility concerning the verb’s action.</td>
+</tr>
+<tr>
+<td>Adjective from noun</td>
+<td><em>cloudy, childlike</em></td>
+<td>Describes a property or resemblance.</td>
+</tr>
+<tr>
+<td>Verb from adjective</td>
+<td><em>widen, modernize</em></td>
+<td>Describes a change or causing a change.</td>
+</tr>
+<tr>
+<td>Negative, reversal, or removal</td>
+<td><em>unfair, untie, de-ice</em></td>
+<td>The kind of operation depends on the base and construction.</td>
+</tr>
+<tr>
+<td>Evaluation or size</td>
+<td><em>booklet, duckling</em></td>
+<td>Can specify small size, age, or an evaluative association.</td>
+</tr>
+<tr>
+<td>Relation to name or place</td>
+<td><em>Canadian, Shakespearean</em></td>
+<td>Relates the expression to a place, person, or associated tradition.</td>
+</tr>
+</tbody>
+</table>
+<p>An affix can have restrictions that a translation of its meaning doesn’t predict. <em>Widen</em> and <em>shorten</em> are available, and English has <em>make narrow</em> beside <em>narrow</em> as a verb. The availability of one adjective–verb pair doesn’t license every formation with <em>-en</em>. Conversely, speakers can assign a meaning to a new word in a productive pattern before it has a dictionary entry. An attestation establishes one use, and a range of independent coinages is better evidence about productivity.</p>
+<h3 id="nominalisation-and-what-is-left-implicit">4.2 Nominalization and what is left implicit</h3>
+<details class="example has-diagram print-branching" id="ex-formation-4.1" style="--print-tree-width: 533.7px;"><summary><span class="ex-num">[4.1]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The closure of the side door<span class="constituent-bracket">]</span> interrupted the rehearsal.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.1"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N: closure (noun)</li><li>Complement, PP: of the side door (PP)</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: interrupted (verb)</li><li>Direct object, NP: the rehearsal (NP)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.1"><svg width="593" height="319" viewBox="0 0 593 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.1 diagram-desc-formation-4.1"><title id="diagram-title-formation-4.1">Constituent tree for example 4.1</title><desc id="diagram-desc-formation-4.1">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="297.0126438140869" y1="36" x2="134.67813873291016" y2="58"></line><line class="branch" x1="297.0126438140869" y1="36" x2="459.3471488952637" y2="58"></line><line class="branch" x1="134.67813873291016" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="134.67813873291016" y1="105" x2="209.22432708740234" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="209.22432708740234" y1="174" x2="153.20287322998047" y2="196"></line><line class="branch" x1="209.22432708740234" y1="174" x2="265.2457809448242" y2="196"></line><line class="terminal-branch" x1="153.20287322998047" y1="243" x2="153.20287322998047" y2="259"></line><line class="terminal-branch" x1="265.2457809448242" y1="243" x2="265.2457809448242" y2="259"></line><line class="branch" x1="459.3471488952637" y1="105" x2="397.41868591308594" y2="127"></line><line class="branch" x1="459.3471488952637" y1="105" x2="521.2756118774414" y2="127"></line><line class="terminal-branch" x1="397.41868591308594" y1="174" x2="397.41868591308594" y2="259"></line><line class="terminal-branch" x1="521.2756118774414" y1="174" x2="521.2756118774414" y2="259"></line></g><g><text x="297.0126438140869" y="28" class="category">Clause</text><text x="134.67813873291016" y="74" class="relation">Subject:</text><text x="134.67813873291016" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="209.22432708740234" y="143" class="relation">Head:</text><text x="209.22432708740234" y="166" class="category">Nom</text><text x="153.20287322998047" y="212" class="relation">Head:</text><text x="153.20287322998047" y="235" class="category">N</text><text x="153.20287322998047" y="282" class="word">closure</text><text x="153.20287322998047" y="301" class="lex">(noun)</text><text x="265.2457809448242" y="212" class="relation">Complement:</text><text x="265.2457809448242" y="235" class="category">PP</text><text x="265.2457809448242" y="282" class="word">of the side door</text><text x="265.2457809448242" y="301" class="lex">(PP)</text><text x="459.3471488952637" y="74" class="relation">Head:</text><text x="459.3471488952637" y="97" class="category">VP</text><text x="397.41868591308594" y="143" class="relation">Head:</text><text x="397.41868591308594" y="166" class="category">V</text><text x="397.41868591308594" y="282" class="word">interrupted</text><text x="397.41868591308594" y="301" class="lex">(verb)</text><text x="521.2756118774414" y="143" class="relation">Direct object:</text><text x="521.2756118774414" y="166" class="category">NP</text><text x="521.2756118774414" y="282" class="word">the rehearsal</text><text x="521.2756118774414" y="301" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Head · N   closure (noun)
+│     └─ Complement · PP   of the side door (PP)
+└─ Head · VP
+   ├─ Head · V   interrupted (verb)
+   └─ Direct object · NP   the rehearsal (NP)</code></pre></details>
+
+<p>A previous clause can say <em>The crew closed the side door</em>. In <a class="ref" href="#ex-formation-4.1">[4.1]</a>, the related noun heads the nominal within an NP that functions as subject in the clause. The NP identifies the closing event, and an <em>of</em>-PP identifies the door. The closer can be omitted. In a report about responsibility, <em>who closed the door</em> may need to be stated. In a schedule, identifying the change can be enough. Nominalization gives a writer one way to make an event the topic of later discourse. <a href="noun-phrases.html">Chapter 5</a> · <a href="information-packaging.html#topic-and-focus">Chapter 16, topic and focus</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<p><span id="the-unnamed-doer"></span>Leaving out whoever did it is the usual pattern. In the treebank, when a nominalization has an <em>of</em>-PP that gives what would be the object of the verb, the sentence doesn’t say who or what did it in 60% of cases, as in <em>The invocation of God in the Gettysburg Address is both accidental and entirely predictable</em>. A genitive names the doer in 5%, and a <em>by</em>-PP in 2.7%. Mostly, when the doer is named, it’s elsewhere in the sentence. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.10</a> · <a href="description-and-evidence.html#shares-checked-by-sampling">How these shares were checked</a></p>
+<h3 id="how-derivational-families-are-related">4.3 Competing derivations within word families</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Function</th>
+<th>Recurrent choices</th>
+<th>Comparison worth making</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>State or property noun</td>
+<td><em>-ness</em> in <em>politeness</em>, <em>-ity</em> in <em>clarity</em></td>
+<td>Spelling, stress, and eligibility of the base can differ</td>
+</tr>
+<tr>
+<td>Event or result noun</td>
+<td><em>-ment</em> in <em>arrangement</em>, <em>-ation</em> in <em>presentation</em>, <em>-al</em> in <em>refusal</em>, <em>-ing</em> in <em>recording</em></td>
+<td>A noun can denote a process, its result, or an object involved in it</td>
+</tr>
+<tr>
+<td>Participant, instrument, or role</td>
+<td><em>-er</em> in <em>builder</em>, <em>-ee</em> in <em>employee</em>, <em>-ist</em> in <em>violinist</em></td>
+<td><em>-er</em> can make an instrument noun and <em>-ee</em> needn’t always mean recipient</td>
+</tr>
+<tr>
+<td>Property, resemblance, or relation</td>
+<td><em>-ful</em>, <em>-less</em>, <em>-ish</em>, <em>-like</em>, <em>-al</em></td>
+<td><em>Childlike</em> and <em>childish</em> often differ evaluatively</td>
+</tr>
+<tr>
+<td>Manner or other adverbial relation</td>
+<td><em>-ly</em> in <em>carefully</em>, <em>-wise</em> in <em>clockwise</em></td>
+<td><em>Friendly</em> is itself an adjective, as in <em>a friendly visit</em></td>
+</tr>
+<tr>
+<td>Make or become</td>
+<td><em>-en</em> in <em>widen</em>, <em>-ize</em> in <em>modernize</em>, <em>-ify</em> in <em>simplify</em></td>
+<td>Each has lexical restrictions and the resulting verbs differ in valency</td>
+</tr>
+<tr>
+<td>Temporal, spatial, or numerical modification</td>
+<td><em>pre-</em>, <em>post-</em>, <em>sub-</em>, <em>over-</em>, <em>multi-</em></td>
+<td><em>Over-</em> can locate, refer to excess, or change the action’s extent</td>
+</tr>
+<tr>
+<td>Evaluation, category, or status</td>
+<td><em>-let</em>, <em>micro-</em>, <em>ex-</em>, <em>-hood</em>, <em>-ship</em></td>
+<td>Small size, former status, and collective or social relation are distinct readings</td>
+</tr>
+</tbody>
+</table>
+<p>The contrasts in the table concern families of constructions, with individual words subject to lexical restrictions. <em>Clarity</em> and <em>clearness</em> can be near synonyms, but the nominalizer in <em>clarity</em> comes with a base change. Compare <em>productive/productivity</em>, where the stress shifts, and <em>fair/fairness</em>, with stable stress.</p>
+<p>The suffixes <em>-ness</em> and <em>-ity</em> also accept different bases. <em>Open-mindedness</em>, <em>thanklessness</em>, <em>childishness</em>, and <em>timeliness</em> show <em>-ness</em> following other suffixes freely, and it’s the default for a new noun from an adjective. The suffix <em>-ity</em> doesn’t attach after <em>-ed</em>, <em>-ful</em>, <em>-ish</em>, <em>-less</em>, or <em>-ly</em>, all of which leave the stress of their base alone, so there’s no <em><span class="judgement star">*</span>thanklessity</em> or <em><span class="judgement star">*</span>childishity</em>. The suffix <em>-able</em> often leaves the stress alone too (<em>wash</em>, <em>washable</em>), but <em>-ity</em> combines with it readily, as in <em>washability</em> and <em>resealability</em>. For a new noun from an <em>-able</em> adjective, <em>-ity</em> is the productive choice. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.7.2 and 5.8</a></p>
+<p>Some affixes occur inside others and condition vowel and stress alternations. In <em>readability</em>, the <em>-able</em> and <em>-ability</em> relation is regular across many words. The family <em>permit/permission</em> has shared structure and meaning without a general operation that turns any ending <em>-mit</em> into a new noun in <em>-mission</em>. Spelling alternations can supply clues to family membership, and distribution across potential bases supplies separate evidence of productivity.</p>
+<p>Compare <em>may be misinterpreted</em>, <em>the misinterpretation of questions</em>, and <em>errors or misinterpretations</em>. The verb <em>misinterpret</em> has the verbal inflection <em>-ed</em> in the first passage. The nominalization <em>misinterpretation</em> occurs within an NP with an <em>of</em>-PP in the second. The final <em>-s</em> in the third is plural inflection on the derived noun. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.2</a></p>
+<p>Where <em>over-</em> refers to excess, it contrasts with <em>super-</em>. On adjectives in new formations, <em>over-</em> means ‘too’, so an <em>overcautious</em> driver is more cautious than the situation requires. <em>Super-</em> usually intensifies instead. A <em>supercautious</em> driver is very cautious, which can be meant as praise. <em>Super-</em> sometimes has the ‘too’ reading as well, but much less often than <em>over-</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.4</a></p>
+<p><em>Out-</em> forms verbs of surpassing. <em>Chi outswam Dev</em> says that Chi swam faster or farther than Dev. <em>The new model outsold the old one</em> compares two sets of sales, with the second term of the comparison as direct object and no <em>than</em>. The prefix makes the verb transitive even when its base takes no object. <em>Swim</em> can’t take the person surpassed as its object (<em><span class="judgement star">*</span>Chi swam Dev</em>), but <em>outswim</em> can.</p>
+<p>CGEL counts verbs like <em>outlast</em> as compounds whose first base is the preposition (pp.&nbsp;1660–1661). That change in valency, and a meaning unrelated to the preposition <em>out</em>, mark <em>out-</em> here as a prefix instead, and the verbs as derivatives. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.2.2</a> · <a href="comparative-constructions.html#lexical-comparisons">Chapter 13, lexical comparisons</a></p>
+<p>The pattern is productive. It takes verbs (<em>outsell</em>, <em>outswim</em>) and nouns (<em>outwit</em>), and some bases could be either (<em>outvote</em>, <em>outscore</em>). <em>Outsmart</em>, built on an adjective, is an exception (CGEL, p.&nbsp;1679). A proper name can serve as base, as in Hamlet’s <em>out-Herods Herod</em>. A reader meeting <em>Dev out-baked everyone at the fair</em> for the first time can interpret it from the pattern. <a href="https://www.gutenberg.org/cache/epub/1524/pg1524.txt">Project Gutenberg, <em>Hamlet</em></a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-6769/">CGEL commentary, CG-6769</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-8723/">CGEL commentary, CG-8723</a></p>
+<h3 id="negative-reversative-and-opposed">4.4 Negation, reversal, removal, and opposition</h3>
+<p><em>Unfair</em> predicates a negative quality. <em>Unlock</em> describes reversal of a locking state, and <em>unpack</em> can remove things from their packing. <em>De-ice</em> names removal of ice. <em>Anti-theft</em> describes something intended to oppose theft. A blanket definition ‘adds not’ would miss these relations. The prefixes also differ in which categories they attach to and in how a formed word can be used. <em>An anti-theft device</em> supplies purpose or design. <em>A theft-free location</em> can make a claim about the absence of theft. In a notice, the two formulations make different commitments even if the policy behind the notice is the same.</p>
+<p><em>Un-</em> on a verb usually expresses reversal, as in <em>unlock</em>, and <em>dis-</em> often reverses too (<em>disassemble</em>, <em>disembark</em>). A prefix with a negative sense is rare on verbs, and CGEL (p.&nbsp;1689) gives only <em>dis-</em>, the prefix of <em>disapprove</em> and <em>disbelieve</em>. Even these don’t usually mean a bare ‘not approve’ or ‘not believe’. Someone who hasn’t heard of a proposal neither approves nor disapproves of it, and a listener who suspends judgment about a rumour neither believes nor disbelieves it. Like other negative affixes, <em>dis-</em> leaves the clause positive, so <em>Dev disapproves of the proposal</em> can continue <em>and so does Chi</em>. <a href="negation.html#subclausal-negation">Chapter 9, negative expressions inside positive clauses</a> · <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.5.1–5.5.2</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-2595/">CGEL commentary, CG-2595</a></p>
+<p>Adjectives in <em>-ful</em> have two common kinds of negative counterpart. The usual one is an adjective in <em>-less</em> on the same base (<em>hopeful</em>, <em>hopeless</em>; <em>thoughtful</em>, <em>thoughtless</em>), and quite a few take <em>un-</em> instead or as well (<em>unlawful</em>, <em>unmindful</em>). Where a base has both, the two can differ in meaning. An <em>unlawful</em> search breaks a law, while in a <em>lawless</em> town the law goes largely unenforced. Nor are all pairs in <em>-ful</em> and <em>-less</em> opposites. <em>Pitiful</em> living conditions arouse pity, while a <em>pitiless</em> critic shows none. The two negative affixes don’t normally combine, so there’s no <em><span class="judgement star">*</span>unthoughtless</em> beside <em>thoughtless</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.5.1 and 5.8</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-8659/">CGEL commentary, CG-8659</a></p>
+<p>Degree, politeness, and local evaluation can change the reading of a formation. <em>Childish</em> can negatively evaluate behaviour, and <em>childlike</em> can present a likeness without that judgment. <em>Reddish</em> can qualify category membership. In <em>I’ll be there at sixish</em>, a closely related formation presents an approximate time and has an informal distribution. <em>Booklet</em> contains a suffix associated with small size, with established kinds rather than a general rule for any small thing.</p>
+<p>Descriptions of people can likewise contain a gender-marking form, as with <em>actor</em> and <em>actress</em>. Different texts and speakers use the pair in different ways. The availability of marked and unmarked forms doesn’t establish which is preferred in someone’s self-description.</p>
+<h3 id="nominalisation-with-and-without-an-event-interpretation">4.5 Nominalization with and without an event interpretation</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-4.2a" style="--print-tree-width: 489.6px;"><summary><span class="ex-num">[4.2a]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The recording of the announcement<span class="constituent-bracket">]</span> took an hour.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2a"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N: recording (noun)</li><li>Complement, PP: of the announcement (PP)</li></ul></li></ul></li><li>Head, VP: took an hour (VP)</li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2a"><svg width="544" height="319" viewBox="0 0 544 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.2a diagram-desc-formation-4.2a"><title id="diagram-title-formation-4.2a">Constituent tree for example 4.2a</title><desc id="diagram-desc-formation-4.2a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="311.6860046386719" y1="36" x2="149.60237884521484" y2="58"></line><line class="branch" x1="311.6860046386719" y1="36" x2="473.7696304321289" y2="58"></line><line class="branch" x1="149.60237884521484" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="149.60237884521484" y1="105" x2="239.07280731201172" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="239.07280731201172" y1="174" x2="164.91786193847656" y2="196"></line><line class="branch" x1="239.07280731201172" y1="174" x2="313.2277526855469" y2="196"></line><line class="terminal-branch" x1="164.91786193847656" y1="243" x2="164.91786193847656" y2="259"></line><line class="terminal-branch" x1="313.2277526855469" y1="243" x2="313.2277526855469" y2="259"></line><line class="terminal-branch" x1="473.7696304321289" y1="105" x2="473.7696304321289" y2="259"></line></g><g><text x="311.6860046386719" y="28" class="category">Clause</text><text x="149.60237884521484" y="74" class="relation">Subject:</text><text x="149.60237884521484" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="239.07280731201172" y="143" class="relation">Head:</text><text x="239.07280731201172" y="166" class="category">Nom</text><text x="164.91786193847656" y="212" class="relation">Head:</text><text x="164.91786193847656" y="235" class="category">N</text><text x="164.91786193847656" y="282" class="word">recording</text><text x="164.91786193847656" y="301" class="lex">(noun)</text><text x="313.2277526855469" y="212" class="relation">Complement:</text><text x="313.2277526855469" y="235" class="category">PP</text><text x="313.2277526855469" y="282" class="word">of the announcement</text><text x="313.2277526855469" y="301" class="lex">(PP)</text><text x="473.7696304321289" y="74" class="relation">Head:</text><text x="473.7696304321289" y="97" class="category">VP</text><text x="473.7696304321289" y="282" class="word">took an hour</text><text x="473.7696304321289" y="301" class="lex">(VP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Head · N   recording (noun)
+│     └─ Complement · PP   of the announcement (PP)
+└─ Head · VP   took an hour (VP)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-4.2b" style="--print-tree-width: 594px;"><summary><span class="ex-num">[4.2b]</span><span class="ex-sentence"><em><span class="constituent-bracket">[</span>The recording of the announcement<span class="constituent-bracket">]</span> was inaudible.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.2b"><ul><li>Clause<ul><li>Subject, NP<ul><li>Determiner, DP: The (determinative)</li><li>Head, Nom<ul><li>Head, N: recording (noun)</li><li>Complement, PP: of the announcement (PP)</li></ul></li></ul></li><li>Head, VP<ul><li>Head, V: was (verb)</li><li>Predicative complement, AdjP: inaudible (adjective)</li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.2b"><svg width="661" height="319" viewBox="0 0 661 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.2b diagram-desc-formation-4.2b"><title id="diagram-title-formation-4.2b">Constituent tree for example 4.2b</title><desc id="diagram-desc-formation-4.2b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="326.16100311279297" y1="36" x2="149.60237884521484" y2="58"></line><line class="branch" x1="326.16100311279297" y1="36" x2="502.7196273803711" y2="58"></line><line class="branch" x1="149.60237884521484" y1="105" x2="60.13195037841797" y2="127"></line><line class="branch" x1="149.60237884521484" y1="105" x2="239.07280731201172" y2="127"></line><line class="terminal-branch" x1="60.13195037841797" y1="174" x2="60.13195037841797" y2="259"></line><line class="branch" x1="239.07280731201172" y1="174" x2="164.91786193847656" y2="196"></line><line class="branch" x1="239.07280731201172" y1="174" x2="313.2277526855469" y2="196"></line><line class="terminal-branch" x1="164.91786193847656" y1="243" x2="164.91786193847656" y2="259"></line><line class="terminal-branch" x1="313.2277526855469" y1="243" x2="313.2277526855469" y2="259"></line><line class="branch" x1="502.7196273803711" y1="105" x2="441.88368225097656" y2="127"></line><line class="branch" x1="502.7196273803711" y1="105" x2="563.5555725097656" y2="127"></line><line class="terminal-branch" x1="441.88368225097656" y1="174" x2="441.88368225097656" y2="259"></line><line class="terminal-branch" x1="563.5555725097656" y1="174" x2="563.5555725097656" y2="259"></line></g><g><text x="326.16100311279297" y="28" class="category">Clause</text><text x="149.60237884521484" y="74" class="relation">Subject:</text><text x="149.60237884521484" y="97" class="category">NP</text><text x="60.13195037841797" y="143" class="relation">Determiner:</text><text x="60.13195037841797" y="166" class="category">DP</text><text x="60.13195037841797" y="282" class="word">The</text><text x="60.13195037841797" y="301" class="lex">(determinative)</text><text x="239.07280731201172" y="143" class="relation">Head:</text><text x="239.07280731201172" y="166" class="category">Nom</text><text x="164.91786193847656" y="212" class="relation">Head:</text><text x="164.91786193847656" y="235" class="category">N</text><text x="164.91786193847656" y="282" class="word">recording</text><text x="164.91786193847656" y="301" class="lex">(noun)</text><text x="313.2277526855469" y="212" class="relation">Complement:</text><text x="313.2277526855469" y="235" class="category">PP</text><text x="313.2277526855469" y="282" class="word">of the announcement</text><text x="313.2277526855469" y="301" class="lex">(PP)</text><text x="502.7196273803711" y="74" class="relation">Head:</text><text x="502.7196273803711" y="97" class="category">VP</text><text x="441.88368225097656" y="143" class="relation">Head:</text><text x="441.88368225097656" y="166" class="category">V</text><text x="441.88368225097656" y="282" class="word">was</text><text x="441.88368225097656" y="301" class="lex">(verb)</text><text x="563.5555725097656" y="143" class="relation">Predicative complement:</text><text x="563.5555725097656" y="166" class="category">AdjP</text><text x="563.5555725097656" y="282" class="word">inaudible</text><text x="563.5555725097656" y="301" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP
+│  ├─ Determiner · DP   The (determinative)
+│  └─ Head · Nom
+│     ├─ Head · N   recording (noun)
+│     └─ Complement · PP   of the announcement (PP)
+└─ Head · VP
+   ├─ Head · V   was (verb)
+   └─ Predicative complement · AdjP   inaudible (adjective)</code></pre></details>
+
+</div>
+<p>In <a class="ref" href="#ex-formation-4.2a">[4.2a]</a> the subject denotes an activity that can take time. In <a class="ref" href="#ex-formation-4.2b">[4.2b]</a> the subject denotes what one can play back and listen to. <em>Three recordings</em> usually counts products or separate events, while <em>recording continued throughout the day</em> makes available an activity without individuating events.</p>
+<p>The same surface form in <em>Recording the announcement took an hour</em> has verbal syntax, with <em>the announcement</em> as direct object in the VP headed by the gerund-participle <em>recording</em>. The distinction is easier to see in <em>Recording it took an hour</em> than in a bare phrase such as <em>recording equipment</em>, where <em>recording</em> can participate in forming a compound. A nominalization can share part of its lexical meaning with a VP while permitting different complements and referential uses.</p>
+<h3 id="stress-and-base-shape-in-derivation">4.6 Changes in stress, sound, and spelling under derivation</h3>
+<p>In <em>teacher</em>, <em>carefulness</em>, and <em>childlike</em>, the base can be readily recognized in both sound and spelling. In other word families the stress or the pronunciation of the base can change. Compare the main stress in <em>photograph</em>, <em>photography</em>, and <em>photographic</em>. In <em>electric</em> and <em>electricity</em> the end of the base is also pronounced differently. In <em>decide</em> and <em>decision</em> the consonants and vowels show a still less straightforward relationship. The choice of affix can be associated with a set of changes, some predictable within a family and others learned with individual words.</p>
+<p>Prefixes also differ in whether they change shape. Negative <em>in-</em> changes with the consonant that follows it. Before /p/ and /b/ it’s <em>im-</em>, as in <em>impractical</em>. Before /l/, /m/, /n/, and /r/ its nasal disappears in speech, and the spelling doubles the first letter of the base (<em>illiterate</em>, <em>immeasurable</em>, <em>irreplaceable</em>). Elsewhere it stays <em>in-</em> (<em>indistinct</em>, <em>incapable</em>). These alternations are obligatory, whatever the style, though the pronunciation can vary further.</p>
+<p>Negative <em>un-</em> keeps its form in the same positions: <em>unpaved</em>, <em>unbiased</em>, <em>unlabelled</em>, <em>unmapped</em>, <em>unripe</em>. In ordinary speech the nasal of either prefix can also assimilate to a following consonant, so <em>unpaved</em> may be said with /m/, and <em>incapable</em> or <em>uncooked</em> with /ŋ/. This optional variation doesn’t show in the spelling. <em>In-</em> can also draw the stress away from its base, as in <em>potent</em> and <em>impotent</em> or <em>finite</em> and <em>infinite</em>, while <em>un-</em> leaves the stress of the base where it was. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.1.2–5.1.3 and 5.5.1</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-4282/">CGEL commentary, CG-4282</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-4292/">CGEL commentary, CG-4292</a> · <a href="https://homes.luddy.indiana.edu/gasser/HLW/PhonProcess/assimilation.html">Michael Gasser, <em>How Language Works</em>, §4.2, assimilation</a></p>
+<p>Similar meanings can have different conventional forms. <em>Clarity</em> and <em>readiness</em> are property nouns with different affixes. Established <em>width</em> can make <em>wideness</em> a marked choice for the measurement of a door, while <em>the wideness of the view</em> can invite a more qualitative description. This is evidence about competition between expressions under a particular interpretation. The fact that a base plus suffix would be easy to pronounce doesn’t settle how readily readers will use it for a familiar concept.</p>
+<p><span id="ise-or-ize"></span>The suffix in <em>modernize</em> can also be spelled <em>-ise</em>. This book has <em>-ize</em>, which is also the American spelling. In British English both are common, and some publishers have insisted on <em>-ize</em>. In 2002, Bauer and Huddleston reported that <em>-ise</em> was gaining ground in Australia and New Zealand. The choice doesn’t extend to words where the letters belong to the base. <em>Supervise</em>, <em>improvise</em>, and <em>disguise</em> always have <em>s</em>, and <em>capsize</em> always has <em>z</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.9, p.&nbsp;1715</a> · <em>Webster’s Dictionary of English Usage</em>, 1989, p.&nbsp;568</p>
+<h3 id="derived-adjectives-and-participles">4.7 Adjectives with a shape shared by a participle</h3>
+<div class="tree-comparison">
+<details class="example has-diagram print-branching" id="ex-formation-4.3a" style="--print-tree-width: 326.7px;"><summary><span class="ex-num">[4.3a]</span><span class="ex-sentence"><em>The guide is <span class="u1">very engaging</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3a"><ul><li>Clause<ul><li>Subject, NP: The guide (NP)</li><li>Head, VP<ul><li>Head, V: is (verb)</li><li>Predicative complement, AdjP<ul><li>Modifier, AdvP: very (adverb)</li><li>Head, Adj: engaging (adjective)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3a"><svg width="363" height="319" viewBox="0 0 363 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.3a diagram-desc-formation-4.3a"><title id="diagram-title-formation-4.3a">Constituent tree for example 4.3a</title><desc id="diagram-desc-formation-4.3a">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="131.34092617034912" y1="36" x2="59.765968322753906" y2="58"></line><line class="branch" x1="131.34092617034912" y1="36" x2="202.91588401794434" y2="58"></line><line class="terminal-branch" x1="59.765968322753906" y1="105" x2="59.765968322753906" y2="259"></line><line class="branch" x1="202.91588401794434" y1="105" x2="144.5319366455078" y2="127"></line><line class="branch" x1="202.91588401794434" y1="105" x2="261.29983139038086" y2="127"></line><line class="terminal-branch" x1="144.5319366455078" y1="174" x2="144.5319366455078" y2="259"></line><line class="branch" x1="261.29983139038086" y1="174" x2="216.4138641357422" y2="196"></line><line class="branch" x1="261.29983139038086" y1="174" x2="306.18579864501953" y2="196"></line><line class="terminal-branch" x1="216.4138641357422" y1="243" x2="216.4138641357422" y2="259"></line><line class="terminal-branch" x1="306.18579864501953" y1="243" x2="306.18579864501953" y2="259"></line></g><g><text x="131.34092617034912" y="28" class="category">Clause</text><text x="59.765968322753906" y="74" class="relation">Subject:</text><text x="59.765968322753906" y="97" class="category">NP</text><text x="59.765968322753906" y="282" class="word">The guide</text><text x="59.765968322753906" y="301" class="lex">(NP)</text><text x="202.91588401794434" y="74" class="relation">Head:</text><text x="202.91588401794434" y="97" class="category">VP</text><text x="144.5319366455078" y="143" class="relation">Head:</text><text x="144.5319366455078" y="166" class="category">V</text><text x="144.5319366455078" y="282" class="word">is</text><text x="144.5319366455078" y="301" class="lex">(verb)</text><text x="261.29983139038086" y="143" class="relation">Predicative complement:</text><text x="261.29983139038086" y="166" class="category">AdjP</text><text x="216.4138641357422" y="212" class="relation">Modifier:</text><text x="216.4138641357422" y="235" class="category">AdvP</text><text x="216.4138641357422" y="282" class="word">very</text><text x="216.4138641357422" y="301" class="lex">(adverb)</text><text x="306.18579864501953" y="212" class="relation">Head:</text><text x="306.18579864501953" y="235" class="category">Adj</text><text x="306.18579864501953" y="282" class="word">engaging</text><text x="306.18579864501953" y="301" class="lex">(adjective)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The guide (NP)
+└─ Head · VP
+   ├─ Head · V   is (verb)
+   └─ Predicative complement · AdjP
+      ├─ Modifier · AdvP   very (adverb)
+      └─ Head · Adj   engaging (adjective)</code></pre></details>
+
+<details class="example has-diagram print-branching" id="ex-formation-4.3b" style="--print-tree-width: 497.7px;"><summary><span class="ex-num">[4.3b]</span><span class="ex-sentence"><em>The guide is <span class="u1">engaging the audience</span>.</em></span></summary><div class="tree-text-alternative" role="group" aria-label="Constituent outline for example 4.3b"><ul><li>Clause<ul><li>Subject, NP: The guide (NP)</li><li>Head, VP<ul><li>Head, V (progressive auxiliary): is (verb)</li><li>Complement, gerund-participial VP<ul><li>Head, V: engaging (verb)</li><li>Direct object, NP: the audience (NP)</li></ul></li></ul></li></ul></li></ul></div><div class="diagram-tools" role="group" aria-label="Tree view"><button type="button" data-view="diagram">Diagram</button><button type="button" data-view="outline">Outline</button></div><div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable constituent diagram for example 4.3b"><svg width="553" height="319" viewBox="0 0 553 319" role="img" aria-hidden="true" aria-labelledby="diagram-title-formation-4.3b diagram-desc-formation-4.3b"><title id="diagram-title-formation-4.3b">Constituent tree for example 4.3b</title><desc id="diagram-desc-formation-4.3b">Branches connect constituents. Each branch names the function above the category. Words appear along the bottom in reading order, with their categories below them in parentheses. The Outline button gives the same structure as nested text.</desc><g><line class="branch" x1="190.98173809051514" y1="36" x2="59.765968322753906" y2="58"></line><line class="branch" x1="190.98173809051514" y1="36" x2="322.19750785827637" y2="58"></line><line class="terminal-branch" x1="59.765968322753906" y1="105" x2="59.765968322753906" y2="259"></line><line class="branch" x1="322.19750785827637" y1="105" x2="217.13184356689453" y2="127"></line><line class="branch" x1="322.19750785827637" y1="105" x2="427.2631721496582" y2="127"></line><line class="terminal-branch" x1="217.13184356689453" y1="174" x2="217.13184356689453" y2="259"></line><line class="branch" x1="427.2631721496582" y1="174" x2="371.02171325683594" y2="196"></line><line class="branch" x1="427.2631721496582" y1="174" x2="483.50463104248047" y2="196"></line><line class="terminal-branch" x1="371.02171325683594" y1="243" x2="371.02171325683594" y2="259"></line><line class="terminal-branch" x1="483.50463104248047" y1="243" x2="483.50463104248047" y2="259"></line></g><g><text x="190.98173809051514" y="28" class="category">Clause</text><text x="59.765968322753906" y="74" class="relation">Subject:</text><text x="59.765968322753906" y="97" class="category">NP</text><text x="59.765968322753906" y="282" class="word">The guide</text><text x="59.765968322753906" y="301" class="lex">(NP)</text><text x="322.19750785827637" y="74" class="relation">Head:</text><text x="322.19750785827637" y="97" class="category">VP</text><text x="217.13184356689453" y="143" class="relation">Head:</text><text x="217.13184356689453" y="166" class="category">V (progressive auxiliary)</text><text x="217.13184356689453" y="282" class="word">is</text><text x="217.13184356689453" y="301" class="lex">(verb)</text><text x="427.2631721496582" y="143" class="relation">Complement:</text><text x="427.2631721496582" y="166" class="category">gerund-participial VP</text><text x="371.02171325683594" y="212" class="relation">Head:</text><text x="371.02171325683594" y="235" class="category">V</text><text x="371.02171325683594" y="282" class="word">engaging</text><text x="371.02171325683594" y="301" class="lex">(verb)</text><text x="483.50463104248047" y="212" class="relation">Direct object:</text><text x="483.50463104248047" y="235" class="category">NP</text><text x="483.50463104248047" y="282" class="word">the audience</text><text x="483.50463104248047" y="301" class="lex">(NP)</text></g></svg></div><pre class="text" aria-hidden="true"><code>Clause
+├─ Subject · NP   The guide (NP)
+└─ Head · VP
+   ├─ Head · V (progressive auxiliary)   is (verb)
+   └─ Complement · gerund-participial VP
+      ├─ Head · V   engaging (verb)
+      └─ Direct object · NP   the audience (NP)</code></pre></details>
+
+</div>
+<p>The adjective in <a class="ref" href="#ex-formation-4.3a">[4.3a]</a> admits degree modification. The verb in <a class="ref" href="#ex-formation-4.3b">[4.3b]</a> licenses a direct object. Even when a guide is both engaging and engaging the audience, the two trees give different functions. A similarly spelled form can be ambiguous without the surrounding evidence. <em>The performance was exciting</em> readily ascribes a property, and <em>The performance was exciting the audience</em> describes a developing event. The adjective’s relation to the verb helps a hearer recover its meaning. Its category in the example follows from the construction. <a href="adjectives-and-adverbs.html#adjective-degree-diagnostics">Chapter 6, adjectives and verbs</a> · <a href="non-finite-clauses.html">Chapter 14, participial VPs</a></p>
+<p>Derivational affixes can also give ways of distinguishing related roles. <em>Performer</em> names a participant associated with performing, and its shape carries no gender distinction. <em>Actor</em> and <em>actress</em> have related uses, with <em>actor</em> also used for a person of any gender. <em>Host</em>, <em>hostess</em>, and <em>co-host</em> illustrate different relationships between established role names and derived words. Their availability doesn’t imply that every occupational noun can take the same suffix or that a present-day speaker has to choose between two gender-marked forms. In particular, referent gender and the grammatical category of the word are separate questions. <a href="noun-phrases.html#gender-in-nominal-pro-forms">Chapter 5, gender in nominal pro-forms</a></p>
+<h2 data-example-prefix="formation-" id="other-word-formation"><span class="secno">5 </span>Other routes to new words</h2>
+<h3 id="shortening-recombination-and-changed-pronunciation">5.1 Shortening, recombination, and changed pronunciation</h3>
+<p>A clipping shortens a base, as in <em>lab</em> from <em>laboratory</em>. An initialism is usually made up of initial letters. I use the term for those said as letter names, as in <em>BBC</em>, while an acronym such as <em>radar</em> is pronounced as a word. CGEL uses <em>initialism</em> for both and calls the first type <em>abbreviations</em> (pp.&nbsp;1632–1633). Blending joins two bases, usually shortening one or both, as in <em>brunch</em> (<a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§2.2–2.5</a>).</p>
+<p>Back-formation creates a morphologically simpler word, usually by dropping what looks like an affix, as in <em>edit</em> from <em>editor</em>. An account of the historical direction needs historical evidence. A present-day speaker can know the two words and their structural relation without knowing which entered English first.</p>
+<p>A clipping can enter ordinary inflection once it has become a word, as with <em>lab/labs</em>. A blend can come to name one particular thing. <em>Brunch</em> takes portions of <em>breakfast</em> and <em>lunch</em>, and names a meal of its own. Some sequences of initials are said both as letter names and as a word, and then the pronunciation in question decides between <em>initialism</em> and <em>acronym</em>. A trade name or newly coined label can also arise from deliberate invention with no secure contemporary division into English morphemes.</p>
+<p>Some shortenings add a suffix as well as losing part of the source. <em>Rugger</em> shortens <em>rugby</em> and adds <em>-er</em>. <em>Preggers</em> and <em>starkers</em> use a playful <em>-ers</em> ending familiar in British and Australian English. In <em>Chi is preggers</em>, the expression is an adjective and the final <em>s</em> is part of its form. Compare <em>lab/labs</em>, where <em>-s</em> marks plural number within the paradigm of the clipped noun. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston (2002), ch.&nbsp;19, §2.3.2</a></p>
+<p>A change in consonant or stress can distinguish related words. <em>Belief</em> and <em>believe</em> end in different consonants. Noun and verb <em>record</em> often differ in stress. Compare an ordinary conversion pair such as <em>a call/to call</em>, where the two have the same phonological base shape. In each case the category difference can be established by the syntax of the resulting expression. The phonological contrast supplies a separate property of a particular morphological family.</p>
+<h3 id="numbers-names-and-multipliers">5.2 Numbers, names, and multipliers</h3>
+<p>Numerical expressions show both word-level and syntactic combinations. <em>Fourteen</em> is an established complex cardinal. <em>Twenty-four</em> combines units in a recurrent pattern. <em>The twenty-fourth entry</em> expresses an ordinal, whereas <em>entry twenty-four</em> uses a number as an identifier. <em>A three-day permit</em> has a compound modifier containing singular <em>day</em>. <em>The permit lasts three days</em> uses a measure NP with plural <em>days</em>. This is one point where the difference between the internal structure of a word and a phrase has a visible effect on inflection.</p>
+<p><span id="numbers-that-count-and-name"></span>A number in an NP can count or name, and the question <em>How many?</em> separates the two uses. <em>18</em> answers it in <em>18 visitors</em>. It’s a determinative there, heading a DP in determiner function. In <em>bus 18</em> and <em>in 1554</em>, the number says which bus or which year, so it’s a noun.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr>
+<th>Expression</th>
+<th>Head</th>
+<th>The number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>18 visitors</em></td>
+<td><em>visitors</em></td>
+<td>Counts. A determinative, heading the determiner</td>
+</tr>
+<tr>
+<td><em>Section 104</em></td>
+<td><em>104</em></td>
+<td>Names. A noun, modified by <em>section</em></td>
+</tr>
+<tr>
+<td><em>the year 1554</em></td>
+<td><em>year</em></td>
+<td>Names. A noun, heading an NP that modifies <em>year</em></td>
+</tr>
+<tr>
+<td><em>587 b.c.</em></td>
+<td><em>587</em></td>
+<td>Names. A noun, modified by the PP <em>b.c.</em></td>
+</tr>
+<tr>
+<td><em>350 °F</em></td>
+<td><em>°F</em></td>
+<td>Counts. A determinative, heading the determiner</td>
+</tr>
+<tr>
+<td><em>a 75% tip</em></td>
+<td><em>tip</em></td>
+<td>Counts. A determinative, modifying <em>%</em> within <em>75%</em></td>
+</tr>
+</tbody>
+</table>
+<p><a href="punctuation.html#ranges-alternatives-and-labels">Chapter 20, §5.7</a> has trees for <em>Section 104</em> and <em>the year 1554</em>. This book takes <em>b.c.</em> after a year as a preposition, like <em>o’clock</em> after an hour (<a href="preposition-phrases.html#one-word-prepositions">Chapter 7, §7.1</a>). <a href="corpus/treebank-evidence.tsv">Treebank examples 19.6</a></p>
+<p>In <em>Hadid was born on 31 October 1950</em>, the day, the month, and the year form one unit without a head, like a personal name (<a href="noun-phrases.html#structure-of-names">Chapter 5, §7.3</a>). A month and a day, as in <em>May 6</em>, form one too. That’s a convention. CGEL (p.&nbsp;1719) lists the written forms of dates without choosing a head. It gives the structure of an ordinary NP to the spoken form with an ordinal and <em>of</em>. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.7</a></p>
+<p>A large cardinal can contain another composite cardinal. In <em>four hundred and twelve thousand three hundred and sixty</em>, <em>four hundred and twelve</em> is the multiplier of <em>thousand</em> and <em>three hundred and sixty</em> is the added amount. The grouping gives 412 × 1,000 + 360. <em>Thousand</em> is the head, and the multiplier modifies it. In the same way, <em>million</em> heads the DP in <em>3 million visitors</em>, and <em>3</em> is its modifier. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.10.1, p.&nbsp;1717</a></p>
+<p><em>Hundred</em> stays uninflected in <em>three hundred</em> and has the ordinary plural in the imprecise <em>hundreds of people</em>. <em>A</em> can replace <em>one</em> only at the start of a numeral. <em>One million one hundred thousand</em> has the variant <em>a million one hundred thousand</em>, but the second <em>one</em> has to stay, so <em><span class="judgement star">*</span>a million a hundred thousand</em> isn’t possible. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.10.1</a></p>
+<p><span id="written-numbers-and-fractions"></span>When a number above one hundred is spoken or spelled out, <em>and</em> usually comes before a final part below one hundred, as in <em>two hundred and six</em> and <em>three thousand and forty-one</em>. It can be left out, as in <em>two hundred six</em>. A hyphen joins the two parts of a numeral such as <em>twenty-one</em> or <em>ninety-nine</em>, alone or inside a longer number.</p>
+<p>A fraction such as <em>two thirds</em> is an NP. Its head is the noun <em>third</em>, formed from the ordinal, and <em>two</em> is the determiner, which is why <em>thirds</em> is plural. <em>A</em> can replace <em>one</em>, as in <em>a third</em>, and <em>half</em> can do without either, as in <em>half of the stock</em>.</p>
+<p>Both <em>two thirds</em> and <em>two-thirds</em> are in use. The hyphen is especially common when the fraction modifies a noun, as in <em>a two-thirds share</em>. Of the fractions like <em>two-thirds</em> in the treebank, all 9 that modify a noun have it, and so do 88 of the 113 others (78%), as in <em>Two-thirds of this new investment should come from the private sector</em>. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.11</a> · <a href="description-and-evidence.html#shares-checked-by-sampling">How these places were checked</a></p>
+<p>There’s no hyphen after <em>a</em> when the fraction stands on its own (<em>a third</em>), and usually none between the two parts when one of them already has a hyphen (<em>five twenty-fourths</em>). <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.10.1–5.10.2, pp.&nbsp;1717–1719</a> · <a href="https://doi.org/10.1017/9781316423530.021">Nunberg, Briscoe, and Huddleston 2002, ch.&nbsp;20, §8.2.2, p.&nbsp;1761</a> · <a href="https://doi.org/10.1075/z.232.c2">Biber et al.&nbsp;2021, §2.7.7.1, p.&nbsp;114</a> · Quirk et al.&nbsp;1985, §§6.64–6.69, pp.&nbsp;395–397</p>
+<p><span id="percentages-and-units"></span><em>Percent</em> is a noun (CGEL, p.&nbsp;504), and this book treats the sign <em>%</em> as one too. <em>Gates worked 30% of the time</em> has the same structure as <em>Gates worked 30 percent of the time</em>. Unit signs such as <em>°C</em> and <em>kg</em> are also nouns. The dollar sign is written first but read last, so <em>$80</em> has the structure of <em>eighty dollars</em>, and the determiner in <em>around $80</em> is the PP <em>around 80</em>. <a href="noun-phrases.html#what-can-function-as-determiner">Chapter 5, §1.2</a></p>
+<p>A measure can come directly before a noun, as in <em>1.2 g powder was mixed with 0.5 mL liquid</em>. Each measure there says how much, and it’s the determiner. A percentage says what kind or what share, and it’s a modifier, as in <em>3% hydrogen peroxide</em> and <em>a 75% tip</em>. An adjective can come before it (<em>fresh 3% hydrogen peroxide</em>), which wouldn’t be possible if the percentage were the determiner. <a href="corpus/treebank-evidence.tsv">Treebank examples 19.8</a></p>
+<p>A numerical prefix can be ambiguous. <em>Bi-</em> on an adjective of time can mean ‘every two’ or ‘twice per’, so a <em>biweekly</em> meeting may fall every second Tuesday or every Tuesday and Friday, and <em>bimonthly</em> has the same two readings. CGEL gives <em>biannual</em> only the sense ‘twice a year’ (p.&nbsp;1720, n.&nbsp;57). The American entry at Dictionary.com records ‘every two years’ as well, though its British entry doesn’t, and its usage note says that <em>semiannual</em> isn’t used for ‘every two years’ (<a href="https://www.dictionary.com/browse/biannual">Dictionary.com, <em>biannual</em></a> · <a href="https://www.dictionary.com/browse/semiannual"><em>semiannual</em></a>). A timetable that has to be followed exactly can avoid the ambiguity by naming the days. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §5.10.3</a> · <a href="adjuncts.html#time-duration-and-frequency">Chapter 8, frequency</a> · <a href="https://brettreynolds.ca/cgel-commentary/CG-4627/">CGEL commentary, CG-4627</a></p>
+<p>Place names and personal names can be bases for adjectives or further nouns. <em>Canadian</em> can be adjective in <em>a Canadian author</em> and noun in <em>three Canadians</em>. In <em>Shakespearean</em>, the interpretation can refer to authorship, period, or literary resemblance. The difference between <em>a Shakespearean soliloquy</em> and <em>a Shakespearean quarrel</em> depends on whether the reader takes the modifier to identify a source or an analogy. Forms with <em>-ism</em> or <em>-ist</em> can identify doctrines and adherents or specialize in other ways. Name-based formations often rely on knowledge of the person or place beyond the internal morphology.</p>
+<p><span id="nationality-words"></span>Many place names have both a related adjective and a noun for a person from there. The two often share a form, but not always.</p>
+<table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr>
+<th>Place</th>
+<th>Adjective</th>
+<th>One person</th>
+<th>The people in general</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Canada</td>
+<td><em>Canadian</em></td>
+<td><em>a Canadian</em></td>
+<td><em>the Canadians</em></td>
+</tr>
+<tr>
+<td>Portugal</td>
+<td><em>Portuguese</em></td>
+<td><em>a Portuguese</em></td>
+<td><em>the Portuguese</em></td>
+</tr>
+<tr>
+<td>Poland</td>
+<td><em>Polish</em></td>
+<td><em>a Pole</em></td>
+<td><em>the Poles</em></td>
+</tr>
+<tr>
+<td>the Netherlands</td>
+<td><em>Dutch</em></td>
+<td><em>a Dutchman</em>, <em>a Dutchwoman</em></td>
+<td><em>the Dutch</em></td>
+</tr>
+</tbody>
+</table>
+<p><em>Swedish</em>, <em>a Swede</em>, and <em>the Swedes</em> follow the Polish pattern. <em>French</em>, <em>Irish</em>, and <em>Welsh</em> follow the Dutch one. In <em>the Dutch</em>, the adjective heads the nominal, as <em>elderly</em> does in <em>the elderly</em>. It stands for the people in general, and <em><span class="judgement star">*</span>a Dutch</em> isn’t possible for one person. <a href="noun-phrases.html#fused-head-distribution">Chapter 5, adjectives in independent NPs</a></p>
+<p>Nouns in <em>-ese</em> have no plural ending (<em>three Portuguese</em>), and neither does <em>Swiss</em>. Some people avoid using these nouns for an individual, because they find <em>a Chinese</em> or <em>a Portuguese</em> old-fashioned or mildly offensive. The adjective is available instead, as in <em>a Chinese student</em>. No adjective is formed from <em>New Zealand</em>. The name itself is the modifier in <em>a New Zealand passport</em>, and a person is <em>a New Zealander</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §§5.6.1–5.6.2, pp.&nbsp;1693–1696</a> · <a href="https://doi.org/10.1017/9781316423530.019">Palmer, Huddleston, and Pullum 2002, ch.&nbsp;18, §4.1.3, p.&nbsp;1589</a></p>
+<h3 id="shortened-forms-in-the-grammar">5.3 Abbreviations and shortenings as spoken words</h3>
+<p>An abbreviation can stand in writing for a word that speakers pronounce in full. <em>Dr</em> in a title can be read aloud as <em>doctor</em>. Other shortenings have their own spoken forms. <em>Lab</em> is a word that can take a regular plural, and <em>radar</em> can serve as a base in <em>radar-based</em>. <a href="punctuation.html#apostrophes-reductions-and-abbreviations">Chapter 20, reductions and abbreviations</a></p>
+<p>Initial-letter forms can also combine with ordinary grammar. In <em>an NGO</em>, the article corresponds to the vowel at the start of the spoken letter name. <em>A URL</em> is appropriate with the ordinary English letter-name pronunciation beginning with /j/. The adjacent letters alone don’t decide the article. The choice depends on how the intended form is said. <a href="inflection.html#the-next-sound-conditions-the-article">Chapter 18, the article before a vowel</a></p>
+<p>Many initialisms that name people or things are count nouns in their own right, and they inflect as single words. In <em>prisoners of war</em> and <em>justices of the peace</em>, the plural ending goes on the head noun, which comes first. The initialisms take it at the end, like a regular simple noun, in <em>two POWs</em> and <em>three JPs</em>. <a href="https://doi.org/10.1017/9781316423530.020">Bauer and Huddleston 2002, ch.&nbsp;19, §2.2</a></p>
+<p>Shortened forms can retain their relationship to the original and acquire a different range of uses. <em>Demo</em> can designate a demonstration or a demonstration version of a product. <em>Three demos</em> can count versions even where <em>three demonstrations</em> would more readily count events. With <em>The developer demoed the new version</em>, the form is available in a verbal construction too. Morphology, a recognizable source, and what people use the shorter form to designate provide distinct pieces of evidence.</p>
+<h2 data-example-prefix="formation-" id="word-formation-in-text"><span class="secno">6 </span>Word choice across a passage</h2>
+<blockquote>
+<p>The crew delayed the closure of the main entrance while staff moved the desk.</p>
+<p>Staff moved the desk. This delayed closing the main entrance.</p>
+</blockquote>
+<p>Each can tell a reader what happened, but the dependency choices matter. The NP <em>the closure of the main entrance</em> denotes a planned event and functions as direct object within the VP headed by <em>delayed</em>. The <em>of</em>-PP tells the reader what was to close. The first subject assigns responsibility for delay to <em>the crew</em>.</p>
+<p>In the second version, <em>this</em> can make the movement of the desk the cause, and the closing is expressed with a gerund-participial VP containing a direct object. A report could then say <em>The delay lasted an hour</em>. That definite NP provides a way to resume the change to the schedule and make it the subject of a further claim.</p>
+<p>Readers can test what was left implicit by adding participants. <em>The crew’s closure of the entrance</em> supplies a genitive construction as well as the object-related <em>of</em>-PP. <em>The closure by the crew</em> can state agency with a PP. In referring to an event, a nominal often allows some arguments to be absent even when the corresponding verbal construction normally expresses them. Naming the event, assigning agent responsibility, and giving a chronology are independently useful choices. <a href="deixis-and-anaphora.html">Chapter 17</a> · <a href="grammar-and-rhetoric.html">Chapter 21</a></p>
+<h3 id="introducing-a-compound-in-a-report">6.1 Naming an established event or process</h3>
+<p>An operations report can first say <em>Staff had to check each permit before visitors could enter. The checks delayed admission during the morning.</em> Once that activity is established, <em>Permit screening continued until noon</em> provides a short reference to it. Starting with <em>The permit-screening delay lasted all morning</em> asks the reader to recover both the relation between the permit and the screening and the relation between screening and delay. The compound can be efficient when those connections are already known.</p>
+<p>Replacing a nominal by a verb can also change what information the writer supplies. <em>The permits were validated</em> gives the result in a passive clause. <em>The front-desk staff validated the permits</em> states who did the work. <em>Permit validation took an hour</em> gives the duration of an event whose participants can be left implicit. If the report is about the time spent by a particular team, the last wording may need <em>by the front-desk staff</em> or a separate attribution earlier. <a href="noun-phrases.html#np-complement-licensing">Chapter 5, valency within the nominal</a> · <a href="grammar-and-rhetoric.html#reference-perspective-and-agency">Chapter 21, agency</a></p>
+<p><strong>Sources.</strong> The numbered examples and reports are constructed. The examples in §§2.3.1, 2.4.1, and 5.2 that are listed as 19.3–19.8 in the treebank file are attested, some of them shortened. The phrase <em>out-Herods Herod</em> in §4.3 is from <em>Hamlet</em>. CGEL ch.&nbsp;19 (Bauer and Huddleston 2002) covers productivity, minor formation processes, conversion, compounding, and derivational families. Historical examples in §5 follow the types documented there. The more specific points draw on its §2.2, p.&nbsp;1633 (plurals of initialisms); §3.3, p.&nbsp;1642 (nouns converted from adjectives); §4.2.1, p.&nbsp;1651 (compounds ending in a plural noun); §4.2.2, pp.&nbsp;1654–1655 (<em>-er</em> on a phrase, and stress in verb + preposition compounds); §4.3.1, pp.&nbsp;1656–1657 (noun + adjective compounds); §4.4, pp.&nbsp;1660–1661 (compound verbs, and <em>spend</em> with verbs in <em>-ing</em>); §§5.1.2–5.1.3, pp.&nbsp;1672–1673 (the forms and affix classes of <em>in-</em> and <em>un-</em>); §5.2.2, p.&nbsp;1679, and §5.4, p.&nbsp;1686 (<em>out-</em>); §5.4, p.&nbsp;1685 (<em>over-</em> and <em>super-</em>); §§5.5.1–5.5.2, pp.&nbsp;1687–1689 (negative and reversative prefixes, including <em>dis-</em>, and the optional assimilation of <em>in-</em> and <em>un-</em>); §5.7.2, p.&nbsp;1703 (bases for <em>-ity</em>); §5.8, p.&nbsp;1707 (stress with <em>-able</em>, and <em>-ity</em> after it) and p.&nbsp;1711 (<em>-ful</em> and <em>-less</em>); §5.10.2, p.&nbsp;1719 (dates); and §5.10.3, p.&nbsp;1720 n.&nbsp;57 (<em>bi-</em>). For words before a noun, see also ch.&nbsp;5, §14.4, p.&nbsp;449 (<em>-ing</em> words of purpose), and §18.3, p.&nbsp;504 (<em>percent</em>); ch.&nbsp;6, §2.4.3, p.&nbsp;541 (participles and adjectives); ch.&nbsp;19, §4.2.1, p.&nbsp;1651, §4.2.2, p.&nbsp;1654, §4.3.2, p.&nbsp;1658, and §4.3.3, p.&nbsp;1660; and ch.&nbsp;20, §8.2.2, p.&nbsp;1762. CGEL ch.&nbsp;9, §3.4, p.&nbsp;821, sets out how an affixal negative can be the contrary of its base rather than its contradictory. Several points go beyond CGEL and are this book’s own observations: that the evidence for grouping <em>clean</em> with <em>-er</em> in <em>window cleaner</em> doesn’t settle the matter (CGEL commentary CG-0615); the analysis of <em>out-</em> as a prefix and its use with proper names (CG-6769, CG-8723); <em>disapprove</em> and <em>disbelieve</em> as contraries (CG-2595); <em>pitiful</em> and <em>pitiless</em> (CG-8659); the stress of <em>in-</em> (CG-4292); the use of one category for every <em>-ing</em> word of purpose before a noun; the date as one unit; <em>b.c.</em> as a preposition; and the analysis of <em>%</em>, unit signs, and measures directly before a noun. The second sense of <em>biannual</em> follows Dictionary.com (CG-4627).</p>
+</main></div><script>document.addEventListener("DOMContentLoaded",()=>{(function controls() {
+  for (const panel of document.querySelectorAll('.section-citation')) {
+    const copy = panel.querySelector('.copy-section-citation');
+    if (!copy) continue;
+    const citation = panel.querySelector('textarea');
+    const status = panel.querySelector('[role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        status.textContent = 'Citation copied.';
+      } catch {
+        citation.focus();
+        citation.select();
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+    });
+  }
+  const button = document.querySelector('#toggle-all');
+  const items = [...document.querySelectorAll('details.example')];
+  if (!items.length) {
+    button.hidden = true;
+    return;
+  }
+  for(const el of items.filter(d=>d.classList.contains('has-diagram'))){
+    const buttons=[...el.querySelectorAll('.diagram-tools button')];
+    function switchView(view){
+      el.dataset.mode=view;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>switchView(b.dataset.view)));
+    switchView(el.closest('.tree-comparison') ? 'outline' : 'diagram');
+  }
+  function buttonState() { button.textContent = items.every(d => d.open) ? 'Hide all trees' : 'Show all trees';}
+  button.addEventListener('click',()=>{
+    const open = !items.every(d=>d.open);items.forEach(d => {d.open=open;});buttonState();
+  });
+  items.forEach(d=>d.addEventListener('toggle',buttonState));
+  function target(){
+    const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const e=target?.matches('.example-alias') ? target.closest('details.example') : target;
+    if(!e?.matches('details.example'))return;
+    const pair=e.closest('.tree-comparison');
+    if(pair){
+      pair.querySelectorAll('details.example').forEach(item=>{item.open=true;});
+      e.scrollIntoView({block:'start'});
+    }else{
+      e.open=true;
+      if (e!==target) e.scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange',target);target();
+  let saved;
+  window.addEventListener('beforeprint',()=>{saved=items.map(e=>e.open);items.forEach(e=>e.open=true);});
+  window.addEventListener('afterprint',()=>{if(saved)items.forEach((e,i)=>e.open=saved[i]);saved=undefined;});
+  buttonState();
+})();(function drawRelativeArcs() {
+  for (const track of document.querySelectorAll('.relative-link-track')) {
+    const [antecedent, word, phrase, gap] = ['.relative-antecedent', '.relative-word', '.relative-phrase', '.gap']
+      .map(selector => track.querySelector(selector));
+    const possessed = track.querySelector('.relative-possessed');
+    const [upper, lower, recovery] = track.querySelectorAll('svg path');
+    function redraw() {
+      const box = track.getBoundingClientRect();
+      const a = antecedent.getBoundingClientRect();
+      const w = word.getBoundingClientRect();
+      const p = phrase.getBoundingClientRect();
+      const g = gap.getBoundingClientRect();
+      const center = rect => rect.left + rect.width / 2 - box.left;
+      const top = Math.min(a.top, w.top) - box.top;
+      const bottom = p.bottom - box.top;
+      const crest = top - parseFloat(getComputedStyle(track).fontSize) * .65;
+      upper.setAttribute('d', `M ${center(a)} ${top} C ${center(a)} ${crest} ${center(w)} ${crest} ${center(w)} ${top}`);
+      lower.setAttribute('d', `M ${center(p)} ${bottom} C ${center(p)} ${box.height} ${center(g)} ${box.height} ${center(g)} ${g.bottom - box.top + 3}`);
+      if (possessed) {
+        const source = possessed.getBoundingClientRect();
+        const start = source.bottom - box.top + 3;
+        const end = w.top - box.top;
+        const middle = (start + end) / 2;
+        const right = w.right - box.left - 2;
+        recovery.setAttribute('d', `M ${center(source)} ${start} C ${center(source)} ${middle} ${right} ${middle} ${right} ${end}`);
+      }
+    }
+    redraw();
+    new ResizeObserver(redraw).observe(track);
+    document.fonts.ready.then(redraw);
+  }
+})();},{once:true});</script></body></html>

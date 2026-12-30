@@ -9,7 +9,7 @@
     "page": 1406
   },
   "claim": "CGEL says extraposition is impossible in <i>Why they were allowed to get away with it is something I shall never understand</i>, where the clause would follow a relative clause, and that this suggests a more general constraint on extraposition over a finite clause. It then notes attested exceptions, giving one where the extraposed clause follows an interrogative clause.",
-  "finding": "Relative clauses don't always block extraposition either. CGEL's own example on p. 1744 n. 11 has an extraposed clause right after one, and so does <i>It struck everyone who knew her that she was unhappy</i>. The <i>understand</i> example may fail because <i>understand</i> can itself take a <i>why</i>-clause, so the final clause tends to be read as its complement. On p. 1744 n. 11 a comma is allowed to prevent just that kind of misreading. With <i>solve</i>, which doesn't normally take one, a similar structure seems much better: <i>It's a mystery I shall never solve why they were allowed to get away with it</i>.",
+  "finding": "Relative clauses don't always block extraposition either. CGEL's own example on p. 1744 n. 11 has an extraposed clause right after one, and so does <i>It is screamingly obvious to everyone who knows and loves her that the trouble lies with my mother</i>. The <i>understand</i> example may fail because <i>understand</i> can itself take a <i>why</i>-clause, so the final clause tends to be read as its complement. On p. 1744 n. 11 a comma is allowed to prevent just that kind of misreading. With <i>solve</i>, which doesn't normally take one, a similar structure seems much better: <i>It's a mystery I shall never solve why they were allowed to get away with it</i>.",
   "proposed_wording": "Add a relative-clause example to the exceptions, such as the one on p. 1744 n. 11. Say that the <i>understand</i> example may fail because of the competing complement reading inside the relative clause, so it doesn't show a general constraint over finite clauses.",
   "related": "p. 1406 §7.1, discussion following [8]; p. 1744 n. 11",
   "semantic_inference": false,
@@ -17,15 +17,6 @@
   "internal_tension": false,
   "family": "Information packaging",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "extraposition over a relative clause",
-      "example": "<i>It struck everyone who knew her that she was unhappy.</i>",
-      "establishes": "A finite relative clause doesn't always block extraposition.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -42,6 +33,14 @@
       "example": "<i>It's a mystery I shall never solve why they were allowed to get away with it.</i>",
       "establishes": "Extraposition over a relative clause seems much better here, where the verb doesn't take a <i>why</i>-clause, though the head noun is different too.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "Open American National Corpus (written, Slate magazine)",
+      "url": "https://anc.org/data/oanc/",
+      "locator": "written_1/journal/slate/53/ArticleIP_52633.txt",
+      "example": "<i>It is screamingly obvious to everyone who knows and loves her that the trouble lies with my mother</i>",
+      "establishes": "The extraposed that-clause follows a finite relative modifying everyone."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-6458/"

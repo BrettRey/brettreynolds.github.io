@@ -9,7 +9,7 @@
     "page": 641
   },
   "claim": "CGEL gives [20iii] as an example of layered structure, though \"not so clear\" a one. It says that <i>from the post office</i>, although omissible, qualifies as a complement because it's licensed by <i>across the road</i>.",
-  "finding": "<i>The bank is across from the post office</i> shows that <i>across</i> licenses a <i>from</i> phrase without <i>the road</i>. That supports complement status, but it leaves the layering open: <i>the road</i> and <i>from the post office</i> could both be complements of <i>across</i>, with no smaller PP <i>across the road</i> as head.",
+  "finding": "<i>Across from the plaza is the beach</i> shows that <i>across</i> licenses a <i>from</i> phrase without <i>the road</i>. That supports complement status, but it leaves the layering open: <i>the road</i> and <i>from the post office</i> could both be complements of <i>across</i>, with no smaller PP <i>across the road</i> as head.",
   "proposed_wording": "Say that the <i>from</i> phrase is licensed by <i>across</i>, with or without an object, and either give separate evidence that <i>across the road</i> is a constituent here or leave the choice between the layered and flat structures open.",
   "related": "p. 641 §5.1(f) [20iii] and discussion",
   "semantic_inference": false,
@@ -18,13 +18,28 @@
   "family": "Prepositions, subordinators and connectives",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "across + from phrase, no NP",
-      "example": "<i>The bank is across from the post office.</i>",
-      "establishes": "Across by itself licenses a from phrase.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
+      "role": "Attestation",
+      "source": "Open American National Corpus (written, travel guides)",
+      "url": "https://anc.org/data/oanc/",
+      "locator": "written_2/travel_guides/berlitz2/Vallarta-WhereToGo.txt",
+      "example": "<i>Across from the plaza is the beach</i>",
+      "establishes": "Locative across directly takes a from phrase naming the opposite landmark."
+    },
+    {
+      "role": "Attestation",
+      "source": "Open American National Corpus (written, travel guides)",
+      "url": "https://anc.org/data/oanc/",
+      "locator": "written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt",
+      "example": "<i>situated across from the Tourist Information Centre</i>",
+      "establishes": "Across licenses a from phrase without an intervening noun phrase."
+    },
+    {
+      "role": "Attestation",
+      "source": "Open American National Corpus (written, travel guides)",
+      "url": "https://anc.org/data/oanc/",
+      "locator": "written_2/travel_guides/berlitz1/WhereToMalaysia.txt",
+      "example": "<i>just across from the arrival jetty</i>",
+      "establishes": "The from phrase directly follows across and identifies the opposite landmark."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-7598/"

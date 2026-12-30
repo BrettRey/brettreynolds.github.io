@@ -9,7 +9,7 @@
     "page": 304
   },
   "claim": "CGEL lists <i>fly</i> in [28i], and describes the pattern as extending the use of a basically transitive verb by omitting an indefinite object.",
-  "finding": "<i>He flies for a living</i> (“aircraft”) fits the pattern, but <i>fly</i> isn't basically transitive. <i>Birds fly</i> and <i>I flew to Rome</i> have no understood object, and transitive <i>He flew the plane</i> adds a causer to <i>The plane flew</i>, as in Type IV. The pilot intransitive is formed from that transitive, so <i>fly</i> has two intransitives with different relations to it.",
+  "finding": "<i>He flies for a living</i> (“aircraft”) fits the pattern, but <i>fly</i> isn't basically transitive. <i>Birds fly</i> and <i>He flew in first class</i> have no understood object, and transitive <i>He flew the plane</i> adds a causer to <i>The plane flew</i>, as in Type IV. The pilot intransitive is formed from that transitive, so <i>fly</i> has two intransitives with different relations to it.",
   "proposed_wording": "Gloss the listing as <i>fly</i> (an aircraft), and note that the verb also has a more basic intransitive, whose subject corresponds to the object of the transitive (<i>The plane flew</i> ~ <i>He flew the plane</i>).",
   "related": "p. 300 §8.1.3 [15i]; p. 304 §8.1.3(h) [28i] and following paragraphs; p. 306 §8.1.4 (Type IV)",
   "semantic_inference": true,
@@ -19,20 +19,38 @@
   "evidence": [
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "constructed",
-      "example": "<i>I flew to Rome.</i>",
-      "establishes": "The passenger sense of intransitive fly has no understood object.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Constructed control",
       "source": "Commentary check, 22 December 2026",
       "url": null,
       "locator": "constructed",
       "example": "<i>The plane flew.</i> / <i>He flew the plane.</i> / <i>He flies for a living.</i>",
       "establishes": "The transitive adds a causer to the motion verb, and the pilot intransitive omits the object of that transitive.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, The 9/11 Commission Report)",
+      "url": null,
+      "locator": "sent_id llm-cgel-63107a4fcecf6007d73e; written_2/technical/911report/chapter-11.txt",
+      "example": "<i>flown the aircraft into the sea</i>",
+      "establishes": "Transitive <i>fly</i> takes <i>the aircraft</i> as object and its pilot as causer.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-c834cf967c8c32151af8; written_1/journal/slate/25/ArticleIP_1397.txt",
+      "example": "<i>several F-16s flew dangerously close to him</i>",
+      "establishes": "Aircraft can be the subject of intransitive <i>fly</i> with no understood object.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, The 9/11 Commission Report)",
+      "url": null,
+      "locator": "sent_id llm-cgel-9e415b4e1c3bef7abd19; written_2/technical/911report/chapter-5.txt",
+      "example": "<i>He flew in first class</i>",
+      "establishes": "Intransitive <i>fly</i> can describe a passenger’s journey with no understood object.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

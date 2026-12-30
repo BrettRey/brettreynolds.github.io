@@ -9,7 +9,7 @@
     "page": 1050
   },
   "claim": "CGEL says <i>where</i> takes locative expressions as antecedent.",
-  "finding": "Non-spatial antecedents are routine, as in <i>cases where this fails</i>, <i>a situation where nobody wins</i> and <i>We've reached a point where we must decide.</i> None of these needs a spatial reading. Biber et al. (2021: 621) give examples with <i>situation</i>, <i>case</i>, and <i>point</i> and report that non-spatial uses predominate in academic prose.",
+  "finding": "Non-spatial antecedents are routine, as in <i>cases where this fails</i>, <i>situations where the demand for drugs greatly exceeds the supply</i> and <i>We've reached a point where we must decide.</i> None of these needs a spatial reading. Biber et al. (2021: 621) give examples with <i>situation</i>, <i>case</i>, and <i>point</i> and report that non-spatial uses predominate in academic prose.",
   "proposed_wording": "Say <i>where</i> takes locative expressions as antecedent. Add that this includes extended uses with nouns such as <i>case</i>, <i>situation</i>, <i>point</i> and <i>stage</i>.",
   "related": "p. 1050 §3.5.3 [51] and discussion",
   "semantic_inference": true,
@@ -17,15 +17,6 @@
   "internal_tension": false,
   "family": "Relative constructions and unbounded dependencies",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 1050 [51] frame",
-      "example": "<i>a situation where nobody wins</i>",
-      "establishes": "<i>Where</i> occurs with an abstract antecedent.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -42,6 +33,33 @@
       "locator": "p. 621, §8.7.4.2 A",
       "example": "<i>the kind of situation where this type of work is helpful</i>",
       "establishes": "Biber et al. report that relative <i>where</i> typically marks logical locations in academic prose and physical locations in conversation, fiction, and news."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
+      "url": null,
+      "locator": "sent_id llm-cgel-9e914010e9aab10d706d; written_2/technical/plos/pmed.0020155.txt",
+      "example": "<i>situations where the demand for drugs greatly exceeds the supply</i>",
+      "establishes": "Relative <i>where</i> takes <i>situations</i> as its antecedent, referring to circumstances in which demand exceeds supply.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
+      "url": null,
+      "locator": "sent_id llm-cgel-443ddcf8d03a6245c749; written_2/technical/government/Gen_Account_Office/GovernmentAuditingStandards_yb2002ed.txt",
+      "example": "<i>situations where the auditors did not follow an applicable standard</i>",
+      "establishes": "The antecedent of relative <i>where</i> denotes circumstances defined by a failure to follow a standard.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
+      "url": null,
+      "locator": "sent_id llm-cgel-956c06520513360f781c; written_2/technical/plos/pmed.0020232.txt",
+      "example": "<i>case where horizontal human transmission rates are intermediate</i>",
+      "establishes": "Relative <i>where</i> takes <i>case</i> as its antecedent, referring to a range of transmission rates.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-3069/"

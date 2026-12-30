@@ -9,7 +9,7 @@
     "page": 923
   },
   "claim": "CGEL says <i>so</i> can modify an attributive adjective only in count singular NPs with following <i>a</i>.",
-  "finding": "With <i>not</i>, <i>so</i> modifies an adjective in internal pre-head position and in plural NPs: <i>a not so difficult problem</i>, <i>not so recent events</i>. The restriction holds when <i>so</i> comes first in the AdjP, which is how p. 552 puts it. Something other than <i>not</i> can come first too, as in <i>an ever so slight improvement</i>.",
+  "finding": "With <i>not</i>, <i>so</i> modifies an adjective in internal pre-head position and in plural NPs: <i>A not-so-typical Chicano wedding</i>, <i>not so recent events</i>. The restriction holds when <i>so</i> comes first in the AdjP, which is how p. 552 puts it. Something other than <i>not</i> can come first too, as in <i>an ever so slight improvement</i>.",
   "proposed_wording": "Restrict the statement to <i>so</i> at the beginning of the AdjP, as on p. 552, and note that <i>not so</i> occurs in ordinary attributive position.",
   "related": "p. 923 §8.3(b), below [16]; p. 552 [45]",
   "semantic_inference": false,
@@ -18,21 +18,39 @@
   "family": "Clause type and illocutionary force",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 923 §8.3(b)",
-      "example": "<i>a not so difficult problem</i>",
-      "establishes": "Negated so occurs in internal attributive position after a.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 923 [17iib]",
       "example": "∗<i>so difficult problems</i>",
       "establishes": "An AdjP beginning with <i>so</i> is excluded in this position before a plural noun.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
+      "url": null,
+      "locator": "sent_id llm-cgel-5d9db23cb9376637496d; written_2/technical/government/Post_Rate_Comm/Gleiman_gca2000.txt",
+      "example": "<i>the not so small matter</i>",
+      "establishes": "Negated <i>so</i> modifies an attributive adjective following the definite article.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-9fff227a1a464e6bdcae; written_1/journal/verbatim/VOL23_1.txt",
+      "example": "<i>the not-so-careless utterances</i>",
+      "establishes": "Negated <i>so</i> modifies an attributive adjective following the definite article in a plural NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-81f6f754daf609136227; written_2/non-fiction/OUP/Castro/chW.txt",
+      "example": "<i>A not-so-typical Chicano wedding</i>",
+      "establishes": "Negated <i>so</i> modifies an attributive adjective following the indefinite article.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

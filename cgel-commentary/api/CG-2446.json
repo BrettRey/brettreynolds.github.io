@@ -9,7 +9,7 @@
     "page": 733
   },
   "claim": "CGEL says purpose, “we have seen, implies intention”, though the intention isn't always overtly expressed in the matrix, and contrasts this with result in [33ii]. The passage it recalls (p. 726) says only that “the central cases” of purpose imply intention and design.",
-  "finding": "The hedge from p. 726 is lost on p. 733, and neither page says what the non-central cases are. An important one is function with no intending agent: <i>Giraffes have long necks to reach high foliage</i>; <i>The heart has valves to prevent backflow</i>. The remark about implicit expression covers cases like [13v], where a designer is understood, but not these.",
+  "finding": "The hedge from p. 726 is lost on p. 733, and neither page says what the non-central cases are. An important one is function with no intending agent: <i>Giraffes have long necks to reach high foliage</i>; <i>many native trees defoliate to save water</i>. The remark about implicit expression covers cases like [13v], where a designer is understood, but not these.",
   "proposed_wording": "Say that purpose in the central cases implies intention, as on p. 726, and add that purpose adjuncts can also express function, as in <i>The heart has valves to prevent backflow</i>.",
   "related": "p. 733 §12.4 [33ii] and discussion; p. 726 §12.1; p. 729 [13v]",
   "semantic_inference": true,
@@ -36,12 +36,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
       "url": null,
-      "locator": "p. 733 [33ii]",
-      "example": "<i>The heart has valves to prevent backflow.</i>",
-      "establishes": "A purpose adjunct is used with no intending agent.",
+      "locator": "sent_id llm-cgel-bb0bff815941a1cbd68b; written_2/technical/plos/journal.pbio.0020146.txt",
+      "example": "<i>olfactory receptors at least in part to offset the loss</i>",
+      "establishes": "A purpose adjunct can express the proposed biological function of an anatomical feature without implying intention.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (English Wikipedia)",
+      "url": null,
+      "locator": "sent_id llm-cgel-241219e2ee7f1ebcdc4b; article 19792392 in the 20231101 dump",
+      "example": "<i>many native trees defoliate to save water</i>",
+      "establishes": "A purpose adjunct can express the biological function of a process without implying intention.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

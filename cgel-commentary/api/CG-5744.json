@@ -9,7 +9,7 @@
     "page": 830
   },
   "claim": "CGEL says connective <i>so</i>, <i>too</i> and <i>as well</i> can't take scope over negation, and stars [18]. Some speakers may find [18ii] marginally acceptable if they set off the final adjunct prosodically.",
-  "finding": "Connective <i>also</i>, close in meaning to <i>too</i>, does take scope over negation: <i>Kim didn't see it, and Pat also didn't see it</i>. But <i>also</i> comes before the negation here, while <i>too</i> and <i>as well</i> come at the end in [18ii]. On p. 593 CGEL itself puts <i>too</i> outside the scope of negation in <i>Kim too didn't resign</i>, where it's a modifier in the subject NP. So [18ii] doesn't show whether the words or their position is responsible.",
+  "finding": "Connective <i>also</i>, close in meaning to <i>too</i>, does take scope over negation: <i>though she does not want to be his wife, she also does not want to hurt him with a divorce</i>. But <i>also</i> comes before the negation here, while <i>too</i> and <i>as well</i> come at the end in [18ii]. On p. 593 CGEL itself puts <i>too</i> outside the scope of negation in <i>Kim too didn't resign</i>, where it's a modifier in the subject NP. So [18ii] doesn't show whether the words or their position is responsible.",
   "proposed_wording": "Add <i>Kim didn't see it, and Pat also didn't see it</i> to the discussion of [18] as an example where the connective adjunct does take scope over negation, and say how far the restriction on <i>too</i> depends on its position (compare <i>Kim too didn't resign</i>, p. 593).",
   "related": "p. 830 §4.2 [18] and discussion; p. 593 §7.3.2",
   "semantic_inference": false,
@@ -18,20 +18,30 @@
   "family": "Negation and polarity",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "example": "<i>Kim didn't see it, and Pat also didn't see it.</i>",
-      "establishes": "<i>Also</i> takes scope over negation.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 830 [18ii]",
       "example": "“∗Kim didn't see it, and Pat didn't see it too / as well.”",
       "establishes": "<i>Too</i> and <i>as well</i> fail at the end of the clause. The example doesn't test them before the negation.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e2d5623364c55a8b9ef4; written_2/non-fiction/OUP/Berk/ch7.txt",
+      "example": "<i>they also can’t do so</i>",
+      "establishes": "Connective <i>also</i> precedes the negative auxiliary and adds a second negative proposition.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (English Wikipedia)",
+      "url": null,
+      "locator": "sent_id llm-cgel-689f04e17d00103fb2d7; article 3742120 in the 20231101 dump",
+      "example": "<i>she also does not want to hurt him</i>",
+      "establishes": "Connective <i>also</i> precedes the auxiliary and takes scope over the negation.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

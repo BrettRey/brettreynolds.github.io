@@ -9,7 +9,7 @@
     "page": 674
   },
   "claim": "Realization of means and instrument by adverbs, as in <i>lift mechanically</i> and <i>analyse statistically</i>, is said to be “extremely limited”.",
-  "finding": "Technical registers use many such adverbs: <i>administer orally</i>, <i>administer intravenously</i>, <i>inspect visually</i>, <i>process manually</i>, <i>solve numerically</i>, <i>transmit wirelessly</i>. CGEL's own examples, <i>statistically</i> and <i>spectroscopically</i>, are technical too. The gaps it notes are lexical, not evidence of near-absence.",
+  "finding": "Technical registers use many such adverbs: <i>administer orally</i>, <i>stitched together electronically</i>, <i>inspect visually</i>, <i>process manually</i>, <i>solve numerically</i>, <i>transmit wirelessly</i>. CGEL's own examples, <i>statistically</i> and <i>spectroscopically</i>, are technical too. The gaps it notes are lexical, not evidence of near-absence.",
   "proposed_wording": "Say that adverbial realization of means is lexically restricted, and drop “extremely limited”, since technical registers have many adverbs of this kind, such as <i>orally</i>, <i>numerically</i> and <i>wirelessly</i>.",
   "related": "p. 674 §2.2, Other forms, paragraph after [14]",
   "semantic_inference": false,
@@ -18,12 +18,21 @@
   "family": "Complements and adjuncts",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
       "url": null,
-      "locator": "means adverb",
-      "example": "<i>The drug is administered intravenously.</i>",
-      "establishes": "A means adverb from a technical adjective is fully natural.",
+      "locator": "sent_id llm-cgel-b8877e1b021751179ca9; written_2/technical/plos/journal.pbio.0030024.txt",
+      "example": "<i>stitched together electronically</i>",
+      "establishes": "<i>Electronically</i> specifies the means by which the sections are joined.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-ea334b4a7097b490b5d4; written_2/non-fiction/OUP/Abernathy/ch8.txt",
+      "example": "<i>optically scanning the customer with light beams</i>",
+      "establishes": "<i>Optically</i> specifies the means of scanning, made explicit by the accompanying <i>with</i> phrase.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

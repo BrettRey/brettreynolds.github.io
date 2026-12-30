@@ -9,7 +9,7 @@
     "page": 400
   },
   "claim": "Footnote 34 says PPs can be referential only under restricted conditions, illustrating with <i>under the table</i> as subject in <i>Under the table is the best place to hide</i>.",
-  "finding": "CGEL analyses <i>here</i> and <i>there</i> as intransitive prepositions, and on p. 1549 says <i>here</i> refers to a location close to the speaker and <i>there</i> to one further away. In ordinary uses like <i>Put it there</i> they are referential PPs, so it's unclear what restriction the footnote has in mind. Nor are these two special. Page 1452 has <i>in Paris</i> referring to a place, and p. 699 calls most temporal location expressions referential, with <i>in (the) spring</i> among its examples. Jackendoff (2002: 315, 316) credits his 1983 work with the observation that deictic expressions such as <i>here</i> and <i>there</i> are as referential as demonstrative <i>that</i>.",
+  "finding": "CGEL analyses <i>here</i> and <i>there</i> as intransitive prepositions, and on p. 1549 says <i>here</i> refers to a location close to the speaker and <i>there</i> to one further away. In ordinary uses like <i>the placard might have been put there</i> they are referential PPs, so it's unclear what restriction the footnote has in mind. Nor are these two special. Page 1452 has <i>in Paris</i> referring to a place, and p. 699 calls most temporal location expressions referential, with <i>in (the) spring</i> among its examples. Jackendoff (2002: 315, 316) credits his 1983 work with the observation that deictic expressions such as <i>here</i> and <i>there</i> are as referential as demonstrative <i>that</i>.",
   "proposed_wording": "Add that the deictic prepositions <i>here</i> and <i>there</i> are referential in their ordinary uses (cf. p. 1549), and say what the restriction is, since pp. 699 and 1452 also illustrate referential uses of PPs such as <i>in (the) spring</i> and <i>in Paris</i>.",
   "related": "p. 400 §8.1 fn 34; p. 699 §6.4 [24]; p. 1452 [2]; p. 1549 §9.1",
   "semantic_inference": true,
@@ -17,15 +17,6 @@
   "internal_tension": true,
   "family": "Definiteness, reference and names",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 400 fn 34",
-      "example": "<i>Put it there.</i>",
-      "establishes": "<i>There</i> picks out a particular place, distinguishable by pointing or by its location.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -51,6 +42,33 @@
       "locator": "pp. 315–316, (12a) and discussion",
       "example": "<i>Please put your coat here [pointing] and put your hat there [pointing].</i>",
       "establishes": "Jackendoff treats deictic <i>here</i> and <i>there</i> as pro-PPs referring to particular places."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-70db814dba30ecd61a75; written_1/journal/verbatim/VOL17_3.txt",
+      "example": "<i>the placard might have been put there</i>",
+      "establishes": "<i>There</i> can refer to a particular location as the locative complement of <i>put</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-ce1c3a5213dd96e09d52; written_2/travel_guides/berlitz1/WhereToIstanbul.txt",
+      "example": "<i>it was brought here from Delphi</i>",
+      "establishes": "<i>Here</i> can refer to a particular destination in a clause with <i>bring</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e4f6607be169906441a0; written_2/travel_guides/berlitz1/WhatToMallorca.txt",
+      "example": "<i>keep their own boats here</i>",
+      "establishes": "<i>Here</i> can refer to a particular location as the locative complement of <i>keep</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-7917/"

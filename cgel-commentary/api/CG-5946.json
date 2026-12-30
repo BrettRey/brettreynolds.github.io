@@ -9,7 +9,7 @@
     "page": 995
   },
   "claim": "CGEL says a content clause with <i>demand</i>, <i>mandatory</i>, <i>require</i>, <i>stipulate</i>, <i>essential</i> or <i>necessary</i> is always mandative.",
-  "finding": "<i>Stipulate</i> also means 'agree to accept as fact' or 'assume', and then takes an ordinary declarative with a past-time preterite: <i>Let us stipulate that the signature was genuine</i>. In the sense 'entail', <i>require</i> takes an ordinary declarative with a past-time preterite: <i>His alibi requires that he was in London on the 5th</i>. <i>Essential</i> does too: <i>It is essential to the plot that she was adopted</i>. Covert mandatives exclude past-time preterites, so these clauses aren't mandative. The exception on p. 997 is for non-mandatives containing a harmonic deontic modal such as <i>must</i>, and these clauses have none.",
+  "finding": "<i>Stipulate</i> also means 'agree to accept as fact' or 'assume', and then takes an ordinary declarative with a past-time preterite: <i>So we'll stipulate that she was not hired because she was a woman</i>. In the sense 'entail', <i>require</i> takes an ordinary declarative with a past-time preterite: <i>His alibi requires that he was in London on the 5th</i>. <i>Essential</i> does too: <i>It is essential to the plot that she was adopted</i>. Covert mandatives exclude past-time preterites, so these clauses aren't mandative. The exception on p. 997 is for non-mandatives containing a harmonic deontic modal such as <i>must</i>, and these clauses have none.",
   "proposed_wording": "Move <i>stipulate</i>, <i>require</i> and <i>essential</i> to the items like <i>insist</i> and <i>suggest</i> that take either a mandative or a non-mandative clause, or note their non-mandative uses with ordinary declaratives.",
   "related": "p. 995–996 §7.1.1, paragraph before [7]; p. 995 §7.1.1, last paragraph; discussion of [6iv]; p. 997 [10] and preceding sentence",
   "semantic_inference": true,
@@ -17,14 +17,6 @@
   "internal_tension": true,
   "family": "Content clauses and reported speech",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "example": "<i>Let us stipulate that the signature was genuine.</i>",
-      "establishes": "The matrix verb isn't a preterite, so <i>was</i> isn't backshifted. A past-time preterite rules out a covert mandative, so the clause is non-mandative.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -59,6 +51,33 @@
       "locator": "p. 995 §7.1.1",
       "example": "<i>It is essential to the plot that she was adopted.</i>",
       "establishes": "<i>Essential</i> takes a non-mandative clause with a past-time preterite.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-28a75cd9f570a0daf20f; written_1/journal/slate/42/ArticleIP_3145.txt",
+      "example": "<i>that the way the AFI went about filling up its list resulted</i>",
+      "establishes": "<i>Stipulate</i> introduces a declarative content clause whose main verb is a preterite referring to past time.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-8b78a21c14b2a82493f6; written_1/journal/slate/9/Article247_3290.txt",
+      "example": "<i>stipulate that she was not hired</i>",
+      "establishes": "<i>Stipulate</i> takes a declarative content clause with a preterite passive expressing an assumed fact.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-fe4d6d988f1e380231ff; written_1/journal/slate/32/ArticleIP_2090.txt",
+      "example": "<i>stipulate, furthermore, that a little bit of good can outweigh</i>",
+      "establishes": "<i>Stipulate</i> introduces an assumed proposition with <i>can</i> expressing possibility.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

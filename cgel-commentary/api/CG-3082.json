@@ -9,7 +9,7 @@
     "page": 1062
   },
   "claim": "CGEL says that NPs like <i>no candidate</i> can no more serve as antecedent for a relative pronoun than for a personal pronoun, citing <i>#I have no money; it's on the desk</i>.",
-  "finding": "This holds only where the pronoun is outside the scope of the quantifier, as across main clauses. Inside its scope, a <i>no</i> NP is a perfectly good antecedent for a personal pronoun: <i>No candidate thought she would fail</i>. CGEL describes this bound variable relation itself on p. 1458, with <i>No one put their hand up</i>, and again on p. 1473. The comparison needs to name the kind of anaphora it means.",
+  "finding": "This holds only where the pronoun is outside the scope of the quantifier, as across main clauses. Inside its scope, a <i>no</i> NP is a perfectly good antecedent for a personal pronoun: <i>No self-respecting reader of books can consider his education complete without having read Izaak Walton</i>. CGEL describes this bound variable relation itself on p. 1458, with <i>No one put their hand up</i>, and again on p. 1473. The comparison needs to name the kind of anaphora it means.",
   "proposed_wording": "Restrict the comparison: such NPs can bind a pronoun in their scope but can't serve as antecedent for a pronoun outside it, and a supplementary relative falls outside it.",
   "related": "p. 1062 §4.1 Analysis, Quantification with no, any, every; p. 1458; p. 1473 §2.3.2",
   "semantic_inference": true,
@@ -27,21 +27,39 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 1062",
-      "example": "<i>No candidate thought she would fail.</i>",
-      "establishes": "A no-NP can be the antecedent of a bound personal pronoun.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 1458",
       "example": "<i>No one put their hand up.</i>",
       "establishes": "CGEL treats <i>no one</i> as antecedent of <i>their</i> under a bound variable interpretation, though neither has reference.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-95aa0b0a4b9ff395e900; written_1/journal/verbatim/VOL21_1.txt",
+      "example": "<i>No self-respecting reader of books can consider his education complete</i>",
+      "establishes": "A subject NP determined by <i>no</i> binds the genitive personal pronoun <i>his</i> within its clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-b06b5484cb70bb005b82; written_1/journal/slate/5/Article247_680.txt",
+      "example": "<i>no other paper runs on its front</i>",
+      "establishes": "The subject <i>no other paper</i> binds <i>its</i> within the relative clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-00c7f8a97d72df783484; written_1/journal/verbatim/VOL22_4.txt",
+      "example": "<i>no real police officer has, in my hearing, ever referred to his territory</i>",
+      "establishes": "The subject <i>no real police officer</i> binds the genitive personal pronoun <i>his</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 395
   },
   "claim": "CGEL says the plain forms <i>much</i> and <i>little</i> modify comparative expressions, as in <i>much better</i> and <i>little different</i>, and that <i>very much</i> modifies a wider range.",
-  "finding": "Plain <i>much</i> has a wider range too. It modifies <i>too</i>, as in <i>much too big</i>, which the section doesn't mention. CGEL also has it with superlatives and <i>same</i> (<i>much the best solution</i>, <i>much the same size</i>, p. 437) and with adjectives formed from past participles (<i>much inclined</i>, p. 549).",
+  "finding": "Plain <i>much</i> has a wider range too. It modifies <i>too</i>, as in <i>much too solemn</i>, which the section doesn't mention. CGEL also has it with superlatives and <i>same</i> (<i>much the best solution</i>, <i>much the same size</i>, p. 437) and with adjectives formed from past participles (<i>much inclined</i>, p. 549).",
   "proposed_wording": "Say that <i>much</i> also modifies <i>too</i>, as in <i>much too big</i>, and refer to p. 437 for superlatives and <i>same</i> and to p. 549 for participial adjectives.",
   "related": "p. 395 §7.11 'Other functions'; cf. p. 437 §13(b) and p. 549 §3.2",
   "semantic_inference": false,
@@ -17,15 +17,6 @@
   "internal_tension": false,
   "family": "Licensing and order of dependents",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Commentary check, 23 December 2026",
-      "url": null,
-      "locator": "degree too",
-      "example": "<i>The jacket is much too big.</i>",
-      "establishes": "<i>Much</i> modifies <i>too</i> in an affirmative clause with no comparative.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
@@ -42,6 +33,33 @@
       "locator": "p. 549 §3.2",
       "example": "<i>They don't seem much inclined to leave</i>",
       "establishes": "CGEL itself has <i>much</i> modifying adjectives formed from past participles.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-edb2dea0ae07c79627f5; written_2/non-fiction/OUP/Berk/ch2.txt",
+      "example": "<i>much too favorably</i>",
+      "establishes": "Plain <i>much</i> modifies <i>too</i> in an AdvP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-2f3181fb33fc68354dc0; written_2/travel_guides/berlitz2/Portugal-WhatToDo.txt",
+      "example": "<i>much too solemn</i>",
+      "establishes": "Plain <i>much</i> modifies <i>too</i> in an AdjP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-bf0000d7e4197f6e46d8; written_2/travel_guides/berlitz1/WhatToMadeira.txt",
+      "example": "<i>much too restrained</i>",
+      "establishes": "Plain <i>much</i> modifies <i>too</i> in an AdjP.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

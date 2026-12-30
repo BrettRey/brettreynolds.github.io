@@ -9,7 +9,7 @@
     "page": 638
   },
   "claim": "CGEL says <i>from</i> and <i>to</i> take predicatives in clauses expressing a change of state, as in [9ii].",
-  "finding": "Clauses of range or variation also take them, and these involve no change of state: <i>Reviews ranged from lukewarm to hostile</i>; <i>Ratings vary from poor to excellent</i>. The adjectives are predicated of the referents of the subject.",
+  "finding": "Clauses of range or variation also take them, and these involve no change of state: <i>the effects of cross-talk range from accidental to purposeful</i>; <i>Ratings vary from poor to excellent</i>. The adjectives are predicated of the referents of the subject.",
   "proposed_wording": "Say that <i>from</i> and <i>to</i> take predicatives in clauses expressing a change of state or a range of values.",
   "related": "p. 638 §5.1(b) [9ii] and discussion",
   "semantic_inference": true,
@@ -18,12 +18,30 @@
   "family": "Prepositions, subordinators and connectives",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
       "url": null,
-      "locator": "p. 638 §5.1(b)",
-      "example": "<i>Reviews ranged from lukewarm to hostile.</i>",
-      "establishes": "Predicative <i>from</i> and <i>to</i> occur in a clause that expresses no change of state.",
+      "locator": "sent_id llm-cgel-0d912a431a2cc2795e83; written_1/journal/slate/34/ArticleIP_2267.txt",
+      "example": "<i>this PR work ranges from catastrophically bad to fairly good</i>",
+      "establishes": "<i>From</i> and <i>to</i> take predicative AdjPs describing a range of assessments of the PR work.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-db413952bb7efe3f509f; written_1/journal/verbatim/VOL18_2.txt",
+      "example": "<i>the effects of cross-talk range from accidental to purposeful</i>",
+      "establishes": "<i>From</i> and <i>to</i> take predicative adjectives describing variation among the effects.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-2b20f5f4252dbd2a7ad0; written_2/travel_guides/berlitz1/WhatToIbiza.txt",
+      "example": "<i>the clubs, which run the gamut from plush to sleazy</i>",
+      "establishes": "<i>From</i> and <i>to</i> take predicative adjectives describing variation among clubs.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

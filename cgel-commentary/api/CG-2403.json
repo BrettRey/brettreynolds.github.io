@@ -9,7 +9,7 @@
     "page": 709
   },
   "claim": "CGEL says non-bounding duration adjuncts can't appear with clauses denoting imperfective situations (activities and states): <i>#I wrote letters in an hour</i>.",
-  "finding": "A stative expression can have an inceptive reading: <i>He was asleep within five minutes</i>, <i>In a second she knew the answer</i>. The adjunct measures or limits the time to the onset of the state, and that transition isn't part of the state itself (p. 119). CGEL gives the mirror-image case for bounding adjuncts, where the adjunct measures a resultant state (p. 705 [9]), but not this one.",
+  "finding": "A stative expression can have an inceptive reading: <i>within months he was dead</i>, <i>In a second she knew the answer</i>. The adjunct measures or limits the time to the onset of the state, and that transition isn't part of the state itself (p. 119). CGEL gives the mirror-image case for bounding adjuncts, where the adjunct measures a resultant state (p. 705 [9]), but not this one.",
   "proposed_wording": "Add that with <i>in</i> or <i>within</i> a stative expression can pick out the transition into the state.",
   "related": "p. 709 §7.4 'Just as bounding duration adjuncts...'; p. 705 [9]",
   "semantic_inference": true,
@@ -18,12 +18,30 @@
   "family": "Time, aspect and duration",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
       "url": null,
-      "locator": "p. 709 §7.4",
-      "example": "<i>He was asleep within five minutes.</i>",
-      "establishes": "On the inceptive reading, <i>within five minutes</i> sets an upper bound on the time it took him to fall asleep.",
+      "locator": "sent_id llm-cgel-bf2d2ca151babf2d0de2; written_2/travel_guides/berlitz2/PuertoRico-History.txt",
+      "example": "<i>within months he was dead</i>",
+      "establishes": "<i>Within months</i> sets an upper bound on the time until the state of being dead began.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, news)",
+      "url": null,
+      "locator": "sent_id llm-cgel-68a58f8f7be8925a57fd; GUM_news_warhol",
+      "example": "<i>The Polaroids were ready in an instant</i>",
+      "establishes": "<i>In an instant</i> measures the time until the Polaroids were ready.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-60b293fce28e9ca2423e; written_2/travel_guides/berlitz2/Amsterdam-Intro.txt",
+      "example": "<i>Within an hour you’ll feel like a local</i>",
+      "establishes": "<i>Within an hour</i> specifies how soon the state of feeling like a local will begin.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 235
   },
   "claim": "In cognition, the stimulus:S, experiencer:O alignment is said to occur with extended senses of verbs whose primary sense is physical, as with <i>elude</i>, <i>escape</i>, <i>strike</i>.",
-  "finding": "<i>Puzzle</i>, <i>perplex</i>, <i>mystify</i> and <i>remind</i> align a cognitive stimulus with S and the experiencer with O (<i>The question puzzles me</i>, <i>That reminds me</i>), and none has a primary physical sense.",
+  "finding": "<i>Puzzle</i>, <i>perplex</i>, <i>mystify</i> and <i>remind</i> align a cognitive stimulus with S and the experiencer with O (<i>The sign “Parasite Carvings” might puzzle you</i>, <i>That reminds me</i>), and none has a primary physical sense.",
   "proposed_wording": "Say that this alignment occurs with a limited set of cognition verbs, including extended senses of physical verbs such as <i>elude</i> and <i>strike</i> and verbs such as <i>puzzle</i> and <i>remind</i>.",
   "related": "p. 235 §2.3(b), first paragraph",
   "semantic_inference": true,
@@ -18,12 +18,30 @@
   "family": "The clause: complements",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
       "url": null,
-      "locator": "p. 235 §2.3(b)",
-      "example": "<i>The question puzzles me.</i>",
-      "establishes": "A cognitive stimulus is S with a verb that has no physical primary sense.",
+      "locator": "sent_id llm-cgel-0a06131802ce08632513; written_2/travel_guides/berlitz2/Bali-WhatToDo.txt",
+      "example": "<i>The sign “Parasite Carvings” might puzzle you</i>",
+      "establishes": "<i>Puzzle</i> takes a cognitive stimulus as subject and an experiencer as object.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-d9fbac5a70b4b691b2d1; written_1/journal/verbatim/VOL17_1.txt",
+      "example": "<i>This reminds me</i>",
+      "establishes": "<i>Remind</i> takes a cognitive stimulus as subject and an experiencer as object.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-fbb941a10fa41e79cd4d; written_1/journal/verbatim/VOL15_2.txt",
+      "example": "<i>the word or phrase that puzzles me</i>",
+      "establishes": "The relativised subject of <i>puzzle</i> denotes the stimulus and the object denotes the experiencer.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

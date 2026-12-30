@@ -9,7 +9,7 @@
     "page": 677
   },
   "claim": "The predicative-adjective paraphrases available to subjective adverbs are said not to be available with volitional ones: ∗<i>It was deliberate of the clerk to give her the wrong change</i>.",
-  "finding": "Some volitional adverbs allow a different paraphrase, with an NP denoting the act as predicand: <i>The clerk's mistake was deliberate</i>, <i>The damage was accidental</i>, <i>His resignation was voluntary</i>. This supports classing them as act-related.",
+  "finding": "Some volitional adverbs allow a different paraphrase, with an NP denoting the act as predicand: <i>The clerk's mistake was deliberate</i>, <i>The damage was accidental</i>, <i>the participation of both students and schools was voluntary</i>. This supports classing them as act-related.",
   "proposed_wording": "Add that some volitional adjectives can take an NP denoting the act as predicand, with an example such as <i>The mistake was deliberate</i>.",
   "related": "p. 677 §3, third paragraph after [6]",
   "semantic_inference": true,
@@ -18,11 +18,21 @@
   "family": "Complements and adjuncts",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, biomedical articles)",
       "url": null,
-      "example": "<i>His resignation was voluntary.</i>",
-      "establishes": "The volitional adjective takes a predicand that denotes the act.",
+      "locator": "sent_id llm-cgel-e51fef101dfeedb8e870; written_2/technical/biomed/1471-2296-3-3.txt",
+      "example": "<i>the participation of both students and schools was voluntary</i>",
+      "establishes": "<i>Voluntary</i> takes the act of participating as its predicand.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
+      "url": null,
+      "locator": "sent_id llm-cgel-03c8eb10cd70328449bf; written_2/technical/plos/pmed.0010060.txt",
+      "example": "<i>participation is often voluntary</i>",
+      "establishes": "<i>Voluntary</i> can be predicated of participation in a registry.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

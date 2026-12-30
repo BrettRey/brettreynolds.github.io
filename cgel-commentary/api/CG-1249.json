@@ -9,7 +9,7 @@
     "page": 273
   },
   "claim": "CGEL defines particles as words that can occur as complement between the verb and a simple, non-heavy object.",
-  "finding": "In ditransitives a one-word indirect object occupies exactly this position: <i>She gave Kim the book</i>. <i>Kim</i> is a word functioning as complement before a simple object, so the definition admits it. The fuller definition on p. 280 has the same gap, though p. 1018 lists indirect objects and particles as separate cases.",
+  "finding": "In ditransitives a one-word indirect object occupies exactly this position: <i>Denying Anselmo assistance</i>. <i>Anselmo</i> is a word functioning as complement before a simple object, so the definition admits it. The fuller definition on p. 280 has the same gap, though p. 1018 lists indirect objects and particles as separate cases.",
   "proposed_wording": "Exclude indirect objects from the definition, for example by restricting it to complements in this position that aren't objects.",
   "related": "p. 273 §6, Positioning between verb and object: particles",
   "semantic_inference": false,
@@ -18,21 +18,39 @@
   "family": "The clause: complements",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "p. 273 §6",
-      "example": "<i>She gave Kim the book.</i>",
-      "establishes": "A one-word NP complement can precede a simple object.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Internal comparison",
       "source": "CGEL, ninth printing (2016)",
       "url": null,
       "locator": "p. 273 §6 [1ii]",
       "example": "<i>She put in her application</i>",
       "establishes": "The intended particle case, which the definition should single out.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-6eaeec5dab6c39250089; written_2/non-fiction/OUP/Berk/ch2.txt",
+      "example": "<i>Denying Anselmo assistance</i>",
+      "establishes": "The indirect object <i>Anselmo</i> consists of one word and intervenes between <i>denying</i> and the simple direct object <i>assistance</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, conversation)",
+      "url": null,
+      "locator": "sent_id llm-cgel-f254fb3824a15afc81f1; GUM_conversation_family",
+      "example": "<i>get you another one</i>",
+      "establishes": "The personal pronoun <i>you</i> functions as indirect object between <i>get</i> and the simple direct object <i>another one</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, fiction)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e0b308f80fe18c55d75d; GUM_fiction_error",
+      "example": "<i>caused him such pain</i>",
+      "establishes": "The personal pronoun <i>him</i> functions as indirect object between <i>caused</i> and the simple direct object <i>such pain</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 694
   },
   "claim": "CGEL says temporal complements take themes that are normally events. \"The exception is with the verb live\", as in <i>Voltaire lived in the eighteenth century</i>.",
-  "finding": "<i>Date</i> is another exception. In <i>This church dates from the twelfth century</i> and <i>The manuscript dates to 1450</i>, the subject denotes an object, not an event, and the PP is a temporal complement.",
+  "finding": "<i>Date</i> is another exception. In <i>The present building dates from the 18th century</i> and <i>The manuscript dates to 1450</i>, the subject denotes an object, not an event, and the PP is a temporal complement.",
   "proposed_wording": "Say \"One exception is the verb live\", and add <i>date</i> (<i>from</i>, <i>to</i>) with an example.",
   "related": "p. 694 §6.1 discussion of [1]",
   "semantic_inference": true,
@@ -18,11 +18,30 @@
   "family": "Complements and adjuncts",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
       "url": null,
-      "example": "<i>This church dates from the twelfth century.</i>",
-      "establishes": "A non-event, non-human theme combines with a temporal complement.",
+      "locator": "sent_id llm-cgel-fd197b63b1982695429d; written_2/travel_guides/berlitz2/CanaryIslands-WhereToGo.txt",
+      "example": "<i>The present building dates from the 18th century</i>",
+      "establishes": "<i>Date</i> takes a building as theme and a temporal <i>from</i> complement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-275812d73fbf1c633cc0; written_2/travel_guides/berlitz1/WhereToMalaysia.txt",
+      "example": "<i>the Anglican St. Mary’s Church dates to 1893</i>",
+      "establishes": "<i>Date</i> takes a church as theme and a temporal <i>to</i> complement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-4ffca531a8b956bfd153; written_2/travel_guides/berlitz2/Nepal-WhereToGo.txt",
+      "example": "<i>the 5-m (16-ft) image dates from the seventh century</i>",
+      "establishes": "A carved image is the theme of <i>date</i> with a temporal <i>from</i> complement.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

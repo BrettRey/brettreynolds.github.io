@@ -9,7 +9,7 @@
     "page": 1546
   },
   "claim": "Page 1546 restricts the predicative use in [7] to <i>be</i> followed by an NP and separately discusses <i>such</i> as complement of <i>as</i> in [8].",
-  "finding": "Such also occurs without a head noun in informal coordination, <i>pens, pencils and such</i>. Here the preceding coordinates supply the kind of thing meant. CGEL already covers the distinct fused modifier-head use with an <i>as</i>-clause on p. 1143 [18ii]. Webster's Dictionary of English Usage (1989: 880) already describes <i>and such</i> as a tag suggesting others of the same kind.",
+  "finding": "Such also occurs without a head noun in informal coordination, <i>furnishings and office equipment and such</i>. Here the preceding coordinates supply the kind of thing meant. CGEL already covers the distinct fused modifier-head use with an <i>as</i>-clause on p. 1143 [18ii]. Webster's Dictionary of English Usage (1989: 880) already describes <i>and such</i> as a tag suggesting others of the same kind.",
   "proposed_wording": "Add informal <i>and such</i> as an anaphoric use without a head noun.",
   "related": "p. 1546 §8(c) [7]–[8] and prose",
   "semantic_inference": false,
@@ -17,15 +17,6 @@
   "internal_tension": false,
   "family": "Deixis and anaphora",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "informal coordination",
-      "example": "<i>We bought pens, pencils and such.</i>",
-      "establishes": "Such stands without a head noun outside the be construction.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Constructed control",
       "source": "Full extraction pass, 4 December 2026",
@@ -42,6 +33,33 @@
       "locator": "p. 880, s.v. such, sense 1",
       "example": "<i>She had heard Baptists and such call their minister a preacher.</i>",
       "establishes": "The dictionary gives <i>and such</i> without a head noun and explains how the preceding material supplies the kind meant.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, PLoS journals)",
+      "url": null,
+      "locator": "sent_id llm-cgel-43033f7b43fc8439114c; written_2/technical/plos/pmed.0020189.txt",
+      "example": "<i>smoking, diet, weight, blood pressure, and such</i>",
+      "establishes": "<i>Such</i> can occur without a head noun as the final coordinate in a list.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
+      "url": null,
+      "locator": "sent_id llm-cgel-f809cb43d5ab37aa4823; written_2/technical/government/Media/5_Legal_Groups.txt",
+      "example": "<i>furnishings and office equipment and such</i>",
+      "establishes": "<i>Such</i> can occur without a head noun after coordinated NPs specifying the relevant kind.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (English Web Treebank)",
+      "url": null,
+      "locator": "sent_id llm-cgel-2fc7ac7e9761d9060a57; answers-20111108092643AAXe4lD_ans-0050",
+      "example": "<i>food and water and such</i>",
+      "establishes": "<i>Such</i> can occur without a head noun as the final coordinate in a list.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

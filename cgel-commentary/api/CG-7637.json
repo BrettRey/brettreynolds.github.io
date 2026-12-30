@@ -9,7 +9,7 @@
     "page": 674
   },
   "claim": "Besides <i>by</i> for means and <i>with</i> for instrument, “other prepositions are sometimes found, but with a restricted range of complements”. The examples are instrumental <i>by hand</i>, and <i>on foot</i> and <i>on the computer</i>.",
-  "finding": "<i>Through</i> and <i>via</i> take a wide range of means complements: <i>got the job through a friend</i>, <i>obtained it through bribery</i>, <i>sent it via email</i>. These answer a how question. The restricted range holds for <i>on</i> and for instrumental <i>by</i>, but not for these.",
+  "finding": "<i>Through</i> and <i>via</i> take a wide range of means complements: <i>got the job through a friend</i>, <i>monitoring was achieved through informal feedback</i>, <i>sent it via email</i>. These answer a how question. The restricted range holds for <i>on</i> and for instrumental <i>by</i>, but not for these.",
   "proposed_wording": "Add <i>through</i> and <i>via</i> as fairly productive markers of means. Keep the restricted-range remark for <i>on</i> and instrumental <i>by</i>.",
   "related": "p. 674 §2.2, Other forms",
   "semantic_inference": false,
@@ -18,12 +18,30 @@
   "family": "Complements and adjuncts",
   "evidence": [
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
       "url": null,
-      "locator": "means through",
-      "example": "<i>He obtained the contract through bribery.</i>",
-      "establishes": "<i>Through</i> heads a means adjunct whose complement isn't part of a fixed expression like <i>by hand</i> or <i>on foot</i>.",
+      "locator": "sent_id llm-cgel-4c5aa84848b0c506cc4a; written_2/technical/government/Gen_Account_Office/May1998_ai98068.txt",
+      "example": "<i>monitoring was achieved through informal feedback</i>",
+      "establishes": "<i>Through</i> takes an NP denoting feedback as a means complement.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, non-fiction books)",
+      "url": null,
+      "locator": "sent_id llm-cgel-3ae2a64a38bfc87c6278; written_2/non-fiction/OUP/Abernathy/ch14.txt",
+      "example": "<i>sent via EDI</i>",
+      "establishes": "<i>Via</i> introduces an electronic means of sending information.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
+      "url": null,
+      "locator": "sent_id llm-cgel-3470d3ecec3dd42b89bc; written_2/technical/government/About_LSC/State_Planning_Report.txt",
+      "example": "<i>reducing administrative costs through collective purchase</i>",
+      "establishes": "<i>Through</i> introduces collective purchasing as a means of reducing costs.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

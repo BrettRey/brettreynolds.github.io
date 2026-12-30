@@ -9,7 +9,7 @@
     "page": 939
   },
   "claim": "CGEL says that 1st person inclusives, “in normal use”, always retain their directive force, so they aren't used as conditionals.",
-  "finding": "<i>Now, let's see, what's the best way of tackling the problem?</i> gains time to think, just as <i>let me see</i> does in [38iv], and proposes no joint action. Parenthetical <i>let's say</i>, as in <i>It'll cost, let's say, fifty dollars</i>, marks a figure as approximate or as an example. These formulae are common, so “in normal use” doesn't clearly set them aside. The point about conditionals stands.",
+  "finding": "<i>Let's see, we've already spent fifty for him, and I want him to spend another hundred</i> gains time to think, just as <i>let me see</i> does in [38iv], and proposes no joint action. Parenthetical <i>let's say</i>, as in <i>It'll cost, let's say, fifty dollars</i>, marks a figure as approximate or as an example. These formulae are common, so “in normal use” doesn't clearly set them aside. The point about conditionals stands.",
   "proposed_wording": "Limit the claim to the conditional construction, or note that conventional formulae such as <i>let's see</i> and <i>let's say</i> have largely lost their directive force.",
   "related": "p. 939 §9.5 Let-imperatives; p. 937 §9.4 [38iv]",
   "semantic_inference": true,
@@ -36,12 +36,21 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Check of the commentary against CGEL, 22 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, speech)",
       "url": null,
-      "locator": "p. 937 [38iv]",
-      "example": "<i>Now, let's see, what's the best way of tackling the problem?</i>",
-      "establishes": "The 1st person inclusive can be used as a way of gaining time to think.",
+      "locator": "sent_id llm-cgel-27d9df668bd8c8681689; GUM_speech_trump",
+      "example": "<i>let's say, China</i>",
+      "establishes": "Parenthetical <i>let’s say</i> introduces an example without proposing joint action.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, conversation)",
+      "url": null,
+      "locator": "sent_id llm-cgel-0c4b4bb4896579906ef1; GUM_conversation_vet",
+      "example": "<i>Let's see, we've already spent fifty for him</i>",
+      "establishes": "<i>Let’s see</i> gives the speaker time to think without proposing joint action.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

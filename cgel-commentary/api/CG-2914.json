@@ -9,7 +9,7 @@
     "page": "958–959"
   },
   "claim": "List [10] samples verbs in a construction where a content clause is the only internal complement. List [12] gives verbs that take an optional <i>to</i>, <i>from</i> or <i>with</i> PP before the clause.",
-  "finding": "Since the PP in [12] is optional, a verb listed there can also have the content clause as its only internal complement, so [10] should be for verbs that don't take the PP. But several [10] verbs do: <i>She claimed to me that he was ill</i>, <i>I presume from your silence that you agree</i>, <i>I realised from his expression that he knew</i>. <i>Gather</i> is listed in both [10] and [12ii] and is illustrated with a <i>from</i> phrase on p. 959.",
+  "finding": "Since the PP in [12] is optional, a verb listed there can also have the content clause as its only internal complement, so [10] should be for verbs that don't take the PP. But several [10] verbs do: <i>She claimed to me that he was ill</i>, <i>CIA headquarters presumed from the details of the reporting that this person was Khalid Sheikh Mohammed</i>, <i>I realised from his expression that he knew</i>. <i>Gather</i> is listed in both [10] and [12ii] and is illustrated with a <i>from</i> phrase on p. 959.",
   "proposed_wording": "Move <i>claim</i> to [12i] and <i>presume</i> and <i>realise</i> to [12ii], and list <i>gather</i> only in [12ii].",
   "related": "p. 958 §4.2 [10]; p. 959 [12] and discussion",
   "semantic_inference": false,
@@ -31,17 +31,26 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "locator": "p. 958 [10]",
-      "example": "<i>I presume from your silence that you agree.</i>",
-      "establishes": "<i>Presume</i>, listed in [10], takes an evidential <i>from</i> phrase.",
+      "example": "<i>She claimed to me that he was ill.</i>",
+      "establishes": "<i>Claim</i>, listed in [10], takes a recipient <i>to</i> phrase.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, The 9/11 Commission Report)",
       "url": null,
-      "locator": "p. 958 [10]",
-      "example": "<i>She claimed to me that he was ill.</i>",
-      "establishes": "<i>Claim</i>, listed in [10], takes a recipient <i>to</i> phrase.",
+      "locator": "sent_id llm-cgel-8081b6b7af5faf50e7aa; written_2/technical/911report/chapter-8.txt",
+      "example": "<i>presumed from the details of the reporting that this person was</i>",
+      "establishes": "<i>Presume</i> takes a <i>from</i> phrase expressing the basis for the inference before a declarative content clause.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-0b105bf0bdc8970c28c0; written_1/journal/verbatim/VOL21_2.txt",
+      "example": "<i>realized from the context that they were planning</i>",
+      "establishes": "<i>Realise</i> takes a <i>from</i> phrase expressing the source of the knowledge before a declarative content clause.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 257
   },
   "claim": "Locative complements are said to be oriented to the subject in intransitives and to the object in transitives. Unlike the \"normally O\" for predicatives on p. 255, this is unhedged.",
-  "finding": "In <i>She entered the room from the garden</i>, <i>the room</i> is O (p. 245), but the source complement gives the initial location of S (pp. 684 and 685). In <i>He left the party for the airport</i>, the <i>for</i> phrase gives the intended destination. It's best treated as direction (p. 688). Ch. 8 ties orientation to whichever of subject and object is the theme (pp. 681, 684), and with verbs like <i>enter</i> and <i>leave</i> the theme is the subject even though there's an object.",
+  "finding": "In <i>You can enter Temple Bar from Dame Street</i>, <i>Temple Bar</i> is O (p. 245), but the source complement gives the initial location of S (pp. 684 and 685). In <i>He left the party for the airport</i>, the <i>for</i> phrase gives the intended destination. It's best treated as direction (p. 688). Ch. 8 ties orientation to whichever of subject and object is the theme (pp. 681, 684), and with verbs like <i>enter</i> and <i>leave</i> the theme is the subject even though there's an object.",
   "proposed_wording": "Say that locatives in transitives are normally oriented to O, as with predicatives, but to S where the subject is the theme, as in <i>She entered the room from the garden</i>.",
   "related": "p. 257 §5.2 [13] and discussion; p. 255 after [9]; p. 681 Ch. 8 §4.2 [8]; p. 684 Ch. 8 §4.3 [19]",
   "semantic_inference": true,
@@ -36,12 +36,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Commentary check, 22 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
       "url": null,
-      "locator": "p. 257 [13]",
-      "example": "<i>She entered the room from the garden.</i>",
-      "establishes": "The source gives the initial location of the subject in a transitive clause.",
+      "locator": "sent_id llm-cgel-a9b2149db73153b9140f; written_2/travel_guides/berlitz1/WhereToDublin.txt",
+      "example": "<i>You can enter Temple Bar from Dame Street</i>",
+      "establishes": "The source complement of transitive <i>enter</i> gives the initial location of the subject.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (English Wikipedia)",
+      "url": null,
+      "locator": "sent_id llm-cgel-b217c0f0e4bcf030d9bb; article 26127858 in the 20231101 dump",
+      "example": "<i>leave northern Iowa for Hollywood</i>",
+      "establishes": "The direction complement of transitive <i>leave</i> gives the intended destination of the understood subject.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
+      "url": null,
+      "locator": "sent_id llm-cgel-420b60e2d336791324bc; written_2/travel_guides/berlitz2/Cuba-History.txt",
+      "example": "<i>Batista fled the country for the Dominican Republic</i>",
+      "establishes": "The direction complement of transitive <i>flee</i> gives the intended destination of the subject.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 786
   },
   "claim": "§1.1 presents four tests “for determining the syntactic polarity of a clause”. All the examples in [1] are declaratives.",
-  "finding": "The tests don't apply as a set to closed interrogatives. Inversion comes with the clause type (p. 856), so it can't show the polarity. A negative interrogative like <i>Didn't Ed read it?</i> takes no reversed-polarity tag (<i>*Didn't Ed read it, did he?</i>), and <i>neither did I</i> sounds odd after it, yet the chapter counts such clauses as negative (p. 830). Negative polarity items won't settle it either, since positive <i>Did Ed read anything?</i> also licenses <i>any</i>. Imperatives allow the <i>not even</i> test: <i>Don't read it, not even the abstract</i>.",
+  "finding": "The tests don't apply as a set to closed interrogatives. Inversion comes with the clause type (p. 856), so it can't show the polarity. A negative interrogative like <i>Didn't Ed read it?</i> takes no reversed-polarity tag (<i>*Didn't Ed read it, did he?</i>), and <i>neither did I</i> sounds odd after it, yet the chapter counts such clauses as negative (p. 830). Negative polarity items won't settle it either, since positive <i>Have you learned anything from this experience?</i> also licenses <i>any</i>. Imperatives allow the <i>not even</i> test: <i>Don't read it, not even the abstract</i>.",
   "proposed_wording": "State that the tests are set up for declaratives and don't extend as a set to other clause types. Say that the polarity of a closed interrogative follows that of its declarative counterpart.",
   "related": "p. 786 §1.1 [1] and introductory paragraph; p. 830 §4.2 (negative interrogatives)",
   "semantic_inference": false,
@@ -28,20 +28,38 @@
     },
     {
       "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "negative polarity item in a positive interrogative",
-      "example": "<i>Did Ed read anything?</i>",
-      "establishes": "NPI licensing doesn't separate negative from positive interrogatives.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
-      "role": "Constructed control",
       "source": "Commentary check, 23 December 2026",
       "url": null,
       "locator": "not even after a negative imperative",
       "example": "<i>Don't read it, not even the abstract.</i>",
       "establishes": "The <i>not even</i> test extends to imperatives.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-39d221111c2b2d779368; written_1/journal/slate/50/ArticleIP_21234.txt",
+      "example": "<i>Have you learned anything</i>",
+      "establishes": "A positive closed interrogative licenses <i>anything</i> as object.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, podcast)",
+      "url": null,
+      "locator": "sent_id llm-cgel-6b4514b90a404b8551b7; GUM_podcast_movie",
+      "example": "<i>Do you have any other plans?</i>",
+      "establishes": "A positive closed interrogative licenses <i>any</i> as determiner in the object NP.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-47af537485c2dc35e118; written_1/journal/slate/54/ArticleIP_68313.txt",
+      "example": "<i>Have you ever thought</i>",
+      "establishes": "A positive closed interrogative licenses the polarity item <i>ever</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

@@ -9,7 +9,7 @@
     "page": 434
   },
   "claim": "CGEL says only undetermined <i>half</i> can occur before indefinite <i>a</i>: <i>half a day</i>, not <i>∗one half/third a day</i>.",
-  "finding": "Determined <i>a half</i> does occur before indefinite <i>a</i>, as in <i>I'll see you in a half an hour</i>. It's chiefly spoken and usage guides call it redundant, but it turns up in edited prose too (<i>more than a half a century ago</i>), so the rule that only undetermined <i>half</i> can occur there is too strong. It holds for <i>one half</i> and <i>one third</i>, the forms CGEL stars.",
+  "finding": "Determined <i>a half</i> does occur before indefinite <i>a</i>, as in <i>add a half a cup</i>. It's chiefly spoken and usage guides call it redundant, but it turns up in edited prose too (<i>more than a half a century ago</i>), so the rule that only undetermined <i>half</i> can occur there is too strong. It holds for <i>one half</i> and <i>one third</i>, the forms CGEL stars.",
   "proposed_wording": "Before indefinite <i>a</i>, <i>half</i> is normally undetermined: <i>half a day</i>, not *<i>one half/third a day</i>. Informal English also has <i>a half an hour</i>.",
   "related": "p. 434 §12(b), paragraph after [3]",
   "semantic_inference": false,
@@ -17,15 +17,6 @@
   "internal_tension": false,
   "family": "Licensing and order of dependents",
   "evidence": [
-    {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "locator": "constructed",
-      "example": "<i>It took a half an hour to get there.</i>",
-      "establishes": "Determined <i>half</i> precedes indefinite <i>a</i>.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
     {
       "role": "Research source",
       "source": "Arnold Zwicky, 2009, \"Pleonastic indefinite article\", Arnold Zwicky's Blog (quoting Merriam-Webster's Dictionary of English Usage, p. 492)",
@@ -41,6 +32,15 @@
       "locator": "sent_id llm-cgel-282f07f8ba95dcc2905e",
       "example": "<i>More than a half a century ago, H. Eagle and colleagues observed a dramatic decline in the efficacy of antibiotics</i>",
       "establishes": "Determined <i>a half</i> precedes indefinite <i>a</i> in scientific prose.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (GUM corpus, whow)",
+      "url": null,
+      "locator": "sent_id llm-cgel-d8e686c9efbce2728c76; GUM_whow_cupcakes",
+      "example": "<i>a half a cup</i>",
+      "establishes": "<i>Half</i> with its own indefinite article can precede a second indefinite article.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

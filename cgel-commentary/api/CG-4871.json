@@ -9,7 +9,7 @@
     "page": 226
   },
   "claim": "The discussion of [30] defines raised complements as complements that express an argument of a subordinate predicate but aren't arguments of their own syntactic head. Footnote 12 says that this covers a somewhat wider range than the transformational term, including <i>He drank himself to death</i>.",
-  "finding": "The definition also covers the object in complex-transitive clauses like <i>They considered him angry</i>, where <i>him</i> is an argument of <i>angry</i> but not of <i>consider</i>. It arguably covers the subject of ascriptive <i>be</i> in <i>Kim is angry</i> as well. That makes raised complements a large class, and the text doesn't say whether these are intended. Abeillé (2024: 548) treats the subject of ascriptive <i>be</i> and the object of <i>consider</i> with a predicative complement as raised.",
+  "finding": "The definition also covers the object in complex-transitive clauses like <i>they considered them derogatory</i>, where <i>them</i> is an argument of <i>derogatory</i> but not of <i>consider</i>. It arguably covers the subject of ascriptive <i>be</i> in <i>Kim is angry</i> as well. That makes raised complements a large class, and the text doesn't say whether these are intended. Abeillé (2024: 548) treats the subject of ascriptive <i>be</i> and the object of <i>consider</i> with a predicative complement as raised.",
   "proposed_wording": "State whether predicands of predicative complements count as raised when they aren't arguments of the verb. If they do, say the extension is substantial.",
   "related": "p. 226 §1.2(f) [30] and n. 12",
   "semantic_inference": true,
@@ -27,19 +27,38 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
-      "url": null,
-      "example": "<i>They considered him angry.</i>",
-      "establishes": "<i>Him</i> is the object of <i>consider</i> but an argument of <i>angry</i> alone, so it meets the definition.",
-      "note": "Local source (working note, unpublished draft or local copy); not online."
-    },
-    {
       "role": "Research source",
       "source": "Anne Abeillé (2024). Control and raising. In Stefan Müller, Anne Abeillé, Robert D. Borsley, and Jean-Pierre Koenig (eds.), Head-Driven Phrase Structure Grammar: The Handbook, 2nd edition. Language Science Press",
       "url": "https://doi.org/10.5281/zenodo.13637708",
       "locator": "p. 548, §3.2, (77)–(79)",
       "establishes": "Abeillé treats predicative <i>be</i> as a subject-raising verb and predicative <i>consider</i> as an object-raising verb."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Verbatim magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e185eba3ff12e06e181f; written_1/journal/verbatim/VOL18_4.txt",
+      "example": "<i>considered them derogatory</i>",
+      "establishes": "The object <i>them</i> is the predicand of the adjective <i>derogatory</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e709ecdc73c15b6945a6; written_1/journal/slate/14/Article247_3754.txt",
+      "example": "<i>consider me unduly harsh</i>",
+      "establishes": "The object <i>me</i> is the predicand of the AdjP <i>unduly harsh</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-7b6b12f58219c190ea5a; written_1/journal/slate/20/Article247_4367.txt",
+      "example": "<i>consider this characterization terribly unfair</i>",
+      "establishes": "The object <i>this characterization</i> is the predicand of the AdjP <i>terribly unfair</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-4871/"

@@ -9,7 +9,7 @@
     "page": 687
   },
   "claim": "<i>From</i> “is also excluded from goals, but doesn't occur in location either.”",
-  "finding": "<i>From</i> heads location phrases with a distance measure: <i>He lives ten miles from Oxford</i>; <i>The shop is two doors from the bank</i>. CGEL has one on p. 431, <i>Not three miles from where they live is a most beautiful lake</i>. A <i>from</i> phrase is also a complement inside other location phrases: <i>The café is across from the station</i>, and p. 646's <i>She lives just down the street from Kim's</i>.",
+  "finding": "<i>From</i> heads location phrases with a distance measure: <i>He lives ten miles from Oxford</i>; <i>The shop is two doors from the bank</i>. CGEL has one on p. 431, <i>Not three miles from where they live is a most beautiful lake</i>. A <i>from</i> phrase is also a complement inside other location phrases: <i>across from the World Trade Center site</i>, and p. 646's <i>She lives just down the street from Kim's</i>.",
   "proposed_wording": "Say that a <i>from</i> phrase doesn't normally express location on its own, but does with a measure phrase, and that it can be a complement within a location phrase, as after <i>across</i>.",
   "related": "p. 687 §4.3 Realisation of goal, first paragraph on the page; p. 431; p. 646",
   "semantic_inference": false,
@@ -27,12 +27,30 @@
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
-      "role": "Constructed control",
-      "source": "Full extraction pass, 4 December 2026",
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, travel guides)",
       "url": null,
-      "locator": "p. 687",
-      "example": "<i>The café is across from the station.</i>",
-      "establishes": "A <i>from</i> phrase as complement within a location phrase headed by <i>across</i>.",
+      "locator": "sent_id llm-cgel-5b679e89de3b0fd95545; written_2/travel_guides/berlitz2/Athens-WhatToDo.txt",
+      "example": "<i>only 12 km (7 miles) from the city</i>",
+      "establishes": "A supplementary location phrase combines a distance measure with <i>from</i>.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, government documents)",
+      "url": null,
+      "locator": "sent_id llm-cgel-9841e42aeeaf759bd79c; written_2/technical/government/Media/Crains_New_York_Business.txt",
+      "example": "<i>across from the World Trade Center site</i>",
+      "establishes": "<i>Across</i> takes a <i>from</i> complement in a phrase specifying the location of the headquarters.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Attestation",
+      "source": "CGEL treebank, working drafts (Open American National Corpus, written, Slate magazine)",
+      "url": null,
+      "locator": "sent_id llm-cgel-e8a62f9b678ba38053d1; written_1/journal/slate/49/ArticleIP_19024.txt",
+      "example": "<i>a restaurant ACROSS THE STREET from our apartment</i>",
+      "establishes": "A <i>from</i> phrase supplies the reference point in a location expression with <i>across the street</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

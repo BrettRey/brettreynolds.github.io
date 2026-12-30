@@ -514,6 +514,9 @@ a.state:hover, a.state:focus-visible { text-decoration-thickness: 2px; }
 .essay-content ul { margin: 1rem 0; padding-left: 1.5em; list-style: none; }
 .essay-content ol { margin: 1rem 0; padding-left: 1.8em; }
 .essay-content li { margin-bottom: 0.4rem; }
+/* Numbered lists whose items are whole paragraphs */
+.essay-content ol.entries li { margin-bottom: 0.9rem; padding-left: 0.2em; }
+.essay-content ol.entries li::marker { color: var(--meta); }
 .essay-content ul > li { padding-left: 1em; text-indent: -1em; }
 .essay-content ul > li::before {
   content: "\2013";

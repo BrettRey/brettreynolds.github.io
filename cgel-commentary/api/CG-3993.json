@@ -1,6 +1,6 @@
 {
   "id": "CG-3993",
-  "topic": "Donkey sentences can be represented; the problem is compositional",
+  "topic": "The strong reading of the farmer sentence can be represented; the problem is compositional",
   "assessment": "Correction",
   "reviewed": false,
   "cgel": {
@@ -9,8 +9,8 @@
     "page": 1474
   },
   "claim": "Note 12 says donkey sentences have attracted attention because their meaning can't be represented by means of the standard predicate calculus.",
-  "finding": "<i>Every farmer who owns a donkey beats it</i> can be represented as a universal over both farmers and donkeys: for every x and y, if x is a farmer, y is a donkey and x owns y, then x beats y. The standard account locates the problem in deriving this form in a principled way, since the indefinite <i>a donkey</i> must acquire universal force.",
-  "proposed_wording": "They have received considerable attention in the logical and formal semantic literature because the predicate calculus formula that represents their meaning is hard to derive compositionally: the indefinite must be given universal force to bind the pronoun.",
+  "finding": "The strong reading of <i>Every farmer who owns a donkey beats it</i> can be represented as a universal over both farmers and donkeys. For every x and y, if x is a farmer, y is a donkey, and x owns y, then x beats y. The standard account locates the problem in deriving this form in a principled way, since the indefinite <i>a donkey</i> must acquire universal force. Schwarz (2009: 178) contrasts this with the weak reading of Schubert and Pelletier’s (1989) <i>Everyone that had a quarter put it in the meter</i>, on which one quarter per person suffices.",
+  "proposed_wording": "They have received considerable attention in the logical and formal semantic literature because it’s hard to derive the appropriate predicate calculus formula compositionally. On the strong reading of the farmer example, the indefinite has universal force.",
   "related": "p. 1474 §2.3.2(e) note 12",
   "semantic_inference": true,
   "condition": "None",
@@ -41,7 +41,7 @@
       "url": "https://plato.stanford.edu/entries/discourse-representation-theory/",
       "locator": "§2 'Donkey pronouns', formulas [9a], [9b]",
       "example": "<i>The problem is, rather, how to derive [9a] and [9b] from [7a] and [7b] in a principled way.</i>",
-      "establishes": "The standard account renders the farmer sentence as a universal over farmers and donkeys, so the problem is how to derive that form, not whether it can be represented."
+      "establishes": "The standard account renders the strong reading of the farmer sentence as a universal over farmers and donkeys, so the problem is how to derive that form, not whether it can be represented."
     },
     {
       "role": "Reference",
@@ -49,7 +49,16 @@
       "url": "https://plato.stanford.edu/entries/discourse-representation-theory/",
       "locator": "§2 'Donkey pronouns'",
       "example": "<i>it acquires universal force in the process</i>",
-      "establishes": "Deriving the universal formula requires the buried indefinite to take wide scope and universal force, which the entry calls ad hoc."
+      "establishes": "In the universal formula for the strong reading, the embedded indefinite takes wide scope and acquires universal force."
+    },
+    {
+      "role": "Research source",
+      "source": "Florian Schwarz (2009). Two Types of Definites in Natural Language. PhD dissertation, University of Massachusetts Amherst",
+      "url": null,
+      "locator": "p. 178, discussion preceding (210)",
+      "example": "<i>Everyone that had a quarter put it in the meter</i>",
+      "establishes": "Schwarz distinguishes the strong reading, on which each farmer beats every donkey they own, from the weak reading illustrated by Schubert and Pelletier’s quarter example.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],
   "url": "https://brettreynolds.ca/cgel-commentary/CG-3993/"

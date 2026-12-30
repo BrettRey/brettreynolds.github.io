@@ -1,6 +1,6 @@
 {
   "id": "CG-7418",
-  "topic": "Patient subject-determiners with by obliques need an affected patient",
+  "topic": "Some transitive nominalizations resist a subject-determiner with a <i>by</i> oblique",
   "assessment": "Extension",
   "reviewed": false,
   "cgel": {
@@ -9,11 +9,11 @@
     "page": 476
   },
   "claim": "CGEL says event nominalizations corresponding to transitive clauses typically allow three alignments, including [57ii] <i>Persia’s conquest by Alexander the Great</i>, with the patient as subject-determiner.",
-  "finding": "The [57ii] pattern is restricted to nouns whose patient is affected. <i>The city’s destruction by the enemy</i> is fine, but <i>∗the problem’s avoidance by the committee</i> is not, though <i>the avoidance of the problem by the committee</i> is. The text doesn't state this condition.",
-  "proposed_wording": "Add that the patient can be subject-determiner only when it's affected by the event, as with <i>conquest</i> and <i>destruction</i> but not <i>avoidance</i>.",
+  "finding": "The [57ii] pattern isn't open to every event noun that corresponds to a transitive verb. <i>The city’s destruction by the enemy</i> is fine, but <i>∗the problem’s avoidance by the committee</i> is not, though <i>the avoidance of the problem by the committee</i> is. Affectedness doesn't explain the difference, since <i>the comet’s discovery by an amateur</i> is fine and the comet isn't affected. Page 476 says that the three alignments are typically possible but gives no exception.",
+  "proposed_wording": "Add that some nouns, such as <i>avoidance</i>, resist the alignment in [57ii] while allowing [57iii].",
   "related": "p. 476 §16.5.3 [57] and discussion",
   "semantic_inference": true,
-  "condition": "Necessary",
+  "condition": "Distributional restriction",
   "internal_tension": false,
   "family": "Genitives, nominal arguments and subjecthood",
   "evidence": [
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "p. 476 [57ii]",
       "example": "<i>Persia’s conquest by Alexander the Great</i>",
-      "establishes": "The patient genitive is fine with an affected patient.",
+      "establishes": "The patient genitive is fine with <i>conquest</i>.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -31,7 +31,7 @@
       "source": "Full extraction pass, 4 December 2026",
       "url": null,
       "example": "∗<i>the problem’s avoidance by the committee</i> / <i>the avoidance of the problem by the committee</i>",
-      "establishes": "With an unaffected patient, the double-oblique pattern is fine but the patient genitive is not.",
+      "establishes": "With <i>avoidance</i>, the double-oblique pattern is fine but the genitive is not.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

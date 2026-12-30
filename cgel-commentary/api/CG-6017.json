@@ -9,7 +9,7 @@
     "page": 1054
   },
   "claim": "Under (f), CGEL reports a very strong preference for the non-<i>wh</i> type with superlative modifiers, and a weaker one after <i>only</i>, <i>next</i>, and <i>last</i>. Under (h), it reports a preference for <i>who</i> when the antecedent is personal and the relativized element is subject.",
-  "finding": "A relative such as the one in <i>the only one who objected</i> falls under both statements, and they predict opposite choices. The text doesn't say which one prevails. All three examples in (f) have a non-personal antecedent. CGEL's own examples elsewhere have <i>who</i>: <i>the only one who objected</i> (p. 459), <i>the first person who finished the job</i> (p. 1068), and <i>the only man who could help them</i> (p. 1741).",
+  "finding": "A relative such as the one in <i>the only one who objected</i> falls under both statements, and they predict opposite choices. The text doesn't say which one prevails. All three examples in (f) have a non-personal antecedent. CGEL's own examples elsewhere have <i>who</i>: <i>the only one who objected</i> (p. 459), <i>the first person who finished the job</i> (p. 1068), and <i>the only man who could help them</i> (p. 1741). In the CGEL treebank <i>who</i> prevails too. It heads all 17 of the relatives with a personal subject after a superlative, <i>the only</i>, or <i>the first</i>.",
   "proposed_wording": "Say which preference prevails when a personal subject is relativized, and note that <i>who</i> is fully natural there, as in <i>the only one who objected</i> or <i>the greatest player who ever lived</i>.",
   "related": "p. 1054 §3.5.4(f) [65] and (h); p. 459; p. 1068 §5; p. 1741",
   "semantic_inference": false,
@@ -59,6 +59,14 @@
       "url": null,
       "example": "<i>the greatest man who ever lived</i> / <i>the greatest man that ever lived</i>",
       "establishes": "Both statements apply to the same NP, and <i>who</i> is natural.",
+      "note": "Local source (working note, unpublished draft or local copy); not online."
+    },
+    {
+      "role": "Corpus evidence",
+      "source": "CGEL treebank, working drafts",
+      "url": null,
+      "locator": "93,975 sentences from three collections of mostly edited American texts (OANC, EWT, and GUM), counted 27 December 2026",
+      "establishes": "With a personal subject relativized after a superlative, <i>the only</i>, or <i>the first</i>, <i>who</i> has 17 of 17. With a non-personal one, <i>that</i> has 56 of 60. The trees are machine drafts, and the sample is small.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

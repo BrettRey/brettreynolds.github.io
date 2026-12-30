@@ -1,6 +1,6 @@
 {
   "id": "CG-6517",
-  "topic": "Pronouns with quantified antecedents outside their scope aren't bound variables",
+  "topic": "<i>They</i> can refer to the subset identified by the preceding clause",
   "assessment": "Extension",
   "reviewed": false,
   "cgel": {
@@ -8,10 +8,10 @@
     "section": "1.3",
     "page": 1458
   },
-  "claim": "Section 1.3(b) treats NP anaphora that isn't coreference, where the anaphor or antecedent doesn't refer, in terms of a bound variable.",
-  "finding": "In <i>Few MPs came, and they left early</i>, the antecedent doesn't refer, but <i>they</i> isn't a bound variable. The bound paraphrase <i>Few MPs came and left early</i> means something different. The pronoun refers to the MPs who came, a set given by the antecedent clause.",
-  "proposed_wording": "Add a case where a pronoun outside the antecedent quantifier's scope refers to the set described by the antecedent clause, as in <i>Few MPs came, and they left early</i>.",
-  "related": "p. 1458 §1.3(b) [19] and discussion",
+  "claim": "Section 1.3(b) analyses the anaphors in [19] as bound variables.",
+  "finding": "In <i>Few MPs came, and they left early</i>, <i>few</i> can't bind <i>they</i> in the second main clause (p. 1011). With both predicates in the scope of <i>few</i>, <i>Few MPs came and left early</i> means something different. The pronoun refers to the MPs who came, a set given by the antecedent clause.",
+  "proposed_wording": "In §1.3, extend the account of implicit sets on p. 401 to cases where the first clause identifies a subset, as in <i>Few MPs came, and they left early</i>.",
+  "related": "p. 1458 §1.3(b) [19] and discussion; p. 400 [4iib] and p. 401, discussion; p. 1011 [50] and discussion",
   "semantic_inference": true,
   "condition": "None",
   "internal_tension": false,
@@ -23,7 +23,7 @@
       "url": null,
       "locator": "built for this entry",
       "example": "<i>Few MPs came, and they left early.</i>",
-      "establishes": "The pronoun refers to the MPs who came, although its antecedent doesn't refer.",
+      "establishes": "The first clause identifies the MPs who came. The quantified NP alone doesn't identify that subset.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     },
     {
@@ -32,7 +32,7 @@
       "url": null,
       "locator": "built for this entry",
       "example": "<i>Few MPs came and left early.</i>",
-      "establishes": "A bound variable construal gives a different meaning, so the pronoun isn't bound.",
+      "establishes": "This can be true when many MPs came, as long as few of them left early, so it isn't a paraphrase.",
       "note": "Local source (working note, unpublished draft or local copy); not online."
     }
   ],

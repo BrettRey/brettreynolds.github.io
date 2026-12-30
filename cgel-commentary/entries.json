@@ -4,7 +4,7 @@
   "url": "https://brettreynolds.ca/cgel-commentary/",
   "snapshot": {
     "date": "2026-12-29",
-    "commit": "5ccaf4fe",
+    "commit": "dc2e0888",
     "dirty_data": false
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
@@ -90151,7 +90151,7 @@
     },
     {
       "id": "CG-3093",
-      "topic": "Supplements with clausal antecedents can be interpolated inside the antecedent",
+      "topic": "A supplementary relative can precede its clausal antecedent without coordination",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -90159,10 +90159,10 @@
         "section": "4.3",
         "page": 1066
       },
-      "claim": "Besides the default and postposed positions, CGEL notes that a supplementary relative with a coordinated clause as antecedent can precede that clause, following the coordinator, as in [24].",
-      "finding": "A supplementary relative with a clausal antecedent can also be interpolated within that clause, with no coordinator: <i>She has, which surprises everyone, never missed a rehearsal</i>. The account of linear position doesn't mention this placement.",
-      "proposed_wording": "Add that a supplementary relative with a clausal antecedent can also be interpolated within the antecedent, as in <i>She has, which surprises everyone, never missed a rehearsal</i>.",
-      "related": "p. 1066 §4.3 Preposing, [24]",
+      "claim": "A supplementary relative with a coordinated clause as antecedent can precede that clause, following the coordinator, as in [24]. This is the only case §4.3 gives of a relative before its antecedent.",
+      "finding": "The antecedent needn't be coordinated. The relative can also come after <i>if</i>: <i>Even if, which I do not believe to be the case, Mr Blythe’s extended barge shifting did take an hour</i>. Since CGEL treats this <i>if</i> as a preposition (p. 738, note 23), the relative precedes the whole of its antecedent here too. Donaldson (2021: 56) makes the point with this example and another, and suggests that the restriction is only that the relative can't come first. Lee-Goldman (2008) has a web example after the subordinator <i>that</i>, and says that these relatives seem never to interrupt their antecedents.",
+      "proposed_wording": "Say that a supplementary relative can precede its clausal antecedent after a coordinator, as in [24], or after <i>if</i>, as in <i>Even if, which I do not believe to be the case, Mr Blythe’s extended barge shifting did take an hour</i>.",
+      "related": "p. 1066 §4.3 Preposing, [24]; p. 738 note 23, on <i>if</i> as a preposition",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
@@ -90174,17 +90174,24 @@
           "url": null,
           "locator": "p. 1066 [24]",
           "example": "<i>The Net will open up opportunities to exploit tax differences and – which makes it even more of a headache than globalisation – it will make it possible to dodge taxes altogether.</i>",
-          "establishes": "Non-final placement is described only after a coordinator.",
+          "establishes": "CGEL describes a relative before its clausal antecedent only after a coordinator.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
-          "role": "Constructed control",
-          "source": "Full extraction pass, 4 December 2026",
-          "url": null,
-          "locator": "p. 1066 §4.3",
-          "example": "<i>She has, which surprises everyone, never missed a rehearsal.</i>",
-          "establishes": "A clausal-antecedent supplement can occur inside its antecedent without coordination.",
-          "note": "Local source (working note, unpublished draft or local copy); not online."
+          "role": "Research source",
+          "source": "James Donaldson (2021). Control in Free Adjuncts: The “Dangling Modifier” in English. PhD thesis, University of Edinburgh",
+          "url": "https://era.ed.ac.uk/handle/1842/37779",
+          "locator": "p. 56, (140a), from the web, and (140b), from a 1900 review by Montefiore",
+          "example": "<i>Even if, which I do not believe to be the case, Mr Blythe’s extended barge shifting did take an hour …</i>; <i>Even if (which I must deny) it could be proved that the average man is more likely to feel God near …</i>",
+          "establishes": "The relative can come between <i>if</i> and its antecedent, with no coordination."
+        },
+        {
+          "role": "Research source",
+          "source": "Russell Lee-Goldman (2008). Supplemental relative clauses and syntactic generality. Annual Meeting of the Berkeley Linguistics Society 34(1)",
+          "url": "https://doi.org/10.3765/bls.v34i1.3572",
+          "locator": "§3, (8), and §5",
+          "example": "<i>Now it seems that (which I know from experience) when ‘the crash’ begins within 2 hours, this is when the plasma concentration …</i>",
+          "establishes": "The relative can follow the subordinator <i>that</i>, though Lee-Goldman notes that the writer's linguistic background is hard to confirm. On supplementary <i>which</i> clauses generally, §5 says that they “appear never to interrupt their anchors”."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-3093/"

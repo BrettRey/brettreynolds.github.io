@@ -4,7 +4,7 @@
 - pattern: since when as a fronted interrogative phrase or as a standalone response
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/since-when-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The same form can ask for a date in an ordinary temporal inquiry. In the challen
 
 ## Related constructions
 
+- Compare: Challenge with *Says who?* (`says-who-challenge-001`)
 - Compare: Temporal *since* with a Reference Anchor (`since-time-anchor-001`): The temporal contribution survives in the question. The challenge use puts the assumption behind the question in dispute.
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): The headed examples have ordinary open-interrogative order. The form can also occur as a standalone response.
 
@@ -28,3 +29,23 @@ The same form can ask for a date in an ordinary temporal inquiry. In the challen
 ## Projection
 
 In a challenge context, a defense of the claim or authority can address *Since when?*. A date is the expected kind of information in an ordinary temporal inquiry.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Since when?
+
+A question about time can challenge a claim.
+
+The second player doubts that anyone made this rule. The first player might have to explain who decided it and why.
+
+### Teacher
+
+A question about time can challenge a claim.
+
+The challenge can stand alone or open a full question. A date can answer the literal inquiry. A defence of the speaker’s authority may be more relevant to the challenge.
+
+### Child
+
+Who said you get to choose?
+
+The second player doubts that anyone made this rule. The first player might have to explain who decided it and why.

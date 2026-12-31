@@ -1,0 +1,152 @@
+{
+  "id": "of-genitive-choice-001",
+  "name": "Selection with <i>of your choice</i>",
+  "pattern": "Nominal + PP[<i>of</i> + genitive + <i>choice</i>]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/of-genitive-choice-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/of-genitive-choice-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/of-genitive-choice-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/of-genitive-choice-001/"
+  },
+  "entry": {
+    "id": "of-genitive-choice-001",
+    "name": "Selection with <i>of your choice</i>",
+    "pattern": "Nominal + PP[<i>of</i> + genitive + <i>choice</i>]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies who selects or is entitled to select the item described.",
+        "details": "The phrase can identify a choice already made or leave the choice for later. In <i>the book of your choice</i> the article need imply no prior agreement on a particular title. Ownership and use of the book are separate questions.",
+        "examples": [
+          {
+            "form": "I'll buy you a Manhattan at the bar [of your choice].",
+            "note": "The addressee can select the bar.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3346.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "half for the charity [of his choice]",
+            "note": "The person indicated by <i>his</i> selects the charity.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/30/ArticleIP_1847.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Borrow a book [of your choice].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Here’s a book [of your own].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "of-genitive-own-001",
+        "relationship": "related-to",
+        "notes": "<i>A room of your own</i> concerns independent use. Someone else could have selected the room."
+      },
+      {
+        "id": "np-def-001",
+        "relationship": "related-to",
+        "notes": "The nominal can be definite while its identity still depends on a decision."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A speaker can offer the listener the item of their choice before the listener has decided which item to take.",
+        "evidence": "The offer of a drink supports a choice left to the addressee. The charity example identifies a different chooser. Timing is inferred from context.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A book of your choice",
+      "summary": "You get to pick the book.",
+      "body": "The library can lend you a book you choose. It still belongs to the library. Someone could also give you a book of your own without asking which book you wanted.",
+      "examples": [
+        {
+          "text": "Borrow a book [of your choice].",
+          "from": "entry"
+        },
+        {
+          "text": "Here’s a book [of your own].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies who selects or is entitled to select the item described.",
+      "explain": "The genitive identifies the chooser in the first example. In the second, the book is for the listener to have. Ask whether the person who chose it and the person who keeps it have to be the same.",
+      "examples": [
+        {
+          "text": "Borrow a book [of your choice].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Here’s a book [of your own].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Ask partners to offer each other a song of their choice. Repeat with a third person selecting the song and change the pronoun."
+    },
+    "child": {
+      "hook": "Who picks the book?",
+      "explain": "You do. You can choose the book and still have to take it back to the library.",
+      "examples": [
+        {
+          "text": "Borrow a book [of your choice].",
+          "from": "entry"
+        }
+      ],
+      "play": "Offer a friend a game of their choice. Let them explain who gets to decide what to play."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Selection with <i>of your choice</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/of-genitive-choice-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

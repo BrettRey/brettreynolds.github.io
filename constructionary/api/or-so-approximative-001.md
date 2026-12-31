@@ -4,7 +4,7 @@
 - pattern: Coordination[Coordinate:DP (cardinal) or NP (quantity) + Coordinate:AdvP[Marker:or + Head:so]] in determiner or modifier function
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/or-so-approximative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -24,8 +24,10 @@ CGEL treats *thirty or so* as a coordination. The first coordinate is a quantity
 ## Related constructions
 
 - Compare: Approximate *-odd*: *thirty-odd* (`approximate-odd-001`)
+- Compare: Approximation with *more or less* (`more-or-less-approximation-001`)
 - Compare: Numerical PP Determiner: Approximation and Bound (`numerical-pp-determiner-001`)
 - A kind of: Coordination (`coordination-001`)
+- Compare: Approximate wording with *or something like that* (`or-something-like-that-001`)
 
 ## Sources
 

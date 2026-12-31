@@ -1,0 +1,171 @@
+{
+  "id": "before-event-adjunct-001",
+  "name": "An earlier event with <i>before</i> + clause",
+  "pattern": "Temporal adjunct with <i>before</i> followed by a finite clause, preceding or following the main clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/before-event-adjunct-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/before-event-adjunct-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/before-event-adjunct-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/before-event-adjunct-001/"
+  },
+  "entry": {
+    "id": "before-event-adjunct-001",
+    "name": "An earlier event with <i>before</i> + clause",
+    "pattern": "Temporal adjunct with <i>before</i> followed by a finite clause, preceding or following the main clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Locates the main situation earlier than a second event or the point where it could have happened.",
+        "details": "The second event can be part of an actual sequence. In <i>She waved before the train left</i> the departure can be taken for granted. In <i>She stopped the timer before it reached zero</i> the stopping can prevent the second event. A delay can also postpone an event without ruling it out. The choice of predicate and context matter. No special sense of <i>before</i> meaning prevention is assumed.",
+        "examples": [
+          {
+            "form": "He had lunch with one of his pals from Williams, Johnny Davis, class of '33, who got him a job as a dishwasher at Sigma Chi, days [before he went into the hospital].",
+            "note": "The writer locates a lunch relative to a hospital stay.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_37576.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "This provision was repealed the next year, [before it could take effect].",
+            "note": "Repeal blocks the provision from coming into force.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1037.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "But my pager went off [before I could start].",
+            "note": "An interruption leaves open whether the person started later.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2673.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "She stopped the timer [before it reached zero].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "by-the-time-boundary-001",
+        "relationship": "related-to",
+        "notes": "A reference boundary can locate a state already holding at that time. Here the projected second event need never happen."
+      },
+      {
+        "id": "until-time-boundary-001",
+        "relationship": "related-to",
+        "notes": "<i>Until</i> can describe continuation up to a limit. <i>Before</i> can simply order two events."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "egt-before",
+        "locator": "Before as a conjunction, including the discussion of events that may fail to happen",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Illustrates temporal ordering and cases where the event introduced by <i>before</i> may never occur."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A listener can follow a report about stopping the timer with <i>So it never reached zero?</i> without challenging the report. A simple account of two completed events supports a different inference.",
+        "evidence": "The OANC passages illustrate an actual sequence, a blocked event and an interruption. Cambridge discusses non-occurrence. The contribution of the predicate is a proposed explanation.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Before the timer reached zero",
+      "summary": "Sometimes the event after <i>before</i> never happens.",
+      "body": "Imagine a timer counting down. A hand stops it with a second left. Now picture someone waving as a train prepares to leave. The wave can come first and the train can still depart.",
+      "examples": [
+        {
+          "text": "She stopped the timer [before it reached zero].",
+          "from": "constructed"
+        },
+        {
+          "text": "She waved [before the train left].",
+          "from": "constructed",
+          "note": "A wave can come earlier without preventing the departure."
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Ask whether each event took place.",
+      "explain": "With the timer, stopping the countdown can keep it from reaching zero. With the train, departure can be part of the story. The word <i>before</i> alone cannot tell us whether the second event happened.",
+      "examples": [
+        {
+          "text": "She stopped the timer [before it reached zero].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "She waved [before the train left].",
+          "from": "constructed",
+          "note": "A wave can come earlier without preventing the departure."
+        }
+      ],
+      "activity": "Replace <i>stopped the timer</i> with <i>looked at the timer</i>. Ask whether you would still expect the countdown to stop."
+    },
+    "child": {
+      "hook": "Did the timer get to zero?",
+      "explain": "The timer is counting down. You press stop with a second left. You can say when you stopped it even though it never got to zero.",
+      "examples": [
+        {
+          "text": "I stopped the timer [before it reached zero].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Count backwards. Ask a friend to stop you before you say zero."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"An earlier event with <i>before</i> + clause.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/before-event-adjunct-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

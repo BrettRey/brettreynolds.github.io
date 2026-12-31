@@ -4,7 +4,7 @@
 - pattern: minimal quantity expression in a negative or otherwise licensed context
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/minimizer-negative-polarity-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,9 +14,16 @@ Uses a minimal unit to emphasize absence of any relevant amount.
 
 ## Related constructions
 
+- Compare: Disclosure with *breathe a word* (`breathe-a-word-disclosure-001`)
 - Compare: *For the life of X* (`for-the-life-of-001`)
+- Compare: Concern with *give a damn* or *give a hoot* (`give-minimizer-concern-001`)
+- Kinds of this: Minimal effort with *lift a finger* (`lift-a-finger-001`)
 - Compare: Polarity-Sensitive Temporal *ever* (`negative-polarity-ever-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
+- Kinds of this: Emphatic zero with *not a single* (`not-a-single-001`)
+- Kinds of this: Emphatic denial with *not for a moment* (`not-for-a-moment-001`)
+- Kinds of this: Degree denial with *not in the least* (`not-in-the-least-001`)
+- Kinds of this: Emphatic absence with *not the slightest* (`not-the-slightest-001`)
 
 ## Sources
 

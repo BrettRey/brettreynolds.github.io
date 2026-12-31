@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + Head:VP[be + VP[past participle, complementᵢ externalized, optional internalized by-PP]]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/be-passive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,8 +28,10 @@ In *my surfboard was stolen by Pat*, the active object becomes subject, and a by
 - Compare: Dispositional Middle (`dispositional-middle-001`)
 - Alternates with: *get* Passive (`get-event-passive-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`)
+- Compare: Passive sense with *need* + past participle (`need-past-participle-001`)
 - Interacts with: *make* Causative with a Plain-Form Complement (`plain-make-causative-001`)
 - Kinds of this: Prepositional Passive (`prepositional-passive-001`)
+- Compare: Intended function with *be meant to* (`purpose-be-meant-to-001`)
 - Kinds of this: Recipient Passive with a Retained Object (`recipient-passive-retained-object-001`)
 
 ## Sources

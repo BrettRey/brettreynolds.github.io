@@ -4,7 +4,7 @@
 - pattern: You call that (a) [N/PRED]?
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/scalar-challenge-call-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,7 @@ Challenges category membership rather than scalar degree (though the two are rel
 
 ## Related constructions
 
+- Compare: Incredulous *Give me a break!* (`give-me-a-break-dismissal-001`)
 - A kind of: Declarative Clause (`declarative-clause-001`): The challenge frame retains declarative clause type
 - Interacts with: Declarative Question (`declarative-question-001`): Question prosody conventionally layers onto the declarative challenge frame
 - Overlaps with: Declarative Scalar Recalibration (`scalar-recalibration-declarative-001`): Shares addressee-directed challenge function; targets category membership rather than scalar degree

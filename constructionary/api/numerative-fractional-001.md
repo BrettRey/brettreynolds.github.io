@@ -4,7 +4,7 @@
 - pattern: Cardinal base → fractional noun (-th or suppletive)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-fractional-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Fractional noun denoting a denominator; used in fraction NPs with a numeral dete
 
 ## Related constructions
 
+- Compare: *An hour and a half* and *one and a half hours* (`mixed-measure-half-001`)
 - A kind of: Common Noun (`n-common-001`)
 - Compare: Rightmost-base Ordinal Formation in Numeratives (`numerative-ordinal-rightmost-001`)
 - Contains: Basic Numerative Lexeme (0–99) (`numerative-basic-lexeme-001`)

@@ -4,7 +4,7 @@
 - pattern: Nom + to-infinitival with an antecedent-linked gap
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/infinitival-relative-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,8 +14,10 @@ Characterizes a referent by a possible or appropriate action involving it.
 
 ## Related constructions
 
+- Compare: The goal of *an attempt to do X* (`attempt-noun-infinitival-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`)
+- Compare: Preposition Stranding (`preposition-stranding-001`)
 
 ## Sources
 

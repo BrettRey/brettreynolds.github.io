@@ -4,7 +4,7 @@
 - pattern: Nom[N + finite content clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/content-clause-in-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,10 @@ Supplies the propositional content associated with a noun such as *claim* or *fa
 - Contains: Declarative Content Clause (`declarative-content-clause-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`): *The rumour that Jo had left* gives the content of the rumour, with no noun-linked gap. *The rumour that Jo spread* has an object gap linked to *rumour*.
 - Compare: Deverbal Noun *of*-Argument (`deverbal-noun-of-argument-001`)
+- Compare: Ruling out a possibility with *no way* (`no-way-clause-001`)
+- Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`)
+- Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
+- Compare: Framing a claim with *the problem is that* or *the hope is that* (`the-noun-be-that-001`)
 
 ## Sources
 

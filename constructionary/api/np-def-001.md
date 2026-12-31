@@ -4,7 +4,7 @@
 - pattern: Definite determiner + Nominal | referential personal pronoun | NP used as a proper name
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-def-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -67,7 +67,10 @@ Refers to or predicates property taken as generally characteristic
 - Implements: Grammatical Definiteness (`grammatical-definiteness-001`): Implements meaning 1
 - Compare: Definite Construction (`definite-001`): Original type: elaborates. Related to meaning 1.
 - Overlaps with: Determined Noun Phrase (`np-det-001`)
+- Compare: Selection with *of your choice* (`of-genitive-choice-001`)
 - Compare: Bare Plural with Prenominal Modifier (`prenominal-modifier-001`)
+- Compare: Occasional *the odd N* (`the-odd-occasional-001`)
+- Compare: Representative *your average* or *your typical* (`your-average-representative-001`)
 
 ## Sources
 

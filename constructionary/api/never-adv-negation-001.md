@@ -4,7 +4,7 @@
 - pattern: never + VP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/never-adv-negation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Negates occurrence over time (no instances at any time)
 ## Related constructions
 
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`)
+- Compare: Short delay with *in no time* (`in-no-time-quickly-001`)
 - Compare: Polarity-Sensitive Temporal *ever* (`negative-polarity-ever-001`)
 
 ## Sources

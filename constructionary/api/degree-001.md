@@ -4,7 +4,7 @@
 - pattern: XP[{more|less} + X] | XP[X + -er] | XP[{most|least} + X] | XP[X + -est] | XP[as + X + as]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/degree-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -37,6 +37,7 @@ Semantic features encoding reference sets for comparison
 ## Related constructions
 
 - Overlaps with: Adjective (`adjective-001`)
+- Compare: Qualified description with adjective + *-ish* (`approximate-adjective-ish-001`)
 - Compare: Scalar Equative *as … as* (`equative-as-as-001`)
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
 - Compare: Gradation (`gradation-001`)
@@ -47,6 +48,7 @@ Semantic features encoding reference sets for comparison
 - Compare: Intensifying *to death* (`intensifying-to-death-001`)
 - Compare: Intensifying *so* with a Nominal (`so-nominal-predication-001`)
 - Compare: Subject-Linked Genitive Superlative (`subject-genitive-superlative-001`)
+- Compare: Qualifying a claim with *to a great extent* (`to-extent-degree-001`)
 
 ## Sources
 

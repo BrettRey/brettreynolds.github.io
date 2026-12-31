@@ -4,7 +4,7 @@
 - pattern: Common noun + -s/-es
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/plural-s-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@
 
 ## Related constructions
 
+- Compare: Choosing *a* or *an* (`indefinite-article-realization-001`)
 - Compare: Stem-Vowel Alternation in Noun Plurals (`irregular-vowel-plural-001`)
 - Kinds of this: Plural Construction (`plural-001`)
 - Compare: Count NP for a Portion or Variety (`portion-variety-count-001`)

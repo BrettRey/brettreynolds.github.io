@@ -4,7 +4,7 @@
 - pattern: NP[another + cardinal or measure expression + nominal]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/another-additive-measure-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,8 @@ Adds another amount of the stated size to the relevant course or quantity.
 
 - A kind of: Indefinite NP Construction (`np-indef-001`)
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)
+- Compare: Assessed quantities with *a mere* and *a full* (`assessed-cardinal-amount-001`)
+- Compare: A succession with *one (N) after another* (`one-after-another-succession-001`)
 
 ## Sources
 

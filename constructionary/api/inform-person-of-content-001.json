@@ -1,0 +1,160 @@
+{
+  "id": "inform-person-of-content-001",
+  "name": "Notification with <i>inform</i> or <i>notify X of Y</i>",
+  "pattern": "VP[inform or notify + Od:NP denoting addressee + PP[of + NP denoting content]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/inform-person-of-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/inform-person-of-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/inform-person-of-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/inform-person-of-content-001/"
+  },
+  "entry": {
+    "id": "inform-person-of-content-001",
+    "name": "Notification with <i>inform</i> or <i>notify X of Y</i>",
+    "pattern": "VP[inform or notify + Od:NP denoting addressee + PP[of + NP denoting content]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports communication with the addressee as object and the information in an <i>of</i> phrase.",
+        "details": "The person or organization addressed comes before the news. In a corresponding passive, <i>We were notified of the change</i>, the addressee becomes subject and the content retains <i>of</i>. The broader COBUILD grouping also includes persuasion and reassurance, which add different commitments.",
+        "examples": [
+          {
+            "form": "readers who wrote in to [inform him of his error]",
+            "note": "The error is the topic of the message.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3341.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a company had [notified them of a newly identified vulnerability]",
+            "note": "The pronoun names the recipients.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/Oct15-2001_d0224.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The club [notified the players of a change].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The players were notified of a change.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "deprivation-of-001",
+        "relationship": "related-to",
+        "notes": "In <i>notify us of a delay</i> we receive news. In <i>deprive us of sleep</i> the same order marks a loss."
+      },
+      {
+        "id": "prepositional-verb-frame-001",
+        "relationship": "related-to",
+        "notes": "The notification sense selects <i>of</i> to introduce a nominal expression of content."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-v-inform",
+        "locator": "Verb list and discussion of the inform group",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A passive can make the addressee subject while keeping the information in an <i>of</i> phrase.",
+        "evidence": "The COBUILD grouping and the two active OANC examples support the participant mapping. The matched passive is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Inform someone of a change",
+      "summary": "Who gets the message? Look just after <i>inform</i> or <i>notify</i> in an active sentence.",
+      "body": "The club sends the news and the players receive it. Start with the players instead and the news still follows <i>of</i>.",
+      "examples": [
+        {
+          "text": "The club [notified the players of a change].",
+          "from": "constructed"
+        },
+        {
+          "text": "The players were notified of a change.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Who gets the message? Look just after <i>inform</i> or <i>notify</i> in an active sentence.",
+      "explain": "Have learners underline the addressee in both versions. It switches from object to subject. Keep the content together with <i>of</i> in both.",
+      "examples": [
+        {
+          "text": "The club [notified the players of a change].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The players were notified of a change.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give each pair a sender, an audience and a timetable change. Ask them to report the message starting first with the sender and then with the audience."
+    },
+    "child": {
+      "hook": "Who got the news?",
+      "explain": "The players did. Look after <i>of</i> to find out what the news was about.",
+      "examples": [
+        {
+          "text": "The club [notified the players of a change].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Make up a surprise change to a game. Who should the club tell? Put their name after <i>notified</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Notification with <i>inform</i> or <i>notify X of Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/inform-person-of-content-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

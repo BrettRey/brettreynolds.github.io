@@ -4,7 +4,7 @@
 - pattern: would + dummy it + kill + object NP + to-infinitival clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,3 +28,17 @@ The object can name the addressee or another prospective actor. When it names th
 ## Projection
 
 In the reproach use, a defense of the omission or performance of the expected action can address the utterance. The expectation can target someone other than the addressee.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Would it kill you to help?
+
+A sharp question can tell someone they ought to make an effort.
+
+Someone has both hands full. They think holding the door would be easy for you and they’re annoyed you haven’t done it.
+
+### Teacher
+
+A sharp question can tell someone they ought to make an effort.
+
+The first question combines pressure to act with reproach. Dummy *it* precedes *kill* and the to-infinitival names the action. The contrast can make the same request without that accusation.

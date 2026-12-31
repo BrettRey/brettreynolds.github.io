@@ -4,7 +4,7 @@
 - pattern: no + N
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/no-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -21,9 +21,12 @@ Negatively quantifies a nominal by asserting zero instances
 ## Related constructions
 
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`)
+- Compare: Emphatic denial with *by no means* (`by-no-means-001`)
 - Compare: Existential *no* with a Gerund-Participial (`existential-no-gerund-001`)
 - Compare: Negative Concord (`negative-concord-001`)
 - Interacts with: Finite Auxiliary with *not* (`primary-auxiliary-negation-001`)
+- Compare: Emphatic zero with *not a single* (`not-a-single-001`)
+- Compare: Emphatic *whatsoever* after a nominal (`postnominal-whatsoever-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: the + singular nominal X + to end all + plural of X
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-end-all-superlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The infinitival repeats the nominal class. A literal purpose reading is availabl
 ## Projection
 
 The repeated noun supplies the class for the comparison. The intended claim can be about degree even if many later instances occur.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: The picnic to end all picnics
+
+A speaker can make one occasion sound unbeatable.
+
+Imagine blankets across the whole park and enough cake for everyone. We can still have another picnic. This one will be hard to beat.
+
+### Teacher
+
+A speaker can make one occasion sound unbeatable.
+
+A singular expression is repeated in the plural after *to end all*. Context can also support a literal goal of stopping future events. Ask whether anyone actually set out to prevent more picnics.
+
+### Child
+
+Can we still have another picnic?
+
+Imagine blankets across the whole park and enough cake for everyone. We can still have another picnic. This one will be hard to beat.

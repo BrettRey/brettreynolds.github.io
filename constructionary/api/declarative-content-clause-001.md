@@ -4,7 +4,7 @@
 - pattern: Subordinate Clause[(that) + declarative clause nucleus]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-content-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Presents propositional content as part of a larger construction.
 
 ## Related constructions
 
+- Compare: A consideration with *bear* or *keep in mind* (`bear-keep-in-mind-001`)
 - Part of: Object *it* with an Extraposed Content Clause (`complement-it-extraposition-001`)
 - Part of: Noun with a Declarative Content Complement (`content-clause-in-np-001`)
 - A kind of: Declarative Clause (`declarative-clause-001`): The subordinate pattern preserves declarative order in the nucleus.

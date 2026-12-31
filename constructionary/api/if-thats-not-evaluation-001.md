@@ -4,7 +4,7 @@
 - pattern: if that’s not + characterization, (then) I don’t know what is
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-thats-not-evaluation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The speaker can use the frame to praise, criticize, or evaluate ironically. The 
 ## Projection
 
 The expected conclusion is that the example qualifies as X. A reply can accept that assessment or dispute that X is the right description.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: If that’s not teamwork, I don’t know what is
+
+This apparent puzzle gives a very confident verdict.
+
+One friend holds the bag open and another scoops in the leaves. The speaker thinks this is a wonderful example of teamwork.
+
+### Teacher
+
+This apparent puzzle gives a very confident verdict.
+
+The paired clauses make the speaker’s professed difficulty in finding a better example a way to endorse the label. A genuine request for a better label leaves the verdict open.
+
+### Child
+
+What does teamwork look like?
+
+One friend holds the bag open and another scoops in the leaves. The speaker thinks this is a wonderful example of teamwork.

@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/monotransitive-vp-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,11 +15,15 @@ Realizes one participant as a direct object of the verb.
 ## Related constructions
 
 - Interacts with: Causative and Inchoative Alternation (`causative-inchoative-001`)
+- Compare: Difficulty with *have trouble doing X* (`have-trouble-ing-001`)
+- Compare: Release with *hit the shelves*, *the newsstands* or *the streets* (`hit-the-shelves-release-001`)
 - Compare: Indefinite Object Omission (`implicit-object-use-001`)
 - Kinds of this: Light Verb with an Event Nominal (`light-verb-event-001`)
 - Kinds of this: Locative Location-Object Frame (`locative-location-variant-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`)
+- Compare: Tactical appeal with *play the X card* (`play-the-card-strategy-001`)
+- Compare: Contact with Someone *on the Shoulder* (`touch-person-on-body-part-001`)
 - Kinds of this: Monotransitive Transfer with *to* (`transitive-to-recipient-001`)
 
 ## Sources

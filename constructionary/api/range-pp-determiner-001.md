@@ -4,7 +4,7 @@
 - pattern: NP[Det:PP[Head:P between + Comp:Coordination (cardinal DP and cardinal DP)] + Head:Nom] or NP[Det:PP[Head:P from + Comp:DP (cardinal) + Comp:PP[to + DP (cardinal)]] + Head:Nom]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/range-pp-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ Gives a range within which the number of the head nominal's referents falls.
 
 ## Related constructions
 
+- Compare: Variation with *all over the map*, *place* or *lot* (`all-over-the-map-001`)
 - Compare: Numerical PP Determiner: Approximation and Bound (`numerical-pp-determiner-001`)
 - A kind of: Minor Determiner (Plain NP/PP) (`minor-determiner-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`): Bare-NP endpoints (*from door to door*) are not quantities and form no determiner.

@@ -4,7 +4,7 @@
 - pattern: who/whom/whose/which/where/when/why (relative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/relative-word-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ Membership differs from the interrogative packaging: *what* and *how* are exclud
 
 ## Related constructions
 
+- Compare: Connective *which* (`connective-which-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Compare: *it*-Cleft (`it-cleft-001`)

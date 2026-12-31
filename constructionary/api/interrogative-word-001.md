@@ -4,7 +4,7 @@
 - pattern: who/whom/whose/what/which/where/when/why/how (interrogative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-word-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,8 @@ On the pro-form gender analysis, *who* requires a person. Choosing independent *
 
 ## Related constructions
 
+- Compare: Pointing ahead with *here’s how* or *here’s why* (`here-how-why-001`)
+- Compare: Asking for the full list with *what all*, *who all* and *where all* (`interrogative-all-001`)
 - A kind of: Indeterminate Word (`indeterminate-word-001`)
 - See also: Echo Question (`echo-question-001`): Variable echoes may use similar forms in situ but preserve the stimulus's independently determined clause type
 - Interacts with: Open Interrogative Clause (`open-interrogative-clause-001`): Interrogative words mark headed open-interrogative Clauses through upward percolation

@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[plain-form imperative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,7 +26,11 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 
 ## Related constructions
 
+- Compare: Reminder with *be sure to* (`be-sure-to-directive-001`)
 - Overlaps with: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
+- Compare: Incredulous *Give me a break!* (`give-me-a-break-dismissal-001`)
+- Compare: Giving someone the next turn with *Go ahead* (`go-ahead-turn-001`)
+- Kinds of this: Good wishes with *have a nice day* and similar leave-takings (`have-good-wish-001`)
 - Compare: Imperative Plus *and* with Conditional Force (`imperative-and-conditional-001`)
 - A kind of: Clause (`clause-001`)
 - See also: Clause-Analogue Construction (`clause-analogue-001`): Non-finite and non-headed directives can convey directive meaning without being imperative Clauses
@@ -34,8 +38,11 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 - Kinds of this: Inclusive *let’s* Imperative (`lets-inclusive-001`)
 - Compare: Modal Interrogative Request (`modal-interrogative-request-001`)
 - Kinds of this: Open *let* Imperative (`open-let-imperative-001`)
+- Compare: Subject Omission in Informal Declaratives (`subject-omission-informal-001`)
 - Compare: *Talk about X!* (`talk-about-exclamation-001`)
 - Compare: Vocative Construction (`vocative-001`)
+- Compare: Raising an objection with *Wait a minute* (`wait-a-minute-objection-001`)
+- Compare: Extending a list with *you name it* (`you-name-it-list-001`)
 
 ## Sources
 

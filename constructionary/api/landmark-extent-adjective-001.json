@@ -1,0 +1,160 @@
+{
+  "id": "landmark-extent-adjective-001",
+  "name": "Height and Depth by Body Landmark",
+  "pattern": "Adj[body-part noun + <i>high</i> or <i>deep</i>]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/landmark-extent-adjective-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/landmark-extent-adjective-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/landmark-extent-adjective-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/landmark-extent-adjective-001/"
+  },
+  "entry": {
+    "id": "landmark-extent-adjective-001",
+    "name": "Height and Depth by Body Landmark",
+    "pattern": "Adj[body-part noun + <i>high</i> or <i>deep</i>]",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Locates a surface or upper limit approximately level with the named part of a reference body.",
+        "details": "In <i>waist-deep water</i>, the water reaches someone’s waist. The person can be supplied by the context. The same water can be waist-deep for a child and knee-deep for an adult. Even ankle-deep water can be shallow. Figurative immersion is outside this literal use.",
+        "examples": [
+          {
+            "form": "wade [waist-deep] in waters of the Gihon Spring",
+            "note": "The visitors supply the reference bodies.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToJerusalem.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The [knee-high] walls that trace the outline",
+            "note": "The comparison assumes a person standing beside the walls.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Algarve-WhereToGo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The water was [knee-deep] for Jo.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "It was [waist-deep] for her little brother.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "measure-adjective-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>two feet deep</i>, with a numerical measure."
+      },
+      {
+        "id": "scope-wide-adjective-001",
+        "relationship": "related-to",
+        "notes": "A body landmark fixes a level where <i>citywide</i> identifies a domain."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 19 §4.3.1 [27]",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the reference person can change the apt description while the physical extent remains constant. The compound need not entail a high degree of the property.",
+        "evidence": "CGEL explicitly discusses the lack of entailment. The two corpus contexts illustrate different ways to supply a reference person.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Knee-high and waist-deep",
+      "summary": "A body part can serve as a mark on a measuring stick.",
+      "body": "Jo and her little brother are standing side by side. The surface of the pool reaches different parts of their bodies. Neither has to know the depth in centimetres.",
+      "examples": [
+        {
+          "text": "The water was [knee-deep] for Jo.",
+          "from": "constructed"
+        },
+        {
+          "text": "It was [waist-deep] for her little brother.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A body part can serve as a mark on a measuring stick.",
+      "explain": "Ask whose knee or waist counts. Compare <i>ankle-deep water</i> with <i>deep water</i>. A depth up to someone’s ankles may be quite shallow.",
+      "examples": [
+        {
+          "text": "The water was [knee-deep] for Jo.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "It was [waist-deep] for her little brother.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a short and a tall person standing on the same step in a pool. Draw the waterline and ask each person to describe the depth."
+    },
+    "child": {
+      "hook": "Can the same water reach your knees and my waist?",
+      "explain": "It can if you’re taller than I am. Stand us side by side and the water reaches a different mark on each of us.",
+      "examples": [
+        {
+          "text": "The water was [knee-deep] for Jo.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a giant and a mouse beside a knee-high wall. Whose knees did you use?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Height and Depth by Body Landmark.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/landmark-extent-adjective-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

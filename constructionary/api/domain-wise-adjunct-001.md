@@ -4,7 +4,7 @@
 - pattern: initial domain expression in -wise + clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/domain-wise-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,7 +15,9 @@ Restricts the dimension within which the following claim is assessed.
 ## Related constructions
 
 - Interacts with: Gradation (`gradation-001`)
+- Compare: Dimension of assessment with *in terms of* (`in-terms-of-dimension-001`)
 - Compare: Domain Frame with *when it comes to* (`when-it-comes-to-domain-001`)
+- Compare: Topic or dimension with *with regard to* or *with respect to* (`with-regard-respect-to-domain-001`)
 
 ## Sources
 

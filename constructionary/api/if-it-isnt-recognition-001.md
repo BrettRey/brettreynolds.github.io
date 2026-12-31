@@ -4,7 +4,7 @@
 - pattern: Standalone if + it or that + isn’t + predicative NP.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-it-isnt-recognition-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,3 +28,23 @@ The subject may be it or that. A proper name or a descriptive NP can identify th
 ## Projection
 
 In the standalone recognition use, the speaker presents X as identified. The matching conditional adjunct leaves its proposition open and introduces a consequence.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Well, if it isn’t Jo!
+
+You can greet someone by making a show of surprise.
+
+You can see Jo right in front of you. You might really be surprised, or you might be playing a little game because Jo is always here. In the instruction to ask who it is, the speaker still has doubts about the visitor.
+
+### Teacher
+
+You can greet someone by making a show of surprise.
+
+The greeting stands alone and identifies the person despite the negative form. In the conditional instruction the identity remains open. A name or a description can follow *isn’t*.
+
+### Child
+
+Who’s at the door?
+
+You can see Jo right in front of you. You might really be surprised, or you might be playing a little game because Jo is always here.

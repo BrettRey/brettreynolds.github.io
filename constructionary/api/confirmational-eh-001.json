@@ -1,0 +1,167 @@
+{
+  "id": "confirmational-eh-001",
+  "name": "Checking with final <i>eh</i>",
+  "pattern": "Declarative clause + final eh in a request for confirmation",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/confirmational-eh-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/confirmational-eh-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/confirmational-eh-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/confirmational-eh-001/"
+  },
+  "entry": {
+    "id": "confirmational-eh-001",
+    "name": "Checking with final <i>eh</i>",
+    "pattern": "Declarative clause + final eh in a request for confirmation",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Asks a listener to confirm a claim or to indicate awareness of something the speaker already knows.",
+        "details": "In informal Canadian English the speaker can ask whether the listener owns a new dog. A speaker talking about their own dog can instead check whether the listener has noticed it. The same <i>eh</i> fits both subjects. Narrative uses and uses with imperatives are outside this entry.",
+        "examples": [
+          {
+            "form": "You have a new dog, [eh]?",
+            "note": "The listener can confirm ownership.",
+            "grounds": [
+              {
+                "source": "ygdp-canadian-eh",
+                "locator": "Example (18), attributed to Wiltschko and Heim (2016, p. 334)",
+                "relation": "cites",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I have a new dog, [eh]?",
+            "note": "The speaker can check whether the listener has noticed.",
+            "grounds": [
+              {
+                "source": "ygdp-canadian-eh",
+                "locator": "Example (19), attributed to Wiltschko and Heim (2016, p. 334)",
+                "relation": "cites",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "tag-question-001",
+        "relationship": "related-to",
+        "notes": "An auxiliary and pronoun in a tag such as <i>don’t you?</i> can vary with the main clause. The form <i>eh</i> stays fixed."
+      },
+      {
+        "id": "question-001",
+        "relationship": "related-to",
+        "notes": "The declarative anchor can be used to seek confirmation without rearranging the words in it."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "ygdp-canadian-eh",
+        "locator": "As a confirmational, examples (6)–(7), and Special confirmational use, examples (18)–(20)",
+        "relation": "discusses",
+        "bears-on": "projection"
+      },
+      {
+        "source": "ygdp-canadian-eh",
+        "locator": "Who says this?",
+        "relation": "discusses",
+        "bears-on": "attestation",
+        "note": "Reported across Canada, especially in informal speech. Related uses occur outside Canada. The range of uses can differ between varieties."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "When the speaker already knows the fact, an answer acknowledging awareness can satisfy the request.",
+        "evidence": "Yale contrasts confirmation of a fact with confirmation of the listener’s awareness and compares the fixed form with clausal tags.",
+        "confidence": "medium"
+      },
+      "variation": {
+        "speaker_variation": "Reported across Canada, especially in informal speech. Related uses occur outside Canada. The range of uses can differ between varieties."
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "You have a new dog, eh?",
+      "summary": "In informal Canadian English, <i>eh</i> can check a fact or find out whether someone has noticed it.",
+      "body": "Suppose your neighbour is walking an unfamiliar dog. You can check whether the dog is theirs. Now imagine you’re walking your own new dog. With <i>I have a new dog, eh?</i> you can check whether your neighbour has noticed the newcomer.",
+      "examples": [
+        {
+          "text": "You have a new dog, [eh]?",
+          "from": "entry"
+        },
+        {
+          "text": "You have a new dog, [don’t you]?",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "In informal Canadian English, <i>eh</i> can check a fact or find out whether someone has noticed it.",
+      "explain": "The two examples switch subjects and keep <i>eh</i> fixed. The first invites confirmation of ownership. In the second, the owner can be checking the listener’s awareness. This account concerns the use after a declarative. Related uses outside Canada can have different limits.",
+      "examples": [
+        {
+          "text": "You have a new dog, [eh]?",
+          "from": "entry"
+        },
+        {
+          "text": "I have a new dog, [eh]?",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "You have a new dog, [don’t you]?",
+          "from": "constructed",
+          "note": "A clausal tag has a pronoun and an auxiliary that can change with the preceding clause."
+        }
+      ],
+      "activity": "Give one partner the role of owner and the other the role of neighbour. Ask each to use <i>eh</i> and explain what they hope to learn from the reply."
+    },
+    "child": {
+      "hook": "Did you spot my new dog?",
+      "explain": "In Canada you might hear <i>eh</i> at the end of a sentence about a new dog. Your neighbour may be checking whether the dog belongs to you.",
+      "examples": [
+        {
+          "text": "You have a new dog, [eh]?",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend to walk a new dog past a friend. Take turns as the walker and the friend and try a question with <i>eh</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Checking with final <i>eh</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/confirmational-eh-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

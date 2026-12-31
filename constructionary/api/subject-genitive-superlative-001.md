@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + VP[V + phrase[dependent genitiveᵢ + superlative]]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-genitive-superlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,8 @@ In *worked our hardest*, *our* refers to the people doing the work and *hardest*
 
 ## Related constructions
 
+- Compare: A personal or local extreme with *at one’s best* and *at one’s worst* (`at-genitive-best-001`)
+- Compare: Intensity with *laugh your head off* and *work your guts out* (`body-part-intensity-001`)
 - Compare: Reaction Object (`reaction-object-001`)
 - Compare: Degree (`degree-001`): The superlative supplies a degree standard.
 - Compare: Fused-Head Construction (`fused-head-001`): The examples have no overt noun after the superlative. The head analysis remains open.

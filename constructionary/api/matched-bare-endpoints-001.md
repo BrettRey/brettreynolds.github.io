@@ -4,7 +4,7 @@
 - pattern: from + NP[bare] + to + NP[bare]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/matched-bare-endpoints-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The predicate and context determine what traverses the path and what the bare no
 ## Related constructions
 
 - Overlaps with: Bare Role Construction (`bare-role-001`)
+- Compare: Across a series with *from N to N* (`from-noun-to-same-noun-001`)
 - Compare: Bare Singular Noun Coordination (`bare-noun-coordination-001`): A different configuration makes two bare nouns available as a pair.
 - Compare: Source Locative-Complement Construction (`source-complement-001`): A source use can participate in the paired frame.
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): A goal use can participate in the paired frame.

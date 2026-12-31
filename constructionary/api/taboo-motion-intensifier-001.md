@@ -4,7 +4,7 @@
 - pattern: get + optional taboo intensifier + directional PP with out or away
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/taboo-motion-intensifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,17 @@ The directional phrase can name a source or contain a deictic form such as here.
 ## Projection
 
 Removing the intensifier leaves the movement and source relation intact. The emphatic version can mark stronger urgency or aversion.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Get the hell out of here
+
+Strong language can make leaving sound urgent.
+
+The speakers want to leave in a hurry or feel strongly about getting away. They could use the shorter version to propose the same move more mildly.
+
+### Teacher
+
+Strong language can make leaving sound urgent.
+
+The emphatic expression comes between *get* and a direction such as *out of here* or *away from the edge*. Compare how much urgency the speakers convey in the two versions.

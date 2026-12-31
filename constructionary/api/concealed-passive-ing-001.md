@@ -4,7 +4,7 @@
 - pattern: VP[need/want/require or other licensing V + gerund-participial]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/concealed-passive-ing-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Uses an active-shaped complement with a passive interpretation.
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Adjectival *tough* Construction (`adjective-hollow-infinitival-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`): *The hinge needs oiling* has a passive interpretation with an active gerund-participial. *The hinge needs to be oiled* expresses the passive overtly.
+- Compare: Passive sense with *need* + past participle (`need-past-participle-001`)
 
 ## Sources
 

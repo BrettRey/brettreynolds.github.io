@@ -4,7 +4,7 @@
 - pattern: VP[verb + location Od + with-PP[material]]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/locative-location-variant-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents a location as the principal affected object and the material as a *with
 - A kind of: Monotransitive VP (`monotransitive-vp-001`)
 - Compare: Instrumental *with*-PP (`instrumental-with-np-001`): In *sprayed the panel with paint*, the *with*-phrase gives the material applied. In *painted the panel with a brush*, it gives the instrument.
 - Alternates with: Locative Theme-Object Frame (`locative-theme-variant-001`)
+- Compare: Provision with *provide* or *supply X with Y* (`provide-recipient-with-001`)
 
 ## Sources
 

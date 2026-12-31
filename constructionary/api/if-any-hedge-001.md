@@ -4,7 +4,7 @@
 - pattern: DP[Head:D (few or little) + Mod:PP[Head:P if + Comp:DP[Head:D any]]], or with the PP delayed after the head noun
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-any-hedge-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,8 @@ Says that there are few or none, or little or none, allowing that the amount may
 - Compare: Exceptive *all but*: *all but one gene* (`all-but-exceptive-001`)
 - Compare: Scalar *if not*: *many, if not most* (`if-not-escalation-001`): *If not* cancels an upper-bound implicature instead.
 - Compare: Proportional Quantity: *one in ten*, *three out of five* (`proportional-quantity-001`)
+- Compare: Upper estimate with *if that* (`if-that-estimate-001`)
+- Compare: Frequency hedge *rarely if ever* (`rarely-if-ever-001`)
 
 ## Sources
 

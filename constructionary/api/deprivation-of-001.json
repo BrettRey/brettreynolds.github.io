@@ -1,0 +1,165 @@
+{
+  "id": "deprivation-of-001",
+  "name": "Loss with <i>deprive</i>, <i>rob</i> or <i>strip X of Y</i>",
+  "pattern": "VP[Head:deprive, rob or strip + Od:NP identifying affected party + PP[of + NP identifying loss]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/deprivation-of-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/deprivation-of-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/deprivation-of-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/deprivation-of-001/"
+  },
+  "entry": {
+    "id": "deprivation-of-001",
+    "name": "Loss with <i>deprive</i>, <i>rob</i> or <i>strip X of Y</i>",
+    "pattern": "VP[Head:deprive, rob or strip + Od:NP identifying affected party + PP[of + NP identifying loss]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents the object referent as losing something or being denied something.",
+        "details": "The person, group or other entity affected comes first. What is lost may be a possession, an entitlement or a prospect. <i>The noise robbed us of sleep</i> allows for sleep that never began. Compare <i>They cleared the path of snow</i>, where removal may benefit the affected party. The loss reading is narrower than removal in general.",
+        "examples": [
+          {
+            "form": "Such talk [robs Jordan of his due].",
+            "note": "The loss concerns recognition or entitlement.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/44/ArticleIP_3486.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Third, it [deprives us of all physical pleasures].",
+            "note": "The object pronoun identifies those denied the experiences.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/48/ArticleIP_9139.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "In 1989, he [stripped Kosovo of its cherished autonomy].",
+            "note": "The territory loses a status.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_23492.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The rain [deprived us of a chance to play].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The coach [provided us with a chance to play].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "provide-recipient-with-001",
+        "relationship": "related-to",
+        "notes": "In <i>provided the team with a chance</i> the team gains an opportunity. In <i>deprived the team of a chance</i> it loses one."
+      },
+      {
+        "id": "prepositional-verb-frame-001",
+        "relationship": "related-to",
+        "notes": "The loss appears in an <i>of</i> phrase selected in these uses."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An inanimate cause can take subject position and an unrealized opportunity can appear after <i>of</i>. Earlier possession is therefore an unreliable inference across the frame.",
+        "evidence": "The OANC uses include an abstract cause and several sorts of loss. The prospective reading is tested with a constructed cancellation example.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Robbed of a chance",
+      "summary": "You can lose the chance to do something before you even start.",
+      "body": "The rain put an end to our plans. The words after <i>of</i> tell you what we lost. In the example with the coach, <i>with</i> introduces something we gained.",
+      "examples": [
+        {
+          "text": "The rain [deprived us of a chance to play].",
+          "from": "entry"
+        },
+        {
+          "text": "The coach [provided us with a chance to play].",
+          "from": "entry"
+        }
+      ],
+      "try": "Try <i>The noise robbed us of sleep</i>. Could everyone have been awake from the start?"
+    },
+    "teacher": {
+      "summary": "Separate the affected party from the thing lost.",
+      "explain": "The object identifies who suffers the loss. What follows <i>of</i> can name a possibility. An opportunity can be denied even when the activity has yet to start. The contrasting provision pattern reverses the direction of change.",
+      "examples": [
+        {
+          "text": "The rain [deprived us of a chance to play].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The coach [provided us with a chance to play].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Use a cancelled outing and a rescheduled outing. Have learners keep the affected group in object position and change the verb and preposition."
+    },
+    "child": {
+      "hook": "Can rain take away a game?",
+      "explain": "We were ready to play when it started raining. We lost our chance to play before the game began.",
+      "examples": [
+        {
+          "text": "The rain [deprived us of a chance to play].",
+          "from": "entry"
+        }
+      ],
+      "play": "Describe an outdoor plan. Name something that might rob you of your chance to try it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Loss with <i>deprive</i>, <i>rob</i> or <i>strip X of Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/deprivation-of-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

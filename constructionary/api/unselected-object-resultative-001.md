@@ -4,7 +4,7 @@
 - pattern: VP[V + NP[not the ordinary object of V] + result predicate]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/unselected-object-resultative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Licenses an affected participant through a result predicate, including when the 
 
 ## Related constructions
 
+- Compare: Moving one thing by handling another (`caused-motion-displaced-object-001`)
 - Overlaps with: Object-Oriented Resultative Construction (`object-resultative-001`): This family includes unselected non-reflexive objects. CGEL’s narrower agentive intransitive pattern is recorded in the linked entry.
 - Compare: State Goal with a Construction-Licensed Reflexive (`reflexive-state-goal-001`)
 

@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NPᵢ + PredComp:NPᵢ or AdjPᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-ascriptive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *considered him a fool*, the NP *a fool* describes him. The predicative does 
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): The resultative presents a property as a result of the event.
 - Compare: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`): Two NPs can instead be two distinct objects. The predicative describes the object.
 - Compare: Predicative *for*: *took him for dead*, *passes for a locker* (`predicative-for-001`)
+- Compare: Classification with *regard*, *view* or *see X as Y* (`regard-object-as-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 
 ## Sources

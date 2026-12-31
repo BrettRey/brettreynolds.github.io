@@ -1,0 +1,152 @@
+{
+  "id": "approximate-adjective-ish-001",
+  "name": "Qualified description with adjective + <i>-ish</i>",
+  "pattern": "Adj[gradable adjective base + <i>-ish</i>], as in <i>longish</i> and <i>brownish</i>",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/approximate-adjective-ish-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/approximate-adjective-ish-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/approximate-adjective-ish-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/approximate-adjective-ish-001/"
+  },
+  "entry": {
+    "id": "approximate-adjective-ish-001",
+    "name": "Qualified description with adjective + <i>-ish</i>",
+    "pattern": "Adj[gradable adjective base + <i>-ish</i>], as in <i>longish</i> and <i>brownish</i>",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Presents a property as holding to some extent or as a rough fit for a description.",
+        "details": "With a length adjective, the speaker can offer a qualified assessment relative to a contextual norm. With a colour adjective the shade can approach the colour named. No fixed numerical adjustment applies to both. Other bases, such as nouns or numerals, are outside this entry.",
+        "examples": [
+          {
+            "form": "drafted a [longish] letter of apology",
+            "note": "Length is assessed against an unstated standard.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/45/ArticleIP_3561.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "dry, [brownish], stalky, weedy brush",
+            "note": "The writer gives an approximate colour.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL18_2.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We went for a [longish] walk.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We went for a [long] walk.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "adjective-001",
+        "relationship": "related-to",
+        "notes": "The output can modify a noun, just as the base adjective can."
+      },
+      {
+        "id": "degree-001",
+        "relationship": "related-to",
+        "notes": "A speaker can qualify a property without supplying a scale measurement."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a suitable new base, the listener can recover a property while the precise extent of the property remains open.",
+        "evidence": "The cited descriptions give a length judgment and a colour judgment. The controlled contrast with the unmodified adjective is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A longish walk",
+      "summary": "Adding <i>ish</i> gives you room to qualify a description.",
+      "body": "A longish walk sounds somewhat long by your standards. A friend who goes hiking every day might judge it differently. With <i>brownish</i> the uncertainty can concern which colour name fits.",
+      "examples": [
+        {
+          "text": "We went for a [longish] walk.",
+          "from": "entry"
+        },
+        {
+          "text": "We went for a [long] walk.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents a property as holding to some extent or as a rough fit for a description.",
+      "explain": "Ask how firmly each speaker describes the walk as long. The suffix leaves room for a qualified description. It supplies no particular distance. Change to <i>brownish</i> and ask how close a shade has to be to count.",
+      "examples": [
+        {
+          "text": "We went for a [longish] walk.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We went for a [long] walk.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give groups a set of colour samples. Have them choose one to call green and another to call greenish. Compare where different groups draw the boundary."
+    },
+    "child": {
+      "hook": "How far is a longish walk?",
+      "explain": "A longish walk feels a little long. You still have to ask how far it is.",
+      "examples": [
+        {
+          "text": "We went for a [longish] walk.",
+          "from": "entry"
+        }
+      ],
+      "play": "Find something that looks greenish. Ask a friend what colour they would call it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Qualified description with adjective + <i>-ish</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/approximate-adjective-ish-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: hell + yeah | shit + no | fuck + {yeah, yes, no} | fucking + {yes, no} | hell fucking no
 - status: analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/emphatic-polarity-response-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -34,6 +34,7 @@ This is a family of related local patterns, not a claim that every emphatic form
 
 - Overlaps with: Exclamation (`exclamation-001`): Some emphatic responses have exclamatory force; response use alone does not establish the exclamation entry's prosodic and force profile
 - Compare: Finite Auxiliary in a Polar Short Answer (`polarity-short-answer-001`)
+- Compare: Affirmative response *You bet!* (`you-bet-affirmation-001`)
 
 ## Sources
 

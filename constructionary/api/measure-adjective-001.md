@@ -4,7 +4,7 @@
 - pattern: measure NP + scale Adj, or [number-unit.SG-scale Adj] before a noun
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,13 +17,16 @@ The same length is expressed by *six feet long* in a predicate and *six-foot-lon
 
 ## Related constructions
 
+- Compare: Age estimate with numeral + *-ish* (`age-estimate-ish-001`)
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
 - Compare: Dimension *by*: *six foot by four*, *a 15-by-30-foot pool* (`dimension-by-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Gradation (`gradation-001`)
+- Compare: Height and Depth by Body Landmark (`landmark-extent-adjective-001`)
 - Compare: Adjective (`adjective-001`): The adjective supplies the dimension measured.
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): The pre-head variant modifies a following noun.
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)
+- Compare: Scope with *-wide* (`scope-wide-adjective-001`)
 
 ## Sources
 

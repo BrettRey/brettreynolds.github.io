@@ -4,7 +4,7 @@
 - pattern: Adj root
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -53,15 +53,21 @@ Semantic features establishing identity relations between entities
 
 ## Related constructions
 
+- Compare: Absence with *-free* (`absence-free-adjective-001`)
 - Overlaps with: Degree (`degree-001`): Scalar adjectives share gradability semantics with degree constructions
 - Interacts with: Gradation (`gradation-001`): Bidirectional; gradable adjectives license degree modification, degree modification cues scalar interpretation
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`)
+- Compare: Qualified description with adjective + *-ish* (`approximate-adjective-ish-001`)
+- Compare: Feeling at ease or uneasy with an activity (`comfort-adjective-ing-001`)
 - Compare: Deadjectival Noun in *-ness* (`deadjectival-ness-noun-001`)
 - Kinds of this: Deverbal Adjective in *-able* (`deverbal-able-adjective-001`)
 - Kinds of this: Adjective in *-ful* (`endowed-ful-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Kinds of this: Ordinal Adjective (`numerative-ordinal-adjective-001`)
+- Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
 - Kinds of this: Privative Adjective in *-less* (`privative-less-001`)
+- Compare: Resemblance with *-like* (`resemblance-like-adjective-001`)
+- Compare: Resistance with *-proof* (`resistance-proof-adjective-001`)
 - Compare: Special Fused-Head NP with *the* and an Adjective (`the-adjective-np-001`)
 
 ## Sources

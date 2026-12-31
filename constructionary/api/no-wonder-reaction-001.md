@@ -4,7 +4,7 @@
 - pattern: No wonder with a contextually recoverable proposition or an overt content clause.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/no-wonder-reaction-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,8 @@ A following clause can state the outcome, with or without that. In a reply, the 
 ## Related constructions
 
 - Compare: Independent *Better to*: Evaluative AdjP⁺ with an Infinitival Predicand (`better-to-evaluative-001`)
+- Compare: Acknowledging a point with *Fair enough* (`fair-enough-concession-001`)
+- Compare: Rhetorical *Is it any wonder (that)…?* (`is-it-any-wonder-001`)
 - Compare: Subject Extraposition (`subject-extraposition-001`): The full It is no wonder that P frame has an overt matrix clause. The shorter use makes the evaluation without it.
 
 ## Sources
@@ -28,3 +30,23 @@ A following clause can state the outcome, with or without that. In a reply, the 
 ## Projection
 
 An explicit clause can state the outcome being explained, or context can supply it. The evaluation presents an outcome as expected given a reason.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: No wonder!
+
+A new fact can make a puzzle disappear.
+
+We were puzzled by the cold. Now we know about the window, it all makes sense.
+
+### Teacher
+
+A new fact can make a puzzle disappear.
+
+A following content clause can state the outcome, with optional *that*. In a short reply the listener recovers the outcome from the exchange. The reason can be supplied by someone else.
+
+### Child
+
+Why was the room so cold?
+
+We were puzzled by the cold. Now we know about the window, it all makes sense.

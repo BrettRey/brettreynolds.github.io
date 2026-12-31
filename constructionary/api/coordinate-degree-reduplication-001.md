@@ -4,7 +4,7 @@
 - pattern: AdjP/AdvP[comparative XP + and + identical comparative XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/coordinate-degree-reduplication-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,8 @@ Presents degree as progressively increasing or decreasing over a relevant interv
 
 - Compare: Comparative *-er* (`comparative-er-001`)
 - A kind of: Coordination (`coordination-001`)
+- Compare: Contrastive focus reduplication with *SALAD-salad* (`focus-reduplication-001`)
+- Compare: Persistence with *waited and waited* (`verb-and-repetition-001`)
 
 ## Sources
 

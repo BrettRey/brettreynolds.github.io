@@ -4,7 +4,7 @@
 - pattern: independent NP[what + a/an + singular count Nom] or NP[what + plural or non-count Nom]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-np-exclamative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Expresses an affective evaluation through an apt nominal description.
 ## Related constructions
 
 - Compare: Exclamative Use of Indeterminates (`exclamative-word-001`)
+- Compare: Singular *many a* (`many-a-distributive-001`)
 - Compare: *Talk about X!* (`talk-about-exclamation-001`)
 - See also: Dismissive *What do I care?* (`what-do-i-care-001`)
 - Interacts with: Exclamative Use of Indeterminates (`exclamative-word-001`)

@@ -4,7 +4,7 @@
 - pattern: NP[Pron.REFLᵢ] as direct object with local Subject:NPᵢ
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-reflexive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Interprets a direct-object personal pronoun as having the same referent as the s
 
 ## Related constructions
 
+- Compare: Independent judgment with *see for yourself* (`for-reflexive-independent-001`)
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`)
 - A kind of: Pronominal Noun Phrase (`np-pron-001`): A personal pronoun appears in its reflexive form.
 - Compare: Reflexive Beneficiary in a Double-Object VP (`reflexive-benefactive-ditransitive-001`)

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NP[fused relative] + be + PredComp:XP[value]], or reversed alignment
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/pseudo-cleft-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The fused relative in *What I need is a long cool drink* defines what is to be i
 
 ## Related constructions
 
+- Compare: Restrictive specification with *all I did was …* (`all-cleft-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - A kind of: Clause (`clause-001`): The matrix clause is headed by a copular VP.
 - Compare: *it*-Cleft (`it-cleft-001`): Both foreground a value. Their backgrounded relatives occupy different positions.

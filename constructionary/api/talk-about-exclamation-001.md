@@ -4,7 +4,7 @@
 - pattern: Independent talk about plus an expression giving an evaluation or description.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/talk-about-exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,3 +28,23 @@ The literal directive Talk about bad timing during the debrief asks for discussi
 ## Projection
 
 The expressive use applies the description to the salient situation. An utterance can be complete even if nobody goes on to discuss the topic.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Talk about bad timing!
+
+The speaker points to a striking example of something.
+
+The bell came at exactly the wrong moment. The speaker has already given you a perfect example of bad timing.
+
+### Teacher
+
+The speaker points to a striking example of something.
+
+The exclamation evaluates a situation. The literal imperative assigns a topic for discussion. A listener can agree with the exclamation without beginning a discussion.
+
+### Child
+
+Could the bell have picked a worse moment?
+
+The bell came at exactly the wrong moment. The speaker has already given you a perfect example of bad timing.

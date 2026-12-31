@@ -4,7 +4,7 @@
 - pattern: for + Subject:NP[accusative if personal pronoun] + to-infinitival VP
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Introduces an infinitival with a syntactically expressed subject.
 - Compare: Subject Extraposition (`subject-extraposition-001`)
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`)
+- Compare: Threshold with *too* + adjective + *for* + NP (`too-for-threshold-001`)
 
 ## Sources
 

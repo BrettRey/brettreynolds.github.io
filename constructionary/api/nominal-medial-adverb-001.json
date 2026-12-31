@@ -1,0 +1,151 @@
+{
+  "id": "nominal-medial-adverb-001",
+  "name": "Medial Adverb Phrase in a Nominal",
+  "pattern": "Nom[Head:Nom containing post-head Mod:AdvP + Comp:PP headed by of]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/nominal-medial-adverb-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/nominal-medial-adverb-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/nominal-medial-adverb-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/nominal-medial-adverb-001/"
+  },
+  "entry": {
+    "id": "nominal-medial-adverb-001",
+    "name": "Medial Adverb Phrase in a Nominal",
+    "pattern": "Nom[Head:Nom containing post-head Mod:AdvP + Comp:PP headed by of]",
+    "type": "syntactic",
+    "meanings": {
+      "1": {
+        "definition": "Places a modifier of an event between the noun naming the event and the phrase identifying a participant.",
+        "details": "In <i>the arrival recently of the new year</i>, <i>recently</i> tells when the arrival took place. CGELBank attaches the adverb phrase inside the nominal. Compare <i>the recent arrival of the new year</i>, with a pre-head adjective. The position between the noun and its complement also admits other time expressions. Their position alone does not make them adverbs.",
+        "examples": [
+          {
+            "form": "[the arrival recently of the new year]",
+            "note": "CGELBank gives <i>recently</i> the function of modifier within the nominal.",
+            "grounds": [
+              {
+                "source": "cgelbank",
+                "locator": "datasets/twitter.cgel, Tree TheArrivalRecentlyOf-0",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the Clinton administration's expected [announcement today of a plan]",
+            "note": "The temporal expression occupies the same position. This is evidence for the order only. The quotation ends before the description of the plan.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/5/Article247_613.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[the recent arrival of the new year]",
+            "note": "Constructed contrast with a pre-head adjective."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "nom-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "deverbal-noun-of-argument-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "nom-adjp-mod-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "If <i>recently</i> is removed, <i>of the new year</i> still identifies what arrived. A pre-head modifier expressing recency takes the form <i>recent</i> in the corresponding phrase.",
+        "evidence": "One CGELBank fragment has an explicit AdvP analysis. The OANC parallel has a different time expression. The range of adverbs and event nouns admitting this order remains open.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The arrival recently of the new year",
+      "summary": "A word telling when something happened can come just after the noun naming the event.",
+      "body": "Try reading <i>the arrival recently of the new year</i> with your finger over <i>recently</i>. You still know what arrived. Put the word back and you also learn when. To say much the same thing before <i>arrival</i>, use <i>recent</i>.",
+      "examples": [
+        {
+          "text": "[the arrival recently of the new year]",
+          "from": "entry"
+        },
+        {
+          "text": "[the recent arrival of the new year]",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A word telling when something happened can come just after the noun naming the event.",
+      "explain": "Ask what arrived and when it arrived. Both answers are inside the noun phrase. The attested version has an adverb after the noun. The other example has an adjective before it. Treat the first version as a reading example. Its use with other adverbs needs checking.",
+      "examples": [
+        {
+          "text": "[the arrival recently of the new year]",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[the recent arrival of the new year]",
+          "from": "entry"
+        }
+      ],
+      "activity": "Make word cards for <i>the</i>, <i>arrival</i>, <i>of the new year</i>, <i>recent</i> and <i>recently</i>. Build each version while leaving one card aside."
+    },
+    "child": {
+      "hook": "What arrived?",
+      "explain": "Read <i>the arrival recently of the new year</i>. Hide <i>recently</i>. Can you still tell what arrived? Put it back to hear when it happened.",
+      "examples": [
+        {
+          "text": "[the arrival recently of the new year]",
+          "from": "entry"
+        }
+      ],
+      "play": "Say <i>the recent arrival of the new year</i>. Swap the places of <i>recent</i> and <i>arrival</i> and add <i>ly</i> to <i>recent</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Medial Adverb Phrase in a Nominal.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/nominal-medial-adverb-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

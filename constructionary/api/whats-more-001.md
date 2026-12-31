@@ -4,7 +4,7 @@
 - pattern: Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-more-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -21,9 +21,11 @@ Brett chose to analyse *what's more* and *what is more* as a supplementary fused
 
 ## Related constructions
 
+- Compare: Reformulation with *in other words* (`in-other-words-reformulation-001`)
 - A kind of: Fused Relative NP (`fused-relative-np-001`)
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`): Another fixed use of *what*.
 - Compare: *Not to mention X* (`not-to-mention-addition-001`): Another additive frame.
+- Compare: Adverse addition with *what’s worse* (`whats-worse-addition-001`)
 
 ## Sources
 

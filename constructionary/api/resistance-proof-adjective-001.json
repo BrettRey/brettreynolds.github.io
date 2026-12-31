@@ -1,0 +1,152 @@
+{
+  "id": "resistance-proof-adjective-001",
+  "name": "Resistance with <i>-proof</i>",
+  "pattern": "Adj[noun base + <i>proof</i>], as in <i>rainproof</i>",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/resistance-proof-adjective-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/resistance-proof-adjective-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/resistance-proof-adjective-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/resistance-proof-adjective-001/"
+  },
+  "entry": {
+    "id": "resistance-proof-adjective-001",
+    "name": "Resistance with <i>-proof</i>",
+    "pattern": "Adj[noun base + <i>proof</i>], as in <i>rainproof</i>",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Presents something as protected against the effects of what the first element names.",
+        "details": "The relevant effect depends on what is protected. Waterproof clothing can keep water out. A weather-proof city, on a figurative reading, can carry on despite severe weather. The description is compatible with the hazard being present.",
+        "examples": [
+          {
+            "form": "Armed with warm and [rainproof] clothing for the mountain mists",
+            "note": "The clothing is meant to protect the wearer.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToMalaysia.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "how [weather-proof] it mostly is",
+            "note": "The writer is discussing what it would take for snow to shut down New York.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3631.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I put my book in a [rainproof] bag.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We had a [rain-free] afternoon.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "absence-free-adjective-001",
+        "relationship": "related-to",
+        "notes": "A rain-free place lacks rain. Rainproof clothing can be useful precisely when rain is falling."
+      },
+      {
+        "id": "adjective-001",
+        "relationship": "related-to",
+        "notes": "The adjective can precede a noun or occur after <i>be</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The named hazard can be present without undermining the description, provided its relevant effects are kept out or resisted.",
+        "evidence": "The clothing example and the discussion of New York both concern protection. The rain contrast tests whether protection requires absence.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Rainproof on a rainy day",
+      "summary": "The ending <i>proof</i> tells you what something can resist.",
+      "body": "The outside of a rainproof bag might be dripping. What matters is whether your book stays dry inside. Change the ending to <i>free</i> and the rain itself disappears from the scene.",
+      "examples": [
+        {
+          "text": "I put my book in a [rainproof] bag.",
+          "from": "entry"
+        },
+        {
+          "text": "We had a [rain-free] afternoon.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents something as protected against the effects of what the first element names.",
+      "explain": "Use the same first element in both words. In the first case the rain can be present and the bag resists its effects. In the second the speaker reports an absence of rain. A city described as <i>weather-proof</i> extends the idea of resistance to disruption.",
+      "examples": [
+        {
+          "text": "I put my book in a [rainproof] bag.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We had a [rain-free] afternoon.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give pairs a weather report and a packing list. Ask them to describe the day with <i>free</i> and the equipment with <i>proof</i>."
+    },
+    "child": {
+      "hook": "Can a rainproof bag get wet?",
+      "explain": "Rain can land on the bag. The bag keeps it from getting to the book inside.",
+      "examples": [
+        {
+          "text": "I put my book in a [rainproof] bag.",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw a rainproof tent in the rain. Show where the drops go and where the dry blankets are."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Resistance with <i>-proof</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/resistance-proof-adjective-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

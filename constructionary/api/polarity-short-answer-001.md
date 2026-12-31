@@ -4,7 +4,7 @@
 - pattern: answer particle + Subject pronoun + finite Aux, optionally negated
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/polarity-short-answer-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,7 +14,9 @@ Resolves an antecedent polar question with an overt indication of the propositio
 
 ## Related constructions
 
+- Compare: Giving a reason as an answer with *because* (`because-answer-001`)
 - Compare: Qualified Negative *Not that X knows of* (`not-that-x-knows-of-001`)
+- Compare: Taking up news with *Oh, you do?* or *Oh, you are?* (`oh-you-auxiliary-response-001`)
 - Interacts with: Auxiliary-Stranding VP Ellipsis (`auxiliary-vp-ellipsis-001`)
 - Compare: Emphatic Polarity Response Family (`emphatic-polarity-response-001`): Compare *Yes, she did* with *Hell yeah*. The first can retain a subject and finite auxiliary from the antecedent clause. The second adds emphasis to the response word.
 

@@ -4,7 +4,7 @@
 - pattern: so + gradable expression + (that) content clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-degree-result-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,8 @@ Identifies a high degree through a resulting or evidentially linked situation.
 - Contains: Declarative Content Clause (`declarative-content-clause-001`)
 - Compare: Excess Degree *too* with an Infinitival (`too-degree-infinitival-001`)
 - Overlaps with: Degree *such* with Nominal and Result Clause (`such-nominal-result-001`): *So cold that the locks froze* has degree marking on an adjective. *Such a cold morning that the locks froze* uses a nominal expression. Both specify degree or kind through a stated result.
+- Compare: Consequence with *so* or *so that* (`so-finite-consequence-001`)
+- Compare: Resuming a degree with *so much so that* (`so-much-so-result-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: conditional PP[provided (that) + finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/sufficiency-provided-that-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ States a proviso under which a proposal or promise holds.
 
 ## Related constructions
 
+- Compare: A proviso with *as long as* or *so long as* (`as-long-as-condition-001`)
+- Compare: An explicit term with *on (the) condition that* (`on-condition-that-proviso-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Exceptive Conditional *unless* (`unless-exceptive-conditional-001`)
 

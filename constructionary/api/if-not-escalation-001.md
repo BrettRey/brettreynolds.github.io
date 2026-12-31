@@ -4,7 +4,7 @@
 - pattern: X + PP[Head:P if + Comp:[not + Y]], where Y is stronger than X on the same scale (DP, AdjP)
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-not-escalation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -24,6 +24,8 @@ Asserts X and leaves open the stronger Y, cancelling the implicature that Y does
 
 - Compare: Hedged Limit *few if any*, *little if any* (`if-any-hedge-001`)
 - Compare: Constituent Negation with *not* (`constituent-not-negation-001`)
+- Compare: Counterfactual *if not for X* (`if-not-for-001`)
+- Compare: Picking up a proposition with *if so* or *if not* (`if-so-if-not-001`)
 
 ## Sources
 

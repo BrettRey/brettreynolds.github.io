@@ -4,7 +4,7 @@
 - pattern: Nᵢ + P + Nᵢ, with bare noun forms and a choice of preposition tied to the reading
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/repeated-noun-preposition-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,7 +26,11 @@ The repeated noun supplies the units by which an event proceeds. Which prepositi
 
 ## Related constructions
 
+- Compare: Across a series with *from N to N* (`from-noun-to-same-noun-001`)
+- Compare: A succession with *one (N) after another* (`one-after-another-succession-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`): *From N to N* can relate two different nouns that restrict the endpoints.
+- Compare: Adjacency and coexistence with *side by side* (`side-by-side-001`)
+- Compare: Exact matching with *word for word* and *dollar for dollar* (`unit-for-unit-correspondence-001`)
 
 ## Sources
 

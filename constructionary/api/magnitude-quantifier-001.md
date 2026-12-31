@@ -4,7 +4,7 @@
 - pattern: N[magnitude, plural] + of + NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/magnitude-quantifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,6 +28,7 @@ Plural magnitude noun quantifies an approximate large number
 - Compare: Magnitude Head Numerative (`numerative-magnitude-head-001`)
 - Compare: True Partitive with *of* (`true-partitive-001`)
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)
+- Compare: Abundance with *miles and miles* (`plural-noun-and-repetition-001`)
 
 ## Sources
 

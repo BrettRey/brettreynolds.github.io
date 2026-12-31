@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[theme] + Comp:PP[locative: source/path/goal/direction]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/caused-motion-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -30,6 +30,7 @@ The construction, not necessarily the verb's lexical valency, licenses the theme
 - Contains: Preposition Phrase (`pp-001`): The final dependent is a locative PP complement
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): Transitive sister of the intransitive motion/goal frame; caused motion adds an Od theme
 - Compare: Source Locative-Complement Construction (`source-complement-001`): The final locative complement can bear the source role
+- Kinds of this: Moving one thing by handling another (`caused-motion-displaced-object-001`)
 - See also: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`)
 - Compare: *into*-Causative (`into-causative-001`)
 - Kinds of this: Locative Theme-Object Frame (`locative-theme-variant-001`)

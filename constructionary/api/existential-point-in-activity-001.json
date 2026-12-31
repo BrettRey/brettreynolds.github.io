@@ -1,0 +1,174 @@
+{
+  "id": "existential-point-in-activity-001",
+  "name": "Futility with <i>there’s no point in doing X</i>",
+  "pattern": "Existential <i>there</i> + finite <i>be</i> + <i>no</i> or <i>little</i> + <i>point</i> or <i>sense</i> + <i>in</i> + gerund-participial clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/existential-point-in-activity-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/existential-point-in-activity-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/existential-point-in-activity-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/existential-point-in-activity-001/"
+  },
+  "entry": {
+    "id": "existential-point-in-activity-001",
+    "name": "Futility with <i>there’s no point in doing X</i>",
+    "pattern": "Existential <i>there</i> + finite <i>be</i> + <i>no</i> or <i>little</i> + <i>point</i> or <i>sense</i> + <i>in</i> + gerund-participial clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Assesses an activity as offering little benefit or having little justification.",
+        "details": "The speaker can concede that the action is possible and easy. The question is what would be gained. The negative assessment can discourage the action without forbidding it. <i>Little</i> leaves more room for a benefit than <i>no</i>. Phrases about truth in a report fall outside this assessment of an activity.",
+        "examples": [
+          {
+            "form": "[there’s no point in turning up before midnight.]",
+            "note": "A travel guide evaluates the usefulness of an early arrival.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Paris-WhatToDo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[There is little point in funding research on interventions that are unlikely to be implemented.]",
+            "note": "A report gives a reason for doubting the benefit.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Alcohol_Problems/Session4-PDF.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[There is no sense in relying on the U.S.]",
+            "note": "The speaker questions the wisdom of relying on someone.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1748.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[There’s no point in moving the box.] The floor is wet everywhere.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "existential-there-001",
+        "relationship": "related-to",
+        "notes": "The assessment is presented through an existential clause."
+      },
+      {
+        "id": "existential-no-gerund-001",
+        "relationship": "related-to",
+        "notes": "With <i>no moving the box</i>, moving it can be impracticable. With <i>no point in moving the box</i>, the speaker can do it and still see no benefit."
+      },
+      {
+        "id": "have-trouble-ing-001",
+        "relationship": "related-to",
+        "notes": "Difficulty and lack of benefit can come apart. A difficult task can still be worthwhile."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The continuation <i>I could do it easily enough</i> is compatible with futility. It calls for a reinterpretation after a claim of inability.",
+        "evidence": "Collins groups assessments of usefulness. The attested examples vary the noun and determiner. The matched box examples test the proposed contrast.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-nouns-there-be-det-n-in-n-ing",
+        "locator": "there be det N in n/-ing",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The usefulness group includes <i>point</i> and <i>sense</i>. This entry focuses on the low or zero assessment with an activity."
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "There’s no point in moving it",
+      "summary": "Something can be easy to do and still be a waste of effort.",
+      "body": "You can move the box to a different patch of wet floor. What would that achieve? In the second story the weight of the box stops you from moving it at all.",
+      "examples": [
+        {
+          "text": "[There’s no point in moving the box.] The floor is wet everywhere.",
+          "from": "entry"
+        },
+        {
+          "text": "There’s no moving the box. It weighs too much.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Assesses an activity as offering little benefit or having little justification.",
+      "explain": "Draw attention to <i>point in</i> between <i>no</i> and the activity. Contrast a lack of benefit with an obstacle to action. Try <i>There’s no sense in moving it</i> as a further judgment about what is sensible.",
+      "examples": [
+        {
+          "text": "[There’s no point in moving the box.] The floor is wet everywhere.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "There’s no moving the box. It weighs too much.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Offer three tasks. One is easy but useless, another is impossible and a third is difficult but worthwhile. Match each with a sentence and ask for reasons."
+    },
+    "child": {
+      "hook": "Can you move it? Is it worth moving?",
+      "explain": "The box is easy to lift. But the whole floor is wet, so the box will get wet wherever you put it.",
+      "examples": [
+        {
+          "text": "[There’s no point in moving the box.] The floor is wet everywhere.",
+          "from": "entry"
+        }
+      ],
+      "play": "Find a reason to move the box that would make the effort worthwhile."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Futility with <i>there’s no point in doing X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/existential-point-in-activity-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

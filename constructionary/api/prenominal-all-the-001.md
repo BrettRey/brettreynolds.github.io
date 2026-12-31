@@ -4,7 +4,7 @@
 - pattern: NP[all + Det + Nom]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/prenominal-all-the-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ Applies universal quantification outside a following determiner phrase or consti
 
 ## Related constructions
 
+- Compare: An extra reason with *all the better* and *all the more* (`all-the-comparative-001`)
+- Compare: Exhaustive *every last* (`every-last-exhaustive-001`)
 - A kind of: Determined Noun Phrase (`np-det-001`)
 - Compare: *each* in a Partitive NP (`each-of-partitive-001`)
 

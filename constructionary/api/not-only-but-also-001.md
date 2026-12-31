@@ -4,7 +4,7 @@
 - pattern: coordination[not only XP + but (also) XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-only-but-also-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Asserts both contributions with the second presented as additional or noteworthy
 
 ## Related constructions
 
+- Compare: Addition with *X as well as Y* (`as-well-as-addition-001`)
 - A kind of: Coordination (`coordination-001`)
 - Compare: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`)
 

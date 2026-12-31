@@ -4,7 +4,7 @@
 - pattern: standalone directional PP + with-PP[with + NP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/directional-with-directive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -48,3 +48,23 @@ Presents a change, action, or stance concerning the referent of the *with*-NP, a
 ## Projection
 
 A directional PP followed by *with* and an NP can stand independently without an overt VP: *out* and *in* can contrast removal with introduction, while *down* and *up* can express opposition and support. The first PP may also have its own complement, as in *out the window with this garbage*.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: On with the show!
+
+A direction word can launch a command.
+
+The break is over. The audience is ready. The speaker wants the show to carry on.
+
+### Teacher
+
+A direction word can launch a command.
+
+A directional phrase followed by a *with* phrase can stand alone. The first part guides the action. *Off* can call for removal and *down* can express opposition. Context supplies the rest.
+
+### Child
+
+Is the show ready to start again?
+
+The break is over. The audience is ready. The speaker wants the show to carry on.

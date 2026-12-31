@@ -4,7 +4,7 @@
 - pattern: Independent use of a to-infinitival headed by think with a content clause.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-think-exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,23 @@ Context supplies the nature of the reaction, which can be admiration, surprise, 
 ## Projection
 
 The independent infinitival can express the evaluation through the discourse context and prosody. The full comparison overtly supplies an evaluating predicate.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: To think we nearly missed it!
+
+A speaker can exclaim over a fact that feels remarkable.
+
+We got there just in time. Now we can see the colours, it’s amazing to imagine how close we came to missing them.
+
+### Teacher
+
+A speaker can exclaim over a fact that feels remarkable.
+
+The independent to-infinitival with *think* and a content clause expresses a reaction. In the contrast the infinitival forms part of a larger clause beginning *It amazes me*.
+
+### Child
+
+Did you see the sunset just in time?
+
+We got there just in time. Now we can see the colours, it’s amazing to imagine how close we came to missing them.

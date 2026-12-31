@@ -4,7 +4,7 @@
 - pattern: Clause[experiencer + perfect have had it up to here + (with + stimulus NP)]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/had-it-up-to-here-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Presents the speaker or reported experiencer as having reached a limit of tolera
 
 - Compare: Verb Phrase (`vp-001`): The core verbal expression has a largely fixed lexical form.
 - Compare: Perfect *have* + V-en (`perfect-have-001`): The canonical form of this idiom has perfect have.
+- Compare: Up to your ears in work (`up-to-body-part-involvement-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[predicand] + PredComp:AdjP/NP[resultative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-resultative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -34,6 +34,7 @@ In *He talked himself hoarse*, *talk* does not require internal complementation 
 ## Related constructions
 
 - Compare: Depictive Secondary Predication (`depictive-predication-001`)
+- Compare: Exasperation with *drive someone crazy* (`drive-exasperation-001`)
 - Compare: Intensifying *to death* (`intensifying-to-death-001`)
 - Compare: *into*-Causative (`into-causative-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)

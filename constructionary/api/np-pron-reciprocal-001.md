@@ -4,7 +4,7 @@
 - pattern: NP[each other or one another], optionally genitive
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-reciprocal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ In *Kim and Pat defended each other*, Kim defended Pat and Pat defended Kim on t
 - A kind of: Pronominal Noun Phrase (`np-pron-001`): The core expression is a reciprocal pronoun.
 - Compare: Direct-Object Reflexive Anaphor (`np-pron-reflexive-001`): The nearby antecedent links a reflexive to its own referent, while a reciprocal relates group members.
 - Compare: Reciprocal Predicative NP with a *with*-Phrase (`reciprocal-noun-with-001`): Reciprocity can instead be part of a nominal predicate with a *with*-phrase.
+- Compare: Joint and split participants with *collide* and *clash* (`reciprocal-verb-alternation-001`)
 
 ## Sources
 

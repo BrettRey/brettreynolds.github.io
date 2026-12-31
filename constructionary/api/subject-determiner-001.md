@@ -1,22 +1,22 @@
-# Subject-determiner (Genitive NP)
+# Subject-determiner of an event noun (subject reading)
 
 - id: `subject-determiner-001`
-- pattern: NP[genitive] + N
+- pattern: NP[genitive] + nominal[event noun as head]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
-Genitive NP realizes determiner function with a subject-like semantic relation to the head nominal
+The subject-determiner identifies the participant that would be subject of the corresponding verb.
 
 - *Brett's use of the microphone*: Genitive NP corresponds to the subject/agent of the nominalization
 - *the committee's approval of the plan*: Genitive NP corresponds to the notional subject of the event noun
 
 ## Constraints
 
-- (syntactic) Genitive NP occupies the determiner position in NP structure.
-- (semantic) Genitive NP stands in a subject-like relation to the head noun (e.g., agent/experiencer of a nominalized predicate), not mere possession.
+- (syntactic) A genitive NP functions as subject-determiner of the larger NP. CGEL uses the same syntactic label for *my* in *my tie*.
+- (semantic) In the reading illustrated here, the event noun and its verb assign the same role to the participant identified by the genitive.
 
 ## Related constructions
 
@@ -28,7 +28,7 @@ Genitive NP realizes determiner function with a subject-like semantic relation t
 
 ## Sources
 
-- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 5 §§16.5.1–16.5.3 (discusses; bears on projection)
+- Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP, Ch. 5 §4 [3ii], §16.5.2 [54–55] (discusses; bears on projection)
 
 ## Projection
 
@@ -38,7 +38,7 @@ In *the committee’s approval of the plan*, the committee can map to the subjec
 
 ### Curious reader: A genitive that acts like a subject
 
-Sometimes the word with *'s* before a noun tells you who did the action the noun names, not who owns something.
+In *the committee's approval*, the words *the committee's* tell you who approved.
 
 In *the committee's approval of the plan*, the committee is the one who approved. The noun *approval* names an action, and the committee plays the part a subject would play in the matching sentence, *the committee approved the plan*.
 
@@ -48,6 +48,6 @@ This dictionary marks the analysis as provisional.
 
 ### Teacher
 
-Explains genitives that match a verb's subject, as in *the committee's approval*, against ordinary genitives that show ownership.
+A genitive with an event noun can identify the subject of the corresponding verb, as in *the committee's approval*.
 
-The pattern is a genitive NP in determiner function whose relation to the head noun resembles that of a subject. In *Brett's use of the microphone* and *the committee's approval of the plan*, the genitive corresponds to the notional subject of the event noun's verb, an agent or experiencer. This is not mere possession. In *the committee's photograph*, an ownership or other relation remains possible, so genitive position alone does not license an agent interpretation. The distinction is argument-realizing versus the wider range of ordinary genitive relations. This dictionary marks the analysis as provisional.
+In *Brett's use of the microphone*, Brett used the microphone. In *the committee's approval of the plan*, the committee approved the plan. Each genitive functions as subject-determiner and identifies who performed the action. In *the committee's photograph*, the genitive has the same syntactic function. The committee might own the photograph.

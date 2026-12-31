@@ -4,7 +4,7 @@
 - pattern: what of + NP as a standalone follow-up
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-of-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The prior discussion supplies the question or concern to transfer to the new top
 ## Projection
 
 The answer can address the previous issue with a new topic, or supply an account of a neglected consideration.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: And what of the dog?
+
+A short follow-up brings someone or something else into a discussion.
+
+We know where the cat can stay. The speaker wants us to think about the dog’s place too.
+
+### Teacher
+
+A short follow-up brings someone or something else into a discussion.
+
+The preceding topic helps supply the issue for *what of* plus a noun phrase. The fuller question asks specifically about the dog’s fate.
+
+### Child
+
+Who else needs a place to stay?
+
+We know where the cat can stay. The speaker wants us to think about the dog’s place too.

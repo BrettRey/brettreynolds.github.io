@@ -4,7 +4,7 @@
 - pattern: N[participant nominal base + derived deverbal noun]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/synthetic-noun-compound-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,7 +14,10 @@ Builds a compound whose first element supplies a participant associated with the
 
 ## Related constructions
 
+- Compare: Word blending at the join in *stagflation* and *motel* (`boundary-blend-001`)
+- Compare: Compound Adjective with a Noun and a Gerund-Participle (`gerund-participle-compound-adjective-001`)
 - Compare: Nominal Pre-head Modifier in Nominal (`nom-n-mod-001`)
+- Compare: Coordinative Compound Noun for Shared Roles (`shared-role-compound-001`)
 - Compare: Deverbal Noun in *-er* (`deverbal-er-noun-001`)
 
 ## Sources

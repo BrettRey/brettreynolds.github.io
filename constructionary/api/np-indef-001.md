@@ -4,7 +4,7 @@
 - pattern: Indefinite determiner + Nominal | Existential quantifier + Nominal | Bare plural/non-count Nominal
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-indef-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -76,6 +76,7 @@ Refers to or predicates membership in taxonomic category
 - Compare: Degree-Adjective-Indefinite (Big Mess Construction) (`degree-adjective-indefinite-001`)
 - Compare: Determination (`determination-001`)
 - Compare: Indefinite Construction (`indefinite-001`)
+- Compare: Choosing *a* or *an* (`indefinite-article-realization-001`)
 - Part of: Rate with an Indefinite Denominator (`indefinite-rate-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 - Alternates with: Definite NP Construction (`np-def-001`)

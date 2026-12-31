@@ -4,7 +4,7 @@
 - pattern: Clause[preposed negative/restrictive dependent + finite Aux + Subject + VP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-initial-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,12 +15,19 @@ Uses auxiliary-first order within the nucleus after certain negative or restrict
 
 ## Related constructions
 
+- Compare: Emphatic denial with *by no means* (`by-no-means-001`)
 - Interacts with: *no sooner X than Y* (`immediate-following-no-sooner-001`)
+- Compare: Short delay with *in no time* (`in-no-time-quickly-001`)
+- Compare: Emphatic denial with *in no way* (`in-no-way-denial-001`)
 - Overlaps with: Inverted Conditional (`inverted-conditional-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Finite *do* Support (`finite-do-support-001`)
 - Compare: Complement Preposing (`complement-preposing-001`)
+- Compare: Rejecting an expected exception with *not even* (`not-even-001`)
+- Compare: Emphatic denial with *not for a moment* (`not-for-a-moment-001`)
 - Compare: Additive *not only … but also* (`not-only-but-also-001`)
+- Compare: Delayed occurrence with *it wasn’t until X that …* (`not-until-cleft-001`)
+- Compare: Subject–Auxiliary Inversion (`subject-auxiliary-inversion-001`)
 
 ## Sources
 

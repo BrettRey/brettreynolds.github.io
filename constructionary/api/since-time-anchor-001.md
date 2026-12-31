@@ -4,7 +4,7 @@
 - pattern: PP[since + date/NP/finite clause] with a later reference time
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/since-time-anchor-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,7 +14,10 @@ Supplies the earlier boundary of the interval under discussion.
 
 ## Related constructions
 
+- Compare: A background reason with *as* or *since* (`as-since-reason-001`)
 - Interacts with: Continuative Perfect (`continuative-perfect-001`)
+- Compare: Elapsed time with *it’s been X since* (`elapsed-time-since-001`)
+- Compare: Starting point with *from X on* (`from-time-on-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: *Since when?* Challenge (`since-when-001`)
 - Compare: Measure before *ago* (`time-measure-ago-001`)

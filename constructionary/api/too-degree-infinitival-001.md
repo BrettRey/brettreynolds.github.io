@@ -4,7 +4,7 @@
 - pattern: AdjP/AdvP[too + gradable head + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/too-degree-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,10 +14,13 @@ Presents a degree as exceeding a threshold set by an action or outcome.
 
 ## Related constructions
 
+- Compare: Unwelcome degree with *all too* (`all-too-degree-001`)
 - Compare: Degree-Adjective-Indefinite (Big Mess Construction) (`degree-adjective-indefinite-001`)
 - Compare: Sufficient Degree *enough* with an Infinitival (`enough-degree-infinitival-001`)
+- Compare: Readiness with *only too happy to* (`only-too-happy-001`)
 - Compare: Degree *so* with a Result Content Clause (`so-degree-result-001`)
 - Interacts with: Gradation (`gradation-001`)
+- Compare: Threshold with *too* + adjective + *for* + NP (`too-for-threshold-001`)
 
 ## Sources
 

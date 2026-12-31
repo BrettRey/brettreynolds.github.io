@@ -4,7 +4,7 @@
 - pattern: inflected have + to-infinitival expressing necessity
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/necessity-have-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,7 +17,9 @@ Have can inflect for person and tense and occur in a nonfinite frame. In the wid
 
 ## Related constructions
 
+- Compare: Necessity with *have got to* (`necessity-have-got-to-001`)
 - Compare: Central Modal with a Plain-Form Complement (`modal-plain-complement-001`): A central modal takes a plain-form complement and has no secondary form. Have to has a to-infinitival and can follow another modal.
+- Compare: Pending action with *have yet to* (`pending-have-yet-to-001`)
 
 ## Sources
 
@@ -27,3 +29,23 @@ Have can inflect for person and tense and occur in a nonfinite frame. In the wid
 ## Projection
 
 The construction allows secondary forms after another verb. In the do-support negative, leaving remains permissible.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: We have to go
+
+A rule, a situation or the clues you have can make something seem necessary.
+
+The ferry won’t wait. We can choose to stay, but then we lose our ride. The sailing time is what makes us hurry.
+
+### Teacher
+
+A rule, a situation or the clues you have can make something seem necessary.
+
+In the first case the timetable imposes a practical necessity. In the second the speaker draws a conclusion from evidence. The verb varies in form, as in *has to* and *had to*.
+
+### Child
+
+Why the rush?
+
+The ferry won’t wait. We can choose to stay, but then we lose our ride. The sailing time is what makes us hurry.

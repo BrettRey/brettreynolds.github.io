@@ -4,7 +4,7 @@
 - pattern: standalone to hell with + NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-hell-with-dismissal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,17 @@ The target can be a plan or rule as well as a person. The construction can accom
 ## Projection
 
 The words after with identify what is rejected. No following action has to be stated for the dismissal to be understood.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: To hell with the rules!
+
+A speaker can reject a constraint in a few forceful words.
+
+The speaker has decided the rules can be ignored. The outburst tells you how strongly they feel about getting past that obstacle.
+
+### Teacher
+
+A speaker can reject a constraint in a few forceful words.
+
+The standalone expression identifies the rejected target after *with*. A rule, proposal or person can be dismissed.

@@ -4,7 +4,7 @@
 - pattern: PredComp:NP[N[pl] + PP[with + NP]], with the other participant supplied by the predicand
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reciprocal-noun-with-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,8 +17,10 @@ With *friends*, the predicand supplies one side of the relationship and the *wit
 
 ## Related constructions
 
+- Compare: Association with *go hand in hand* (`go-hand-in-hand-001`)
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`)
 - A kind of: Noun Phrase (`np-001`): The plural noun heads a predicative NP in CGEL's analysis.
+- Compare: Joint and split participants with *collide* and *clash* (`reciprocal-verb-alternation-001`)
 
 ## Sources
 

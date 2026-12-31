@@ -4,7 +4,7 @@
 - pattern: Nom[Mod:Nom Head:N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nom-n-mod-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -64,6 +64,10 @@ Constraints: semantic: The relationship between the two nominals can often be pa
 - Compare: Noun Phrase (`np-001`): Original relationship: can-be-part-of.
 - Compare: Deverbal Synthetic Noun Compound (`synthetic-noun-compound-001`)
 - Compare: Nominal Pre-head Modifier (`nom-prehead-mod-001`)
+- Compare: Resemblance with *-like* (`resemblance-like-adjective-001`)
+- Compare: Scope with *-wide* (`scope-wide-adjective-001`)
+- Compare: Support and opposition with *pro-* and *anti-* (`stance-pro-anti-prefix-001`)
+- Compare: Suitability with *-friendly* (`suitability-friendly-adjective-001`)
 
 ## Sources
 

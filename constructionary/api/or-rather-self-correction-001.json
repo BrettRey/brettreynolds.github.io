@@ -1,0 +1,164 @@
+{
+  "id": "or-rather-self-correction-001",
+  "name": "Self-correction with <i>or rather</i>",
+  "pattern": "An initial formulation X followed by <i>or rather</i> and a revision Y.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/or-rather-self-correction-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/or-rather-self-correction-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/or-rather-self-correction-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/or-rather-self-correction-001/"
+  },
+  "entry": {
+    "id": "or-rather-self-correction-001",
+    "name": "Self-correction with <i>or rather</i>",
+    "pattern": "An initial formulation X followed by <i>or rather</i> and a revision Y.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Instructs the listener to give the revised wording priority over the first version.",
+        "details": "The revision can be more precise or can reverse the earlier claim. The speaker may replace a word within a sentence or reopen an apparently completed answer. This use differs from a question offering the listener a choice between alternatives.",
+        "examples": [
+          {
+            "form": "Here I [learned (or rather, relearned)] a valuable travel lesson",
+            "note": "The revision makes prior learning explicit.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/12/Article247_3557.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the way that it [covered (or rather didn't cover)] the Watergate saga.",
+            "note": "The revision reverses polarity.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3358.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Apparently nothing. Or rather, nothing that the electorate cares to be bothered with.]",
+            "note": "A second sentence narrows the answer.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/37/ArticleIP_2503.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Meet me on [Tuesday, or rather, Wednesday].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Can you meet on Tuesday or Wednesday?",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "in-other-words-reformulation-001",
+        "relationship": "related-to",
+        "notes": "A restatement can offer another way of putting a claim. <i>Or rather</i> can withdraw a claim altogether."
+      },
+      {
+        "id": "either-or-coordination-001",
+        "relationship": "related-to",
+        "notes": "A choice can leave the listener to select an option. The revising speaker has already indicated which version to keep."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The revision may contradict the first formulation without requiring the speaker to stand by both versions.",
+        "evidence": "OANC includes a reversal, a more precise verb and a narrowed answer. The test of what to record is a proposed way to distinguish correction from an open choice.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Tuesday, or rather, Wednesday",
+      "summary": "You can correct a slip as soon as you hear yourself make it.",
+      "body": "Write Wednesday in your diary. That’s the day the speaker settled on. A question about Tuesday or Wednesday would leave you free to suggest either day.",
+      "examples": [
+        {
+          "text": "Meet me on [Tuesday, or rather, Wednesday].",
+          "from": "entry"
+        },
+        {
+          "text": "Can you meet on Tuesday or Wednesday?",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can correct a slip as soon as you hear yourself make it.",
+      "explain": "In the revised instruction, the listener should act on the second date. In the question, both dates are candidates. A revision can also keep part of the first description, as in <i>learned, or rather, relearned</i>.",
+      "examples": [
+        {
+          "text": "Meet me on [Tuesday, or rather, Wednesday].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Can you meet on Tuesday or Wednesday?",
+          "from": "entry"
+        }
+      ],
+      "activity": "Have one student dictate a meeting time and correct it midway. Ask listeners to write down the time they plan to arrive. Then ask them to offer two possible times."
+    },
+    "child": {
+      "hook": "Which day goes in the diary?",
+      "explain": "I said Tuesday by mistake. When I say <i>or rather, Wednesday</i>, Wednesday is the day to keep.",
+      "examples": [
+        {
+          "text": "Meet me on [Tuesday, or rather, Wednesday].",
+          "from": "entry"
+        }
+      ],
+      "play": "Make up a date for a party. Change your mind halfway through the message and use <i>or rather</i> to fix the date."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Self-correction with <i>or rather</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/or-rather-self-correction-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: PP[unless + finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/unless-exceptive-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents the condition as an exception to the main claim.
 
 ## Related constructions
 
+- Compare: A qualifying detail with *except that* (`except-that-qualification-001`)
 - Compare: Conditional *provided that* (`sufficiency-provided-that-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)

@@ -4,7 +4,7 @@
 - pattern: Any linguistic form that functions to uniquely identify
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/proper-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -52,10 +52,12 @@ Certain name elements (*Inc.*, *Ltd.*, *Co.*, etc.) have legal force, indicating
 
 - Compare: Abstract Numeral Construction (`abstract-numeral-001`)
 - Implemented by: Descriptor + Identifier Label (`descriptor-identifier-001`)
+- Compare: Contrastive focus reduplication with *SALAD-salad* (`focus-reduplication-001`)
 - Implemented by: Kin Title with a Personal Name (`kin-title-name-001`)
 - Compare: Letter-Case Specification Construction (`letter-case-specification-001`)
 - Interacts with: Proper Noun (`n-proper-001`)
 - Compare: Proper Noun (`n-proper-001`)
+- Compare: Economic policy labels modelled on *Reaganomics* (`name-nomics-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 - Implemented by: Proper Noun Phrase (`np-proper-001`)
 - Compare: Numerical Label Construction (`numerical-label-001`)

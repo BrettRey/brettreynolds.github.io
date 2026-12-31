@@ -4,7 +4,7 @@
 - pattern: interrogative head + the hell, the fuck, or on earth inside an interrogative phrase
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-emotive-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,7 +17,9 @@ The modifying expression follows the interrogative head. It leaves the kind of v
 
 ## Related constructions
 
+- Compare: Emphatic *for X’s sake* (`for-sake-appeal-001`)
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): The ordinary open question establishes the answer variable. The emotive modifier marks the speaker’s stance toward it.
+- Compare: Setting a doubt aside with *what the heck* or *what the hell* (`what-the-heck-decision-001`)
 
 ## Sources
 
@@ -27,3 +29,23 @@ The modifying expression follows the interrogative head. It leaves the kind of v
 ## Projection
 
 The modifier can intensify an inquiry without supplying an additional answer variable. An embedded interrogative can retain the modifier.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Where on earth is it?
+
+An extra phrase can turn up the feeling in a question.
+
+A place is still the answer we need. The words *on earth* tell you how puzzled the speaker is after looking everywhere.
+
+### Teacher
+
+An extra phrase can turn up the feeling in a question.
+
+The modifier follows the interrogative head and preserves the type of answer sought. In *I wonder where on earth it is* the same effect occurs inside a larger sentence.
+
+### Child
+
+Where did those keys go?
+
+A place is still the answer we need. The words *on earth* tell you how puzzled the speaker is after looking everywhere.

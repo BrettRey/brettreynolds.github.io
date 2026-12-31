@@ -3,7 +3,10 @@
   "name": "Contingent Time with <i>if and when</i>",
   "pattern": "if and when + shared finite clause as adjunct",
   "urls": {
-    "linguist": "https://brettreynolds.ca/constructionary/linguist/if-and-when-contingency-001/"
+    "curious": "https://brettreynolds.ca/constructionary/if-and-when-contingency-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/if-and-when-contingency-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/if-and-when-contingency-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/if-and-when-contingency-001/"
   },
   "entry": {
     "id": "if-and-when-contingency-001",
@@ -57,18 +60,75 @@
       }
     }
   },
+  "editions": {
+    "curious": {
+      "title": "If and when the eggs hatch",
+      "summary": "The speaker leaves an event in doubt and says when to act if it happens.",
+      "body": "Will the eggs hatch? We don’t know. But we know just when to make the call if they do.",
+      "examples": [
+        {
+          "text": "[If and when the eggs hatch], call me.",
+          "from": "constructed"
+        },
+        {
+          "text": "[When the eggs hatch], call me.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The speaker leaves an event in doubt and says when to act if it happens.",
+      "explain": "The words <i>if</i> and <i>when</i> share one finite clause. With <i>when</i> alone the speaker can take hatching for granted. Adding <i>if</i> explicitly leaves it open.",
+      "examples": [
+        {
+          "text": "[If and when the eggs hatch], call me.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[When the eggs hatch], call me.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Ask which instruction fits eggs that may fail to hatch and which sounds more confident."
+    },
+    "child": {
+      "hook": "When should we call?",
+      "explain": "Will the eggs hatch? We don’t know. But we know just when to make the call if they do.",
+      "examples": [
+        {
+          "text": "[If and when the eggs hatch], call me.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Imagine a seed that might never sprout. Give a friend instructions starting with <i>if and when</i>."
+    }
+  },
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
     "depth": "entry",
     "review": "not recorded",
-    "editions": "not written"
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Contingent Time with <i>if and when</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/if-and-when-contingency-001/ (snapshot 2026-12-15, a7c319e).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Contingent Time with <i>if and when</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/if-and-when-contingency-001/ (snapshot 2026-12-31, d87b581).",
   "snapshot": {
-    "date": "2026-12-15",
-    "commit": "a7c319e",
+    "date": "2026-12-31",
+    "commit": "d87b581",
     "dirty_data": false
   }
 }

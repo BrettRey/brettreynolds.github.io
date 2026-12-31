@@ -1,0 +1,160 @@
+{
+  "id": "impose-burden-on-001",
+  "name": "Burdens with <i>impose</i> or <i>inflict X on Y</i>",
+  "pattern": "VP[impose or inflict + Od:NP denoting constraint, cost or harm + PP[on + NP denoting affected party]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/impose-burden-on-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/impose-burden-on-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/impose-burden-on-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/impose-burden-on-001/"
+  },
+  "entry": {
+    "id": "impose-burden-on-001",
+    "name": "Burdens with <i>impose</i> or <i>inflict X on Y</i>",
+    "pattern": "VP[impose or inflict + Od:NP denoting constraint, cost or harm + PP[on + NP denoting affected party]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies a burden or adverse effect and the party made to bear it.",
+        "details": "A rule or cost can be imposed on a group. A loss can be inflicted on it. The verbs differ in what they suggest about harm. A new rule can be welcomed by those subject to it. The party after <i>on</i> can be affected without being responsible for the outcome.",
+        "examples": [
+          {
+            "form": "smokers [impose a net cost on society]",
+            "note": "Society bears the cost in the claim under discussion.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/14/Article247_3706.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Germany [inflicted losses on the Allies]",
+            "note": "The Allies sustain the losses.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/34/ArticleIP_2250.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The new rule [imposed an extra cost on the shop].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The council blamed the extra cost on the shop.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "blame-alternation-001",
+        "relationship": "related-to",
+        "notes": "In <i>blame the cost on Jo</i>, Jo is assigned responsibility. In <i>impose the cost on Jo</i>, Jo must bear it."
+      },
+      {
+        "id": "deprivation-of-001",
+        "relationship": "related-to",
+        "notes": "An affected party follows <i>on</i> here. In <i>deprive Jo of a right</i> that party is the direct object."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-v-impose",
+        "locator": "Verb list and discussion of the impose group",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An affected party can be expressly absolved of responsibility for the burden without contradiction.",
+        "evidence": "COBUILD groups several adverse effects. The corpus passages support the reading with costs and losses. The narrower contrast with responsibility is illustrated by a constructed pair.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Impose a cost on someone",
+      "summary": "Paying for a problem and getting the blame for it are different things.",
+      "body": "Who has to cover the cost in the first sentence? Who gets the blame in the second? The shop appears after <i>on</i> both times, but the verbs give it different roles.",
+      "examples": [
+        {
+          "text": "The new rule [imposed an extra cost on the shop].",
+          "from": "constructed"
+        },
+        {
+          "text": "The council blamed the extra cost on the shop.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Paying for a problem and getting the blame for it are different things.",
+      "explain": "Mark the burden and the party that bears it. Ask whether <i>The shop did nothing wrong</i> fits the first sentence and whether the second one reports a payment.",
+      "examples": [
+        {
+          "text": "The new rule [imposed an extra cost on the shop].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The council blamed the extra cost on the shop.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have groups write a short story in which a delay imposes costs on one team and a different team gets the blame."
+    },
+    "child": {
+      "hook": "Does the shop have to pay more?",
+      "explain": "Yes. The rule makes things cost more for the shop. The shop might have done everything right.",
+      "examples": [
+        {
+          "text": "The new rule [imposed an extra cost on the shop].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Invent a rule that makes a club buy more supplies. Finish <i>The rule imposed an extra cost on…</i>"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Burdens with <i>impose</i> or <i>inflict X on Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/impose-burden-on-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

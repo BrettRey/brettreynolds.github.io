@@ -3,7 +3,10 @@
   "name": "<i>Would you be so kind as to VP?</i>",
   "pattern": "would you be so kind as + to-infinitival naming the requested action",
   "urls": {
-    "linguist": "https://brettreynolds.ca/constructionary/linguist/would-you-be-so-kind-request-001/"
+    "curious": "https://brettreynolds.ca/constructionary/would-you-be-so-kind-request-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/would-you-be-so-kind-request-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/would-you-be-so-kind-request-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/would-you-be-so-kind-request-001/"
   },
   "entry": {
     "id": "would-you-be-so-kind-request-001",
@@ -50,18 +53,74 @@
       }
     }
   },
+  "editions": {
+    "curious": {
+      "title": "Would you be so kind as to help?",
+      "summary": "You can ask for a favour by calling it a kindness.",
+      "body": "The speaker would like a hand with the door. Holding it open is a useful way to answer.",
+      "examples": [
+        {
+          "text": "[Would you be so kind as to hold the door?]",
+          "from": "constructed"
+        },
+        {
+          "text": "[Would you hold the door?]",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can ask for a favour by calling it a kindness.",
+      "explain": "The longer frame leads into <i>as</i> followed by a to-infinitival naming the requested act. Both versions can request the same action. Tone and circumstances matter for how courteous they sound.",
+      "examples": [
+        {
+          "text": "[Would you be so kind as to hold the door?]",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[Would you hold the door?]",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have students keep the opening fixed and change just the requested action. Let listeners respond by acting it out."
+    },
+    "child": {
+      "hook": "How can you help someone carrying boxes?",
+      "explain": "The speaker would like a hand with the door. Holding it open is a useful way to answer.",
+      "examples": [
+        {
+          "text": "[Would you be so kind as to hold the door?]",
+          "from": "constructed"
+        }
+      ],
+      "play": "Pretend to be a very grand visitor. Ask someone to pass a spoon using <i>Would you be so kind as to</i>."
+    }
+  },
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
     "depth": "entry",
     "review": "not recorded",
-    "editions": "not written"
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"<i>Would you be so kind as to VP?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/would-you-be-so-kind-request-001/ (snapshot 2026-12-15, a7c319e).",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>Would you be so kind as to VP?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/would-you-be-so-kind-request-001/ (snapshot 2026-12-31, d87b581).",
   "snapshot": {
-    "date": "2026-12-15",
-    "commit": "a7c319e",
+    "date": "2026-12-31",
+    "commit": "d87b581",
     "dirty_data": false
   }
 }

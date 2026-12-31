@@ -4,7 +4,7 @@
 - pattern: VP[Head:V take or pass + (Obj:NP) + Comp:PP[Head:P for + Comp:AdjP or NP (predicative)]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/predicative-for-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 

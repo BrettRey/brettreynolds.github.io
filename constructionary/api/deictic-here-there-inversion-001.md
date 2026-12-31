@@ -4,7 +4,7 @@
 - pattern: Clause[stressed locative here/there + V + full NP], or here/there + pronoun + V
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deictic-here-there-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Draws attention to an arrival, presence or departure in the relevant perceptual 
 
 - Compare: Locative and Temporal Subject–Dependent Inversion (`presentational-dependent-inversion-001`)
 - Compare: Presentational *there* with a Lexical Verb (`presentational-there-001`)
+- Compare: Pointing ahead with *here’s how* or *here’s why* (`here-how-why-001`)
+- Compare: A prospect lost with *there goes X* (`there-goes-loss-001`)
 
 ## Sources
 

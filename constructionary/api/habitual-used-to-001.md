@@ -4,7 +4,7 @@
 - pattern: VP[used to + plain form]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/habitual-used-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Presents a habitual situation or state as characteristic of a past period.
 
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Past Tense *-ed* (`past-tense-ed-001`)
+- Compare: Habitual *be* (`invariant-habitual-be-001`)
 
 ## Sources
 

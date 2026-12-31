@@ -4,7 +4,7 @@
 - pattern: Clause[perfect have + past-participial VP], with experiential time span
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/experiential-perfect-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,8 +15,10 @@ Places one or more previous occurrences within a time span understood as relevan
 
 ## Related constructions
 
+- Compare: Perfect with *be after* + *-ing* (`after-perfect-001`)
 - Compare: Continuative Perfect (`continuative-perfect-001`)
 - A kind of: Perfect *have* + V-en (`perfect-have-001`)
+- Compare: A gap with *for the first time in years* (`first-time-in-span-001`)
 - Interacts with: Polarity-Sensitive Temporal *ever* (`negative-polarity-ever-001`)
 
 ## Sources

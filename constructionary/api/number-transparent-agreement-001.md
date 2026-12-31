@@ -4,7 +4,7 @@
 - pattern: Clause[Subject with number-transparent N + of-PP + finite agreement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/number-transparent-agreement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Allows the number of an embedded complement to determine agreement in a licensed
 
 ## Related constructions
 
+- Compare: Small number with *a handful of* (`handful-of-small-number-001`)
 - A kind of: Verb Number Agreement (`verb-number-agreement-001`)
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`): The plural in *A number of applicants were waiting* follows the *of*-complement. Compare an amount reading with singular agreement in *Three litres of milk was enough*.
 

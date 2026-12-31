@@ -4,7 +4,7 @@
 - pattern: what + be + the matter with + NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-the-matter-with-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ With a person it can express concern about a problem or reproach about their beh
 ## Projection
 
 An answer can identify a problem, or reject that framing by saying that nothing is wrong.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: What’s the matter with the bike?
+
+The speaker wants to find out what’s wrong.
+
+We can already see that the bike won’t roll properly. We’re trying to find the trouble.
+
+### Teacher
+
+The speaker wants to find out what’s wrong.
+
+The phrase after *with* identifies what or whom the trouble concerns. A mechanical fault or a person’s distress can supply the explanation.
+
+### Child
+
+Why won’t the bike roll?
+
+We can already see that the bike won’t roll properly. We’re trying to find the trouble.

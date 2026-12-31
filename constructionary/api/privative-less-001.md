@@ -4,7 +4,7 @@
 - pattern: Adj[noun base + -less]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/privative-less-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Characterizes something by absence of a feature or entity named by the noun base
 
 ## Related constructions
 
+- Compare: Absence with *-free* (`absence-free-adjective-001`)
 - Compare: Adjective in *-ful* (`endowed-ful-001`)
 - A kind of: Adjective (`adjective-001`)
 

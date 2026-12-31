@@ -4,7 +4,7 @@
 - pattern: coordination[either + XP + or + XP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/either-or-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,7 +18,10 @@ Introduces alternatives with an overt marker at the left edge.
 - Compare: Correlative *both … and* (`both-and-coordination-001`)
 - A kind of: Coordination (`coordination-001`)
 - Compare: Correlative Coordination with *neither … nor* (`neither-nor-coordination-001`)
+- Compare: Paired locations with *on either side of* (`either-side-distribution-001`)
 - Compare: Imperative Plus *or* with a Warning (`imperative-or-warning-001`)
+- Compare: Keeping the combination open with *X or Y or both* (`or-both-inclusive-001`)
+- Compare: Self-correction with *or rather* (`or-rather-self-correction-001`)
 
 ## Sources
 

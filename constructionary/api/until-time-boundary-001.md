@@ -4,7 +4,7 @@
 - pattern: PP[until + date/NP/finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/until-time-boundary-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,7 +14,10 @@ Supplies the boundary up to which a situation holds or an occurrence is delayed.
 
 ## Related constructions
 
+- Compare: An earlier event with *before* + clause (`before-event-adjunct-001`)
 - Compare: Time Boundary with *by the time P* (`by-the-time-boundary-001`)
+- Compare: Starting point with *from X on* (`from-time-on-001`)
+- Compare: Delayed occurrence with *it wasn’t until X that …* (`not-until-cleft-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Temporal *since* with a Reference Anchor (`since-time-anchor-001`)
 

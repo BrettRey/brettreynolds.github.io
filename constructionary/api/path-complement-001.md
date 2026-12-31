@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, path]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/path-complement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,12 +26,17 @@ Path is a semantic role, while locative complement is the CGEL syntactic functio
 
 ## Related constructions
 
+- Compare: Opposite position with *across from* (`across-from-place-001`)
+- Compare: Nearby place with *around the corner* (`around-the-corner-place-001`)
+- Compare: Routes and communicative roles with *by way of* (`by-way-of-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
+- Compare: Waste or failure with *go down the drain* or *go down the tubes* (`go-down-drain-loss-001`)
 - A kind of: Verb Phrase (`vp-001`): The path-role locative complement is licensed within VP structure
 - Contains: Preposition Phrase (`pp-001`): The path-role dependent is a PP in locative-complement function
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): Sister locative role; a goal supplies the final location and typically bounds a motion event
 - Compare: Source Locative-Complement Construction (`source-complement-001`): Sister locative role; source, path, and goal can co-occur in a single motion VP
 - Compare: Caused-Motion Construction (`caused-motion-001`): The object-oriented locative complement in caused motion can bear the path role
+- Compare: An accompanying activity in *one’s way* motion (`way-accompanying-activity-001`)
 - Compare: *way*-Motion Construction (`way-motion-001`)
 
 ## Sources

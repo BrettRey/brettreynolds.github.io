@@ -4,7 +4,7 @@
 - pattern: Clause[present-tense predicate + future-time anchoring]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/present-futurate-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents a future occurrence as scheduled or fixed by an arrangement.
 - Compare: Prospective *be going to* (`going-to-future-001`)
 - A kind of: Declarative Clause (`declarative-clause-001`)
 - Compare: Progressive Futurate (`progressive-futurate-001`)
+- Compare: Locating an event in time with *when* (`when-time-adjunct-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: NP[Det:PP[Head:P (about, around, over, under, up to, close to, in excess of) + Comp:DP (cardinal)] + Head:Nom]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerical-pp-determiner-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -32,10 +32,13 @@ Sets an upper or lower bound on the number of the head nominal's referents.
 
 ## Related constructions
 
+- Compare: High and low figures with *as many as* and *as few as* (`as-many-as-number-001`)
+- Compare: Assessed quantities with *a mere* and *a full* (`assessed-cardinal-amount-001`)
 - A kind of: Minor Determiner (Plain NP/PP) (`minor-determiner-001`)
 - Compare: Range PP Determiner: *between* X *and* Y, *from* X *to* Y (`range-pp-determiner-001`): Sibling PP determiner with two endpoints.
 - Compare: Approximative *or so* (`or-so-approximative-001`): Approximation by coordination rather than by a PP.
 - Compare: Cardinal Determinative (`cardinal-determinative-001`)
+- Compare: Rough scale or benchmark with *on the order of* (`on-the-order-of-001`)
 
 ## Sources
 

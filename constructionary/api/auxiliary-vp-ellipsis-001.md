@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + finite auxiliary + unexpressed complement]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/auxiliary-vp-ellipsis-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Recovers a predicate from the preceding discourse while pronouncing the auxiliar
 - Compare: Interrogative Sluicing (`interrogative-sluicing-001`): *I don’t know who* retains a wh-remnant and leaves the rest of the question unexpressed. *Jo can* retains the auxiliary before an unexpressed VP.
 - Kinds of this: Infinitival *to* Stranding (`infinitival-to-stranding-001`)
 - Compare: Anaphoric *do so* (`lexical-do-so-anaphor-001`)
+- Compare: Taking up news with *Oh, you do?* or *Oh, you are?* (`oh-you-auxiliary-response-001`)
 - Interacts with: Finite Auxiliary in a Polar Short Answer (`polarity-short-answer-001`)
 - Compare: Preposed Verbal Predicate (`preposed-predicate-001`)
 - Compare: Proposition Affirmation with Fronted *so* (`proposition-affirmation-001`)

@@ -1,0 +1,149 @@
+{
+  "id": "stones-throw-from-001",
+  "name": "Short distance with <i>a stone’s throw from</i>",
+  "pattern": "<i>A stone’s throw from</i> + landmark NP, optionally with a modifier such as <i>only</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/stones-throw-from-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/stones-throw-from-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/stones-throw-from-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/stones-throw-from-001/"
+  },
+  "entry": {
+    "id": "stones-throw-from-001",
+    "name": "Short distance with <i>a stone’s throw from</i>",
+    "pattern": "<i>A stone’s throw from</i> + landmark NP, optionally with a modifier such as <i>only</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents the distance from a landmark as very short by the standards of the context.",
+        "details": "The expression works as a rough measure of proximity even where an actual throw would be implausible. One can locate a town relative to a college or a building relative to an apartment. The description gives no fixed distance or direction.",
+        "examples": [
+          {
+            "form": "Morrison was born in Lorain, Ohio, [a stone's throw from Oberlin College]",
+            "note": "The writer relates a birthplace to a college.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/41/ArticleIP_3039.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the Islamic Center of San Diego, which was only [a stone's throw from the apartment where they first lived].",
+            "note": "The apartment serves as the landmark.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-7.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The park is [a stone’s throw from the library].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "within-distance-of-001",
+        "relationship": "related-to",
+        "notes": "Compare an explicit bound such as <i>within fifty metres of</i>. A stone’s throw supplies no standard unit."
+      },
+      {
+        "id": "next-door-001",
+        "relationship": "related-to",
+        "notes": "Being a stone’s throw from a building allows other buildings in between."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The expression can be used when neither speaker nor listener knows an exact distance and an intervening building blocks a direct throw.",
+        "evidence": "The written examples use landmarks of different sizes. The blocked-path test is a proposed way of distinguishing a conventional estimate from a literal throw.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A stone’s throw from here",
+      "summary": "You can say something is very close without measuring the distance.",
+      "body": "There might be shops between the library and the park. Calling it a stone’s throw tells you the places seem close to the speaker. You still need directions.",
+      "examples": [
+        {
+          "text": "The park is [a stone’s throw from the library].",
+          "from": "constructed"
+        },
+        {
+          "text": "The park is [next door to the library].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can say something is very close without measuring the distance.",
+      "explain": "Ask whether other buildings could stand between the two places. The rough distance leaves room for that possibility. The second description suggests immediate neighbours. A stone’s throw gives no compass direction.",
+      "examples": [
+        {
+          "text": "The park is [a stone’s throw from the library].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The park is [next door to the library].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give learners a local map. Ask them to choose a place a stone’s throw from school and explain what counts as close."
+    },
+    "child": {
+      "hook": "Do we need a stone to measure this?",
+      "explain": "No. The speaker means the park is very close. The phrase leaves us to guess just how close.",
+      "examples": [
+        {
+          "text": "The park is [a stone’s throw from the library].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a little town. Put two places a stone’s throw apart, then draw a path between them."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Short distance with <i>a stone’s throw from</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/stones-throw-from-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

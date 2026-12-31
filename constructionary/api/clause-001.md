@@ -4,7 +4,7 @@
 - pattern: (Subject +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -62,6 +62,7 @@ Clause is defined here without exception as a headed Phrase. Its immediate Head 
 - Kinds of this: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 - Kinds of this: Subject Control in a *to*-Infinitival Complement (`subject-control-infinitival-001`)
 - Kinds of this: Subject Extraposition (`subject-extraposition-001`)
+- Compare: Subject Omission in Informal Declaratives (`subject-omission-informal-001`)
 - Kinds of this: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`)
 - Interacts with: Tag Question (`tag-question-001`)
 

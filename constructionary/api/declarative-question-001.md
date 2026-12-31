@@ -4,7 +4,7 @@
 - pattern: Question[closed, same-polarity bias] applied to Declarative Clause + question intonation
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -31,9 +31,12 @@ Positive declarative questions are biased toward a positive answer and negative 
 - A kind of: Question (`question-001`): Declarative Question is the same-polarity-biased subtype realized on a declarative Clause
 - Interacts with: Declarative Clause (`declarative-clause-001`): The syntactic host retains declarative Clause type while receiving question semantics
 - See also: Echo Question (`echo-question-001`): Echo questions depend on a stimulus and question some aspect of that prior wording; ordinary declarative questions need not
+- Compare: Taking up news with *Oh, you do?* or *Oh, you are?* (`oh-you-auxiliary-response-001`)
 - Interacts with: *you call that X* Challenge (`scalar-challenge-call-001`)
 - Interacts with: Declarative Scalar Recalibration (`scalar-recalibration-declarative-001`)
+- Compare: Subject–Auxiliary Inversion (`subject-auxiliary-inversion-001`)
 - See also: Tag Question (`tag-question-001`)
+- Compare: Checking an interpretation with *You mean X?* (`you-mean-repair-001`)
 
 ## Sources
 

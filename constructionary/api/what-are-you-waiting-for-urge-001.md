@@ -4,7 +4,7 @@
 - pattern: what + progressive be + subject + waiting for, in a context with a salient next action
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-are-you-waiting-for-urge-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The action can be evident from the previous turn. With a first-person plural sub
 ## Projection
 
 Beginning the salient action can meet the urging use. A named person or event answers the literal inquiry.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: What are you waiting for?
+
+A question about waiting can be a push to get moving.
+
+You have your ticket and you’re at the door. Your friend wants you to go right in.
+
+### Teacher
+
+A question about waiting can be a push to get moving.
+
+With an available next step the question can challenge delay. At the bus stop a route number might be a useful answer. The form alone permits either reading.
+
+### Child
+
+Is it time to go in?
+
+You have your ticket and you’re at the door. Your friend wants you to go right in.

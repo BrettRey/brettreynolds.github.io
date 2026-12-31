@@ -4,7 +4,7 @@
 - pattern: Nom or NP + such as + example XP or coordination
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/such-as-exemplification-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Introduces one or more illustrative members of the class just described.
 
 ## Related constructions
 
+- Compare: Denying a category with *no such thing as* (`no-such-thing-as-001`)
 - Compare: Identity Comparison with *same … as* (`same-as-comparison-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 

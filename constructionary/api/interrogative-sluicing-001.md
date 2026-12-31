@@ -4,7 +4,7 @@
 - pattern: interrogative XP with the remaining clause unexpressed
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-sluicing-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Recovers a question with only the questioned part overt.
 ## Related constructions
 
 - Compare: Auxiliary-Stranding VP Ellipsis (`auxiliary-vp-ellipsis-001`)
+- Compare: Follow-up *How so?* (`how-so-elaboration-001`)
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`)
 
 ## Sources

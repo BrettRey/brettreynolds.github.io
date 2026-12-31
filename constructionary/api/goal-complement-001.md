@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, goal]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/goal-complement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -34,8 +34,10 @@ This is the constructional residue: the verb contributes manner or emission whil
 
 ## Related constructions
 
+- Compare: Full extent with *all the way to* (`all-the-way-to-place-001`)
 - Compare: Caused-Motion Construction (`caused-motion-001`)
 - Compare: Targeting with *come for* (`come-for-target-001`)
+- Compare: Completion with *come to an end* or *come to a close* (`come-to-end-completion-001`)
 - Compare: *come* with a Motion or Sound Participial (`come-with-motion-participial-001`)
 - Compare: Conative *at* (`conative-at-001`)
 - A kind of: Verb Phrase (`vp-001`): The goal-role locative complement is licensed within VP structure
@@ -45,6 +47,7 @@ This is the constructional residue: the verb contributes manner or emission whil
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
 - Compare: *way*-Motion Construction (`way-motion-001`)
+- Compare: Distance limit with *within X of* (`within-distance-of-001`)
 
 ## Sources
 

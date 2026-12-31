@@ -1,0 +1,157 @@
+{
+  "id": "piece-of-item-001",
+  "name": "Counting items with <i>piece of</i>",
+  "pattern": "NP[count expression with <i>piece</i> or <i>pieces</i> + <i>of</i> + non-count expression]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/piece-of-item-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/piece-of-item-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/piece-of-item-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/piece-of-item-001/"
+  },
+  "entry": {
+    "id": "piece-of-item-001",
+    "name": "Counting items with <i>piece of</i>",
+    "pattern": "NP[count expression with <i>piece</i> or <i>pieces</i> + <i>of</i> + non-count expression]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Counts individual items that can each be complete examples of what the following noun denotes.",
+        "details": "One piece of furniture can be a whole bed. A piece of information can be a single fact. What supplies the unit depends on the following noun and context. With a named whole, as in <i>a piece of the bed</i>, a fragment reading is available instead.",
+        "examples": [
+          {
+            "form": "there is [a piece of furniture] that could go a long way toward answering your question. It is called a bed.",
+            "note": "The second sentence explicitly identifies the item.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_20511.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "defining it as [a piece of information] that is either true or false",
+            "note": "An abstract item is characterized by its truth value.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL23_3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We moved [two pieces of furniture] into the hall.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We moved [two pieces of the table] into the hall.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "n-non-count-001",
+        "relationship": "related-to",
+        "notes": "<i>Furniture</i> retains its non-count use when <i>piece</i> supplies the countable unit."
+      },
+      {
+        "id": "measure-pseudopartitive-001",
+        "relationship": "related-to",
+        "notes": "A litre supplies a unit of volume. An item of furniture can count as one piece regardless of size."
+      },
+      {
+        "id": "portion-variety-count-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>two coffees</i>, where the substance noun itself bears plural marking."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the count can change the form of <i>piece</i> while the following non-count noun remains unchanged. Each counted item may be intact.",
+        "evidence": "The bed example explicitly identifies a complete item. The plural and fragment comparisons are constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Two pieces of furniture",
+      "summary": "A piece can be a whole object.",
+      "body": "A chair and a table make two pieces of furniture even when both are brand new. Two pieces of the table might be loose legs. Look at what comes after <i>of</i>.",
+      "examples": [
+        {
+          "text": "We moved [two pieces of furniture] into the hall.",
+          "from": "entry"
+        },
+        {
+          "text": "We moved [two pieces of the table] into the hall.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Counts individual items that can each be complete examples of what the following noun denotes.",
+      "explain": "The plural ending in <i>pieces of furniture</i> goes on <i>pieces</i>. The noun <i>furniture</i> has a non-count use. The phrase can count intact items. In the contrast an identified table supplies a whole with parts.",
+      "examples": [
+        {
+          "text": "We moved [two pieces of furniture] into the hall.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We moved [two pieces of the table] into the hall.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Ask learners to pack a room on paper. Count the pieces of furniture, then take one item apart and label the pieces of that item."
+    },
+    "child": {
+      "hook": "Does a chair have to break to be a piece?",
+      "explain": "A whole chair counts as one piece of furniture. Put a table beside it and you have two pieces of furniture.",
+      "examples": [
+        {
+          "text": "We moved [two pieces of furniture] into the hall.",
+          "from": "entry"
+        }
+      ],
+      "play": "Look around your room. Count the pieces of furniture and name each one."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Counting items with <i>piece of</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/piece-of-item-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

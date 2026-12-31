@@ -4,7 +4,7 @@
 - pattern: NP + be + repetition of the same nominal material
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nominal-tautology-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The relevant inference depends on the situation. The same form can insist on a r
 
 ## Related constructions
 
+- Compare: Contrastive focus reduplication with *SALAD-salad* (`focus-reduplication-001`)
 - Compare: Specificational Copular Clause (`specificational-copular-001`): The two nominal expressions in this frame repeat the same wording. The repeated form invites recovery of a contextual inference.
 
 ## Sources
@@ -27,3 +28,23 @@ The relevant inference depends on the situation. The same form can insist on a r
 ## Projection
 
 A hearer can take the repeated nominal as a reason to keep applying the normal rule. The context supplies the particular expectation.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Rules are rules
+
+Repeating a word can leave the listener to work out the point.
+
+The speaker thinks the rule has to stand, even if a friend misses the game. We get that idea from the story around the repeated word.
+
+### Teacher
+
+Repeating a word can leave the listener to work out the point.
+
+A repeated nominal can invoke a norm or dismiss a distinction. In *Money is money* the speaker might accept a small payment. The inference varies with the situation.
+
+### Child
+
+Why say the same word twice?
+
+The speaker thinks the rule has to stand, even if a friend misses the game. We get that idea from the story around the repeated word.

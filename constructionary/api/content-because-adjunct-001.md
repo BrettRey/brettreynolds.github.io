@@ -4,7 +4,7 @@
 - pattern: PP[because + finite clause] modifying predication
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/content-because-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,8 +14,13 @@ Presents a circumstance as the reason for the event or state asserted.
 
 ## Related constructions
 
+- Compare: A background reason with *as* or *since* (`as-since-reason-001`)
+- Compare: Giving a reason as an answer with *because* (`because-answer-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Speech-Act or Evidential *because* (`evidential-because-001`)
+- Compare: Missing condition with *for lack of* or *for want of* (`for-lack-of-cause-001`)
+- Compare: A reason sufficient on its own with *if only because* (`if-only-because-reason-001`)
+- Compare: Aftermath with *in the wake of* (`in-the-wake-of-aftermath-001`)
 - Compare: Changed Circumstance with *now that* (`now-that-changed-circumstance-001`)
 
 ## Sources

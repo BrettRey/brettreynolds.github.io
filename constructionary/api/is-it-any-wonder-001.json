@@ -1,0 +1,148 @@
+{
+  "id": "is-it-any-wonder-001",
+  "name": "Rhetorical <i>Is it any wonder (that)…?</i>",
+  "pattern": "<i>Is it any wonder</i> + finite declarative content clause, with or without <i>that</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/is-it-any-wonder-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/is-it-any-wonder-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/is-it-any-wonder-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/is-it-any-wonder-001/"
+  },
+  "entry": {
+    "id": "is-it-any-wonder-001",
+    "name": "Rhetorical <i>Is it any wonder (that)…?</i>",
+    "pattern": "<i>Is it any wonder</i> + finite declarative content clause, with or without <i>that</i>.",
+    "type": "pragmatic",
+    "meanings": {
+      "1": {
+        "definition": "Presents an outcome as understandable in the circumstances and invites agreement.",
+        "details": "The speaker can supply a reason and treat the outcome as given. The question concerns how surprising the outcome is. In <i>I wonder whether they won</i> the outcome itself is still in question.",
+        "examples": [
+          {
+            "form": "[Is it any wonder they go to bed every night with prayers of thanks for what is now possible for their children?]",
+            "note": "A letter describes the help families have received from their neighbours.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/letters/icic/402CWL184.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[is it any wonder that public discourse so often degenerates into slanging matches and the bitter exchange of empty slogans?]",
+            "note": "The question follows a reference to blunders by writers.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL23_3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We practised every day. [Is it any wonder we won?]",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "no-wonder-reaction-001",
+        "relationship": "related-to",
+        "notes": "The reaction <i>No wonder we won</i> states the assessment that this question invites."
+      },
+      {
+        "id": "closed-interrogative-clause-001",
+        "relationship": "related-to",
+        "notes": "The closed interrogative asks about surprise. The result appears in a subordinate declarative clause."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The speaker can continue by explaining a known result. <i>No</i> can signal agreement that the result is unsurprising.",
+        "evidence": "Both written questions supply reasons in their surrounding passages. The possible negative reply is a proposed diagnostic.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Is it any wonder we won?",
+      "summary": "A question can invite you to agree that a result makes sense.",
+      "body": "The team knows it won. Think of all that practice and the win seems easy to explain. Someone saying <i>I wonder whether we won</i> is still waiting for the score.",
+      "examples": [
+        {
+          "text": "We practised every day. [Is it any wonder we won?]",
+          "from": "entry"
+        },
+        {
+          "text": "I wonder whether we won.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents an outcome as understandable in the circumstances and invites agreement.",
+      "explain": "Identify exactly what is open to discussion. In the rhetorical question it is the degree of surprise. In the second sentence it is the result. Compare <i>No wonder we won</i>.",
+      "examples": [
+        {
+          "text": "We practised every day. [Is it any wonder we won?]",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I wonder whether we won.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give each pair a result and a reason. Have them present the result as a question about surprise, then as a reaction with <i>no wonder</i>."
+    },
+    "child": {
+      "hook": "Was the win a surprise?",
+      "explain": "We already know who won. We think all the practice explains it.",
+      "examples": [
+        {
+          "text": "We practised every day. [Is it any wonder we won?]",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a cake that disappears in minutes. Name a reason and ask <i>Is it any wonder it’s gone?</i>"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Rhetorical <i>Is it any wonder (that)…?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/is-it-any-wonder-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

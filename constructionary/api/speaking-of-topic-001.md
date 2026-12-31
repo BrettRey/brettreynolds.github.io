@@ -4,7 +4,7 @@
 - pattern: Speaking of followed by a topic-denoting expression. A shorter use can recover the topic from a preceding turn.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/speaking-of-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,8 @@ The topic marker can frame a question whose grammatical subject is not the speak
 ## Related constructions
 
 - Compare: Topic *as for* (`as-for-topic-001`)
+- Compare: Aside with *by the way* (`by-the-way-aside-001`)
+- Compare: Second thoughts with *come to think of it* (`come-to-think-of-it-reflection-001`)
 - Compare: Subjectless Participial Supplement (`participial-clause-supplement-001`): The topic marker can frame a question whose grammatical subject is not the speaker. The ordinary participial supplement typically recovers its subject from the anchor.
 - Compare: *What about X?* (`what-about-topic-001`): What about X? raises X for consideration. Speaking of X can introduce a separate question or statement about the topic.
 
@@ -29,3 +31,23 @@ The topic marker can frame a question whose grammatical subject is not the speak
 ## Projection
 
 The topic shift can frame a clause with a non-speaker subject. An ordinary participial supplement like speaking quietly has a regular subject link to its anchor.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Speaking of trains
+
+A word from one conversation can lead into the next topic.
+
+The first person is thinking about trips they enjoy. Trains remind the next person of a job we still need to do.
+
+### Teacher
+
+A word from one conversation can lead into the next topic.
+
+The opening phrase signals a topic shift based on a live association. In the second example the same words describe what people were doing. A very short transition can rely on context for the topic.
+
+### Child
+
+How did we get from holidays to tickets?
+
+The first person is thinking about trips they enjoy. Trains remind the next person of a job we still need to do.

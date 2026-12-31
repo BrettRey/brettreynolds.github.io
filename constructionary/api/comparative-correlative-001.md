@@ -4,7 +4,7 @@
 - pattern: A dependent the-comparative unit, or a coordination of such units, plus a head unit with a fronted the-comparative; also matrix comparative plus final dependent the-comparative unit
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Makes variation on one scale contingent on the value on another.
 
 ## Related constructions
 
+- Compare: An extra reason with *all the better* and *all the more* (`all-the-comparative-001`)
 - Compare: Comparative *-er* (`comparative-er-001`): An inflected comparative is one possible realization of each degree phrase.
 - Overlaps with: Clause-Analogue Construction (`clause-analogue-001`): A reduced comparative unit can be an internally headless clause analogue. The larger configuration can have a clause-analogue Head and a coordinated adjunct.
 

@@ -1,0 +1,161 @@
+{
+  "id": "shared-role-compound-001",
+  "name": "Coordinative Compound Noun for Shared Roles",
+  "pattern": "N[role noun + role noun] with a single bearer",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/shared-role-compound-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/shared-role-compound-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/shared-role-compound-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/shared-role-compound-001/"
+  },
+  "entry": {
+    "id": "shared-role-compound-001",
+    "name": "Coordinative Compound Noun for Shared Roles",
+    "pattern": "N[role noun + role noun] with a single bearer",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Describes the same person as filling each of the roles named by the bases.",
+        "details": "The singer-songwriter sings and writes songs. A singer and a songwriter can be different people. Here both descriptions apply separately to the same individual. A compound naming a union of places, such as <i>Austria-Hungary</i>, works differently.",
+        "examples": [
+          {
+            "form": "[singer-songwriter] Paul Simon",
+            "note": "Both roles apply to Simon.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/25/ArticleIP_1316.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the [writer-director], David O. Russell",
+            "note": "A single name identifies the bearer of both roles.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/18/Article247_4165.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We invited a [singer-songwriter].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We invited a singer and a songwriter.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "bare-noun-coordination-001",
+        "relationship": "related-to",
+        "notes": "In <i>mother and child</i> the nouns pick out separate participants."
+      },
+      {
+        "id": "synthetic-noun-compound-001",
+        "relationship": "related-to",
+        "notes": "A window-cleaner cleans windows. A writer-director writes and directs."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cgel-2002",
+        "locator": "Ch. 19 §4.2.1 [7iii]",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a fresh pairing of compatible human roles on this reading, a singular compound licenses both descriptions of the person, even if the tasks are done at different times.",
+        "evidence": "CGEL distinguishes coordinative compounds with shared reference. The names in the corpus examples identify individual bearers. The timing inference remains a prediction.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Singer-songwriter and writer-director",
+      "summary": "A single job description can credit someone with two roles.",
+      "body": "Should we put out one chair or two? A singer-songwriter can sit in one. The second invitation might bring two guests. The hyphen is a clue, but what matters here is that the same person does both jobs.",
+      "examples": [
+        {
+          "text": "We invited a [singer-songwriter].",
+          "from": "constructed"
+        },
+        {
+          "text": "We invited a singer and a songwriter.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A single job description can credit someone with two roles.",
+      "explain": "Ask whether the invitation guarantees that the singer writes songs. In the first version, each noun describes the guest individually. In the second version the singer and the writer may be different people.",
+      "examples": [
+        {
+          "text": "We invited a [singer-songwriter].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We invited a singer and a songwriter.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give the class a film credit for a writer-director. Ask them to rewrite it as a sentence and then split the jobs between different people."
+    },
+    "child": {
+      "hook": "Do we need a spare chair?",
+      "explain": "Our guest writes songs and also sings. A singer-songwriter gets just one chair.",
+      "examples": [
+        {
+          "text": "We invited a [singer-songwriter].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Make a poster for a friend who writes and directs a play. Can you join the jobs in a single name?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Coordinative Compound Noun for Shared Roles.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/shared-role-compound-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

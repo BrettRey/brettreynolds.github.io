@@ -1,0 +1,142 @@
+{
+  "id": "corrective-x-not-y-001",
+  "name": "Corrective <i>X, not Y</i>",
+  "pattern": "Coordination[Coordinate:XP + Coordinate:not XP]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/corrective-x-not-y-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/corrective-x-not-y-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/corrective-x-not-y-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/corrective-x-not-y-001/"
+  },
+  "entry": {
+    "id": "corrective-x-not-y-001",
+    "name": "Corrective <i>X, not Y</i>",
+    "pattern": "Coordination[Coordinate:XP + Coordinate:not XP]",
+    "type": "syntactic",
+    "meanings": {
+      "1": {
+        "definition": "Gives the intended choice first and then explicitly rules out an alternative.",
+        "details": "In <i>Take the bus, not the train</i>, the instruction to take the bus stands. The negative applies to the rival choice. CGELBank analyses the contrasted NPs together as object, with <i>not</i> inside the second coordinate. A separate afterthought may instead be a supplement. Punctuation alone need not settle the analysis.",
+        "examples": [
+          {
+            "form": "You need to check out [the French Indochina War (1946-1954) not the Vietnam War (1957-1975)].",
+            "note": "The tree labels the object as a coordination. The written example has no comma between the alternatives.",
+            "grounds": [
+              {
+                "source": "cgelbank",
+                "locator": "datasets/ewt-test_iaa50.cgel, answers-20111107164802AAq8nhF_ans-0007",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Take [the bus, not the train].",
+            "note": "Constructed illustration with the chosen alternative first."
+          },
+          {
+            "form": "Take [not the train but the bus].",
+            "note": "Constructed contrast with the rejected alternative first."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "coordination-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "corrective-but-coordination-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "constituent-not-negation-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Switch the order of the two NPs while leaving <i>not</i> in place and the preferred choice changes. To keep the original preference while putting the rejected choice first, use <i>not Y but X</i>.",
+        "evidence": "The adjudicated example supports the coordination analysis for an object. The reversal test and the alternative order are constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The bus, not the train",
+      "summary": "Say what you want first, then rule out a possible mix-up.",
+      "body": "Imagine someone is about to head for the station. In <i>Take the bus, not the train</i>, the instruction is complete by the time you say <i>bus</i>. The rest tells your listener which mistake to avoid.",
+      "examples": [
+        {
+          "text": "Take [the bus, not the train].",
+          "from": "entry"
+        },
+        {
+          "text": "Take [the train, not the bus].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Say what you want first, then rule out a possible mix-up.",
+      "explain": "Have students identify the intended choice. In the version with <i>but</i>, the rejected item comes first. In both versions <i>not</i> goes immediately before the rejected item.",
+      "examples": [
+        {
+          "text": "Take [the bus, not the train].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Take [not the train but the bus].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Put two destination cards on the board. Have students give directions both ways while keeping the destination the same."
+    },
+    "child": {
+      "hook": "Which bag should I grab?",
+      "explain": "You hear <i>Grab the blue bag, not the red one</i>. By the time you hear <i>blue bag</i> you already know which one to pick. The last bit warns you away from the other bag.",
+      "examples": [
+        {
+          "text": "Grab [the blue bag, not the red one].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Put two toys on the table. Give a friend a clue with <i>not</i> in the middle. Now swap the toys in your clue."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Corrective <i>X, not Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/corrective-x-not-y-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: Anchor:Clause[declarative | exclamative] + Tag:Clause[Head:VP[Head:V[auxiliary]]; Subject:NP[personal pronoun]; surface Auxiliary–Subject (+ not)] => Meaning:Question
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/tag-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -29,6 +29,7 @@
 
 ## Related constructions
 
+- Compare: Checking with final *eh* (`confirmational-eh-001`)
 - A kind of: Question (`question-001`): Tag Question inherits answer-set semantics and specializes it as an anchor-dependent, normally biased polar question
 - Interacts with: Clause (`clause-001`): Both Anchor and Tag satisfy (Subject +) Head:VP; their supplemented combination is not itself a Clause
 - Interacts with: Declarative Clause (`declarative-clause-001`): A declarative Clause is the default Anchor realization

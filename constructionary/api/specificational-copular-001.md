@@ -4,7 +4,7 @@
 - pattern: Clause[variable NP + be + value XP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/specificational-copular-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,11 +15,15 @@ Identifies a value for a description made salient by the other copular expressio
 
 ## Related constructions
 
+- Kinds of this: Restrictive specification with *all I did was …* (`all-cleft-001`)
 - Compare: Bare Role Construction (`bare-role-001`)
 - Compare: Nominal Tautology *X is X* (`nominal-tautology-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Pseudo-Cleft (`pseudo-cleft-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
+- Compare: Framing a claim with *the problem is that* or *the hope is that* (`the-noun-be-that-001`)
+- Compare: Labelling an action with *the goal is to* or *the trick is to* (`the-noun-be-to-action-001`)
+- Compare: Introducing a key consideration with *the thing is, …* (`the-thing-is-001`)
 
 ## Sources
 

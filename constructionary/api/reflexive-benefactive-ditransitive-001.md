@@ -4,7 +4,7 @@
 - pattern: Clause[Subject NPᵢ + V + reflexive indirect objectᵢ + direct object NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reflexive-benefactive-ditransitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents the subject’s action as securing goods or a resource for the subject.
 
 ## Related constructions
 
+- Compare: Personal dative with *me*, *her* and other pronouns (`personal-dative-001`)
 - Interacts with: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`): Its two postverbal NPs are indirect and direct object.
 - Compare: Direct-Object Reflexive Anaphor (`np-pron-reflexive-001`): Here the reflexive is indirect rather than direct object.
 

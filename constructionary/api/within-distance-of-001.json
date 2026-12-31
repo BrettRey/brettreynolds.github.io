@@ -1,0 +1,149 @@
+{
+  "id": "within-distance-of-001",
+  "name": "Distance limit with <i>within X of</i>",
+  "pattern": "<i>Within</i> + measure of distance + <i>of</i> + landmark NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/within-distance-of-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/within-distance-of-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/within-distance-of-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/within-distance-of-001/"
+  },
+  "entry": {
+    "id": "within-distance-of-001",
+    "name": "Distance limit with <i>within X of</i>",
+    "pattern": "<i>Within</i> + measure of distance + <i>of</i> + landmark NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Locates a place or a point reached no farther from a landmark than the stated distance.",
+        "details": "The measure supplies a limit. A house one block from a school can be <i>within two blocks of the school</i>. In <i>walked to within two blocks of the school</i>, the phrase locates the end of a walk. The distance walked may be much greater. The relevant route or distance metric depends on context.",
+        "examples": [
+          {
+            "form": "a new facility [within one mile of the main campus].",
+            "note": "The campus supplies the landmark.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/letters/icic/502C-L079.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the cable car will take you to [within two blocks of the church].",
+            "note": "The place reached is described by its distance from the church.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/California-WhatToDo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The shop is [within two blocks of the school].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "extent-measure-np-001",
+        "relationship": "related-to",
+        "notes": "A measure after <i>walk</i> can specify the distance covered. Here the measure limits the remaining separation."
+      },
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to",
+        "notes": "A place within the limit can serve as a goal, as in the cable car example."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Someone can travel ten blocks to within two blocks of a landmark. The two measures answer different questions.",
+        "evidence": "The location and destination uses are attested. The constructed walk tests the distinction between distance traversed and separation.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Within two blocks of the school",
+      "summary": "A distance can set a limit on where to look.",
+      "body": "Start at the school and walk one block. A shop there would fit the description. The speaker has given you a limit of two blocks and left the direction open.",
+      "examples": [
+        {
+          "text": "The shop is [within two blocks of the school].",
+          "from": "constructed"
+        },
+        {
+          "text": "The shop is [two blocks from the school].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A distance can set a limit on where to look.",
+      "explain": "Ask which description makes the distance a limit. In <i>walk to within two blocks of the school</i>, ask where the walk ends before asking how far the walker travelled.",
+      "examples": [
+        {
+          "text": "The shop is [within two blocks of the school].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The shop is [two blocks from the school].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a street with a school and shops at different distances. Find a shop that fits both descriptions and one that fits just the first."
+    },
+    "child": {
+      "hook": "How far could the shop be?",
+      "explain": "It might be only one block from the school. Two blocks is the limit for how far apart they are.",
+      "examples": [
+        {
+          "text": "The shop is [within two blocks of the school].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a school on a long street. Put a shop nearby and check whether it’s within two blocks."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Distance limit with <i>within X of</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/within-distance-of-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

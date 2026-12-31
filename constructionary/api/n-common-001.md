@@ -4,7 +4,7 @@
 - pattern: N[Type:Common]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/n-common-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Provides a nominal description usable with ordinary NP determination when the co
 - Kinds of this: Deadjectival Noun in *-ness* (`deadjectival-ness-noun-001`)
 - Compare: Denominator Numeral Construction (`denominator-numeral-001`)
 - Kinds of this: Deverbal Noun in *-er* (`deverbal-er-noun-001`)
+- Compare: Former roles with *ex-* (`former-role-ex-prefix-001`)
 - Compare: Letter-Case Specification Construction (`letter-case-specification-001`)
 - Compare: Magnitude Quantifier Construction (`magnitude-quantifier-001`)
 - Compare: Proper Noun (`n-proper-001`): Parallel noun category

@@ -4,7 +4,7 @@
 - pattern: negative imperative don’t + echoed expression + me
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/dont-quote-me-rebuke-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,23 @@ The echoed material occupies the position usually occupied by a verb. It can inc
 ## Projection
 
 The frame can echo a conjunction or form of address. The rebuke concerns speaking that way to the speaker.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Don’t “maybe” me!
+
+You can throw someone’s own words back at them.
+
+The first speaker says *maybe*. The next one grabs that very word and uses it to tell them to stop putting off the choice.
+
+### Teacher
+
+You can throw someone’s own words back at them.
+
+The echoed expression fills a position associated with a verb even when it has no ordinary verbal use there. The point is to reject the way the other person just spoke.
+
+### Child
+
+What happens when someone keeps saying *maybe*?
+
+The first speaker says *maybe*. The next one grabs that very word and uses it to tell them to stop putting off the choice.

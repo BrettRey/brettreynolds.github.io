@@ -4,7 +4,7 @@
 - pattern: clause with adjunct PP[for + measure NP of time]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-duration-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,10 +14,15 @@ Measures how long a state, process or maintained result holds.
 
 ## Related constructions
 
+- Compare: Continuous coverage with *around the clock* or *round the clock* (`around-the-clock-continuity-001`)
+- Compare: A long run with *for days on end* (`duration-on-end-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Completion in a Time Span (`in-duration-completion-001`): *Wrote for an hour* measures time spent writing. *Wrote the letter in an hour* measures elapsed time to completion.
+- Compare: Frequency with *once every two weeks* (`frequency-every-interval-001`)
+- Compare: Later periods with *years to come* (`periods-to-come-001`)
 - Compare: Temporal NP Adjunct (`temporal-np-adjunct-001`)
+- Compare: Duration per occasion with *for hours at a time* (`time-at-a-time-001`)
 
 ## Sources
 

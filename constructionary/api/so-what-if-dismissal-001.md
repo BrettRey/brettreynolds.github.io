@@ -4,7 +4,7 @@
 - pattern: standalone so what or so what + finite if clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-what-if-dismissal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -29,3 +29,23 @@ The if clause can restate something the speaker accepts as true. The version wit
 ## Projection
 
 A reply can defend the consideration’s relevance. The if clause can state the already accepted point whose significance is disputed.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: So what if it rains?
+
+A speaker can challenge someone to say why a fact matters.
+
+Someone thinks rain might spoil our walk. The boots are a clue that the speaker thinks we can go anyway.
+
+### Teacher
+
+A speaker can challenge someone to say why a fact matters.
+
+The shorter challenge *So what?* relies on context for the objection. The *if* clause can state it. Without *so* the question can simply invite planning.
+
+### Child
+
+Will a little rain stop us?
+
+Someone thinks rain might spoil our walk. The boots are a clue that the speaker thinks we can go anyway.

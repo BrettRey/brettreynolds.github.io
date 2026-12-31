@@ -1,0 +1,148 @@
+{
+  "id": "how-so-elaboration-001",
+  "name": "Follow-up <i>How so?</i>",
+  "pattern": "Standalone <i>how so?</i> picking up a preceding claim.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/how-so-elaboration-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/how-so-elaboration-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/how-so-elaboration-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/how-so-elaboration-001/"
+  },
+  "entry": {
+    "id": "how-so-elaboration-001",
+    "name": "Follow-up <i>How so?</i>",
+    "pattern": "Standalone <i>how so?</i> picking up a preceding claim.",
+    "type": "pragmatic",
+    "meanings": {
+      "1": {
+        "definition": "Invites someone to show in what respect a claim holds or what supports it.",
+        "details": "The topic need not be repeated. A detail, an example or a reason can supply the requested link. A writer can stage the exchange and go on to provide the explanation. The analysis leaves open how much additional structure, if any, to posit.",
+        "examples": [
+          {
+            "form": "According to the Journal , the real motivation for these stories is partisan. [How so?]",
+            "note": "The account continues by tracing links between an investor and political fundraising.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2320.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "R: Lived as a devil . L: [How so?] R: Evil did I dwell, lewd I did live .",
+            "note": "A literary dialogue built around palindromes. The reply expands the prior characterization.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL16_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "“The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "what-repair-001",
+        "relationship": "related-to",
+        "notes": "A request for repair can lead to repetition of a missed word. <i>How so?</i> invites development of the claim."
+      },
+      {
+        "id": "interrogative-sluicing-001",
+        "relationship": "related-to",
+        "notes": "Both can leave the earlier topic unexpressed. The presence of <i>so</i> and the request for elaboration motivate recording this wording separately."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A concrete example can satisfy the follow-up. A verbatim repeat of the original claim can leave the request outstanding.",
+        "evidence": "The OANC passages show a writer and a character supplying further material. The proposed contrast with repetition is a diagnostic to test.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "How so?",
+      "summary": "A short follow-up asks someone to explain a point.",
+      "body": "You heard the word <i>safer</i>. Now you want to know how the bag keeps you safe. The bright stripes help explain it. Someone asking <i>Which bag?</i> needs a different detail.",
+      "examples": [
+        {
+          "text": "“The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”",
+          "from": "entry"
+        },
+        {
+          "text": "“The new bag is safer.” “Sorry, which bag?”",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Invites someone to show in what respect a claim holds or what supports it.",
+      "explain": "Ask what information each listener already has. <i>How so?</i> invites elaboration of a claim. A writer can also pose the question and supply the explanation in the next sentence.",
+      "examples": [
+        {
+          "text": "“The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "“The new bag is safer.” “Sorry, which bag?”",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have a partner claim that a new design is better. Ask <i>How so?</i> Try a repeat of the claim and then a concrete improvement. Compare which moves the conversation on."
+    },
+    "child": {
+      "hook": "How can a bag be safer?",
+      "explain": "Your friend says a bag is safer. Ask <i>How so?</i> to hear what makes it safer.",
+      "examples": [
+        {
+          "text": "“The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”",
+          "from": "entry"
+        }
+      ],
+      "play": "Name a toy you think is special. Ask a friend to say <i>How so?</i> and show them one special feature."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Follow-up <i>How so?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/how-so-elaboration-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

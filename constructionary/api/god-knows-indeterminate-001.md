@@ -4,7 +4,7 @@
 - pattern: fixed authority expression + knows + indeterminate XP, including inside an argument or modifier
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/god-knows-indeterminate-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 

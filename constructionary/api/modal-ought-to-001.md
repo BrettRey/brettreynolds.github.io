@@ -4,7 +4,7 @@
 - pattern: ought + to-infinitival
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-ought-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,23 @@ Ought shares auxiliary properties with modals. It takes a to-infinitival in the 
 ## Projection
 
 The complement begins with to in the two readings shown. The second example concerns a prediction about a parcel, where advice to the subject is unavailable.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: You ought to be there by noon
+
+The same words can give advice or make a prediction.
+
+Look at how fast you’re going. Noon is a good guess for when you’ll get there. A coach could also say what you ought to do to be ready.
+
+### Teacher
+
+The same words can give advice or make a prediction.
+
+The modal auxiliary *ought* takes a to-infinitival. A travel calculation supports an expectation. A suggestion about lunch supports advice. Neither use guarantees compliance or arrival.
+
+### Child
+
+When will you get there?
+
+Look at how fast you’re going. Noon is a good guess for when you’ll get there. A coach could also say what you ought to do to be ready.

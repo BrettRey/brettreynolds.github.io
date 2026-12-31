@@ -4,7 +4,7 @@
 - pattern: Possibility modal + as well + plain-form VP, with a possible as-comparative complement.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-as-well-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ Would rather ranks one alternative above another. The as well frame can support 
 
 - Compare: Preference *would rather* (`preference-would-rather-001`): Would rather ranks one alternative above another. The as well frame can support acting when neither alternative offers a clear advantage.
 - Compare: Deliberative *why not* with a Plain-Form Predicate (`why-not-proposal-001`): Both can suggest an action. May or might as well can also comment on the equivalence of two outcomes.
+- Compare: A distinct possibility with *may well*, *might well* and *could well* (`modal-well-possibility-001`)
+- Compare: Preference with *would just as soon* (`preference-would-as-soon-001`)
 
 ## Sources
 
@@ -28,3 +30,23 @@ Would rather ranks one alternative above another. The as well frame can support 
 ## Projection
 
 In deliberation the extra as well presents the option as at least as worthwhile as a salient alternative. A salient comparison can also be stated explicitly.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: We might as well walk
+
+One choice looks at least as good as the alternative.
+
+Waiting won’t save us any time. Walking looks like a reasonable choice, even if we don’t much feel like walking.
+
+### Teacher
+
+One choice looks at least as good as the alternative.
+
+In *may as well* and *might as well* the following verb has plain form. The alternative can remain implicit. *Would rather* expresses a preference that the first speaker need not feel.
+
+### Child
+
+Walk or wait?
+
+Waiting won’t save us any time. Walking looks like a reasonable choice, even if we don’t much feel like walking.

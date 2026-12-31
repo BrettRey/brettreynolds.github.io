@@ -4,7 +4,7 @@
 - pattern: (now) that’s what I call + predicative expression
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/thats-what-i-call-assessment-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The formula can express approval, disapproval, or irony. Literal naming uses of 
 ## Projection
 
 The adjective or nominal supplies the assessment. The reaction can treat the salient example as exceptional within that description.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Now that’s what I call a welcome!
+
+A speaker singles out a particularly good example of a description.
+
+The music and cake make this welcome stand out. The speaker thinks the word fits perfectly.
+
+### Teacher
+
+A speaker singles out a particularly good example of a description.
+
+The assessment supplies a characterization after *call*. The contrast can simply report a name mentioned earlier. A negative label such as *a mess* works in an assessment too.
+
+### Child
+
+What would make a great welcome?
+
+The music and cake make this welcome stand out. The speaker thinks the word fits perfectly.

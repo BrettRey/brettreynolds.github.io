@@ -1,0 +1,160 @@
+{
+  "id": "pardon-repair-001",
+  "name": "Requesting a repeat with <i>Pardon me?</i> or <i>I’m sorry?</i>",
+  "pattern": "prior turn + standalone <i>pardon me</i>, <i>I beg your pardon</i> or <i>I’m sorry</i> + possible redo",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/pardon-repair-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/pardon-repair-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/pardon-repair-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/pardon-repair-001/"
+  },
+  "entry": {
+    "id": "pardon-repair-001",
+    "name": "Requesting a repeat with <i>Pardon me?</i> or <i>I’m sorry?</i>",
+    "pattern": "prior turn + standalone <i>pardon me</i>, <i>I beg your pardon</i> or <i>I’m sorry</i> + possible redo",
+    "type": "pragmatic",
+    "meanings": {
+      "1": {
+        "definition": "Uses an expression also familiar from apologies to invite another speaker to say something again.",
+        "details": "The listener need not identify which words caused difficulty. The next turn can repeat the entire question or put a point another way. The same expressions can serve as apologies, and <i>I beg your pardon</i> can convey indignation. A transcript alone may leave the force uncertain.",
+        "examples": [
+          {
+            "form": "have y'all been able to do much as a family these days [pardon me] have y'all been able to do much as a as a full family these days all of you",
+            "note": "Switchboard t6 (B). A asks about family activities in t5 and makes the scope more explicit in t7.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/20/sw2035-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "did i reach the Dallas area [i beg your pardon] did i reach the Dallas area",
+            "note": "Switchboard t6 (B). A asks the same question in t5 and t7.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/21/sw2160-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "i'm from Maine originally [i'm sorry] i said i'm from Maine originally",
+            "note": "Switchboard t24 (B). A repeats part of t23 with an explicit <i>I said</i> in t25.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/24/sw2463-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "“Meet us by the fountain.” “[Pardon me?]” “By the fountain.”",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "what-repair-001",
+        "relationship": "related-to",
+        "notes": "Both leave the source of trouble open. These expressions have independent uses in apologizing."
+      },
+      {
+        "id": "what-do-you-mean-clarification-001",
+        "relationship": "related-to",
+        "notes": "A request for the sense of a phrase can call for more than another hearing."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A listener can use apology wording without taking responsibility for any harm. A repeat of the preceding turn can satisfy the request.",
+        "evidence": "After each expression the original speaker repeats or expands the earlier wording. This supports a shared use but does not settle whether all variants belong in one entry.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Pardon me?",
+      "summary": "An expression you use to apologize can also ask someone to say something again.",
+      "body": "Listen to what comes next. If the other person repeats the meeting place, they’ve taken your words as a request to hear it again. If they say <i>That’s OK</i>, they may be accepting an apology.",
+      "examples": [
+        {
+          "text": "“Meet us by the fountain.” “[Pardon me?]” “By the fountain.”",
+          "from": "entry"
+        },
+        {
+          "text": "“You stepped on my foot.” “I’m sorry.” “That’s OK.”",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Uses an expression also familiar from apologies to invite another speaker to say something again.",
+      "explain": "Try <i>I’m sorry?</i> in the meeting example too. The next speaker’s response is evidence for how the words were understood. The words alone can leave room for doubt.",
+      "examples": [
+        {
+          "text": "“Meet us by the fountain.” “[Pardon me?]” “By the fountain.”",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "“You stepped on my foot.” “I’m sorry.” “That’s OK.”",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Read the exchanges aloud with <i>I’m sorry</i> in each. Ask a partner to supply the next line and explain the choice."
+    },
+    "child": {
+      "hook": "Did you catch the meeting place?",
+      "explain": "If you missed the place, say <i>Pardon me?</i> Your friend can say the place again.",
+      "examples": [
+        {
+          "text": "“Meet us by the fountain.” “[Pardon me?]” “By the fountain.”",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend a bus goes past as your friend tells you where to meet. Ask to hear the place again."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Requesting a repeat with <i>Pardon me?</i> or <i>I’m sorry?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/pardon-repair-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

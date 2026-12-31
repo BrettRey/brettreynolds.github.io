@@ -4,7 +4,7 @@
 - pattern: as + gradable expression + as-phrase/clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/equative-as-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,11 +15,17 @@ Compares a degree with a standard without asserting a greater degree in the posi
 ## Related constructions
 
 - Compare: Scale Limit with *as X as it gets* (`as-adjective-as-it-gets-001`)
+- Compare: Working within limits with *as best one can* (`as-best-one-can-001`)
+- Compare: Practical equivalence with *as good as* (`as-good-as-practical-001`)
+- Compare: Appearance and comparison with *as if* or *as though* (`as-if-as-though-comparison-001`)
+- Compare: High and low figures with *as many as* and *as few as* (`as-many-as-number-001`)
+- Compare: Addition with *X as well as Y* (`as-well-as-addition-001`)
 - Kinds of this: Multiplicative Measure Comparison (`comparative-factor-001`)
 - Compare: Degree (`degree-001`)
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Reduced *than* Comparative Clause (`than-reduced-clause-001`)
 - Compare: Gradation (`gradation-001`)
+- Compare: Intensifying similes such as *cute as a button* (`intensifying-as-simile-001`)
 - Compare: Limiting *as far as* / *so far as* (`limiting-as-far-as-001`)
 - Compare: Identity Comparison with *same … as* (`same-as-comparison-001`)
 

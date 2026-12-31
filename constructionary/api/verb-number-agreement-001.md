@@ -4,7 +4,7 @@
 - pattern: Subject NP[singular/plural] + finite verb agreeing in number
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/verb-number-agreement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ Finite verb inflects to match the grammatical number of the subject NP
 - Interacts with: Clause (`clause-001`)
 - Kinds of this: Notional Agreement with a Collective NP (`collective-agreement-001`)
 - Compare: Grammatical Number (`grammatical-number-001`)
+- Compare: Singular *many a* (`many-a-distributive-001`)
 - Interacts with: Plural Common Noun (`n-common-pl-001`)
 - Interacts with: Singular Noun (`n-sg-001`)
 - Kinds of this: Agreement through a Number-Transparent Nominal (`number-transparent-agreement-001`)

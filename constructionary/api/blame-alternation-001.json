@@ -1,0 +1,165 @@
+{
+  "id": "blame-alternation-001",
+  "name": "Assigning blame with <i>blame X on Y</i> and <i>blame Y for X</i>",
+  "pattern": "VP[blame + Od:NP denoting outcome + PP[on + NP denoting attributed cause]] or VP[blame + Od:NP denoting attributed cause + PP[for + expression denoting outcome or conduct]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/blame-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/blame-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/blame-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/blame-alternation-001/"
+  },
+  "entry": {
+    "id": "blame-alternation-001",
+    "name": "Assigning blame with <i>blame X on Y</i> and <i>blame Y for X</i>",
+    "pattern": "VP[blame + Od:NP denoting outcome + PP[on + NP denoting attributed cause]] or VP[blame + Od:NP denoting attributed cause + PP[for + expression denoting outcome or conduct]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Assigns responsibility by making either the outcome or the alleged cause the object of <i>blame</i>.",
+        "details": "The subject makes the attribution. The construction leaves open whether that attribution is correct. In the <i>for</i> version the expression after the preposition can be a gerund-participial clause specifying conduct. The alternation proposed here concerns comparable nominal pairs. A speaker can also use <i>blame</i> playfully to account for a welcome outcome.",
+        "examples": [
+          {
+            "form": "[Blame the good manners on Christmas spirit].",
+            "note": "An apparently favourable outcome is attributed to a cause.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/28/ArticleIP_1665.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Many promoters [blame general Y2K dread for the sluggish sales].",
+            "note": "The cause proposed by the promoters is object.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/19/Article247_4252.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Then she [blamed the customer for misunderstanding what he heard].",
+            "note": "The customer is also the one alleged to have misunderstood.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_28117.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [blamed the delay on the fog].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We [blamed the fog for the delay].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "prepositional-verb-frame-001",
+        "relationship": "related-to",
+        "notes": "Changing the preposition goes together with a change in what the object identifies."
+      },
+      {
+        "id": "owe-attribution-to-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>owe our success to the weather</i>. Both can assign a causal role to a circumstance."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In a pair with the same judge and the same two nominal participants, switching between <i>on</i> and <i>for</i> and exchanging the NPs can preserve the direction of the attribution.",
+        "evidence": "OANC supplies both frames and a clausal example with <i>for</i>. Only the constructed pair controls the lexical content of both NPs.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Blame the delay on the fog",
+      "summary": "The problem and its possible cause can trade places.",
+      "body": "The delay is what went wrong. We think the fog caused it. You can hear either one first. Listen for <i>on</i> before the cause or <i>for</i> before the problem. We could still be mistaken about the fog.",
+      "examples": [
+        {
+          "text": "We [blamed the delay on the fog].",
+          "from": "entry"
+        },
+        {
+          "text": "We [blamed the fog for the delay].",
+          "from": "entry"
+        }
+      ],
+      "try": "Keep the two versions side by side and replace the fog with a broken signal. Which other words need to move?"
+    },
+    "teacher": {
+      "summary": "Change the object while keeping the same accusation.",
+      "explain": "In the <i>on</i> pattern the outcome is object. In the <i>for</i> pattern the attributed cause is object. A clause after <i>for</i> can also identify conduct, as in <i>blamed Pat for leaving early</i>. Avoid assuming that every clause has a direct counterpart with <i>on</i>.",
+      "examples": [
+        {
+          "text": "We [blamed the delay on the fog].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We [blamed the fog for the delay].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give students an outcome and two possible causes. Have each defend one account, then restate the other student’s account using the opposite frame."
+    },
+    "child": {
+      "hook": "Was the fog to blame?",
+      "explain": "We were late. We think the fog slowed us down. Both ways of saying it point to the fog.",
+      "examples": [
+        {
+          "text": "We [blamed the delay on the fog].",
+          "from": "entry"
+        }
+      ],
+      "play": "Think of a muddy floor and a pair of wet boots. Blame the mess on the boots. Now start with <i>I blame the boots</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Assigning blame with <i>blame X on Y</i> and <i>blame Y for X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/blame-alternation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

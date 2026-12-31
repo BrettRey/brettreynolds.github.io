@@ -4,7 +4,7 @@
 - pattern: A coordinator joins word-parts within a larger lexical formation, with material expressed once applying to both coordinates
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/word-part-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,8 @@ The coordinates need not be whole words. In *five- or six-armed*, the numeral al
 
 ## Related constructions
 
+- Compare: Expressive insertion in *abso-blooming-lutely* (`expletive-insertion-001`)
+- Compare: Support and opposition with *pro-* and *anti-* (`stance-pro-anti-prefix-001`)
 - Compare: Coordination (`coordination-001`): Both involve coordinates and a coordinator. This entry concerns the restricted coordination of word-parts, whereas the general entry chiefly describes syntactic coordination of words or larger constituents.
 - Compare: Numerative Addition Coordination (with *and*) (`numerative-addition-coordination-001`): Both involve numerals and coordination in some cases. A *five- or six-armed* description presents alternatives, not addition within a complex numeral.
 - Compare: Iterative *re-* on a Verb (`re-iterative-prefix-001`): A prefix participates in a word-formation pattern. Word-part coordination can coordinate some prefixes, but this does not establish that every prefix, including *re-*, coordinates freely.
@@ -36,3 +38,23 @@ The coordinates need not be whole words. In *five- or six-armed*, the numeral al
 ## Projection
 
 Recognizing a licensed word-part coordination permits shared material to be interpreted with each coordinate, while the coordinator determines whether the contributions are alternatives or additions. The construction does not predict unrestricted coordination of arbitrary affixes or bases.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: A five- or six-sided shape
+
+Two descriptions can share the same ending.
+
+You can draw a shape with five sides or one with six sides. Say *sided* just once and it still goes with both numbers.
+
+### Teacher
+
+Two descriptions can share the same ending.
+
+The coordination can join parts of words. Expand both alternatives to recover the shared material. The hanging hyphen in writing has no sound of its own. This pattern has limits on which parts can combine.
+
+### Child
+
+How many sides will you draw?
+
+You can draw a shape with five sides or one with six sides. Say *sided* just once and it still goes with both numbers.

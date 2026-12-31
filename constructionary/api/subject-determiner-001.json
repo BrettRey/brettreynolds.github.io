@@ -1,7 +1,7 @@
 {
   "id": "subject-determiner-001",
-  "name": "Subject-determiner (Genitive NP)",
-  "pattern": "NP[genitive] + N",
+  "name": "Subject-determiner of an event noun (subject reading)",
+  "pattern": "NP[genitive] + nominal[event noun as head]",
   "urls": {
     "curious": "https://brettreynolds.ca/constructionary/subject-determiner-001/",
     "teacher": "https://brettreynolds.ca/constructionary/teacher/subject-determiner-001/",
@@ -9,12 +9,12 @@
   },
   "entry": {
     "id": "subject-determiner-001",
-    "name": "Subject-determiner (Genitive NP)",
-    "pattern": "NP[genitive] + N",
+    "name": "Subject-determiner of an event noun (subject reading)",
+    "pattern": "NP[genitive] + nominal[event noun as head]",
     "type": "syntactic",
     "meanings": {
       "1": {
-        "definition": "Genitive NP realizes determiner function with a subject-like semantic relation to the head nominal",
+        "definition": "The subject-determiner identifies the participant that would be subject of the corresponding verb.",
         "examples": [
           {
             "form": "Brett's use of the microphone",
@@ -30,11 +30,11 @@
     "constraints": [
       {
         "type": "syntactic",
-        "description": "Genitive NP occupies the determiner position in NP structure."
+        "description": "A genitive NP functions as subject-determiner of the larger NP. CGEL uses the same syntactic label for <i>my</i> in <i>my tie</i>."
       },
       {
         "type": "semantic",
-        "description": "Genitive NP stands in a subject-like relation to the head noun (e.g., agent/experiencer of a nominalized predicate), not mere possession."
+        "description": "In the reading illustrated here, the event noun and its verb assign the same role to the participant identified by the genitive."
       }
     ],
     "formRefs": [
@@ -60,7 +60,7 @@
     "grounds": [
       {
         "source": "cgel-2002",
-        "locator": "Ch. 5 §§16.5.1–16.5.3",
+        "locator": "Ch. 5 §4 [3ii], §16.5.2 [54–55]",
         "relation": "discusses",
         "bears-on": "projection"
       }
@@ -77,7 +77,7 @@
   "editions": {
     "curious": {
       "title": "A genitive that acts like a subject",
-      "summary": "Sometimes the word with <i>'s</i> before a noun tells you who did the action the noun names, not who owns something.",
+      "summary": "In <i>the committee's approval</i>, the words <i>the committee's</i> tell you who approved.",
       "body": "In <i>the committee's approval of the plan</i>, the committee is the one who approved. The noun <i>approval</i> names an action, and the committee plays the part a subject would play in the matching sentence, <i>the committee approved the plan</i>.\n\nCompare <i>the committee's photograph</i>. There the link can be ownership or some other relation. So the <i>'s</i> form alone doesn't tell you the committee is the doer; it depends on the noun.\n\nThis dictionary marks the analysis as provisional.",
       "examples": [
         {
@@ -92,9 +92,9 @@
       "try": "Turn <i>the committee's approval of the plan</i> into a sentence with a verb. Who is the subject? Now do the same with <i>the committee's photograph</i>. What changes?"
     },
     "teacher": {
-      "summary": "Explains genitives that match a verb's subject, as in <i>the committee's approval</i>, against ordinary genitives that show ownership.",
-      "explain": "The pattern is a genitive NP in determiner function whose relation to the head noun resembles that of a subject. In <i>Brett's use of the microphone</i> and <i>the committee's approval of the plan</i>, the genitive corresponds to the notional subject of the event noun's verb, an agent or experiencer. This is not mere possession. In <i>the committee's photograph</i>, an ownership or other relation remains possible, so genitive position alone does not license an agent interpretation. The distinction is argument-realizing versus the wider range of ordinary genitive relations. This dictionary marks the analysis as provisional.",
-      "terms": "Sometimes called a subjective genitive. CGEL: genitive NP in determiner function. Avoid possessive as a label, since ownership is only one possible relation.",
+      "summary": "A genitive with an event noun can identify the subject of the corresponding verb, as in <i>the committee's approval</i>.",
+      "explain": "In <i>Brett's use of the microphone</i>, Brett used the microphone. In <i>the committee's approval of the plan</i>, the committee approved the plan. Each genitive functions as subject-determiner and identifies who performed the action. In <i>the committee's photograph</i>, the genitive has the same syntactic function. The committee might own the photograph.",
+      "terms": "CGEL uses <i>subject-determiner</i> for the syntactic function of the genitive NP, including <i>my</i> in <i>my tie</i>. <i>Subjective genitive</i> is a traditional term for the reading illustrated by <i>the committee's approval of the plan</i>.",
       "examples": [
         {
           "text": "[Brett's use] of the microphone",
@@ -143,10 +143,10 @@
     }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"Subject-determiner (Genitive NP).\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/subject-determiner-001/ (snapshot 2026-12-15, a7c319e).",
+  "cite": "Reynolds, Brett, ed. 2026. \"Subject-determiner of an event noun (subject reading).\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/subject-determiner-001/ (snapshot 2026-12-31, d87b581).",
   "snapshot": {
-    "date": "2026-12-15",
-    "commit": "a7c319e",
+    "date": "2026-12-31",
+    "commit": "d87b581",
     "dirty_data": false
   }
 }

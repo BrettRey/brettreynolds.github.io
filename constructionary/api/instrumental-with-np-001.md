@@ -4,7 +4,7 @@
 - pattern: PP[with + instrument NP] as an adjunct
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/instrumental-with-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ Identifies an object that mediates or enables an action.
 
 ## Related constructions
 
+- Compare: Grasping Someone *by the Hand* (`grasp-person-by-body-part-001`)
+- Compare: Joint operation with *in conjunction with* (`in-conjunction-with-joint-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Means *by* with a Gerund-Participial (`means-by-gerund-001`)
 - Compare: Locative Location-Object Frame (`locative-location-variant-001`)

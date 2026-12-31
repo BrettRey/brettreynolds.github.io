@@ -1,0 +1,153 @@
+{
+  "id": "many-a-distributive-001",
+  "name": "Singular <i>many a</i>",
+  "pattern": "NP[<i>many</i> + <i>a</i> or <i>an</i> + singular count nominal]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/many-a-distributive-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/many-a-distributive-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/many-a-distributive-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/many-a-distributive-001/"
+  },
+  "entry": {
+    "id": "many-a-distributive-001",
+    "name": "Singular <i>many a</i>",
+    "pattern": "NP[<i>many</i> + <i>a</i> or <i>an</i> + singular count nominal]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a large number of instances by applying a description to them individually.",
+        "details": "The noun and agreement can be singular even though the speaker is talking about numerous cases. Provisionally, the determinative <i>many</i> functions as a predeterminer modifier, preceding the article in determiner function. The singular syntax is visible independently of that analysis.",
+        "examples": [
+          {
+            "form": "[many a skeptic] has emerged an addict.",
+            "note": "Singular <i>has</i> with a noun denoting an individual.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhatToJapan.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Many an issue] frets its hour on the inaugural stage",
+            "note": "The article is <i>an</i> before <i>issue</i>. The verb is singular.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/37/ArticleIP_2556.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Many a player] has tried that shot.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "[Many players] have tried that shot.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "what-np-exclamative-001",
+        "relationship": "related-to",
+        "notes": "The exclamative <i>what a surprise</i> also puts a determinative before the article. Here the contribution is quantificational."
+      },
+      {
+        "id": "verb-number-agreement-001",
+        "relationship": "related-to",
+        "notes": "Compare the plural agreement of <i>many players have</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a new count noun, expect a singular verb in the <i>many a</i> frame alongside plural agreement after simple <i>many</i>.",
+        "evidence": "Both attestations show singular agreement. The contrast with plural determination is constructed. The distributive interpretation is a working analysis.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Many a player has tried",
+      "summary": "You can talk about a crowd of people one person at a time.",
+      "body": "Imagine the players stepping up for a turn. One way to hear <i>many a player</i> is to think of the players one by one. Watch what happens to <i>player</i> and <i>has</i> when you take out the article.",
+      "examples": [
+        {
+          "text": "[Many a player] has tried that shot.",
+          "from": "entry"
+        },
+        {
+          "text": "[Many players] have tried that shot.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "On the proposed reading, a description applies individually to a large number of instances.",
+      "explain": "In the first version, <i>many</i> comes before the article and the noun is singular. The subject takes <i>has</i>. In the second, <i>many</i> directly precedes a plural noun and the subject takes <i>have</i>. Both describe numerous attempts by different players.",
+      "examples": [
+        {
+          "text": "[Many a player] has tried that shot.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[Many players] have tried that shot.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Switch between <i>many an actor</i> and <i>many actors</i> before a description beginning with a form of <i>be</i>. Ask students to underline everything they change."
+    },
+    "child": {
+      "hook": "How many players took a turn?",
+      "explain": "Picture a line of players. Each one tries the shot. Even with just one <i>player</i> in the words <i>many a player</i>, you’re talking about a whole line of them.",
+      "examples": [
+        {
+          "text": "[Many a player] has tried that shot.",
+          "from": "entry"
+        }
+      ],
+      "play": "Start with <i>Many a player has tried</i>. Now begin again with <i>Many players</i> and listen for the next word."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Singular <i>many a</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/many-a-distributive-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

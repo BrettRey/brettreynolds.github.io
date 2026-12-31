@@ -4,7 +4,7 @@
 - pattern: adjunct[what + (intervening material) + with + NP, non-finite or verbless predication, or coordination]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-with-circumstantial-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ Presents one or more circumstances as explaining the main situation.
 - Compare: Absolute Supplement (`absolute-supplement-001`)
 - Compare: *with* Plus an Absolute Predication (`absolute-with-predication-001`)
 - See also: Indeterminate Word (`indeterminate-word-001`)
+- Compare: Asking for the full list with *what all*, *who all* and *where all* (`interrogative-all-001`)
 - Compare: Incongruity *what is X doing Y?* (`incongruity-whats-doing-001`): Felser and Britain compare reason-oriented *what* in *what with* with non-argumental *what* in *what is X doing Y?*; the latter asks for an explanation, while the adjunct supplies circumstances. Their shared-operator analysis is a proposal, not a category assignment adopted here.
 - Compare: Exclamative Clause (`exclamative-clause-001`): Felser and Britain compare factivity and speaker evaluation in *what with* absolutes with exclamative clauses. This dictionary treats *what* as a determinative in both uses, while their syntactic functions differ; the precise function in the adjunct remains open.
 - Compare: Phrasal Exclamation with *what* (`what-np-exclamative-001`): A phrasal *what* exclamation expresses evaluation, while the adjunct presents explanatory circumstances; this comparison does not establish identical syntax or category.

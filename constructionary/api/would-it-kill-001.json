@@ -3,6 +3,8 @@
   "name": "<i>Would it kill X to Y?</i> Reproach",
   "pattern": "would + dummy it + kill + object NP + to-infinitival clause",
   "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/would-it-kill-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/would-it-kill-001/",
     "linguist": "https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/"
   },
   "entry": {
@@ -75,18 +77,63 @@
       }
     }
   },
+  "editions": {
+    "curious": {
+      "title": "Would it kill you to help?",
+      "summary": "A sharp question can tell someone they ought to make an effort.",
+      "body": "Someone has both hands full. They think holding the door would be easy for you and they’re annoyed you haven’t done it.",
+      "examples": [
+        {
+          "text": "[Would it kill you to hold the door?]",
+          "from": "constructed"
+        },
+        {
+          "text": "[Would you hold the door?]",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A sharp question can tell someone they ought to make an effort.",
+      "explain": "The first question combines pressure to act with reproach. Dummy <i>it</i> precedes <i>kill</i> and the to-infinitival names the action. The contrast can make the same request without that accusation.",
+      "examples": [
+        {
+          "text": "[Would it kill you to hold the door?]",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[Would you hold the door?]",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Ask students to rewrite the complaint for a stranger who may have missed the cue. Discuss the change in tone."
+    }
+  },
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
     "depth": "entry",
     "review": "not recorded",
-    "editions": "not written"
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"<i>Would it kill X to Y?</i> Reproach.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/ (snapshot 2026-12-15, a7c319e).",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>Would it kill X to Y?</i> Reproach.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/ (snapshot 2026-12-31, d87b581).",
   "snapshot": {
-    "date": "2026-12-15",
-    "commit": "a7c319e",
+    "date": "2026-12-31",
+    "commit": "d87b581",
     "dirty_data": false
   }
 }

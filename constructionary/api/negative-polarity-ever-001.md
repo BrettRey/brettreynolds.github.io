@@ -4,7 +4,7 @@
 - pattern: temporal ever in a licensing environment
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-polarity-ever-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Ranges over occasions or times, especially under negation or questioning.
 - Interacts with: Experiential Perfect (`experiential-perfect-001`)
 - Compare: Postverbal Durational *long* (`durational-long-001`)
 - Compare: Adverbial Negation with *never* (`never-adv-negation-001`): *Have you ever seen it?* licenses *ever* in a question and supplies no negative assertion. *Jo never saw it* has negation within the temporal adverb.
+- Compare: Polarity-sensitive *at all* (`polarity-at-all-001`)
 
 ## Sources
 

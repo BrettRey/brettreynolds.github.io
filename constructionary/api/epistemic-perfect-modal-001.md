@@ -4,7 +4,7 @@
 - pattern: VP[epistemic modal + have + past participle]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/epistemic-perfect-modal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Assesses an earlier situation from a later point of view.
 - A kind of: Central Modal with a Plain-Form Complement (`modal-plain-complement-001`)
 - Contains: Perfect *have* + V-en (`perfect-have-001`): Perfect *have* locates the assessed event before the reference time.
 - Compare: Speech-Act or Evidential *because* (`evidential-because-001`)
+- Compare: Retrospective *need not have* (`need-not-have-perfect-001`)
 
 ## Sources
 

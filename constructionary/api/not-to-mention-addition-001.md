@@ -4,7 +4,7 @@
 - pattern: Not to mention followed by added material, including an NP or gerund-participial clause in the checked examples.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-to-mention-addition-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,8 +17,10 @@ The added item can belong to a different syntactic category from the earlier one
 
 ## Related constructions
 
+- Compare: Extending a point with *for that matter* (`for-that-matter-extension-001`)
 - Compare: *X, let alone Y* (`let-alone-001`): The two expressions can add an argument on a scale. The documented not to mention pattern can introduce unlike categories and appear initially.
 - Compare: Additive *What's more* (`whats-more-001`)
+- Compare: Extending a list with *you name it* (`you-name-it-list-001`)
 
 ## Sources
 
@@ -28,3 +30,23 @@ The added item can belong to a different syntactic category from the earlier one
 ## Projection
 
 The expression can append unlike material or introduce a separate consideration before the clause. The further consideration supports the line of argument already in play.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Not to mention the cost
+
+You can add another reason to strengthen your case.
+
+We already have a reason to stay home. Then the speaker brings up money too. Both time and money count in the decision.
+
+### Teacher
+
+You can add another reason to strengthen your case.
+
+The expression adds a consideration. The added item can be a noun phrase or a gerund-participial clause. In *She asked me not to mention the cost* the request really is to keep quiet.
+
+### Child
+
+What else makes the trip hard?
+
+We already have a reason to stay home. Then the speaker brings up money too. Both time and money count in the decision.

@@ -4,7 +4,7 @@
 - pattern: D[cardinal + -odd]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/approximate-odd-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ CGEL classes this as approximation by affixation. The result is treated here as 
 
 ## Related constructions
 
+- Compare: Age estimate with numeral + *-ish* (`age-estimate-ish-001`)
 - Compare: Approximative *or so* (`or-so-approximative-001`): Approximation by coordination (*thirty or so*).
 - Compare: Cardinal Determinative (`cardinal-determinative-001`)
 

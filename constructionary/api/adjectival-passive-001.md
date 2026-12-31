@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + be/seem/remain + AdjP[past-participial base]]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjectival-passive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,9 @@ Predicates a state or property through an adjective with passive-like morphology
 
 - A kind of: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`): *The door remained locked* supports an adjective analysis. *The door was locked by security at noon* permits the verbal passive analysis with an event time and a *by*-phrase.
+- Compare: Completion with *be done* or *be finished* + NP (`be-done-np-001`)
+- Compare: Shape with *-shaped* (`outline-shaped-adjective-001`)
+- Compare: Compound Adjective with a Noun and a Passive Past Participle (`past-participle-compound-adjective-001`)
 
 ## Sources
 

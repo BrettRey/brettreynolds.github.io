@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + PP with lexically selected P]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/prepositional-verb-frame-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,11 +14,17 @@ Links a verbal argument through a preposition selected by the lexical sense.
 
 ## Related constructions
 
+- Compare: Basis with *base* or *build X on Y* (`base-work-on-001`)
+- Compare: Assigning blame with *blame X on Y* and *blame Y for X* (`blame-alternation-001`)
 - Compare: Targeting with *come for* (`come-for-target-001`)
+- Compare: Loss with *deprive*, *rob* or *strip X of Y* (`deprivation-of-001`)
+- Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`)
+- Compare: Monitoring and looking out with *keep an eye on* or *keep an eye out for* (`keep-eye-watch-001`)
 - Compare: Preposition Fronting in a Relative (`preposition-pied-piping-001`)
 - Compare: Prepositional Passive (`prepositional-passive-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Prepositional Verb-Particle-Object Construction (`verb-particle-object-001`): Compare *relied on Jo* with *picked the book up*. Jo is the object of selected *on*. The book is an object of the verb and can precede the particle *up*.
+- Compare: Prevention with *keep* or *prevent X from doing Y* (`prevent-from-ing-001`)
 
 ## Sources
 

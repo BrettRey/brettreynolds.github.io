@@ -1,0 +1,153 @@
+{
+  "id": "by-means-of-method-001",
+  "name": "Instrument or method with <i>by means of X</i>",
+  "pattern": "<i>By means of</i> + expression naming an instrument or procedure, in a phrase specifying how something is done.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/by-means-of-method-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/by-means-of-method-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/by-means-of-method-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/by-means-of-method-001/"
+  },
+  "entry": {
+    "id": "by-means-of-method-001",
+    "name": "Instrument or method with <i>by means of X</i>",
+    "pattern": "<i>By means of</i> + expression naming an instrument or procedure, in a phrase specifying how something is done.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a resource or procedure as the means used to achieve a result.",
+        "details": "The sequence <i>by means of</i> allows the following NP to name a tool directly. Compare <i>by lifting the lid</i>, where the following clause names an action. An NP naming a procedure can also follow <i>by means of</i>. With a passive, the phrase can specify the method while leaving the person who acted unexpressed. Whether the sequence forms a single preposition is open.",
+        "examples": [
+          {
+            "form": "The Furby can even communicate with and \"teach\" other Furbys tricks and songs [by means of infrared signals similar to the ones in a TV remote control device].",
+            "note": "The writer describes how toys communicate and teach tricks.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/8/Article247_923.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Empirical R:S is compared to neutral R:S [by means of a two-sided test of the binomial distribution].",
+            "note": "The test supplies the procedure in a passive clause.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/biomed/1471-2105-2-1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The bell was rung [by means of a long rope].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The bell was rung [by a visitor].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "means-by-gerund-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>by using a pulley</i> with <i>by means of a pulley</i>. The instrument can follow the longer expression directly."
+      },
+      {
+        "id": "by-no-means-001",
+        "relationship": "related-to",
+        "notes": "The denial in <i>by no means simple</i> contrasts with a specification of method."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A passive clause can specify a person in a plain <i>by</i> phrase or an instrument after <i>by means of</i>. The latter alone need identify no agent.",
+        "evidence": "OANC supplies a device-mediated action and a procedure in a passive. The alternative passive with a human agent is a constructed comparison.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "By means of a rope",
+      "summary": "You can say how the bell rang without saying who rang it.",
+      "body": "The rope explains how someone could ring a bell high up in a tower. The visitor tells us who did it. Both pieces of information could be true of the very same ring.",
+      "examples": [
+        {
+          "text": "The bell was rung [by means of a long rope].",
+          "from": "entry"
+        },
+        {
+          "text": "The bell was rung [by a visitor].",
+          "from": "entry"
+        }
+      ],
+      "try": "Change the rope example to <i>by pulling a long rope</i>. Which version names the action?"
+    },
+    "teacher": {
+      "summary": "Distinguish an instrument from the person who acts.",
+      "explain": "The longer expression can introduce a tool directly. In <i>by pulling a long rope</i> a gerund-participial clause names the action. In the second example the short <i>by</i> phrase identifies the agent.",
+      "examples": [
+        {
+          "text": "The bell was rung [by means of a long rope].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The bell was rung [by a visitor].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give students a tool and a person. Ask them to explain how a job was done, then who did it, keeping the passive clause."
+    },
+    "child": {
+      "hook": "How can you ring a bell high in a tower?",
+      "explain": "The rope tells us how someone rang the bell. We still need a clue to know who pulled it.",
+      "examples": [
+        {
+          "text": "The bell was rung [by means of a long rope].",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a heavy box. Choose a tool to move it and finish <i>We moved it by means of</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Instrument or method with <i>by means of X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/by-means-of-method-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

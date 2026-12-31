@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + be + PredComp:AdjP[Adj + to-infinitival with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjectival-raising-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Locates likelihood or a related assessment in the situation expressed by the inf
 
 - A kind of: Clause (`clause-001`): The matrix adjective takes an infinitival.
 - Compare: Adjectival *tough* Construction (`adjective-hollow-infinitival-001`): The tough construction instead links the matrix subject to a non-subject gap.
+- Compare: Readiness or delay with *quick to* and *slow to* (`response-quick-to-001`)
 - Compare: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`)
 
 ## Sources

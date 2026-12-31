@@ -4,7 +4,7 @@
 - pattern: if and when + shared finite clause as adjunct
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-and-when-contingency-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The if component keeps occurrence open. The when component specifies the timing 
 ## Related constructions
 
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`): The if clause supplies contingency. The combined frame also signals timing.
+- Compare: Locating an event in time with *when* (`when-time-adjunct-001`)
 
 ## Sources
 
@@ -27,3 +28,23 @@ The if component keeps occurrence open. The when component specifies the timing 
 ## Projection
 
 The combined form leaves room for there to be no opening. The when-only comparison naturally presents one as expected.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: If and when the eggs hatch
+
+The speaker leaves an event in doubt and says when to act if it happens.
+
+Will the eggs hatch? We don’t know. But we know just when to make the call if they do.
+
+### Teacher
+
+The speaker leaves an event in doubt and says when to act if it happens.
+
+The words *if* and *when* share one finite clause. With *when* alone the speaker can take hatching for granted. Adding *if* explicitly leaves it open.
+
+### Child
+
+When should we call?
+
+Will the eggs hatch? We don’t know. But we know just when to make the call if they do.

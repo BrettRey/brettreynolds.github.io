@@ -4,7 +4,7 @@
 - pattern: PP[without + gerund-participial Clause] in adjunct function
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/without-gerund-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -33,3 +33,23 @@ The *without*-phrase can follow or precede the clause it modifies. The gerund-pa
 ## Projection
 
 An adjunct *without*-phrase presents the subordinate situation as absent relative to the host; its modal or negative context can affect whether either situation is asserted to occur.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Without waking the dog
+
+A sentence can tell us what happened and what didn’t happen along with it.
+
+We went out. The dog slept on. We can put both parts of the story together with *without*.
+
+### Teacher
+
+A sentence can tell us what happened and what didn’t happen along with it.
+
+The preposition takes a gerund-participial clause. In the first example we understand *we* as the potential wakers. In the second the embedded clause has its own overt subject, *the dog*.
+
+### Child
+
+Can you sneak out quietly?
+
+We went out. The dog slept on. We can put both parts of the story together with *without*.

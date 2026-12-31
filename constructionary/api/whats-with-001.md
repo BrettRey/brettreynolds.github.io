@@ -4,7 +4,7 @@
 - pattern: what’s (up) with + NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-with-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -33,3 +33,23 @@ The speaker can express puzzlement, surprise, or criticism while asking for an e
 ## Projection
 
 Either frame can invite an explanation of a contextually salient aspect of X, even when the words after *with* simply identify X.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: What’s with all the hats?
+
+Something stands out and the speaker wants an explanation.
+
+Everyone in the room has a tall hat on. You wonder why. A costume party would explain the sight.
+
+### Teacher
+
+Something stands out and the speaker wants an explanation.
+
+The pattern with optional *up* asks what accounts for a salient feature. Compare *What’s the matter with the hats?*, which points more directly to a problem.
+
+### Child
+
+Why is everyone wearing a hat?
+
+Everyone in the room has a tall hat on. You wonder why. A costume party would explain the sight.

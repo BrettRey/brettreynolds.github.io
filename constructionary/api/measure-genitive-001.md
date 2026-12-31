@@ -4,7 +4,7 @@
 - pattern: Nom[measure NP.GEN + nominal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-genitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Specifies a duration or monetary measure within a nominal.
 
 ## Related constructions
 
+- Compare: Time ahead with *in a week’s time* (`in-genitive-time-001`)
 - A kind of: Genitive *'s* (`genitive-s-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)

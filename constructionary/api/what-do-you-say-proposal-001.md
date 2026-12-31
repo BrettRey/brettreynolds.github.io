@@ -4,7 +4,7 @@
 - pattern: what do you say + finite clause or to + proposed item, or a separate proposal followed by what do you say
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-do-you-say-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The proposal can occur inside the turn or immediately before the question. A lit
 
 ## Related constructions
 
+- Compare: Asking about work with *What do you do?* (`what-do-you-do-occupation-001`)
 - Compare: Proposal with *how about* (`how-about-proposal-001`): Both admit concrete proposals. What do you say can also follow a proposal expressed in a separate sentence.
 
 ## Sources
@@ -27,3 +28,23 @@ The proposal can occur inside the turn or immediately before the question. A lit
 ## Projection
 
 Acceptance, refusal, or a counterproposal can answer the question. The finite option can specify joint speaker and addressee action.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: What do you say we go?
+
+A question can put a plan up for a vote.
+
+A nod would be a good answer. The speaker has a plan and wants to find out if you like it.
+
+### Teacher
+
+A question can put a plan up for a vote.
+
+The proposal can follow directly as a finite clause, follow *to* as in *What do you say to a break?*, or come first in *Let’s stop. What do you say?* The contrast asks for words to use.
+
+### Child
+
+Ready for a break?
+
+A nod would be a good answer. The speaker has a plan and wants to find out if you like it.

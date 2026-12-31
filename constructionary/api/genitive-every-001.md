@@ -4,7 +4,7 @@
 - pattern: NP[Det:NP[gen] + every + Nom[sg]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/genitive-every-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,7 +16,7 @@ Quantifies over instances delimited by their relation to the genitive.
 
 ## Related constructions
 
-- Interacts with: Subject-determiner (Genitive NP) (`subject-determiner-001`): A genitive appears in determiner function before *every*.
+- Interacts with: Subject-determiner of an event noun (subject reading) (`subject-determiner-001`): A genitive appears in determiner function before *every*.
 
 ## Sources
 

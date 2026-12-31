@@ -4,7 +4,7 @@
 - pattern: as + gradable adjective + as + subject + get
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/as-adjective-as-it-gets-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The subject of get can be impersonal it or identify the class being assessed. Th
 ## Projection
 
 The get clause sets the highest available degree of the property named by the adjective. The class or setting determines that limit.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: As quiet as it gets
+
+Something can reach the limit for this place or situation.
+
+It isn’t perfectly quiet. Even so, this is the quietest you can expect on this street.
+
+### Teacher
+
+Something can reach the limit for this place or situation.
+
+The adjective sets the direction of the scale. A local limit can fall short of an absolute extreme. The subject of *get* can also name the class, as in *as small as these boats get*.
+
+### Child
+
+Can a quiet street still have cars?
+
+It isn’t perfectly quiet. Even so, this is the quietest you can expect on this street.

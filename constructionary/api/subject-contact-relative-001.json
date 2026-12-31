@@ -1,0 +1,168 @@
+{
+  "id": "subject-contact-relative-001",
+  "name": "Subject contact relatives such as <i>There’s a girl wants to see you</i>",
+  "pattern": "A nominal followed directly by a finite predicate with no overt relative marker or separate subject",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/subject-contact-relative-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/subject-contact-relative-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/subject-contact-relative-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/subject-contact-relative-001/"
+  },
+  "entry": {
+    "id": "subject-contact-relative-001",
+    "name": "Subject contact relatives such as <i>There’s a girl wants to see you</i>",
+    "pattern": "A nominal followed directly by a finite predicate with no overt relative marker or separate subject",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes a person or thing by supplying a predicate that applies to that person or thing.",
+        "details": "In the varieties described, the person introduced by <i>there’s</i> can also be understood as the one who wants something. A close paraphrase supplies <i>who</i>. The label follows the literature. Whether every example has the structure of an integrated relative remains disputed.",
+        "examples": [
+          {
+            "form": "There’s [a girl wants to see you].",
+            "note": "The girl does the wanting.",
+            "grounds": [
+              {
+                "source": "ygdp-subject-contact-relatives",
+                "locator": "Example (1), attributed to Doherty (1993, p. 155)",
+                "relation": "cites",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I know [a man lives in Reno].",
+            "note": "On the intended reading the speaker knows the man. The man lives in Reno.",
+            "grounds": [
+              {
+                "source": "ygdp-subject-contact-relatives",
+                "locator": "Example (8b)",
+                "relation": "cites",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "integrated-relative-modifier-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>a man who lives in Reno</i>. In <i>a man Jo knows</i> the relative has an overt subject and the man corresponds to the object."
+      },
+      {
+        "id": "existential-there-001",
+        "relationship": "related-to",
+        "notes": "An existential can introduce the person to whom the following predicate applies."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "ygdp-subject-contact-relatives",
+        "locator": "Examples (1)–(2) and (8)–(10), Common environments and Syntactic analyses",
+        "relation": "discusses",
+        "bears-on": "projection"
+      },
+      {
+        "source": "ygdp-subject-contact-relatives",
+        "locator": "Who says this?",
+        "relation": "discusses",
+        "bears-on": "attestation",
+        "note": "Reported in Appalachian, Ozark, African American and Newfoundland English among other varieties. Some speakers allow a narrower range of environments than others. The cited examples illustrate the pattern without locating each one in a North American community."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An existential introduction can be followed immediately by a finite verb whose understood subject is the person just introduced.",
+        "evidence": "Yale contrasts subject and object contact patterns, illustrates existential contexts and reviews competing analyses.",
+        "confidence": "medium"
+      },
+      "variation": {
+        "speaker_variation": "Reported in Appalachian, Ozark, African American and Newfoundland English among other varieties. Some speakers allow a narrower range of environments than others. The cited examples illustrate the pattern without locating each one in a North American community."
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "There’s a girl wants to see you",
+      "summary": "In some varieties of English, the words that tell us what the girl wants can follow <i>girl</i> directly.",
+      "body": "The girl is the person who wants to see you. You can hear this pattern in parts of Appalachia and Newfoundland, among other places. Speakers differ over where else it works.",
+      "examples": [
+        {
+          "text": "There’s [a girl wants to see you].",
+          "from": "entry"
+        },
+        {
+          "text": "There’s [a girl who wants to see you].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "In some varieties of English, the words that tell us what the girl wants can follow <i>girl</i> directly.",
+      "explain": "The first example introduces a person with <i>there’s</i>. We understand that person as the subject of <i>wants</i>. In the second example the intended meaning is that the speaker knows the man. Analyses differ on whether all these cases involve integrated relative clauses.",
+      "examples": [
+        {
+          "text": "There’s [a girl wants to see you].",
+          "from": "entry"
+        },
+        {
+          "text": "I know [a man lives in Reno].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "There’s [a girl who wants to see you].",
+          "from": "constructed",
+          "note": "The word <i>who</i> makes the link to the subject of <i>wants</i> explicit."
+        }
+      ],
+      "activity": "Compare <i>a girl wants to see you</i> after <i>there’s</i> with <i>a girl Jo wants to see</i>. Ask who wants the meeting in each case."
+    },
+    "child": {
+      "hook": "Who wants to see you?",
+      "explain": "Some English speakers might say this when a visitor arrives. The girl is the person who wants to see you. You might also hear <i>There’s a girl who wants to see you</i>.",
+      "examples": [
+        {
+          "text": "There’s [a girl wants to see you].",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw the visitor at the door. Show where the word <i>who</i> goes in the longer version."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Subject contact relatives such as <i>There’s a girl wants to see you</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/subject-contact-relative-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

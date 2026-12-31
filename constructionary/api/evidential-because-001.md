@@ -4,7 +4,7 @@
 - pattern: clause + supplementary because-PP
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evidential-because-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,9 +14,12 @@ Gives grounds for making the preceding claim or directive.
 
 ## Related constructions
 
+- Compare: Giving a reason or revising an expectation with *after all* (`after-all-discourse-001`)
+- Compare: A background reason with *as* or *since* (`as-since-reason-001`)
 - Compare: Content-Level *because* Adjunct (`content-because-adjunct-001`)
 - Compare: Clause-Orientated Evaluative Adjunct (`evaluative-sentence-adverb-001`)
 - Compare: Epistemic Modal over Perfect (`epistemic-perfect-modal-001`)
+- Compare: Reasoning from *given that* (`given-that-premise-001`)
 
 ## Sources
 

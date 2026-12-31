@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[closed interrogative; main-clause subject–auxiliary inversion]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closed-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,19 +25,25 @@ Closed and open interrogatives are distinct primary clause types in CGEL, not sy
 
 ## Related constructions
 
+- Compare: Tentative questions with *by any chance* (`by-any-chance-question-001`)
 - A kind of: Clause (`clause-001`)
 - See also: Open Interrogative Clause (`open-interrogative-clause-001`): Closed and open interrogatives are distinct primary clause types with different syntactic marking
 - See also: Declarative Question (`declarative-question-001`): A declarative question asks without subject–auxiliary inversion and carries a stronger same-polarity bias
 - Kinds of this: Subordinate Closed Interrogative with *if* (`closed-interrogative-if-001`)
 - Kinds of this: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`)
+- Compare: Checking a hearing with *Did you say X or Y?* (`did-you-say-alternatives-001`)
 - Compare: Direct Quotation with Reporting Predicate (`direct-quotation-001`)
 - Compare: Postverbal Durational *long* (`durational-long-001`)
 - Interacts with: Finite *do* Support (`finite-do-support-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Inverted Conditional (`inverted-conditional-001`)
+- Compare: Rhetorical *Is it any wonder (that)…?* (`is-it-any-wonder-001`)
+- Compare: Checking an impression with *Is it just me, or…?* (`is-it-just-me-impression-001`)
 - Interacts with: Modal Interrogative Request (`modal-interrogative-request-001`)
 - Interacts with: Question (`question-001`)
+- Compare: Subject–Auxiliary Inversion (`subject-auxiliary-inversion-001`)
 - Interacts with: Tag Question (`tag-question-001`)
+- Compare: Request with *Would you mind doing X?* (`would-you-mind-request-001`)
 
 ## Sources
 

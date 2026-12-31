@@ -1,0 +1,157 @@
+{
+  "id": "age-estimate-ish-001",
+  "name": "Age estimate with numeral + <i>-ish</i>",
+  "pattern": "Numeral + <i>ish</i> or <i>-ish</i> as a modifier describing the age of a person",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/age-estimate-ish-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/age-estimate-ish-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/age-estimate-ish-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/age-estimate-ish-001/"
+  },
+  "entry": {
+    "id": "age-estimate-ish-001",
+    "name": "Age estimate with numeral + <i>-ish</i>",
+    "pattern": "Numeral + <i>ish</i> or <i>-ish</i> as a modifier describing the age of a person",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Gives an approximate age in years for the person or people described.",
+        "details": "In <i>a 40-ish mom</i> the numeral gives an age even without the words <i>years old</i>. With a plural noun the numeral can still estimate age for each individual. An age a little below the named value is provisionally included. No particular margin is proposed.",
+        "examples": [
+          {
+            "form": "a hopeful [40-ish] mom",
+            "note": "The age estimate modifies a singular noun.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/53/ArticleIP_57371.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Why do these [50ish] writers obsess like this about lost Dylan recordings?",
+            "note": "The plural head allows a contrast between age and number.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/48/ArticleIP_4282.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Three [50ish] writers shared a table.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "[Fifty-odd] writers filled the room.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "approximate-adjective-ish-001",
+        "relationship": "related-to",
+        "notes": "The numeral gives a point on an age scale. A base such as <i>young</i> supplies a relative description instead."
+      },
+      {
+        "id": "approximate-odd-001",
+        "relationship": "related-to",
+        "notes": "With <i>fifty-odd writers</i> the default count is somewhat above fifty."
+      },
+      {
+        "id": "measure-adjective-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>a forty-year-old writer</i>, with the unit of time expressed."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An explicit count can precede the age expression. Three writers can all be described as <i>50ish</i> without tension between the numbers.",
+        "evidence": "The singular example rules out a count of mothers. The plural example permits an age interpretation. An explicit independent count and the direction of approximation remain tests.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Three 50ish writers",
+      "summary": "A number beside a person’s description can give a rough age.",
+      "body": "There are three writers at the table. Each is around fifty years old. In <i>fifty-odd writers</i> it’s the number of people that goes a little over fifty.",
+      "examples": [
+        {
+          "text": "Three [50ish] writers shared a table.",
+          "from": "entry"
+        },
+        {
+          "text": "[Fifty-odd] writers filled the room.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Gives an approximate age in years for the person or people described.",
+      "explain": "Ask two questions about the first example. How many people were there? How old were they? The initial numeral counts people, and <i>50ish</i> estimates their ages. The second example uses <i>odd</i> to qualify the count. It gives no ages.",
+      "examples": [
+        {
+          "text": "Three [50ish] writers shared a table.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[Fifty-odd] writers filled the room.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give students cards showing groups of different sizes and ages. Ask for two numbers in each description. Have listeners identify the group from the description."
+    },
+    "child": {
+      "hook": "How many chairs do these writers need?",
+      "explain": "Three writers need three chairs. The other number tells you that each writer is about fifty years old.",
+      "examples": [
+        {
+          "text": "Three [50ish] writers shared a table.",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw two 40-ish people and three 50ish people. Ask a friend which number tells how many people are in each group."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Age estimate with numeral + <i>-ish</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/age-estimate-ish-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

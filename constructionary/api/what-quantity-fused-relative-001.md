@@ -4,7 +4,7 @@
 - pattern: NP[what + Nom + relative clause remainder] on a total-quantity reading
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-quantity-fused-relative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -30,3 +30,23 @@ In *She spent what money she had*, she spent all the money available to her. A s
 ## Projection
 
 The quantity NP controls singular or plural agreement. The totality reading survives removal of *little* or *few*.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: She shared what food she had
+
+Here *what* can gather up the entire supply.
+
+She shared all the food she had. You might picture a small lunch. Add *little* before *food* and you say outright that there wasn’t much.
+
+### Teacher
+
+Here *what* can gather up the entire supply.
+
+The fused relative functions as a noun phrase denoting the full amount. The interrogative complement of *wondered* leaves a question open. With a plural try *what few apples she had*.
+
+### Child
+
+Did she keep any food back?
+
+She shared all the food she had. You might picture a small lunch. Add *little* before *food* and you say outright that there wasn’t much.

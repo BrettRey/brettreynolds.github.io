@@ -4,7 +4,7 @@
 - pattern: measure or counted NP + each/apiece, with a group supplied by context
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/distributive-rate-apiece-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Assigns the stated amount to each unit or participant.
 - Compare: Collective Numeral Construction (`collective-numeral-001`)
 - Compare: Rate with an Indefinite Denominator (`indefinite-rate-001`)
 - Compare: Floating *each* (`floating-distributive-001`)
+- Compare: Allocation with *divide X among* or *between Y* (`divide-among-between-001`)
+- Compare: Batch size with *one at a time* and *two at a time* (`number-at-a-time-001`)
 
 ## Sources
 

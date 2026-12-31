@@ -4,7 +4,7 @@
 - pattern: PP[measure NP + ago]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/time-measure-ago-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Locates an event or point by measuring backwards from the relevant deictic time.
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Intransitive Preposition Use (`intransitive-preposition-001`)
 - Compare: Temporal *since* with a Reference Anchor (`since-time-anchor-001`): *Four days ago* locates an event relative to the deictic time. *Since Monday* gives the start of an interval.
+- Compare: Future distance with *two days from now* (`time-measure-from-now-001`)
 
 ## Sources
 

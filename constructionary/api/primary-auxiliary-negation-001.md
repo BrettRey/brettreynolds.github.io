@@ -4,7 +4,7 @@
 - pattern: Clause[finite Aux + not + remaining predicate]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/primary-auxiliary-negation-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Expresses clausal negation with *not* associated with the finite auxiliary.
 
 ## Related constructions
 
+- Compare: Unavoidable reactions with *can’t help doing* and *can’t help but do* (`cannot-help-001`)
 - Compare: Constituent Negation with *not* (`constituent-not-negation-001`)
 - Interacts with: Finite *do* Support (`finite-do-support-001`)
 - Compare: Negative Concord (`negative-concord-001`)

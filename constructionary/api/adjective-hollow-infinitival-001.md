@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + be + PredComp:AdjP[Adj + to-infinitival Clause with non-subject gapᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjective-hollow-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,8 @@ In *their argument was impossible to follow*, the argument is understood as the 
 - A kind of: Clause (`clause-001`): An adjectival predicative follows the matrix be.
 - Compare: Time-*away* Construction (`time-away-001`): The existing time-away entry uses the tough frame as an objecthood diagnostic.
 - Compare: Concealed Passive in an *-ing* Complement (`concealed-passive-ing-001`)
+- Compare: Preposition Stranding (`preposition-stranding-001`)
+- Compare: Readiness or delay with *quick to* and *slow to* (`response-quick-to-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Clause[NPᵢ + be + V-en + stranded P with gapᵢ]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/prepositional-passive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Allows the complement of a preposition to correspond to the subject of a passive
 ## Related constructions
 
 - Compare: Preposition Fronting in a Relative (`preposition-pied-piping-001`)
+- Compare: Preposition Stranding (`preposition-stranding-001`)
 - A kind of: Verbal *be*-Passive (`be-passive-001`)
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): Selected prepositions are a major source. Some independently licensed locatives can also be stranded.
 

@@ -4,7 +4,7 @@
 - pattern: Aux BE + V-ing
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/progressive-ing-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,6 +27,7 @@ Marks current-phase or contingent construal (often contrasted with a default hab
 
 - Interacts with: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - Interacts with: Targeting with *come for* (`come-for-target-001`)
+- Compare: Compound Adjective with a Noun and a Gerund-Participle (`gerund-participle-compound-adjective-001`)
 - Compare: Prospective *be going to* (`going-to-future-001`)
 - Kinds of this: Progressive Futurate (`progressive-futurate-001`)
 - A kind of: Verb Phrase (`vp-001`): The progressive auxiliary and gerund-participial complement form a VP headed by be

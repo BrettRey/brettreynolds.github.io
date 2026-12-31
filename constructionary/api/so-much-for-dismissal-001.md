@@ -4,7 +4,7 @@
 - pattern: Standalone so much for followed by an expression identifying an expectation, proposal, or topic.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-much-for-dismissal-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The complement of for names the expectation, proposed course, or property that c
 ## Related constructions
 
 - Compare: *What about X?* (`what-about-topic-001`): The What about X? construction invites consideration of X. The disappointment use of so much for X treats X as defeated or no longer viable.
+- Compare: A prospect lost with *there goes X* (`there-goes-loss-001`)
 - Compare: *To hell with X!* (`to-hell-with-dismissal-001`)
 
 ## Sources
@@ -28,3 +29,23 @@ The complement of for names the expectation, proposed course, or property that c
 ## Projection
 
 In the dismissal use, the context supplies an expectation about X and evidence against it. X can be a plan or an asserted property.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: So much for our picnic
+
+A few words can tell us that a plan has fallen through.
+
+The speaker had plans to eat outdoors. The rain has put an end to that idea. We can hear the disappointment in the words.
+
+### Teacher
+
+A few words can tell us that a plan has fallen through.
+
+The complement of *for* names an expectation that events have undermined.
+
+### Child
+
+What happened to our picnic?
+
+The speaker had plans to eat outdoors. The rain has put an end to that idea. We can hear the disappointment in the words.

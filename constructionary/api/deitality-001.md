@@ -4,7 +4,7 @@
 - pattern: Structural profile over determination: there-resistance + partitive domain establishment + identificational hosting
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deitality-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -33,6 +33,7 @@ Reynolds, Definiteness and Deitality in English (LingBuzz 009369). Prototype: th
 - Interacts with: Indeterminate Word (`indeterminate-word-001`)
 - See also: Interrogative Use of Indeterminates (`interrogative-word-001`)
 - See also: Relative Use of Indeterminates (`relative-word-001`)
+- Compare: Occasional *the odd N* (`the-odd-occasional-001`)
 - Interacts with: True Partitive with *of* (`true-partitive-001`)
 
 ## Projection

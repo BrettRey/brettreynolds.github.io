@@ -4,7 +4,7 @@
 - pattern: VP[come + for + NP:target] in an apprehension, attack, or competitive-targeting use
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/come-for-target-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -34,3 +34,23 @@ The intended or threatened action depends on context: someone may come to appreh
 ## Projection
 
 A target can be interpreted as exposed to apprehension, attack, competition, or a comparable challenge rather than as the reason for a visit; context and polarity affect whether any action or threat is asserted.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: They’re coming for our title
+
+The words can single out the target of a challenge.
+
+The new team wants to take the top spot. The champions have something to defend, even if nobody is travelling anywhere.
+
+### Teacher
+
+The words can single out the target of a challenge.
+
+The target can be a rival’s position or a person facing pursuit or arrest. Retrieving a coat is an ordinary purpose reading. Ask what is at risk in the first example.
+
+### Child
+
+Who wants to be champion?
+
+The new team wants to take the top spot. The champions have something to defend, even if nobody is travelling anywhere.

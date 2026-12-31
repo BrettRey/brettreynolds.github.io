@@ -4,7 +4,7 @@
 - pattern: VP[owe + Oi:creditor/entitled participant + Od:outstanding thing]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/response-obligation-ditransitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents a person as entitled to something that remains outstanding.
 
 ## Related constructions
 
+- Compare: Causal credit with *owe X to Y* (`owe-attribution-to-001`)
 - A kind of: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`)
 - Compare: Recipient Passive with a Retained Object (`recipient-passive-retained-object-001`): An apology can be owed to someone without ever being delivered.
 

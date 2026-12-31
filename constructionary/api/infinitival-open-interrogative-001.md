@@ -4,7 +4,7 @@
 - pattern: interrogative XP + to-infinitival with a linked gap
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/infinitival-open-interrogative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,8 @@ Presents an unresolved choice about an envisaged action.
 
 - A kind of: Open Interrogative Clause (`open-interrogative-clause-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
+- Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`)
+- Compare: Unresolved questions after *unsure* and *uncertain* (`uncertainty-adjective-question-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: VP[V + short dependent + relatively heavy NP complement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/heavy-np-shift-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Places a bulky complement after a lighter dependent of the same verb.
 - Compare: Postposed Relative Modifier (`extraposed-relative-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Monotransitive Transfer with *to* (`transitive-to-recipient-001`)
+- Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
 
 ## Sources
 

@@ -1,0 +1,148 @@
+{
+  "id": "time-at-a-time-001",
+  "name": "Duration per occasion with <i>for hours at a time</i>",
+  "pattern": "<i>For</i> + duration expression + <i>at a time</i> as a temporal adjunct.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/time-at-a-time-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/time-at-a-time-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/time-at-a-time-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/time-at-a-time-001/"
+  },
+  "entry": {
+    "id": "time-at-a-time-001",
+    "name": "Duration per occasion with <i>for hours at a time</i>",
+    "pattern": "<i>For</i> + duration expression + <i>at a time</i> as a temporal adjunct.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Measures a stretch of activity or a state on an individual occasion.",
+        "details": "A person who practises for two hours at a time may practise for far longer in total. A separate frequency adjunct can say how often the occasion recurs. This use with a duration leaves aside simultaneous group size in <i>admit two people at a time</i>.",
+        "examples": [
+          {
+            "form": "she retreated [for hours at a time] every day.",
+            "note": "The daily frequency is stated separately.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/40/ArticleIP_2926.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "few researchers stay in Antarctica [for more than one or two years at a time].",
+            "note": "The comparison concerns a single stay.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/15/Article247_3860.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We use the music room [for an hour at a time].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "for-duration-adjunct-001",
+        "relationship": "related-to",
+        "notes": "The addition of <i>at a time</i> picks out a single spell as the unit for measuring duration."
+      },
+      {
+        "id": "duration-on-end-001",
+        "relationship": "related-to",
+        "notes": "<i>On end</i> emphasizes an extended run. <i>At a time</i> can also measure short spells."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Several stays of an hour at a time can add up to a total of more than an hour.",
+        "evidence": "The example with <i>every day</i> separates the length of a spell from its recurrence. The cumulative total is an inference to test.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "For an hour at a time",
+      "summary": "The clock starts again for each visit.",
+      "body": "If we make several visits, an hour on each visit soon adds up. The words <i>at a time</i> help you work out which clock to watch.",
+      "examples": [
+        {
+          "text": "We use the music room [for an hour at a time].",
+          "from": "constructed"
+        },
+        {
+          "text": "We used the music room for an hour in total.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The clock starts again for each visit.",
+      "explain": "The first measure applies per session. The second pools the sessions. Add <i>twice a week</i> to the first example to separate frequency from duration.",
+      "examples": [
+        {
+          "text": "We use the music room [for an hour at a time].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We used the music room for an hour in total.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a weekly schedule with several hour-long bookings. Ask for the length of a booking and the combined time."
+    },
+    "child": {
+      "hook": "How long can we play in the music room?",
+      "explain": "We get an hour each visit. If we come back another day, we get a fresh hour.",
+      "examples": [
+        {
+          "text": "We use the music room [for an hour at a time].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a clock for each visit. Add up your music time for the whole week."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Duration per occasion with <i>for hours at a time</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/time-at-a-time-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

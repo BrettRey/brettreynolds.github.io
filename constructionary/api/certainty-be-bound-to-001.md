@@ -4,7 +4,7 @@
 - pattern: be + bound + to-infinitival in the predictive use
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/certainty-be-bound-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,7 +17,9 @@ An inanimate or dummy subject is compatible with this reading. A separate lexica
 
 ## Related constructions
 
+- Compare: Reminder with *be sure to* (`be-sure-to-directive-001`)
 - Compare: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`): Dummy there is a useful comparison for subject raising. This entry tracks the prediction contributed by bound to.
+- Compare: Inevitability with *only a matter of time before* (`matter-of-time-before-001`)
 
 ## Sources
 
@@ -27,3 +29,23 @@ An inanimate or dummy subject is compatible with this reading. A separate lexica
 ## Projection
 
 The predictive frame can take dummy there and a non-volitional event. The contractual comparison supplies an obligation-bearing participant.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: It’s bound to happen
+
+The speaker sees an outcome as almost certain.
+
+Look at all the water coming down. The speaker can hardly imagine the river staying at the same level.
+
+### Teacher
+
+The speaker sees an outcome as almost certain.
+
+In this predictive use *bound* with a to-infinitival conveys strong confidence. The river has no duty to rise. The contract in the second example imposes an obligation.
+
+### Child
+
+Will the river rise?
+
+Look at all the water coming down. The speaker can hardly imagine the river staying at the same level.

@@ -4,7 +4,7 @@
 - pattern: PP[Head:P (if, when, whenever, where, wherever; marginally unless) + Comp:AdjP (necessary or possible)]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-necessary-possible-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,7 @@ The adjective has no overt predicand. What is necessary or possible is the situa
 
 - Compare: Concessive *although* Adjunct (`although-concessive-001`): CGEL treats both under prepositions that license reduced complements.
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
+- Compare: Contingency with *if need be* (`if-need-be-001`)
 
 ## Sources
 

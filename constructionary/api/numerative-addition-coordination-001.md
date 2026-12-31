@@ -4,7 +4,7 @@
 - pattern: [DP magnitude] + and + [DP/NP addition]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-addition-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Additive numerative formed by coordinating magnitude units and additions
 
 ## Related constructions
 
+- Compare: *An hour and a half* and *one and a half hours* (`mixed-measure-half-001`)
 - Alternates with: Numerative Addition Coordination (without *and*) (`numerative-addition-asyndetic-001`)
 - A kind of: Coordination (`coordination-001`)
 - Contains: Basic Numerative Lexeme (0–99) (`numerative-basic-lexeme-001`)

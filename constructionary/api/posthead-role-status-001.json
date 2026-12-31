@@ -1,0 +1,170 @@
+{
+  "id": "posthead-role-status-001",
+  "name": "Status following a title in <i>president-elect</i> and <i>professor emeritus</i>",
+  "pattern": "An office or title followed by a status expression such as <i>elect</i>, <i>designate</i> or <i>emeritus</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/posthead-role-status-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/posthead-role-status-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/posthead-role-status-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/posthead-role-status-001/"
+  },
+  "entry": {
+    "id": "posthead-role-status-001",
+    "name": "Status following a title in <i>president-elect</i> and <i>professor emeritus</i>",
+    "pattern": "An office or title followed by a status expression such as <i>elect</i>, <i>designate</i> or <i>emeritus</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Places the holder of a title in relation to a period of service.",
+        "details": "An incoming <i>president-elect</i> has been chosen for the relevant term. A <i>secretary-designate</i> has been named for a post. A <i>professor emeritus</i> retains a title after retirement. The available combinations are conventional. COBUILD groups the later items as adjectives. The boundary between a compound title and syntactic modification remains open, especially for the hyphenated forms.",
+        "examples": [
+          {
+            "form": "Adams is [president-elect] of the Utah State Bar.",
+            "note": "A title in predicative function.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Media/Supporting_Legal_Center.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Treasury Secretary-designate] Larry Summers",
+            "note": "The title precedes a personal name.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_28473.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "George Modelski is [professor emeritus] of political science at the University of Washington.",
+            "note": "The later expression concerns retirement status.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2356.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo is [president-elect] of our club.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "former-role-ex-prefix-001",
+        "relationship": "related-to",
+        "notes": "The prefix in <i>ex-president</i> marks a former role. It does not indicate an incoming term."
+      },
+      {
+        "id": "bare-role-001",
+        "relationship": "related-to",
+        "notes": "Compare a role after <i>be</i> without an article. The status pattern can also appear in a title before a name."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The status expression helps determine whether the title points forward to a forthcoming term or back to prior service. Hyphenation alone does not settle the internal analysis.",
+        "evidence": "COBUILD groups these title expressions by meaning. OANC records the title combinations and spelling, without testing whether the same grammatical analysis fits them all.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-adj-elect",
+        "locator": "n ADJ / The 'elect' group",
+        "relation": "discusses",
+        "note": "Groups status expressions following roles. The internal analysis of the hyphenated titles remains open here.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "A president-elect",
+      "summary": "A word after a title can tell you when the person holds the job.",
+      "body": "The club has picked a president for the next term. The new term hasn’t started yet. A different title, <i>professor emeritus</i>, looks back at someone’s service after retirement.",
+      "examples": [
+        {
+          "text": "Jo is [president-elect] of our club.",
+          "from": "entry"
+        },
+        {
+          "text": "Sam is a [professor emeritus].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Ask whether the title points ahead or looks back.",
+      "explain": "Contrast selection for an upcoming term with a title retained after retirement. The position of the extra element is clear. Whether these titles involve syntactic modification or compounding remains open.",
+      "examples": [
+        {
+          "text": "Jo is [president-elect] of our club.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Sam is a [professor emeritus].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a line from selection through active service to retirement. Place the two titles on it and explain what each tells you."
+    },
+    "child": {
+      "hook": "Is Jo in charge yet?",
+      "explain": "Our club has chosen Jo to be the next president. Until the new term starts, we can call Jo the president-elect.",
+      "examples": [
+        {
+          "text": "Jo is [president-elect] of our club.",
+          "from": "entry"
+        }
+      ],
+      "play": "Choose a class president for next week. Introduce the winner today using <i>president-elect</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Status following a title in <i>president-elect</i> and <i>professor emeritus</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/posthead-role-status-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: adjunct[even if + finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/even-if-concessive-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Holds a consequence fixed under a condition presented as unfavourable or extreme
 
 - Compare: Concessive *although* Adjunct (`although-concessive-001`)
 - A kind of: Open and Remote *if*-Conditionals (`if-conditional-001`)
+- Compare: Acknowledged obstacle with *even though* (`even-though-concession-001`)
 - Compare: Necessary Condition *only if* (`only-if-restriction-001`)
 
 ## Sources

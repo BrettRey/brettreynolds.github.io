@@ -4,7 +4,7 @@
 - pattern: Clause-like constituent[no Head:VP]; basic non-headed units or a headed expansion
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-analogue-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -40,11 +40,14 @@ This node houses non-headed units with clause-like content that are not Clauses.
 - Compare: Phrasal Exclamation with *how* (`how-adjective-exclamative-001`)
 - See also: Imperative Clause (`imperative-clause-001`)
 - Interacts with: Interrogative Use of Indeterminates (`interrogative-word-001`)
+- Compare: Requesting a pause with *Just a minute* or *Just a second* (`just-a-minute-pause-001`)
+- Compare: Sharing an experience with *Me too* or *Me either* (`me-too-additive-001`)
 - See also: Open Interrogative Clause (`open-interrogative-clause-001`)
 - Kinds of this: Paired-NP Introduction (`paired-np-introduction-001`)
 - Interacts with: Question (`question-001`)
 - See also: Tag Question (`tag-question-001`)
 - Compare: Phrasal Exclamation with *what* (`what-np-exclamative-001`)
+- Compare: Returning a wish with *You too* (`you-too-reciprocal-001`)
 
 ## Sources
 

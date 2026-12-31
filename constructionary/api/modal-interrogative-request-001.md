@@ -4,7 +4,7 @@
 - pattern: polar interrogative with can/could/will/would and second-person subject
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-interrogative-request-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,12 +14,15 @@ Uses interrogative form to request the addressee’s action.
 
 ## Related constructions
 
+- Compare: Tentative questions with *by any chance* (`by-any-chance-question-001`)
 - Compare: Permission with *can I* or *may I* (`can-may-i-permission-001`)
+- Compare: A request with *if you could* or *if you’ll* (`if-modal-request-001`)
 - Interacts with: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - Compare: Imperative Clause (`imperative-clause-001`)
 - Compare: Urging with *what are you waiting for?* (`what-are-you-waiting-for-urge-001`)
 - Compare: *Would it kill X to Y?* Reproach (`would-it-kill-001`)
 - Compare: *Would you be so kind as to VP?* (`would-you-be-so-kind-request-001`)
+- Compare: Request with *Would you mind doing X?* (`would-you-mind-request-001`)
 
 ## Sources
 

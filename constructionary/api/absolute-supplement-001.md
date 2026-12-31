@@ -4,7 +4,7 @@
 - pattern: supplement[Clause: Subject:NP + non-finite VP] or supplement[⁺ phrase: NP predicand + non-verbal predicate]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/absolute-supplement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *Her hands shaking, Mia set the glass down*, *her hands* is the subject of *s
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`): The *what with* frame also licenses a separate subject and predicate.
 - Compare: *with* Plus an Absolute Predication (`absolute-with-predication-001`)
 - Compare: Subjectless Participial Supplement (`participial-clause-supplement-001`)
+- Compare: Counterweight with *that said* (`that-said-concession-001`)
 
 ## Sources
 

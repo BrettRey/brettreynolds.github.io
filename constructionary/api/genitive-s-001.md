@@ -4,7 +4,7 @@
 - pattern: Noun phrase + 's
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/genitive-s-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -78,12 +78,14 @@ Marks organizational or relational connections
 
 - Compare: *all* Modifier Restricting a Role (`all-class-role-modifier-001`)
 - Alternates with: Deverbal Noun *of*-Argument (`deverbal-noun-of-argument-001`)
+- Compare: Former roles with *ex-* (`former-role-ex-prefix-001`)
 - Compare: Noun Phrase (`np-001`): Original type: requires.
 - Kinds of this: Phrasal Genitive at the NP Edge (`group-genitive-001`)
 - Interacts with: Kin Title with a Personal Name (`kin-title-name-001`)
 - Kinds of this: Measure Genitive Premodifier (`measure-genitive-001`)
 - Compare: Independent Genitive NP (`np-gen-indep-001`)
-- Compare: Subject-determiner (Genitive NP) (`subject-determiner-001`)
+- Compare: Attributing conduct with *on the part of X* (`on-the-part-of-attribution-001`)
+- Compare: Subject-determiner of an event noun (subject reading) (`subject-determiner-001`)
 - Kinds of this: Temporal Genitive Determiner (`temporal-genitive-001`)
 - Interacts with: *way*-Motion Construction (`way-motion-001`)
 

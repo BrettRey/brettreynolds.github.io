@@ -1,0 +1,153 @@
+{
+  "id": "provide-recipient-with-001",
+  "name": "Provision with <i>provide</i> or <i>supply X with Y</i>",
+  "pattern": "VP[Head:provide or supply + Od:NP denoting recipient + PP[with + NP denoting resource]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/provide-recipient-with-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/provide-recipient-with-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/provide-recipient-with-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/provide-recipient-with-001/"
+  },
+  "entry": {
+    "id": "provide-recipient-with-001",
+    "name": "Provision with <i>provide</i> or <i>supply X with Y</i>",
+    "pattern": "VP[Head:provide or supply + Od:NP denoting recipient + PP[with + NP denoting resource]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents the object referent as receiving or gaining access to a resource.",
+        "details": "In <i>We supplied the hikers with maps</i>, the hikers get the maps. Compare <i>We supplied maps to the hikers</i>, with the resource as object. Compare also <i>We guided the hikers with maps</i> on the reading where the guides used maps. In the provision frame the resource can be something abstract, as in <i>provided us with information</i>.",
+        "examples": [
+          {
+            "form": "In early 2001, New York [provided its firefighters with new digital radios].",
+            "note": "The firefighters get the radios.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-13.5.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Decim [supplied us with the steel dies].",
+            "note": "The authors report receiving equipment.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/biomed/1472-6831-3-1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [supplied the hikers with maps].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We [supplied maps to the hikers].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "transitive-to-recipient-001",
+        "relationship": "related-to",
+        "notes": "The resource can instead appear as object with the recipient in a <i>to</i> phrase."
+      },
+      {
+        "id": "locative-location-variant-001",
+        "relationship": "related-to",
+        "notes": "Both put an affected participant before <i>with</i>. Supplying a resource need involve no covering or filling."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In the provision reading the <i>with</i> phrase identifies what becomes available to the object referent, even if the provider makes no use of it.",
+        "evidence": "OANC gives equipment and recipient pairings with both verbs. The contrast with an instrument used by the subject is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Supply the hikers with maps",
+      "summary": "The same delivery can put the people or the supplies first.",
+      "body": "Read the words right after <i>supplied</i>. If they name the hikers, look for <i>with</i> to find out what they got. If they name the maps, look for <i>to</i> to find who got them.",
+      "examples": [
+        {
+          "text": "We [supplied the hikers with maps].",
+          "from": "entry"
+        },
+        {
+          "text": "We [supplied maps to the hikers].",
+          "from": "entry"
+        }
+      ],
+      "try": "Try <i>guided the hikers with maps</i>. Could the guides keep all the maps in their own hands?"
+    },
+    "teacher": {
+      "summary": "Track the same two participants across a change of object.",
+      "explain": "In the first version the recipient is the direct object. The resource follows <i>with</i>. In the second the resource is the object and the recipient follows <i>to</i>. The provision reading differs from an instrumental reading of <i>with</i>.",
+      "examples": [
+        {
+          "text": "We [supplied the hikers with maps].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We [supplied maps to the hikers].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give pairs cards naming recipients and resources. Ask them to report the same delivery in both orders, changing the preposition too."
+    },
+    "child": {
+      "hook": "Who got the maps?",
+      "explain": "The hikers did. You can name the hikers first or the maps first. Both ways tell the same story.",
+      "examples": [
+        {
+          "text": "We [supplied the hikers with maps].",
+          "from": "entry"
+        }
+      ],
+      "play": "Hand a pencil to a friend. Tell someone whom you supplied with a pencil."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Provision with <i>provide</i> or <i>supply X with Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/provide-recipient-with-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

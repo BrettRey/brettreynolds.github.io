@@ -4,7 +4,7 @@
 - pattern: can or may + first-person subject + plain-form VP in a permission request
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/can-may-i-permission-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Authority and circumstances support the permission reading. With can, the same c
 ## Related constructions
 
 - Compare: Modal Interrogative Request (`modal-interrogative-request-001`): The second-person request frame asks the addressee to act. The first-person permission use asks them to authorize the speaker’s action.
+- Compare: Affirmative response *You bet!* (`you-bet-affirmation-001`)
 
 ## Sources
 
@@ -27,3 +28,23 @@ Authority and circumstances support the permission reading. With can, the same c
 ## Projection
 
 An answer can grant permission while leaving performance of the action to the speaker.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Can I sit here?
+
+A question can ask someone to let you do something.
+
+You know how to sit down. You’re giving someone a chance to say whether it’s okay to take the seat.
+
+### Teacher
+
+A question can ask someone to let you do something.
+
+Both auxiliaries can introduce a request for permission with a first-person subject and a plain-form verb. A person trying out a low chair after an injury might genuinely wonder about ability with *can*.
+
+### Child
+
+Is this seat free?
+
+You know how to sit down. You’re giving someone a chance to say whether it’s okay to take the seat.

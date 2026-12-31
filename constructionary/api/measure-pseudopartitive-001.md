@@ -4,7 +4,7 @@
 - pattern: NP[quantified measure expression + of + substance or plural nominal expression]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-pseudopartitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,13 +15,17 @@ Uses a unit or container expression to specify quantity.
 
 ## Related constructions
 
+- Compare: Softened assessment with *a bit of a* (`a-bit-of-a-assessment-001`)
 - Interacts with: Singular Agreement with an Amount Expression (`amount-singular-agreement-001`)
 - Compare: Additive *another* before a Measure or Cardinal (`another-additive-measure-001`)
+- Compare: Large amount with *a great deal of* or *a good deal of* (`deal-of-large-amount-001`)
+- Compare: Small number with *a handful of* (`handful-of-small-number-001`)
 - Compare: Magnitude Quantifier Construction (`magnitude-quantifier-001`)
 - Compare: Measure Genitive Premodifier (`measure-genitive-001`)
 - A kind of: Noun Phrase (`np-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Compare: Agreement through a Number-Transparent Nominal (`number-transparent-agreement-001`)
+- Compare: Counting items with *piece of* (`piece-of-item-001`)
 - Compare: True Partitive with *of* (`true-partitive-001`)
 
 ## Sources

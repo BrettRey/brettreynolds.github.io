@@ -1,0 +1,160 @@
+{
+  "id": "around-the-corner-place-001",
+  "name": "Nearby place with <i>around the corner</i>",
+  "pattern": "Locative <i>around the corner</i> or <i>round the corner</i>, optionally with <i>just</i> and a <i>from</i> phrase naming a landmark.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/around-the-corner-place-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/around-the-corner-place-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/around-the-corner-place-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/around-the-corner-place-001/"
+  },
+  "entry": {
+    "id": "around-the-corner-place-001",
+    "name": "Nearby place with <i>around the corner</i>",
+    "pattern": "Locative <i>around the corner</i> or <i>round the corner</i>, optionally with <i>just</i> and a <i>from</i> phrase naming a landmark.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a place as nearby by way of a turn.",
+        "details": "The listener may have to recover the starting point from a route already being described. A <i>from</i> phrase can make it explicit. <i>Just</i> highlights the short distance. Compare a path description such as <i>the truck swung around the corner</i>, which traces movement without necessarily locating a nearby destination.",
+        "examples": [
+          {
+            "form": "[Just around the corner from the station] is the Tourist Information Centre",
+            "note": "A named landmark supplies the starting point.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Around the corner] is a trio of impossibly pretty plazas.",
+            "note": "The route supplies the reference point.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Barcelona-WhereToGo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The port is virtually [round the corner from the passeig].",
+            "note": "The shorter form <i>round</i> occurs with a landmark.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToIbiza.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The bakery is [just around the corner from the bus stop].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "next-door-001",
+        "relationship": "related-to",
+        "notes": "An adjoining building can be next door. A place around the corner need only be close by way of a turn."
+      },
+      {
+        "id": "path-complement-001",
+        "relationship": "related-to",
+        "notes": "The same words can specify a route followed by a moving object."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In answer to <i>Where is it?</i>, a speaker can leave the landmark implicit when the listener already has a starting point.",
+        "evidence": "The guidebooks alternate between implicit and named reference points. The tendency to infer a short distance is the proposed contribution of the locative use.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Just around the corner",
+      "summary": "A turn can be the clue that helps you find a nearby place.",
+      "body": "You can’t see the bakery from the bus stop. Walk to the corner and turn. The speaker expects you to find the bakery close by. The bus itself can go around the corner and keep going for miles.",
+      "examples": [
+        {
+          "text": "The bakery is [just around the corner from the bus stop].",
+          "from": "constructed"
+        },
+        {
+          "text": "The bus swung [around the corner].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A turn can be the clue that helps you find a nearby place.",
+      "explain": "In the first example the phrase locates the bakery relative to a landmark. The second describes a path. Try giving the directions from the bus stop and leaving out <i>from the bus stop</i>.",
+      "examples": [
+        {
+          "text": "The bakery is [just around the corner from the bus stop].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The bus swung [around the corner].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Let pairs sketch a street corner. One student locates a building and the other describes a vehicle’s route past it."
+    },
+    "child": {
+      "hook": "Why can’t we see the bakery yet?",
+      "explain": "The bakery is close. We have to turn the corner to find it.",
+      "examples": [
+        {
+          "text": "The bakery is [just around the corner from the bus stop].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Make a corner with two books. Hide a small toy just around the corner from another toy."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Nearby place with <i>around the corner</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/around-the-corner-place-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

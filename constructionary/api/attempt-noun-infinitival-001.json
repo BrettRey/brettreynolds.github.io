@@ -1,0 +1,176 @@
+{
+  "id": "attempt-noun-infinitival-001",
+  "name": "The goal of <i>an attempt to do X</i>",
+  "pattern": "Nominal headed by <i>attempt</i> or <i>effort</i> with a to-infinitival complement.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/attempt-noun-infinitival-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/attempt-noun-infinitival-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/attempt-noun-infinitival-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/attempt-noun-infinitival-001/"
+  },
+  "entry": {
+    "id": "attempt-noun-infinitival-001",
+    "name": "The goal of <i>an attempt to do X</i>",
+    "pattern": "Nominal headed by <i>attempt</i> or <i>effort</i> with a to-infinitival complement.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names an effort and specifies the result someone tries to bring about.",
+        "details": "The infinitival supplies the goal and leaves its achievement open. In <i>her attempt to break the record</i> the attempt itself fills no position in <i>break the record</i>. Compare <i>a record to break</i>, where the record is understood as object of <i>break</i>. The boundary between noun complement and a separate purpose adjunct requires attention when both readings fit.",
+        "examples": [
+          {
+            "form": "His [attempts to daunt contestants]",
+            "note": "The contestants are the object of <i>daunt</i>.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/53/ArticleIP_56265.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "an [attempt to improve their own prospects]",
+            "note": "The intended improvement is specified.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/32/ArticleIP_2043.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[efforts to adopt children]",
+            "note": "The infinitival identifies the aim of the efforts.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1025.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Her [effort to open the lock] failed.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "infinitival-relative-modifier-001",
+        "relationship": "related-to",
+        "notes": "In the relative construction, the head noun corresponds to a gap in the infinitival."
+      },
+      {
+        "id": "infinitival-purpose-adjunct-001",
+        "relationship": "related-to",
+        "notes": "The goal can also be introduced outside the NP, as in <i>She fetched a key to open the lock</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An explicit report of failure is compatible with the goal description even when the infinitival contains all the objects its verb requires.",
+        "evidence": "Collins groups nouns of attempted action. The corpus examples illustrate expressed objects. The failure continuation is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-nouns-n-to-inf",
+        "locator": "N to-inf",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The inventory groups several uses of nouns followed by to-infinitivals."
+      },
+      {
+        "source": "cobuild-nouns-the-attempt-group",
+        "locator": "The ‘attempt’ group under N to-inf",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The attempt group includes both <i>attempt</i> and <i>effort</i>."
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "An effort to open the lock",
+      "summary": "Trying to do something leaves success up in the air.",
+      "body": "Her goal was to open the lock. She tried and failed. In <i>a lock to open</i> the lock itself is the thing she would open.",
+      "examples": [
+        {
+          "text": "Her [effort to open the lock] failed.",
+          "from": "entry"
+        },
+        {
+          "text": "She found a lock to open.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Names an effort and specifies the result someone tries to bring about.",
+      "explain": "Compare the complete sequence <i>open the lock</i> following <i>effort</i> with <i>a lock to open</i>, where the lock supplies the understood object. The distinction helps separate a goal complement from a relative modifier.",
+      "examples": [
+        {
+          "text": "Her [effort to open the lock] failed.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "She found a lock to open.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Complete <i>Her attempt to finish the race</i> in two ways, one with success and one with failure. Compare <i>a race to finish</i>."
+    },
+    "child": {
+      "hook": "Did the lock open?",
+      "explain": "She made an effort. That tells you she tried. You need the end of the story to know whether she got the lock open.",
+      "examples": [
+        {
+          "text": "Her [effort to open the lock] failed.",
+          "from": "entry"
+        }
+      ],
+      "play": "Describe an attempt to build a tower. Give the story a happy ending and then a wobbly one."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"The goal of <i>an attempt to do X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/attempt-noun-infinitival-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

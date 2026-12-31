@@ -4,7 +4,7 @@
 - pattern: NP[(Det) + deverbal Nom + PP[of + argument NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deverbal-noun-of-argument-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -35,7 +35,9 @@ The *of*-PP expresses a participant in the event denoted by the deverbal noun. I
 - Compare: Deverbal Noun in *-ing* (`deverbal-ing-nominal-001`)
 - Compare: Noun with a Declarative Content Complement (`content-clause-in-np-001`)
 - Compare: Genitive Subject in a Gerund-Participial (`genitive-ing-subject-001`)
-- Compare: Subject-determiner (Genitive NP) (`subject-determiner-001`)
+- Compare: Medial Adverb Phrase in a Nominal (`nominal-medial-adverb-001`)
+- Compare: Attributing conduct with *on the part of X* (`on-the-part-of-attribution-001`)
+- Compare: Subject-determiner of an event noun (subject reading) (`subject-determiner-001`)
 
 ## Sources
 

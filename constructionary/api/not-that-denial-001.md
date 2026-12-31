@@ -4,7 +4,7 @@
 - pattern: Non-embedded not followed by a finite that-clause.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-that-denial-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The denial can stand as a separate sentence or follow the remark as a supplement
 
 ## Related constructions
 
+- Compare: Qualification with *mind you* (`mind-you-qualification-001`)
 - Compare: Constituent Negation with *not* (`constituent-not-negation-001`): In the comparison, not modifies clear within a clause. In the inference-denying use, not that P qualifies the preceding remark.
 - Compare: Qualified Negative *Not that X knows of* (`not-that-x-knows-of-001`)
 
@@ -28,3 +29,23 @@ The denial can stand as a separate sentence or follow the remark as a supplement
 ## Projection
 
 The short form can follow an otherwise complete remark and deny a proposition that the remark might suggest. Its effect falls on the inference from the preceding turn.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Not that I mind
+
+You can head off a conclusion someone might draw.
+
+You might think I want my chair back. The extra words tell you I’m fine with lending it.
+
+### Teacher
+
+You can head off a conclusion someone might draw.
+
+The added words deny an inference while leaving the earlier observation intact. In the contrast the speaker expresses the very objection previously denied.
+
+### Child
+
+Is it okay to borrow the chair?
+
+You might think I want my chair back. The extra words tell you I’m fine with lending it.

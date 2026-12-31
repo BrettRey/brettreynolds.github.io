@@ -4,7 +4,7 @@
 - pattern: NP[vocative]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/vocative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -34,7 +34,9 @@ Forms its own intonation phrase, typically with fall-rise or level contour; summ
 - Alternates with: Directive-Ostensive Construction (`directive-ostensive-001`)
 - Compare: Directive-Ostensive Construction (`directive-ostensive-001`)
 - Can be how this appears: Exclamation (`exclamation-001`)
+- Compare: Opening an exchange with *How are you?* (`how-are-you-greeting-001`)
 - Interacts with: Kin Title with a Personal Name (`kin-title-name-001`)
+- Compare: Reaction with *Oh my God!* (`oh-my-god-reaction-001`)
 - Part of: Paired-NP Introduction (`paired-np-introduction-001`)
 - See also: Strong Proper Name Construction (`strong-proper-name-001`)
 - Compare: Title with a Personal Name (`title-personal-name-001`)

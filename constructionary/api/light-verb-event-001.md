@@ -4,7 +4,7 @@
 - pattern: VP[light V + Od:NP[event]]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/light-verb-event-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,9 +14,14 @@ Packages an event in a nominal while the verbal head carries tense and complemen
 
 ## Related constructions
 
+- Compare: Directed action with *give someone a look* or *a call* (`give-event-ditransitive-001`)
+- Compare: Trying something with *give it a try* (`give-try-attempt-001`)
+- Compare: Monitoring and looking out with *keep an eye on* or *keep an eye out for* (`keep-eye-watch-001`)
 - A kind of: Monotransitive VP (`monotransitive-vp-001`)
 - Compare: Cognate Event Object (`cognate-event-object-001`)
 - Compare: Iterative *re-* on a Verb (`re-iterative-prefix-001`)
+- Compare: Developing a preference with *take a liking* or *a fancy to X* (`take-liking-to-001`)
+- Compare: Attempts with *take a stab at*, *take a crack at* or *have a go at* (`take-stab-at-attempt-001`)
 
 ## Sources
 

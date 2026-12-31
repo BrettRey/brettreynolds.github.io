@@ -4,7 +4,7 @@
 - pattern: Coordination[bare singular count form + and + bare singular count form]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-noun-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The context may make the pair identifiable or introduce its members as new. In t
 - A kind of: Coordination (`coordination-001`): The pair has coordinate structure.
 - Compare: Strong Proper Name Construction (`strong-proper-name-001`): A separate construction licenses bare referential names, including some common-noun forms.
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
+- Compare: Coordinative Compound Noun for Shared Roles (`shared-role-compound-001`)
 
 ## Projection
 

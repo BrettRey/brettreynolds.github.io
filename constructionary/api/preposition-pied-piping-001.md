@@ -4,7 +4,7 @@
 - pattern: relative [PP[P + relative NP] + clause with linked gap]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/preposition-pied-piping-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Places a preposition and relative expression together at the front of the relati
 - Interacts with: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`)
 - Compare: Prepositional Passive (`prepositional-passive-001`): *To whom Jo spoke* fronts the preposition with its complement. *Jo was spoken to* leaves the preposition behind when its complement is realized as passive subject.
+- Compare: Preposition Stranding (`preposition-stranding-001`)
 
 ## Sources
 

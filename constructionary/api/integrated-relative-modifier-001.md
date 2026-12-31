@@ -4,7 +4,7 @@
 - pattern: Nominal[... antecedent ... + relative clause containing a linked gap]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/integrated-relative-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,6 +28,7 @@ A nominal containing a relative can describe a subset, as with *the books Kim bo
 - Kinds of this: Long-Distance Dependency in an Integrated Relative (`long-distance-relative-001`)
 - Interacts with: Genitive *whose* Relative (`possessive-relative-whose-001`)
 - Interacts with: Preposition Fronting in a Relative (`preposition-pied-piping-001`)
+- Compare: Subject contact relatives such as *There’s a girl wants to see you* (`subject-contact-relative-001`)
 - Compare: Exemplifying *such as* (`such-as-exemplification-001`)
 
 ## Sources

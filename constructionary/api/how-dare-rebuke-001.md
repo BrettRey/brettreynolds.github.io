@@ -4,7 +4,7 @@
 - pattern: How dare + overt subject + plain-form verbal complement.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/how-dare-rebuke-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,3 +28,23 @@ In the rebuke, dare precedes the subject and takes a plain-form verb complement.
 ## Projection
 
 The rebuke licenses dare before a third-person subject and a plain-form verbal complement. An explanation of how the person found the courage answers the ordinary question.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: How dare you!
+
+A speaker can use a question form to tell someone they’ve gone too far.
+
+The speaker is angry that someone read a private diary. An answer about how they opened the book would miss the point.
+
+### Teacher
+
+A speaker can use a question form to tell someone they’ve gone too far.
+
+The auxiliary *dare* precedes the subject and takes a plain-form complement. A third-person subject lets the speaker express outrage at someone outside the conversation.
+
+### Child
+
+Who opened the diary?
+
+The speaker is angry that someone read a private diary. An answer about how they opened the book would miss the point.

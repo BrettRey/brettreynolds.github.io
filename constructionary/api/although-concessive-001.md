@@ -4,7 +4,7 @@
 - pattern: PP[although + finite or licensed reduced predication]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/although-concessive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,7 +20,13 @@ Acknowledges a circumstance that might have counted against the main claim.
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)
 - Compare: Concessive Preposing with *as*: *Strange as it seems* (`concessive-as-preposing-001`)
+- Compare: Acknowledged obstacle with *even though* (`even-though-concession-001`)
+- Compare: Concession with *for all her skill* and similar phrases (`for-all-concession-001`)
 - Compare: *If necessary*, *Wherever Possible* (`if-necessary-possible-001`)
+- Compare: Concessive *much as* (`much-as-concession-001`)
+- Compare: Concession before or after an NP with *notwithstanding* (`notwithstanding-concession-001`)
+- Compare: Counterpoint with final *though* (`though-final-counterpoint-001`)
+- Compare: Contrasting facts with *whereas*, *while* or *whilst* (`whereas-while-contrast-001`)
 
 ## Sources
 

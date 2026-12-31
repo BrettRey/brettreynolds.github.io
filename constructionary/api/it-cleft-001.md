@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:it + be + PredComp:XP + cleft relative Clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-cleft-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ In *it was Kim who was sacked*, *Kim* supplies the value and the relative sets o
 - A kind of: Clause (`clause-001`): The construction is headed by a VP in a matrix clause.
 - Compare: Relative Use of Indeterminates (`relative-word-001`): The cleft relative can be marked by a relative word; *that* and zero relatives also occur.
 - Compare: Subject Extraposition (`subject-extraposition-001`): *It was Jo who opened the window* identifies the focused value. *It was surprising that Jo opened the window* places the content of the evaluation after the predicate.
+- Kinds of this: Delayed occurrence with *it wasn’t until X that …* (`not-until-cleft-001`)
 - Compare: Pseudo-Cleft (`pseudo-cleft-001`)
 
 ## Sources

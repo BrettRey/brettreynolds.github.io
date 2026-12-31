@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[x's way] + Comp:PP[locative, path/goal/direction]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/way-motion-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,6 +26,8 @@ CGEL analyzes *x's way* as an Od, not as a preposition or as part of the followi
 
 ## Related constructions
 
+- Compare: Obtaining access with *get your hands on* or *lay your hands on* (`hands-on-access-001`)
+- Compare: An accompanying activity in *one’s way* motion (`way-accompanying-activity-001`)
 - A kind of: Verb Phrase (`vp-001`): *Way*-motion is a VP-level argument-structure specialization
 - Contains: Noun Phrase (`np-001`): The fixed *x's way* constituent is an NP functioning as Od
 - Interacts with: Genitive *'s* (`genitive-s-001`): Non-pronominal *x's way* NPs realize the determiner through the genitive-s construction

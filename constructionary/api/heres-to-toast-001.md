@@ -4,7 +4,7 @@
 - pattern: Fixed here’s to followed by an expression naming the recipient or occasion of a toast.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/heres-to-toast-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The complement of to can name a person or group being honoured or a future outco
 
 ## Related constructions
 
+- Compare: Good wishes with *have a nice day* and similar leave-takings (`have-good-wish-001`)
 - Compare: Clause-Analogue Construction (`clause-analogue-001`): Relevant as a comparison for standalone speech-act expressions. The internal head status of the toast formula remains open.
 
 ## Sources
@@ -27,3 +28,23 @@ The complement of to can name a person or group being honoured or a future outco
 ## Projection
 
 The expression can propose a toast to a person or a desired outcome. A response can raise a glass or echo the toast.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Here’s to the team!
+
+You can raise a glass to honour someone or wish for something.
+
+Everyone lifts a cup. Saying the team’s name this way invites the whole group to cheer for them.
+
+### Teacher
+
+You can raise a glass to honour someone or wish for something.
+
+The complement of *to* can identify an honouree or a hoped-for outcome. The formula performs the toast. In *Here’s your cup* the speaker can simply hand something over.
+
+### Child
+
+Who deserves a cheer?
+
+Everyone lifts a cup. Saying the team’s name this way invites the whole group to cheer for them.

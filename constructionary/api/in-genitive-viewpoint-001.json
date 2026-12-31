@@ -1,0 +1,147 @@
+{
+  "id": "in-genitive-viewpoint-001",
+  "name": "Viewpoint with <i>in my view</i> or <i>in my opinion</i>",
+  "pattern": "PP[<i>in</i> + genitive + <i>view</i> or <i>opinion</i>] framing a claim or question",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/in-genitive-viewpoint-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/in-genitive-viewpoint-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/in-genitive-viewpoint-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/in-genitive-viewpoint-001/"
+  },
+  "entry": {
+    "id": "in-genitive-viewpoint-001",
+    "name": "Viewpoint with <i>in my view</i> or <i>in my opinion</i>",
+    "pattern": "PP[<i>in</i> + genitive + <i>view</i> or <i>opinion</i>] framing a claim or question",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies whose judgment is being reported or requested.",
+        "details": "The person identified by the genitive can differ from the speaker and from the subject of the clause. With <i>your</i>, a question can solicit the addressee’s judgment. The same words can also occur inside the complementation of another expression, as in <i>confidence in her opinion</i>.",
+        "examples": [
+          {
+            "form": "[In his view], this includes all kinds of public service.",
+            "note": "The reporter attributes an interpretation to someone else.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/14/Article247_3715.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[In your opinion], what exactly is the \"counterculture\" today?",
+            "note": "The question solicits an assessment.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3427.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[In Jo’s view], the path is safe.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "[In my opinion], the path is safe.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "if-you-ask-me-001",
+        "relationship": "related-to",
+        "notes": "The speaker can volunteer a personal assessment with either <i>if you ask me</i> or <i>in my view</i>. The viewpoint phrase also allows another person as source."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the genitive can change who is answerable for an assessment while the rest of the claim remains fixed.",
+        "evidence": "Both the reported assessment and the direct question are attested. The fixed-clause comparison tests how the source changes.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "In whose view?",
+      "summary": "You can pass on a judgment without saying you share it.",
+      "body": "Jo thinks the path is safe. The person telling us about Jo might have doubts. In the second sentence the speaker takes responsibility for the judgment.",
+      "examples": [
+        {
+          "text": "[In Jo’s view], the path is safe.",
+          "from": "entry"
+        },
+        {
+          "text": "[In my opinion], the path is safe.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies whose judgment is being reported or requested.",
+      "explain": "Identify the viewpoint holder separately from the grammatical subject <i>the path</i>. Swap <i>Jo’s</i> for <i>my</i> with <i>view</i> held constant. Then try <i>In your opinion, is the path safe?</i>",
+      "examples": [
+        {
+          "text": "[In Jo’s view], the path is safe.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[In my opinion], the path is safe.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give two pupils different views of a film. Ask a reporter to attribute both judgments without revealing their own."
+    },
+    "child": {
+      "hook": "Who thinks the path is safe?",
+      "explain": "Jo does. You might disagree with Jo and still tell a friend what Jo thinks.",
+      "examples": [
+        {
+          "text": "[In Jo’s view], the path is safe.",
+          "from": "entry"
+        }
+      ],
+      "play": "Ask a friend which game is best. Report their answer and then add <i>In my opinion</i> and your answer."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Viewpoint with <i>in my view</i> or <i>in my opinion</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/in-genitive-viewpoint-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: VP[scalar-change V + PP[by + measure NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/scalar-change-by-measure-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Quantifies the amount of change on an ordered scale.
 
 ## Related constructions
 
+- Compare: Progressive change with *by the minute* or *by the day* (`by-the-unit-change-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
 

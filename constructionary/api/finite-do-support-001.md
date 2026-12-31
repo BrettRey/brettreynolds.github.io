@@ -4,7 +4,7 @@
 - pattern: Clause[finite do + plain-form VP] in inversion or clause negation
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/finite-do-support-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -19,8 +19,11 @@ Supplies a finite auxiliary when the construction requires one and the ordinary 
 - Compare: Imperative Negation with *do*-support (`imperative-negation-do-001`): Imperative *do* also occurs before *be*.
 - Interacts with: Closed Interrogative Clause (`closed-interrogative-clause-001`): *Did Jo leave?* inserts finite *do* when the clause needs inversion and has no other auxiliary. *Has Jo left?* inverts the auxiliary already present.
 - Interacts with: Finite Auxiliary with *not* (`primary-auxiliary-negation-001`): *Jo didn’t leave* uses *do* to host negation. *Jo hasn’t left* uses the existing auxiliary.
+- Compare: Assurance with *I kid you not* (`i-kid-you-not-001`)
 - Compare: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`)
 - Compare: Preposed Verbal Predicate (`preposed-predicate-001`)
+- Compare: Subject–Auxiliary Inversion (`subject-auxiliary-inversion-001`)
+- Compare: Asking about work with *What do you do?* (`what-do-you-do-occupation-001`)
 
 ## Sources
 

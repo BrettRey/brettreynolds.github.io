@@ -4,7 +4,7 @@
 - pattern: NP[Det:a few + plural count nominal, or Det:a little + non-count nominal]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/positive-paucal-a-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Presents a small quantity as a positive amount.
 
 ## Related constructions
 
+- Compare: Small number with *a handful of* (`handful-of-small-number-001`)
 - A kind of: Determined Noun Phrase (`np-det-001`)
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`)
 

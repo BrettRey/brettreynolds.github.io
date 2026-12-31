@@ -1,0 +1,165 @@
+{
+  "id": "what-do-you-do-occupation-001",
+  "name": "Asking about work with <i>What do you do?</i>",
+  "pattern": "bare <i>what do you do?</i> in an exchange about someone’s occupation",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/what-do-you-do-occupation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/what-do-you-do-occupation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/what-do-you-do-occupation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/what-do-you-do-occupation-001/"
+  },
+  "entry": {
+    "id": "what-do-you-do-occupation-001",
+    "name": "Asking about work with <i>What do you do?</i>",
+    "pattern": "bare <i>what do you do?</i> in an exchange about someone’s occupation",
+    "type": "pragmatic",
+    "meanings": {
+      "1": {
+        "definition": "Invites the listener to identify their line of work.",
+        "details": "An occupation can answer the question even though the speaker names no job or workplace. Another activity made salient by the preceding talk can supply a different domain. The analysis leaves open how much of the work reading comes from conversational expectations alone.",
+        "examples": [
+          {
+            "form": "uh do you work yes i do [what do you do] uh i'm a data manager",
+            "note": "Switchboard t5 (A). A asks about employment in t3. After B’s affirmative t4, A asks the follow-up and B supplies a job title in t6.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/29/sw2911-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[What do you do?] Where, where are you working now? Now I'm starting my whole lifeguard thing this summer.",
+            "note": "Charlotte t84 (KM). The follow-up asks explicitly about work. SA describes a summer job in t85.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/AverittShannon.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "do you regularly exercise regularly yeah i sure do [what do you do] uh i ride a bicycle",
+            "note": "Switchboard t4 (B). Contrast. B asks about exercise in t2. A confirms in t3 and answers B’s follow-up by naming an activity in t5.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/28/sw2893-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "“Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "open-interrogative-clause-001",
+        "relationship": "related-to",
+        "notes": "The open question leaves the activity to be specified."
+      },
+      {
+        "id": "finite-do-support-001",
+        "relationship": "related-to",
+        "notes": "The first <i>do</i> is an auxiliary before the subject. The second is the lexical verb."
+      },
+      {
+        "id": "what-do-you-say-proposal-001",
+        "relationship": "related-to",
+        "notes": "Changing the last verb can lead to a different conversational task, such as inviting a decision."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In an exchange about employment a job title can resolve the question. The same wording after a question about exercise can elicit an activity instead.",
+        "evidence": "The two Switchboard sequences vary the prior question. The Charlotte interviewer adds an explicit question about work. None establishes an occupational default out of context.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What do you do?",
+      "summary": "The conversation helps you tell when someone is asking about your job.",
+      "body": "If you’ve just said you work at a museum, <i>I’m a guide</i> makes sense as an answer. If you’ve been talking about exercise, describe how you keep active. The question can sound exactly the same.",
+      "examples": [
+        {
+          "text": "“Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”",
+          "from": "entry"
+        },
+        {
+          "text": "“Do you exercise?” “Yes.” “What do you do?” “I ride my bike.”",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Invites the listener to identify their line of work.",
+      "explain": "Compare the question before each <i>Yes</i>. It supplies the topic. In the follow-up the first <i>do</i> helps form the question and the second stands for the activity being asked about.",
+      "examples": [
+        {
+          "text": "“Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "“Do you exercise?” “Yes.” “What do you do?” “I ride my bike.”",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give pairs a workplace and a sports club. Have each pair write an exchange ending in the same question and a different answer. Swap the answers and discuss the effect."
+    },
+    "child": {
+      "hook": "What does a guide do?",
+      "explain": "When you hear <i>What do you do?</i> after talk about jobs, you can give the name of a job. After talk about exercise, you can name a sport.",
+      "examples": [
+        {
+          "text": "“Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend you work at a zoo. Ask a friend to find out your job with <i>What do you do?</i>"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Asking about work with <i>What do you do?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/what-do-you-do-occupation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

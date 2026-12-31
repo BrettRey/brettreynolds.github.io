@@ -1,0 +1,169 @@
+{
+  "id": "uncertainty-adjective-question-001",
+  "name": "Unresolved questions after <i>unsure</i> and <i>uncertain</i>",
+  "pattern": "Predicative adjective of uncertainty + subordinate interrogative clause, finite or infinitival.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/uncertainty-adjective-question-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/uncertainty-adjective-question-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/uncertainty-adjective-question-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/uncertainty-adjective-question-001/"
+  },
+  "entry": {
+    "id": "uncertainty-adjective-question-001",
+    "name": "Unresolved questions after <i>unsure</i> and <i>uncertain</i>",
+    "pattern": "Predicative adjective of uncertainty + subordinate interrogative clause, finite or infinitival.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies an issue whose answer remains unsettled for the person described.",
+        "details": "In <i>They’re unsure whether Jo left</i>, the open issue is whether the departure occurred. In <i>They’re unsure where to go</i>, it is a choice of destination. The question can follow the adjective directly. Compare <i>They’re unsure about the route</i>, with a PP that names the topic without spelling out the question. This grouping makes no claim that every adjective of doubt admits every clause type.",
+        "examples": [
+          {
+            "form": "She's also [uncertain whether natural nicotine has been studied enough].",
+            "note": "A finite closed question.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/plos/journal.pbio.0020404.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "To this day historians are [unsure what those resonant syllables actually mean].",
+            "note": "A finite open question.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL19_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "we are [unsure where to turn].",
+            "note": "The infinitival concerns a possible course of action.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/non-fiction/OUP/Fletcher/ch10.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We’re [unsure which path to take].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "closed-interrogative-whether-001",
+        "relationship": "related-to",
+        "notes": "The subordinate question after <i>uncertain</i> can give a yes-or-no choice."
+      },
+      {
+        "id": "infinitival-open-interrogative-001",
+        "relationship": "related-to",
+        "notes": "In <i>unsure which train to take</i> the choice concerns a prospective action."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The listener can identify a question at issue without taking the sentence to supply its answer. A contemplated choice can appear in infinitival form.",
+        "evidence": "COBUILD identifies finite and infinitival interrogatives after selected adjectives. OANC provides three combinations. The distribution over individual adjectives remains to be tested.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-adj-uncertain",
+        "locator": "ADJ wh / The 'uncertain' group",
+        "relation": "discusses",
+        "note": "Distinguishes finite questions and infinitival alternatives after selected adjectives.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Unsure where to go",
+      "summary": "You can put the question that’s bothering you right after <i>unsure</i>.",
+      "body": "Which path should we take? We haven’t decided. We can tell someone about that choice without asking them to choose for us. We could also be unsure whether a path is open.",
+      "examples": [
+        {
+          "text": "We’re [unsure which path to take].",
+          "from": "entry"
+        },
+        {
+          "text": "We’re [uncertain whether the bridge is open].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Recover the question that the adjective introduces.",
+      "explain": "The first clause presents an open choice in infinitival form. The second presents a closed question with <i>whether</i>. Compare the order in <i>Is the bridge open?</i> with <i>whether the bridge is open</i>.",
+      "examples": [
+        {
+          "text": "We’re [unsure which path to take].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We’re [uncertain whether the bridge is open].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give each pair a map with an uncertain crossing. Have them write a question for the guide and then report their uncertainty to a friend."
+    },
+    "child": {
+      "hook": "Which path should we take?",
+      "explain": "We’re unsure which path to take. We can see the choices, but we haven’t picked one yet.",
+      "examples": [
+        {
+          "text": "We’re [unsure which path to take].",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw paths to a castle and a lake. Tell a friend what you’re unsure about."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Unresolved questions after <i>unsure</i> and <i>uncertain</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/uncertainty-adjective-question-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

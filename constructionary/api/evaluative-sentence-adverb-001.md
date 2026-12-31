@@ -4,7 +4,7 @@
 - pattern: evaluative AdvP + clause, often separated prosodically
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-sentence-adverb-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Expresses the speaker’s evaluation of the reported situation.
 
 - Compare: Speech-Act or Evidential *because* (`evidential-because-001`)
 - Compare: Speech-Act Adverbial (`speech-act-adverbial-001`)
+- Compare: Approval with *to someone’s credit* (`to-genitive-credit-001`)
 
 ## Sources
 

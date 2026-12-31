@@ -4,7 +4,7 @@
 - pattern: VP[fixed had + better + plain infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/directive-had-better-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Recommends a course of action, often implying an adverse consequence otherwise.
 
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Central Modal with a Plain-Form Complement (`modal-plain-complement-001`)
+- Compare: Advice with *you might want to* (`might-want-to-advice-001`)
 
 ## Sources
 

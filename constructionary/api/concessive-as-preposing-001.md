@@ -4,7 +4,7 @@
 - pattern: Clause[Prenucleus:AdjP or VP (predicate) + as + Subject:NP + verb (+ gap linked to the Prenucleus)] in concessive adjunct function
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/concessive-as-preposing-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -25,6 +25,7 @@ The predicate is preposed before *as*, leaving a gap after the verb: an AdjP aft
 
 - Compare: Preposed Verbal Predicate (`preposed-predicate-001`): Preposing of a predicate without *as* and without concession (*run she did*).
 - Compare: Concessive *although* Adjunct (`although-concessive-001`): Concession with a preposition and no preposing.
+- Compare: Concessive *much as* (`much-as-concession-001`)
 
 ## Sources
 

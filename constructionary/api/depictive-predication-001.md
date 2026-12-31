@@ -4,7 +4,7 @@
 - pattern: Clause[primary VP + secondary AdjP/NP predicated of a participant]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/depictive-predication-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Ascribes a condition to a participant during the primary event.
 
 ## Related constructions
 
+- Compare: Feeling at ease or uneasy with an activity (`comfort-adjective-ing-001`)
 - Compare: Subject-Oriented Resultative (`subject-resultative-001`)
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): *Ate the fish raw* gives the state of the fish at the time of eating. *Cooked the fish dry* presents dryness as a result.
 - Compare: Indefinite NP with a Modified Personal Name (`indefinite-modified-name-001`)

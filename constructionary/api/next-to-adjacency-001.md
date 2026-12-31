@@ -4,7 +4,7 @@
 - pattern: next + to-PP specifying a landmark
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/next-to-adjacency-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,9 +17,12 @@ The Constructionary lists spatial *next* as a preposition. In *next to the lamp*
 
 ## Related constructions
 
+- Compare: Opposite position with *across from* (`across-from-place-001`)
+- Compare: Spatial *in front of* (`in-front-of-place-001`)
 - Compare: Locative Next Door (`next-door-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Preposition (`preposition-001`): The proposed head takes a PP complement.
+- Compare: Physical access with *out of reach* (`out-of-reach-place-001`)
 
 ## Sources
 

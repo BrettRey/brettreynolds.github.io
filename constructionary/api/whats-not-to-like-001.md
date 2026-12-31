@@ -4,7 +4,7 @@
 - pattern: what’s not to like with optional about phrase identifying the target
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-not-to-like-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ Context can supply the target. An ironic use can exploit the clash between the e
 ## Projection
 
 A hearer can take Nothing as the invited answer. Naming a drawback challenges the implied assessment.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: What’s not to like?
+
+A question about faults can be a vote in favour.
+
+The speaker likes the sound of this place. You might have to think hard to find anything wrong with it.
+
+### Teacher
+
+A question about faults can be a vote in favour.
+
+The expected answer to the first question is close to *nothing*. An *about* phrase can identify the target explicitly. The contrast invites an actual complaint.
+
+### Child
+
+Would you like to read here?
+
+The speaker likes the sound of this place. You might have to think hard to find anything wrong with it.

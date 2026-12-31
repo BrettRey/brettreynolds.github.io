@@ -4,7 +4,7 @@
 - pattern: quantity or frequency expression + NP[a(n) + singular unit nominal]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/indefinite-rate-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,9 +18,12 @@ Expresses a ratio by pairing a numerator with a unit denominator.
 
 ## Related constructions
 
+- Compare: Forecasts with *at this rate* (`at-this-rate-projection-001`)
+- Compare: Unit of charge with *by the hour* or *by the pound* (`by-the-unit-charge-001`)
 - Compare: Distributive Rate with *each* or *apiece* (`distributive-rate-apiece-001`)
 - Contains: Indefinite NP Construction (`np-indef-001`): The denominator is an indefinite singular NP.
 - Compare: *all of* with a Stated Magnitude (`all-of-magnitude-001`): Both combine with a stated magnitude, with different interpretations.
+- Compare: Equal-unit comparison with *ounce for ounce* (`unit-for-unit-comparison-001`)
 
 ## Sources
 

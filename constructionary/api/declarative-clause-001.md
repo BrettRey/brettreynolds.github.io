@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[declarative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -31,6 +31,7 @@ Declarative is a category of syntactic form, not a statement-force category. Bas
 - Interacts with: Question (`question-001`)
 - Kinds of this: *you call that X* Challenge (`scalar-challenge-call-001`)
 - Kinds of this: Declarative Scalar Recalibration (`scalar-recalibration-declarative-001`)
+- Compare: Subject Omission in Informal Declaratives (`subject-omission-informal-001`)
 - Interacts with: Tag Question (`tag-question-001`)
 
 ## Sources

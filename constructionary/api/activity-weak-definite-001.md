@@ -4,7 +4,7 @@
 - pattern: Host expressing a conventional activity + NP[the + N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/activity-weak-definite-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *take the bus*, the transport activity can be understood without identifying 
 - Compare: Institutional Bare Singular (`bare-institutional-use-001`)
 - Compare: Definite Construction (`definite-001`)
 - Compare: Grammatical Definiteness (`grammatical-definiteness-001`)
+- Compare: Release with *hit the shelves*, *the newsstands* or *the streets* (`hit-the-shelves-release-001`)
 - Compare: Definite NP Construction (`np-def-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: VP[transitive-capable V used without an overt object]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/implicit-object-use-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Leaves a usual participant nonspecific while asserting the activity or event.
 
 ## Related constructions
 
+- Compare: Moving one thing by handling another (`caused-motion-displaced-object-001`)
 - Compare: Simple Intransitive VP (`simple-intransitive-vp-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`): Compare *Jo ate lunch* with *Jo ate*. The second leaves the food unspecified. Availability depends on the verb and its use.
 

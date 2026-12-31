@@ -4,7 +4,7 @@
 - pattern: Clause[dummy there + finite be + pivot NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/existential-there-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,12 +14,20 @@ Introduces a candidate referent or asserts its presence, availability, or occurr
 
 ## Related constructions
 
+- Compare: Futility with *there’s no point in doing X* (`existential-point-in-activity-001`)
+- Compare: Attributing a quality with *there’s a charm about X* or *there’s a logic to X* (`existential-quality-to-about-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Existential *no* with a Gerund-Participial (`existential-no-gerund-001`)
 - Compare: Presentational *there* with a Lexical Verb (`presentational-there-001`)
 - Kinds of this: Extended Existential with a Predicate (`extended-existential-001`)
+- Compare: Necessity with *have got to* (`necessity-have-got-to-001`)
+- Compare: Denying a category with *no such thing as* (`no-such-thing-as-001`)
+- Compare: Ruling out a possibility with *no way* (`no-way-clause-001`)
 - Compare: Indefinite NP Construction (`np-indef-001`)
 - Compare: Pronominal Noun Phrase (`np-pron-001`)
+- Compare: Subject contact relatives such as *There’s a girl wants to see you* (`subject-contact-relative-001`)
+- Kinds of this: Announcing a snag with *there’s just one problem* (`there-one-problem-001`)
+- Kinds of this: Qualified endorsement with *there’s something to be said for X* (`there-to-be-said-for-001`)
 
 ## Sources
 

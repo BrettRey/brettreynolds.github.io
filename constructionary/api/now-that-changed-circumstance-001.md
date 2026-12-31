@@ -4,7 +4,7 @@
 - pattern: now that + finite clause as adjunct
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/now-that-changed-circumstance-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The change can be relative to the time of a past narrative. The present frame ca
 
 ## Related constructions
 
+- Compare: Aftermath with *in the wake of* (`in-the-wake-of-aftermath-001`)
 - Compare: Content-Level *because* Adjunct (`content-because-adjunct-001`): Because introduces a reason across a wider range of contexts. Now that makes a transition to a new circumstance salient.
 
 ## Sources
@@ -27,3 +28,23 @@ The change can be relative to the time of a past narrative. The present frame ca
 ## Projection
 
 The following clause identifies the change that licenses the result or evaluation. A past narrative can shift the reference point away from the time of utterance.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Now that it’s light
+
+A change can give us a reason to act.
+
+A little while ago it was too dark. The light has changed what we can do. We can start walking again.
+
+### Teacher
+
+A change can give us a reason to act.
+
+The new circumstance supplies a time or a reason. In a past narrative *now* can belong to the characters’ moment in the story.
+
+### Child
+
+Can we see the path yet?
+
+A little while ago it was too dark. The light has changed what we can do. We can start walking again.

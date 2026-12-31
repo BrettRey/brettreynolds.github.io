@@ -4,7 +4,7 @@
 - pattern: what + participant subject + be made of in an evaluative use
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-x-is-made-of-qualities-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ Show and find out can introduce the frame in a challenge or trial context. The s
 ## Projection
 
 Successful performance can demonstrate the property sought in the evaluative use. A substance name is an answer under the material reading.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Show us what you’re made of
+
+A challenge can bring out someone’s skill or courage.
+
+A steep climb can show how hard we’ll try when we’re tired. Watch what we do on the way up.
+
+### Teacher
+
+A challenge can bring out someone’s skill or courage.
+
+In the evaluative use a performance reveals qualities of a participant. In the material reading an answer such as *wool* identifies a substance.
+
+### Child
+
+Can you make it up the hill?
+
+A steep climb can show how hard we’ll try when we’re tired. Watch what we do on the way up.

@@ -4,7 +4,7 @@
 - pattern: Clause[perfect have + past-participial VP + duration reaching the reference time]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/continuative-perfect-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,7 +18,9 @@ Presents a situation as holding through an interval ending at the relevant tempo
 - A kind of: Perfect *have* + V-en (`perfect-have-001`)
 - Compare: Experiential Perfect (`experiential-perfect-001`): *I’ve lived here since 2019* allows an ongoing-state reading. *I’ve visited three times since 2019* counts completed episodes within the same interval.
 - Interacts with: Temporal *since* with a Reference Anchor (`since-time-anchor-001`): *Since 2019* supplies the start time in *I’ve lived here since 2019*. *Since* also combines with experiential uses, so it does not force continuity.
+- Compare: Elapsed time with *it’s been X since* (`elapsed-time-since-001`)
 - Compare: Aspectual *still* and Negative *yet* (`still-yet-aspectual-001`)
+- Compare: Remote past with stressed *BIN* (`stressed-bin-001`)
 
 ## Sources
 

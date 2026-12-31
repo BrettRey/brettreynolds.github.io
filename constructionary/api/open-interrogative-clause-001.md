@@ -4,7 +4,7 @@
 - pattern: Clause: Interrogative:XP[non-subject] + (Subject:XP +) Head:VP / Subject:XP[interrogative] + Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,6 +28,7 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 
 - See also: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - See also: Echo Question (`echo-question-001`)
+- Compare: Inversion in embedded questions (`embedded-interrogative-inversion-001`)
 - See also: Exclamative Clause (`exclamative-clause-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - Compare: *God knows* with an Indeterminate Expression (`god-knows-indeterminate-001`)
@@ -39,14 +40,21 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 - Compare: Interrogative Sluicing (`interrogative-sluicing-001`)
 - Interacts with: Interrogative Use of Indeterminates (`interrogative-word-001`)
 - Kinds of this: Long-Distance Open Interrogative (`long-distance-open-interrogative-001`)
+- Compare: Criterion with *on the basis of* (`on-the-basis-of-criterion-001`)
 - A kind of: Clause (`clause-001`)
 - See also: Clause-Analogue Construction (`clause-analogue-001`): Phrase-only open-question expressions are interpreted clausally without being headed Clauses
+- Compare: Preposition Stranding (`preposition-stranding-001`)
 - Interacts with: Question (`question-001`)
 - Compare: *Since when?* Challenge (`since-when-001`)
 - Kinds of this: Dismissive *What do I care?* (`what-do-i-care-001`)
+- Compare: Asking about work with *What do you do?* (`what-do-you-do-occupation-001`)
+- Compare: Asking for clarification with *What do you mean?* (`what-do-you-mean-clarification-001`)
 - Compare: Quantity Fused Relative with *what* (`what-quantity-fused-relative-001`)
 - Compare: Qualities with *what X is made of* (`what-x-is-made-of-qualities-001`)
 - Compare: *What’s the good of X?* (`whats-good-of-001`)
+- Compare: Adverse addition with *what’s worse* (`whats-worse-addition-001`)
+- Compare: Locating an event in time with *when* (`when-time-adjunct-001`)
+- Compare: Dismissing a need with *Who needs X?* (`who-needs-dismissal-001`)
 
 ## Sources
 

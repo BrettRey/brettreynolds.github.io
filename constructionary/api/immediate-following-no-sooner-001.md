@@ -4,7 +4,7 @@
 - pattern: No sooner + inverted primary clause + than + second clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/immediate-following-no-sooner-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents one event as occurring almost immediately after another.
 
 ## Related constructions
 
+- Compare: Timing with *as soon as* (`as-soon-as-time-001`)
 - Interacts with: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`)
 - Compare: Reduced *than* Comparative Clause (`than-reduced-clause-001`)
 

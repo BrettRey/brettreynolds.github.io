@@ -4,7 +4,7 @@
 - pattern: PP[Head:P as + Comp:Clause[Subject:NP (pronoun) + passive called, known, or termed + gap (predicative, linked to the name)]] in supplement function after a name
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/naming-as-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ The clause has a gap where the name would follow *called* or *known*, and the ga
 
 ## Related constructions
 
+- Compare: Introducing a name with *also known as* and *better known as* (`known-as-alias-001`)
 - Compare: Naming *so*: *so called*, *so named* (`naming-so-001`): *So called* supplies the name anaphorically instead of by a gap.
 - Compare: Supplementary Relative (`supplementary-relative-001`): Also a supplement attached to a preceding expression, but with a relative word.
 

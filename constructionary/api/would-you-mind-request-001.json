@@ -1,0 +1,149 @@
+{
+  "id": "would-you-mind-request-001",
+  "name": "Request with <i>Would you mind doing X?</i>",
+  "pattern": "Closed interrogative <i>would you mind</i> + gerund-participial clause naming an action for the addressee.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/would-you-mind-request-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/would-you-mind-request-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/would-you-mind-request-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/would-you-mind-request-001/"
+  },
+  "entry": {
+    "id": "would-you-mind-request-001",
+    "name": "Request with <i>Would you mind doing X?</i>",
+    "pattern": "Closed interrogative <i>would you mind</i> + gerund-participial clause naming an action for the addressee.",
+    "type": "pragmatic",
+    "meanings": {
+      "1": {
+        "definition": "Asks the listener to do something by raising the possibility of an objection.",
+        "details": "The addressee is understood as the subject of the action after <i>mind</i>. A response can address the objection question or the request. <i>No, not at all</i> can deny an objection and <i>Sure</i> can accept the request. A bare polarity word can leave room for doubt. A question about someone else’s proposed action falls outside this use.",
+        "examples": [
+          {
+            "form": "[Would you mind explaining how you did it?]",
+            "note": "The reply begins with <i>Sure</i> and proceeds to an explanation.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL15_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Would you mind giving me the benefit of such a word of advice?]",
+            "note": "The listener is asked to give advice.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL19_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "“[Would you mind holding the gate?]” “No, not at all. Go ahead.”",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "modal-interrogative-request-001",
+        "relationship": "related-to",
+        "notes": "The specific verb <i>mind</i> introduces an objection question. In <i>Would you hold the gate?</i> the requested action follows the subject directly."
+      },
+      {
+        "id": "closed-interrogative-clause-001",
+        "relationship": "related-to",
+        "notes": "The closed interrogative entry illustrates this use. Its clause type alone does not identify the requested act."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The listener can signal willingness by denying an objection or by accepting the proposed action. Both replies can be followed by compliance.",
+        "evidence": "The reported <i>Sure</i> plus an explanation supports the second route. The reply denying an objection is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Would you mind holding the gate?",
+      "summary": "Two replies that sound like opposites can both mean someone will help.",
+      "body": "<i>No, not at all</i> means the listener has no objection. <i>Sure</i> can mean they’ll hold the gate. Watch what they do next.",
+      "examples": [
+        {
+          "text": "“[Would you mind holding the gate?]” “No, not at all. Go ahead.”",
+          "from": "entry"
+        },
+        {
+          "text": "“Would you mind holding the gate?” “Sure, I’ll hold it.”",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Asks the listener to do something by raising the possibility of an objection.",
+      "explain": "After <i>mind</i>, use a gerund-participial clause for the action requested of the listener. Separate the question about an objection from the practical request. Try a reply that says exactly what you’ll do.",
+      "examples": [
+        {
+          "text": "“[Would you mind holding the gate?]” “No, not at all. Go ahead.”",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "“Would you mind holding the gate?” “Sure, I’ll hold it.”",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give pairs a gate to hold or a chair to move. Act out two ways of accepting the same request, once beginning with <i>No</i> and once with <i>Sure</i>."
+    },
+    "child": {
+      "hook": "Will someone hold the gate?",
+      "explain": "<i>No, not at all</i> can mean <i>I don’t mind helping</i>. The listener can hold the gate open for you.",
+      "examples": [
+        {
+          "text": "“[Would you mind holding the gate?]” “No, not at all. Go ahead.”",
+          "from": "entry"
+        }
+      ],
+      "play": "Ask a friend to pass a pencil with <i>Would you mind passing…?</i> Let them answer with words and an action."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Request with <i>Would you mind doing X?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/would-you-mind-request-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

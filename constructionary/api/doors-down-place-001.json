@@ -1,0 +1,160 @@
+{
+  "id": "doors-down-place-001",
+  "name": "Counting locations with <i>two doors down</i>",
+  "pattern": "Count expression + <i>door</i> or <i>doors</i> + <i>down</i>, optionally followed by <i>from</i> + landmark NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/doors-down-place-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/doors-down-place-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/doors-down-place-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/doors-down-place-001/"
+  },
+  "entry": {
+    "id": "doors-down-place-001",
+    "name": "Counting locations with <i>two doors down</i>",
+    "pattern": "Count expression + <i>door</i> or <i>doors</i> + <i>down</i>, optionally followed by <i>from</i> + landmark NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Locates a place by counting positions along a row of rooms or buildings from a starting point.",
+        "details": "The doors serve as units for locating premises. Context can supply the direction along a level corridor or street. The count may be loose, as in <i>a few doors down</i>. No uniform length for each step or downward slope is required.",
+        "examples": [
+          {
+            "form": "My office is [two doors down from his], so there's no escaping the sound.",
+            "note": "The other office anchors the count.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_38054.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[A few doors down] is the charming Mansion House",
+            "note": "A loose count with an implicit starting point.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToDublin.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the $1.6 billion Bellagio is [one door down]",
+            "note": "A single step in the sequence.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/48/ArticleIP_7884.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The art room is [two doors down from the office].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "next-door-001",
+        "relationship": "related-to",
+        "notes": "<i>Next door</i> identifies an immediate neighbour. The count with <i>down</i> can go beyond it."
+      },
+      {
+        "id": "extent-measure-np-001",
+        "relationship": "related-to",
+        "notes": "Length units can measure a uniform distance. Frontages and spaces between entrances can vary."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Two offices can be two doors down from one another on a level floor even if one intervening office has an unusually wide frontage.",
+        "evidence": "The written examples show exact and loose counts. The level corridor and unequal spacing are proposed tests of the positional reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Two doors down",
+      "summary": "You can count places along a row to show someone where to go.",
+      "body": "Start at the office and follow the corridor. Pass the first door and look for the second. The rooms can be different sizes and you can stay on the same floor.",
+      "examples": [
+        {
+          "text": "The art room is [two doors down from the office].",
+          "from": "constructed"
+        },
+        {
+          "text": "The art room is [next door to the office].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can count places along a row to show someone where to go.",
+      "explain": "In a simple row with one door per room, compare a count of two with immediate adjacency. <i>Down</i> can guide the listener along a level hall. Ask what extra clue the listener may need to choose a direction.",
+      "examples": [
+        {
+          "text": "The art room is [two doors down from the office].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The art room is [next door to the office].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw rooms of different widths on one side of a hall. Mark a starting point and an arrow, then have learners give directions by counting doors."
+    },
+    "child": {
+      "hook": "Do we have to go downstairs?",
+      "explain": "Stay on the same floor. Starting at the office, count two doors along the hall.",
+      "examples": [
+        {
+          "text": "The art room is [two doors down from the office].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a row of rooms and choose a direction. Colour the door two places down from yours."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Counting locations with <i>two doors down</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/doors-down-place-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: regardless of + NP or interrogative content clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/regardless-of-unconditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -28,3 +28,23 @@ A polar whether clause can introduce a pair of alternatives implicitly. An NP ca
 ## Projection
 
 A closed interrogative may leave the negative alternative implicit. The assertion holds across both rain and no rain.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Regardless of the weather
+
+The plan holds across different possibilities.
+
+Sunshine? We race. Rain? We race. Changing the weather won’t change the plan.
+
+### Teacher
+
+The plan holds across different possibilities.
+
+A noun phrase can name the factor. An interrogative content clause can spell out alternatives. Ask learners to supply an outcome for each alternative and check that it stays constant.
+
+### Child
+
+What if it rains on race day?
+
+Sunshine? We race. Rain? We race. Changing the weather won’t change the plan.

@@ -4,7 +4,7 @@
 - pattern: anchor + supplementary wh-relative clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/supplementary-relative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Adds a separate predication about a referent or a larger anchor.
 
 ## Related constructions
 
+- Compare: Connective *which* (`connective-which-001`)
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Compare: Naming *as*-Clause: *as it is called*, *as they are known* (`naming-as-clause-001`)
 - Kinds of this: Supplementary *which* with a Clausal Anchor (`relative-clausal-which-001`)

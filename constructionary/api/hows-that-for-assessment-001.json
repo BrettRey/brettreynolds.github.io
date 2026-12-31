@@ -3,7 +3,10 @@
   "name": "<i>How’s that for X?</i>",
   "pattern": "how’s that for + nominal characterization",
   "urls": {
-    "linguist": "https://brettreynolds.ca/constructionary/linguist/hows-that-for-assessment-001/"
+    "curious": "https://brettreynolds.ca/constructionary/hows-that-for-assessment-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/hows-that-for-assessment-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/hows-that-for-assessment-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/hows-that-for-assessment-001/"
   },
   "entry": {
     "id": "hows-that-for-assessment-001",
@@ -50,18 +53,74 @@
       }
     }
   },
+  "editions": {
+    "curious": {
+      "title": "How’s that for speed?",
+      "summary": "A speaker offers something you’ve just seen as an example to judge.",
+      "body": "The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.",
+      "examples": [
+        {
+          "text": "I fixed it before lunch. [How’s that for speed?]",
+          "from": "constructed"
+        },
+        {
+          "text": "The express took all day. [How’s that for speed?]",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A speaker offers something you’ve just seen as an example to judge.",
+      "explain": "The demonstrative picks up a result or event. The label after <i>for</i> can invite admiration or work ironically when the result falls well short of the label.",
+      "examples": [
+        {
+          "text": "I fixed it before lunch. [How’s that for speed?]",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The express took all day. [How’s that for speed?]",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Keep the question fixed and give it two different lead-ins. Ask the class which speaker is complaining."
+    },
+    "child": {
+      "hook": "Was that quick or what?",
+      "explain": "The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.",
+      "examples": [
+        {
+          "text": "I fixed it before lunch. [How’s that for speed?]",
+          "from": "constructed"
+        }
+      ],
+      "play": "Finish a pretend job in a flash. Ask <i>How’s that for speed?</i> Now try it after moving very slowly."
+    }
+  },
   "status": {
     "entry": "provisional analysis",
     "secured": "unassessed",
     "depth": "entry",
     "review": "not recorded",
-    "editions": "not written"
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
   },
   "licence": "CC-BY-4.0",
-  "cite": "Reynolds, Brett, ed. 2026. \"<i>How’s that for X?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/hows-that-for-assessment-001/ (snapshot 2026-12-15, a7c319e).",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>How’s that for X?</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/hows-that-for-assessment-001/ (snapshot 2026-12-31, d87b581).",
   "snapshot": {
-    "date": "2026-12-15",
-    "commit": "a7c319e",
+    "date": "2026-12-31",
+    "commit": "d87b581",
     "dirty_data": false
   }
 }

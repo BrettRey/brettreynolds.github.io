@@ -1,0 +1,153 @@
+{
+  "id": "absence-free-adjective-001",
+  "name": "Absence with <i>-free</i>",
+  "pattern": "Adj[noun base + <i>free</i>], as in <i>traffic-free</i>",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/absence-free-adjective-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/absence-free-adjective-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/absence-free-adjective-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/absence-free-adjective-001/"
+  },
+  "entry": {
+    "id": "absence-free-adjective-001",
+    "name": "Absence with <i>-free</i>",
+    "pattern": "Adj[noun base + <i>free</i>], as in <i>traffic-free</i>",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Describes something as lacking or being exempt from what the first element names.",
+        "details": "The relation varies with the base. A traffic-free street is presented as clear of traffic. An interest-free loan carries no interest charge. Neither description says that the street or the loan costs nothing. What counts as absence in a particular setting is a separate question.",
+        "examples": [
+          {
+            "form": "Jerusalem Street, which becomes a [traffic-free] promenade in the centre of town",
+            "note": "The description concerns vehicles on the promenade.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToIsrael.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "an [interest-free] loan to the U.S. government",
+            "note": "An interest charge is absent.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/24/ArticleIP_1226.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "A ticket to the [traffic-free] island costs ten dollars.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We got a [free] ticket to the island.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "privative-less-001",
+        "relationship": "related-to",
+        "notes": "<i>Windowless</i> and <i>traffic-free</i> both express absence. This parallel does not establish that the same bases take both endings."
+      },
+      {
+        "id": "adjective-001",
+        "relationship": "related-to",
+        "notes": "The word as a whole can describe a property of the following noun."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A reader can identify what is excluded from the base even when the item or service itself has a price.",
+        "evidence": "The guidebook and loan examples point to different kinds of absence. The examples about tickets test whether a price is compatible with the first reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Traffic-free and still expensive",
+      "summary": "The word before <i>free</i> tells you what’s missing.",
+      "body": "A traffic-free island can charge you to visit. The island has no traffic. If the ticket itself is free, you can keep your money.",
+      "examples": [
+        {
+          "text": "A ticket to the [traffic-free] island costs ten dollars.",
+          "from": "entry"
+        },
+        {
+          "text": "We got a [free] ticket to the island.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Describes something as lacking or being exempt from what the first element names.",
+      "explain": "Ask what is absent in each example. The adjective concerns traffic on the island. In the second example the separate adjective applies to the price of a ticket. Try <i>interest-free loan</i> to show how the relation can change with the noun.",
+      "examples": [
+        {
+          "text": "A ticket to the [traffic-free] island costs ten dollars.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We got a [free] ticket to the island.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Make a sign for a noise-free playroom that charges admission. Have a visitor explain what the sign promises and what they still have to pay."
+    },
+    "child": {
+      "hook": "Will you need money to visit?",
+      "explain": "A traffic-free island has no traffic. You might still have to buy a ticket to go there.",
+      "examples": [
+        {
+          "text": "A ticket to the [traffic-free] island costs ten dollars.",
+          "from": "entry"
+        }
+      ],
+      "play": "Make a sign for a mud-free room. Tell a friend what has to stay outside."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Absence with <i>-free</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/absence-free-adjective-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

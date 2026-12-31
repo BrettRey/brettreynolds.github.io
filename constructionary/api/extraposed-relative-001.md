@@ -4,7 +4,7 @@
 - pattern: Clause[NP with its relative realized later in the clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/extraposed-relative-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Separates a relative from its antecedent when packaging allows the nominal to be
 
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`)
 - Compare: Heavy Complement Postposing (`heavy-np-shift-001`): In *A problem arose that we hadn’t anticipated*, only the relative is postposed. Heavy NP shift places the whole object NP after another dependent.
+- Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
 
 ## Sources
 

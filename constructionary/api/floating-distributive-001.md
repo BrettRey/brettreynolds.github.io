@@ -4,7 +4,7 @@
 - pattern: Clause[plural participant NP + separately positioned each]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/floating-distributive-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,7 +16,7 @@ Distributes the predication over individual members associated with a nearby arg
 
 - Compare: Distributive Rate with *each* or *apiece* (`distributive-rate-apiece-001`)
 - Compare: *each* in a Partitive NP (`each-of-partitive-001`)
-- Compare: Subject-determiner (Genitive NP) (`subject-determiner-001`)
+- Compare: Subject-determiner of an event noun (subject reading) (`subject-determiner-001`)
 
 ## Sources
 

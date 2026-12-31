@@ -4,7 +4,7 @@
 - pattern: coordination[not XP + but XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/corrective-but-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -16,6 +16,9 @@ Rejects one description and substitutes another as the intended one.
 
 - Compare: Constituent Negation with *not* (`constituent-not-negation-001`)
 - A kind of: Coordination (`coordination-001`)
+- Compare: Corrective *X, not Y* (`corrective-x-not-y-001`)
+- Compare: Reframing with *not so much X as Y* (`not-so-much-as-reframing-001`)
+- Compare: Contrasting facts with *whereas*, *while* or *whilst* (`whereas-while-contrast-001`)
 
 ## Sources
 

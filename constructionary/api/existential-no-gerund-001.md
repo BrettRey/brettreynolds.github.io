@@ -4,7 +4,7 @@
 - pattern: there + BE + no + VP[gerund-participial]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/existential-no-gerund-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Presents an action as unavailable in the circumstances.
 ## Related constructions
 
 - Compare: Negative determinative *no* in determiner function (`no-determiner-001`): The fixed form *no* is shared with ordinary negative NPs.
+- Compare: Futility with *there’s no point in doing X* (`existential-point-in-activity-001`)
 - Compare: Existential *there* with *be* (`existential-there-001`)
 
 ## Sources

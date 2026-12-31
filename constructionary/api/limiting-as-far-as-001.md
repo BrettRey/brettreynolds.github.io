@@ -4,7 +4,7 @@
 - pattern: PP[Head:P as far as or so far as + Comp:Clause (content clause: *I know*, *I can tell*, *X is concerned*, *X goes*) or NP]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/limiting-as-far-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -29,8 +29,11 @@ Some speakers drop *is concerned*, so that the preposition takes an NP directly:
 
 ## Related constructions
 
+- Compare: Working within limits with *as best one can* (`as-best-one-can-001`)
+- Compare: Shared information with *as you know* (`as-you-know-supplement-001`)
 - Compare: Scalar Equative *as … as* (`equative-as-as-001`): The literal comparison of extent (*as far as the bridge*), from which the idiomatic preposition is distinct.
 - Compare: Domain Frame with *when it comes to* (`when-it-comes-to-domain-001`): Another domain-restricting frame.
+- Compare: Qualifying a claim with *to a great extent* (`to-extent-degree-001`)
 
 ## Sources
 

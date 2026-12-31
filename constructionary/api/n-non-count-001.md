@@ -4,7 +4,7 @@
 - pattern: N[Non-count:YES]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/n-non-count-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -15,10 +15,12 @@ Non-count morphosyntax with a default substance/aggregate construal
 
 ## Related constructions
 
+- Compare: Large amount with *a great deal of* or *a good deal of* (`deal-of-large-amount-001`)
 - Compare: Quasi-count Plural Noun (`quasi-count-noun-001`)
 - Compare: Singular Noun (`n-sg-001`)
 - Compare: Non-count NP for Material from Countable Things (`non-count-material-construal-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
+- Compare: Counting items with *piece of* (`piece-of-item-001`)
 - Compare: Plural *-s* (`plural-s-001`)
 - Compare: Count NP for a Portion or Variety (`portion-variety-count-001`)
 - Compare: Singular Construction (`singular-001`)

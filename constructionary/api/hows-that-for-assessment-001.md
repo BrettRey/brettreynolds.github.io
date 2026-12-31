@@ -4,7 +4,7 @@
 - pattern: how’s that for + nominal characterization
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/hows-that-for-assessment-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The speaker can seek approval or use the characterization ironically. The demons
 ## Projection
 
 The for expression supplies the relevant dimension of assessment. Irony can reverse the evaluation suggested by the noun.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: How’s that for speed?
+
+A speaker offers something you’ve just seen as an example to judge.
+
+The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.
+
+### Teacher
+
+A speaker offers something you’ve just seen as an example to judge.
+
+The demonstrative picks up a result or event. The label after *for* can invite admiration or work ironically when the result falls well short of the label.
+
+### Child
+
+Was that quick or what?
+
+The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.

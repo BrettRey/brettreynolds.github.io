@@ -1,0 +1,146 @@
+{
+  "id": "not-a-single-001",
+  "name": "Emphatic zero with <i>not a single</i>",
+  "pattern": "<i>Not a single</i> + singular count nominal, including in subject and object NPs.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/not-a-single-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/not-a-single-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/not-a-single-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/not-a-single-001/"
+  },
+  "entry": {
+    "id": "not-a-single-001",
+    "name": "Emphatic zero with <i>not a single</i>",
+    "pattern": "<i>Not a single</i> + singular count nominal, including in subject and object NPs.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Emphasizes the absence of even one instance meeting the description.",
+        "details": "The relevant unit comes from the nominal. In <i>not a single red bead</i>, a blue bead does nothing to upset the denial. In <i>not a single room but a double</i>, the contrast concerns the kind of accommodation. That use of <i>single</i> falls outside the emphatic reading.",
+        "examples": [
+          {
+            "form": "Yet [not a single word] has been murmured on his behalf.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/30/ArticleIP_1838.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Flipping through my seven guidebooks, I found [not a single negative restaurant review].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/12/Article247_3571.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We found [not a single red bead].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "minimizer-negative-polarity-001",
+        "relationship": "specialization-of",
+        "notes": "Here the limiting quantity is one instance of a countable kind supplied by the speaker."
+      },
+      {
+        "id": "no-determiner-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>no red beads</i>, which can express the same count with a plural nominal."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "One qualifying counterexample defeats the emphatic zero reading. A contrast with <i>double</i> can instead leave the number of rooms booked open.",
+        "evidence": "The OANC subject and object examples both target a count of zero. The alternative room reading is a constructed contrast.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Not a single red bead",
+      "summary": "One would have been enough to change the answer.",
+      "body": "A whole jar of blue beads would fit this report. Find one red bead, though, and you need to change the story. With hotel rooms, <i>single</i> can also name a kind of room.",
+      "examples": [
+        {
+          "text": "We found [not a single red bead].",
+          "from": "constructed"
+        },
+        {
+          "text": "We booked [not a single room but a double].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "One would have been enough to change the answer.",
+      "explain": "In the search example the nominal after <i>single</i> is singular. Compare <i>We found no red beads</i>. In the hotel example <i>single</i> contrasts with <i>double</i> and the guests have booked a room.",
+      "examples": [
+        {
+          "text": "We found [not a single red bead].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We booked [not a single room but a double].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Put several blue counters on the table. Ask which result would force the searcher to take back the first report."
+    },
+    "child": {
+      "hook": "Did we find even one red bead?",
+      "explain": "We looked and looked. We couldn’t find even one red bead. Blue ones don’t count for this search.",
+      "examples": [
+        {
+          "text": "We found [not a single red bead].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Look for a colour missing from a picture. Try saying <i>Not a single blue flower!</i> or make up your own line."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Emphatic zero with <i>not a single</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/not-a-single-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": false
+  }
+}

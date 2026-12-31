@@ -4,7 +4,7 @@
 - pattern: where + experiencer subject + progressive come from in a perspective use
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/coming-from-perspective-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ A host such as see or understand can acknowledge a perspective while leaving agr
 ## Projection
 
 A reason or concern can resolve the perspective reading. A geographic source resolves the literal one.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: I see where you’re coming from
+
+You can understand someone’s reasons and still disagree.
+
+You want a bigger sign so people can see it. I understand your idea. I still like our little sign better.
+
+### Teacher
+
+You can understand someone’s reasons and still disagree.
+
+A verb of understanding can introduce a perspective. A place fits the literal reading. Ask whether a reason or a starting point would answer a follow-up question.
+
+### Child
+
+Can you understand a friend and still disagree?
+
+You want a bigger sign so people can see it. I understand your idea. I still like our little sign better.

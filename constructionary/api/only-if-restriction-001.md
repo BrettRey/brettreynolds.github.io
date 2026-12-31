@@ -4,7 +4,7 @@
 - pattern: (main clause) + only if + finite clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/only-if-restriction-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Restricts the circumstances in which a consequence holds or a permission applies
 
 ## Related constructions
 
+- Compare: A proviso with *as long as* or *so long as* (`as-long-as-condition-001`)
 - Compare: Optative *if only* (`if-only-wish-001`)
 - A kind of: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)

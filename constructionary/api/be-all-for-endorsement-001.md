@@ -4,7 +4,7 @@
 - pattern: be + all for + NP or gerund-participial clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/be-all-for-endorsement-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The endorsed option can be an activity. The endorsement can be followed by a qua
 ## Related constructions
 
 - Compare: Proposal with *how about* (`how-about-proposal-001`): How about can introduce an option. Be all for can register a stance toward an option already introduced.
+- Compare: Qualified endorsement with *there’s something to be said for X* (`there-to-be-said-for-001`)
 
 ## Sources
 
@@ -26,3 +27,23 @@ The endorsed option can be an activity. The endorsement can be followed by a qua
 ## Projection
 
 The expression presents the option as supported even when a following clause qualifies the details.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: I’m all for it
+
+The speaker backs an idea wholeheartedly.
+
+Someone has suggested a rest. You think it’s a great idea and you want everyone to know you’re on board.
+
+### Teacher
+
+The speaker backs an idea wholeheartedly.
+
+The whole expression signals full support for a proposal. Ask whether the second speaker is endorsing a plan. Try replacing the first expression with *strongly in favour of*.
+
+### Child
+
+Who wants a break?
+
+Someone has suggested a rest. You think it’s a great idea and you want everyone to know you’re on board.

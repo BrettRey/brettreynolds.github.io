@@ -4,7 +4,7 @@
 - pattern: interrogative if + finite subordinate clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closed-interrogative-if-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Introduces a closed question in licensed complement positions.
 - A kind of: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`): *Asked if Jo was ready* embeds a question. *If Jo was ready, we could leave* makes readiness a condition on the main clause.
+- Compare: Inversion in embedded questions (`embedded-interrogative-inversion-001`)
+- Compare: Willingness and predicted effects with *will* or *would* after *if* (`if-modal-willingness-result-001`)
 
 ## Sources
 

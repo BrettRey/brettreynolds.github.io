@@ -4,7 +4,7 @@
 - pattern: Nom[Mod:AdjP Head:N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nom-adjp-mod-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,6 +26,9 @@ Property attribution to nominal head
 - Inherits from: Pre-head Modifier in Nominal (`nom-premod-000`): Specific type of pre-head modification
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 - Compare: Nominal Pre-head Modifier (`nom-prehead-mod-001`)
+- Compare: Medial Adverb Phrase in a Nominal (`nominal-medial-adverb-001`)
+- Compare: Post-head modification with an expanded adjective phrase (`posthead-adjp-dependent-001`)
+- Compare: Post-head relevance in *the person concerned* (`posthead-relevance-001`)
 - Compare: Bare Plural with Prenominal Modifier (`prenominal-modifier-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: Clause[Adjunct:PP[Head:P as for + Comp:NP or gerund-participial Clause] + Clause]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/as-for-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,6 +26,8 @@ Introduces a new or contrasting topic at the front of a clause, which then says 
 - Compare: *Speaking of X* (`speaking-of-topic-001`): Topic introduction by a gerund-participial clause.
 - Compare: *What about X?* (`what-about-topic-001`)
 - Compare: Left Dislocation with a Pronoun (`left-dislocation-001`): A front topic without a preposition, usually picked up by a pronoun.
+- Compare: Shifting the focus with *for my part* (`for-genitive-part-001`)
+- Compare: Topic or dimension with *with regard to* or *with respect to* (`with-regard-respect-to-domain-001`)
 
 ## Sources
 

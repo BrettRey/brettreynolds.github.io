@@ -4,7 +4,7 @@
 - pattern: VP[finite be + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/quasi-modal-be-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Presents a requirement, official arrangement, or projected event.
 - Compare: Expectation with *be supposed to* (`expectation-be-supposed-to-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Prospective *be going to* (`going-to-future-001`)
+- Compare: Scheduled occurrence with *be due to* (`schedule-be-due-to-001`)
+- Compare: Labelling an action with *the goal is to* or *the trick is to* (`the-noun-be-to-action-001`)
 
 ## Sources
 

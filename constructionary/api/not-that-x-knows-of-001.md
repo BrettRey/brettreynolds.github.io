@@ -4,7 +4,7 @@
 - pattern: standalone not that + experiencer NP + inflected know + of
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/not-that-x-knows-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -27,3 +27,23 @@ The speaker commonly uses first-person I or we. A later discovery can reverse th
 ## Projection
 
 A subsequent correction such as Actually, one came in yesterday can coexist with the earlier limited answer.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: Not that I know of
+
+A careful negative answer leaves room for news.
+
+I haven’t heard about a call. Someone might have called while I was out. I could find out later.
+
+### Teacher
+
+A careful negative answer leaves room for news.
+
+The qualification limits the answer to the speaker’s knowledge. A later report of a call is compatible with the original answer. Compare *Not that we know of* for a group.
+
+### Child
+
+Did anyone call while you were out?
+
+I haven’t heard about a call. Someone might have called while I was out. I could find out later.

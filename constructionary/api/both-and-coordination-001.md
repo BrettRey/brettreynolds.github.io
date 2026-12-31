@@ -4,7 +4,7 @@
 - pattern: coordination[both + XP + and + XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/both-and-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Explicitly presents the first two coordinates as jointly included.
 
 ## Related constructions
 
+- Compare: Written alternatives with *and/or* (`and-or-inclusive-001`)
 - A kind of: Coordination (`coordination-001`)
 - Compare: Correlative *either … or* (`either-or-coordination-001`)
 

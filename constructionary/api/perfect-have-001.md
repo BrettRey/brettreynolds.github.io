@@ -4,7 +4,7 @@
 - pattern: Aux HAVE + V-en
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/perfect-have-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -31,8 +31,10 @@ Marks a continuing situation spanning up to the reference time (universal/contin
 
 ## Related constructions
 
+- Compare: Perfect with *be after* + *-ing* (`after-perfect-001`)
 - Interacts with: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - Kinds of this: Past Perfect Anteriority (`backshift-past-perfect-001`)
+- Compare: Completion with *be done* or *be finished* + NP (`be-done-np-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`)
 - Compare: Causative *have* with a Plain-Form Complement (`causative-have-001`)
 - Kinds of this: Continuative Perfect (`continuative-perfect-001`)
@@ -41,8 +43,10 @@ Marks a continuing situation spanning up to the reference time (universal/contin
 - Compare: *have had it up to here (with X)* (`had-it-up-to-here-001`)
 - Compare: Vowel Alternation in Irregular Verb Inflection (`irregular-ablaut-verb-001`)
 - Compare: Central Modal with a Plain-Form Complement (`modal-plain-complement-001`)
+- Compare: Retrospective *need not have* (`need-not-have-perfect-001`)
 - Interacts with: Past Tense *-ed* (`past-tense-ed-001`)
 - A kind of: Verb Phrase (`vp-001`): The perfect auxiliary and participial complement form a VP headed by *have*
+- Compare: Remote past with stressed *BIN* (`stressed-bin-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: for the life of + personal pronoun or other NP in a negative or inability environment
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-the-life-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-15 (a7c319e)
+- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
 
 ## Meaning 1
 
@@ -26,3 +26,23 @@ The NP normally picks out the experiencer in the inability clause. The idiom can
 ## Projection
 
 Changing the experiencer can change the pronoun. The idiom strengthens the description of inability in both positions.
+
+## Reader editions (draft, AI-assisted, unreviewed; the linguist entry is the reference)
+
+### Curious reader: I can’t for the life of me remember
+
+A speaker can stress how hard they’ve tried and failed.
+
+You hum the first bit again and again. The rest still won’t come back to you, however hard you try.
+
+### Teacher
+
+A speaker can stress how hard they’ve tried and failed.
+
+The idiom reinforces inability. The pronoun identifies the person who is struggling in these examples. The phrase can come first or interrupt the clause.
+
+### Child
+
+Where did that tune go?
+
+You hum the first bit again and again. The rest still won’t come back to you, however hard you try.

@@ -4,7 +4,7 @@
 - pattern: Pre-head nominal naming characteristic contents + noun naming a container.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/contents-container-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ An empty milk bottle can keep its name. A wine glass can hold juice. Compare *a 
 
 - Compare: Nominal Pre-head Modifier in Nominal (`nom-n-mod-001`): The contents expression can identify the intended use of the container.
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`): With *a glass of wine* the container can supply a unit for measuring the substance.
+- Compare: Material in *a paper cup* (`material-nominal-modifier-001`)
 
 ## Sources
 

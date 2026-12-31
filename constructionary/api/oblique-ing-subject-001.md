@@ -4,7 +4,7 @@
 - pattern: gerund-participial[Subject:NP in accusative if a personal pronoun + V-ing VP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/oblique-ing-subject-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Expresses the subject of an *-ing* clause without genitive marking where the env
 ## Related constructions
 
 - Alternates with: Genitive Subject in a Gerund-Participial (`genitive-ing-subject-001`)
+- Compare: *The prospect of moving* (`prospect-of-event-001`)
 
 ## Sources
 

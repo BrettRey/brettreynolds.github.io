@@ -4,7 +4,7 @@
 - pattern: superlative AdjP/AdvP, optionally with of/in domain expression
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/superlative-grade-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,8 @@ Places the chosen instance at an extreme relative to a contextually delimited se
 - Compare: Limits on an assessment with *at best* and *at worst* (`at-best-at-worst-001`)
 - Compare: A large margin with *by far the best* (`by-far-superlative-001`)
 - Compare: Suppletive Adjectival Comparison (`comparative-adjective-suppletion-001`)
+- Compare: The outer limit in *northernmost* and *southernmost* (`directional-superlative-most-001`)
+- Compare: Ranking the next point with *more important* or *most important* (`more-most-important-transition-001`)
 - Compare: Extremity with *the mother of all Xs* (`mother-of-all-intensifier-001`)
 - Compare: Emphatic absence with *not the slightest* (`not-the-slightest-001`)
 - Compare: Membership in a top group with *one of the best* (`one-of-superlative-001`)

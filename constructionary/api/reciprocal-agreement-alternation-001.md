@@ -4,7 +4,7 @@
 - pattern: NP naming parties together + reach + agreement or compromise NP, alternating with NP naming one side + reach + result NP + with phrase naming the other side.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reciprocal-agreement-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,10 @@ In both versions the object names the outcome. *With* can introduce the other pa
 
 ## Related constructions
 
+- Compare: Agreeing *with* someone, *on* a point, *that* something holds or *to* act (`agree-complement-choices-001`)
+- Compare: *Consensus among the players* (`consensus-among-group-001`)
+- Compare: *A contract with the council* (`contract-with-party-001`)
+- Compare: Disputing an issue or rejecting a claim with *disagree* (`disagreement-topic-proposition-001`)
 - Compare: Joint and split participants with *collide* and *clash* (`reciprocal-verb-alternation-001`): The joint and split options resemble *clash*. Here an NP naming a negotiated outcome remains as object in both versions.
 - Compare: Reciprocal Predicative NP with a *with*-Phrase (`reciprocal-noun-with-001`): The partner can be expressed with *with* in both families. *An agreement* here is an object and can be singular.
 - Compare: Talks resume and the two sides resume talks (`talks-resumption-alternation-001`)

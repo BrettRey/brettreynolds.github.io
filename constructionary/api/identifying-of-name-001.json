@@ -1,0 +1,158 @@
+{
+  "id": "identifying-of-name-001",
+  "name": "<i>The city of Guelph</i>",
+  "pattern": "Nom[class noun + PP[of + proper name identifying the same entity]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/identifying-of-name-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/identifying-of-name-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/identifying-of-name-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/identifying-of-name-001/"
+  },
+  "entry": {
+    "id": "identifying-of-name-001",
+    "name": "<i>The city of Guelph</i>",
+    "pattern": "Nom[class noun + PP[of + proper name identifying the same entity]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Places a name after a description of the kind of entity it names.",
+        "details": "The city of Guelph and Guelph can refer to the same place. In <i>the mayor of Guelph</i>, the mayor and the city are distinct. This identifying use extends to expressions such as <i>the month of April</i>.",
+        "examples": [
+          {
+            "form": "moved into [the city of Guelph]",
+            "note": "The place name identifies the city.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/JamiesonSean.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "for [the town of Matthews]",
+            "note": "The name identifies the town.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/JenkinsJoe.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[the month of April]",
+            "note": "The calendar name identifies the month.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/26/sw2667-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "restrictive-appositive-name-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "proper-name-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "waterway-name-article-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In <i>We visited the city of Guelph</i>, shortening the object to <i>Guelph</i> preserves the destination. The same substitution after <i>mayor</i> changes who or what was visited.",
+        "evidence": "OANC gives two geographic heads and a calendar head. The choice of <i>of</i> cannot be freely extended to all class nouns.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The city of Guelph",
+      "summary": "The name after <i>of</i> can tell you which city or month someone means.",
+      "body": "Guelph is a city. Its mayor is a person. Only in the first example do the words on either side of <i>of</i> pick out the same place.",
+      "examples": [
+        {
+          "text": "We visited [the city of Guelph].",
+          "from": "constructed"
+        },
+        {
+          "text": "We visited [the mayor of Guelph].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The name after <i>of</i> can tell you which city or month someone means.",
+      "explain": "Replace each bracketed expression with <i>Guelph</i>. Ask which sentence keeps its original destination or visitor relationship.",
+      "examples": [
+        {
+          "text": "We visited [the city of Guelph].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We visited [the mayor of Guelph].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Compare <i>the month of April</i> and <i>the middle of April</i>. Which is the whole month?"
+    },
+    "child": {
+      "hook": "Did we visit more than one place?",
+      "explain": "Guelph and the city of Guelph are two ways to name the same place.",
+      "examples": [
+        {
+          "text": "We visited [the city of Guelph].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Choose a town and add its name after <i>the town of</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>The city of Guelph</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/identifying-of-name-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

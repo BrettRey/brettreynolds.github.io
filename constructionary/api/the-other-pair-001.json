@@ -1,0 +1,152 @@
+{
+  "id": "the-other-pair-001",
+  "name": "Picking out the remaining member with <i>the other</i>",
+  "pattern": "NP[<i>the other</i> + singular nominal] in a salient pair",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/the-other-pair-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/the-other-pair-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/the-other-pair-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/the-other-pair-001/"
+  },
+  "entry": {
+    "id": "the-other-pair-001",
+    "name": "Picking out the remaining member with <i>the other</i>",
+    "pattern": "NP[<i>the other</i> + singular nominal] in a salient pair",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Once a member of a pair is singled out, the phrase directs attention to its counterpart.",
+        "details": "A noun like <i>half</i> can supply the pair itself. Elsewhere the context must make the remaining choice identifiable. Compare <i>another</i>, which can add a member to an open set.",
+        "examples": [
+          {
+            "form": "[The other half] is to increase the calories one burns.",
+            "note": "A second part completes a programme.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/45/ArticleIP_3564.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "on [the other side] of the spectrum.",
+            "note": "The ends of a range supply the opposition.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4460.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Try the other door.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "comparative-of-two-001",
+        "relationship": "related-to",
+        "notes": "Here the counterpart is identified by elimination rather than by degree."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test contexts with two salient alternatives against contexts with several unspecified choices.",
+        "evidence": "A second part completes a programme. The ends of a range supply the opposition.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f1-other",
+        "locator": "det ADJ n / The 'other' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Which door?",
+      "summary": "Once you have tried a door, its partner can be <i>the other door</i>.",
+      "body": "Picture a hallway full of doors. Unless a particular pair stands out, <i>another door</i> may give a clearer instruction.",
+      "examples": [
+        {
+          "text": "Try the other door.",
+          "from": "entry"
+        },
+        {
+          "text": "Try another door.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Once you have tried a door, its partner can be <i>the other door</i>.",
+      "explain": "Show a pair of doors and then a long row. Keep the failed attempt constant.",
+      "examples": [
+        {
+          "text": "Try the other door.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Try another door.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have a partner point to the door intended. When is there a unique answer?"
+    },
+    "child": {
+      "hook": "Where next?",
+      "explain": "You tried the red door. Only its blue partner is left.",
+      "examples": [
+        {
+          "text": "Try the other door.",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw more doors. Would your friend know which one to try?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Picking out the remaining member with <i>the other</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/the-other-pair-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

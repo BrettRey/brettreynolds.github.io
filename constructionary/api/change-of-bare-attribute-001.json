@@ -1,0 +1,142 @@
+{
+  "id": "change-of-bare-attribute-001",
+  "name": "A new value with <i>a change of address</i>",
+  "pattern": "change + of + bare singular count nominal identifying a replaceable attribute",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/change-of-bare-attribute-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/change-of-bare-attribute-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/change-of-bare-attribute-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/change-of-bare-attribute-001/"
+  },
+  "entry": {
+    "id": "change-of-bare-attribute-001",
+    "name": "A new value with <i>a change of address</i>",
+    "pattern": "change + of + bare singular count nominal identifying a replaceable attribute",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names what gets replaced while leaving both the old and the new value open.",
+        "details": "In <i>a change of address</i>, one address replaces another. In <i>a change to the address</i>, someone may simply correct a letter in an address already on file. The wording highlights different possibilities that can overlap. Fixed expressions such as <i>a change of heart</i> may need their own treatment.",
+        "examples": [
+          {
+            "form": "a [change of venue]",
+            "note": "A different venue is under discussion.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/41/sw4152-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the unfortunate [change of name]",
+            "note": "The text assesses the replacement of a name.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/40/ArticleIP_2946.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "np-bare-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "kind-of-bare-class-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "For an event that moves from the hall to the library, <i>a change of venue</i> identifies the dimension of the change without naming either building.",
+        "evidence": "OANC provides two replaceable attributes. The contrast with an edit to an address is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A change of address",
+      "summary": "You can say what changed without giving the old or new details.",
+      "body": "If the band moves to another hall, a notice can announce <i>a change of venue</i>. You still have to find out where to go. The word <i>venue</i> follows <i>of</i> without an article.",
+      "examples": [
+        {
+          "text": "The band announced [a change of venue].",
+          "from": "constructed"
+        },
+        {
+          "text": "The band announced [a change to the seating plan].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can say what changed without giving the old or new details.",
+      "explain": "Compare replacing a venue with editing a particular plan. Ask what the noun after <i>of</i> identifies and which details are missing.",
+      "examples": [
+        {
+          "text": "The band announced [a change of venue].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The band announced [a change to the seating plan].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write short notices about a new name and a new address. Let partners supply the old and new details."
+    },
+    "child": {
+      "hook": "Where is the show now?",
+      "explain": "A venue is a place for a show. A change of venue means the show has a different home.",
+      "examples": [
+        {
+          "text": "The band announced [a change of venue].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Move a toy show to another room. Announce the change, then tell the audience where to go."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"A new value with <i>a change of address</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/change-of-bare-attribute-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

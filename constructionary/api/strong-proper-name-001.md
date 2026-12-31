@@ -4,7 +4,7 @@
 - pattern: NP[Head:Nom[sg]; no Det] with naming semantics, in referential use
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/strong-proper-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -52,6 +52,7 @@ A small set of emotive adjectives can embellish a strong name in a bare NP, with
 - Compare: Definite Construction (`definite-001`): Strong proper names are inherently definite, so the construction needs no determiner to mark definiteness
 - See also: Vocative Construction (`vocative-001`): Bare vocatives share the bare form but not the construction; their bareness is licensed by the vocative function
 - Compare: Title with a Personal Name (`title-personal-name-001`)
+- Compare: Articles in *Lake Ontario* and *the Hudson River* (`waterway-name-article-001`)
 - Compare: Article in a Weak Proper Name (`weak-proper-name-article-001`)
 
 ## Sources

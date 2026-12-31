@@ -4,7 +4,7 @@
 - pattern: Definite determiner + Nominal | referential personal pronoun | NP used as a proper name
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-def-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -55,6 +55,7 @@ Refers to or predicates property taken as generally characteristic
 
 - Part of: Activity Weak Definite (`activity-weak-definite-001`)
 - Alternates with: Bare Role Construction (`bare-role-001`)
+- Compare: Taking *the brunt of* something (`brunt-of-adversity-001`)
 - Kinds of this: *the two of us* (`definite-cardinal-of-pronoun-001`)
 - Compare: A currency in *the dollar* (`definite-currency-001`)
 - Compare: Deitality (`deitality-001`)

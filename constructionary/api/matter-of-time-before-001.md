@@ -4,7 +4,7 @@
 - pattern: *It* + *be* + *only* or *just* + *a matter of time before* + finite clause, also with the assessment embedded under a verb such as *appear*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/matter-of-time-before-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 

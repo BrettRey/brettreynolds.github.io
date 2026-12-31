@@ -1,0 +1,181 @@
+{
+  "id": "guess-answer-issue-001",
+  "name": "Guessing <i>that</i> an answer is right or guessing <i>who</i>, <i>what</i> or <i>where</i>",
+  "pattern": "guess + declarative content clause or embedded open interrogative clause",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/guess-answer-issue-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/guess-answer-issue-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/guess-answer-issue-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/guess-answer-issue-001/"
+  },
+  "entry": {
+    "id": "guess-answer-issue-001",
+    "name": "Guessing <i>that</i> an answer is right or guessing <i>who</i>, <i>what</i> or <i>where</i>",
+    "pattern": "guess + declarative content clause or embedded open interrogative clause",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Gives the answer someone proposes or identifies the question they are trying to resolve.",
+        "details": "A report with <i>that</i> can tell us the proposed solution even if it turned out wrong. A question after <i>guess</i> can leave the proposal unreported. In <i>Can you guess who called?</i> the listener is invited to supply one.",
+        "examples": [
+          {
+            "form": "the worst scorers [guessed that they'd done better than average]",
+            "note": "The guess is given, even though it was inaccurate.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4428.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "You don't have to [guess who wrote the story inside]",
+            "note": "The issue is authorship. The writer supplies the answer later.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3413.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Guess who called and left a message?]",
+            "note": "A quoted invitation to solve the question.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/SpeckmanNancy.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [guessed who rang the bell].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee [guessed that Jo rang the bell].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "declarative-content-clause-001",
+        "relationship": "related-to",
+        "notes": "The clause presents a candidate answer as the content of the guess."
+      },
+      {
+        "id": "open-interrogative-clause-001",
+        "relationship": "related-to",
+        "notes": "A question can identify what remains to be guessed."
+      },
+      {
+        "id": "decide-interrogative-alternation-001",
+        "relationship": "related-to",
+        "notes": "Both can use an embedded question to pick out the issue under consideration."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-guess",
+        "locator": "V that; V wh; V with quote, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A reader who knows what the guesser guessed in the declarative version can repeat the proposed answer. The interrogative alone need not identify it.",
+        "evidence": "COBUILD illustrates both types with guess. The attested interrogatives include an invitation and a negated need. The constructed comparison holds the matrix wording fixed. An affirmative simple past with an interrogative can suggest success.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What was Lee’s guess?",
+      "summary": "You can report the puzzle someone solved or the answer they tried.",
+      "body": "The first sentence can suggest that Lee got the answer right, but it leaves you wondering who it was. A sentence with <i>that Jo rang the bell</i> names a possible answer. You still need to check whether Jo was there.",
+      "examples": [
+        {
+          "text": "Lee [guessed who rang the bell].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [guessed that Jo rang the bell].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Gives the answer someone proposes or identifies the question they are trying to resolve.",
+      "explain": "Ask which report supplies a name as the proposed answer. A guess can be wrong. The form of the report affects what information you get about it.",
+      "examples": [
+        {
+          "text": "Lee [guessed who rang the bell].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee [guessed that Jo rang the bell].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Hide a picture of a person. Ask who it shows, then report a partner’s answer using <i>guessed that</i>."
+    },
+    "child": {
+      "hook": "Who rang the bell?",
+      "explain": "You can name the puzzle or give your guess. Hearing Jo’s name tells you one possible answer.",
+      "examples": [
+        {
+          "text": "Lee [guessed who rang the bell].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [guessed that Jo rang the bell].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pick a secret visitor and ask a friend to guess who came. Tell someone else which person your friend guessed."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Guessing <i>that</i> an answer is right or guessing <i>who</i>, <i>what</i> or <i>where</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/guess-answer-issue-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "come-bring-to-light-001",
+  "name": "Discovery with <i>come to light</i> and <i>bring to light</i>",
+  "pattern": "NP + come to light or NP + bring + NP + to light",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/come-bring-to-light-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/come-bring-to-light-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/come-bring-to-light-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/come-bring-to-light-001/"
+  },
+  "entry": {
+    "id": "come-bring-to-light-001",
+    "name": "Discovery with <i>come to light</i> and <i>bring to light</i>",
+    "pattern": "NP + come to light or NP + bring + NP + to light",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents information as becoming known, optionally naming what revealed it.",
+        "details": "The discovery is the subject with <i>come</i> and the object with active <i>bring</i>. The latter subject can name an investigator or a revealing event.",
+        "examples": [
+          {
+            "form": "the scheme [came to light] only by chance",
+            "note": "The scheme is the discovery.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4468.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[bring this issue to light]",
+            "note": "The issue follows the causative verb.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Media/The_State_of_Pro_Bono.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "if they had been [brought to light]",
+            "note": "The discovery can also appear as passive subject.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/34/ArticleIP_2275.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "A mistake [came to light] last week.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The audit [brought a mistake to light] last week.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-resultative-001",
+        "relationship": "related-to",
+        "notes": "Compare a change attributed to the subject with a change caused in an object."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A newly discovered fact should be able to alternate between subject with <i>come</i> and object with <i>bring</i>.",
+        "evidence": "The scheme is the discovery. The issue follows the causative verb. The discovery can also appear as passive subject.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What revealed the mistake?",
+      "summary": "Two reports can tell us about the same discovery.",
+      "body": "The first leaves the discovery unexplained. The second names the check that uncovered it. Follow <i>a mistake</i> as it changes position.",
+      "examples": [
+        {
+          "text": "A mistake [came to light] last week.",
+          "from": "entry"
+        },
+        {
+          "text": "The audit [brought a mistake to light] last week.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents information as becoming known, optionally naming what revealed it.",
+      "explain": "The first leaves the discovery unexplained. The second names the check that uncovered it. Follow <i>a mistake</i> as it changes position.",
+      "examples": [
+        {
+          "text": "A mistake [came to light] last week.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The audit [brought a mistake to light] last week.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Tell both versions about a missing page and a careful reader."
+    },
+    "child": {
+      "hook": "What did someone find last week?",
+      "explain": "Someone found a mistake last week.",
+      "examples": [
+        {
+          "text": "A mistake [came to light] last week.",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a page is missing from a book. Tell a story about how the mistake came to light."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Discovery with <i>come to light</i> and <i>bring to light</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/come-bring-to-light-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

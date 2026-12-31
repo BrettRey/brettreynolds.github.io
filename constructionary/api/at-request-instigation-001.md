@@ -4,7 +4,7 @@
 - pattern: Adjunct *at* + genitive + *request*, *insistence* or *behest*, or *at the* + corresponding noun + *of* + NP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/at-request-instigation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The requester can be named before *request* or after *of*. The person acting may
 
 - Compare: Conditional supply with *on request* (`on-request-availability-001`): A standing offer *on request* can be made before anyone asks. The adjunct here can attribute a particular action to someone’s request.
 - Compare: Verbal *be*-Passive (`be-passive-001`): A passive by-phrase can identify the person acting. The requester can be named independently.
+- Compare: *A request for information* (`request-for-desired-001`)
 
 ## Sources
 

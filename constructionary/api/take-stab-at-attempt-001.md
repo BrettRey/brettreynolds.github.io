@@ -4,7 +4,7 @@
 - pattern: VP[take a stab or a crack, or have a go + at phrase naming a task] on an attempt reading.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/take-stab-at-attempt-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The target after *at* can be a task NP or a gerund-participial clause. With the 
 
 ## Related constructions
 
+- Compare: Rapid disposal with *make short work of* (`make-short-work-001`)
 - Compare: Conative *at* (`conative-at-001`): Both allow an attempt directed at a target. Here a noun after a light verb names the attempt.
 - Compare: Light Verb with an Event Nominal (`light-verb-event-001`): The event noun forms a unit of effort and the *at* phrase specifies the task.
 

@@ -1,0 +1,176 @@
+{
+  "id": "rule-outcome-content-001",
+  "name": "Court decisions with <i>rule against</i>, <i>rule in favour of</i> and <i>rule that</i>",
+  "pattern": "Judicial subject + <i>rule</i> + PP headed by <i>against</i> or beginning <i>in favour of</i>, or a declarative content clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/rule-outcome-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/rule-outcome-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/rule-outcome-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/rule-outcome-content-001/"
+  },
+  "entry": {
+    "id": "rule-outcome-content-001",
+    "name": "Court decisions with <i>rule against</i>, <i>rule in favour of</i> and <i>rule that</i>",
+    "pattern": "Judicial subject + <i>rule</i> + PP headed by <i>against</i> or beginning <i>in favour of</i>, or a declarative content clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports which side or request a ruling favours or states what the court decided.",
+        "details": "A party can lose on one point and win on another. The clause can identify a particular finding without telling us who benefits. American <i>favor</i> and British <i>favour</i> occur in the same pattern.",
+        "examples": [
+          {
+            "form": "Judge Denny Chin [ruled against Klayman's client]",
+            "note": "The client is the losing party on the issue.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2317.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the court [ruled in favor of the tribe].",
+            "note": "The tribe benefits.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1081.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the Supreme Court [ruled that \"Webster\" was generic as far back as 1911]",
+            "note": "The clause reports a finding.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/15/Article247_3858.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The judge [ruled against the club].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The judge [ruled that the gate must stay open].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "vote-for-against-001",
+        "relationship": "related-to",
+        "notes": "An individual vote can favour one side even when the final ruling favours the other."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f11-3070",
+        "locator": "Paired examples of rule",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The outcome phrases can also name requests."
+      },
+      {
+        "source": "cobuild-f11-3074",
+        "locator": "List including rule after the testify examples",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The declarative alternative is illustrated here with corpus evidence."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A finding about a deadline can be reported without specifying the winning party.",
+        "evidence": "OANC supplies a case for each form. Recovering the beneficiary from a clause requires context.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Who won in court?",
+      "summary": "A ruling can name the losing side or tell us exactly what the judge decided.",
+      "body": "Did the club want the gate open? Until we know that, we cannot tell whether the second decision went against the club.",
+      "examples": [
+        {
+          "text": "The judge [ruled against the club].",
+          "from": "entry"
+        },
+        {
+          "text": "The judge [ruled that the gate must stay open].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A ruling can name the losing side or tell us exactly what the judge decided.",
+      "explain": "Compare reports about parties with reports about requests. Ruling against a request means refusing it.",
+      "examples": [
+        {
+          "text": "The judge [ruled against the club].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The judge [ruled that the gate must stay open].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Assign the club two different positions on the gate. Retell the same decision with <i>against</i> or <i>in favour of</i>."
+    },
+    "child": {
+      "hook": "Who wanted the gate shut?",
+      "explain": "The judge decided this point against the club. We still need to find out what the club wanted.",
+      "examples": [
+        {
+          "text": "The judge [ruled against the club].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend the club wanted the gate shut. What did the judge decide?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Court decisions with <i>rule against</i>, <i>rule in favour of</i> and <i>rule that</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/rule-outcome-content-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

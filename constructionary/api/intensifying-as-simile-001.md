@@ -4,7 +4,7 @@
 - pattern: Adjective or manner adverb + *as* + NP evoking a conventional standard, optionally preceded by another *as* before the adjective or adverb.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/intensifying-as-simile-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 

@@ -4,7 +4,7 @@
 - pattern: PP[*on* + dependent genitive pronoun + *own*] with no following overt head noun
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/on-genitive-own-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,7 +20,9 @@ The context determines whether assistance, companionship or both are at issue. A
 ## Related constructions
 
 - Compare: Independent judgment with *see for yourself* (`for-reflexive-independent-001`)
+- Compare: Independent standing with *in its own right* (`in-own-right-001`)
 - Compare: *X of one’s own* (`of-genitive-own-001`): *A room of my own* identifies something for independent use. *I work on my own* describes the circumstances of working.
+- Compare: Personal time with *on one’s own time* (`on-genitive-own-time-001`)
 
 ## Projection
 

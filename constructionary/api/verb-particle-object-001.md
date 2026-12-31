@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[particle, Head:P[intransitive]] + Od:NP ↔ Head:V + Od:NP + Comp:PP[particle, Head:P[intransitive]]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/verb-particle-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -28,6 +28,7 @@ Particle is a syntactic use, not a lexical category. In the central case, the pa
 
 - Compare: Competition with *fight it out*, *duke it out* and *slug it out* (`contest-it-out-001`)
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`)
+- Compare: Attribution with *put something down to* (`put-down-to-cause-001`)
 - Kinds of this: Time-*away* Construction (`time-away-001`)
 - A kind of: Verb Phrase (`vp-001`): The particle and direct object are dependents in a VP headed by V
 - Contains: Noun Phrase (`np-001`): The separate direct object is realized by an NP

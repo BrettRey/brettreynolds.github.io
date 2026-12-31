@@ -4,7 +4,7 @@
 - pattern: Supplementary *that said* introducing a point after a previous assessment.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/that-said-concession-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ Keeps a preceding point on record while introducing a consideration that pulls i
 - Compare: Closing discussion with *end of story* (`end-of-story-closure-001`)
 - Compare: A qualifying detail with *except that* (`except-that-qualification-001`)
 - Compare: Qualification with *mind you* (`mind-you-qualification-001`)
+- Compare: Balancing considerations with *on the one hand* and *on the other hand* (`on-other-hand-contrast-001`)
 - Compare: Absolute Supplement (`absolute-supplement-001`): The surface sequence fits a subject followed by a past participle. A special discourse relation would still need accounting for.
 - Compare: Balancing a judgment with *to be fair* (`to-be-fair-concession-001`): Both introduce a balancing point. Here the earlier statement is explicitly picked up by *that*.
 - Compare: Counterpoint with final *though* (`though-final-counterpoint-001`)

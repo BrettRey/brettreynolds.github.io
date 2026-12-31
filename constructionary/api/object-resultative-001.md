@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[predicand] + PredComp:AdjP/NP[resultative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-resultative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -33,12 +33,21 @@ In *He talked himself hoarse*, *talk* does not require internal complementation 
 
 ## Related constructions
 
+- Compare: Carving something *from* or *out of* a material (`carve-material-alternation-001`)
 - Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
+- Compare: Cutting something *in half* or *into pieces* (`cut-division-result-001`)
+- Compare: Halving with *cut X in half* (`cut-object-in-half-001`)
 - Compare: Depictive Secondary Predication (`depictive-predication-001`)
+- Compare: Credit with *do someone proud* (`do-object-proud-001`)
 - Compare: Exasperation with *drive someone crazy* (`drive-exasperation-001`)
 - Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`)
+- Compare: Market reports with *end the day flat* (`end-day-flat-001`)
+- Compare: Organization with *get one’s act together* (`get-act-together-001`)
+- Compare: Starting successfully with *get off the ground* (`get-off-ground-start-001`)
 - Compare: Intensifying *to death* (`intensifying-to-death-001`)
 - Compare: *into*-Causative (`into-causative-001`)
+- Compare: Improvement with *get into shape* and *whip X into shape* (`into-shape-improvement-001`)
+- Compare: A reaction with *it makes me happy that…* or *it made me proud to…* (`make-experiencer-reaction-it-001`)
 - Compare: Changing what someone can do with *make it easier for X to* (`make-it-adjective-infinitival-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)
 - A kind of: Verb Phrase (`vp-001`): Object-oriented resultatives are VP-level complement constructions
@@ -47,9 +56,11 @@ In *He talked himself hoarse*, *talk* does not require internal complementation 
 - See also: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`): Head–Od–PredComp is complex-transitive, not the Head–Oi–Od double-object pattern
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): Marked state goals such as *to sleep* are locative complements rather than PredComp
 - See also: Time-*away* Construction (`time-away-001`): Time-away contains Od plus a particle PP complement and does not predicate a result property of Od
+- Compare: Deploying a resource with *put to use* or *put to work* (`put-resource-to-use-001`)
 - Compare: State Goal with a Construction-Licensed Reflexive (`reflexive-state-goal-001`)
 - Kinds of this: Scalar Endpoint Adjective in a Resultative (`resultative-scalar-state-001`)
 - Compare: Subject-Oriented Resultative (`subject-resultative-001`)
+- Compare: Turning a colour and making something turn that colour (`turn-colour-alternation-001`)
 - Overlaps with: Resultative with a Nonselected Object (`unselected-object-resultative-001`)
 
 ## Sources

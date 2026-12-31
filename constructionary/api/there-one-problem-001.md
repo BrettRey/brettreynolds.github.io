@@ -4,7 +4,7 @@
 - pattern: Existential there + be + just or only + one problem, optionally with a with phrase, followed by a specification.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/there-one-problem-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The restriction to one problem can make the reservation sound small even when it
 
 ## Related constructions
 
+- Compare: *A problem with the lock* (`problem-with-locus-001`)
 - Compare: Introducing a key consideration with *the thing is, …* (`the-thing-is-001`)
 - A kind of: Existential *there* with *be* (`existential-there-001`): The pivot NP introduces a problem. The following material supplies its content.
 

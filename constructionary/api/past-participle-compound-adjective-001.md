@@ -4,7 +4,7 @@
 - pattern: Adj[noun + past participle] with a passive interpretation
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/past-participle-compound-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,7 +19,9 @@ In a *taxpayer-funded project*, taxpayers provide the funds. In a *home-made pie
 
 ## Related constructions
 
+- Compare: Recent action in *fresh-cut* (`fresh-recent-participle-001`)
 - Compare: Compound Adjective with a Noun and a Gerund-Participle (`gerund-participle-compound-adjective-001`)
+- Compare: Inadequacy in *ill-prepared* (`ill-poorly-participle-001`)
 - Compare: Adjectival Passive (`adjectival-passive-001`): An adjective with a passive interpretation can itself be morphologically complex.
 
 ## Sources

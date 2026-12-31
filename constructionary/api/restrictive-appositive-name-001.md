@@ -4,7 +4,7 @@
 - pattern: Nom[descriptive noun + proper-name expression identifying the referent]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/restrictive-appositive-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Identifies the bearer of a nominal description by appending a name without a sup
 ## Related constructions
 
 - Compare: Descriptor + Identifier Label (`descriptor-identifier-001`)
+- Compare: *The city of Guelph* (`identifying-of-name-001`)
 - Compare: Kin Title with a Personal Name (`kin-title-name-001`)
 - A kind of: Nominal Construction (`nom-001`)
 - Compare: Title with a Personal Name (`title-personal-name-001`)

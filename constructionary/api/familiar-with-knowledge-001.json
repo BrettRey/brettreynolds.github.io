@@ -1,0 +1,152 @@
+{
+  "id": "familiar-with-knowledge-001",
+  "name": "The knower in <i>familiar with</i>",
+  "pattern": "Experiencer + <i>be</i> / <i>become</i> + <i>(un)familiar with</i> + NP",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/familiar-with-knowledge-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/familiar-with-knowledge-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/familiar-with-knowledge-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/familiar-with-knowledge-001/"
+  },
+  "entry": {
+    "id": "familiar-with-knowledge-001",
+    "name": "The knower in <i>familiar with</i>",
+    "pattern": "Experiencer + <i>be</i> / <i>become</i> + <i>(un)familiar with</i> + NP",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The subject has or lacks acquaintance with the thing named after <i>with</i>.",
+        "details": "In <i>Jo is familiar with the tune</i>, Jo knows the tune. In <i>the tune is familiar to Jo</i>, the tune prompts recognition. The extent of knowledge may differ across these descriptions.",
+        "examples": [
+          {
+            "form": "Auditors should become [familiar with the standard format for an RFP].",
+            "note": "A procedure can be learned.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/im814.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Apparently Carlson is [unfamiliar with the old saying about apples and oranges].",
+            "note": "The negative adjective denies acquaintance.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/46/ArticleIP_3881.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee is familiar with this tune.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "aware-how-degree-001",
+        "relationship": "related-to",
+        "notes": "Awareness of a particular extent can be more specific than familiarity with the topic."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test knowledge of a procedure alongside recognition of a saying. Neither use requires expertise.",
+        "evidence": "A procedure can be learned. The negative adjective denies acquaintance.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-familiar",
+        "locator": "ADJ with n / The 'familiar' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Who knows the tune?",
+      "summary": "Put the listener first with <i>familiar with</i>.",
+      "body": "You can start with the tune instead. With <i>to</i>, the listener comes at the end and recognition is in focus.",
+      "examples": [
+        {
+          "text": "Lee is familiar with this tune.",
+          "from": "entry"
+        },
+        {
+          "text": "This tune is familiar to Lee.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Put the listener first with <i>familiar with</i>.",
+      "explain": "Underline the person who recognizes the tune in each version. Neither sentence promises a perfect performance.",
+      "examples": [
+        {
+          "text": "Lee is familiar with this tune.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "This tune is familiar to Lee.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Replace the tune with a route to school. Ask whether recognizing it and knowing it well are the same."
+    },
+    "child": {
+      "hook": "Have you heard it before?",
+      "explain": "Lee knows how this tune goes.",
+      "examples": [
+        {
+          "text": "Lee is familiar with this tune.",
+          "from": "entry"
+        }
+      ],
+      "play": "Hum a tune a friend is familiar with."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"The knower in <i>familiar with</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/familiar-with-knowledge-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

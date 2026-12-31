@@ -4,7 +4,7 @@
 - pattern: *By means of* + expression naming an instrument or procedure, in a phrase specifying how something is done.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/by-means-of-method-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The sequence *by means of* allows the following NP to name a tool directly. Comp
 
 ## Related constructions
 
+- Compare: Encouragement with *by all means* (`by-all-means-encouragement-001`)
 - Compare: Means *by* with a Gerund-Participial (`means-by-gerund-001`): Compare *by using a pulley* with *by means of a pulley*. The instrument can follow the longer expression directly.
 - Compare: Emphatic denial with *by no means* (`by-no-means-001`): The denial in *by no means simple* contrasts with a specification of method.
 - Compare: Explaining an outcome with *by virtue of* or *by dint of* (`by-virtue-dint-of-grounds-001`)

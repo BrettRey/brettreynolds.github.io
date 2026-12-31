@@ -4,7 +4,7 @@
 - pattern: Parenthetical *for what it’s worth* before, after or within a contribution.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-what-its-worth-hedge-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The speaker can offer an observation they know to be true yet doubt its usefulne
 
 - Compare: Personal verdict with *if you ask me* (`if-you-ask-me-001`): The opinion marker identifies whose view is given. Here the speaker also leaves the value of the contribution to the listener.
 - Compare: Calling attention to a choice of words with *so to speak* (`so-to-speak-wording-001`): A reservation about usefulness differs from a comment on the choice of expression.
+- Compare: Insistence on truth with *honest to God* (`honest-to-god-001`)
 
 ## Projection
 

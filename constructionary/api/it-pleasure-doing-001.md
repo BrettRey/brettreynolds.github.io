@@ -4,7 +4,7 @@
 - pattern: Introductory *it* + finite *be* + *a pleasure*, *fun* or a variant such as *great fun* + gerund-participial clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-pleasure-doing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,8 @@ The activity supplies the experience being assessed. *It was a pleasure meeting 
 ## Related constructions
 
 - Compare: Judging an activity with *it was nice chatting* (`evaluative-it-ing-001`)
+- Compare: Enjoyment with *it’s fun to* (`it-fun-to-001`)
+- Compare: An announcement with *it gives me great pleasure to* (`it-gives-pleasure-to-001`)
 - Compare: Naming an activity with *the hard part is finding* or *her job was writing* (`noun-be-activity-001`): In *The best part was helping*, the activity identifies which part the speaker rates highest.
 - Compare: Subject Extraposition (`subject-extraposition-001`): Compare *It was a pleasure to work with you*, where the activity is expressed by an infinitival clause.
 - Compare: Progressive *-ing* (`progressive-ing-001`): In *We were helping*, auxiliary *be* takes the verb phrase headed by *helping*.

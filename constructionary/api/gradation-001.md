@@ -4,7 +4,7 @@
 - pattern: X < {tall, deep, quick, ...} >
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/gradation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -37,6 +37,7 @@ Semantic features encoding comparison class
 
 - Interacts with: Adjective (`adjective-001`)
 - Compare: Degree (`degree-001`)
+- Compare: Locating a property on a scale with *fairly*, *very* and *extremely* (`degree-adverb-scale-001`)
 - Interacts with: Domain Adjunct with *-wise* (`domain-wise-adjunct-001`)
 - Interacts with: Sufficient Degree *enough* with an Infinitival (`enough-degree-infinitival-001`)
 - Interacts with: Scalar Equative *as … as* (`equative-as-as-001`)

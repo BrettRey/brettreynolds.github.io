@@ -4,7 +4,7 @@
 - pattern: NP[lexically conventional article + name expression]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/weak-proper-name-article-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,6 +14,8 @@ Realizes a conventional proper name that uses an article in ordinary argument po
 
 ## Related constructions
 
+- Compare: Singular agreement with a plural-looking name (`plural-name-singular-agreement-001`)
+- Compare: Articles in *Lake Ontario* and *the Hudson River* (`waterway-name-article-001`)
 - Compare: Strong Proper Name Construction (`strong-proper-name-001`)
 - Interacts with: Proper Name (`proper-name-001`): A different dedicated syntactic host for the primary name use.
 

@@ -4,7 +4,7 @@
 - pattern: Parenthetical *in a way* or *in a sense* qualifying a description or assessment.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-a-way-qualification-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,10 @@ The relevant respect may be left to the listener. In *In a way, losing helped us
 
 ## Related constructions
 
+- Compare: Effective equivalence with *for all practical purposes* (`for-all-practical-purposes-001`)
 - Compare: Emphatic denial with *in no way* (`in-no-way-denial-001`): A qualified endorsement can allow one respect in which a claim holds. *In no way* can rule out any such respect.
 - Compare: Calling attention to a choice of words with *so to speak* (`so-to-speak-wording-001`): A reservation about how far a description applies can differ from a comment about a figurative expression.
+- Compare: Qualifying a label with *of a kind* (`of-a-kind-qualification-001`)
 
 ## Projection
 

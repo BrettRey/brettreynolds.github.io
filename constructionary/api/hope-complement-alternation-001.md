@@ -4,7 +4,7 @@
 - pattern: *Hope* + PP headed by *for* with an NP complement, finite declarative content clause, or to-infinitival with subject control.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/hope-complement-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ In *I hope for a visit*, the identities of the visitor and host can depend on co
 - Compare: Subject Control in a *to*-Infinitival Complement (`subject-control-infinitival-001`): The subject of *hope* supplies the understood subject of *to visit*.
 - Compare: Declarative Content Clause (`declarative-content-clause-001`): A finite clause can specify a different subject and locate the hoped-for situation in the past.
 - Compare: Factive Predication with a Content Clause (`factive-content-complement-001`): Hoping that something happened leaves open whether it happened.
+- Compare: Choice with *opt for* and *opt to* (`opt-outcome-action-001`)
 
 ## Sources
 

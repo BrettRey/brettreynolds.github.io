@@ -4,7 +4,7 @@
 - pattern: VP[activity verb + subject-linked genitive + *head off* or *guts out*] on an intensive reading
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/body-part-intensity-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The extent can involve force, duration or effort. In *laugh your head off* no in
 
 - Compare: Subject-Linked Genitive Superlative (`subject-genitive-superlative-001`): Compare *worked our hardest*. Both can intensify effort with a subject-linked genitive.
 - Compare: Intensifying *V the hell out of X* (`intensifying-taboo-out-of-001`): In *scared the hell out of Jo* the affected target follows *of*. The body expression here tracks the person performing the activity.
+- Compare: An outburst with *have, throw* or *pitch a fit* and *throw a tantrum* (`fit-outburst-001`)
 
 ## Projection
 

@@ -1,0 +1,173 @@
+{
+  "id": "complaint-topic-content-001",
+  "name": "The topic and content of a complaint",
+  "pattern": "<i>Complain</i> + <i>about</i> PP or declarative content clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/complaint-topic-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/complaint-topic-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/complaint-topic-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/complaint-topic-content-001/"
+  },
+  "entry": {
+    "id": "complaint-topic-content-001",
+    "name": "The topic and content of a complaint",
+    "pattern": "<i>Complain</i> + <i>about</i> PP or declarative content clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the subject of a grievance or reports what the complainant says is wrong.",
+        "details": "An ordinary name like <i>the lift</i> leaves the precise complaint open. A clause can state the objection, though an elaborate NP can do so too. Either form can follow a recipient phrase such as <i>to the manager</i>.",
+        "examples": [
+          {
+            "form": "Christopher Hitchens has [complained about the annoying, cloying quality of the modern babble about \"role models.\"]",
+            "note": "A detailed topic already conveys an evaluation.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/1/Article247_80.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Opponents [complain that it upends tradition].",
+            "note": "A reported objection has its own subject.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1069.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Some critics [complain that Banks sermonizes].",
+            "note": "The clause specifies a fault.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/25/ArticleIP_1319.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [complained about the lift].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We [complained that the lift was too slow].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "indirect-report-001",
+        "relationship": "related-to",
+        "notes": "The clause can paraphrase the complaint."
+      },
+      {
+        "id": "direct-quotation-001",
+        "relationship": "related-to",
+        "notes": "A quotation can independently supply the speaker's words."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f11-3058",
+        "locator": "Opening pair with complain",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Pairs about and a report of the objection."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A complaint about a lift can concern speed, noise or cost without committing to any one of those claims.",
+        "evidence": "OANC supports the two forms, including a detailed topic. How much information a shorter NP leaves open depends on common knowledge.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What was wrong with the lift?",
+      "summary": "You can name what bothered you or say what you thought was wrong with it.",
+      "body": "The first report could introduce an argument about noise. The second tells us that speed was the issue. Neither report needs the speaker’s exact words.",
+      "examples": [
+        {
+          "text": "We [complained about the lift].",
+          "from": "entry"
+        },
+        {
+          "text": "We [complained that the lift was too slow].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can name what bothered you or say what you thought was wrong with it.",
+      "explain": "Compare a short topic with a detailed one like <i>the noise from the lift</i> before introducing the finite clause.",
+      "examples": [
+        {
+          "text": "We [complained about the lift].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We [complained that the lift was too slow].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give three possible complaints about a playground and turn each into a report with <i>that</i>."
+    },
+    "child": {
+      "hook": "Trouble in the lift",
+      "explain": "We told someone we were unhappy about the lift. Can you guess why?",
+      "examples": [
+        {
+          "text": "We [complained about the lift].",
+          "from": "entry"
+        }
+      ],
+      "play": "Make up a different complaint about the same lift."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"The topic and content of a complaint.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/complaint-topic-content-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

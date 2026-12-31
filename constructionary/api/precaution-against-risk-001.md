@@ -4,7 +4,7 @@
 - pattern: Nom[precaution or safeguard + PP[against + NP or gerund-participial clause]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/precaution-against-risk-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ In *a precaution against flooding*, the flood is a possibility. The expression l
 - Compare: Precautionary *in case* (`in-case-contingency-001`)
 - Compare: Prevention with *keep* or *prevent X from doing Y* (`prevent-from-ing-001`)
 - Compare: Nominal Construction (`nom-001`)
+- Compare: *A ban on parking* (`restriction-on-target-001`)
 
 ## Sources
 

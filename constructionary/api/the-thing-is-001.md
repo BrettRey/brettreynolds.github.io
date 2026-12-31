@@ -4,7 +4,7 @@
 - pattern: The thing is followed by a finite declarative clause without overt that, with or without a written comma.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/the-thing-is-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The speaker may be explaining a difficulty or raising an objection. The listener
 
 ## Related constructions
 
+- Compare: Introducing a key point with *Here’s the thing/deal* (`heres-thing-deal-001`)
 - Compare: Framing a claim with *the problem is that* or *the hope is that* (`the-noun-be-that-001`)
 - Compare: Specificational Copular Clause (`specificational-copular-001`): A specifying reading would take the clause to supply the content of a general description. The comma alone cannot settle that analysis.
 - Compare: Announcing a snag with *there’s just one problem* (`there-one-problem-001`): Both can prepare for a complication, but *the thing is* leaves the character of the consideration less explicit.

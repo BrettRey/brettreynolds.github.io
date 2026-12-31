@@ -4,7 +4,7 @@
 - pattern: VP[scalar-change V + PP[by + measure NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/scalar-change-by-measure-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,7 +15,11 @@ Quantifies the amount of change on an ordered scale.
 
 ## Related constructions
 
+- Compare: Pricing relative to a benchmark with *at a discount* or *at a premium* (`at-discount-premium-001`)
 - Compare: Progressive change with *by the minute* or *by the day* (`by-the-unit-change-001`)
+- Compare: The size of a victory or defeat with *by* (`by-winning-margin-001`)
+- Compare: *An increase in prices* (`change-in-quantity-001`)
+- Compare: A trend with *on the rise* or *on the decline* (`on-the-trend-001`)
 - Compare: Two ways of bounding a scale with *range* and *vary* (`range-between-from-to-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)

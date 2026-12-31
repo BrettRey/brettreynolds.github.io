@@ -4,7 +4,7 @@
 - pattern: VP[perception V + NP + plain-form non-finite clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/perception-bare-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Presents something directly perceived as an occurrence.
 
 - A kind of: Verb Phrase (`vp-001`)
 - Alternates with: Perception with a Gerund-Participial (`perception-gerund-participial-001`): *Heard Kai close the latch* presents the occurrence as a whole. *Heard Kai closing the latch* presents it in progress.
+- Compare: Perception with *hear* or *see X done* (`perception-past-participle-001`)
 
 ## Sources
 

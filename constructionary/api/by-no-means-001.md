@@ -4,7 +4,7 @@
 - pattern: Clause with *by no means* preceding the expression whose applicability is denied.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/by-no-means-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The rejected description can be a property, an identification or a state of affa
 
 ## Related constructions
 
+- Compare: Emphasizing a negative with *by any means* (`by-any-means-emphasis-001`)
 - Compare: Instrument or method with *by means of X* (`by-means-of-method-001`)
 - Compare: Negative determinative *no* in determiner function (`no-determiner-001`): The negative determinative occurs inside the fixed expression, but the denial bears on a description elsewhere in the clause.
 - Compare: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`): Compare the constructed fronted variant *By no means is the work complete*.

@@ -4,7 +4,7 @@
 - pattern: *Within* + measure of distance + *of* + landmark NP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/within-distance-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,8 @@ The measure supplies a limit. A house one block from a school can be *within two
 - Compare: Short distance with *a stone’s throw from* (`stones-throw-from-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`): A measure after *walk* can specify the distance covered. Here the measure limits the remaining separation.
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): A place within the limit can serve as a goal, as in the cable car example.
+- Compare: Perceptual range with *within earshot* or *within sight of* (`within-perceptual-range-001`)
+- Compare: Bounding elapsed time with *within two days* (`within-time-limit-001`)
 
 ## Projection
 

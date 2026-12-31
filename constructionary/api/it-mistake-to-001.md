@@ -4,7 +4,7 @@
 - pattern: Introductory *it* + finite *be* + *a mistake* or *a fallacy* + *to*-infinitival clause describing a judgement or assertion.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-mistake-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,8 +18,10 @@ In *It would be a mistake to assume the keys are safe*, the speaker can head off
 
 ## Related constructions
 
+- Compare: Reporting a custom with *it is common practice to* (`it-common-practice-to-001`)
 - Compare: Subject Extraposition (`subject-extraposition-001`): The infinitival clause comes after the assessment, as in *It’s unwise to assume that*.
 - Compare: Regret with *it’s a pity that* or *it’s a shame that* (`it-pity-that-001`): Calling it a pity that someone drew a conclusion can express regret while taking the event for granted.
+- Compare: Rejecting an idea with *it is nonsense to* (`it-nonsense-to-001`)
 
 ## Sources
 

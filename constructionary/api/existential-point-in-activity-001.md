@@ -4,7 +4,7 @@
 - pattern: Existential *there* + finite *be* + *no* or *little* + *point* or *sense* + *in* + gerund-participial clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/existential-point-in-activity-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,8 @@ The speaker can concede that the action is possible and easy. The question is wh
 - Compare: Existential *there* with *be* (`existential-there-001`): The assessment is presented through an existential clause.
 - Compare: Existential *no* with a Gerund-Participial (`existential-no-gerund-001`): With *no moving the box*, moving it can be impracticable. With *no point in moving the box*, the speaker can do it and still see no benefit.
 - Compare: Difficulty with *have trouble doing X* (`have-trouble-ing-001`): Difficulty and lack of benefit can come apart. A difficult task can still be worthwhile.
+- Compare: Finding merit with *there is value in* (`existential-value-in-001`)
+- Compare: *An interest in music* (`interest-in-activity-001`)
 
 ## Sources
 

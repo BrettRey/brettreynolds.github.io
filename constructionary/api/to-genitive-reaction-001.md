@@ -4,7 +4,7 @@
 - pattern: *To* + genitive + reaction noun, accompanying a report of a situation.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-genitive-reaction-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The person reacting need have no role in bringing the event about. In *To Jo’s
 
 ## Related constructions
 
+- Compare: *Surprise at the result* (`emotion-at-trigger-001`)
 - Compare: Motive with *out of curiosity* or *out of fear* (`out-of-motive-001`)
 - Compare: Approval with *to someone’s credit* (`to-genitive-credit-001`): *To Jo’s credit* evaluates Jo favourably. *To Jo’s delight* identifies Jo as feeling delight.
 

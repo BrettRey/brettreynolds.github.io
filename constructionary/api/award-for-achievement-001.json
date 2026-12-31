@@ -1,0 +1,142 @@
+{
+  "id": "award-for-achievement-001",
+  "name": "<i>An award for helping</i>",
+  "pattern": "Nom[award + PP[for + gerund-participial clause]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/award-for-achievement-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/award-for-achievement-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/award-for-achievement-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/award-for-achievement-001/"
+  },
+  "entry": {
+    "id": "award-for-achievement-001",
+    "name": "<i>An award for helping</i>",
+    "pattern": "Nom[award + PP[for + gerund-participial clause]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Gives the achievement or activity recognized by an award.",
+        "details": "In <i>an award for helping the team</i>, the phrase reports what earned the recognition. In <i>an award for the team</i>, the team can be the intended recipient. A recipient need not be named in the first phrase.",
+        "examples": [
+          {
+            "form": "an [award for doing that outstanding job]",
+            "note": "The activity is the basis for recognition.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/FrancisClem.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the [award for writing the greatest number of articles]",
+            "note": "An achievement supplies the criterion.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/49/ArticleIP_13514.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "request-for-desired-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "competition-rival-prize-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Substitute <i>designing the poster</i> for <i>helping the team</i>. The basis of the award changes even if the recipient stays the same.",
+        "evidence": "OANC supplies two activity clauses. Other head nouns may admit related uses but need separate checks.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "An award for helping",
+      "summary": "The words after <i>for</i> can tell us what earned someone a prize.",
+      "body": "Helping the team could win Jo a prize. A prize for the team could go to all the players. Listen for who did the helping and who gets the prize.",
+      "examples": [
+        {
+          "text": "Jo won [an award for helping the team].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo collected [an award for the team].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The words after <i>for</i> can tell us what earned someone a prize.",
+      "explain": "Ask what earned the first award. In the second example Jo could simply be collecting a prize on behalf of the team.",
+      "examples": [
+        {
+          "text": "Jo won [an award for helping the team].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo collected [an award for the team].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write an award citation that names both a winner and an achievement. Change the achievement while keeping the winner."
+    },
+    "child": {
+      "hook": "What earned the prize?",
+      "explain": "Jo helped the team. The prize is a way of saying thank you.",
+      "examples": [
+        {
+          "text": "Jo won [an award for helping the team].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Design an award for doing something kind."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>An award for helping</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/award-for-achievement-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

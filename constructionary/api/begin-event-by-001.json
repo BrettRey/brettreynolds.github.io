@@ -1,0 +1,157 @@
+{
+  "id": "begin-event-by-001",
+  "name": "Opening an event with <i>begin by</i>",
+  "pattern": "<i>Begin</i> + optional event NP + <i>by</i> + gerund-participial clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/begin-event-by-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/begin-event-by-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/begin-event-by-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/begin-event-by-001/"
+  },
+  "entry": {
+    "id": "begin-event-by-001",
+    "name": "Opening an event with <i>begin by</i>",
+    "pattern": "<i>Begin</i> + optional event NP + <i>by</i> + gerund-participial clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Picks out the first step of an activity which can itself be named as object.",
+        "details": "The subject typically performs the opening action. An event object tells us what larger occasion that action opens. The by phrase can give a first step even when the rest of the activity uses quite different means.",
+        "examples": [
+          {
+            "form": "Participants [began the conference by setting goals].",
+            "note": "Setting goals is the opening step of a named event.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/About_LSC/diversity_priorities.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "he [began by reading aloud from a dust jacket blurb]",
+            "note": "The larger activity is implicit.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3672.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [began the lesson by singing].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We [began by singing].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "means-by-gerund-001",
+        "relationship": "related-to",
+        "notes": "A by phrase can also specify how a result is achieved."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f11-3099",
+        "locator": "Opening pair with begin",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The longer form identifies the occasion."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Naming a meeting after begin leaves the subject responsible for the opening action.",
+        "evidence": "Both orders occur in the corpus. The proposed contrast with instrumental by is clearest when the first step differs from the main activity.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What came first?",
+      "summary": "Singing was the first thing we did. The longer version tells us what the singing opened.",
+      "body": "The lesson could have been about anything. Compare <i>we learned the words by singing</i>, where singing explains how we learned them.",
+      "examples": [
+        {
+          "text": "We [began the lesson by singing].",
+          "from": "entry"
+        },
+        {
+          "text": "We [began by singing].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Singing was the first thing we did. The longer version tells us what the singing opened.",
+      "explain": "Both versions tell us we sang first. Which one also names the event that started with the song?",
+      "examples": [
+        {
+          "text": "We [began the lesson by singing].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We [began by singing].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Name three events that might start with a song. Add each event after <i>began</i>."
+    },
+    "child": {
+      "hook": "A song to start",
+      "explain": "We sang first. What did we do next?",
+      "examples": [
+        {
+          "text": "We [began the lesson by singing].",
+          "from": "entry"
+        }
+      ],
+      "play": "Describe the first thing you did in class today."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Opening an event with <i>begin by</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/begin-event-by-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

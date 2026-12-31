@@ -4,7 +4,7 @@
 - pattern: NP[relative expressionᵢ + ... linked gapᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -29,6 +29,7 @@ In *what she wrote*, the initial expression supplies both the nominal reference 
 - Part of: Pseudo-Cleft (`pseudo-cleft-001`)
 - Compare: *That’s what I call X!* (`thats-what-i-call-assessment-001`)
 - Compare: Open Exhaustive Conditional (`unconditional-wh-adjunct-001`)
+- Compare: Requirements with *what it takes* (`what-it-takes-requirements-001`)
 - Kinds of this: Quantity Fused Relative with *what* (`what-quantity-fused-relative-001`)
 - Kinds of this: Additive *What's more* (`whats-more-001`)
 

@@ -4,7 +4,7 @@
 - pattern: First clause + *so* or *so that* + finite clause presenting a consequence.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-finite-consequence-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The grounds come first. In a report about the past the speaker can commit to an 
 
 ## Related constructions
 
+- Compare: Linking cause and outcome with *as a result* (`as-a-result-consequence-001`)
 - Compare: Intended outcome with *so (that)* (`so-finite-purpose-001`): An aim can be stated without reporting success. The consequence use can report what actually happened.
 - Compare: Degree *so* with a Result Content Clause (`so-degree-result-001`): Compare *so loud that we left*. No degree expression is required in *It was loud, so we left*.
 

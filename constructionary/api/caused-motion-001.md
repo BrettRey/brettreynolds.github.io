@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[theme] + Comp:PP[locative: source/path/goal/direction]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/caused-motion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -31,13 +31,18 @@ The construction, not necessarily the verb's lexical valency, licenses the theme
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): Transitive sister of the intransitive motion/goal frame; caused motion adds an Od theme
 - Compare: Source Locative-Complement Construction (`source-complement-001`): The final locative complement can bear the source role
 - Kinds of this: Moving one thing by handling another (`caused-motion-displaced-object-001`)
+- Compare: Marching and directing a march (`directed-march-alternation-001`)
 - See also: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`)
+- Compare: What pours out and what pours it out (`emission-source-alternation-001`)
 - Compare: *into*-Causative (`into-causative-001`)
 - Kinds of this: Locative Theme-Object Frame (`locative-theme-variant-001`)
 - Overlaps with: Object-Oriented Resultative Construction (`object-resultative-001`)
 - Compare: *out of* Causative with an *-ing* Clause (`out-of-ing-causative-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
 - Kinds of this: State Goal with a Construction-Licensed Reflexive (`reflexive-state-goal-001`)
+- Compare: Rocking and setting something rocking (`rock-motion-alternation-001`)
+- Compare: Commitment with *throw oneself into* (`throw-reflexive-into-001`)
+- Compare: Disregard with *throw something to the wind* (`throw-to-wind-001`)
 - Overlaps with: Prepositional Verb-Particle-Object Construction (`verb-particle-object-001`)
 - Overlaps with: *way*-Motion Construction (`way-motion-001`)
 

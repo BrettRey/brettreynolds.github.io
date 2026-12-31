@@ -4,7 +4,7 @@
 - pattern: Existential *there* + finite *be* + NP naming a quality or feature + *to* or *about* + NP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/existential-quality-to-about-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,11 @@ In *There’s a strange calm about this place*, the place is characterized as ca
 
 ## Related constructions
 
+- Compare: Weighing an option with *there are advantages to doing X* (`existential-advantage-to-001`)
+- Compare: Identifying an issue with *there’s doubt about* or *there’s debate about* (`existential-doubt-about-001`)
 - Compare: Existential *there* with *be* (`existential-there-001`): The pivot NP names the quality. The final NP supplies its bearer.
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): Compare *The old station is charming*, with the bearer as subject and the property expressed by an adjective.
+- Compare: An unnamed feature with *there’s something odd about it* (`existential-something-about-in-001`)
 - Compare: Locating a fault with *there’s something wrong with X* (`existential-wrong-with-001`)
 
 ## Sources

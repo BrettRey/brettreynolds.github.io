@@ -4,7 +4,7 @@
 - pattern: Noun of inquiry, evidence or uncertainty + *as to* + subordinate interrogative clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/noun-as-to-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,10 +18,13 @@ With *whether* the issue can be a choice between alternatives. With *why* or *ho
 
 ## Related constructions
 
+- Compare: Introducing a question with an adjective and *as to* (`adjective-as-to-question-001`)
+- Compare: Identifying an issue with *there’s doubt about* or *there’s debate about* (`existential-doubt-about-001`)
 - Compare: The subject of *an inquiry into X* (`inquiry-into-topic-001`)
 - Compare: Noun with a Declarative Content Complement (`content-clause-in-np-001`): Compare a declarative clause that gives a possible answer with an interrogative clause identifying the issue.
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): The *whether* variant can raise a polar question.
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`): A question about how to proceed can have an infinitival form.
+- Compare: *The question of whether to go* (`question-of-whether-001`)
 - Compare: Agreement or dispute with *as to whether* or *as to how* (`verb-as-to-question-001`)
 
 ## Sources

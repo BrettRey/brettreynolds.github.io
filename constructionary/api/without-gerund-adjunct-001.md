@@ -4,7 +4,7 @@
 - pattern: PP[without + gerund-participial Clause] in adjunct function
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/without-gerund-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The *without*-phrase can follow or precede the clause it modifies. The gerund-pa
 
 ## Related constructions
 
+- Compare: An absent circumstance with *without warning* or *without a hitch* (`without-absent-circumstance-001`)
 - A kind of: Preposition Phrase (`pp-001`): A PP headed by *without* has a gerund-participial complement and functions as an adjunct.
 - Compare: Means *by* with a Gerund-Participial (`means-by-gerund-001`): Both are adjunct PPs with a gerund-participial complement. *By* presents a means; *without* presents an absence.
 - Interacts with: Infinitival *to* Stranding (`infinitival-to-stranding-001`): The complement can itself contain *to*-stranding, as in *without meaning to*; neither construction requires the other.

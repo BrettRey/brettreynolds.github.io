@@ -4,7 +4,7 @@
 - pattern: Determiner function in NP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/determination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -31,6 +31,7 @@ Realized by basic determiners (determinatives), subject-determiners (genitive NP
 - Compare: Indefinite NP Construction (`np-indef-001`)
 - Compare: Phrasal Genitive at the NP Edge (`group-genitive-001`)
 - Compare: Grammatical Number (`grammatical-number-001`)
+- Compare: Bare class noun in *what kind of dog* (`kind-of-bare-class-001`)
 - Kinds of this: Minor Determiner (Plain NP/PP) (`minor-determiner-001`)
 - Implemented by: Determined Noun Phrase (`np-det-001`)
 - Compare: Basic Numerative Lexeme (0–99) (`numerative-basic-lexeme-001`)

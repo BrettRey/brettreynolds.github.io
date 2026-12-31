@@ -4,7 +4,7 @@
 - pattern: Adjunct *at this rate* associated with a prediction or estimate.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/at-this-rate-projection-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ A recent run of events can supply the tendency even when no numerical rate has b
 
 ## Related constructions
 
+- Compare: Returning to a point with *at any rate* (`at-any-rate-qualification-001`)
 - Compare: The stage reached with *at this point* (`at-this-point-stage-001`)
 - Compare: Rate with an Indefinite Denominator (`indefinite-rate-001`): A rate such as *six an hour* can supply the basis of a prediction, but a figure need not be stated.
 

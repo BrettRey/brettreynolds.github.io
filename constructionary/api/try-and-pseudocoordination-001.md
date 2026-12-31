@@ -4,7 +4,7 @@
 - pattern: VP[Head:V try (plain form or plain present, no suffix) + Comp:[and + VP (plain form)]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/try-and-pseudocoordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ Although it contains *and*, the construction isn't a coordination: *We always tr
 
 - Alternates with: Subject Control in a *to*-Infinitival Complement (`subject-control-infinitival-001`): *Try to* + plain form, the more formal alternant.
 - Compare: Coordination (`coordination-001`): Shares the form of coordination with *and* but is subordinative.
+- Compare: Testing a method and making an attempt with *try* (`try-method-attempt-001`)
 
 ## Sources
 

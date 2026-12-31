@@ -4,7 +4,7 @@
 - pattern: NP[quantificational head or fused head + PP[of + definite/domain-establishing NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/true-partitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ Selects a subset from an established domain.
 
 - Compare: Exceptive *all but*: *all but one gene* (`all-but-exceptive-001`)
 - Compare: *all of* with a Stated Magnitude (`all-of-magnitude-001`)
+- Compare: Parts of a whole with *consist of* (`consist-of-composition-001`)
 - Kinds of this: *each* in a Partitive NP (`each-of-partitive-001`)
 - Compare: Exhaustive *every last* (`every-last-exhaustive-001`)
 - Compare: Fused Determiner-Head Construction (`fused-determiner-head-001`)

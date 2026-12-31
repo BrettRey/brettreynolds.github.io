@@ -4,7 +4,7 @@
 - pattern: clause with adjunct PP[in + measure NP of time]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-duration-completion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ Measures the time to a bounded occurrence or endpoint.
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Time ahead with *in a week’s time* (`in-genitive-time-001`)
 - Compare: Short delay with *in no time* (`in-no-time-quickly-001`)
+- Compare: Completing a task with *in one go* or *in one sitting* (`in-one-session-001`)
+- Compare: Bounding elapsed time with *within two days* (`within-time-limit-001`)
 
 ## Sources
 

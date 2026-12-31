@@ -4,7 +4,7 @@
 - pattern: for the life of + personal pronoun or other NP in a negative or inability environment
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-the-life-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The NP normally picks out the experiencer in the inability clause. The idiom can
 
 ## Related constructions
 
+- Compare: Survival and urgency with *run* or *fight for one’s life* (`for-life-urgency-001`)
 - Compare: Minimizer under Non-Affirmative Polarity (`minimizer-negative-polarity-001`): Both add emphasis in negative environments. For the life of also identifies the experiencer whose effort is at issue.
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: *Under* + bare process noun such as *construction*, *development* or *repair* describing the thing being worked on.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/under-process-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The item described corresponds to what someone is working on. The workers can re
 
 ## Related constructions
 
+- Compare: Condition with *in good shape* or *in good repair* (`in-condition-state-001`)
 - Compare: Verbal *be*-Passive (`be-passive-001`): *The bridge is being built* describes similar work using a progressive passive with a verb. *Construction* here is a noun.
 - Compare: Progressive *-ing* (`progressive-ing-001`): The ongoing reading can arise without a gerund-participle in the expression itself.
 

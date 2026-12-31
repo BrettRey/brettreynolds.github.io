@@ -4,7 +4,7 @@
 - pattern: what of + NP as a standalone follow-up
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-of-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The prior discussion supplies the question or concern to transfer to the new top
 
 ## Related constructions
 
+- Compare: Challenging relevance with *What of it?* (`what-of-it-dismissal-001`)
 - Compare: *What about X?* (`what-about-topic-001`): The topic-transfer uses overlap. The checked what of source describes consideration of a person or issue.
 
 ## Sources

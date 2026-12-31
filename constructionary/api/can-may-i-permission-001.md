@@ -4,7 +4,7 @@
 - pattern: can or may + first-person subject + plain-form VP in a permission request
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/can-may-i-permission-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Authority and circumstances support the permission reading. With can, the same c
 ## Related constructions
 
 - Compare: Modal Interrogative Request (`modal-interrogative-request-001`): The second-person request frame asks the addressee to act. The first-person permission use asks them to authorize the speaker’s action.
+- Compare: *A duty to help* (`duty-permission-infinitival-001`)
 - Compare: Affirmative response *You bet!* (`you-bet-affirmation-001`)
 
 ## Sources

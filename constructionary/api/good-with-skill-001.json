@@ -1,0 +1,152 @@
+{
+  "id": "good-with-skill-001",
+  "name": "A knack for handling things in <i>good with</i>",
+  "pattern": "AdjP[<i>good</i> + PP[<i>with</i> + NP naming a domain of skill]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/good-with-skill-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/good-with-skill-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/good-with-skill-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/good-with-skill-001/"
+  },
+  "entry": {
+    "id": "good-with-skill-001",
+    "name": "A knack for handling things in <i>good with</i>",
+    "pattern": "AdjP[<i>good</i> + PP[<i>with</i> + NP naming a domain of skill]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The subject has a knack for dealing with whatever the noun identifies.",
+        "details": "A person good with faces may remember them. A person good with words may choose them skilfully. The noun and context suggest the relevant action. Compare <i>good at remembering faces</i>, where it is explicit.",
+        "examples": [
+          {
+            "form": "He is also [good with faces], particularly male faces.",
+            "note": "Recognizing people is a plausible skill.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/43/ArticleIP_3222.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "he is as [good with words] as he is [with equations].",
+            "note": "Different domains support different activities.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/31/ArticleIP_1934.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Sam is good with words.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "good-at-skill-001",
+        "relationship": "related-to",
+        "notes": "An activity after <i>at</i> can specify what someone does well."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Try spelling out the activity. Leave different plausible activities available for the same noun.",
+        "evidence": "Recognizing people is a plausible skill. Different domains support different activities.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-ability",
+        "locator": "ADJ with n / The 'excellent' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Good with what?",
+      "summary": "A single noun can give a clue to someone’s skill.",
+      "body": "Being good with words could involve finding a rhyme or explaining a tricky idea. The second example gives a particular skill.",
+      "examples": [
+        {
+          "text": "Sam is good with words.",
+          "from": "entry"
+        },
+        {
+          "text": "Sam is good at writing poems.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A single noun can give a clue to someone’s skill.",
+      "explain": "Ask for different activities suggested by the same noun. Check which version commits the speaker to poetry.",
+      "examples": [
+        {
+          "text": "Sam is good with words.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Sam is good at writing poems.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Replace <i>words</i> with <i>numbers</i> and propose two possible skills."
+    },
+    "child": {
+      "hook": "What can Sam do?",
+      "explain": "Sam might pick just the right words to tell a story.",
+      "examples": [
+        {
+          "text": "Sam is good with words.",
+          "from": "entry"
+        }
+      ],
+      "play": "Name someone good with colours. What do they do well?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"A knack for handling things in <i>good with</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/good-with-skill-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

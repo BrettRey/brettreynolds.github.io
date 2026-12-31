@@ -4,7 +4,7 @@
 - pattern: A coordinator joins word-parts within a larger lexical formation, with material expressed once applying to both coordinates
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/word-part-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -26,6 +26,7 @@ The coordinates need not be whole words. In *five- or six-armed*, the numeral al
 ## Related constructions
 
 - Compare: Expressive insertion in *abso-blooming-lutely* (`expletive-insertion-001`)
+- Compare: A physical feature in *blue-eyed* and *long-haired* (`possessive-feature-ed-001`)
 - Compare: Support and opposition with *pro-* and *anti-* (`stance-pro-anti-prefix-001`)
 - Compare: Coordination (`coordination-001`): Both involve coordinates and a coordinator. This entry concerns the restricted coordination of word-parts, whereas the general entry chiefly describes syntactic coordination of words or larger constituents.
 - Compare: Numerative Addition Coordination (with *and*) (`numerative-addition-coordination-001`): Both involve numerals and coordination in some cases. A *five- or six-armed* description presents alternatives, not addition within a complex numeral.

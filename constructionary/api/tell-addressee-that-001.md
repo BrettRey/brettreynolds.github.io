@@ -4,7 +4,7 @@
 - pattern: VP[tell or inform + NP denoting addressee + declarative content clause]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/tell-addressee-that-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *Lee told Jo that the key was missing*, Jo receives the message. The key is t
 - Compare: Asking Someone a Question with *ask X where…* (`ask-person-question-clause-001`)
 - Compare: Declarative Content Clause (`declarative-content-clause-001`): The content is expressed by a subordinate declarative.
 - Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`): Compare a nominal description of the news in *informed us of the delay*.
+- Compare: Telling someone *that* something happened or *how* it happened (`tell-message-issue-001`)
 
 ## Sources
 

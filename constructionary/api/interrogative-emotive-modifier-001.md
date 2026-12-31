@@ -4,7 +4,7 @@
 - pattern: interrogative head + the hell, the fuck, or on earth inside an interrogative phrase
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-emotive-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The modifying expression follows the interrogative head. It leaves the kind of v
 
 - Compare: Emphatic *for X’s sake* (`for-sake-appeal-001`)
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): The ordinary open question establishes the answer variable. The emotive modifier marks the speaker’s stance toward it.
+- Compare: Emphatic questions with *what in the world* or *why in the world* (`interrogative-in-the-world-001`)
 - Compare: Setting a doubt aside with *what the heck* or *what the hell* (`what-the-heck-decision-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: VP[hide, conceal or withhold + Od:NP denoting information + PP[from + NP denoting excluded audience]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/conceal-information-from-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 

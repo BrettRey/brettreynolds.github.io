@@ -4,7 +4,7 @@
 - pattern: Nom[Mod:Nom Head:N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nom-n-mod-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -61,6 +61,8 @@ Constraints: semantic: The relationship between the two nominals can often be pa
 ## Related constructions
 
 - Compare: Naming a container by its contents in *milk bottle* and *wine glass* (`contents-container-modifier-001`)
+- Compare: Food names in *chicken soup* and *vanilla ice cream* (`food-nominal-modifier-001`)
+- Compare: Material in *a paper cup* (`material-nominal-modifier-001`)
 - Compare: Nominal Construction (`nom-001`): Original relationship: can-fill.
 - Compare: Noun Phrase (`np-001`): Original relationship: can-be-part-of.
 - Compare: Deverbal Synthetic Noun Compound (`synthetic-noun-compound-001`)
@@ -69,6 +71,7 @@ Constraints: semantic: The relationship between the two nominals can often be pa
 - Compare: Scope with *-wide* (`scope-wide-adjective-001`)
 - Compare: Support and opposition with *pro-* and *anti-* (`stance-pro-anti-prefix-001`)
 - Compare: Suitability with *-friendly* (`suitability-friendly-adjective-001`)
+- Compare: Time in *the morning train* (`time-nominal-modifier-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: *On the basis of* + NP or interrogative content clause specifying a criterion or input to a decision.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/on-the-basis-of-criterion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ With *pay on the basis of how long the job takes*, a value for the duration help
 
 ## Related constructions
 
+- Compare: Support for a position with *on shaky ground* or *on solid ground* (`on-evaluative-ground-001`)
 - Compare: Recurrence with *on a daily basis* and similar expressions (`on-frequency-basis-001`): Payment frequency and the input used to calculate payment can vary independently.
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): An embedded question can identify which value is used in the calculation.
 

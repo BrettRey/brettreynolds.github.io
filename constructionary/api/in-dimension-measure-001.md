@@ -4,7 +4,7 @@
 - pattern: Measure expression + *in* + bare dimension noun such as *length*, *depth* or *diameter*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-dimension-measure-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The same units can measure different properties. A disc five centimetres in diam
 
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`): Compare *two metres in length* and *two metres long*. A scale adjective can do similar work.
 - Compare: Dimension *by*: *six foot by four*, *a 15-by-30-foot pool* (`dimension-by-001`): The *by* frame can combine several measurements. Here the following noun identifies the dimension of one measurement.
+- Compare: Area and side length in *square feet* and *feet square* (`square-area-side-length-001`)
 
 ## Sources
 

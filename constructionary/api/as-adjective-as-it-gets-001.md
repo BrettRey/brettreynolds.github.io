@@ -4,7 +4,7 @@
 - pattern: as + gradable adjective + as + subject + get
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/as-adjective-as-it-gets-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The subject of get can be impersonal it or identify the class being assessed. Th
 ## Related constructions
 
 - Compare: Scalar Equative *as … as* (`equative-as-as-001`): The equative pattern supplies the comparative form. The get clause identifies a contextual limit.
+- Compare: An extreme assessment with *couldn’t be* and a comparative (`cannot-be-more-emphasis-001`)
 
 ## Sources
 

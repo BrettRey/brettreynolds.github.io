@@ -4,7 +4,7 @@
 - pattern: VP[divide or distribute + Od:NP denoting total + PP[among or between + NP identifying recipients]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/divide-among-between-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ The object identifies what is allocated. The prepositional phrase identifies who
 - Compare: Telling things apart with *distinguish between* (`distinguish-between-options-001`)
 - Compare: Distributive Rate with *each* or *apiece* (`distributive-rate-apiece-001`): A total to be divided differs from a rate specified per recipient.
 - Compare: Paired locations with *on either side of* (`either-side-distribution-001`): The allocation pattern can accommodate a set of recipients larger than a pair.
+- Compare: Creating a Link between Participants (`link-between-participants-001`)
 
 ## Sources
 

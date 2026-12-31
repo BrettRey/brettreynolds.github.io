@@ -1,0 +1,147 @@
+{
+  "id": "dispute-over-issue-001",
+  "name": "An issue with <i>argue</i> or <i>disagree over</i>",
+  "pattern": "<i>Argue</i> or <i>disagree</i> + <i>over</i> + NP naming the issue.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/dispute-over-issue-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/dispute-over-issue-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/dispute-over-issue-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/dispute-over-issue-001/"
+  },
+  "entry": {
+    "id": "dispute-over-issue-001",
+    "name": "An issue with <i>argue</i> or <i>disagree over</i>",
+    "pattern": "<i>Argue</i> or <i>disagree</i> + <i>over</i> + NP naming the issue.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies what divides the participants in a dispute.",
+        "details": "An issue can be named without identifying either side’s position. A separate phrase with <i>with</i> can identify the other party. A duration after <i>over</i> may instead indicate the time span.",
+        "examples": [
+          {
+            "form": "[argued over strategy for 2001].",
+            "note": "Strategy is the issue.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-7.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "we would probably [disagree over the specifics] as to how one does it.",
+            "note": "The disagreement concerns details.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3697.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [argued over the price].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We argued with the seller.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "verb-as-to-question-001",
+        "relationship": "related-to",
+        "notes": "A question after <i>as to</i> can spell out a disputed issue left implicit by a noun such as <i>strategy</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An issue can be named without identifying either side’s position.",
+        "evidence": "The OANC excerpts illustrate the frame. Strategy is the issue. The disagreement concerns details. The comparison is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Argued over the price",
+      "summary": "How much did each person want?",
+      "body": "The price was the sticking point. We still don’t know who wanted it higher. The second sentence tells us who took the other side.",
+      "examples": [
+        {
+          "text": "We [argued over the price].",
+          "from": "entry"
+        },
+        {
+          "text": "We argued with the seller.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "How much did each person want?",
+      "explain": "An issue can be named without identifying either side’s position. A separate phrase with <i>with</i> can identify the other party. A duration after <i>over</i> may instead indicate the time span.",
+      "examples": [
+        {
+          "text": "We [argued over the price].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We argued with the seller.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Combine the sentences. Ask pairs to underline the participant and circle the issue, then invent two offers that would explain the argument."
+    },
+    "child": {
+      "hook": "How much did each person want?",
+      "explain": "We couldn’t agree about the price. Maybe one of us thought five pounds was too much.",
+      "examples": [
+        {
+          "text": "We [argued over the price].",
+          "from": "entry"
+        }
+      ],
+      "play": "Choose a pretend price for a toy. Ask a friend for a different price. What did you disagree over?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"An issue with <i>argue</i> or <i>disagree over</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/dispute-over-issue-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

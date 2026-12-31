@@ -4,7 +4,7 @@
 - pattern: PP headed by *on* or *off* with fixed *the record*, characterizing a statement or an act of speaking.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/on-off-the-record-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,9 @@ The PP can modify *speak* or describe a conversation after *be*. *Go on the reco
 
 ## Related constructions
 
+- Compare: Putting a point on record with *for the record* (`for-the-record-clarification-001`)
+- Compare: A rule *on the books* or *off the books* (`law-on-off-books-001`)
+- Compare: Availability with *on* and *off the market* or *the air* (`on-off-public-availability-001`)
 - Compare: Availability with *on the table* and *off the table* (`option-on-off-the-table-001`): The same preposition pair can mark whether an option is being considered. Here the issue concerns reporting remarks.
 
 ## Projection

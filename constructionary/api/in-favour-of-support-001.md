@@ -4,7 +4,7 @@
 - pattern: Verb of advocacy or decision + *in favour of* (also *in favor of*) + NP or gerund-participial clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-favour-of-support-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ With *speak* or *argue*, the phrase identifies the position defended. With *rule
 
 - Compare: Taking sides with *vote for*, *vote in favour of* and *vote against* (`vote-for-against-001`): A vote can also express support. The voting entry compares the two sides of a vote and the shorter form with *for*.
 - Compare: Endorsement with *be all for X* (`be-all-for-endorsement-001`): Someone can be all for a proposal without speaking publicly in its favour.
+- Compare: *A vote in favour of a plan* (`support-noun-in-favour-001`)
 
 ## Sources
 

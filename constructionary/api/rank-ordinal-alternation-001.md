@@ -4,7 +4,7 @@
 - pattern: NPᵢ + rank + ordinal + comparison phrase, alternating with judge or basis of ranking + rank + NPᵢ + ordinal + comparison phrase.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/rank-ordinal-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The ordinal describes the item ranked. A phrase such as *among the teams* names 
 
 ## Related constructions
 
+- Compare: What counts and who counts it that way (`count-as-alternation-001`)
 - Compare: Ordinal Adjective (`numerative-ordinal-adjective-001`): The ordinal identifies a position in an ordering. Its precise function after rank is left open here.
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`): The rank in the transitive version describes the object. No change of state need be involved.
 

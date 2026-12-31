@@ -1,0 +1,152 @@
+{
+  "id": "angry-with-target-001",
+  "name": "Who the anger is directed at in <i>angry with</i>",
+  "pattern": "AdjP[<i>angry</i> + PP[<i>with</i> + personal NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/angry-with-target-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/angry-with-target-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/angry-with-target-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/angry-with-target-001/"
+  },
+  "entry": {
+    "id": "angry-with-target-001",
+    "name": "Who the anger is directed at in <i>angry with</i>",
+    "pattern": "AdjP[<i>angry</i> + PP[<i>with</i> + personal NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The person named after <i>with</i> is the target of someone’s anger.",
+        "details": "The reason for the anger can be supplied separately with <i>about</i>. A target may be blamed unfairly. Compare <i>with</i> for company in <i>walked home with Lee</i>.",
+        "examples": [
+          {
+            "form": "We are beginning to get [angry with Arthur].",
+            "note": "A name identifies the target.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL15_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I was not [angry with him personally].",
+            "note": "The denial singles out an individual.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/32/ArticleIP_2058.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’m angry with Lee.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "attitude-toward-001",
+        "relationship": "related-to",
+        "notes": "Compare the target of a broader stance or disposition."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test whether the target can be absent and whether a separate reason can be added.",
+        "evidence": "A name identifies the target. The denial singles out an individual.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-anger",
+        "locator": "ADJ with n / The 'angry' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Angry with whom?",
+      "summary": "A person and a problem can play different parts in a complaint.",
+      "body": "The first speaker directs anger at Lee. The second tells us the problem and leaves us guessing who might get the blame.",
+      "examples": [
+        {
+          "text": "I’m angry with Lee.",
+          "from": "entry"
+        },
+        {
+          "text": "I’m angry about the delay.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A person and a problem can play different parts in a complaint.",
+      "explain": "Combine the examples and identify the target and the occasion. Lee need have done nothing wrong.",
+      "examples": [
+        {
+          "text": "I’m angry with Lee.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’m angry about the delay.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Tell a story in which Lee is away when someone gets angry with Lee."
+    },
+    "child": {
+      "hook": "Who is upset with whom?",
+      "explain": "The speaker is upset with Lee. We still have to find out why.",
+      "examples": [
+        {
+          "text": "I’m angry with Lee.",
+          "from": "entry"
+        }
+      ],
+      "play": "Finish the sentence by adding <i>about</i> and a reason."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Who the anger is directed at in <i>angry with</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/angry-with-target-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

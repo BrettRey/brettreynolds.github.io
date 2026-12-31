@@ -1,0 +1,152 @@
+{
+  "id": "midway-between-001",
+  "name": "Locating a midpoint with <i>halfway between</i> or <i>midway between</i>",
+  "pattern": "<i>Halfway</i> / <i>midway</i> + PP[<i>between</i> + paired reference points]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/midway-between-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/midway-between-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/midway-between-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/midway-between-001/"
+  },
+  "entry": {
+    "id": "midway-between-001",
+    "name": "Locating a midpoint with <i>halfway between</i> or <i>midway between</i>",
+    "pattern": "<i>Halfway</i> / <i>midway</i> + PP[<i>between</i> + paired reference points]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The expression places something at or near the middle of an interval defined by two landmarks.",
+        "details": "Bare <i>between</i> allows positions much nearer either landmark. An approximator such as <i>about</i> relaxes the midpoint requirement. The words before the preposition also occur outside predicative uses.",
+        "examples": [
+          {
+            "form": "her right arm bent [midway between the elbow and the wrist]",
+            "note": "Body parts define the interval.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2679.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the viewing benches are about [halfway between the mosque and Haghia Sophia]",
+            "note": "Two buildings anchor an approximate position.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhatToIstanbul.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The bench is halfway between the gate and the pond.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "range-between-from-to-001",
+        "relationship": "related-to",
+        "notes": "A range spans the interval while a midpoint picks out a location inside it."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Compare predicative location with location within a larger description. Leave the category of the midpoint expression open. The cited adjective group is a semantic neighbour.",
+        "evidence": "Body parts define the interval. Two buildings anchor an approximate position.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-midpoint",
+        "locator": "ADJ between pl-n / The 'equidistant' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Where in the middle?",
+      "summary": "Adding <i>halfway</i> gives a more precise clue about where to look.",
+      "body": "With just <i>between</i>, the bench might be very close to the gate. With <i>halfway</i>, aim for the middle.",
+      "examples": [
+        {
+          "text": "The bench is halfway between the gate and the pond.",
+          "from": "entry"
+        },
+        {
+          "text": "The bench is between the gate and the pond.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Adding <i>halfway</i> gives a more precise clue about where to look.",
+      "explain": "Mark the endpoints first. Ask which sentence allows the bench to sit close to the pond.",
+      "examples": [
+        {
+          "text": "The bench is halfway between the gate and the pond.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The bench is between the gate and the pond.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw three possible bench positions. Label each description that fits."
+    },
+    "child": {
+      "hook": "Can you find the bench?",
+      "explain": "Walk from the gate towards the pond. Stop when you have as far to go as you have already walked.",
+      "examples": [
+        {
+          "text": "The bench is halfway between the gate and the pond.",
+          "from": "entry"
+        }
+      ],
+      "play": "Put a toy halfway between two books."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Locating a midpoint with <i>halfway between</i> or <i>midway between</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/midway-between-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

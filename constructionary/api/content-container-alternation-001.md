@@ -4,7 +4,7 @@
 - pattern: Clause[content + V + in-location PP ↔ location + V + with-content PP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/content-container-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Presents an activity either through its participants or as a state of the place 
 - A kind of: Clause (`clause-001`)
 - Compare: Locative Location-Object Frame (`locative-location-variant-001`)
 - Compare: Locative and Temporal Subject–Dependent Inversion (`presentational-dependent-inversion-001`)
+- Compare: What pours out and what pours it out (`emission-source-alternation-001`)
 
 ## Sources
 

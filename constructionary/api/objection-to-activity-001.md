@@ -4,7 +4,7 @@
 - pattern: Nom[objection or aversion + PP[to + gerund-participial clause or NP]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/objection-to-activity-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,9 @@ In *an objection to paying the fee*, the preposition *to* takes a gerund-partici
 
 ## Related constructions
 
+- Compare: *An attempt at baking bread* (`attempt-at-activity-001`)
+- Compare: *An attitude towards change* (`attitude-toward-target-001`)
+- Compare: *An interest in music* (`interest-in-activity-001`)
 - Compare: The goal of *an attempt to do X* (`attempt-noun-infinitival-001`)
 - Compare: Prospective Aim with *with an eye to* (`with-an-eye-to-purpose-001`)
 - Compare: Preposition Phrase (`pp-001`)

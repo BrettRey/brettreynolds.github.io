@@ -4,7 +4,7 @@
 - pattern: Subject naming a variable quantity or property + *range* or *vary* + *between* X *and* Y or *from* X *to* Y.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/range-between-from-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The coordination after *between* supplies the bounds together. With *from* and *
 
 ## Related constructions
 
+- Compare: Locating a midpoint with *halfway between* or *midway between* (`midway-between-001`)
 - Compare: Range PP Determiner: *between* X *and* Y, *from* X *to* Y (`range-pp-determiner-001`): Compare *between five and ten tickets*. In *Prices range between five and ten dollars* the PP follows the verb and the bounds concern prices.
 - Compare: Differential *by* in Scalar Change (`scalar-change-by-measure-001`): A rise *by five dollars* reports the size of a change. A span of five dollars across a price list need involve no change over time.
 

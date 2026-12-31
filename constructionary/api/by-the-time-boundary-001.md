@@ -4,7 +4,7 @@
 - pattern: by the time + finite clause as temporal adjunct
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/by-the-time-boundary-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The matrix situation can be completed by that boundary or already hold then. The
 - Compare: Time limits with *at the earliest* or *at the latest* (`at-the-time-limit-001`)
 - Compare: An earlier event with *before* + clause (`before-event-adjunct-001`)
 - Compare: Temporal *until* with an Endpoint (`until-time-boundary-001`): Until generally bounds the continuation of a situation. This frame can place an already completed event before the boundary.
+- Compare: Setting a time limit with *by noon* or *by age four* (`by-time-limit-001`)
 - Compare: Completion with *come to an end* or *come to a close* (`come-to-end-completion-001`)
 
 ## Sources

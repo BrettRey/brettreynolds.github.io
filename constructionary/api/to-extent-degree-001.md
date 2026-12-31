@@ -4,7 +4,7 @@
 - pattern: PP[*to* + NP[*a* + degree adjective + *extent*]] in adjunct function.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-extent-degree-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Indicates how far a claim holds or a situation obtains, sometimes comparing its 
 
 ## Related constructions
 
+- Compare: A quality carried too far with *to a fault* (`to-a-fault-excess-001`)
 - Compare: Degree (`degree-001`): The adjective can indicate a high degree or a difference between degrees.
 - Compare: Limiting *as far as* / *so far as* (`limiting-as-far-as-001`): *As far as I know* limits the knowledge available. *To a large extent* limits how far the claim applies.
 

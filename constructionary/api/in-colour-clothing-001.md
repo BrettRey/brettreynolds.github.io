@@ -4,7 +4,7 @@
 - pattern: Person description with in + bare colour noun, including after dressed
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-colour-clothing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ In *the woman in blue* the colour can identify clothing even though there is no 
 
 ## Related constructions
 
+- Compare: Listing available versions with *comes in two sizes* (`in-available-variants-001`)
 - Compare: Bare NP Construction (`np-bare-001`): The colour noun has no overt determiner in this use.
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): In *the woman in a blue coat*, the adjective modifies the overt noun *coat*.
 

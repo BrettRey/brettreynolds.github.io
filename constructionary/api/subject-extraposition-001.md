@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:dummy it + VP[... + extraposed content clause or infinitival]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-extraposition-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,23 +21,31 @@ A *that*-clause, an interrogative clause, or an infinitival may occur in the lat
 - Compare: Evidence with *apparent from* and *evident from* (`apparent-from-evidence-001`)
 - Compare: Attributing a view with *my guess is that* or *it’s my view that* (`attributed-noun-be-that-001`)
 - Compare: Independent *Better to*: Evaluative AdjP⁺ with an Infinitival Predicand (`better-to-evaluative-001`)
+- Compare: Whose conclusion? *It’s clear to me that…* (`clear-to-judge-that-001`)
 - Compare: Declarative Content Clause (`declarative-content-clause-001`)
 - Compare: Assigning responsibility with *our job is to* and *it’s our duty to* (`duty-noun-be-to-001`)
 - Compare: Evaluative Adjective with *of* and an Infinitival (`evaluation-of-person-001`)
 - Compare: Evaluating a degree with *it’s amazing how* (`evaluative-it-how-001`)
 - Compare: Judging an activity with *it was nice chatting* (`evaluative-it-ing-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
+- Compare: Whose luck with *fortunate for Jo that* (`fortunate-for-person-that-001`)
 - Compare: *it*-Cleft (`it-cleft-001`)
+- Compare: Reporting a custom with *it is common practice to* (`it-common-practice-to-001`)
+- Compare: Enjoyment with *it’s fun to* (`it-fun-to-001`)
 - Compare: Challenging an inference with *it’s a mistake to think* (`it-mistake-to-001`)
 - Compare: Regret with *it’s a pity that* or *it’s a shame that* (`it-pity-that-001`)
 - Compare: Evaluating an experience with *it was a pleasure working* or *it’s fun being* (`it-pleasure-doing-001`)
+- Compare: Likelihood with *it’s a safe bet that* (`it-safe-bet-that-001`)
 - Compare: Time required with *it takes X time to do Y* (`it-take-duration-001`)
 - Compare: Naming a quality a task calls for with *it takes courage to* (`it-take-resource-001`)
 - Compare: Discovery with *it turns out (that) …* (`it-turns-out-discovery-001`)
+- Compare: A reaction with *it makes me happy that…* or *it made me proud to…* (`make-experiencer-reaction-it-001`)
 - Compare: *No wonder (that) P* (`no-wonder-reaction-001`)
 - Compare: Pronominal Noun Phrase (`np-pron-001`)
 - Compare: Contrasting activities with *it’s one thing … another …* (`one-thing-another-contrast-001`)
 - Compare: Right Dislocation with a Pronoun (`right-dislocation-001`)
+- Compare: Shared news with *it’s sad about* (`sad-about-situation-001`)
+- Compare: An impression with *it strikes me as odd that…* (`strike-it-as-that-001`)
 - A kind of: Clause (`clause-001`): The matrix clause has its own subject and predicate.
 - Compare: Object *it* with an Extraposed Content Clause (`complement-it-extraposition-001`): In *It surprised me that Jo left*, dummy *it* is subject. In *I find it surprising that Jo left*, *it* is object and the content clause follows the predicative.
 - Compare: *To think that P!* (`to-think-exclamation-001`)

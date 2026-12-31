@@ -4,7 +4,7 @@
 - pattern: VP[teach + learner NP + (declarative content clause with that or to-infinitival)]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/teach-fact-action-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ With *to*, the learner is understood as the subject of the following verb. With 
 
 ## Related constructions
 
+- Compare: Instructing people *in* a subject, *on* a topic or *to* act (`instruct-subject-direction-001`)
+- Compare: Showing someone *what you did* or *how to do it* (`show-question-instructions-001`)
 - Compare: Object Control in a *to*-Infinitival Complement (`object-control-infinitival-001`): The learner supplies the understood subject of the infinitival.
 - Compare: Declarative Content Clause (`declarative-content-clause-001`): The finite lesson can be expressed as a complete proposition.
 

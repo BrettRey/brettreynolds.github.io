@@ -4,7 +4,7 @@
 - pattern: VP[label + Od:NP + (NP predicative or PP[as + NP predicative])]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/label-as-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In both versions the label describes the object referent. The speaker reporting 
 
 ## Related constructions
 
+- Compare: Criticizing someone *as* something or *for* something (`attack-label-reason-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`): The bare description is an object-oriented predicative.
 - Compare: Classification with *regard*, *view* or *see X as Y* (`regard-object-as-001`): The variant with *as* resembles the classification frame with *regard*.
 - Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`): Election can confer a role. A classification can be disputed without any change of status.

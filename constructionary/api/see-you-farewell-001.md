@@ -4,7 +4,7 @@
 - pattern: Independent *see you* with an optional expression of time or place.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/see-you-farewell-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The time can be definite, as in *tomorrow*, or left vague with *later*. The expr
 
 - Compare: Exclamation (`exclamation-001`): A parting formula can stand alone without expressing surprise.
 - Compare: Responding with *Thanks a lot* or *Thanks a bunch* (`thanks-a-lot-response-001`)
+- Compare: A closing moment with *This is it* (`this-is-it-ending-001`)
 
 ## Projection
 

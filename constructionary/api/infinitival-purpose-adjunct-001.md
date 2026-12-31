@@ -4,7 +4,7 @@
 - pattern: Clause + to-infinitival adjunct
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/infinitival-purpose-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents a desired outcome as the purpose of the main situation.
 - Compare: The goal of *an attempt to do X* (`attempt-noun-infinitival-001`)
 - Compare: A discovery after *surprised to* or *puzzled to* (`emotion-adjective-infinitival-001`)
 - Compare: Motion with *go see* and *come look* (`go-come-bare-verb-001`)
+- Compare: Marking a goal with *in order to*, *in order for* or *in order that* (`in-order-purpose-001`)
 - Compare: Infinitival of Subsequent Outcome (`infinitival-result-adjunct-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: Infinitival Relative Modifier (`infinitival-relative-modifier-001`)

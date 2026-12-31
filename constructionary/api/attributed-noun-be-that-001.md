@@ -4,7 +4,7 @@
 - pattern: NP with a genitive determiner and an assessment noun + finite *be* + declarative *that*-clause, or introductory *it* + finite *be* + such an NP + declarative *that*-clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/attributed-noun-be-that-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The genitive can identify the person who holds a belief, has an impression or ma
 
 - Compare: Framing a claim with *the problem is that* or *the hope is that* (`the-noun-be-that-001`): The genitive explicitly identifies a source whose assessment can differ from the speaker’s.
 - Compare: Subject Extraposition (`subject-extraposition-001`): Only one of the two presentations begins with dummy *it*. The paired examples make no claim that one derives from the other.
+- Compare: Reporting a belief with *under the impression* (`under-the-impression-content-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Nom[noun denoting a work + PP[by + creator NP]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/work-by-creator-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ In *a portrait of Jo by Lee*, Lee painted or drew the portrait and Jo appears in
 ## Related constructions
 
 - Compare: The actor in *the destruction of X by Y* (`event-noun-by-agent-001`)
+- Compare: *A book about Jo* (`work-about-topic-001`)
 - Compare: Genitive *'s* (`genitive-s-001`)
 - Compare: Nominal Construction (`nom-001`)
 

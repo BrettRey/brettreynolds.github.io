@@ -4,7 +4,7 @@
 - pattern: alternation[Subject + V + affected NP ↔ affected NP + V]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/causative-inchoative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Expresses a change either with an external causer as subject or with the changin
 - Interacts with: Simple Intransitive VP (`simple-intransitive-vp-001`): The inchoative member uses it as subject.
 - Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
 - Compare: Change Verb in *-ize* (`deadjectival-ize-001`)
+- Compare: Marching and directing a march (`directed-march-alternation-001`)
 - Compare: Dispositional Middle (`dispositional-middle-001`)
 - Compare: Merging things and things merging (`reciprocal-mixture-alternation-001`)
 - Compare: Changing and causing a change with *into* (`transformation-into-alternation-001`)

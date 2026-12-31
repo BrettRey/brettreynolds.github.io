@@ -4,7 +4,7 @@
 - pattern: Verb of agreement, disagreement or difference + *as to* + subordinate interrogative clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/verb-as-to-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,8 @@ With *whether* the participants can give different answers to a closed question.
 
 ## Related constructions
 
+- Compare: An issue with *argue* or *disagree over* (`dispute-over-issue-001`)
+- Compare: Questioning someone with *as to whether* (`question-person-as-to-001`)
 - Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`): A noun such as *disagreement* can also introduce the issue. Here the verb does that work.
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): With *whether* the issue can be a yes-or-no question or a choice between stated alternatives.
 

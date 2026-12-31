@@ -4,7 +4,7 @@
 - pattern: Applies to nouns and agreement targets
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/grammatical-number-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -34,8 +34,10 @@ Tight diagnostics (*a*/*an*, low cardinals, distributives) require higher indivi
 
 ## Related constructions
 
+- Compare: Counting individual acts with *a kindness* (`abstract-act-count-001`)
 - Interacts with: Notional Agreement with a Collective NP (`collective-agreement-001`)
 - Compare: *each* in a Partitive NP (`each-of-partitive-001`)
+- Compare: Agreement with *graffiti* (`graffiti-agreement-001`)
 - Interacts with: Singular Construction (`singular-001`): Bidirectional; singular form cues singular construal, singular construal licenses singular form
 - Interacts with: Plural Construction (`plural-001`): Bidirectional; plural form cues non-singular construal, non-singular construal licenses plural form
 - Compare: Quasi-count Plural Noun (`quasi-count-noun-001`): Boundary items showing ordered dissociation of count diagnostics

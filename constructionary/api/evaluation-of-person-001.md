@@ -4,7 +4,7 @@
 - pattern: Clause[dummy it + be + Adj + PP[of + NPᵢ] + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluation-of-person-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In *It was kind of you to call*, *of you* supplies the participant whose action 
 
 - Compare: Subject Extraposition (`subject-extraposition-001`): Both occur with *it* and a following infinitival.
 - Compare: Exclamative Clause (`exclamative-clause-001`): *How kind of you to call* uses the evaluative frame with exclamative packaging.
+- Compare: Recognizing a trait with *typical of Jo that* (`typical-of-person-that-001`)
 
 ## Sources
 

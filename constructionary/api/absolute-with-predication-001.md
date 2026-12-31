@@ -4,7 +4,7 @@
 - pattern: PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/absolute-with-predication-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Presents a background condition with its own subject and predicate.
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`)
 - Compare: ⁺ Phrase: Predicative Head with an External Complement (`plus-phrase-001`): The verbless complement of *with* is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause.
 - Compare: Extended Existential with a Predicate (`extended-existential-001`)
+- Compare: An accompanying gesture with *with a smile* or *with a shrug* (`with-accompanying-gesture-001`)
 
 ## Sources
 

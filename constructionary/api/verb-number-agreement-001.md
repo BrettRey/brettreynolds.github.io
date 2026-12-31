@@ -4,7 +4,7 @@
 - pattern: Subject NP[singular/plural] + finite verb agreeing in number
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/verb-number-agreement-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -30,6 +30,7 @@ Finite verb inflects to match the grammatical number of the subject NP
 - Kinds of this: Agreement through a Number-Transparent Nominal (`number-transparent-agreement-001`)
 - Compare: Single-digit Numerative (`numerative-single-digit-001`)
 - Interacts with: Plural Construction (`plural-001`)
+- Compare: Singular agreement with a plural-looking name (`plural-name-singular-agreement-001`)
 - Interacts with: Singular Construction (`singular-001`)
 - Interacts with: Singular Anaphoric *they* (`singular-anaphoric-they-001`)
 - Interacts with: Tag Question (`tag-question-001`)

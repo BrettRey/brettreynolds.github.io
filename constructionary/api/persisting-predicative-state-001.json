@@ -1,0 +1,151 @@
+{
+  "id": "persisting-predicative-state-001",
+  "name": "Continuing in a state with <i>stay</i> or <i>remain</i>",
+  "pattern": "Subject + <i>stay</i> or <i>remain</i> + predicative AdjP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/persisting-predicative-state-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/persisting-predicative-state-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/persisting-predicative-state-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/persisting-predicative-state-001/"
+  },
+  "entry": {
+    "id": "persisting-predicative-state-001",
+    "name": "Continuing in a state with <i>stay</i> or <i>remain</i>",
+    "pattern": "Subject + <i>stay</i> or <i>remain</i> + predicative AdjP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a state of the subject as continuing through an interval.",
+        "details": "<i>The gate stayed open</i> gives us an open gate at the outset. <i>The gate swung open</i> describes a change. The same adjective names the state. The first description leaves open what, if anything, kept the gate that way.",
+        "examples": [
+          {
+            "form": "but [stayed silent on their fate].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1087.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[remained silent until now] out of fear and shame",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/7/Article247_862.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-resultative-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>The gate swung open</i>, where the adjective describes the result."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f0-v-adj",
+        "locator": "V adj pattern table",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The table gives the broader frame. The interpretation proposed here concerns a narrower use."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "When a time phrase is added, it can locate the interval throughout which the state persists.",
+        "evidence": "The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The gate stayed open",
+      "summary": "One word can tell you the gate was open to begin with.",
+      "body": "In the first story the gate was already open. In the second something changes. Both stories can end with an open gate.",
+      "examples": [
+        {
+          "text": "The gate [stayed open].",
+          "from": "constructed"
+        },
+        {
+          "text": "The gate swung open.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "One word can tell you the gate was open to begin with.",
+      "explain": "Compare continuing in a state with reaching it. Repeat the comparison with <i>remained open</i>.",
+      "examples": [
+        {
+          "text": "The gate [stayed open].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The gate swung open.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a before picture and an after picture for each sentence."
+    },
+    "child": {
+      "hook": "Which gate moved?",
+      "explain": "In the first story the gate was already open. In the second something changes. Both stories can end with an open gate.",
+      "examples": [
+        {
+          "text": "The gate [stayed open].",
+          "from": "constructed"
+        },
+        {
+          "text": "The gate swung open.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Act out both stories with a book. Say whether it stayed open or swung open."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Continuing in a state with <i>stay</i> or <i>remain</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/persisting-predicative-state-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

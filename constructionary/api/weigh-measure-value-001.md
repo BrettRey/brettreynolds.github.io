@@ -4,7 +4,7 @@
 - pattern: Subject naming the thing measured + *weigh* + expression of weight.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/weigh-measure-value-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ A parcel can weigh two kilos while a clerk weighs the parcel. In one use the sub
 
 ## Related constructions
 
+- Compare: Giving a price with *cost* (`cost-price-measure-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`): Compare measures of distance after a motion verb.
 
 ## Sources

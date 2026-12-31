@@ -1,0 +1,179 @@
+{
+  "id": "turn-colour-alternation-001",
+  "name": "Turning a colour and making something turn that colour",
+  "pattern": "NPᵢ + turn + colour AdjP ↔ cause + turn + NPᵢ + colour AdjP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/turn-colour-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/turn-colour-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/turn-colour-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/turn-colour-alternation-001/"
+  },
+  "entry": {
+    "id": "turn-colour-alternation-001",
+    "name": "Turning a colour and making something turn that colour",
+    "pattern": "NPᵢ + turn + colour AdjP ↔ cause + turn + NPᵢ + colour AdjP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes a change in colour, optionally naming what brings it about.",
+        "details": "The colour describes the outcome for the same participant in both frames. The change may be in a physical object or in how an image appears. Compare <i>turned the red card</i>, which can describe moving a card that was already red.",
+        "examples": [
+          {
+            "form": "the tall trees [turn brown] and drop their needles.",
+            "note": "Brown describes the trees as the change takes place.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/30/ArticleIP_1890.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the ad [turns it black and white]",
+            "note": "The object refers to footage originally in colour.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/27/ArticleIP_1581.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "users' computer screens will [turn screaming blue]",
+            "note": "The subject names the surfaces that display the new colour.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/37/ArticleIP_2552.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[The paper turned blue].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "[The ink turned the paper blue].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-resultative-001",
+        "relationship": "related-to",
+        "notes": "Without an object the result describes the subject."
+      },
+      {
+        "id": "object-resultative-001",
+        "relationship": "related-to",
+        "notes": "In the causative frame the result describes the object."
+      },
+      {
+        "id": "transformation-into-alternation-001",
+        "relationship": "related-to",
+        "notes": "An into-phrase can identify a new kind of thing. A colour description can leave its identity intact."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f10-colour",
+        "locator": "Chapter 7, ergative link verbs, turn",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The discussion pairs a colour change with bringing about that change."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The colour complement stays in place when the changing participant becomes the object.",
+        "evidence": "OANC illustrates colour changes with trees and screens and a caused change in footage. The pair with paper controls the material and the colour.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Where does the blue end up?",
+      "summary": "The paper ends up blue either way. The second sentence identifies the cause.",
+      "body": "Try putting <i>blue</i> before <i>paper</i> in <i>Lee turned the paper blue</i>. Now Lee could simply have flipped a blue sheet over.",
+      "examples": [
+        {
+          "text": "[The paper turned blue].",
+          "from": "entry"
+        },
+        {
+          "text": "[The ink turned the paper blue].",
+          "from": "entry"
+        }
+      ],
+      "try": "Use a light and a wall. Describe the colour change twice."
+    },
+    "teacher": {
+      "summary": "Track the participant described by the colour across the two clauses.",
+      "explain": "Compare <i>turned the paper blue</i> with <i>turned the blue paper</i>. Draw a before picture for each and ask which leaves the starting colour open.",
+      "examples": [
+        {
+          "text": "[The paper turned blue].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[The ink turned the paper blue].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give groups a sheet, a lamp and a coloured filter. Ask for one sentence beginning with the sheet and another beginning with the filter."
+    },
+    "child": {
+      "hook": "What turned blue?",
+      "explain": "The paper changed colour. The ink made that happen.",
+      "examples": [
+        {
+          "text": "[The paper turned blue].",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a drop of green paint in white water. Say what turned green, then say what made it happen."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Turning a colour and making something turn that colour.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/turn-colour-alternation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

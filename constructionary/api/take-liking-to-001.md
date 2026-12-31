@@ -4,7 +4,7 @@
 - pattern: VP[take + NP[a liking or a fancy] + PP[to + NP denoting target]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/take-liking-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The subject experiences the feeling. The expression after *to* identifies its ta
 
 ## Related constructions
 
+- Compare: Appeal with *catch*, *strike* or *take someone’s fancy* (`catch-genitive-fancy-001`)
 - Compare: Light Verb with an Event Nominal (`light-verb-event-001`): The noun identifies the attitude and *take* helps present it as developing.
 
 ## Projection

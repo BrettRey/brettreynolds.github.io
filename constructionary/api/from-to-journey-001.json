@@ -1,0 +1,158 @@
+{
+  "id": "from-to-journey-001",
+  "name": "Giving both ends of a journey with <i>from X to Y</i>",
+  "pattern": "Motion predicate + <i>from</i> + origin NP + <i>to</i> + destination NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/from-to-journey-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/from-to-journey-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/from-to-journey-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/from-to-journey-001/"
+  },
+  "entry": {
+    "id": "from-to-journey-001",
+    "name": "Giving both ends of a journey with <i>from X to Y</i>",
+    "pattern": "Motion predicate + <i>from</i> + origin NP + <i>to</i> + destination NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the departure and destination of the same journey in that order.",
+        "details": "The two locations need not be adjacent. Another phrase can identify an intermediate stop. With a planned trip, the destination can be given before anyone has arrived. The entry leaves the grouping of the two PPs open.",
+        "examples": [
+          {
+            "form": "my family moved [from London to Buenos Aires].",
+            "note": "The paired names identify two homes in sequence.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL16_3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Atta flew [from Boston to Las Vegas] via San Francisco",
+            "note": "A third city is on the route.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-7.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We travelled [from London to Edinburgh] via York.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "source-complement-001",
+        "relationship": "related-to",
+        "notes": "The point of departure can be specified alone."
+      },
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to",
+        "notes": "The destination can be specified alone."
+      },
+      {
+        "id": "path-complement-001",
+        "relationship": "related-to",
+        "notes": "The intermediate route can be given separately."
+      },
+      {
+        "id": "matched-bare-endpoints-001",
+        "relationship": "related-to",
+        "notes": "A journey can link two fully specified places without matching two bare common nouns."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Exchanging the names changes the direction but can leave an intermediate stop unchanged.",
+        "evidence": "A route phrase occurs alongside the pair. Neither example requires a claim that the pair forms a single constituent.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Which way did they go?",
+      "summary": "Read the place after <i>from</i> first and the place after <i>to</i> last.",
+      "body": "The train might stop in York in either direction. It matters which end of the journey is home.",
+      "examples": [
+        {
+          "text": "We travelled [from London to Edinburgh] via York.",
+          "from": "constructed"
+        },
+        {
+          "text": "We travelled [from Edinburgh to London] via York.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Read the place after <i>from</i> first and the place after <i>to</i> last.",
+      "explain": "Keep the middle stop fixed while reversing the endpoints.",
+      "examples": [
+        {
+          "text": "We travelled [from London to Edinburgh] via York.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We travelled [from Edinburgh to London] via York.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw arrows for both trips and label the start of each."
+    },
+    "child": {
+      "hook": "Where did we start?",
+      "explain": "We started in London, went through York and ended in Edinburgh.",
+      "examples": [
+        {
+          "text": "We travelled [from London to Edinburgh] via York.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Send a toy train back the other way and describe its trip."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Giving both ends of a journey with <i>from X to Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/from-to-journey-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

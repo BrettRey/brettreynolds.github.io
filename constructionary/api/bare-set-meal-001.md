@@ -4,7 +4,7 @@
 - pattern: NP[Head:Nom[meal name]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-set-meal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ In *Lunch has been postponed*, the subject identifies a particular scheduled eve
 - Compare: Relational Calendar NP (`relational-calendar-001`): Yi compares meal names directly with *last month* and *next month*.
 - Compare: Temporal NP Adjunct (`temporal-np-adjunct-001`): Compare *at lunch* with *next week*.
 - Compare: Bare NP Construction (`np-bare-001`)
+- Compare: Time in *the morning train* (`time-nominal-modifier-001`)
 
 ## Sources
 

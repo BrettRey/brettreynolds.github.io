@@ -4,7 +4,7 @@
 - pattern: NPᵢ + manner verb such as slam or snap + result adjective, alternating with causer + same verb + object NPᵢ + same adjective.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closure-result-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ The adjective applies to the thing that moves. The unexpressed cause in *The doo
 - Compare: Subject-Oriented Resultative (`subject-resultative-001`): In the version without a direct object the adjective gives the resulting state of the subject.
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): When an external cause is expressed as subject, the adjective describes the resulting state of the object.
 - Compare: Causative and Inchoative Alternation (`causative-inchoative-001`): Here both members of the pair retain a result adjective.
+- Compare: Design and action with *fold flat* (`fold-flat-alternation-001`)
 
 ## Sources
 

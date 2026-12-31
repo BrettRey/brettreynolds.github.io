@@ -1,0 +1,145 @@
+{
+  "id": "at-hand-source-001",
+  "name": "Sources of knowledge with <i>at first hand</i> or <i>at second hand</i>",
+  "pattern": "Experience or report + <i>at</i> + ordinal + <i>hand</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/at-hand-source-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/at-hand-source-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/at-hand-source-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/at-hand-source-001/"
+  },
+  "entry": {
+    "id": "at-hand-source-001",
+    "name": "Sources of knowledge with <i>at first hand</i> or <i>at second hand</i>",
+    "pattern": "Experience or report + <i>at</i> + ordinal + <i>hand</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Distinguishes direct experience from information passed on by someone else.",
+        "details": "A witness can know what happened at first hand. Someone repeating the witness’s story has it at second hand. The distinction concerns how the information reached someone, regardless of whether it is true.",
+        "examples": [
+          {
+            "form": "experience the underwater environment [at first hand]",
+            "note": "Direct access is at issue.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Bermuda-WhatToDo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "repeat that nonsense [at second hand]",
+            "note": "The person repeating the story relies on another source.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL19_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I heard the story [at second hand].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "by-all-accounts-001",
+        "relationship": "related-to",
+        "notes": "Converging reports can support a claim even when the speaker has no direct experience."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The range of ordinals marking intervening sources.",
+        "evidence": "First and second are attested. The written sample does not support unrestricted counting with higher ordinals.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Were you there?",
+      "summary": "Distinguishes direct experience from information passed on by someone else.",
+      "body": "A witness can know what happened at first hand. Someone repeating the witness’s story has it at second hand. The distinction concerns how the information reached someone, regardless of whether it is true.",
+      "examples": [
+        {
+          "text": "I heard the story [at second hand].",
+          "from": "constructed"
+        },
+        {
+          "text": "I experienced the storm [at first hand].",
+          "from": "constructed",
+          "note": "The second speaker was present. The first may be repeating a reliable report."
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Distinguishes direct experience from information passed on by someone else.",
+      "explain": "Experience or report + <i>at</i> + ordinal + <i>hand</i>. Converging reports can support a claim even when the speaker has no direct experience.",
+      "examples": [
+        {
+          "text": "I heard the story [at second hand].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I experienced the storm [at first hand].",
+          "from": "constructed",
+          "note": "The second speaker was present. The first may be repeating a reliable report."
+        }
+      ],
+      "activity": "Pass a report from a witness to a classmate. Ask each to describe the source."
+    },
+    "child": {
+      "hook": "Who saw it happen?",
+      "explain": "You were there and watched. A friend hearing it from you gets the news at second hand.",
+      "examples": [
+        {
+          "text": "I saw the rescue [at first hand].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Tell a friend about something you saw today."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Sources of knowledge with <i>at first hand</i> or <i>at second hand</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/at-hand-source-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

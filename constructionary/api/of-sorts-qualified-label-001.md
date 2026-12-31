@@ -4,7 +4,7 @@
 - pattern: Nominal followed by *of sorts*, integrated or set off as an afterthought
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/of-sorts-qualified-label-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The reservation can concern quality, completeness or resemblance. The plural *so
 
 ## Related constructions
 
+- Compare: Bare class noun in *what kind of dog* (`kind-of-bare-class-001`)
 - Compare: Qualified description with *something of a* (`something-of-a-description-001`): Compare *something of a victory* and *a victory of sorts*. The qualification follows the label here.
 - Compare: Count NP for a Portion or Variety (`portion-variety-count-001`): A variety reading distinguishes kinds. *A shelter of sorts* can describe a single makeshift shelter.
 

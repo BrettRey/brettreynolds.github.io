@@ -1,0 +1,148 @@
+{
+  "id": "do-the-ing-role-001",
+  "name": "Task allocation with <i>do the</i> and an activity noun in <i>-ing</i>",
+  "pattern": "VP[do + NP[the + activity nominal in -ing]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/do-the-ing-role-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/do-the-ing-role-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/do-the-ing-role-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/do-the-ing-role-001/"
+  },
+  "entry": {
+    "id": "do-the-ing-role-001",
+    "name": "Task allocation with <i>do the</i> and an activity noun in <i>-ing</i>",
+    "pattern": "VP[do + NP[the + activity nominal in -ing]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents an activity as an identifiable task assigned to or performed by the subject.",
+        "details": "The nominal can name just one share of a joint effort. The definite article helps identify the task in context even when no particular performance has occurred.",
+        "examples": [
+          {
+            "form": "I was responsible for [doing the cooking]",
+            "note": "The task is a responsibility.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/GillardSylvia.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "She'll be [doing the talking] today",
+            "note": "A person is singled out to speak.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/7/Article247_834.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’ll [do the cooking] tonight.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "I’ll [cook] tonight.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "light-verb-event-001",
+        "relationship": "related-to",
+        "notes": "The object names the activity, with a definite task particularly salient here."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "When a new task is shared out, a nominal such as <i>the sorting</i> should allow identification of the responsible person.",
+        "evidence": "The task is a responsibility. A person is singled out to speak.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Whose job is dinner?",
+      "summary": "The longer offer can help divide the work.",
+      "body": "If you take the cooking, someone else might take the washing up. Both offers say who will cook. The longer one presents cooking as a job to share out.",
+      "examples": [
+        {
+          "text": "I’ll [do the cooking] tonight.",
+          "from": "entry"
+        },
+        {
+          "text": "I’ll [cook] tonight.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents an activity as an identifiable task assigned to or performed by the subject.",
+      "explain": "If you take the cooking, someone else might take the washing up. Both offers say who will cook. The longer one presents cooking as a job to share out.",
+      "examples": [
+        {
+          "text": "I’ll [do the cooking] tonight.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’ll [cook] tonight.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Plan a picnic. Let one person do the packing and another do the shopping. Who will do the carrying?"
+    },
+    "child": {
+      "hook": "Whose job is dinner?",
+      "explain": "I’ll take the job of cooking tonight.",
+      "examples": [
+        {
+          "text": "I’ll [do the cooking] tonight.",
+          "from": "entry"
+        }
+      ],
+      "play": "Plan a picnic. Let one person do the packing and another do the shopping. Who will do the carrying?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Task allocation with <i>do the</i> and an activity noun in <i>-ing</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/do-the-ing-role-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "emotion-at-trigger-001",
+  "name": "<i>Surprise at the result</i>",
+  "pattern": "Nom[emotion noun + PP[at + NP naming stimulus or target]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/emotion-at-trigger-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/emotion-at-trigger-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/emotion-at-trigger-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/emotion-at-trigger-001/"
+  },
+  "entry": {
+    "id": "emotion-at-trigger-001",
+    "name": "<i>Surprise at the result</i>",
+    "pattern": "Nom[emotion noun + PP[at + NP naming stimulus or target]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Connects a reaction to what prompted it or to the person or body it is directed at.",
+        "details": "The result in <i>Lee’s surprise at the result</i> prompts the reaction. In <i>Lee’s anger at the referee</i>, the referee can be the target even if another event caused the anger. The noun helps determine the relation.",
+        "examples": [
+          {
+            "form": "[surprise at the straw poll's growth in importance].",
+            "note": "A development prompts surprise.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3412.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "widespread [anger at the U.N.]",
+            "note": "An organization is identified as the target.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/12/Article247_3591.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "to-genitive-reaction-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "emotion-adjective-that-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Replacing <i>Lee’s</i> with <i>Sam’s</i> changes who feels surprise while leaving <i>at the result</i> unchanged.",
+        "evidence": "OANC supports a stimulus and an institutional target. The readings may coincide when someone is angry at an event.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Surprise at the result",
+      "summary": "The words after <i>at</i> can tell you what brought on a feeling.",
+      "body": "Change Lee’s name to Jo’s. The result can stay exactly the same while the person who feels surprised changes.",
+      "examples": [
+        {
+          "text": "We noticed [Lee’s surprise at the result].",
+          "from": "constructed"
+        },
+        {
+          "text": "We noticed [Jo’s surprise at the result].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The words after <i>at</i> can tell you what brought on a feeling.",
+      "explain": "Mark the person experiencing the emotion and the event prompting it separately. Compare <i>anger at the referee</i>, where the person named after <i>at</i> can be a target.",
+      "examples": [
+        {
+          "text": "We noticed [Lee’s surprise at the result].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We noticed [Jo’s surprise at the result].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Choose an emotion and write two captions for the same surprising picture. Change only the person reacting."
+    },
+    "child": {
+      "hook": "Who got a surprise?",
+      "explain": "Lee felt surprised. The words after <i>at</i> tell you what surprised Lee.",
+      "examples": [
+        {
+          "text": "We noticed [Lee’s surprise at the result].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Mime a surprise. Ask your friend to guess what caused it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>Surprise at the result</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/emotion-at-trigger-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

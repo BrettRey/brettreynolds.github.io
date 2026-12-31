@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + linking verb + PredComp:XP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-ascriptive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Attributes a property, class or condition to the subject referent.
 - Kinds of this: Adjectival Passive (`adjectival-passive-001`)
 - Compare: Concern for someone with *afraid for* or *concerned for* (`afraid-for-welfare-001`)
 - Interacts with: Bare Role Construction (`bare-role-001`)
+- Compare: Assessing an experience with *a breeze* or *a delight* (`evaluative-predicate-indefinite-001`)
 - Compare: Attributing a quality with *there’s a charm about X* or *there’s a logic to X* (`existential-quality-to-about-001`)
 - Compare: Doing a job with *act*, *function* or *serve as* (`function-as-role-001`)
 - Compare: Skill with *good at* and *bad at* (`good-at-skill-001`)

@@ -4,7 +4,7 @@
 - pattern: VP[V + NPᵢ + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-control-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,12 +15,17 @@ Interprets a selected object as the participant in the infinitival situation.
 
 ## Related constructions
 
+- Compare: Asking someone about a topic or putting a question to them (`ask-topic-issue-001`)
+- Compare: Forcing someone *into* a situation or *to* act (`force-outcome-alternation-001`)
+- Compare: Assistance with *help someone do something* (`help-object-plain-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Object Raising with a *to*-Infinitival (`object-raising-infinitival-001`): *Persuaded Kai to stay* requires a persuadee. *Expected there to be trouble* permits dummy *there* in the corresponding position.
+- Compare: Ordering someone *to* act or ordering *that* something be done (`order-actor-outcome-001`)
 - Compare: Qualifying and qualifying someone to do something (`qualify-infinitival-alternation-001`)
 - Compare: Teaching a Procedure with *show* or *teach X how to…* (`show-person-how-to-001`)
 - Compare: Teaching someone *that* something holds or *to* do something (`teach-fact-action-001`)
 - Compare: Wanting to go or wanting someone to go (`want-infinitival-alternation-001`)
+- Compare: Reporting a warning with *to* or quoting the warning (`warn-action-quotation-001`)
 
 ## Sources
 

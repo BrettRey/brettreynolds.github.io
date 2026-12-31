@@ -4,7 +4,7 @@
 - pattern: Sensory verb + *like* + NP giving a standard of comparison.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/sensory-like-resemblance-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ The verb selects the sense involved. A toy can look like a dog and sound like a 
 
 - Compare: An impression with *looks like* or *sounds like* + clause (`sensory-like-clause-001`): Compare *It sounds like a bell* with *It sounds like someone is ringing a bell*. The finite clause presents a possible account of what is happening.
 - Compare: Comparing ways of acting with *like a …* (`manner-like-simile-001`): In *She sings like a bird*, the comparison describes how she performs an action. In *She sounds like a bird*, it describes an auditory impression.
+- Compare: Sensory qualities with *taste sweet* and *smell good* (`sensory-predicative-quality-001`)
 
 ## Sources
 

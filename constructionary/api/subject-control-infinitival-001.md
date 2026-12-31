@@ -4,7 +4,7 @@
 - pattern: Clause[Subject NPᵢ + V + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-control-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,8 +14,11 @@ Interprets the matrix subject as undertaking, intending, or experiencing the sub
 
 ## Related constructions
 
+- Compare: Agreeing *with* someone, *on* a point, *that* something holds or *to* act (`agree-complement-choices-001`)
+- Compare: Claiming *to be* something and claiming *that* something is so (`claim-speaker-alternation-001`)
 - Compare: Forgetting *that* something happened or forgetting *to* do it (`forget-fact-action-001`)
 - Compare: Hoping for something, hoping that something happens and hoping to act (`hope-complement-alternation-001`)
+- Compare: Making a promise with or without naming the listener (`promise-addressee-alternation-001`)
 - Compare: Qualifying and qualifying someone to do something (`qualify-infinitival-alternation-001`)
 - Compare: Tolerating and refusing with *stand* (`stand-tolerance-001`)
 - A kind of: Clause (`clause-001`)

@@ -4,7 +4,7 @@
 - pattern: Temporal adjunct *for* + plural expression of duration + *on end*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/duration-on-end-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ What counts as an unbroken run depends on the activity. Dishes can stay put for 
 ## Related constructions
 
 - Compare: Continuous coverage with *around the clock* or *round the clock* (`around-the-clock-continuity-001`)
+- Compare: Unrestricted timing with *at all hours* (`at-all-hours-001`)
 - Compare: Duration with *for* (`for-duration-adjunct-001`): The duration remains if *on end* is dropped. The emphasis on the sustained run can weaken.
 - Compare: Duration per occasion with *for hours at a time* (`time-at-a-time-001`): One prolonged run can be described without saying how long each separate occasion lasts.
 

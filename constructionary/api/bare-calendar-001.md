@@ -4,7 +4,7 @@
 - pattern: NP[Head:Nom[calendar expression]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-calendar-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -25,6 +25,7 @@ A weekday name supplies a position in a cycle. A relational expression such as *
 - Compare: Temporal NP Adjunct (`temporal-np-adjunct-001`): A time NP may also be an adjunct.
 - Kinds of this: Named Calendar Position (`named-calendar-position-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
+- Compare: Placing an event with *on Tuesday* or *on April 1* (`on-calendar-day-001`)
 - Kinds of this: Relational Calendar NP (`relational-calendar-001`)
 
 ## Sources

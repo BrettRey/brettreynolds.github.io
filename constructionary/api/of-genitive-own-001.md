@@ -4,7 +4,7 @@
 - pattern: NP[... N + PP[of + NP[dependent genitive pronoun + own]]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/of-genitive-own-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents an entity as set aside for someone’s ownership or independent use.
 
 ## Related constructions
 
+- Compare: Highlighting an association with *my own* and its relatives (`genitive-own-emphasis-001`)
 - Compare: Selection with *of your choice* (`of-genitive-choice-001`)
 - Compare: Independent Genitive Pronoun (`independent-genitive-pronoun-001`): *Of mine* is the corresponding pronoun pattern without *own*.
 - Compare: Demonstrative with an Oblique Genitive (`demonstrative-oblique-genitive-001`): Both involve *of* and genitive forms. The *own* phrase uses the dependent form of the pronoun.

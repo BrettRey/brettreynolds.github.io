@@ -4,7 +4,7 @@
 - pattern: *Know* or *learn* + optional NP expressing an amount of information + PP headed by *about* identifying the topic.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/knowledge-amount-about-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,8 +20,12 @@ In *I know about the plan*, the speaker can simply acknowledge awareness. In *I 
 
 ## Related constructions
 
+- Compare: Personal Familiarity with *know someone well* (`know-person-well-001`)
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`): In *know nothing about the plan*, the compound determinative provides the negative quantity.
 - Compare: Fused-Head Construction (`fused-head-001`): The amount can be given without an overt noun such as *information*. The internal analysis of each expression is a separate question.
+- Compare: Learning about a subject or finding an answer (`learn-issue-alternation-001`)
+- Compare: Evidence with *X says a lot about Y* (`say-amount-about-evidence-001`)
+- Compare: *A book about Jo* (`work-about-topic-001`)
 
 ## Sources
 

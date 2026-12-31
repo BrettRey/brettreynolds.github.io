@@ -1,0 +1,143 @@
+{
+  "id": "contract-with-party-001",
+  "name": "<i>A contract with the council</i>",
+  "pattern": "Nom[contract + PP[with + NP denoting another party]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/contract-with-party-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/contract-with-party-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/contract-with-party-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/contract-with-party-001/"
+  },
+  "entry": {
+    "id": "contract-with-party-001",
+    "name": "<i>A contract with the council</i>",
+    "pattern": "Nom[contract + PP[with + NP denoting another party]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies another participant in a contractual relationship.",
+        "details": "In <i>the builder’s contract with the council</i>, both the builder and the council are parties. A phrase beginning with <i>for</i> can specify the work instead. The words after <i>with</i> do not by themselves identify who pays.",
+        "examples": [
+          {
+            "form": "[contract with the Rangers]",
+            "note": "The team is a contracting party.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/34/sw3403-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a [contract with the unionized workers]",
+            "note": "The workers are a party to the contract.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/2/Article247_384.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "reciprocal-noun-with-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "reciprocal-agreement-alternation-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In <i>Jo’s contract with Lee for repairs</i>, replacing Lee changes a party while replacing repairs changes the work.",
+        "evidence": "OANC gives two parties of different kinds. The additional work phrase is a constructed contrast.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A contract with the council",
+      "summary": "After <i>with</i> you can name the other person or group in a deal.",
+      "body": "In both examples the repairs tell us what the agreement covers. The words after <i>with</i> tell us who made the deal with Jo.",
+      "examples": [
+        {
+          "text": "Jo signed [a contract with the council] for repairs.",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo signed [a contract with the school] for repairs.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "After <i>with</i> you can name the other person or group in a deal.",
+      "explain": "Identify both sides in each example. Ask which phrase names the work. The sentence alone need not assign the payment roles.",
+      "examples": [
+        {
+          "text": "Jo signed [a contract with the council] for repairs.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo signed [a contract with the school] for repairs.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write a sample contract title. Have a partner replace the other party while keeping the same job."
+    },
+    "child": {
+      "hook": "Who made the deal with Jo?",
+      "explain": "A contract is an agreement. Jo is on one side. The group after <i>with</i> is on the other side.",
+      "examples": [
+        {
+          "text": "Jo signed [a contract with the council] for repairs.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Pretend two clubs make a deal. Name one club and say who it has a contract with."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>A contract with the council</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/contract-with-party-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

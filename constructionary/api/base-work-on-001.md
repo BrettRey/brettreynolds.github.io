@@ -4,7 +4,7 @@
 - pattern: VP[base or build + Od:NP denoting work, judgment or undertaking + PP[on + NP denoting foundation]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/base-work-on-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The object identifies what draws on the foundation. In *base a story on a dream*
 
 - Compare: Causal credit with *owe X to Y* (`owe-attribution-to-001`): Compare *The article owes its success to the interviews*. The interviews can be a source for an article regardless of its success.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The basis can also be introduced by *upon* in this sense of *base*.
+- Compare: Imitation with *model X on Y* (`model-object-on-example-001`)
 
 ## Sources
 

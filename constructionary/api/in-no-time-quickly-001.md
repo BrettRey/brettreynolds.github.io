@@ -4,7 +4,7 @@
 - pattern: Temporal adjunct *in no time*, optionally reinforced by *at all* or *flat*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-no-time-quickly-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ The phrase can report a rapid result or predict that little time will pass. It n
 ## Related constructions
 
 - Compare: A past period or a shared occasion with *at one time* (`at-one-time-001`)
+- Compare: Apparent speed with *in the blink of an eye* (`in-blink-of-eye-001`)
 - Compare: Completion in a Time Span (`in-duration-completion-001`): A measured span can state how long it took. The idiomatic form gives a judgment of speed.
 - Compare: Inversion after Preposed Negative or Restrictive Expression (`negative-initial-inversion-001`): The fronted *at no time* illustration shows the inversion associated with negative adjuncts.
 - Compare: Adverbial Negation with *never* (`never-adv-negation-001`): *Never* can paraphrase *at no time* in a denial. It would reverse the intended message of a quick-result report.

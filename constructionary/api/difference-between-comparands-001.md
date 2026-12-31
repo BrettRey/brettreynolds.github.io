@@ -4,7 +4,7 @@
 - pattern: Nom[difference or distinction + PP[between + plural NP or coordinated expressions]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/difference-between-comparands-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The complement of *between* can identify the set in a single plural NP, as in *t
 
 ## Related constructions
 
+- Compare: *Consensus among the players* (`consensus-among-group-001`)
 - Compare: Difference Complement after *different* (`difference-than-from-001`)
 - Compare: Highlighting a difference with *in contrast to* (`in-contrast-to-standard-001`)
 - Compare: Coordination (`coordination-001`)

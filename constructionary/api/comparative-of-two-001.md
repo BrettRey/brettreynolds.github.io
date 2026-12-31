@@ -4,7 +4,7 @@
 - pattern: NP[*the* + comparative adjective + PP[*of* + NP identifying a pair]].
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-of-two-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ In *the older of the two boys*, the age comparison identifies a boy. Both boys c
 
 - Compare: Anaphoric Adjective in a Fused-Head NP (`fused-adjective-anaphoric-001`): The description after *of* can identify the comparison set even when no noun appears beside the adjective.
 - Compare: Comparative *-er* (`comparative-er-001`): The comparative encodes a difference. The whole NP selects a member.
+- Compare: Picking out the remaining member with *the other* (`the-other-pair-001`)
 
 ## Sources
 

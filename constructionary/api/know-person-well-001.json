@@ -1,0 +1,145 @@
+{
+  "id": "know-person-well-001",
+  "name": "Personal Familiarity with <i>know someone well</i>",
+  "pattern": "VP[know + NP denoting person + degree expression headed by well]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/know-person-well-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/know-person-well-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/know-person-well-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/know-person-well-001/"
+  },
+  "entry": {
+    "id": "know-person-well-001",
+    "name": "Personal Familiarity with <i>know someone well</i>",
+    "pattern": "VP[know + NP denoting person + degree expression headed by well]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes the extent of someone’s personal familiarity with another person.",
+        "details": "In <i>Jo knows Lee well</i>, <i>well</i> describes the degree of familiarity. Knowing a great deal about a public figure can come entirely from reading. This distinction is most useful where acquaintance matters. Other senses of <i>know</i> can describe familiarity with someone’s work or public image.",
+        "examples": [
+          {
+            "form": "[knew her roommates well].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/17/Article247_4086.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [know her well].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1713.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [knows Lee well].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo knows a lot about Lee.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "knowledge-amount-about-001",
+        "relationship": "related-to",
+        "notes": "A biography can supply detailed information about someone the reader has never met."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A claim to know a person well invites an inference of acquaintance that a claim to know a lot about them can leave open.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Know someone well",
+      "summary": "Describes the extent of someone’s personal familiarity with another person.",
+      "body": "Jo may have read every book about Lee without ever meeting Lee. Which sentence would make you think they had spent time together?",
+      "examples": [
+        {
+          "text": "Jo [knows Lee well].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo knows a lot about Lee.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Describes the extent of someone’s personal familiarity with another person.",
+      "explain": "Ask which description would fit a biographer who never met the subject. Then add a context in which the writer and subject grew up together.",
+      "examples": [
+        {
+          "text": "Jo [knows Lee well].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo knows a lot about Lee.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give each pair a famous musician and a childhood friend. Ask what would justify each sentence in the examples."
+    },
+    "child": {
+      "hook": "Has Jo ever met Lee?",
+      "explain": "It sounds as if they have spent time together. Jo could learn facts about Lee just by reading.",
+      "examples": [
+        {
+          "text": "Jo [knows Lee well].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Think of a friend you know well. What have you learned by spending time together?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Personal Familiarity with <i>know someone well</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/know-person-well-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

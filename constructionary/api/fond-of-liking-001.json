@@ -1,0 +1,152 @@
+{
+  "id": "fond-of-liking-001",
+  "name": "Liking and favourite habits with <i>fond of</i>",
+  "pattern": "AdjP[<i>fond of</i> + NP or gerund-participial clause]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/fond-of-liking-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/fond-of-liking-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/fond-of-liking-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/fond-of-liking-001/"
+  },
+  "entry": {
+    "id": "fond-of-liking-001",
+    "name": "Liking and favourite habits with <i>fond of</i>",
+    "pattern": "AdjP[<i>fond of</i> + NP or gerund-participial clause]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Someone feels affection for something or shows a liking for a recurring activity.",
+        "details": "A favourite saying can be reported with <i>fond of saying</i>. This can draw attention to repetition while leaving actual enjoyment in the background. A person following <i>of</i> can simply be liked.",
+        "examples": [
+          {
+            "form": "Francis Bacon was [fond of this quote], and Damien Hirst and Marc Quinn are [fond of Francis Bacon].",
+            "note": "A saying and a person both attract liking.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_36127.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "GE's Jack Welch is [fond of saying that the key to success is changing before you have to].",
+            "note": "A characteristic remark is reported.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2641.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’m fond of singing that song.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "afraid-of-source-001",
+        "relationship": "related-to",
+        "notes": "The adjective determines the attitude towards the person or activity."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test whether a tendency to repeat the action is relevant. A noun denoting a person need carry no implication of repetition.",
+        "evidence": "A saying and a person both attract liking. A characteristic remark is reported.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-fond",
+        "locator": "ADJ of n / The 'fond' and 'critical' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "A favourite line",
+      "summary": "You can be fond of a song or fond of singing it.",
+      "body": "When you are fond of singing a song, someone might hear you sing it again and again. Liking the song alone tells us little about whether you sing.",
+      "examples": [
+        {
+          "text": "I’m fond of singing that song.",
+          "from": "entry"
+        },
+        {
+          "text": "I’m fond of that song.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can be fond of a song or fond of singing it.",
+      "explain": "Identify who sings and who likes the song. Discuss whether both sentences suit a listener who never sings.",
+      "examples": [
+        {
+          "text": "I’m fond of singing that song.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’m fond of that song.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give a character a favourite remark and introduce it with <i>fond of saying</i>."
+    },
+    "child": {
+      "hook": "Do you sing along?",
+      "explain": "You enjoy singing that song and may sing it lots of times.",
+      "examples": [
+        {
+          "text": "I’m fond of singing that song.",
+          "from": "entry"
+        }
+      ],
+      "play": "Tell a friend what you’re fond of doing after school."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Liking and favourite habits with <i>fond of</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/fond-of-liking-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

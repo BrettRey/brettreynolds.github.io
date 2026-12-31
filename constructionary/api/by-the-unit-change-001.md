@@ -4,7 +4,7 @@
 - pattern: Expression of continuing change with *by the* + singular time unit.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/by-the-unit-change-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ A comparative expression such as *getting darker* can give the direction of chan
 
 - Compare: Differential *by* in Scalar Change (`scalar-change-by-measure-001`): A differential gives the magnitude of change. This time expression leaves the magnitude open.
 - Compare: Unit of charge with *by the hour* or *by the pound* (`by-the-unit-charge-001`): A charging unit and a progression interval can have exactly the same wording.
+- Compare: *An increase in prices* (`change-in-quantity-001`)
 
 ## Projection
 

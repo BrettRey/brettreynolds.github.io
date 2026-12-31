@@ -4,7 +4,7 @@
 - pattern: measure NP + comparative AdjP/AdvP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/differential-measure-comparative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,7 +15,9 @@ Gives the numerical difference between a degree and its standard.
 
 ## Related constructions
 
+- Compare: Leading others with *ahead of the curve* or *ahead of the pack* (`ahead-of-curve-pack-001`)
 - Compare: A large margin with *by far the best* (`by-far-superlative-001`)
+- Compare: Giving the measured value after a comparative with *at* (`comparative-at-value-001`)
 - Compare: Comparative *-er* (`comparative-er-001`)
 - Compare: Multiplicative Measure Comparison (`comparative-factor-001`)
 - Compare: Degree (`degree-001`)

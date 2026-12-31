@@ -4,7 +4,7 @@
 - pattern: Plural or coordinated subject + reciprocal verb, alternating with subject + the same verb + *with* + NP naming the other participant.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reciprocal-verb-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -26,6 +26,8 @@ For a collision involving two cars, both cars can be named in a single subject o
 - Compare: Merging things and things merging (`reciprocal-mixture-alternation-001`)
 - Compare: Reciprocal Predicative NP with a *with*-Phrase (`reciprocal-noun-with-001`): Both patterns can separate the parties using *with*. The reciprocal predicate here is headed by a verb.
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`): Adding *with each other* can make the joint interpretation explicit. The reading is available without a reciprocal pronoun.
+- Compare: Tying X to Y or tying X and Y together (`tie-joint-object-001`)
+- Compare: Joint effort with *work together* (`together-joint-action-001`)
 
 ## Sources
 

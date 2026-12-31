@@ -4,7 +4,7 @@
 - pattern: Cardinal base → ordinal form (-th or suppletive)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/numerative-ordinal-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ Specifies rank or order position within a sequence
 
 ## Related constructions
 
+- Compare: Order in *the next paragraph* and *the last paragraph* (`next-last-in-sequence-001`)
 - Compare: Fractional Noun (`numerative-fractional-001`)
 - A kind of: Adjective (`adjective-001`)
 - Compare: Rightmost-base Ordinal Formation in Numeratives (`numerative-ordinal-rightmost-001`)

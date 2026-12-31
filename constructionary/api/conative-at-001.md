@@ -4,7 +4,7 @@
 - pattern: VP[Head:V[action] + Comp:PP[at + NP[target]]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/conative-at-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,8 @@ With *kick*, the direct object normally entails contact. The *at*-phrase identif
 - A kind of: Verb Phrase (`vp-001`): The target is internal to the VP, as the object of *at*.
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): The target supplies a direction for the action, without an arrival or contact entailment.
 - Compare: Continuative *away at* (`continuative-away-at-001`)
+- Compare: Direction of gaze with *look*, *stare* or *gaze at* (`gaze-at-target-001`)
+- Compare: Message and target with *shout at* (`shout-message-target-001`)
 - Compare: Attempts with *take a stab at*, *take a crack at* or *have a go at* (`take-stab-at-attempt-001`)
 
 ## Sources

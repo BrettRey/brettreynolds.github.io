@@ -4,7 +4,7 @@
 - pattern: *Out of reach*, optionally followed by *of* + NP identifying who or what could reach the target.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/out-of-reach-place-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,8 +18,10 @@ The reference point is a capacity for reaching. What is out of reach of a seated
 
 ## Related constructions
 
+- Compare: Struggling with *out of my depth* and *out of my element* (`out-of-depth-element-001`)
 - Compare: Distance limit with *within X of* (`within-distance-of-001`): A stated distance sets a shared limit in *within a metre of*. Reach can vary from one person to another.
 - Compare: Spatial Next To (`next-to-adjacency-001`): A target can be beside someone and still out of reach, for instance on a high shelf.
+- Compare: Perceptual range with *within earshot* or *within sight of* (`within-perceptual-range-001`)
 
 ## Projection
 

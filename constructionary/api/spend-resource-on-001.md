@@ -4,7 +4,7 @@
 - pattern: VP[spend, waste or squander + Od:NP denoting resource + PP[on + NP or gerund-participial clause identifying use]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/spend-resource-on-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ The resource is the object. The *on* phrase identifies the use to which it is pu
 
 ## Related constructions
 
+- Compare: Allocating Time or Space with *devote X to Y* (`devote-resource-to-001`)
+- Compare: Funding a purpose with *go toward* or *go towards* (`go-toward-allocation-001`)
 - Compare: Time allocation with *spend* + time + *-ing* (`spend-time-ing-001`): In *spent an hour repairing the boat*, a clause directly follows the time expression. *Spent money on the boat* leaves the activity open.
 - Compare: Waste or failure with *go down the drain* or *go down the tubes* (`go-down-drain-loss-001`): *Money down the drain* can convey waste without specifying the use.
 

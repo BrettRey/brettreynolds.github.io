@@ -4,7 +4,7 @@
 - pattern: NP[count expression with *piece* or *pieces* + *of* + non-count expression]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/piece-of-item-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,9 +19,11 @@ One piece of furniture can be a whole bed. A piece of information can be a singl
 
 ## Related constructions
 
+- Compare: A little truth with *a grain/kernel of truth* (`grain-truth-concession-001`)
 - Compare: Non-count Noun (`n-non-count-001`): *Furniture* retains its non-count use when *piece* supplies the countable unit.
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`): A litre supplies a unit of volume. An item of furniture can count as one piece regardless of size.
 - Compare: Count NP for a Portion or Variety (`portion-variety-count-001`): Compare *two coffees*, where the substance noun itself bears plural marking.
+- Compare: A share with *a piece of the pie/action* (`piece-of-pie-share-001`)
 
 ## Projection
 

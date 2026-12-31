@@ -1,0 +1,181 @@
+{
+  "id": "shout-message-target-001",
+  "name": "Message and target with <i>shout at</i>",
+  "pattern": "<i>Shout</i> + optional message NP + <i>at</i> + target NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/shout-message-target-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/shout-message-target-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/shout-message-target-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/shout-message-target-001/"
+  },
+  "entry": {
+    "id": "shout-message-target-001",
+    "name": "Message and target with <i>shout at</i>",
+    "pattern": "<i>Shout</i> + optional message NP + <i>at</i> + target NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Directs a loud utterance at a target, optionally specifying the kind of thing shouted.",
+        "details": "An object such as <i>questions</i> identifies what was uttered. The target stays in the PP. Without a message NP, shouting at a person can suggest anger. Exact words can appear separately in a quotation.",
+        "examples": [
+          {
+            "form": "[shouting questions at the Republican]",
+            "note": "An object names the kind of utterance.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/1/Article247_96.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "people would all [shout at him].",
+            "note": "The target appears without a message object.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/fiction/eggan/TheStory.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "\"THINK ABOUT IT,\" he [shouted at the audience].",
+            "note": "Quoted words coexist with the target.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/16/Article247_3905.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Fans [shouted questions at the coach].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Fans [shouted at the coach].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "direct-quotation-001",
+        "relationship": "related-to",
+        "notes": "The reporting clause can retain the target."
+      },
+      {
+        "id": "conative-at-001",
+        "relationship": "related-to",
+        "notes": "The utterance object and the target can both occur here. The target is not a displaced message object."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f11-3083",
+        "locator": "Pair illustrating shout after aim",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Shows a target with and without an object."
+      },
+      {
+        "source": "cobuild-f11-3095",
+        "locator": "List including shout",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The quotation example in OANC retains the target."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Shouting at someone does not determine what was shouted or whether the person heard it.",
+        "evidence": "The corpus shows a named message, an unspecified one and a quotation. The angry reading depends on context.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Was the crowd angry?",
+      "summary": "Knowing who the fans shouted at still leaves their words a mystery.",
+      "body": "They might have wanted to know who would play. Without <i>questions</i>, it is easier to imagine an angry crowd, though the fans might just be far away.",
+      "examples": [
+        {
+          "text": "Fans [shouted questions at the coach].",
+          "from": "entry"
+        },
+        {
+          "text": "Fans [shouted at the coach].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Knowing who the fans shouted at still leaves their words a mystery.",
+      "explain": "Ask who the shout is aimed at and what the fans shout. Keep these roles separate from the words of a quotation.",
+      "examples": [
+        {
+          "text": "Fans [shouted questions at the coach].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Fans [shouted at the coach].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Supply a shouted question and add a reporting clause ending in <i>at the coach</i>."
+    },
+    "child": {
+      "hook": "A noisy crowd",
+      "explain": "The fans have questions for the coach. We know they shouted. Did the coach hear?",
+      "examples": [
+        {
+          "text": "Fans [shouted questions at the coach].",
+          "from": "entry"
+        }
+      ],
+      "play": "Call out a question a fan might ask."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Message and target with <i>shout at</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/shout-message-target-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

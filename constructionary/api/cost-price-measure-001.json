@@ -1,0 +1,151 @@
+{
+  "id": "cost-price-measure-001",
+  "name": "Giving a price with <i>cost</i>",
+  "pattern": "Subject naming a purchase, service or undertaking + <i>cost</i> + monetary amount.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/cost-price-measure-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/cost-price-measure-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/cost-price-measure-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/cost-price-measure-001/"
+  },
+  "entry": {
+    "id": "cost-price-measure-001",
+    "name": "Giving a price with <i>cost</i>",
+    "pattern": "Subject naming a purchase, service or undertaking + <i>cost</i> + monetary amount.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Gives the price or expense associated with the subject.",
+        "details": "In <i>The ticket costs ten dollars</i> the ticket carries a price even if nobody buys it. In <i>Jo paid ten dollars for the ticket</i> Jo made a payment. An extra participant can specify whose expense is at issue, as in <i>The ticket cost Jo ten dollars</i>.",
+        "examples": [
+          {
+            "form": "Each plane [cost $200 million]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/9/Article247_3277.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "one that [costs $90].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/45/ArticleIP_3568.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "weigh-measure-value-001",
+        "relationship": "related-to",
+        "notes": "A price and a weight can each answer <i>How much?</i>. The verb selects the scale."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s0-v-amount",
+        "locator": "V amount pattern table",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The table gives the broader frame. The interpretation proposed here concerns a narrower use."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A price can be quoted in the simple present with no buyer identified and no completed sale.",
+        "evidence": "The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The ticket costs ten dollars",
+      "summary": "You can give the price before anyone buys a ticket.",
+      "body": "You could read the first sentence on a sign before the ticket office opens. The second sentence tells you that Jo has paid.",
+      "examples": [
+        {
+          "text": "The ticket [costs ten dollars].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo paid ten dollars for the ticket.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can give the price before anyone buys a ticket.",
+      "explain": "Track the ticket and the money. The price statement has the ticket as subject. The payment statement has the buyer as subject.",
+      "examples": [
+        {
+          "text": "The ticket [costs ten dollars].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo paid ten dollars for the ticket.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Set up a shop. Ask for a sentence that is true before it opens and one that becomes true with the first sale."
+    },
+    "child": {
+      "hook": "Has anyone bought a ticket yet?",
+      "explain": "You could read the first sentence on a sign before the ticket office opens. The second sentence tells you that Jo has paid.",
+      "examples": [
+        {
+          "text": "The ticket [costs ten dollars].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo paid ten dollars for the ticket.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Write a price on a ticket. Say how much it costs, then pretend to buy it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Giving a price with <i>cost</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/cost-price-measure-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

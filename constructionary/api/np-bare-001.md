@@ -4,7 +4,7 @@
 - pattern: NP[Head:Nom]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-bare-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -94,7 +94,9 @@ A routine can supply a particular event that can be rescheduled and referred to 
 - Kinds of this: Institutional Bare Singular (`bare-institutional-use-001`)
 - Kinds of this: Bare Role Construction (`bare-role-001`)
 - Kinds of this: Bare Set-Meal NP (`bare-set-meal-001`)
+- Compare: A new value with *a change of address* (`change-of-bare-attribute-001`)
 - Compare: Clothing identified by colour with *in black* (`in-colour-clothing-001`)
+- Compare: Bare class noun in *what kind of dog* (`kind-of-bare-class-001`)
 - Compare: Locative Next Door (`next-door-001`)
 - Kinds of this: Next Door for the Neighbours (`next-door-household-001`)
 - Compare: Temporal NP Adjunct (`temporal-np-adjunct-001`): A temporal adjunct may be determined or bare.

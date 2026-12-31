@@ -4,7 +4,7 @@
 - pattern: Adj[gradable adjective base + *-ish*], as in *longish* and *brownish*
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/approximate-adjective-ish-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ With a length adjective, the speaker can offer a qualified assessment relative t
 - Compare: Age estimate with numeral + *-ish* (`age-estimate-ish-001`)
 - Compare: Adjective (`adjective-001`): The output can modify a noun, just as the base adjective can.
 - Compare: Degree (`degree-001`): A speaker can qualify a property without supplying a scale measurement.
+- Compare: Specifying a shade with *dark red* (`colour-shade-modifier-001`)
 
 ## Projection
 

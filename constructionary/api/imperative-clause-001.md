@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[plain-form imperative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -27,6 +27,7 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 ## Related constructions
 
 - Compare: Reminder with *be sure to* (`be-sure-to-directive-001`)
+- Compare: Invitations with *come on over* or *come on down* (`come-on-direction-001`)
 - Overlaps with: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - Compare: Incredulous *Give me a break!* (`give-me-a-break-dismissal-001`)
 - Compare: Giving someone the next turn with *Go ahead* (`go-ahead-turn-001`)

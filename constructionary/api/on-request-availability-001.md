@@ -4,7 +4,7 @@
 - pattern: *On request* accompanying an expression of availability, provision or service.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/on-request-availability-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,10 @@ A notice can offer something *on request* before anyone has asked. With *only*, 
 
 ## Related constructions
 
+- Compare: Availability with *at your disposal* or *at your service* (`at-genitive-disposal-001`)
 - Compare: Prompting action with *at someone’s request* (`at-request-instigation-001`)
 - Compare: Necessary Condition *only if* (`only-if-restriction-001`): *Only on request* can express a necessary condition much like *only if someone asks*.
+- Compare: *A request for information* (`request-for-desired-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + strike + Od:NP denoting experiencer + PP[as + AdjP or NP describing NPᵢ]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/strike-experiencer-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,8 +20,10 @@ In *The plan struck Jo as risky*, the risk is attributed to the plan. Jo is the 
 
 ## Related constructions
 
+- Compare: An impression with *come across as* or *come off as* (`come-across-as-impression-001`)
 - Compare: Classification with *regard*, *view* or *see X as Y* (`regard-object-as-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): The description applies to the subject here, with an additional NP naming the experiencer.
+- Compare: An impression with *it strikes me as odd that…* (`strike-it-as-that-001`)
 
 ## Projection
 

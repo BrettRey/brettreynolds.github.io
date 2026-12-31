@@ -4,7 +4,7 @@
 - pattern: VP[inform + Od:NP + (PP[about + NP] or declarative content clause with that)]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/inform-topic-content-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ A mention of the subject matter can leave several different messages possible. T
 
 ## Related constructions
 
+- Compare: Briefing someone *on* or *about* something (`brief-topic-alternation-001`)
+- Compare: Commenting *on* a topic or commenting *that* something is so (`comment-topic-content-001`)
 - Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`): An *of* phrase can also identify the news.
 - Compare: Declarative Content Clause (`declarative-content-clause-001`): The second variant states what the addressee is told.
 

@@ -1,0 +1,158 @@
+{
+  "id": "dispute-noun-over-issue-001",
+  "name": "<i>A dispute over money</i>",
+  "pattern": "Nom[dispute or debate + PP[over + NP or subordinate interrogative clause]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/dispute-noun-over-issue-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/dispute-noun-over-issue-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/dispute-noun-over-issue-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/dispute-noun-over-issue-001/"
+  },
+  "entry": {
+    "id": "dispute-noun-over-issue-001",
+    "name": "<i>A dispute over money</i>",
+    "pattern": "Nom[dispute or debate + PP[over + NP or subordinate interrogative clause]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the issue that participants contest or discuss.",
+        "details": "In <i>a dispute with Lee over money</i>, Lee is a participant and money is the issue. A subordinate question can state the issue more precisely, as in <i>a debate over whether to pay</i>.",
+        "examples": [
+          {
+            "form": "a [dispute over some orange juice]",
+            "note": "The disputed matter is an NP.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/41/sw4152-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[debate over the press' interest in probing such issues].",
+            "note": "The interest of the press is under discussion.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3456.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[debate over whether or not the federal government should confront extremists more aggressively].",
+            "note": "The issue is expressed as a subordinate question.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3410.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "question-of-whether-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "consensus-among-group-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "dispute-over-issue-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A person described as <i>in a dispute with Jo over rent</i> can replace Jo with a different interlocutor while the issue remains rent.",
+        "evidence": "The corpus shows a topic and an embedded question. The participant contrast is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A dispute over money",
+      "summary": "The words after <i>over</i> tell you what the disagreement is about.",
+      "body": "Jo and Lee can argue about money. Two different people can have a dispute over the same thing. A longer phrase can tell you the precise question at stake.",
+      "examples": [
+        {
+          "text": "Jo had [a dispute over money].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo had [a dispute with Lee over money].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The words after <i>over</i> tell you what the disagreement is about.",
+      "explain": "Separate the issue from the other participant. Try a follow-up beginning <i>over whether</i> to spell out the question.",
+      "examples": [
+        {
+          "text": "Jo had [a dispute over money].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo had [a dispute with Lee over money].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have students report the same dispute once with names and once without them."
+    },
+    "child": {
+      "hook": "Who disagreed with Jo?",
+      "explain": "We know Jo had a disagreement about money. We need another clue to find out who took the other side.",
+      "examples": [
+        {
+          "text": "Jo had [a dispute over money].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Make up a dispute over a game and name both players."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>A dispute over money</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/dispute-noun-over-issue-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

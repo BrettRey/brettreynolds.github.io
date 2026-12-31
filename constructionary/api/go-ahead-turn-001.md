@@ -4,7 +4,7 @@
 - pattern: standalone imperative *go ahead* when the next speaker is being decided
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/go-ahead-turn-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ An explicit choice of who speaks first can precede the invitation. A hesitant st
 
 ## Related constructions
 
+- Compare: An invitation with *Come on down!* (`come-on-down-invitation-001`)
 - Compare: Imperative Clause (`imperative-clause-001`): The action invited here is taking a speaking turn.
 - Compare: Request with *Would you mind doing X?* (`would-you-mind-request-001`): Compare *Go ahead* giving permission to carry out the requested action.
 - Compare: Requesting a pause with *Just a minute* or *Just a second* (`just-a-minute-pause-001`)

@@ -4,7 +4,7 @@
 - pattern: reporting predicate + content clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/indirect-report-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,10 +14,15 @@ Reports propositional or interrogative content from the reporter’s perspective
 
 ## Related constructions
 
+- Compare: Admitting *to* something and admitting something *to* someone (`admit-content-listener-001`)
+- Compare: Claiming *to be* something and claiming *that* something is so (`claim-speaker-alternation-001`)
+- Compare: Commenting *on* a topic or commenting *that* something is so (`comment-topic-content-001`)
+- Compare: The topic and content of a complaint (`complaint-topic-content-001`)
 - Compare: Direct Quotation with Reporting Predicate (`direct-quotation-001`)
 - Contains: Declarative Content Clause (`declarative-content-clause-001`)
 - Compare: Backshift in Reported Content (`present-backshift-001`)
 - Interacts with: Declarative Content Clause (`declarative-content-clause-001`): The *that*-clause in *Jo said that she was ready* supplies the content of the speech report.
+- Compare: Making a promise with or without naming the listener (`promise-addressee-alternation-001`)
 
 ## Sources
 

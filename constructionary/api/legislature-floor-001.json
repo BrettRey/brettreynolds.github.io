@@ -1,0 +1,142 @@
+{
+  "id": "legislature-floor-001",
+  "name": "Legislative proceedings <i>on the floor of</i> an assembly",
+  "pattern": "<i>On the floor of</i> + institutional NP with a legislative action or statement.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/legislature-floor-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/legislature-floor-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/legislature-floor-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/legislature-floor-001/"
+  },
+  "entry": {
+    "id": "legislature-floor-001",
+    "name": "Legislative proceedings <i>on the floor of</i> an assembly",
+    "pattern": "<i>On the floor of</i> + institutional NP with a legislative action or statement.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Places business before the assembled body in its formal proceedings.",
+        "details": "Reading a petition on the floor brings it before the chamber. Reading the same petition in a private office or committee meeting can be a separate event. The words can also locate objects physically.",
+        "examples": [
+          {
+            "form": "decry it [on the floor of the House of Representatives].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3405.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "reading of anti-slavery petitions [on the floor of the House].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_32241.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "She challenged the bill [on the floor of the Senate].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "activity-weak-definite-001",
+        "relationship": "related-to",
+        "notes": "The conventional setting helps identify a characteristic activity."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A speech can qualify even if the speaker stays behind a lectern.",
+        "evidence": "Compare the constructed illustration with <i>She dropped her notes on the floor of the Senate.</i> The words can also locate objects physically.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Where was the challenge heard?",
+      "summary": "Places business before the assembled body in its formal proceedings.",
+      "body": "The senator raised her objection in the formal session. She could have made the same point privately over lunch.",
+      "examples": [
+        {
+          "text": "She challenged the bill [on the floor of the Senate].",
+          "from": "entry"
+        },
+        {
+          "text": "She dropped her notes on the floor of the Senate.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Places business before the assembled body in its formal proceedings.",
+      "explain": "Reading a petition on the floor brings it before the chamber. Reading the same petition in a private office or committee meeting can be a separate event. The words can also locate objects physically.",
+      "examples": [
+        {
+          "text": "She challenged the bill [on the floor of the Senate].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "She dropped her notes on the floor of the Senate.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Ask whether an official account of the debate is likely to mention the challenge or the dropped notes."
+    },
+    "child": {
+      "hook": "Where was the challenge heard?",
+      "explain": "She spoke up about a proposed law during an official meeting of the Senate.",
+      "examples": [
+        {
+          "text": "She challenged the bill [on the floor of the Senate].",
+          "from": "entry"
+        }
+      ],
+      "play": "Say a sentence to the whole class and then whisper it to a friend."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Legislative proceedings <i>on the floor of</i> an assembly.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/legislature-floor-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

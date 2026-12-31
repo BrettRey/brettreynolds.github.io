@@ -4,7 +4,7 @@
 - pattern: VP[impose or inflict + Od:NP denoting constraint, cost or harm + PP[on + NP denoting affected party]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/impose-burden-on-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,10 @@ A rule or cost can be imposed on a group. A loss can be inflicted on it. The ver
 
 ## Related constructions
 
+- Compare: Granting Status with *confer* or *bestow X on Y* (`confer-status-on-001`)
 - Compare: Assigning blame with *blame X on Y* and *blame Y for X* (`blame-alternation-001`): In *blame the cost on Jo*, Jo is assigned responsibility. In *impose the cost on Jo*, Jo must bear it.
 - Compare: Loss with *deprive*, *rob* or *strip X of Y* (`deprivation-of-001`): An affected party follows *on* here. In *deprive Jo of a right* that party is the direct object.
+- Compare: *A ban on parking* (`restriction-on-target-001`)
 
 ## Sources
 

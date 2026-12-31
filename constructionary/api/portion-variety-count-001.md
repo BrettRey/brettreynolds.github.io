@@ -4,7 +4,7 @@
 - pattern: NP[count determination + substance noun, with ordinary plural marking where appropriate]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/portion-variety-count-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -24,6 +24,7 @@ In *two coffees* at a tasting the units can be varieties. One small sample of ea
 
 ## Related constructions
 
+- Compare: Counting individual acts with *a kindness* (`abstract-act-count-001`)
 - Compare: Non-count NP for Material from Countable Things (`non-count-material-construal-001`)
 - Compare: Qualified label with *of sorts* (`of-sorts-qualified-label-001`)
 - Compare: Counting items with *piece of* (`piece-of-item-001`)

@@ -4,7 +4,7 @@
 - pattern: VP[transitive-capable V used without an overt object]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/implicit-object-use-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,9 +14,13 @@ Leaves a usual participant nonspecific while asserting the activity or event.
 
 ## Related constructions
 
+- Compare: Advising someone *on* a topic or advising *on* it (`advise-audience-alternation-001`)
+- Compare: Lender and borrowed item with *borrow from* (`borrow-source-object-001`)
 - Compare: Moving one thing by handling another (`caused-motion-displaced-object-001`)
+- Compare: Helping someone *with* a task or helping *with* it (`help-task-participant-001`)
 - Compare: Simple Intransitive VP (`simple-intransitive-vp-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`): Compare *Jo ate lunch* with *Jo ate*. The second leaves the food unspecified. Availability depends on the verb and its use.
+- Compare: Resources and destinations with *invest in* (`invest-resource-in-001`)
 - Compare: Naming the listener with *warn* and *caution against* (`warning-addressee-alternation-001`)
 
 ## Sources

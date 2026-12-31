@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, source]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/source-complement-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -27,15 +27,24 @@ Source is a semantic role, while locative complement is the CGEL syntactic funct
 ## Related constructions
 
 - Compare: Evidence with *apparent from* and *evident from* (`apparent-from-evidence-001`)
+- Compare: Lender and borrowed item with *borrow from* (`borrow-source-object-001`)
+- Compare: Carving something *from* or *out of* a material (`carve-material-alternation-001`)
 - Compare: Caused-Motion Construction (`caused-motion-001`)
 - Compare: Perspective with *where X is coming from* (`coming-from-perspective-001`)
+- Compare: Removing an Item from Consideration with *cross X off a list* (`cross-item-off-list-001`)
+- Compare: Disappearance *from/off the face of the earth* (`disappear-face-earth-001`)
+- Compare: What pours out and what pours it out (`emission-source-alternation-001`)
+- Compare: Giving both ends of a journey with *from X to Y* (`from-to-journey-001`)
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
 - Compare: Motive with *out of curiosity* or *out of fear* (`out-of-motive-001`)
+- Compare: Leaving a state with *come out of retirement* or *get out of a recession* (`out-of-state-exit-001`)
 - Compare: Depletion with *out of fuel* and *out of ideas* (`out-of-supply-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
+- Compare: An exhausted supply with *run out of* (`run-out-of-supply-001`)
 - A kind of: Verb Phrase (`vp-001`): The source-role locative complement is licensed within VP structure
 - Contains: Preposition Phrase (`pp-001`): The source-role locative complement is a PP headed centrally by *from*, *away*, *off*, or *out*
+- Compare: Translating *from* one language *into* another (`translate-language-endpoints-001`)
 
 ## Sources
 

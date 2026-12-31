@@ -4,7 +4,7 @@
 - pattern: AdjP[*apparent* or *evident* + PP[*from* + NP identifying evidence]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/apparent-from-evidence-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,8 @@ The fact can be identified in the subject or supplied in a following content cla
 
 - Compare: Subject Extraposition (`subject-extraposition-001`): With *it* in subject position the conclusion can be expressed by a content clause after the adjective phrase.
 - Compare: Source Locative-Complement Construction (`source-complement-001`): The source in the present construction is evidence for a conclusion. No physical movement need be involved.
+- Compare: Whose conclusion? *It’s clear to me that…* (`clear-to-judge-that-001`)
+- Compare: Appearance and reality *on/beneath the surface* (`surface-appearance-001`)
 
 ## Sources
 

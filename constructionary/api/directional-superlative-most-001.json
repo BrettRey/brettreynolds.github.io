@@ -1,0 +1,152 @@
+{
+  "id": "directional-superlative-most-001",
+  "name": "The outer limit in <i>northernmost</i> and <i>southernmost</i>",
+  "pattern": "Adjective[directional base + <i>-most</i>]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/directional-superlative-most-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/directional-superlative-most-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/directional-superlative-most-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/directional-superlative-most-001/"
+  },
+  "entry": {
+    "id": "directional-superlative-most-001",
+    "name": "The outer limit in <i>northernmost</i> and <i>southernmost</i>",
+    "pattern": "Adjective[directional base + <i>-most</i>]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The adjective places its referent furthest along a direction within the relevant set.",
+        "details": "A northern town can have neighbours further north. A northernmost town cannot have one further north within the comparison set. The ending forms part of the word and has a limited range of bases.",
+        "examples": [
+          {
+            "form": "The [northernmost point] in Macau is the frontier between two contrasting worlds.",
+            "note": "A place name delimits the region.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToHongKong.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "it is Europe’s [southernmost ski resort].",
+            "note": "The comparison is among resorts in Europe.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Costa-WhatToDo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We reached the northernmost camp.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "superlative-grade-001",
+        "relationship": "related-to",
+        "notes": "The directional ending specifies a spatial dimension of ranking."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Check other conventional directional terms before extending this pattern to new adjectives.",
+        "evidence": "A place name delimits the region. The comparison is among resorts in Europe.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f1-most",
+        "locator": "Superlative adjectives / Part 1: The forms of superlative adjectives",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "How far north?",
+      "summary": "Look for the member of the group furthest north.",
+      "body": "Several camps can be northern. The ending on <i>northernmost</i> puts a camp at the limit for this group.",
+      "examples": [
+        {
+          "text": "We reached the northernmost camp.",
+          "from": "entry"
+        },
+        {
+          "text": "We reached a northern camp.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Look for the member of the group furthest north.",
+      "explain": "Fix the set of camps before asking how the ending changes the description.",
+      "examples": [
+        {
+          "text": "We reached the northernmost camp.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We reached a northern camp.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Plot several camps on a map. Draw a smaller boundary and check whether the answer changes."
+    },
+    "child": {
+      "hook": "Which camp is at the top?",
+      "explain": "On a map with north at the top, look for the camp highest on the page.",
+      "examples": [
+        {
+          "text": "We reached the northernmost camp.",
+          "from": "entry"
+        }
+      ],
+      "play": "Turn the map sideways and find the same camp again."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"The outer limit in <i>northernmost</i> and <i>southernmost</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/directional-superlative-most-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

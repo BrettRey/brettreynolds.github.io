@@ -4,7 +4,7 @@
 - pattern: what’s (up) with + NP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-with-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The speaker can express puzzlement, surprise, or criticism while asking for an e
 ## Related constructions
 
 - Compare: *what with* Circumstantial Adjunct (`what-with-circumstantial-001`)
+- Compare: Seeking an account with *What’s the deal/story?* (`whats-deal-story-001`)
 - Compare: *What’s the matter with X?* (`whats-the-matter-with-001`)
 - Compare: Incongruity *what is X doing Y?* (`incongruity-whats-doing-001`): Both can ask for explanations of anomalies. The *doing* construction can specify a location or activity. *What’s with that ladder?* leaves what calls for explanation to context.
 - Compare: *What about X?* (`what-about-topic-001`): *What about the badge?* can put the badge forward for consideration. *What’s with the badge?* calls for an account of something about it.

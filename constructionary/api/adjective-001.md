@@ -4,7 +4,7 @@
 - pattern: Adj root
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -57,16 +57,23 @@ Semantic features establishing identity relations between entities
 - Overlaps with: Degree (`degree-001`): Scalar adjectives share gradability semantics with degree constructions
 - Interacts with: Gradation (`gradation-001`): Bidirectional; gradable adjectives license degree modification, degree modification cues scalar interpretation
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`)
+- Compare: Judging by appearance with *tired-looking* (`appearance-looking-001`)
 - Compare: Qualified description with adjective + *-ish* (`approximate-adjective-ish-001`)
 - Compare: Feeling at ease or uneasy with an activity (`comfort-adjective-ing-001`)
 - Compare: Deadjectival Noun in *-ness* (`deadjectival-ness-noun-001`)
 - Kinds of this: Deverbal Adjective in *-able* (`deverbal-able-adjective-001`)
 - Kinds of this: Adjective in *-ful* (`endowed-ful-001`)
+- Compare: Continuing change with *ever-growing* (`ever-continuing-001`)
+- Compare: Recent action in *fresh-cut* (`fresh-recent-participle-001`)
+- Compare: Inadequacy in *ill-prepared* (`ill-poorly-participle-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Kinds of this: Ordinal Adjective (`numerative-ordinal-adjective-001`)
 - Compare: Attributing a quality with *of interest* or *of use* (`of-abstract-property-001`)
+- Compare: Describing a person or thing with *a person of courage* (`of-quality-modifier-001`)
+- Compare: A physical feature in *blue-eyed* and *long-haired* (`possessive-feature-ed-001`)
 - Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
 - Kinds of this: Privative Adjective in *-less* (`privative-less-001`)
+- Compare: Speed in *quick-acting* (`quick-speed-ing-001`)
 - Compare: Resemblance with *-like* (`resemblance-like-adjective-001`)
 - Compare: Resistance with *-proof* (`resistance-proof-adjective-001`)
 - Compare: Special Fused-Head NP with *the* and an Adjective (`the-adjective-np-001`)

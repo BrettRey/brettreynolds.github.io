@@ -4,7 +4,7 @@
 - pattern: *Set*, *raise* or *lower* + *the bar*, optionally with an indication of the standard or its domain.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/standard-the-bar-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,8 @@ Setting the bar establishes a standard. Raising it makes the standard harder to 
 ## Related constructions
 
 - Compare: Accuracy with *on the mark* and *off the mark* (`accuracy-on-off-the-mark-001`)
+- Compare: Setting or passing a limit with *draw/cross the line* (`draw-cross-line-limit-001`)
+- Compare: High quality with *top of the line* (`top-of-line-quality-001`)
 
 ## Projection
 

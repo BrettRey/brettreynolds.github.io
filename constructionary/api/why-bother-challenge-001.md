@@ -4,7 +4,7 @@
 - pattern: *Why bother* alone, with a gerund-participial clause, or with *with* + NP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/why-bother-challenge-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ The speaker may invite a justification or imply that there is little point in pr
 
 ## Related constructions
 
+- Compare: Unwillingness with *can’t be bothered* (`cant-be-bothered-reluctance-001`)
+- Compare: Discounting a distinction with *What’s the difference?* (`whats-difference-dismissal-001`)
 - Compare: *What’s the good of X?* (`whats-good-of-001`): Both can cast doubt on a benefit. *Why bother?* brings the effort of acting into the assessment.
 - Compare: Deliberative *why not* with a Plain-Form Predicate (`why-not-proposal-001`): Compare *Why not wrap it?*, which can put wrapping forward for consideration.
 

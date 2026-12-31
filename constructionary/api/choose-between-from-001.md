@@ -4,7 +4,7 @@
 - pattern: *Choose* + PP headed by *between* with plural or coordinated alternatives, or by *from* with an expression identifying the source of the options.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/choose-between-from-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ With *between* the speaker can contrast distinct options. With *from* even a sin
 
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The two prepositions are associated with different ways of specifying the choice.
 - Compare: Selection with *of your choice* (`of-genitive-choice-001`): In *a dish of your choice*, the genitive identifies the chooser. The pool can remain implicit.
+- Compare: Competing pulls in *torn between* (`torn-between-choices-001`)
 
 ## Sources
 

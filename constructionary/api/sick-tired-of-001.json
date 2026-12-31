@@ -1,0 +1,144 @@
+{
+  "id": "sick-tired-of-001",
+  "name": "Running out of patience with <i>tired of</i> or <i>sick of</i>",
+  "pattern": "AdjP[<i>tired</i> / <i>sick</i> + PP[<i>of</i> + NP or gerund-participial clause]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/sick-tired-of-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/sick-tired-of-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/sick-tired-of-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/sick-tired-of-001/"
+  },
+  "entry": {
+    "id": "sick-tired-of-001",
+    "name": "Running out of patience with <i>tired of</i> or <i>sick of</i>",
+    "pattern": "AdjP[<i>tired</i> / <i>sick</i> + PP[<i>of</i> + NP or gerund-participial clause]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Someone has had enough of an experience, activity or recurring presence.",
+        "details": "Waiting can become unwelcome even for someone who has plenty of energy. Compare <i>tired from walking</i> for physical fatigue. With a personal object the source of irritation may be left implicit.",
+        "examples": [
+          {
+            "form": "Everyone seems [tired of waiting].",
+            "note": "A continuing activity has worn down patience.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/28/ArticleIP_1692.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "People are just [sick of the Clintons].",
+            "note": "A named family is the target of discontent.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3449.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’m tired of walking.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "fond-of-liking-001",
+        "relationship": "related-to",
+        "notes": "The same activity can attract liking or provoke impatience."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test whether a wish for a change fits better than a need for rest or medical care.",
+        "evidence": "A continuing activity has worn down patience. A named family is the target of discontent.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Time for a change?",
+      "summary": "You can be tired of walking even when your legs feel fine.",
+      "body": "Someone tired <i>of</i> walking might welcome a change of activity. Someone tired <i>from</i> walking might welcome a rest. In the second example the walk explains the physical tiredness.",
+      "examples": [
+        {
+          "text": "I’m tired of walking.",
+          "from": "entry"
+        },
+        {
+          "text": "I’m tired from walking.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can be tired of walking even when your legs feel fine.",
+      "explain": "Imagine an energetic child who would happily run but dislikes the long walk.",
+      "examples": [
+        {
+          "text": "I’m tired of walking.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’m tired from walking.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Offer a new game and a seat on a bench. Which reply would suit each complaint?"
+    },
+    "child": {
+      "hook": "Do you need a rest?",
+      "explain": "Maybe you have plenty of energy and just want to do something different.",
+      "examples": [
+        {
+          "text": "I’m tired of walking.",
+          "from": "entry"
+        }
+      ],
+      "play": "Say what you’re tired of doing and pick a new game."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Running out of patience with <i>tired of</i> or <i>sick of</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/sick-tired-of-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: Clause: Interrogative:XP[non-subject] + (Subject:XP +) Head:VP / Subject:XP[interrogative] + Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -34,6 +34,7 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 - See also: Exclamative Clause (`exclamative-clause-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - Compare: *God knows* with an Indeterminate Expression (`god-knows-indeterminate-001`)
+- Compare: Guessing *that* an answer is right or guessing *who*, *what* or *where* (`guess-answer-issue-001`)
 - Compare: Explanatory *how come* (`how-come-explanation-001`)
 - Compare: *How dare S VP!* (`how-dare-rebuke-001`)
 - Kinds of this: Incongruity *what is X doing Y?* (`incongruity-whats-doing-001`)

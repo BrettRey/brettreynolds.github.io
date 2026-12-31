@@ -4,7 +4,7 @@
 - pattern: prior turn + *what do you mean* + optional words picked up from the prior turn
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-do-you-mean-clarification-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ A listener can leave the source of difficulty implicit or repeat enough of it to
 
 ## Related constructions
 
+- Compare: Asking for clarification with *How do you mean?* (`how-mean-clarification-001`)
 - Compare: Requesting a repeat with *Pardon me?* or *I’m sorry?* (`pardon-repair-001`)
 - Compare: Conversational Repair with *What?* (`what-repair-001`): Simply repeating a missed expression can resolve *What?*. A question about the sense of the expression can survive repetition.
 - Compare: Follow-up *How so?* (`how-so-elaboration-001`): A request for grounds can concern a claim whose wording is already clear.

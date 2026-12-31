@@ -1,0 +1,164 @@
+{
+  "id": "brief-topic-alternation-001",
+  "name": "Briefing someone <i>on</i> or <i>about</i> something",
+  "pattern": "brief + addressee NP + on or about + topic NP",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/brief-topic-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/brief-topic-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/brief-topic-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/brief-topic-alternation-001/"
+  },
+  "entry": {
+    "id": "brief-topic-alternation-001",
+    "name": "Briefing someone <i>on</i> or <i>about</i> something",
+    "pattern": "brief + addressee NP + on or about + topic NP",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the people given an update and the subject they are brought up to date on.",
+        "details": "The object is the audience. Either preposition can introduce the issue. In <i>briefed reporters on Monday</i>, <i>on Monday</i> can instead locate the briefing in time.",
+        "examples": [
+          {
+            "form": "The Pentagon [briefed President Clinton about these plans]",
+            "note": "The plans supply the topic.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Tenet [briefed the President on the Cole investigation]",
+            "note": "The investigation is the subject of the briefing.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-6.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [briefed the crew on the storm].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo [briefed the crew about the storm].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "inform-topic-content-001",
+        "relationship": "related-to",
+        "notes": "The topic after about can leave the details of a message open."
+      },
+      {
+        "id": "prepositional-verb-frame-001",
+        "relationship": "related-to",
+        "notes": "The topic choices depend on the verb. They give no licence to use on everywhere that about occurs."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-brief",
+        "locator": "V n about n; V n on n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Switching <i>on</i> to <i>about</i> can keep the audience and topic constant. The same switch with a day of the week can change a time reading into a topic reading.",
+        "evidence": "COBUILD lists both frames. The OANC examples illustrate the topic use with different senders. The day contrast is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Brief the crew on the storm",
+      "summary": "You can brief a team on a subject or about it.",
+      "body": "The crew hears the update. The storm is what they hear about. If you hear <i>on Monday</i> instead, that might tell you when Jo spoke.",
+      "examples": [
+        {
+          "text": "Jo [briefed the crew on the storm].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [briefed the crew about the storm].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Names the people given an update and the subject they are brought up to date on.",
+      "explain": "Have learners answer <i>Who got the news?</i> and <i>What was it about?</i> with each version. Test a day in the same position.",
+      "examples": [
+        {
+          "text": "Jo [briefed the crew on the storm].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo [briefed the crew about the storm].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give the team a topic and a day. Add both after <i>briefed the crew</i> and find a wording that keeps their roles clear."
+    },
+    "child": {
+      "hook": "Who got the news?",
+      "explain": "Jo tells the crew about the storm. You can say <i>on the storm</i> or <i>about the storm</i> after <i>briefed the crew</i>.",
+      "examples": [
+        {
+          "text": "Jo [briefed the crew on the storm].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [briefed the crew about the storm].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend to give your team an update. Name the team and the topic."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Briefing someone <i>on</i> or <i>about</i> something.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/brief-topic-alternation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

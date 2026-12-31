@@ -4,7 +4,7 @@
 - pattern: VP[decide + (finite open interrogative clause or infinitival open interrogative clause)]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/decide-interrogative-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,11 @@ In *Jo decided where to sit* the natural reading has Jo sitting down. A finite q
 
 ## Related constructions
 
+- Compare: Rejecting an option, choosing an action and reaching a conclusion with *decide* (`decide-against-action-001`)
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`): The infinitival expresses the choice without a separate overt subject.
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): The finite embedded question allows its own subject and tense.
+- Compare: Guessing *that* an answer is right or guessing *who*, *what* or *where* (`guess-answer-issue-001`)
+- Compare: Showing someone *what you did* or *how to do it* (`show-question-instructions-001`)
 
 ## Sources
 

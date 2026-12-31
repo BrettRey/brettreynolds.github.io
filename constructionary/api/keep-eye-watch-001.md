@@ -4,7 +4,7 @@
 - pattern: VP[keep an eye + on + NP] or VP[keep an eye out + for + NP].
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/keep-eye-watch-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,12 @@ In *keep an eye on the gate*, the gate is an identified target to monitor. In *k
 
 ## Related constructions
 
+- Compare: Discernment with *have an eye for* (`have-eye-for-001`)
 - Compare: Light Verb with an Event Nominal (`light-verb-event-001`): Compare *take a look*. The noun here names a body part and the wording calls for continued attention or readiness.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The choice of *on* or *out for* matters to the interpretation of the target.
+- Compare: Vigilance with *keep one’s eyes open* or *keep one’s ears open* (`keep-eyes-open-001`)
+- Compare: Seeing firsthand with *lay/set eyes on* (`lay-set-eyes-on-001`)
+- Compare: Readiness with *on one’s guard* (`on-guard-vigilance-001`)
 
 ## Projection
 

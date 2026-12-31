@@ -1,0 +1,149 @@
+{
+  "id": "fresh-recent-participle-001",
+  "name": "Recent action in <i>fresh-cut</i>",
+  "pattern": "Adj[fresh + past participle]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/fresh-recent-participle-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/fresh-recent-participle-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/fresh-recent-participle-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/fresh-recent-participle-001/"
+  },
+  "entry": {
+    "id": "fresh-recent-participle-001",
+    "name": "Recent action in <i>fresh-cut</i>",
+    "pattern": "Adj[fresh + past participle]",
+    "type": "morphological",
+    "meanings": {
+      "1": {
+        "definition": "Describes something as having recently undergone the action named by the participle.",
+        "details": "A <i>fresh-cut flower</i> has recently been cut. The first part tells us when the cutting took place. Compare <i>hand-cut</i>, which tells us how it was done.",
+        "examples": [
+          {
+            "form": "[fresh-cut] flowers",
+            "note": "The cutting is recent.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhatToLosAngeles.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Fresh-squeezed] orange juice",
+            "note": "The juice has recently been squeezed.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL16_2.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We bought [fresh-cut] flowers.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "past-participle-compound-adjective-001",
+        "relationship": "related-to",
+        "notes": "The first element here concerns recency. A noun can instead specify a means or source."
+      },
+      {
+        "id": "adjective-001",
+        "relationship": "related-to",
+        "notes": "The resulting expression can describe a referent as a modifier in a nominal."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A paraphrase with <i>freshly</i> or <i>recently</i> can retain the time information.",
+        "evidence": "The examples concern cutting and squeezing. They leave open how far this extends beyond products offered for sale.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "When were the flowers cut?",
+      "summary": "The flowers were cut a short time ago.",
+      "body": "We learn roughly when someone cut them. We still have to guess who did the cutting.",
+      "examples": [
+        {
+          "text": "We bought [fresh-cut] flowers.",
+          "from": "entry"
+        },
+        {
+          "text": "We bought hand-cut flowers.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The flowers were cut a short time ago.",
+      "explain": "Ask which description could still fit flowers cut a month ago.",
+      "examples": [
+        {
+          "text": "We bought [fresh-cut] flowers.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We bought hand-cut flowers.",
+          "from": "constructed",
+          "note": "The second tells us how the flowers were cut."
+        }
+      ],
+      "activity": "Rewrite the first description with <i>freshly</i>."
+    },
+    "child": {
+      "hook": "Were the flowers cut long ago?",
+      "explain": "Someone cut them a little while ago.",
+      "examples": [
+        {
+          "text": "We bought [fresh-cut] flowers.",
+          "from": "entry"
+        }
+      ],
+      "play": "Tell a shopper about fresh-picked apples."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Recent action in <i>fresh-cut</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/fresh-recent-participle-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "call-person-by-name-001",
+  "name": "Forms of Address with <i>call X by name</i>",
+  "pattern": "VP[call + person NP + by-PP naming a form of address]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/call-person-by-name-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/call-person-by-name-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/call-person-by-name-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/call-person-by-name-001/"
+  },
+  "entry": {
+    "id": "call-person-by-name-001",
+    "name": "Forms of Address with <i>call X by name</i>",
+    "pattern": "VP[call + person NP + by-PP naming a form of address]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the kind of name used to address or refer to someone.",
+        "details": "In <i>Jo called Lee by his first name</i>, the description of the name can stand in for the actual words used. A genitive determiner can refer back to the person named.",
+        "examples": [
+          {
+            "form": "[call me by my first name].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/48/ArticleIP_8050.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[call my wife and me by our first names].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_21813.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [called the teacher by her first name].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo called the teacher Mia.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "known-as-alias-001",
+        "relationship": "related-to",
+        "notes": "A known-as expression supplies a name. A by-phrase here can specify a naming convention without supplying the name itself."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A change from a single addressee to a group can change the form of the genitive while leaving the choice of address constant.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Call someone by their first name",
+      "summary": "Identifies the kind of name used to address or refer to someone.",
+      "body": "The first sentence tells us how Jo speaks to the teacher. The second gives us the name Jo uses.",
+      "examples": [
+        {
+          "text": "Jo [called the teacher by her first name].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo called the teacher Mia.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies the kind of name used to address or refer to someone.",
+      "explain": "Ask which sentence gives the name itself. Compare <i>Call me by my first name</i> with <i>Call us by our first names</i>.",
+      "examples": [
+        {
+          "text": "Jo [called the teacher by her first name].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo called the teacher Mia.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give pairs a set of name cards. Have them request a form of address without saying the name aloud."
+    },
+    "child": {
+      "hook": "Can you guess the teacher’s name?",
+      "explain": "We know Jo uses the teacher’s first name. It could be Mia or it could be something else.",
+      "examples": [
+        {
+          "text": "Jo [called the teacher by her first name].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Invent a full name and a nickname for a puppet. Have it ask to be called by its nickname."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Forms of Address with <i>call X by name</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/call-person-by-name-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

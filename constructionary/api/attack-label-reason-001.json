@@ -1,0 +1,164 @@
+{
+  "id": "attack-label-reason-001",
+  "name": "Criticizing someone <i>as</i> something or <i>for</i> something",
+  "pattern": "attack + target NP + (as + characterization NP or for + grounds)",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/attack-label-reason-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/attack-label-reason-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/attack-label-reason-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/attack-label-reason-001/"
+  },
+  "entry": {
+    "id": "attack-label-reason-001",
+    "name": "Criticizing someone <i>as</i> something or <i>for</i> something",
+    "pattern": "attack + target NP + (as + characterization NP or for + grounds)",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports criticism by giving the label applied to its target or the reason given for the criticism.",
+        "details": "The label after <i>as</i> describes the target from the critic’s perspective. What follows <i>for</i> can be an action. A hostile description may also suggest a motive for the attack, so the distinction is clearest when one version names an act.",
+        "examples": [
+          {
+            "form": "[attacked him as an anti-Zionist]",
+            "note": "The description is attributed to the critics.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/42/ArticleIP_3143.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[attacked the government for adopting numerical targets for the recruitment of ethnic minorities]",
+            "note": "The criticism concerns a policy choice.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_21014.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The fans [attacked the coach as a poor planner].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The fans [attacked the coach for changing the team].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "regard-object-as-001",
+        "relationship": "related-to",
+        "notes": "The description applies to the object. Attack adds criticism."
+      },
+      {
+        "id": "label-as-alternation-001",
+        "relationship": "related-to",
+        "notes": "A label need not convey criticism on its own."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-attack",
+        "locator": "V n as n; V n for n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An action can supply the grounds after for. A label after as can classify the target without specifying an incident.",
+        "evidence": "COBUILD illustrates both uses of attack. The two OANC reports show a label and a policy choice. The paired contrast is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What did the fans object to?",
+      "summary": "A report of criticism can tell you what people call someone or why they object.",
+      "body": "The fans call the coach a poor planner in one account. In the other, you find out which decision upset them. Both accounts could concern the same complaint.",
+      "examples": [
+        {
+          "text": "The fans [attacked the coach as a poor planner].",
+          "from": "entry"
+        },
+        {
+          "text": "The fans [attacked the coach for changing the team].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reports criticism by giving the label applied to its target or the reason given for the criticism.",
+      "explain": "Establish the verbal criticism reading of <i>attack</i>. Ask which version gives a description of the coach and which names a decision.",
+      "examples": [
+        {
+          "text": "The fans [attacked the coach as a poor planner].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The fans [attacked the coach for changing the team].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Replace the label with a new one. Give a reason that might lead fans to use that label."
+    },
+    "child": {
+      "hook": "Why are the fans upset?",
+      "explain": "The fans use words to complain. One sentence tells you what they call the coach. The other tells you what the coach did.",
+      "examples": [
+        {
+          "text": "The fans [attacked the coach as a poor planner].",
+          "from": "entry"
+        },
+        {
+          "text": "The fans [attacked the coach for changing the team].",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a different complaint about a game. Start with what happened and try to give a fair description of it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Criticizing someone <i>as</i> something or <i>for</i> something.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/attack-label-reason-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

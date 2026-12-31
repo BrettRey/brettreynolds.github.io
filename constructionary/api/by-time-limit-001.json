@@ -1,0 +1,160 @@
+{
+  "id": "by-time-limit-001",
+  "name": "Setting a time limit with <i>by noon</i> or <i>by age four</i>",
+  "pattern": "Temporal <i>by</i> + NP naming a time, date or stage reached.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/by-time-limit-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/by-time-limit-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/by-time-limit-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/by-time-limit-001/"
+  },
+  "entry": {
+    "id": "by-time-limit-001",
+    "name": "Setting a time limit with <i>by noon</i> or <i>by age four</i>",
+    "pattern": "Temporal <i>by</i> + NP naming a time, date or stage reached.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Sets a point by which an event has happened or a state holds.",
+        "details": "A requirement can turn the point into a deadline. A report can instead describe what someone could already do at a particular age. Neither use fixes the exact moment of completion or onset. Context can matter for how much of a named day counts.",
+        "examples": [
+          {
+            "form": "must sign [by Friday].",
+            "note": "The signing has a deadline.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/6/Article247_759.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "could recite her ABCs and count from 1 to 20 [by age 2 1/2].",
+            "note": "The ability is already present at this age.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/non-fiction/OUP/Berk/ch1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Replies due [by noon ET Thursday].",
+            "note": "A clock time makes the limit more precise.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_32198.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Please collect the parcel [by noon].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "by-the-time-boundary-001",
+        "relationship": "related-to",
+        "notes": "A clause can identify the boundary through another event."
+      },
+      {
+        "id": "until-time-boundary-001",
+        "relationship": "related-to",
+        "notes": "Waiting until noon extends over time. Arriving by noon can happen well before then."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A completion at eleven can satisfy a noon deadline even when nothing happens at noon.",
+        "evidence": "The examples combine limits with an obligation, an attained ability and a due time. They leave conventions about dates open.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "How late can it be?",
+      "summary": "The time after <i>by</i> sets a limit. You can finish early.",
+      "body": "At eleven Jo may already be at home with the parcel. A promise to wait until noon gives Jo a reason to stay.",
+      "examples": [
+        {
+          "text": "Please collect the parcel [by noon].",
+          "from": "constructed"
+        },
+        {
+          "text": "Please wait [until noon].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The time after <i>by</i> sets a limit. You can finish early.",
+      "explain": "Mark eleven and twelve on a clock. Compare leaving at eleven after collection with leaving at eleven while still waiting.",
+      "examples": [
+        {
+          "text": "Please collect the parcel [by noon].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Please wait [until noon].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give an earlier time that works for the collection."
+    },
+    "child": {
+      "hook": "Can I come at eleven?",
+      "explain": "Yes. Eleven is early enough to collect the parcel.",
+      "examples": [
+        {
+          "text": "Please collect the parcel [by noon].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Show another time that would work on a clock."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Setting a time limit with <i>by noon</i> or <i>by age four</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/by-time-limit-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: VP[Head:regard, view or see + Od:NPᵢ + PP[as + predicative expression describing NPᵢ]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/regard-object-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,8 @@ In *They saw the delay as a chance to rest*, the subject supplies the perspectiv
 
 ## Related constructions
 
+- Compare: Criticizing someone *as* something or *for* something (`attack-label-reason-001`)
+- Compare: What counts and who counts it that way (`count-as-alternation-001`)
 - Compare: Giving something a label with or without *as* (`label-as-alternation-001`)
 - Compare: A presented identity with *pose* or *masquerade as* (`masquerade-as-identity-001`)
 - Compare: Taking responsibility with *think it my duty to* or *see it as my job to* (`object-it-duty-to-001`)
@@ -27,6 +29,7 @@ In *They saw the delay as a chance to rest*, the subject supplies the perspectiv
 - Compare: Tactical appeal with *play the X card* (`play-the-card-strategy-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`): Compare *considered the program a success*, with a direct predicative NP.
 - Compare: Impressions with *X strikes Y as Z* (`strike-experiencer-as-001`): In *The delay struck us as a good thing* the subject is the target of the assessment.
+- Compare: Initial roles with *begin as* and *begin life as* (`starting-identity-life-001`)
 
 ## Projection
 

@@ -4,7 +4,7 @@
 - pattern: Predicative *out of* + expression naming a resource, with *be* or *run*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/out-of-supply-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ With *be* the subject lacks a usable supply. With *run* the focus shifts to the 
 ## Related constructions
 
 - Compare: Missing condition with *for lack of* or *for want of* (`for-lack-of-cause-001`)
+- Compare: Excluding a possibility with *out of the question* or a contender with *out of the running* (`out-of-exclusion-001`)
 - Compare: Motive with *out of curiosity* or *out of fear* (`out-of-motive-001`)
 - Compare: Source Locative-Complement Construction (`source-complement-001`): With a source of motion the subject leaves a place. Running out of ideas requires no movement.
 

@@ -4,7 +4,7 @@
 - pattern: Adj[noun + gerund-participle], as in *thought-provoking*
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/gerund-participle-compound-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ In a *thought-provoking question*, the question provokes thought. In a *winter-f
 
 ## Related constructions
 
+- Compare: Judging by appearance with *tired-looking* (`appearance-looking-001`)
+- Compare: Continuing change with *ever-growing* (`ever-continuing-001`)
 - Compare: Deverbal Synthetic Noun Compound (`synthetic-noun-compound-001`): Compare *a cost-cutting plan* with the noun *cost-cutter*.
 - Compare: Progressive *-ing* (`progressive-ing-001`): A winter-flowering shrub can be dormant now. The form alone need not signal an ongoing event.
 - Compare: Compound Adjective with a Noun and a Passive Past Participle (`past-participle-compound-adjective-001`): Compare a *cost-cutting* proposal and a *taxpayer-funded* proposal.

@@ -1,0 +1,145 @@
+{
+  "id": "confer-status-on-001",
+  "name": "Granting Status with <i>confer</i> or <i>bestow X on Y</i>",
+  "pattern": "VP[confer or bestow + honour, status or power NP + on-PP identifying recipient]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/confer-status-on-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/confer-status-on-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/confer-status-on-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/confer-status-on-001/"
+  },
+  "entry": {
+    "id": "confer-status-on-001",
+    "name": "Granting Status with <i>confer</i> or <i>bestow X on Y</i>",
+    "pattern": "VP[confer or bestow + honour, status or power NP + on-PP identifying recipient]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies an honour, power or status and the party receiving it.",
+        "details": "The object is what is granted. The recipient follows <i>on</i>. In <i>The charter conferred new powers on the council</i>, the subject can name the instrument that authorizes the grant.",
+        "examples": [
+          {
+            "form": "it [bestows new emergency powers on the Indonesian military]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3673.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[confer a knighthood on the chairman of the peace talks]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1734.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The charter [conferred new powers on the council].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The council used its new powers.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "impose-burden-on-001",
+        "relationship": "related-to",
+        "notes": "An authority can confer powers on a council and impose restrictions on the same council."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The subject can be an authority or a document. Describing a grant of power leaves open whether the power is exercised.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Confer a power on someone",
+      "summary": "Identifies an honour, power or status and the party receiving it.",
+      "body": "The charter gives the council the right to act. It might be years before anyone uses that right.",
+      "examples": [
+        {
+          "text": "The charter [conferred new powers on the council].",
+          "from": "constructed"
+        },
+        {
+          "text": "The council used its new powers.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies an honour, power or status and the party receiving it.",
+      "explain": "Identify the authority, grant and recipient. Ask which sentence reports an action taken under the new authority.",
+      "examples": [
+        {
+          "text": "The charter [conferred new powers on the council].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The council used its new powers.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Design a club charter. Decide what powers it confers on the captain and what limits it imposes."
+    },
+    "child": {
+      "hook": "Can the council act now?",
+      "explain": "It has new powers. It might decide to wait before using them.",
+      "examples": [
+        {
+          "text": "The charter [conferred new powers on the council].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Imagine your class has a council. What power would you give it?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Granting Status with <i>confer</i> or <i>bestow X on Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/confer-status-on-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

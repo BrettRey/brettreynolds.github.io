@@ -4,7 +4,7 @@
 - pattern: PP[in case + finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-case-contingency-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Supplies the possibility against which the main action is a precaution.
 
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
+- Compare: Threatened penalty with *on/under pain of* (`on-pain-of-penalty-001`)
 - Compare: Naming a risk with *a precaution against* (`precaution-against-risk-001`)
 
 ## Sources

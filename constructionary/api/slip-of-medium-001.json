@@ -1,0 +1,148 @@
+{
+  "id": "slip-of-medium-001",
+  "name": "Unintended errors with <i>slip of the tongue</i> or <i>slip of the pen</i>",
+  "pattern": "NP[(determiner) + slip(s) of the tongue / pen]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/slip-of-medium-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/slip-of-medium-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/slip-of-medium-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/slip-of-medium-001/"
+  },
+  "entry": {
+    "id": "slip-of-medium-001",
+    "name": "Unintended errors with <i>slip of the tongue</i> or <i>slip of the pen</i>",
+    "pattern": "NP[(determiner) + slip(s) of the tongue / pen]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Attributes a mistake to a momentary lapse in speaking or writing.",
+        "details": "The noun after the definite article identifies a means of expression. The number of errors is marked on <i>slip</i>. Calling something a slip can contest a claim that the wording was deliberate.",
+        "examples": [
+          {
+            "form": "such a [slip of the pen]",
+            "note": "The pen stands for writing.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL18_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[slips of the tongue] that made him famous",
+            "note": "Several errors share a singular tongue.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL18_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Calling June July was [a slip of the tongue].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Writing July was [a slip of the pen].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "activity-weak-definite-001",
+        "relationship": "related-to",
+        "notes": "The expression points to an activity without identifying a particular instrument."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Several new errors in a written report can be described with plural <i>slips</i> and singular <i>pen</i>.",
+        "evidence": "The pen stands for writing. Several errors share a singular tongue.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Was the mistake spoken or written?",
+      "summary": "The last word gives away how the mistake happened.",
+      "body": "The speaker meant to say June and said July instead. The writer put July on the page by mistake. We don’t know which month the writer meant.",
+      "examples": [
+        {
+          "text": "Calling June July was [a slip of the tongue].",
+          "from": "entry"
+        },
+        {
+          "text": "Writing July was [a slip of the pen].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Attributes a mistake to a momentary lapse in speaking or writing.",
+      "explain": "The speaker meant to say June and said July instead. The writer put July on the page by mistake. We don’t know which month the writer meant.",
+      "examples": [
+        {
+          "text": "Calling June July was [a slip of the tongue].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Writing July was [a slip of the pen].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Say the wrong day by mistake. Now write it. Name each slip."
+    },
+    "child": {
+      "hook": "Was the mistake spoken or written?",
+      "explain": "I meant to say June, but July came out.",
+      "examples": [
+        {
+          "text": "Calling June July was [a slip of the tongue].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pretend you meant to say Monday but said Tuesday. Tell a friend you had a slip of the tongue."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Unintended errors with <i>slip of the tongue</i> or <i>slip of the pen</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/slip-of-medium-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

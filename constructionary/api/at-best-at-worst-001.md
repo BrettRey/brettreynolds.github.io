@@ -4,7 +4,7 @@
 - pattern: *at best* or *at worst* qualifying a description, assessment or predicted outcome.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/at-best-at-worst-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ The most favourable assessment can be faint praise or outright criticism, as in 
 - Compare: Scalar Superlative with a Comparison Set (`superlative-grade-001`): The range here consists of assessments or possible outcomes.
 - Compare: A personal or local extreme with *at one’s best* and *at one’s worst* (`at-genitive-best-001`): A genitive can shift the comparison to states of a particular person or thing.
 - Compare: Time limits with *at the earliest* or *at the latest* (`at-the-time-limit-001`)
+- Compare: Direction of change with *for the better* or *for the worse* (`for-better-worse-change-001`)
 
 ## Projection
 

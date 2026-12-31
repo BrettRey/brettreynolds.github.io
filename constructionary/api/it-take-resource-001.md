@@ -4,7 +4,7 @@
 - pattern: Introductory *it* + finite *take* or *require* + NP naming a personal quality or ability + *to*-infinitival clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-take-resource-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The NP can set a high or low threshold. *It took real skill to spot the forgery*
 
 ## Related constructions
 
+- Compare: Pricing an action with *it costs someone X to* (`it-cost-amount-to-001`)
 - Compare: Time required with *it takes X time to do Y* (`it-take-duration-001`): In *It takes an hour to climb*, the NP measures the time needed for the climb.
 - Compare: Subject Extraposition (`subject-extraposition-001`): Compare the order of constituents in *It is hard to climb* and *To climb takes nerve*.
 

@@ -1,0 +1,152 @@
+{
+  "id": "worried-whether-001",
+  "name": "An unsettling open question with <i>worried whether</i>",
+  "pattern": "AdjP[<i>worried</i> + finite <i>whether</i> interrogative clause]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/worried-whether-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/worried-whether-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/worried-whether-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/worried-whether-001/"
+  },
+  "entry": {
+    "id": "worried-whether-001",
+    "name": "An unsettling open question with <i>worried whether</i>",
+    "pattern": "AdjP[<i>worried</i> + finite <i>whether</i> interrogative clause]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The prospect of an unwelcome answer makes an unresolved question a source of anxiety.",
+        "details": "The feared answer can be negative even when the clause is positive. <i>Worried whether she is safe</i> can express fear that she is unsafe. Both tokens occur inside larger utterances and give little basis for a register claim.",
+        "examples": [
+          {
+            "form": "you're [worried whether he will figure out how the Republicans can occupy the center of American politics]?",
+            "note": "The inner question concerns future success.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/9/Article247_3269.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I'm [worried whether you are fine or not]",
+            "note": "The alternative is spelled out in personal correspondence.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL15_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’m worried whether the cat got home.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "uncertainty-adjective-question-001",
+        "relationship": "related-to",
+        "notes": "Uncertainty alone need involve no distress."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test whether both possible answers remain live. Allow for speaker preference for an intervening <i>about</i>.",
+        "evidence": "The inner question concerns future success. The alternative is spelled out in personal correspondence.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f1-afraid",
+        "locator": "ADJ wh / The 'afraid' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Which answer are you hoping for?",
+      "summary": "A positive question can hide a fear that the answer is no.",
+      "body": "The first speaker hopes the cat got home. The second could simply be missing a piece of information.",
+      "examples": [
+        {
+          "text": "I’m worried whether the cat got home.",
+          "from": "entry"
+        },
+        {
+          "text": "I’m unsure whether the cat got home.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A positive question can hide a fear that the answer is no.",
+      "explain": "Hold the question fixed. Ask which adjective supplies the anxiety.",
+      "examples": [
+        {
+          "text": "I’m worried whether the cat got home.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’m unsure whether the cat got home.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Supply a reassuring reply and explain which possibility it rules out."
+    },
+    "child": {
+      "hook": "Is the cat home yet?",
+      "explain": "You hope the answer is yes and feel uneasy while you wait.",
+      "examples": [
+        {
+          "text": "I’m worried whether the cat got home.",
+          "from": "entry"
+        }
+      ],
+      "play": "Give the worried speaker some good news."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"An unsettling open question with <i>worried whether</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/worried-whether-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

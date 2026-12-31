@@ -4,7 +4,7 @@
 - pattern: the + singular nominal X + to end all + plural of X
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-end-all-superlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The infinitival repeats the nominal class. A literal purpose reading is availabl
 
 ## Related constructions
 
+- Compare: An outstanding example with *the trial of the century* (`of-century-prominence-001`)
 - Compare: Scalar Superlative with a Comparison Set (`superlative-grade-001`): Both can select an extreme member from a class. This frame uses a recurring infinitival and noun repetition.
 
 ## Sources

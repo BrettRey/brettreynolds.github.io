@@ -4,7 +4,7 @@
 - pattern: Possibility modal + optional *very* + *well* + plain-form VP in a judgement of likelihood.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/modal-well-possibility-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The speaker can make a substantial concession while stopping short of commitment
 
 ## Related constructions
 
+- Compare: An unlikely prospect with *not in the cards* (`in-the-cards-prospect-001`)
 - Compare: *May or might as well VP* (`modal-as-well-001`): Adding *as* in *might as well leave* can turn an assessment into a practical suggestion.
 - Compare: Central Modal with a Plain-Form Complement (`modal-plain-complement-001`): The verb after the modifier has the plain form.
 

@@ -4,7 +4,7 @@
 - pattern: NP[Det:absent + Nom[Head:singular count role noun]], in a licensed role slot
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-role-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -63,6 +63,7 @@ A following relational dependent can specify whom the role is held in relation t
 - Compare: *every inch* with a Nominal Predicative (`every-inch-predicative-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 - Compare: Status following a title in *president-elect* and *professor emeritus* (`posthead-role-status-001`)
+- Compare: Initiative with *take the lead in doing X* (`take-lead-initiative-001`)
 
 ## Sources
 

@@ -1,0 +1,152 @@
+{
+  "id": "effective-against-threat-001",
+  "name": "Testing a defence with <i>effective against</i>",
+  "pattern": "AdjP[<i>effective</i> + PP[<i>against</i> + NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/effective-against-threat-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/effective-against-threat-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/effective-against-threat-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/effective-against-threat-001/"
+  },
+  "entry": {
+    "id": "effective-against-threat-001",
+    "name": "Testing a defence with <i>effective against</i>",
+    "pattern": "AdjP[<i>effective</i> + PP[<i>against</i> + NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Effectiveness is assessed in relation to a particular threat or problem.",
+        "details": "A method can work well against one target and poorly against another. Compare <i>effective at blocking light</i>, which identifies the task performed.",
+        "examples": [
+          {
+            "form": "This response, however, is rarely [effective against the disease].",
+            "note": "A disease supplies the problem.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/plos/pmed.0010050.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "He thought his air defense would be [effective against our aircraft].",
+            "note": "An opposing force supplies the threat.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_26422.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The coat is effective against rain.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "contrast-against-background-001",
+        "relationship": "related-to",
+        "notes": "A threat can be resisted. A visual background supplies a reference field."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Try varying the threat while keeping the method fixed. Successful prevention and counteraction may both qualify.",
+        "evidence": "A disease supplies the problem. An opposing force supplies the threat.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f2-effective",
+        "locator": "ADJ against n / The 'effective' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "What does it keep out?",
+      "summary": "A defence can work against a particular problem.",
+      "body": "The rain and the wind can put the same coat to different tests. The first sentence tells you which test the coat passes.",
+      "examples": [
+        {
+          "text": "The coat is effective against rain.",
+          "from": "entry"
+        },
+        {
+          "text": "The coat is effective at keeping me dry.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A defence can work against a particular problem.",
+      "explain": "Ask what the coat resists and what it achieves. Compare a threat with a task.",
+      "examples": [
+        {
+          "text": "The coat is effective against rain.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The coat is effective at keeping me dry.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Invent a shelter that handles rain well and wind badly. Describe it twice."
+    },
+    "child": {
+      "hook": "Will the coat work?",
+      "explain": "The coat helps when rain falls. We still need to ask about wind.",
+      "examples": [
+        {
+          "text": "The coat is effective against rain.",
+          "from": "entry"
+        }
+      ],
+      "play": "Design a hat and say what it works against."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Testing a defence with <i>effective against</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/effective-against-threat-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

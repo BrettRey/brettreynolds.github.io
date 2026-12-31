@@ -4,7 +4,7 @@
 - pattern: Predicative *of* + abstract NP headed by a noun such as *interest*, *importance*, *help* or *use*, optionally with a *to* phrase.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/of-abstract-property-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ The noun phrase can express degree in *of great interest* and *of little use*. A
 
 - Compare: Adjective (`adjective-001`): *Of great interest* and *very interesting* can both serve as predicative complements. Their internal modifiers differ.
 - Compare: Dimension of assessment with *in terms of* (`in-terms-of-dimension-001`): Naming the criterion in *in terms of usefulness* still leaves open the verdict that *of little use* expresses.
+- Compare: Describing a person or thing with *a person of courage* (`of-quality-modifier-001`)
 
 ## Sources
 

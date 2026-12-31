@@ -4,7 +4,7 @@
 - pattern: AdjP[Head:Adj of competence + Comp:PP[*at* + NP or gerund-participial clause]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/good-at-skill-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ An NP can name a field such as chess or a task such as penalty shots. A clause c
 
 - Compare: Feeling at ease or uneasy with an activity (`comfort-adjective-ing-001`): *Comfortable teaching chess* can report ease without assessing skill. The activity follows *comfortable* directly.
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): A predicative adjective phrase can ascribe competence to the subject.
+- Compare: A knack for handling things in *good with* (`good-with-skill-001`)
 
 ## Sources
 

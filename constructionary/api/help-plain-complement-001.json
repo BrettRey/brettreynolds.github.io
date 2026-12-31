@@ -1,0 +1,146 @@
+{
+  "id": "help-plain-complement-001",
+  "name": "Contributing to an outcome with <i>help</i> + plain form",
+  "pattern": "<i>help</i> immediately followed by a plain-form VP, without an intervening object.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/help-plain-complement-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/help-plain-complement-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/help-plain-complement-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/help-plain-complement-001/"
+  },
+  "entry": {
+    "id": "help-plain-complement-001",
+    "name": "Contributing to an outcome with <i>help</i> + plain form",
+    "pattern": "<i>help</i> immediately followed by a plain-form VP, without an intervening object.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents the subject as contributing to the activity or outcome expressed by the following verb.",
+        "details": "In <i>The map helped explain the route</i>, the map makes an explanation easier. The map need not act deliberately. Compare <i>Jo helped draw the map</i>, where Jo can be an active participant. Past time is marked on <i>helped</i> in both examples.",
+        "examples": [
+          {
+            "form": "that [helps explain why OPEC continues to struggle]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2632.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "he [helped build it].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/27/ArticleIP_1557.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "go-come-bare-verb-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>go see</i>. In <i>helped explain</i> the first verb can carry past tense while the second stays plain."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s0-v-inf",
+        "locator": "V inf pattern table",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The table gives the broader frame. The interpretation proposed here concerns a narrower use."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A form such as <i>helps</i> or <i>helped</i> can precede the same plain form. A deliberate helper is optional in the interpretation.",
+        "evidence": "The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The map helped explain the route",
+      "summary": "Something useful can help even when it can’t act on purpose.",
+      "body": "The map made the route easier to explain. Jo could actually hold a pencil and draw. Both the map and Jo can help.",
+      "examples": [
+        {
+          "text": "The map [helped explain the route].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo helped draw the map.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Something useful can help even when it can’t act on purpose.",
+      "explain": "Try <i>helps explain</i> and <i>helped explain</i>. Which verb changes and which stays in the plain form?",
+      "examples": [
+        {
+          "text": "The map [helped explain the route].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo helped draw the map.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Find an object in the classroom. Make a sentence about what it helps you do without naming yourself, as in <i>The diagram helps explain the puzzle</i>."
+    },
+    "child": {
+      "hook": "Can a map help you?",
+      "explain": "The map made the route easier to explain. Jo could actually hold a pencil and draw. Both the map and Jo can help.",
+      "examples": [
+        {
+          "text": "The map [helped explain the route].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Name a thing that helped solve a puzzle. Then name a person who helped solve it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Contributing to an outcome with <i>help</i> + plain form.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/help-plain-complement-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

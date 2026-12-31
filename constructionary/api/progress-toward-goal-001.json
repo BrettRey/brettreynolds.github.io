@@ -1,0 +1,142 @@
+{
+  "id": "progress-toward-goal-001",
+  "name": "<i>Progress toward a goal</i>",
+  "pattern": "Nom[progress or step + PP[toward or towards + NP or gerund-participial clause]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/progress-toward-goal-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/progress-toward-goal-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/progress-toward-goal-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/progress-toward-goal-001/"
+  },
+  "entry": {
+    "id": "progress-toward-goal-001",
+    "name": "<i>Progress toward a goal</i>",
+    "pattern": "Nom[progress or step + PP[toward or towards + NP or gerund-participial clause]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the outcome someone is approaching without asserting that it has been reached.",
+        "details": "In <i>a step toward finishing the book</i>, finishing is the goal. The step itself could be as small as drawing up a plan. Compare an attitude towards the book, which need not involve movement toward any goal.",
+        "examples": [
+          {
+            "form": "tentative [steps toward invading the local residential-telephone market].",
+            "note": "The projected outcome is entry into a market.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1065.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "their [progress toward getting on the state ballots].",
+            "note": "A prospective achievement is named.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/14/Article247_3701.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "attitude-toward-target-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Adding <i>but we never finished</i> after <i>we made progress toward finishing</i> leaves a coherent report.",
+        "evidence": "The examples contain activity clauses. The goal NP and the explicit denial of success are constructed extensions.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Progress toward a goal",
+      "summary": "You can get closer to a goal and still have work left.",
+      "body": "Making progress on a story might mean writing another page. Finishing it means you reached the end.",
+      "examples": [
+        {
+          "text": "We made [progress toward finishing the story].",
+          "from": "constructed"
+        },
+        {
+          "text": "We finished the story.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "You can get closer to a goal and still have work left.",
+      "explain": "Compare the first statement with the direct assertion of completion. Ask which one allows a further chapter to remain unfinished.",
+      "examples": [
+        {
+          "text": "We made [progress toward finishing the story].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We finished the story.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "List steps toward a class goal. Tick the steps completed so far and report progress."
+    },
+    "child": {
+      "hook": "Did we finish the story?",
+      "explain": "We wrote more of it. There might still be another page to write.",
+      "examples": [
+        {
+          "text": "We made [progress toward finishing the story].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a path to a goal. Mark a step toward it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>Progress toward a goal</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/progress-toward-goal-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

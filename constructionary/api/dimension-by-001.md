@@ -4,7 +4,7 @@
 - pattern: DP[Head:D (cardinal) + Mod:PP[Head:P by or × + Comp:DP (cardinal)]] (+ unit noun), as predicative, measure phrase, or attributive modifier
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/dimension-by-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -26,6 +26,7 @@ Each cardinal measures one side, and a single unit noun can cover all of them, a
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Compare: Naming a dimension with *in length* or *in diameter* (`in-dimension-measure-001`)
+- Compare: Area and side length in *square feet* and *feet square* (`square-area-side-length-001`)
 
 ## Sources
 

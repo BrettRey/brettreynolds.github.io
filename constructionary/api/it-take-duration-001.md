@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:dummy it + take + (NP identifying the participant) + duration NP + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/it-take-duration-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In *It took us an hour to get home*, *us* supplies the travellers. Compare *It t
 
 ## Related constructions
 
+- Compare: Pricing an action with *it costs someone X to* (`it-cost-amount-to-001`)
 - Compare: Subject Extraposition (`subject-extraposition-001`): Compare *Getting home took us an hour*. The task can occupy subject position.
 - Compare: Time allocation with *spend* + time + *-ing* (`spend-time-ing-001`): Time spent working on a task can fall short of the time it takes to finish.
 - Compare: Naming a quality a task calls for with *it takes courage to* (`it-take-resource-001`)

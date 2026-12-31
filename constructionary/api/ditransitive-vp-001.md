@@ -4,7 +4,7 @@
 - pattern: Head:V + Oi:NP + Od:NP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/ditransitive-vp-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -45,11 +45,14 @@ These participants are still indirect objects on syntactic evidence. CGEL includ
 ## Related constructions
 
 - Compare: Buying someone a present or buying a present *for* someone (`buy-benefactive-alternation-001`)
+- Compare: Opponent and Score after *beat* or *defeat* (`defeat-opponent-score-001`)
 - A kind of: Verb Phrase (`vp-001`): Ditransitive complementation is a specialization of VP structure
 - Contains: Noun Phrase (`np-001`): The two object slots are normally realized by NPs
 - See also: Caused-Motion Construction (`caused-motion-001`): Caused motion has one Od plus a locative PP complement and is therefore monotransitive, not ditransitive
 - Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`)
 - Kinds of this: Directed action with *give someone a look* or *a call* (`give-event-ditransitive-001`)
+- Compare: Commitment with *give*, *keep* and *break one’s word* (`give-keep-word-001`)
+- Compare: Contradiction with *give the lie to* (`give-lie-to-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)
 - See also: Object-Oriented Resultative Construction (`object-resultative-001`)
 - Compare: Personal dative with *me*, *her* and other pronouns (`personal-dative-001`)

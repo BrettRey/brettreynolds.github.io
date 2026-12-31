@@ -4,7 +4,7 @@
 - pattern: content clause[(that) + Subject + plain-form V]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subjunctive-mandative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Presents the content of a requirement, recommendation, or request.
 ## Related constructions
 
 - Alternates with: Mandative *should* (`mandative-should-001`)
+- Compare: Ordering someone *to* act or ordering *that* something be done (`order-actor-outcome-001`)
 - Interacts with: Secondary Verbal Negation (`secondary-verbal-negation-001`)
 - A kind of: Declarative Content Clause (`declarative-content-clause-001`)
 - Compare: Mandative *should* (`mandative-should-001`)

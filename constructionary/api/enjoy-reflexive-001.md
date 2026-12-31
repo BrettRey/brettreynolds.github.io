@@ -4,7 +4,7 @@
 - pattern: *enjoy* + a reflexive pronoun referring to the subject.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/enjoy-reflexive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The reflexive varies with the subject. In *We enjoyed ourselves at the concert* 
 
 ## Related constructions
 
+- Compare: Meeting a standard with *behave yourself* (`behave-reflexive-001`)
 - Compare: Direct-Object Reflexive Anaphor (`np-pron-reflexive-001`): The choice of pronoun tracks the participant having the experience.
 
 ## Sources

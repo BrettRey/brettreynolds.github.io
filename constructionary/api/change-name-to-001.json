@@ -1,0 +1,146 @@
+{
+  "id": "change-name-to-001",
+  "name": "Renaming with <i>change a name to X</i>",
+  "pattern": "VP[change + NP headed by name + to-PP specifying new name]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/change-name-to-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/change-name-to-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/change-name-to-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/change-name-to-001/"
+  },
+  "entry": {
+    "id": "change-name-to-001",
+    "name": "Renaming with <i>change a name to X</i>",
+    "pattern": "VP[change + NP headed by name + to-PP specifying new name]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the new name adopted by a person or organization.",
+        "details": "In <i>Jo changed the club’s name to Sunrise</i>, the club is the bearer of the new name. Jo can bring about the change without taking that name personally. The old name can remain unstated.",
+        "examples": [
+          {
+            "form": "He [changed his name to Jomo] in 1938.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/fiction/eggan/TheStory.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[changing its name to AirTran].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/26/ArticleIP_1448.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [changed the club’s name to Sunrise].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo changed her own name to Sunny.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "known-as-alias-001",
+        "relationship": "related-to",
+        "notes": "Being known by another name need not involve an act of renaming."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The named party can be identified inside the object NP even when a different person initiates the change.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Change a name to something new",
+      "summary": "Identifies the new name adopted by a person or organization.",
+      "body": "Look for the club’s new name after <i>to</i>. If you want to find out its old name, you need another clue.",
+      "examples": [
+        {
+          "text": "Jo [changed the club’s name to Sunrise].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo changed her own name to Sunny.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies the new name adopted by a person or organization.",
+      "explain": "Identify who makes each change and who bears the new name. Compare the two possessors.",
+      "examples": [
+        {
+          "text": "Jo [changed the club’s name to Sunrise].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo changed her own name to Sunny.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give one pupil the job of changing a team’s name. Ask the others who made the change and what the team is called now."
+    },
+    "child": {
+      "hook": "Who is called Sunrise now?",
+      "explain": "Jo made Sunrise the new name of the club. Jo is still Jo.",
+      "examples": [
+        {
+          "text": "Jo [changed the club’s name to Sunrise].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Name a toy club. Ask a friend to change the club’s name to something funny."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Renaming with <i>change a name to X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/change-name-to-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

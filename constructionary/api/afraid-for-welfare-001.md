@@ -4,7 +4,7 @@
 - pattern: AdjP[adjective of anxiety + PP[*for* + NP naming a person, thing or interest at risk]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/afraid-for-welfare-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The feared outcome can remain implicit. The object of concern can be a person or
 ## Related constructions
 
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): The whole adjective phrase attributes a state to the person who worries. The person at risk can be someone else.
+- Compare: The source of fear in *afraid of* (`afraid-of-source-001`)
 
 ## Sources
 

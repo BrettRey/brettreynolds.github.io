@@ -1,0 +1,177 @@
+{
+  "id": "convert-result-alternation-001",
+  "name": "Converting something <i>to</i> or <i>into</i> a new use",
+  "pattern": "convert + object NP + to or into + NP naming the resulting type, also in the passive",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/convert-result-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/convert-result-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/convert-result-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/convert-result-alternation-001/"
+  },
+  "entry": {
+    "id": "convert-result-alternation-001",
+    "name": "Converting something <i>to</i> or <i>into</i> a new use",
+    "pattern": "convert + object NP + to or into + NP naming the resulting type, also in the passive",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies what an existing thing becomes when its use or form changes.",
+        "details": "A hotel can become a school. In the active, the old building is object. In the passive, it can be subject. Compare <i>sent the plans to a school</i>, where a school can receive the plans without anything changing into a school.",
+        "examples": [
+          {
+            "form": "it was [converted to a museum]",
+            "note": "The building takes on a new use.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToIstanbul.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "home [converted into a museum]",
+            "note": "The museum is what the home became.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToMadeira.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[converted rubles into dollars]",
+            "note": "An active example from currency exchange. The extent of the parallel with changing a building’s use is open.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/31/ArticleIP_1938.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "They [converted the mill to a museum].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "They [converted the mill into a museum].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "transformation-into-alternation-001",
+        "relationship": "related-to",
+        "notes": "The result after into can name a new type. Whether the verb can also occur intransitively is a different question."
+      },
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to",
+        "notes": "A physical destination can already exist independently. In the conversion example the result describes the old building in its new use."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-convert",
+        "locator": "V n into n; V n to n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a building and a new use, switching between to and into can preserve which entity changes and what it becomes.",
+        "evidence": "The two museum descriptions attest both prepositions in passive uses. COBUILD lists convert with both. The active building comparison is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What became a museum?",
+      "summary": "You can describe a change of use with <i>to</i> or <i>into</i>.",
+      "body": "The old mill has a new use. Both <i>to a museum</i> and <i>into a museum</i> tell you what the building became.",
+      "examples": [
+        {
+          "text": "They [converted the mill to a museum].",
+          "from": "entry"
+        },
+        {
+          "text": "They [converted the mill into a museum].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies what an existing thing becomes when its use or form changes.",
+      "explain": "Ask students to identify the building before and after the work. Change to <i>The mill was converted into a museum</i> and identify the same building again.",
+      "examples": [
+        {
+          "text": "They [converted the mill to a museum].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "They [converted the mill into a museum].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Draw a street before and after a renovation. Describe a change with each preposition, then give directions to the new building."
+    },
+    "child": {
+      "hook": "What did the mill become?",
+      "explain": "The old mill is now a museum. Both sentences tell you what changed.",
+      "examples": [
+        {
+          "text": "They [converted the mill to a museum].",
+          "from": "entry"
+        },
+        {
+          "text": "They [converted the mill into a museum].",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw a building and give it a new job. Try telling the story with <i>to</i> and with <i>into</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Converting something <i>to</i> or <i>into</i> a new use.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/convert-result-alternation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -4,7 +4,7 @@
 - pattern: NPᵢ + change or turn + into + result NP, alternating with causer + same verb + object NPᵢ + into + result NP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/transformation-into-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,9 +22,13 @@ In *The coach turned into a pumpkin* the coach becomes the pumpkin. In *The spel
 ## Related constructions
 
 - Compare: Becoming something with *turn*, *grow* or *develop into* (`change-into-result-001`)
+- Compare: Converting something *to* or *into* a new use (`convert-result-alternation-001`)
+- Compare: Origins and results with *develop from*, *out of* and *into* (`develop-origin-result-001`)
 - Compare: Causative and Inchoative Alternation (`causative-inchoative-001`): The changing participant alternates between subject and object. A result phrase here specifies what it becomes.
 - Compare: *into*-Causative (`into-causative-001`): A gerund-participial after *into* can identify an induced action. The result NP in the present pattern identifies what the participant becomes.
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`): A physical destination permits a change of location without any transformation.
+- Compare: Translating *from* one language *into* another (`translate-language-endpoints-001`)
+- Compare: Turning a colour and making something turn that colour (`turn-colour-alternation-001`)
 
 ## Sources
 

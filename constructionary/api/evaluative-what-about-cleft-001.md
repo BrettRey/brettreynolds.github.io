@@ -4,7 +4,7 @@
 - pattern: What + be + evaluative AdjP + about + NP, followed by specifying be + NP or clause
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-what-about-cleft-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,8 @@ In *What’s unusual about the clock is its single hand*, the clock is the topic
 
 - Compare: Pseudo-Cleft (`pseudo-cleft-001`): The proposed analysis treats the opening as a fused relative and the following expression as its value.
 - Compare: *What about X?* (`what-about-topic-001`): *What about the clock?* can introduce a topic without choosing an evaluative criterion.
+- Compare: An assessment followed by its explanation in *what’s hard is…* (`evaluative-what-clausal-value-001`)
+- Compare: An unnamed feature with *there’s something odd about it* (`existential-something-about-in-001`)
 
 ## Sources
 

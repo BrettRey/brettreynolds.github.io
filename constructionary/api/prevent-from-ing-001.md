@@ -4,7 +4,7 @@
 - pattern: VP[Head:keep or prevent + Od:NPᵢ + PP[from + gerund-participial clause with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/prevent-from-ing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ The object can identify a person who would act or a thing that would undergo a c
 
 ## Related constructions
 
+- Compare: Holding back with *refrain* or *abstain from* (`abstention-from-001`)
 - Compare: Naming a risk with *a precaution against* (`precaution-against-risk-001`)
 - Compare: *out of* Causative with an *-ing* Clause (`out-of-ing-causative-001`): Compare *talked us out of leaving*. Prevention here can involve an inanimate obstacle and a spontaneous change.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The PP begins with *from* in the targeted pattern.

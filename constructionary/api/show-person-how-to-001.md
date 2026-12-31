@@ -4,7 +4,7 @@
 - pattern: VP[show or teach + NP denoting learner + subordinate interrogative clause with how + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/show-person-how-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *Lee showed Jo how to fold the map*, Jo is the learner. Lee might do all the 
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`): The method is the issue in the subordinate interrogative.
 - Compare: Object Control in a *to*-Infinitival Complement (`object-control-infinitival-001`): Compare *told Jo to fold it*, which can direct Jo to act.
 - Compare: Asking Someone a Question with *ask X where…* (`ask-person-question-clause-001`): In *asked Jo how it worked*, Jo is approached as a possible source of information.
+- Compare: Showing someone *what you did* or *how to do it* (`show-question-instructions-001`)
 
 ## Sources
 

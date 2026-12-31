@@ -1,0 +1,181 @@
+{
+  "id": "claim-speaker-alternation-001",
+  "name": "Claiming <i>to be</i> something and claiming <i>that</i> something is so",
+  "pattern": "claim + subject-controlled to-infinitival or declarative content clause",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/claim-speaker-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/claim-speaker-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/claim-speaker-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/claim-speaker-alternation-001/"
+  },
+  "entry": {
+    "id": "claim-speaker-alternation-001",
+    "name": "Claiming <i>to be</i> something and claiming <i>that</i> something is so",
+    "pattern": "claim + subject-controlled to-infinitival or declarative content clause",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports a claim about the claimant or gives a proposition with its own subject.",
+        "details": "With <i>Jo claims to be the owner</i>, Jo presents Jo as the owner. A clause with <i>that</i> can name an entirely different owner or refer back to Jo. Both reports leave the reader free to doubt the claim.",
+        "examples": [
+          {
+            "form": "[claimed to be in charge]",
+            "note": "The claimant lays claim to authority.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/19/Article247_4254.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Barbour [claimed that the transaction was completely legal]",
+            "note": "The subject of the content clause is the transaction.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/2/Article247_363.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[claimed that she had done nothing wrong]",
+            "note": "A finite clause can concern the claimant too.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1785.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [claims to own the boat].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee [claims that Sam owns the boat].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-control-infinitival-001",
+        "relationship": "related-to",
+        "notes": "The claimant supplies the understood subject in claims to be ready."
+      },
+      {
+        "id": "indirect-report-001",
+        "relationship": "related-to",
+        "notes": "A finite clause can state what the claim amounts to."
+      },
+      {
+        "id": "direct-quotation-001",
+        "relationship": "related-to",
+        "notes": "One can also present the actual words attributed to the claimant."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-claim",
+        "locator": "V that; V to-inf; V with quote, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the claimant in the infinitival pattern changes whose status is at issue. Keeping an independent name after that can hold the person described constant.",
+        "evidence": "COBUILD lists the alternatives. OANC includes self-description and claims about other matters. The substitution of a new claimant is a constructed test.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Whose boat does Lee say it is?",
+      "summary": "People can make claims about themselves or about someone else.",
+      "body": "When Lee claims to own the boat, Lee is saying it belongs to Lee. Add <i>that Sam owns the boat</i> and Sam is the owner in Lee’s account. We still might want to see the papers.",
+      "examples": [
+        {
+          "text": "Lee [claims to own the boat].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [claims that Sam owns the boat].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reports a claim about the claimant or gives a proposition with its own subject.",
+      "explain": "Keep Lee as the person making the claim. Compare <i>Lee claims that Lee’s sister owns the boat</i> and the infinitival version. Ask whether the speaker has vouched for the ownership.",
+      "examples": [
+        {
+          "text": "Lee [claims to own the boat].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee [claims that Sam owns the boat].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Change only the name before <i>claims</i>. Track whose boat is being discussed and who makes the claim."
+    },
+    "child": {
+      "hook": "Who says it’s their boat?",
+      "explain": "Lee can say the boat belongs to Lee or to Sam. The words after <i>claims</i> tell you which story Lee is telling.",
+      "examples": [
+        {
+          "text": "Lee [claims to own the boat].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [claims that Sam owns the boat].",
+          "from": "entry"
+        }
+      ],
+      "play": "Make up a claim about a lost ball. Change who is supposed to own it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Claiming <i>to be</i> something and claiming <i>that</i> something is so.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/claim-speaker-alternation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

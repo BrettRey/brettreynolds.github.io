@@ -4,7 +4,7 @@
 - pattern: whether + subordinate declarative-order nucleus, or whether + to-infinitival
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closed-interrogative-whether-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Introduces an embedded closed question or choice between alternatives.
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`)
 - Compare: The subject of *an inquiry into X* (`inquiry-into-topic-001`)
 - Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`)
+- Compare: *The question of whether to go* (`question-of-whether-001`)
 - Compare: Unresolved questions after *unsure* and *uncertain* (`uncertainty-adjective-question-001`)
 - Compare: Agreement or dispute with *as to whether* or *as to how* (`verb-as-to-question-001`)
 - Compare: Explicit alternatives in *whether or not* questions (`whether-or-not-question-001`)

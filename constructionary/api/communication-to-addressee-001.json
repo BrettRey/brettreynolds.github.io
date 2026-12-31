@@ -1,0 +1,148 @@
+{
+  "id": "communication-to-addressee-001",
+  "name": "A person addressed with <i>speak</i>, <i>talk</i> or <i>write to</i>",
+  "pattern": "Communication verb + <i>to</i> + NP identifying the intended addressee.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/communication-to-addressee-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/communication-to-addressee-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/communication-to-addressee-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/communication-to-addressee-001/"
+  },
+  "entry": {
+    "id": "communication-to-addressee-001",
+    "name": "A person addressed with <i>speak</i>, <i>talk</i> or <i>write to</i>",
+    "pattern": "Communication verb + <i>to</i> + NP identifying the intended addressee.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies whom a speaker or writer addresses.",
+        "details": "The addressee can be one person or an audience. The wording leaves the response open. Someone can write to a friend who does not receive the letter.",
+        "examples": [
+          {
+            "form": "Vyvyan [spoke to Achmed]",
+            "note": "The speech is addressed to one person.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/fiction/eggan/TheStory.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Heymsfield [wrote to St. Luke's general counsel]",
+            "note": "The writing is directed to a named officeholder.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/15/Article247_3852.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [spoke to Jo] about Lee.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "I spoke to Lee about Jo.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "communication-about-topic-001",
+        "relationship": "related-to",
+        "notes": "The person addressed and the person discussed can have separate phrases in one sentence."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The addressee can be one person or an audience.",
+        "evidence": "The OANC excerpts illustrate the frame. The speech is addressed to one person. The writing is directed to a named officeholder. The comparison is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Spoke to Jo",
+      "summary": "Who was I talking to?",
+      "body": "In the first sentence I addressed Jo. In the second I addressed Lee. Swapping the names switches who is being discussed too.",
+      "examples": [
+        {
+          "text": "I [spoke to Jo] about Lee.",
+          "from": "entry"
+        },
+        {
+          "text": "I spoke to Lee about Jo.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Who was I talking to?",
+      "explain": "The addressee can be one person or an audience. The wording leaves the response open. Someone can write to a friend who does not receive the letter.",
+      "examples": [
+        {
+          "text": "I [spoke to Jo] about Lee.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I spoke to Lee about Jo.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give each pair a speaker, an audience and a topic. Have a listener draw an arrow from the speaker to the addressee and label it with the topic."
+    },
+    "child": {
+      "hook": "Who was I talking to?",
+      "explain": "I was talking to Jo. I was talking about Lee.",
+      "examples": [
+        {
+          "text": "I [spoke to Jo] about Lee.",
+          "from": "entry"
+        }
+      ],
+      "play": "Tell one toy a story about another. Swap them and tell the story again."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"A person addressed with <i>speak</i>, <i>talk</i> or <i>write to</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/communication-to-addressee-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

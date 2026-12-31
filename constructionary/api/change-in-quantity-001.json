@@ -1,0 +1,143 @@
+{
+  "id": "change-in-quantity-001",
+  "name": "<i>An increase in prices</i>",
+  "pattern": "Nom[increase or decline + PP[in + NP denoting a variable]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/change-in-quantity-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/change-in-quantity-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/change-in-quantity-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/change-in-quantity-001/"
+  },
+  "entry": {
+    "id": "change-in-quantity-001",
+    "name": "<i>An increase in prices</i>",
+    "pattern": "Nom[increase or decline + PP[in + NP denoting a variable]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies what goes up or down.",
+        "details": "In <i>an increase in prices of ten per cent</i>, prices are the variable and the percentage can measure the change. The wording <i>a ten per cent increase in prices</i> makes the distinction clearer.",
+        "examples": [
+          {
+            "form": "another [increase in property taxes]",
+            "note": "Taxes go up.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/23/sw2327-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the recent [decline in commodity prices].",
+            "note": "Prices go down.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3422.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "scalar-change-by-measure-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "by-the-unit-change-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Replace <i>an increase in sales</i> with <i>a decline in sales</i>. The variable is constant while the direction reverses.",
+        "evidence": "The corpus contrasts rising taxes and falling prices. Temporal phrases such as <i>in April</i> can accompany a change without naming the variable.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "An increase in prices",
+      "summary": "The noun tells you which way something moved. The words after <i>in</i> tell you what changed.",
+      "body": "Prices can rise in April. In <i>an increase in prices in April</i>, the first <i>in</i> leads to what rose and the second to when it happened.",
+      "examples": [
+        {
+          "text": "We saw [an increase in prices] in April.",
+          "from": "constructed"
+        },
+        {
+          "text": "We saw [a decline in prices] in April.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The noun tells you which way something moved. The words after <i>in</i> tell you what changed.",
+      "explain": "Ask which word supplies the direction. Distinguish the price variable from the date.",
+      "examples": [
+        {
+          "text": "We saw [an increase in prices] in April.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We saw [a decline in prices] in April.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Sketch a rising line and a falling line. Write a caption for each using the same month."
+    },
+    "child": {
+      "hook": "Did prices go up or down?",
+      "explain": "An increase means the prices went up. A decline means they went down.",
+      "examples": [
+        {
+          "text": "We saw [an increase in prices] in April.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw an arrow to show what prices did in April. Which way would it point if you changed <i>increase</i> to <i>decline</i>?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>An increase in prices</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/change-in-quantity-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

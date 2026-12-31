@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[locative, goal]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/goal-complement-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -41,13 +41,22 @@ This is the constructional residue: the verb contributes manner or emission whil
 - Compare: Completion with *come to an end* or *come to a close* (`come-to-end-completion-001`)
 - Compare: *come* with a Motion or Sound Participial (`come-with-motion-participial-001`)
 - Compare: Conative *at* (`conative-at-001`)
+- Compare: Converting something *to* or *into* a new use (`convert-result-alternation-001`)
+- Compare: Directing Resources *toward* a Priority (`direct-resources-toward-001`)
+- Compare: Attachment with *fasten* or *tie X to Y* (`fasten-object-to-support-001`)
+- Compare: Giving both ends of a journey with *from X to Y* (`from-to-journey-001`)
 - A kind of: Verb Phrase (`vp-001`): The goal-role locative complement is licensed within VP structure
 - Contains: Preposition Phrase (`pp-001`): The goal-role locative complement is a PP
 - Compare: Source Locative-Complement Construction (`source-complement-001`): Sister semantic roles within the locative-complement family
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
+- Compare: A next item with *move on to* (`move-on-to-next-001`)
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`)
+- Compare: Creating possibilities with *open the door to* (`open-door-possibility-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
+- Compare: *Progress toward a goal* (`progress-toward-goal-001`)
+- Compare: A home with *live* or *reside* and a place (`residence-location-001`)
 - Compare: Changing and causing a change with *into* (`transformation-into-alternation-001`)
+- Compare: Translating *from* one language *into* another (`translate-language-endpoints-001`)
 - Compare: *way*-Motion Construction (`way-motion-001`)
 - Compare: Distance limit with *within X of* (`within-distance-of-001`)
 

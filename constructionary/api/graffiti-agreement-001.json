@@ -1,0 +1,151 @@
+{
+  "id": "graffiti-agreement-001",
+  "name": "Agreement with <i>graffiti</i>",
+  "pattern": "Subject NP headed by graffiti + singular or plural finite agreement",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/graffiti-agreement-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/graffiti-agreement-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/graffiti-agreement-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/graffiti-agreement-001/"
+  },
+  "entry": {
+    "id": "graffiti-agreement-001",
+    "name": "Agreement with <i>graffiti</i>",
+    "pattern": "Subject NP headed by graffiti + singular or plural finite agreement",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Allows the same written noun to occur with a singular or plural agreement target.",
+        "details": "The corpus contrasts <i>graffiti has</i> and <i>graffiti have</i>. A writer may be thinking of wall writing collectively or of individual markings, but the agreement forms alone do not tell us which interpretation the writer intended. Lexical number variation and agreement with a group are competing analyses.",
+        "examples": [
+          {
+            "form": "[Intifada-era graffiti has] been painted over",
+            "note": "The auxiliary has singular agreement.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_26053.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[graffiti have] been eliminated from the New York subway system",
+            "note": "The auxiliary has plural agreement.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL16_2.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "grammatical-number-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "collective-agreement-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "n-non-count-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In a search for reports of graffiti being removed, allow both <i>has been</i> and <i>have been</i> after <i>graffiti</i>. The ending of the noun is unchanged.",
+        "evidence": "OANC shows both agreement forms in passives. The two writers do not establish a within-speaker alternation or a reliable semantic contrast.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Graffiti has or graffiti have?",
+      "summary": "Writers can use either <i>has</i> or <i>have</i> after <i>graffiti</i>.",
+      "body": "Look at the noun in each report. Its spelling stays the same. The little word after it shows singular or plural agreement. You can’t use that clue to count the marks on the wall.",
+      "examples": [
+        {
+          "text": "The [graffiti has] been removed.",
+          "from": "constructed"
+        },
+        {
+          "text": "The [graffiti have] been removed.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Writers can use either <i>has</i> or <i>have</i> after <i>graffiti</i>.",
+      "explain": "Underline the auxiliary carrying agreement. Both patterns occur in edited or published text. The examples leave open whether a particular speaker would use both.",
+      "examples": [
+        {
+          "text": "The [graffiti has] been removed.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The [graffiti have] been removed.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Change <i>has been removed</i> to <i>is gone</i> and <i>have been removed</i> to <i>are gone</i>. Discuss which form students expect to hear."
+    },
+    "child": {
+      "hook": "What changed on the wall?",
+      "explain": "Graffiti means writing or drawings on a wall. Some writers use <i>has</i> with this word. Others use <i>have</i>.",
+      "examples": [
+        {
+          "text": "The [graffiti has] been removed.",
+          "from": "constructed"
+        },
+        {
+          "text": "The [graffiti have] been removed.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Read the two reports aloud. Tap the desk on the word that changes."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Agreement with <i>graffiti</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/graffiti-agreement-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

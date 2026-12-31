@@ -4,7 +4,7 @@
 - pattern: Cause as subject + make + introductory it + AdjP of possibility or difficulty + for + NP + to-infinitival predicate
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/make-it-adjective-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In *The ramp made it easier for us to reach the door*, the ramp contributes to t
 ## Related constructions
 
 - Compare: Judgement with *find it hard to* (`find-it-adjective-infinitival-001`)
+- Compare: A reaction with *it makes me happy that…* or *it made me proud to…* (`make-experiencer-reaction-it-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`): The NP after *for* supplies the subject for the action.
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): In *They made the door wider*, the door acquires a property. Here no object named by *it* acquires a property.
 

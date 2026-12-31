@@ -4,7 +4,7 @@
 - pattern: *Vote* followed by *for*, *in favour of* or *against* + NP identifying a candidate or proposal.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/vote-for-against-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,7 +20,11 @@ The proposal can stay fixed while the expression before it changes the orientati
 
 ## Related constructions
 
+- Compare: Rival and prize with *compete* (`competition-rival-prize-001`)
 - Compare: Expressing support or deciding a case with *in favour of* (`in-favour-of-support-001`)
+- Compare: Opposition with *campaign* or *fight against* (`opposition-against-001`)
+- Compare: Court decisions with *rule against*, *rule in favour of* and *rule that* (`rule-outcome-content-001`)
+- Compare: *A vote in favour of a plan* (`support-noun-in-favour-001`)
 - Compare: Endorsement with *be all for X* (`be-all-for-endorsement-001`): Jo can be all for a proposal without ever casting a vote.
 - Compare: Finite Auxiliary with *not* (`primary-auxiliary-negation-001`): Compare *Jo didn’t vote for it*. A negative report can cover absence or abstention as well as opposition.
 

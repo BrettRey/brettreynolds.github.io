@@ -4,7 +4,7 @@
 - pattern: *compare* + a plural or coordinated object denoting the things compared with one another.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/compare-joint-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ In *Compare the two maps*, the maps can be compared with each other. In *Compare
 ## Related constructions
 
 - Compare: Monotransitive VP (`monotransitive-vp-001`): Two comparands can be expressed by one object NP.
+- Compare: Tying X to Y or tying X and Y together (`tie-joint-object-001`)
 
 ## Sources
 

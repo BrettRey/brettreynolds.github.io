@@ -4,7 +4,7 @@
 - pattern: N[Non-count:YES]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/n-non-count-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,7 +15,10 @@ Non-count morphosyntax with a default substance/aggregate construal
 
 ## Related constructions
 
+- Compare: Counting individual acts with *a kindness* (`abstract-act-count-001`)
 - Compare: Large amount with *a great deal of* or *a good deal of* (`deal-of-large-amount-001`)
+- Compare: Agreement with *graffiti* (`graffiti-agreement-001`)
+- Compare: Reporting an ailment with *have* (`have-ailment-001`)
 - Compare: Quasi-count Plural Noun (`quasi-count-noun-001`)
 - Compare: Singular Noun (`n-sg-001`)
 - Compare: Non-count NP for Material from Countable Things (`non-count-material-construal-001`)

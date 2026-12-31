@@ -4,7 +4,7 @@
 - pattern: *In terms of* followed by a specification of the dimension at issue, before or after the assessment.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-terms-of-dimension-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,11 +19,13 @@ In *better in terms of cost* the advantage concerns cost. Speed can favour the o
 
 ## Related constructions
 
+- Compare: Framing an assessment with *from my perspective* or *from a technical standpoint* (`from-perspective-frame-001`)
 - Compare: Highlighting a difference with *in contrast to* (`in-contrast-to-standard-001`)
 - Compare: Grounds for judgment with *in light of* or *in the light of* (`in-light-of-assessment-001`)
 - Compare: Domain Adjunct with *-wise* (`domain-wise-adjunct-001`): Compare *cost-wise* with *in terms of cost*. The longer frame also accommodates *being easy to repair*.
 - Compare: Domain Frame with *when it comes to* (`when-it-comes-to-domain-001`): Both can restrict a claim. The comparison here singles out a dimension along which alternatives are assessed.
 - Compare: Attributing a quality with *of interest* or *of use* (`of-abstract-property-001`)
+- Compare: Describing relations with *on good terms* or *on speaking terms* (`on-terms-relationship-001`)
 
 ## Projection
 

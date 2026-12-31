@@ -4,7 +4,7 @@
 - pattern: VP[Head:deprive, rob or strip + Od:NP identifying affected party + PP[of + NP identifying loss]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deprivation-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -26,6 +26,7 @@ The person, group or other entity affected comes first. What is lost may be a po
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The loss appears in an *of* phrase selected in these uses.
 - Compare: Burdens with *impose* or *inflict X on Y* (`impose-burden-on-001`)
 - Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`)
+- Compare: Removal of a Burden with *rid* or *relieve X of Y* (`rid-object-of-burden-001`)
 
 ## Projection
 

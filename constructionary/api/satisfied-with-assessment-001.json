@@ -1,0 +1,143 @@
+{
+  "id": "satisfied-with-assessment-001",
+  "name": "Assessing a result with <i>satisfied with</i>",
+  "pattern": "<i>Satisfied</i> / <i>dissatisfied</i> + PP[<i>with</i> + NP]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/satisfied-with-assessment-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/satisfied-with-assessment-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/satisfied-with-assessment-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/satisfied-with-assessment-001/"
+  },
+  "entry": {
+    "id": "satisfied-with-assessment-001",
+    "name": "Assessing a result with <i>satisfied with</i>",
+    "pattern": "<i>Satisfied</i> / <i>dissatisfied</i> + PP[<i>with</i> + NP]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The person making an assessment judges how well something meets a relevant expectation.",
+        "details": "A favourable judgement can mean the result is adequate while leaving scope for improvement. Dissatisfaction leaves the precise standard unstated. The form may also invite a participial analysis.",
+        "examples": [
+          {
+            "form": "Miyares isn't [satisfied with the figures].",
+            "note": "The figures fall short for the evaluator.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/letters/icic/407CQL124.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "When he was [dissatisfied with official policy], Holbrooke undermined it.",
+            "note": "A policy is assessed adversely.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2312.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I’m satisfied with my drawing.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "angry-with-target-001",
+        "relationship": "related-to",
+        "notes": "Falling short of a standard can disappoint someone without making them angry at a person."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Check whether the object of assessment can be distinguished from a person who caused the feeling.",
+        "evidence": "The figures fall short for the evaluator. A policy is assessed adversely.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Good enough?",
+      "summary": "Being satisfied with a result can mean it meets your needs.",
+      "body": "You might accept the drawing as it stands while still seeing ways to improve it. The second speaker goes further.",
+      "examples": [
+        {
+          "text": "I’m satisfied with my drawing.",
+          "from": "entry"
+        },
+        {
+          "text": "My drawing is perfect.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Being satisfied with a result can mean it meets your needs.",
+      "explain": "Ask whose standard is relevant and whether an improvement is still possible.",
+      "examples": [
+        {
+          "text": "I’m satisfied with my drawing.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "My drawing is perfect.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Suggest a small change the first speaker could happily make."
+    },
+    "child": {
+      "hook": "Ready to put it up?",
+      "explain": "You like the drawing enough to use it as it is.",
+      "examples": [
+        {
+          "text": "I’m satisfied with my drawing.",
+          "from": "entry"
+        }
+      ],
+      "play": "Tell a friend which part of a picture you’re satisfied with."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Assessing a result with <i>satisfied with</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/satisfied-with-assessment-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

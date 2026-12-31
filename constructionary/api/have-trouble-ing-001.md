@@ -4,7 +4,7 @@
 - pattern: VP[Head:have + NP headed by trouble or difficulty + gerund-participial clause]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/have-trouble-ing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *Kim had trouble opening the lid*, Kim is the one facing difficulty and the p
 - Compare: Futility with *there’s no point in doing X* (`existential-point-in-activity-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`): The NP headed by *trouble* serves as object. The added clause specifies the activity.
 - Compare: Time allocation with *spend* + time + *-ing* (`spend-time-ing-001`): Both connect the subject with an activity following a noun phrase. The noun here names an obstacle to success rather than a stretch of time.
+- Compare: *A problem with the lock* (`problem-with-locus-001`)
 
 ## Projection
 

@@ -4,7 +4,7 @@
 - pattern: Predicative NP with indefinite article + evaluative adjective + *read* or *buy* applied to an item.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-read-buy-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The subject identifies the thing one might read or buy. A book can be a good rea
 
 ## Related constructions
 
+- Compare: Assessing an experience with *a breeze* or *a delight* (`evaluative-predicate-indefinite-001`)
 - Compare: Assessing a skill with *a good cook* or *a good listener* (`performance-adjective-noun-001`): A *good reader* can read well. A *good read* can be a book that rewards the reader.
 - Compare: Light Verb with an Event Nominal (`light-verb-event-001`): With *have a good read* the noun can denote an episode of reading.
 

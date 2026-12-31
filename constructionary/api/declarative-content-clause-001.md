@@ -4,7 +4,7 @@
 - pattern: Subordinate Clause[(that) + declarative clause nucleus]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-content-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,15 +17,19 @@ Presents propositional content as part of a larger construction.
 
 ## Related constructions
 
+- Compare: Agreeing *with* someone, *on* a point, *that* something holds or *to* act (`agree-complement-choices-001`)
 - Compare: A consideration with *bear* or *keep in mind* (`bear-keep-in-mind-001`)
 - Part of: Object *it* with an Extraposed Content Clause (`complement-it-extraposition-001`)
 - Part of: Noun with a Declarative Content Complement (`content-clause-in-np-001`)
 - A kind of: Declarative Clause (`declarative-clause-001`): The subordinate pattern preserves declarative order in the nucleus.
 - Compare: Subject Extraposition (`subject-extraposition-001`): Extraposition creates one position in which that is often optional.
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`): *That* can mark either construction. In *Jo said that Kai read it* the content clause has its own object. In *the book that Kai read* the relative links an object gap to *book*.
+- Compare: Denying an action or disputing a claim (`deny-action-content-001`)
+- Compare: Disputing an issue or rejecting a claim with *disagree* (`disagreement-topic-proposition-001`)
 - Compare: A welcome fact after *glad* or *pleased* (`emotion-adjective-that-001`)
 - Interacts with: Factive Predication with a Content Clause (`factive-content-complement-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
+- Compare: Guessing *that* an answer is right or guessing *who*, *what* or *where* (`guess-answer-issue-001`)
 - Compare: Hoping for something, hoping that something happens and hoping to act (`hope-complement-alternation-001`)
 - Part of: Indirect Speech Report (`indirect-report-001`)
 - Interacts with: Indirect Speech Report (`indirect-report-001`)

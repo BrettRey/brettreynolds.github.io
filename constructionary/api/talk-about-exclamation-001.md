@@ -4,7 +4,7 @@
 - pattern: Independent talk about plus an expression giving an evaluation or description.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/talk-about-exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ The literal directive Talk about bad timing during the debrief asks for discussi
 
 ## Related constructions
 
+- Compare: A topic with *talk*, *speak* or *write about* (`communication-about-topic-001`)
 - Compare: Imperative Clause (`imperative-clause-001`): The literal directive Talk about bad timing during the debrief asks for discussion. The expressive example applies the description to the situation.
 - Compare: Phrasal Exclamation with *what* (`what-np-exclamative-001`): Both can use a nominal evaluation to characterize a situation. This one uses the fixed talk about frame.
 

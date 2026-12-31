@@ -4,7 +4,7 @@
 - pattern: NP[Head:Nom[Modifier:AdjP(next/last) + calendar nominal]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/relational-calendar-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ The provisional analysis assigns *next* and *last* to adjective and their phrase
 - Kinds of this: Last + Temporal Nominal (`last-period-001`)
 - Compare: Named Calendar Position (`named-calendar-position-001`)
 - Compare: Locative Next Door (`next-door-001`)
+- Compare: Order in *the next paragraph* and *the last paragraph* (`next-last-in-sequence-001`)
 - Kinds of this: Next + Temporal Nominal (`next-period-001`)
 - A kind of: Bare Calendar NP (`bare-calendar-001`)
 - Compare: Next + Temporal Nominal (`next-period-001`): Forward ordering.

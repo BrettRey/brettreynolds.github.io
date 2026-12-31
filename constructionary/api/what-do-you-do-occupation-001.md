@@ -4,7 +4,7 @@
 - pattern: bare *what do you do?* in an exchange about someone’s occupation
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-do-you-do-occupation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ An occupation can answer the question even though the speaker names no job or wo
 
 ## Related constructions
 
+- Compare: Seeking an assessment with *How do you like X?* (`how-like-assessment-001`)
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): The open question leaves the activity to be specified.
 - Compare: Finite *do* Support (`finite-do-support-001`): The first *do* is an auxiliary before the subject. The second is the lexical verb.
 - Compare: Proposal with *what do you say* (`what-do-you-say-proposal-001`): Changing the last verb can lead to a different conversational task, such as inviting a decision.

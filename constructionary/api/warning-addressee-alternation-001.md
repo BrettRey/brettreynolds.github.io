@@ -4,7 +4,7 @@
 - pattern: *Warn* or *caution* + optional direct object identifying the addressee + *against* + NP or gerund-participial clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/warning-addressee-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,8 @@ In *Jo warned the swimmers against diving*, the swimmers are addressed and are u
 
 ## Related constructions
 
+- Compare: Advising someone *on* a topic or advising *on* it (`advise-audience-alternation-001`)
+- Compare: Reporting a warning with *to* or quoting the warning (`warn-action-quotation-001`)
 - Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`): The recipient can be the object in both. A warning with *against* identifies a hazard or a course to avoid.
 - Compare: Indefinite Object Omission (`implicit-object-use-001`): An unexpressed audience can be known in context. The omission by itself need not indicate an indefinite audience.
 

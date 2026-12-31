@@ -1,0 +1,143 @@
+{
+  "id": "work-about-topic-001",
+  "name": "<i>A book about Jo</i>",
+  "pattern": "Nom[noun denoting a text or narrative + PP[about + topic NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/work-about-topic-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/work-about-topic-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/work-about-topic-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/work-about-topic-001/"
+  },
+  "entry": {
+    "id": "work-about-topic-001",
+    "name": "<i>A book about Jo</i>",
+    "pattern": "Nom[noun denoting a text or narrative + PP[about + topic NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies a person, event or subject discussed in a work.",
+        "details": "A name after <i>about</i> identifies the subject matter. A writer can also name the creator separately in a <i>by</i>-phrase. In <i>a book by Jo about Jo</i>, one person fills both roles.",
+        "examples": [
+          {
+            "form": "a [book about George Washington Carver].",
+            "note": "The name supplies the subject.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/GregoryAvis.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "this [story about her brother], Joe.",
+            "note": "The subject is a family member.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/FlonoFannie.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "work-by-creator-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "knowledge-amount-about-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Exchanging the names in <i>a book by Jo about Lee</i> changes both the credited author and the subject.",
+        "evidence": "OANC gives a book and a story. The combined attribution and topic example is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A book about Jo",
+      "summary": "The person a book is about can be different from the writer.",
+      "body": "A librarian asks who wrote the book. Only the second description answers that question. The first tells you whom you’ll read about.",
+      "examples": [
+        {
+          "text": "We found [a book about Jo].",
+          "from": "constructed"
+        },
+        {
+          "text": "We found [a book by Jo].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The person a book is about can be different from the writer.",
+      "explain": "Contrast subject matter with authorship. Ask whether a single book could fit both descriptions.",
+      "examples": [
+        {
+          "text": "We found [a book about Jo].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We found [a book by Jo].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write a catalogue entry with the same name after <i>by</i> and <i>about</i>. Explain how that could happen."
+    },
+    "child": {
+      "hook": "Who wrote it?",
+      "explain": "Jo is the person the book is about. You could have written the book, or Jo could have written it.",
+      "examples": [
+        {
+          "text": "We found [a book about Jo].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Invent a title for a story about a friend. Add your name after <i>by</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>A book about Jo</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/work-about-topic-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

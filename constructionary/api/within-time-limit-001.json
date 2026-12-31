@@ -1,0 +1,165 @@
+{
+  "id": "within-time-limit-001",
+  "name": "Bounding elapsed time with <i>within two days</i>",
+  "pattern": "Temporal <i>within</i> + duration NP, optionally followed by an anchor introduced by <i>of</i> or <i>after</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/within-time-limit-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/within-time-limit-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/within-time-limit-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/within-time-limit-001/"
+  },
+  "entry": {
+    "id": "within-time-limit-001",
+    "name": "Bounding elapsed time with <i>within two days</i>",
+    "pattern": "Temporal <i>within</i> + duration NP, optionally followed by an anchor introduced by <i>of</i> or <i>after</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Locates an event inside a specified time limit relative to a reference point.",
+        "details": "A requirement can set a deadline. A past report can measure how soon something happened. Context often supplies the starting point. <i>After</i> fixes the direction. With <i>of</i>, the order can depend on the events described.",
+        "examples": [
+          {
+            "form": "His mother died [within a week of his birth].",
+            "note": "The birth supplies a reference date.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/40/ArticleIP_2925.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a custody order must be established [within 30 days after a PFA is filed].",
+            "note": "The filing starts a required interval.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Media/Abuse_penalties.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The wines were received in Seattle [within a week of ordering].",
+            "note": "The order precedes receipt.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_35790.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Your ticket will arrive [within two days of ordering].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "by-time-limit-001",
+        "relationship": "related-to",
+        "notes": "A clock time after <i>by</i> can give the deadline directly."
+      },
+      {
+        "id": "within-distance-of-001",
+        "relationship": "related-to",
+        "notes": "A spatial limit measures distance from a landmark."
+      },
+      {
+        "id": "in-duration-completion-001",
+        "relationship": "related-to",
+        "notes": "A report giving the time taken can be more precise than an upper limit."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A reply after one day can meet a requirement for action within two days.",
+        "evidence": "The examples give limits without fixing the exact elapsed time. They leave counting conventions at the endpoint open.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "How soon?",
+      "summary": "The time after <i>within</i> tells you how long you can take at most.",
+      "body": "The ticket might arrive the very next minute. You need the order time to work out when the two days are up.",
+      "examples": [
+        {
+          "text": "Your ticket will arrive [within two days of ordering].",
+          "from": "constructed"
+        },
+        {
+          "text": "Your ticket will arrive [two days after you order].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The time after <i>within</i> tells you how long you can take at most.",
+      "explain": "Compare an upper limit with a stated delay.",
+      "examples": [
+        {
+          "text": "Your ticket will arrive [within two days of ordering].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Your ticket will arrive [two days after you order].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a line starting at the order. Mark which promise an arrival after one day would satisfy."
+    },
+    "child": {
+      "hook": "Could it come tomorrow?",
+      "explain": "Yes. If you order today, tomorrow is soon enough.",
+      "examples": [
+        {
+          "text": "Your ticket will arrive [within two days of ordering].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw two more days on a calendar and circle the day you hope it arrives."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Bounding elapsed time with <i>within two days</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/within-time-limit-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

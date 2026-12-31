@@ -4,7 +4,7 @@
 - pattern: VP[make + NP + plain-form non-finite clause]; passive be made + to-infinitival
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/plain-make-causative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents one participant as causing the other to undertake or undergo a situatio
 
 ## Related constructions
 
+- Compare: Communication with *make oneself understood* or *heard* (`make-reflexive-understood-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: *into*-Causative (`into-causative-001`)
 - Interacts with: Verbal *be*-Passive (`be-passive-001`): Compare *They made Kai wait* and *Kai was made to wait*. Auxiliary *to* is required in the passive counterpart.

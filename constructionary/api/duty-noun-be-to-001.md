@@ -4,7 +4,7 @@
 - pattern: NP with genitive determiner and *job*, *duty* or *responsibility* + finite *be* + to-infinitival, or introductory *it* + finite *be* + such an NP + to-infinitival.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/duty-noun-be-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *Our job is to check the doors*, the genitive identifies the people expected 
 - Compare: Labelling an action with *the goal is to* or *the trick is to* (`the-noun-be-to-action-001`): A definite task label can leave the person who should act implicit.
 - Compare: Taking responsibility with *think it my duty to* or *see it as my job to* (`object-it-duty-to-001`): In *We see it as our job to check*, the speaker reports an assessment of the duty.
 - Compare: Subject Extraposition (`subject-extraposition-001`): The introductory version presents the task after a predicate with a dummy subject.
+- Compare: *A duty to help* (`duty-permission-infinitival-001`)
 
 ## Sources
 

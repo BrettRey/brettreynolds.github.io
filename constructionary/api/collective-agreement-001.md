@@ -4,7 +4,7 @@
 - pattern: Clause[Subject headed by singular collective N + singular or plural finite agreement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/collective-agreement-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,7 @@ Allows agreement to track a collective unit or its members in appropriate variet
 - Compare: Singular Agreement with an Amount Expression (`amount-singular-agreement-001`)
 - A kind of: Verb Number Agreement (`verb-number-agreement-001`)
 - Interacts with: Grammatical Number (`grammatical-number-001`)
+- Compare: Agreement with *graffiti* (`graffiti-agreement-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: Head:V[activity construal] + Od:NP[time-period] + Comp:PP[particle, Head:P[away]]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/time-away-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -30,7 +30,9 @@ The time NP behaves as a direct object. It can become the subject of a passive i
 
 - Compare: Adjectival *tough* Construction (`adjective-hollow-infinitival-001`)
 - Compare: Continuative *away at* (`continuative-away-at-001`)
+- Compare: Completing a task with *in one go* or *in one sitting* (`in-one-session-001`)
 - See also: Object-Oriented Resultative Construction (`object-resultative-001`)
+- Compare: Seeking delay with *play/stall for time* (`play-for-time-delay-001`)
 - Compare: Time allocation with *spend* + time + *-ing* (`spend-time-ing-001`)
 - A kind of: Prepositional Verb-Particle-Object Construction (`verb-particle-object-001`): Time-*away* fixes *away* as the particle and restricts the direct object to a time-period NP
 - Contains: Noun Phrase (`np-001`): The construction-licensed time direct object is realized by an NP

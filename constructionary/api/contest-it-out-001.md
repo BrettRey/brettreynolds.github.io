@@ -4,7 +4,7 @@
 - pattern: A contest verb such as *fight*, *duke* or *slug* followed by *it out*, optionally with a rival or stake expressed separately.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/contest-it-out-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 

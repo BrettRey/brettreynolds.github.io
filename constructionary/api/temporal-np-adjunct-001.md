@@ -4,7 +4,7 @@
 - pattern: Clause with an NP specifying when an event occurs
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/temporal-np-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *We met last week* and *We met this week*, both NPs function as adjuncts. Onl
 - Compare: Bare Set-Meal NP (`bare-set-meal-001`)
 - Compare: Calendar NPs Anchored to the Present (`calendar-deictic-np-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
+- Compare: Placing an event with *on Tuesday* or *on April 1* (`on-calendar-day-001`)
 - Compare: Relational Calendar NP (`relational-calendar-001`): A bare temporal NP can also be subject.
 - Compare: Duration with *for* (`for-duration-adjunct-001`): Duration answers a different question.
 

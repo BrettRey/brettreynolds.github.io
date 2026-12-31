@@ -4,7 +4,7 @@
 - pattern: Predicative adjective of positive reaction + finite declarative content clause, with or without *that*.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/emotion-adjective-that-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ In *I’m glad that you called*, the speaker takes the call as given and welcome
 - Compare: A discovery after *surprised to* or *puzzled to* (`emotion-adjective-infinitival-001`)
 - Compare: Factive Predication with a Content Clause (`factive-content-complement-001`): The reaction reading treats the event as given.
 - Compare: Declarative Content Clause (`declarative-content-clause-001`): A declarative content clause supplies the occasion for the reaction.
+- Compare: *Surprise at the result* (`emotion-at-trigger-001`)
 
 ## Sources
 

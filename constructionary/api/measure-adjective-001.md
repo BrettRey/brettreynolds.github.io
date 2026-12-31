@@ -4,7 +4,7 @@
 - pattern: measure NP + scale Adj, or [number-unit.SG-scale Adj] before a noun
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/measure-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -29,6 +29,7 @@ The same length is expressed by *six feet long* in a predicate and *six-foot-lon
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): The pre-head variant modifies a following noun.
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)
 - Compare: Scope with *-wide* (`scope-wide-adjective-001`)
+- Compare: Area and side length in *square feet* and *feet square* (`square-area-side-length-001`)
 
 ## Sources
 

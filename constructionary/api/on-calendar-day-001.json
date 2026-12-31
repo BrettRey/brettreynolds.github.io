@@ -1,0 +1,165 @@
+{
+  "id": "on-calendar-day-001",
+  "name": "Placing an event with <i>on Tuesday</i> or <i>on April 1</i>",
+  "pattern": "Temporal adjunct <i>on</i> + NP identifying a calendar day or a part of a specified day.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/on-calendar-day-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/on-calendar-day-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/on-calendar-day-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/on-calendar-day-001/"
+  },
+  "entry": {
+    "id": "on-calendar-day-001",
+    "name": "Placing an event with <i>on Tuesday</i> or <i>on April 1</i>",
+    "pattern": "Temporal adjunct <i>on</i> + NP identifying a calendar day or a part of a specified day.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Places an event or state at some time on the named day or during the named part of it.",
+        "details": "The date can be quite precise without specifying a clock time. A part of a day can be identified by its weekday, as in <i>on Monday morning</i>. Direct NP adjuncts such as <i>last Tuesday</i> have their own distribution. No general deletion rule is assumed.",
+        "examples": [
+          {
+            "form": "I called Magnet [on Tuesday].",
+            "note": "Context identifies the week.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/16/Article247_3976.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[On Monday morning] I wanted to thank them",
+            "note": "A day and a part of that day occur together.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/45/ArticleIP_3567.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Hazmi received a speeding ticket in Oklahoma [on April 1, 2001].",
+            "note": "The date includes a year.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-13.4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We mailed it [on Monday].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "bare-calendar-001",
+        "relationship": "related-to",
+        "notes": "A weekday name supplies the complement of <i>on</i> here."
+      },
+      {
+        "id": "temporal-np-adjunct-001",
+        "relationship": "related-to",
+        "notes": "An expression such as <i>last Tuesday</i> can function as a time adjunct on its own."
+      },
+      {
+        "id": "by-time-limit-001",
+        "relationship": "related-to",
+        "notes": "An earlier completion can meet a deadline set with <i>by</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Moving an event to the previous day changes the truth of a report with <i>on</i> even if the event falls before the same deadline.",
+        "evidence": "The phone call and ticket examples assign their events to specific days. They do not test regional variation in omitting <i>on</i>.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Which day was it?",
+      "summary": "The phrase beginning with <i>on</i> tells you when something happened.",
+      "body": "You could send a letter on Monday and have it arrive on Tuesday. The two days belong to different events.",
+      "examples": [
+        {
+          "text": "We mailed it [on Monday].",
+          "from": "constructed"
+        },
+        {
+          "text": "It arrived [on Tuesday morning].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The phrase beginning with <i>on</i> tells you when something happened.",
+      "explain": "The second phrase narrows a day to one part.",
+      "examples": [
+        {
+          "text": "We mailed it [on Monday].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "It arrived [on Tuesday morning].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Keep the arrival day and move the delivery to the afternoon. Rewrite the sentence."
+    },
+    "child": {
+      "hook": "When did the letter leave?",
+      "explain": "It left on Monday. We still need another clue to know when it arrived.",
+      "examples": [
+        {
+          "text": "We mailed it [on Monday].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Pick an arrival day and tell the rest of the story."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Placing an event with <i>on Tuesday</i> or <i>on April 1</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/on-calendar-day-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

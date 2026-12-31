@@ -4,7 +4,7 @@
 - pattern: PP[by + gerund-participial Clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/means-by-gerund-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,6 +15,7 @@ Presents an activity as the means by which another outcome is obtained.
 
 ## Related constructions
 
+- Compare: Opening an event with *begin by* (`begin-event-by-001`)
 - Compare: Instrument or method with *by means of X* (`by-means-of-method-001`)
 - Compare: Instrumental *with*-PP (`instrumental-with-np-001`)
 - A kind of: Preposition Phrase (`pp-001`)

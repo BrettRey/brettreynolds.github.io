@@ -4,7 +4,7 @@
 - pattern: *For* + genitive expression + *sake* used independently or set off from a directive, question or assertion.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/for-sake-appeal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The appeal draws on a restricted set of expressions including *for heaven’s sa
 
 ## Related constructions
 
+- Compare: An urgent plea with *for the love of God* (`for-love-of-god-appeal-001`)
 - Compare: Exclamation (`exclamation-001`): The appeal can stand alone as an exclamation or accompany an utterance.
 - Compare: Emotive *the hell* and *on earth* in Interrogatives (`interrogative-emotive-modifier-001`): An appeal can interrupt a question. In *why on earth*, the modifier belongs inside the interrogative phrase.
 

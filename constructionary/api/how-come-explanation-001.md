@@ -4,7 +4,7 @@
 - pattern: how come + Subject + finite predicate
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/how-come-explanation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -16,6 +16,7 @@ Asks for an explanation of an actual or apparently actual state of affairs.
 
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`)
 - Compare: Incongruity *what is X doing Y?* (`incongruity-whats-doing-001`)
+- Compare: *The reason behind the move* (`reason-behind-explanation-001`)
 
 ## Sources
 

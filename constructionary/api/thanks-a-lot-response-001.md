@@ -4,7 +4,7 @@
 - pattern: *thanks* + *a lot* or *a bunch* as a response or part of a closing exchange
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/thanks-a-lot-response-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ The speaker can thank someone just before saying goodbye. A complaint after the 
 
 ## Related constructions
 
+- Compare: Acknowledging a contribution with *Thank you very much* (`thank-you-very-much-001`)
 - Compare: Parting with *see you* (`see-you-farewell-001`): Thanks and a farewell can occur next to each other within a turn.
 - Compare: Returning a wish with *You too* (`you-too-reciprocal-001`): A recipient can thank someone without returning the same wish.
 

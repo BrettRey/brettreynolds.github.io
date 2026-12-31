@@ -1,0 +1,142 @@
+{
+  "id": "food-nominal-modifier-001",
+  "name": "Food names in <i>chicken soup</i> and <i>vanilla ice cream</i>",
+  "pattern": "Pre-head food or flavour nominal + noun naming a dish",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/food-nominal-modifier-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/food-nominal-modifier-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/food-nominal-modifier-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/food-nominal-modifier-001/"
+  },
+  "entry": {
+    "id": "food-nominal-modifier-001",
+    "name": "Food names in <i>chicken soup</i> and <i>vanilla ice cream</i>",
+    "pattern": "Pre-head food or flavour nominal + noun naming a dish",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Classifies a dish by a characteristic ingredient or flavour.",
+        "details": "In <i>chicken soup</i>, chicken helps identify the kind of soup. In <i>vanilla ice cream</i>, vanilla specifies the flavour. A name alone leaves open how a flavour was produced. Other relations are possible, as when <i>baby food</i> identifies the intended eater.",
+        "examples": [
+          {
+            "form": "some [chicken soup] to his room",
+            "note": "A type of soup.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/1/Article247_87.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a quart brick of [vanilla ice cream]",
+            "note": "A flavour of ice cream.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/37/ArticleIP_2566.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "nom-n-mod-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "material-nominal-modifier-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A menu can contrast <i>vanilla ice cream</i> with <i>chocolate ice cream</i> before giving any recipe. In <i>baby food</i>, substituting an ingredient for <i>baby</i> changes the relation.",
+        "evidence": "OANC supplies menu-like descriptions. The precise ingredients and whether speakers distinguish ingredient from flavour here remain open.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Chicken soup and vanilla ice cream",
+      "summary": "A food name can give a clue about a recipe or tell you which flavour to expect.",
+      "body": "Who is going to eat the soup? The word <i>chicken</i> leaves that open. In <i>baby food</i> the first word gives you the intended eater. Compare <i>vanilla ice cream</i>, where you learn the flavour.",
+      "examples": [
+        {
+          "text": "Jo ordered [chicken soup].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo bought [baby food].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A food name can give a clue about a recipe or tell you which flavour to expect.",
+      "explain": "Ask whether the first word points to a possible ingredient, a flavour or the person the food is for. A menu label alone may leave some of this open.",
+      "examples": [
+        {
+          "text": "Jo ordered [chicken soup].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo bought [baby food].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Invent a menu. Have partners explain what the first word in each dish name tells a customer."
+    },
+    "child": {
+      "hook": "Is chicken soup for chickens?",
+      "explain": "The name tells you something about the soup. A bowl of chicken soup can be for anyone at the table.",
+      "examples": [
+        {
+          "text": "Jo ordered [chicken soup].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Invent an ice cream flavour and put its name before <i>ice cream</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Food names in <i>chicken soup</i> and <i>vanilla ice cream</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/food-nominal-modifier-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

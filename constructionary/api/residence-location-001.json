@@ -1,0 +1,152 @@
+{
+  "id": "residence-location-001",
+  "name": "A home with <i>live</i> or <i>reside</i> and a place",
+  "pattern": "Residence verb + PP giving a place of residence.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/residence-location-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/residence-location-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/residence-location-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/residence-location-001/"
+  },
+  "entry": {
+    "id": "residence-location-001",
+    "name": "A home with <i>live</i> or <i>reside</i> and a place",
+    "pattern": "Residence verb + PP giving a place of residence.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies where someone has a home, even a temporary one.",
+        "details": "The place helps select the residence sense of <i>live</i>. In <i>She lived to be ninety</i> the issue is length of life. A place can also give the setting for an activity without saying where someone lives.",
+        "examples": [
+          {
+            "form": "He has [lived in a series of residential hotels] since that time",
+            "note": "Successive homes can fill the place slot.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/fiction/eggan/TheStory.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "temporarily [reside in the U.S.]",
+            "note": "A country can serve as the location.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4470.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [live in York].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We danced in York.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to",
+        "notes": "The town where someone lives need not be the destination of a journey."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The place helps select the residence sense of <i>live</i>.",
+        "evidence": "The OANC excerpts illustrate the frame. Successive homes can fill the place slot. A country can serve as the location. The comparison is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Live in York",
+      "summary": "Which sentence gives our home town?",
+      "body": "Both sentences locate us in York. We might have gone there for just one night of dancing.",
+      "examples": [
+        {
+          "text": "We [live in York].",
+          "from": "entry"
+        },
+        {
+          "text": "We danced in York.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Which sentence gives our home town?",
+      "explain": "The place helps select the residence sense of <i>live</i>. In <i>She lived to be ninety</i> the issue is length of life. A place can also give the setting for an activity without saying where someone lives.",
+      "examples": [
+        {
+          "text": "We [live in York].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We danced in York.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give learners a list of visitors and residents. Have them use the same place phrase to report a visit and identify a home."
+    },
+    "child": {
+      "hook": "Which sentence gives our home town?",
+      "explain": "York is where we live. We could have travelled a long way to dance there.",
+      "examples": [
+        {
+          "text": "We [live in York].",
+          "from": "entry"
+        },
+        {
+          "text": "We danced in York.",
+          "from": "entry"
+        }
+      ],
+      "play": "Invent a home for a travelling bear and a place where it dances."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"A home with <i>live</i> or <i>reside</i> and a place.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/residence-location-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

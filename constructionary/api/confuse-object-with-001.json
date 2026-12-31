@@ -1,0 +1,146 @@
+{
+  "id": "confuse-object-with-001",
+  "name": "Mistaken Identification with <i>confuse X with Y</i>",
+  "pattern": "VP[confuse + NP identifying one item + with-PP identifying another]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/confuse-object-with-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/confuse-object-with-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/confuse-object-with-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/confuse-object-with-001/"
+  },
+  "entry": {
+    "id": "confuse-object-with-001",
+    "name": "Mistaken Identification with <i>confuse X with Y</i>",
+    "pattern": "VP[confuse + NP identifying one item + with-PP identifying another]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports a failure to keep two people, things or ideas distinct.",
+        "details": "In <i>Jo confused Lee with Sam</i>, Jo makes the mistake. In <i>Jo confused Lee with a riddle</i>, Lee is puzzled and the riddle supplies the means. The same word order supports both readings.",
+        "examples": [
+          {
+            "form": "the French don't [confuse bourgeois morality with public morality]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1776.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "no one has ever [confused me with Charles Bronson].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/32/ArticleIP_2023.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [confused Lee with Sam].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo confused Lee with a riddle.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "instrumental-with-np-001",
+        "relationship": "related-to",
+        "notes": "An instrument helps cause puzzlement. The second item in a mix-up is a potential mistaken identity."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The object can remain entirely unaware of a mistake. An instrumental reading instead presents the object referent as experiencing confusion.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Confuse someone with somebody else",
+      "summary": "Reports a failure to keep two people, things or ideas distinct.",
+      "body": "Which person made the mistake? In the first example Jo did. In the second Jo gave Lee a puzzle that left Lee wondering.",
+      "examples": [
+        {
+          "text": "Jo [confused Lee with Sam].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo confused Lee with a riddle.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reports a failure to keep two people, things or ideas distinct.",
+      "explain": "Compare the role of Lee in each example. Try replacing Sam with a different person and the riddle with a complicated map.",
+      "examples": [
+        {
+          "text": "Jo [confused Lee with Sam].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo confused Lee with a riddle.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write two short scenes beginning <i>Jo confused Lee with…</i> and ask partners who was confused in each."
+    },
+    "child": {
+      "hook": "Who got Lee and Sam mixed up?",
+      "explain": "Jo mixed them up. Lee might never know that Jo made a mistake.",
+      "examples": [
+        {
+          "text": "Jo [confused Lee with Sam].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Give two toy animals similar names. Tell a friend which one you confused with the other."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Mistaken Identification with <i>confuse X with Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/confuse-object-with-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

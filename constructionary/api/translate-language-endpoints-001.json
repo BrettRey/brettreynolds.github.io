@@ -1,0 +1,181 @@
+{
+  "id": "translate-language-endpoints-001",
+  "name": "Translating <i>from</i> one language <i>into</i> another",
+  "pattern": "translate + text NP + optional from + source language and optional into or to + target language",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/translate-language-endpoints-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/translate-language-endpoints-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/translate-language-endpoints-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/translate-language-endpoints-001/"
+  },
+  "entry": {
+    "id": "translate-language-endpoints-001",
+    "name": "Translating <i>from</i> one language <i>into</i> another",
+    "pattern": "translate + text NP + optional from + source language and optional into or to + target language",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the language a text starts in, the language it ends up in, or both.",
+        "details": "A language after <i>from</i> is the starting point. A language after <i>into</i> or <i>to</i> is the destination. The text can become the subject in a passive while the language roles stay put.",
+        "examples": [
+          {
+            "form": "[translate the last News Quiz from English to German]",
+            "note": "English is the source and German the target.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_35741.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[translated his native expression into English]",
+            "note": "English is the destination. The source language goes unnamed in this phrase.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL16_4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[translated from the Spanish] by Edith Grossman",
+            "note": "The text is described through its source language. The by phrase names the translator.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/24/ArticleIP_1286.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [translated the story from French].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo [translated the story into French].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "source-complement-001",
+        "relationship": "related-to",
+        "notes": "The original language can be named by a from phrase."
+      },
+      {
+        "id": "goal-complement-001",
+        "relationship": "related-to",
+        "notes": "The resulting language resembles a goal, though there need be no physical journey."
+      },
+      {
+        "id": "transformation-into-alternation-001",
+        "relationship": "related-to",
+        "notes": "A change of language retains a text as object here. Neither language is a moving participant."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-translate",
+        "locator": "V n from n or V n from n into n; V n into n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Replacing <i>from</i> with <i>into</i> before a single language reverses its role without changing the translator or the text.",
+        "evidence": "The full translation in OANC names both languages. The other passages illustrate single endpoints, including a passive use. COBUILD supplies the comparison with into.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Is French the starting language?",
+      "summary": "Name the language you start with, the one you finish with or both.",
+      "body": "If Jo translates from French, you know the language of the original. If Jo translates into French, you know the language of the new version. You can name both languages in the same sentence.",
+      "examples": [
+        {
+          "text": "Jo [translated the story from French].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [translated the story into French].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies the language a text starts in, the language it ends up in, or both.",
+      "explain": "Draw an arrow from French to Spanish. Ask which sentence describes that arrow and which would fit an arrow going the other way.",
+      "examples": [
+        {
+          "text": "Jo [translated the story from French].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo [translated the story into French].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Supply a starting language and an ending language. Take turns leaving one out and explaining which information remains."
+    },
+    "child": {
+      "hook": "Which book is in French?",
+      "explain": "Look for <i>from</i> to find the language Jo starts with and <i>into</i> for the language Jo writes in.",
+      "examples": [
+        {
+          "text": "Jo [translated the story from French].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [translated the story into French].",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw a book on each side of an arrow. Name the languages and describe the trip the story takes."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Translating <i>from</i> one language <i>into</i> another.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/translate-language-endpoints-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

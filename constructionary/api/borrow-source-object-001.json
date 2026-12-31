@@ -1,0 +1,173 @@
+{
+  "id": "borrow-source-object-001",
+  "name": "Lender and borrowed item with <i>borrow from</i>",
+  "pattern": "<i>Borrow</i> + optional object NP + <i>from</i> + source NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/borrow-source-object-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/borrow-source-object-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/borrow-source-object-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/borrow-source-object-001/"
+  },
+  "entry": {
+    "id": "borrow-source-object-001",
+    "name": "Lender and borrowed item with <i>borrow from</i>",
+    "pattern": "<i>Borrow</i> + optional object NP + <i>from</i> + source NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies where something comes from, optionally naming what is taken on loan or adopted.",
+        "details": "Without an object a financial context commonly supplies money. The source can also be a text or an institution whose ideas or language someone adopts. That use need not imply repayment.",
+        "examples": [
+          {
+            "form": "The federal government [borrows from the public] to finance a deficit.",
+            "note": "The purpose suggests funds.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/d01591sp.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Advocates also might [borrow ideas from other states].",
+            "note": "Ideas are the object and the other states supply them.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Media/Weak_economy.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Indeed, the screenwriters [borrowed lines from the court transcript].",
+            "note": "A document supplies wording.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/44/ArticleIP_3451.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [borrowed from the bank].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "We [borrowed fifty dollars from the bank].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "implicit-object-use-001",
+        "relationship": "related-to",
+        "notes": "The object can be inferred without identifying a specific sum."
+      },
+      {
+        "id": "source-complement-001",
+        "relationship": "related-to",
+        "notes": "The source can be a lender or the origin of adopted material."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f11-3112",
+        "locator": "Opening pair with borrow",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Pairs borrowing from banks with borrowing a stated resource."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A financial institution can remain the source whether or not the amount appears as object.",
+        "evidence": "The corpus shows an implicit resource in finance and explicit objects in figurative borrowing. The amount pair is a constructed probe.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Who lent it and how much?",
+      "summary": "The bank is the lender in both sentences. Only one says how much changed hands.",
+      "body": "In <i>she borrowed a line from a poem</i> the poem supplies the words. Nobody expects her to return them.",
+      "examples": [
+        {
+          "text": "We [borrowed from the bank].",
+          "from": "entry"
+        },
+        {
+          "text": "We [borrowed fifty dollars from the bank].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The bank is the lender in both sentences. Only one says how much changed hands.",
+      "explain": "Contrast a source with a borrowed item and ask when repayment makes sense.",
+      "examples": [
+        {
+          "text": "We [borrowed from the bank].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We [borrowed fifty dollars from the bank].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Remove the object from three reports of borrowing. Ask what a listener can still guess."
+    },
+    "child": {
+      "hook": "A loan from the bank",
+      "explain": "The bank lent us some money. How much could it have been?",
+      "examples": [
+        {
+          "text": "We [borrowed from the bank].",
+          "from": "entry"
+        }
+      ],
+      "play": "Add your own amount after <i>borrowed</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Lender and borrowed item with <i>borrow from</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/borrow-source-object-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

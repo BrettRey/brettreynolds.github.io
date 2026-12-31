@@ -4,7 +4,7 @@
 - pattern: Unsuffixed *go* or *come* directly followed by a plain-form VP.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/go-come-bare-verb-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -20,6 +20,7 @@ In *Go get a towel*, the person sent off is also the one to fetch the towel. In 
 
 - Compare: Movement and an activity with *go and* or *come and* (`go-and-motion-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`): A purpose can also be expressed with *to*, as in *We walked over to check*.
+- Compare: Contributing to an outcome with *help* + plain form (`help-plain-complement-001`)
 
 ## Sources
 

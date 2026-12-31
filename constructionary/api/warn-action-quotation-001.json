@@ -1,0 +1,181 @@
+{
+  "id": "warn-action-quotation-001",
+  "name": "Reporting a warning with <i>to</i> or quoting the warning",
+  "pattern": "warn + addressee NP + to-infinitival, optionally negative, or warn + quoted words",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/warn-action-quotation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/warn-action-quotation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/warn-action-quotation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/warn-action-quotation-001/"
+  },
+  "entry": {
+    "id": "warn-action-quotation-001",
+    "name": "Reporting a warning with <i>to</i> or quoting the warning",
+    "pattern": "warn + addressee NP + to-infinitival, optionally negative, or warn + quoted words",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a warning by naming the action recommended to someone or by giving the words used.",
+        "details": "The infinitival can identify a precaution or an action to avoid. A quotation can do that too, but it can also present a danger or consequence and leave the precaution unstated. The addressee can be named outside the quotation.",
+        "examples": [
+          {
+            "form": "my mom had always [warned us to be very careful about what we put on paper]",
+            "note": "The precaution is explicit.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/GregoryAvis.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[warned Americans not to travel to Indonesia]",
+            "note": "The negative infinitival gives the action to avoid.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/4/Article247_585.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "President Clinton [warned, \"I will not allow a risky plan to become law.\"]",
+            "note": "The quotation is a declaration. The reporter does not give a separate direction to an addressee.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/51/ArticleIP_32209.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Sam [warned Jo to stay off the ice].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Sam [warned, “The ice is thin.”]",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "warning-addressee-alternation-001",
+        "relationship": "related-to",
+        "notes": "Compare warning someone against an action. A positive precaution can be expressed directly with to."
+      },
+      {
+        "id": "direct-quotation-001",
+        "relationship": "related-to",
+        "notes": "The wording quoted need not be an imperative."
+      },
+      {
+        "id": "object-control-infinitival-001",
+        "relationship": "related-to",
+        "notes": "The person warned supplies the understood subject in the infinitival example."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-warn",
+        "locator": "V n to-inf; V with quote, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A quoted warning can leave the recommended response for the listener to infer. A directive report with a to-infinitival specifies the action or restraint.",
+        "evidence": "COBUILD pairs these patterns. The OANC quotation has declarative form. The constructed examples illustrate a possible inference from a danger to a precaution, not a necessary equivalence.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What should Jo do?",
+      "summary": "A warning can tell people what to do or leave them to work it out.",
+      "body": "Thin ice sounds dangerous. Hearing Sam’s words, you might decide to stay on the bank. In the other version the reporter tells you exactly what Sam wanted Jo to do.",
+      "examples": [
+        {
+          "text": "Sam [warned Jo to stay off the ice].",
+          "from": "entry"
+        },
+        {
+          "text": "Sam [warned, “The ice is thin.”]",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents a warning by naming the action recommended to someone or by giving the words used.",
+      "explain": "Ask which report gives precise advice. Suggest different precautions prompted by the same quotation. Discuss what extra information a reporter adds by choosing one.",
+      "examples": [
+        {
+          "text": "Sam [warned Jo to stay off the ice].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Sam [warned, “The ice is thin.”]",
+          "from": "entry"
+        }
+      ],
+      "activity": "Choose a warning sign. Read its words aloud, then report what it warns visitors to do. Check whether everyone infers the same action."
+    },
+    "child": {
+      "hook": "Can Jo skate here?",
+      "explain": "Sam tells Jo to stay off the ice. Saying that the ice is thin can warn someone too.",
+      "examples": [
+        {
+          "text": "Sam [warned Jo to stay off the ice].",
+          "from": "entry"
+        },
+        {
+          "text": "Sam [warned, “The ice is thin.”]",
+          "from": "entry"
+        }
+      ],
+      "play": "Give a warning about a slippery floor. Then say what you want people to do."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Reporting a warning with <i>to</i> or quoting the warning.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/warn-action-quotation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "instruct-subject-direction-001",
+  "name": "Instructing people <i>in</i> a subject, <i>on</i> a topic or <i>to</i> act",
+  "pattern": "instruct + person NP + (in or on + topic NP, or to-infinitival)",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/instruct-subject-direction-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/instruct-subject-direction-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/instruct-subject-direction-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/instruct-subject-direction-001/"
+  },
+  "entry": {
+    "id": "instruct-subject-direction-001",
+    "name": "Instructing people <i>in</i> a subject, <i>on</i> a topic or <i>to</i> act",
+    "pattern": "instruct + person NP + (in or on + topic NP, or to-infinitival)",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents someone as receiving teaching on a subject or directions to carry out an action.",
+        "details": "<i>In</i> and <i>on</i> can identify what a lesson covers. With <i>to</i> followed by a plain verb, the person instructed gets a direction. A lesson can include directions, so the distinction concerns what the report makes explicit.",
+        "examples": [
+          {
+            "form": "[instruct their children in social and moral rules]",
+            "note": "The phrase identifies an area of teaching.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/non-fiction/OUP/Berk/ch2.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[instructed them on Western culture and travel]",
+            "note": "The object identifies the learners and the following phrase gives the subject.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-5.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[instructed the jurors in the O.J. Simpson civil trial to ignore everything that happened in the criminal trial]",
+            "note": "The trial identifies the jurors. The infinitival expresses the direction.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/32/ArticleIP_2035.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [instructed the crew in first aid].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee [instructed the crew to fetch a blanket].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "order-actor-outcome-001",
+        "relationship": "related-to",
+        "notes": "Giving someone an instruction to act resembles issuing an order."
+      },
+      {
+        "id": "teach-fact-action-001",
+        "relationship": "related-to",
+        "notes": "Teaching someone to perform a skill and instructing them to act can have different consequences."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-instruct",
+        "locator": "V n in n; V n on n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The topic version alone need not direct the listener to take action. The infinitival can specify an action without presenting it as a skill taught.",
+        "evidence": "COBUILD groups the in and on versions. The direction comparison rests on OANC. The choice between topic prepositions in particular subject areas remains open.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Was it a lesson or an instruction?",
+      "summary": "An instructor can teach a subject or tell someone to do a job.",
+      "body": "The crew receives instruction in first aid in one account. In the next they have a job to do. Lee can also give them a lesson <i>on first aid</i>.",
+      "examples": [
+        {
+          "text": "Lee [instructed the crew in first aid].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [instructed the crew to fetch a blanket].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents someone as receiving teaching on a subject or directions to carry out an action.",
+      "explain": "Compare <i>in first aid</i> with <i>to give first aid</i>. Which names a subject to learn about? Which tells the crew what to do?",
+      "examples": [
+        {
+          "text": "Lee [instructed the crew in first aid].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee [instructed the crew to fetch a blanket].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Invent a safety lesson. Name the subject, then report a direction someone gave during the lesson."
+    },
+    "child": {
+      "hook": "What did the crew have to do?",
+      "explain": "Lee can give a lesson about first aid or tell the crew to fetch something. Listen for the word after <i>crew</i>.",
+      "examples": [
+        {
+          "text": "Lee [instructed the crew in first aid].",
+          "from": "entry"
+        },
+        {
+          "text": "Lee [instructed the crew to fetch a blanket].",
+          "from": "entry"
+        }
+      ],
+      "play": "Choose a class topic. Give an instruction for a game about that topic."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Instructing people <i>in</i> a subject, <i>on</i> a topic or <i>to</i> act.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/instruct-subject-direction-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

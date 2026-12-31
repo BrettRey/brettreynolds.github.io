@@ -1,0 +1,181 @@
+{
+  "id": "comment-topic-content-001",
+  "name": "Commenting <i>on</i> a topic or commenting <i>that</i> something is so",
+  "pattern": "comment + on + topic NP or comment + declarative content clause",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/comment-topic-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/comment-topic-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/comment-topic-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/comment-topic-content-001/"
+  },
+  "entry": {
+    "id": "comment-topic-content-001",
+    "name": "Commenting <i>on</i> a topic or commenting <i>that</i> something is so",
+    "pattern": "comment + on + topic NP or comment + declarative content clause",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports the subject of a remark or gives the point the speaker made.",
+        "details": "A topic can be named without giving a position on it. A clause introduced by <i>that</i> can state an assessment or observation. A direct quotation can present the words of the comment. A topic and quoted words can occur in the same report.",
+        "examples": [
+          {
+            "form": "[commented on the deal]",
+            "note": "The expression identifies the subject of the remarks.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2654.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Participants [commented that there are good solid audits being performed]",
+            "note": "The report gives an assessment.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/d03419sp.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[commented on the nature of art criticism]",
+            "note": "The topic comes before a second reporting verb and a quotation.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/47/ArticleIP_3951.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [commented on the soup].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo [commented that the soup was salty].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "inform-topic-content-001",
+        "relationship": "related-to",
+        "notes": "Inform normally names the audience as object. Comment needs no such object here."
+      },
+      {
+        "id": "indirect-report-001",
+        "relationship": "related-to",
+        "notes": "A declarative clause can supply the remark’s content."
+      },
+      {
+        "id": "direct-quotation-001",
+        "relationship": "related-to",
+        "notes": "A topic description need not prevent quotation of the words as well."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f12-comment",
+        "locator": "V on n; V that; V with quote, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A report with a topic alone can be consistent with opposing opinions. A that clause can attribute a particular opinion without claiming to quote it.",
+        "evidence": "COBUILD lists the three reporting forms. OANC gives the topic and content variants and a topic followed in the source by a separate speech report.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What did Jo think of the soup?",
+      "summary": "You can tell us what someone spoke about or what they said.",
+      "body": "The first version could fit a compliment or a complaint. The next tells you what Jo noticed. You still have to work out whether Jo likes salty soup.",
+      "examples": [
+        {
+          "text": "Jo [commented on the soup].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [commented that the soup was salty].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reports the subject of a remark or gives the point the speaker made.",
+      "explain": "Separate the topic of a comment from the assessment and from the exact words used. Discuss how far the assessment tells us whether Jo approves.",
+      "examples": [
+        {
+          "text": "Jo [commented on the soup].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo [commented that the soup was salty].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Write praise and criticism of the same dish. Give each report with <i>that</i> and test whether <i>commented on the soup</i> covers both."
+    },
+    "child": {
+      "hook": "What did Jo notice?",
+      "explain": "You know Jo talked about the soup. Read the longer sentence to find out what Jo said about it.",
+      "examples": [
+        {
+          "text": "Jo [commented on the soup].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo [commented that the soup was salty].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pick a food. Let a friend name the food and then report your comment about it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Commenting <i>on</i> a topic or commenting <i>that</i> something is so.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/comment-topic-content-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "restriction-on-target-001",
+  "name": "<i>A ban on parking</i>",
+  "pattern": "Nom[ban or restriction + PP[on + NP or gerund-participial clause]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/restriction-on-target-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/restriction-on-target-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/restriction-on-target-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/restriction-on-target-001/"
+  },
+  "entry": {
+    "id": "restriction-on-target-001",
+    "name": "<i>A ban on parking</i>",
+    "pattern": "Nom[ban or restriction + PP[on + NP or gerund-participial clause]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the activity or domain to which a prohibition or limit applies.",
+        "details": "In <i>a ban on parking near the gate</i>, parking near the gate is prohibited. <i>Restrictions on parking</i> could instead allow parking at selected times. The phrase can name the regulated activity even when the authority is unmentioned.",
+        "examples": [
+          {
+            "form": "the [ban on smoking in the federal workplace].",
+            "note": "An activity is prohibited in a specified setting.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/2/Article247_372.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[restrictions on exports of encryption technology]",
+            "note": "The NP identifies the exports subject to limits.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_22102.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "impose-burden-on-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "precaution-against-risk-001",
+        "relationship": "related-to"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In <i>The ban on parking ends today</i>, the parking phrase belongs with <i>ban</i> even though the verb does not impose anything.",
+        "evidence": "OANC shows both restriction nouns with post-head phrases. The independent subject test is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A ban on parking",
+      "summary": "Look after <i>on</i> to find out what a rule covers.",
+      "body": "A ban rules parking out. Restrictions could allow you to park for part of the day. Neither sentence names the person who made the rule.",
+      "examples": [
+        {
+          "text": "[The ban on parking] ends today.",
+          "from": "constructed"
+        },
+        {
+          "text": "[The restrictions on parking] end today.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Look after <i>on</i> to find out what a rule covers.",
+      "explain": "Keep the activity fixed and vary the rule. Ask whether the rule might allow an hour of parking.",
+      "examples": [
+        {
+          "text": "[The ban on parking] ends today.",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[The restrictions on parking] end today.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Design a sign for a ban and another for a time limit. Explain the difference."
+    },
+    "child": {
+      "hook": "Can we park here?",
+      "explain": "A ban on parking means you can’t park there while the ban lasts.",
+      "examples": [
+        {
+          "text": "[The ban on parking] ends today.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a sign for a ban on bikes in a garden."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"<i>A ban on parking</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/restriction-on-target-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

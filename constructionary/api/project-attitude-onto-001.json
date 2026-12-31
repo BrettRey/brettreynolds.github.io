@@ -1,0 +1,145 @@
+{
+  "id": "project-attitude-onto-001",
+  "name": "Attribution with <i>project X onto Y</i>",
+  "pattern": "VP[project + NP naming attitude or experience + onto-PP naming target]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/project-attitude-onto-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/project-attitude-onto-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/project-attitude-onto-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/project-attitude-onto-001/"
+  },
+  "entry": {
+    "id": "project-attitude-onto-001",
+    "name": "Attribution with <i>project X onto Y</i>",
+    "pattern": "VP[project + NP naming attitude or experience + onto-PP naming target]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents someone as reading their own concerns or views into another person or situation.",
+        "details": "In <i>Jo projected her fears onto Lee</i>, Jo supplies the fears. The sentence can challenge Jo’s understanding of Lee. Whether Lee actually shares any of those fears is a separate question.",
+        "examples": [
+          {
+            "form": "[project their problems onto others]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/28/ArticleIP_1628.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We all [project our own views and experiences onto the First Marriage].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2303.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [projected her fears onto Lee].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee told Jo about his fears.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "locative-theme-variant-001",
+        "relationship": "related-to",
+        "notes": "Projecting a picture onto a wall identifies a physical display surface. Here the target is interpreted through someone’s assumptions."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The target can be a person or a situation. The attribution leaves open whether the resulting interpretation happens to be correct.",
+        "evidence": "The OANC passages attest the wording in context. The constructed comparison illustrates the proposed limits of the reading.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Project your fears onto someone",
+      "summary": "Presents someone as reading their own concerns or views into another person or situation.",
+      "body": "Jo is nervous about the trip. She imagines Lee must be nervous too. Lee could be looking forward to it.",
+      "examples": [
+        {
+          "text": "Jo [projected her fears onto Lee].",
+          "from": "constructed"
+        },
+        {
+          "text": "Lee told Jo about his fears.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents someone as reading their own concerns or views into another person or situation.",
+      "explain": "Track whose fears are named in each example. Ask whether the first sentence supplies evidence from Lee himself.",
+      "examples": [
+        {
+          "text": "Jo [projected her fears onto Lee].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee told Jo about his fears.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Describe a character who assumes a teammate feels the same way. Give the teammate a line that challenges the assumption."
+    },
+    "child": {
+      "hook": "Is Lee worried too?",
+      "explain": "Jo thinks Lee is worried because she is worried herself. We could ask Lee.",
+      "examples": [
+        {
+          "text": "Jo [projected her fears onto Lee].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw two friends waiting for a trip. Give each a different thought bubble."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Attribution with <i>project X onto Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/project-attitude-onto-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

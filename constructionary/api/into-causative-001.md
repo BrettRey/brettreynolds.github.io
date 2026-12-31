@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NPᵢ + Comp:PP[into + gerund-participial Clause with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/into-causative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -17,6 +17,9 @@ In *talk someone into leaving*, *talk* supplies a means and the object supplies 
 
 ## Related constructions
 
+- Compare: Sudden starts with *burst into tears* or *break into song* (`burst-into-onset-001`)
+- Compare: Forcing someone *into* a situation or *to* act (`force-outcome-alternation-001`)
+- Compare: Inducing a State with *force X into Y* or *talk X into Y* (`induce-nominal-state-into-001`)
 - A kind of: Verb Phrase (`vp-001`): Causation is expressed through the object and *into*-phrase inside the VP.
 - Compare: Caused-Motion Construction (`caused-motion-001`): Both pair an object with an endpoint. Here the endpoint is a situation expressed by a gerund-participial clause.
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): Both can license an object to which the result applies.

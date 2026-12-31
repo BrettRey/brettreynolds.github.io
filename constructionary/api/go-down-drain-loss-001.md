@@ -4,7 +4,7 @@
 - pattern: VP[go + down the drain or down the tubes] with a resource, hope or enterprise at issue.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/go-down-drain-loss-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ With money or effort, the loss can consist in failing to secure a hoped-for retu
 - Compare: A prospect lost with *there goes X* (`there-goes-loss-001`): Both present loss as departure. The *there goes* formula can register a setback immediately.
 - Compare: Path Locative-Complement Construction (`path-complement-001`): Compare actual liquid moving through a drain. The waste reading requires no path in physical space.
 - Compare: Resource Use with *spend* or *waste X on Y* (`spend-resource-on-001`)
+- Compare: Waste with *throw X down the toilet* or *X down the toilet* (`throw-down-toilet-loss-001`)
 
 ## Projection
 

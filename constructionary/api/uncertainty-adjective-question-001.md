@@ -4,7 +4,7 @@
 - pattern: Predicative adjective of uncertainty + subordinate interrogative clause, finite or infinitival.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/uncertainty-adjective-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,10 @@ In *They’re unsure whether Jo left*, the open issue is whether the departure o
 
 ## Related constructions
 
+- Compare: Recognizing an extent with *aware how much* (`aware-how-degree-001`)
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): The subordinate question after *uncertain* can give a yes-or-no choice.
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`): In *unsure which train to take* the choice concerns a prospective action.
+- Compare: An unsettling open question with *worried whether* (`worried-whether-001`)
 
 ## Sources
 

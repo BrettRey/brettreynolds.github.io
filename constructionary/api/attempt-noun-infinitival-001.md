@@ -4,7 +4,7 @@
 - pattern: Nominal headed by *attempt* or *effort* with a to-infinitival complement.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/attempt-noun-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,8 +19,10 @@ The infinitival supplies the goal and leaves its achievement open. In *her attem
 
 ## Related constructions
 
+- Compare: *An attempt at baking bread* (`attempt-at-activity-001`)
 - Compare: Infinitival Relative Modifier (`infinitival-relative-modifier-001`): In the relative construction, the head noun corresponds to a gap in the infinitival.
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`): The goal can also be introduced outside the NP, as in *She fetched a key to open the lock*.
+- Compare: *A duty to help* (`duty-permission-infinitival-001`)
 - Compare: An attitude towards doing something with *objection to* or *aversion to* (`objection-to-activity-001`)
 
 ## Sources

@@ -4,7 +4,7 @@
 - pattern: Imperative have + indefinite NP with a favourable modifier and a noun naming a time or experience.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/have-good-wish-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -22,6 +22,7 @@ The period can be adapted to the occasion. *Have a good trip* addresses a travel
 
 - A kind of: Imperative Clause (`imperative-clause-001`): An imperative clause can realize a wish. Here *have* introduces the hoped-for experience.
 - Compare: *Here’s to X* (`heres-to-toast-001`): Both can express good wishes. The leave-taking addresses the person about to have the experience directly.
+- Compare: Advice and farewell with *take it easy* (`take-it-easy-001`)
 - Compare: Returning a wish with *You too* (`you-too-reciprocal-001`)
 
 ## Projection

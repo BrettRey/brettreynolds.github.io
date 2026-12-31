@@ -4,7 +4,7 @@
 - pattern: PP[*in* + genitive + *view* or *opinion*] framing a claim or question
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-genitive-viewpoint-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,9 +19,12 @@ The person identified by the genitive can differ from the speaker and from the s
 
 ## Related constructions
 
+- Compare: Attributing a judgement with *by all accounts* or *by all reports* (`by-all-accounts-001`)
 - Compare: Acceptance with *fine by me* (`fine-by-acceptability-001`)
 - Compare: Shifting the focus with *for my part* (`for-genitive-part-001`)
+- Compare: Framing an assessment with *from my perspective* or *from a technical standpoint* (`from-perspective-frame-001`)
 - Compare: Personal verdict with *if you ask me* (`if-you-ask-me-001`): The speaker can volunteer a personal assessment with either *if you ask me* or *in my view*. The viewpoint phrase also allows another person as source.
+- Compare: Visibility with *in full view* or *in plain view* (`in-view-visibility-001`)
 - Compare: Approval with *to someone’s credit* (`to-genitive-credit-001`)
 
 ## Projection

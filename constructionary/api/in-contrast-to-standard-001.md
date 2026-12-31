@@ -4,7 +4,7 @@
 - pattern: *In contrast to* + NP supplying the other term of a comparison.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/in-contrast-to-standard-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,6 +23,7 @@ The dimension may be left to context. In *In contrast to the hall, the kitchen w
 - Compare: Clarifying a contrast with *as opposed to* (`as-opposed-to-contrast-001`): Both can mark an alternative for comparison. The comparison here may precede the description or follow *be*.
 - Compare: Contrasting facts with *whereas*, *while* or *whilst* (`whereas-while-contrast-001`): A *whereas* clause can spell out the other description explicitly.
 - Compare: Dimension of assessment with *in terms of* (`in-terms-of-dimension-001`): Compare *in terms of temperature*, which names the dimension, with *in contrast to the hall*, which names the other place.
+- Compare: Agreement and mismatch with *in step with* and *out of step with* (`in-out-alignment-001`)
 
 ## Projection
 

@@ -4,7 +4,7 @@
 - pattern: *You bet* as an independent affirmative response, optionally followed by a term of address.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/you-bet-affirmation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ The action performed depends on the prior turn. The speaker can grant permission
 
 ## Related constructions
 
+- Compare: Surprise with *I’ll be darned!* (`ill-be-darned-surprise-001`)
 - Compare: Emphatic Polarity Response Family (`emphatic-polarity-response-001`): The formula can emphatically affirm without an overt *yes* or *yeah*.
 - Compare: Permission with *can I* or *may I* (`can-may-i-permission-001`): An affirmative response to a request for permission can grant it.
 - Compare: Strong agreement with *You can say that again!* (`you-can-say-that-again-001`)

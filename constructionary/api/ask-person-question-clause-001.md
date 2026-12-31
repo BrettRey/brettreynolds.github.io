@@ -4,7 +4,7 @@
 - pattern: VP[ask + NP denoting addressee + finite subordinate interrogative clause]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/ask-person-question-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -23,7 +23,9 @@ The addressee need not be the subject of the embedded question. In *Jo asked Lee
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): An open question can specify information to be supplied.
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): A closed question can present alternatives with *whether*.
 - Compare: Reporting a Message with *tell* or *inform X that…* (`tell-addressee-that-001`): The message after *tell* can supply an answer.
+- Compare: Asking someone about a topic or putting a question to them (`ask-topic-issue-001`)
 - Compare: Teaching a Procedure with *show* or *teach X how to…* (`show-person-how-to-001`)
+- Compare: Telling someone *that* something happened or *how* it happened (`tell-message-issue-001`)
 
 ## Sources
 

@@ -4,7 +4,7 @@
 - pattern: VP[let + NP + plain-form non-finite clause]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/let-permissive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -14,6 +14,7 @@ Presents an action as permitted or allowed to proceed.
 
 ## Related constructions
 
+- Compare: Dismissal with *let someone go* (`let-go-dismissal-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Inclusive *let’s* Imperative (`lets-inclusive-001`)
 - Compare: Open *let* Imperative (`open-let-imperative-001`)

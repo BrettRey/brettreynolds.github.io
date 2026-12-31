@@ -4,7 +4,7 @@
 - pattern: VP[verb + material/theme Od + goal PP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/locative-theme-variant-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -16,6 +16,8 @@ Presents a material or moved entity as direct object and a location as goal.
 
 - A kind of: Caused-Motion Construction (`caused-motion-001`)
 - Alternates with: Locative Location-Object Frame (`locative-location-variant-001`): In *sprayed paint onto the panel* the material is the object. In *sprayed the panel with paint* the location is the object. The alternation depends on the verb and sense.
+- Compare: Attribution with *project X onto Y* (`project-attitude-onto-001`)
+- Compare: Distribution across a Surface with *spread X over Y* (`spread-material-over-001`)
 
 ## Sources
 

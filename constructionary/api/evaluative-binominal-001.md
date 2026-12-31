@@ -4,7 +4,7 @@
 - pattern: NP[... Nom₁ of NP₂], with Nom₁ predicated of the referent of NP₂
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-binominal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Evaluates the person or thing introduced by the second nominal.
 
 ## Related constructions
 
+- Compare: Characterizing someone as *a bundle of X* (`bundle-of-person-001`)
 - A kind of: Noun Phrase (`np-001`): The whole expression is an NP.
 - Compare: Qualified description with *something of a* (`something-of-a-description-001`)
 

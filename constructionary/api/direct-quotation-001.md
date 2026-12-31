@@ -4,7 +4,7 @@
 - pattern: quotation + reporting predicate or reporting predicate + quotation
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/direct-quotation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -15,10 +15,17 @@ Presents words as directly voiced or displayed against a reporting frame.
 ## Related constructions
 
 - Compare: Routes and communicative roles with *by way of* (`by-way-of-001`)
+- Compare: Claiming *to be* something and claiming *that* something is so (`claim-speaker-alternation-001`)
+- Compare: Commenting *on* a topic or commenting *that* something is so (`comment-topic-content-001`)
+- Compare: The topic and content of a complaint (`complaint-topic-content-001`)
 - Compare: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - Compare: Indirect Speech Report (`indirect-report-001`): *Jo said, “I’m ready”* presents a quotation in the original speaker’s terms. *Jo said that she was ready* reports content from the reporting context.
 - Compare: Echo Rebuke *Don’t X me* (`dont-quote-me-rebuke-001`)
+- Compare: Ordering someone *to* act or ordering *that* something be done (`order-actor-outcome-001`)
+- Compare: Direct Quotation with an Addressee Object (`quotation-with-addressee-001`)
 - Kinds of this: Quotative Inversion (`quotative-inversion-001`)
+- Compare: Message and target with *shout at* (`shout-message-target-001`)
+- Compare: Reporting a warning with *to* or quoting the warning (`warn-action-quotation-001`)
 
 ## Sources
 

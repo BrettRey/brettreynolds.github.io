@@ -4,7 +4,7 @@
 - pattern: NP with a compound determinative in *-thing*, *-one* or *-body* followed by an adjective phrase in modifier function.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/indefinite-posthead-adjective-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ In *something useful* the short adjective follows the compound. Compare *a usefu
 
 ## Related constructions
 
+- Compare: An unnamed feature with *there’s something odd about it* (`existential-something-about-in-001`)
 - Compare: Fused Determiner-Head Construction (`fused-determiner-head-001`): The broader entry records both the working analysis of compounds and a competing account of independent determinatives.
 - Compare: Post-head modification with an expanded adjective phrase (`posthead-adjp-dependent-001`): In *people willing to help* the adjective has a dependent. In *someone new* a bare adjective suffices.
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): A short modifier can precede a noun in *a new helper*.

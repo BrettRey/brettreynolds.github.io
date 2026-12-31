@@ -4,7 +4,7 @@
 - pattern: Referent + *be* + modified *known as* + name, or a supplementary past-participial clause with the same wording after a referring expression.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/known-as-alias-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,8 @@ Supplies a name for the same referent and indicates how it relates to another na
 
 ## Related constructions
 
+- Compare: Forms of Address with *call X by name* (`call-person-by-name-001`)
+- Compare: Renaming with *change a name to X* (`change-name-to-001`)
 - Compare: Reputation with *famous as* and *notorious as* (`famous-as-role-001`)
 - Compare: Naming *as*-Clause: *as it is called*, *as they are known* (`naming-as-clause-001`): In *the Rossio, as it is known* the name precedes the supplement. In *better known as the Rossio* the name follows *as*.
 - Compare: Subjectless Participial Supplement (`participial-clause-supplement-001`): A name can be introduced in a supplement with the past participle *known*.

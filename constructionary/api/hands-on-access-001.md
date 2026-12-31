@@ -4,7 +4,7 @@
 - pattern: VP[*get* or *lay* + subject-linked genitive + *hands on* + target NP]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/hands-on-access-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -19,6 +19,7 @@ An abstract target such as information can be obtained without any physical cont
 
 ## Related constructions
 
+- Compare: Proximity with *close/near at hand* (`close-near-at-hand-001`)
 - Compare: *way*-Motion Construction (`way-motion-001`): Both patterns link a genitive to the subject. *Hands on* identifies a target of access, whereas *way* with a path phrase describes progress.
 
 ## Projection

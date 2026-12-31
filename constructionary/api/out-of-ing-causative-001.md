@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + Od:NPᵢ + Comp:PP[out of + gerund-participial Clause with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/out-of-ing-causative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -18,6 +18,7 @@ Presents the object referent as caused to abandon an action or prevented from ca
 ## Related constructions
 
 - Compare: Fraudulent Loss with *cheat X out of Y* (`cheat-person-out-of-001`)
+- Compare: Forcing someone *into* a situation or *to* act (`force-outcome-alternation-001`)
 - Compare: *into*-Causative (`into-causative-001`): Both link the matrix object to the understood subject of a gerund-participial and contrast in the result.
 - Compare: Caused-Motion Construction (`caused-motion-001`): The literal counterpart can have a spatial source after out of.
 - Compare: Prevention with *keep* or *prevent X from doing Y* (`prevent-from-ing-001`)

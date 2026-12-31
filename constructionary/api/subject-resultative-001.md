@@ -4,7 +4,7 @@
 - pattern: VP[Head:V + PredComp:XP predicated of the subject]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-resultative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -16,10 +16,14 @@ Uses a postverbal complement to specify the state the subject reaches.
 
 - Compare: Becoming something with *turn*, *grow* or *develop into* (`change-into-result-001`)
 - Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
+- Compare: Discovery with *come to light* and *bring to light* (`come-bring-to-light-001`)
 - Compare: Depictive Secondary Predication (`depictive-predication-001`)
 - Compare: *get* Passive (`get-event-passive-001`)
+- Compare: An expected response fails to occur in *go unnoticed* (`go-unnoticed-001`)
+- Compare: Continuing in a state with *stay* or *remain* (`persisting-predicative-state-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`)
+- Compare: Turning a colour and making something turn that colour (`turn-colour-alternation-001`)
 
 ## Sources
 

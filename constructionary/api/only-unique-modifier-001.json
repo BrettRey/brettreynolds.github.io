@@ -1,0 +1,153 @@
+{
+  "id": "only-unique-modifier-001",
+  "name": "Excluding alternatives with <i>the only</i> or <i>my only</i>",
+  "pattern": "NP[definite determiner + <i>only</i> + nominal]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/only-unique-modifier-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/only-unique-modifier-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/only-unique-modifier-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/only-unique-modifier-001/"
+  },
+  "entry": {
+    "id": "only-unique-modifier-001",
+    "name": "Excluding alternatives with <i>the only</i> or <i>my only</i>",
+    "pattern": "NP[definite determiner + <i>only</i> + nominal]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "The description identifies the entire set of relevant possibilities and excludes additional ones.",
+        "details": "Singular <i>the only seat</i> leaves a single possibility. Plural <i>the only seats</i> excludes further seats. Negating exclusiveness can leave membership intact.",
+        "examples": [
+          {
+            "form": "[The only way] to enjoy Maó is by foot.",
+            "note": "The writer excludes other means.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToMallorca.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "That was by no means [his only problem].",
+            "note": "The denial suggests additional problems.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/36/ArticleIP_2460.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "These are the only seats left.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "nom-adjp-mod-001",
+        "relationship": "related-to",
+        "notes": "The restriction comes before the noun and can follow a genitive determiner."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Test a genitive as well as the article, keeping the restriction inside the noun phrase. The focus use before a verb requires separate treatment.",
+        "evidence": "The writer excludes other means. The denial suggests additional problems.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-f1-only",
+        "locator": "det ADJ n / The 'only' group",
+        "relation": "discusses",
+        "note": "Background for the frame. The proposed limits here depend on the corpus examples.",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Are there any more?",
+      "summary": "Even a whole row can hold the only seats left.",
+      "body": "If these are the only seats left, every remaining seat is in this group. If they’re the seats by the door, we still have to ask whether any seats elsewhere are free.",
+      "examples": [
+        {
+          "text": "These are the only seats left.",
+          "from": "entry"
+        },
+        {
+          "text": "These are the seats by the door.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Even a whole row can hold the only seats left.",
+      "explain": "Compare <i>our only ticket</i> with <i>our only tickets</i>. The noun changes number while the exclusion remains.",
+      "examples": [
+        {
+          "text": "These are the only seats left.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "These are the seats by the door.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Point to some seats. What would finding an extra free seat do to each claim?"
+    },
+    "child": {
+      "hook": "Is there room for us?",
+      "explain": "Several seats can be left, but those are all there are.",
+      "examples": [
+        {
+          "text": "These are the only seats left.",
+          "from": "entry"
+        }
+      ],
+      "play": "Hold up some pencils and call them your only pencils. Now find another in your bag."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Excluding alternatives with <i>the only</i> or <i>my only</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/only-unique-modifier-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

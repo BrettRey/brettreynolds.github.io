@@ -4,7 +4,7 @@
 - pattern: Nom[Mod:AdjP Head:N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/nom-adjp-mod-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (d87b581)
+- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
 
 ## Meaning 1
 
@@ -21,6 +21,7 @@ Property attribution to nominal head
 ## Related constructions
 
 - Compare: Adjective (`adjective-001`)
+- Compare: Specifying a shade with *dark red* (`colour-shade-modifier-001`)
 - Compare: Clothing identified by colour with *in black* (`in-colour-clothing-001`)
 - Compare: A description after *something*, *anyone* or *nothing* (`indefinite-posthead-adjective-001`)
 - Interacts with: Letter-Case Modifier Construction (`letter-case-modifier-001`)
@@ -29,6 +30,7 @@ Property attribution to nominal head
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 - Compare: Nominal Pre-head Modifier (`nom-prehead-mod-001`)
 - Compare: Medial Adverb Phrase in a Nominal (`nominal-medial-adverb-001`)
+- Compare: Excluding alternatives with *the only* or *my only* (`only-unique-modifier-001`)
 - Compare: Assessing a skill with *a good cook* or *a good listener* (`performance-adjective-noun-001`)
 - Compare: Post-head modification with an expanded adjective phrase (`posthead-adjp-dependent-001`)
 - Compare: Post-head relevance in *the person concerned* (`posthead-relevance-001`)

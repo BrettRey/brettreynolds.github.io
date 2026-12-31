@@ -1,0 +1,145 @@
+{
+  "id": "under-the-impression-content-001",
+  "name": "Reporting a belief with <i>under the impression</i>",
+  "pattern": "<i>Be under the impression</i> + declarative content clause, optionally introduced by <i>that</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/under-the-impression-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/under-the-impression-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/under-the-impression-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/under-the-impression-content-001/"
+  },
+  "entry": {
+    "id": "under-the-impression-content-001",
+    "name": "Reporting a belief with <i>under the impression</i>",
+    "pattern": "<i>Be under the impression</i> + declarative content clause, optionally introduced by <i>that</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports what someone understands or understood to be the case.",
+        "details": "A past belief can prepare the listener for a correction. The words alone leave its truth open. A present belief can invite confirmation, as when you check what time a meeting starts.",
+        "examples": [
+          {
+            "form": "I was [under the impression] it was based on Webster's Ninth",
+            "note": "The belief follows directly.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL15_1.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I was not [under the impression] that horses worried much",
+            "note": "The writer denies holding the belief.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/verbatim/VOL17_3.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I was [under the impression that we started at ten].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "attributed-noun-be-that-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>My impression is that we start at ten</i>, with the holder of the belief identified by a genitive."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The relation between reporting a belief and implying an error.",
+        "evidence": "The content appears with and without <i>that</i>. Extension to nouns that imply error, such as <i>illusion</i>, needs separate evidence.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Did I get the time wrong?",
+      "summary": "Reports what someone understands or understood to be the case.",
+      "body": "A past belief can prepare the listener for a correction. The words alone leave its truth open. A present belief can invite confirmation, as when you check what time a meeting starts.",
+      "examples": [
+        {
+          "text": "I was [under the impression that we started at ten].",
+          "from": "constructed"
+        },
+        {
+          "text": "I was wrong about the start time.",
+          "from": "constructed",
+          "note": "Only the second speaker admits an error outright."
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reports what someone understands or understood to be the case.",
+      "explain": "<i>Be under the impression</i> + declarative content clause, optionally introduced by <i>that</i>. Compare <i>My impression is that we start at ten</i>, with the holder of the belief identified by a genitive.",
+      "examples": [
+        {
+          "text": "I was [under the impression that we started at ten].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I was wrong about the start time.",
+          "from": "constructed",
+          "note": "Only the second speaker admits an error outright."
+        }
+      ],
+      "activity": "Continue the first report once with confirmation and once with a correction."
+    },
+    "child": {
+      "hook": "Did I read the timetable right?",
+      "explain": "You can say what you thought while someone checks.",
+      "examples": [
+        {
+          "text": "I was [under the impression we had art today].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Answer once as if art is today and once as if it is tomorrow."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Reporting a belief with <i>under the impression</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/under-the-impression-content-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

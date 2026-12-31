@@ -1,0 +1,191 @@
+{
+  "id": "emission-source-alternation-001",
+  "name": "What pours out and what pours it out",
+  "pattern": "Emission + verb + from + source ↔ source + verb + emission (+ path), with verbs such as <i>pour</i> and <i>spout</i>.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/emission-source-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/emission-source-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/emission-source-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/emission-source-alternation-001/"
+  },
+  "entry": {
+    "id": "emission-source-alternation-001",
+    "name": "What pours out and what pours it out",
+    "pattern": "Emission + verb + from + source ↔ source + verb + emission (+ path), with verbs such as <i>pour</i> and <i>spout</i>.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes a flow by naming what comes out first or by making its source the subject.",
+        "details": "The source in the second frame already has a place in the first, inside a phrase with <i>from</i>. A third participant who causes the flow need never enter the picture. Compare <i>Jo poured water from the jug</i>, where Jo handles the jug and the jug remains the source.",
+        "examples": [
+          {
+            "form": "water [pouring down from the mountains]",
+            "note": "The water is in motion and the mountains give its source.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/HistoryMadeira.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[poured red-hot lava down its slopes]",
+            "note": "The subject is the volcano. The lava flows and the slopes supply its path.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz2/Bali-WhereToGo.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Flames began [spouting from the mountain’s peak].",
+            "note": "The flames come first and the source follows from.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToFWI.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Mount Pelée began [belching smoke and cinders]",
+            "note": "Another emission verb presents the mountain as subject and the material as object.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToFWI.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Water spouted from the fountain].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "[The fountain spouted water].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "source-complement-001",
+        "relationship": "related-to",
+        "notes": "The from-phrase locates the origin of the flow."
+      },
+      {
+        "id": "content-container-alternation-001",
+        "relationship": "related-to",
+        "notes": "A place can likewise become the subject with swarm. There the other participant appears in a with-phrase."
+      },
+      {
+        "id": "caused-motion-001",
+        "relationship": "related-to",
+        "notes": "A separate person can also cause the flow, as in pouring water from a jug."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-f10-source",
+        "locator": "Chapter 7, pattern combination 8, gush",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The source illustrates a flow and its outlet with gush. The proposed extension to pour and spout is assessed separately here."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "An emission and its source exchange prominence without introducing a separate agent.",
+        "evidence": "Water and lava illustrate the two arrangements with pour. The examples with other verbs support individual frames. The matching fountain pair is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Is the fountain doing anything new?",
+      "summary": "Both sentences describe the same spray. One starts with the water and the other with the fountain.",
+      "body": "Look for the fountain after <i>from</i> in the first sentence. It moves right to the front in the second. We still have just two things to draw.",
+      "examples": [
+        {
+          "text": "[Water spouted from the fountain].",
+          "from": "entry"
+        },
+        {
+          "text": "[The fountain spouted water].",
+          "from": "entry"
+        }
+      ],
+      "try": "Add <i>into the pool</i> to both sentences. Which words tell you where the water ends up?"
+    },
+    "teacher": {
+      "summary": "Track the source as it moves from a preposition’s complement to subject.",
+      "explain": "Compare <i>Lava poured from the volcano</i> and <i>The volcano poured lava down its slopes</i>. Have learners point to the moving material in each.",
+      "examples": [
+        {
+          "text": "[Water spouted from the fountain].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[The fountain spouted water].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Try <i>Jo poured water from a jug</i>. Count the participants. Ask which one now occupies the subject position and which still names the source."
+    },
+    "child": {
+      "hook": "What came out of the fountain?",
+      "explain": "Water shot out. You can tell the story starting with the water or with the fountain.",
+      "examples": [
+        {
+          "text": "[Water spouted from the fountain].",
+          "from": "entry"
+        }
+      ],
+      "play": "Draw one fountain. Point to the water and start there. Now point to the fountain and tell it again."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"What pours out and what pours it out.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/emission-source-alternation-001/ (snapshot 2026-12-31, 3fb87c8).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "3fb87c8",
+    "dirty_data": false
+  }
+}

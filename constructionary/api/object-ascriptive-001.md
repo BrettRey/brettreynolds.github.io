@@ -18,10 +18,12 @@ In *considered him a fool*, the NP *a fool* describes him. The predicative does 
 ## Related constructions
 
 - Interacts with: Bare Role Construction (`bare-role-001`)
+- Compare: Giving something a label with or without *as* (`label-as-alternation-001`)
 - A kind of: Verb Phrase (`vp-001`): The active VP contains an object and a predicative complement.
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): The resultative presents a property as a result of the event.
 - Compare: Ditransitive VP (Double-object Construction) (`ditransitive-vp-001`): Two NPs can instead be two distinct objects. The predicative describes the object.
 - Compare: Predicative *for*: *took him for dead*, *passes for a locker* (`predicative-for-001`)
+- Compare: Holding or assigning a place with *rank* (`rank-ordinal-alternation-001`)
 - Compare: Classification with *regard*, *view* or *see X as Y* (`regard-object-as-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 

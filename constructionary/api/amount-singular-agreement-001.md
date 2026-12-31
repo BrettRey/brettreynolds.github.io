@@ -17,6 +17,7 @@ Treats a multi-unit expression as a single amount for agreement.
 - A kind of: Verb Number Agreement (`verb-number-agreement-001`)
 - Compare: Notional Agreement with a Collective NP (`collective-agreement-001`): *Three litres is enough* treats a measurement as one amount. A collective NP such as *the committee* can allow plural agreement on a member-oriented reading.
 - Interacts with: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`): A measure pseudopartitive can be the subject of singular amount agreement, as in *Three litres of milk is enough*.
+- Compare: A currency in *the dollar* (`definite-currency-001`)
 - Compare: Grammatical Number (`grammatical-number-001`)
 
 ## Sources

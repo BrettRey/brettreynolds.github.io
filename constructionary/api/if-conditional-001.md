@@ -20,6 +20,7 @@ The open variant treats the condition as an open possibility. The remote variant
 - Compare: Appearance and comparison with *as if* or *as though* (`as-if-as-though-comparison-001`)
 - Compare: Subordinate Closed Interrogative with *if* (`closed-interrogative-if-001`)
 - Compare: Postverbal Durational *long* (`durational-long-001`)
+- Compare: Evaluating a situation with *it’s nice when* and *it would be nice if* (`evaluative-it-when-if-001`)
 - Kinds of this: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`)
 - Compare: Contingent Time with *if and when* (`if-and-when-contingency-001`)

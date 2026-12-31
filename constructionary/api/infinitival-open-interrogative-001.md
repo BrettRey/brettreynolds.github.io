@@ -14,9 +14,11 @@ Presents an unresolved choice about an envisaged action.
 
 ## Related constructions
 
+- Compare: Deciding *what to do* or *what someone will do* (`decide-interrogative-alternation-001`)
 - A kind of: Open Interrogative Clause (`open-interrogative-clause-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`)
+- Compare: Teaching a Procedure with *show* or *teach X how to…* (`show-person-how-to-001`)
 - Compare: Unresolved questions after *unsure* and *uncertain* (`uncertainty-adjective-question-001`)
 
 ## Sources

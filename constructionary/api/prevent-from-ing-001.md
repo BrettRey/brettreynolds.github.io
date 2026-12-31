@@ -20,8 +20,11 @@ The object can identify a person who would act or a thing that would undergo a c
 
 ## Related constructions
 
+- Compare: Naming a risk with *a precaution against* (`precaution-against-risk-001`)
 - Compare: *out of* Causative with an *-ing* Clause (`out-of-ing-causative-001`): Compare *talked us out of leaving*. Prevention here can involve an inanimate obstacle and a spontaneous change.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The PP begins with *from* in the targeted pattern.
+- Compare: Protection with *protect* or *shield X from Y* (`protect-object-from-001`)
+- Compare: An interruption or relief with *a break from* or *respite from* (`respite-from-burden-001`)
 
 ## Projection
 

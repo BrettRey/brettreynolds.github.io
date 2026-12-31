@@ -16,6 +16,7 @@ Introduces something for consideration, often as a related topic or proposed act
 ## Related constructions
 
 - Compare: Topic *as for* (`as-for-topic-001`)
+- Compare: Identifying a feature with *what’s unusual about X is Y* (`evaluative-what-about-cleft-001`)
 - Compare: Proposal with *how about* (`how-about-proposal-001`)
 - Compare: *So much for X* (`so-much-for-dismissal-001`)
 - Compare: *Speaking of X* (`speaking-of-topic-001`)

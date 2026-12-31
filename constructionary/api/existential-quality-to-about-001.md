@@ -21,6 +21,7 @@ In *There’s a strange calm about this place*, the place is characterized as ca
 
 - Compare: Existential *there* with *be* (`existential-there-001`): The pivot NP names the quality. The final NP supplies its bearer.
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): Compare *The old station is charming*, with the bearer as subject and the property expressed by an adjective.
+- Compare: Locating a fault with *there’s something wrong with X* (`existential-wrong-with-001`)
 
 ## Sources
 

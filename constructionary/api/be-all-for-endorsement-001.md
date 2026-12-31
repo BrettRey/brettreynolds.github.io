@@ -18,7 +18,9 @@ The endorsed option can be an activity. The endorsement can be followed by a qua
 ## Related constructions
 
 - Compare: Proposal with *how about* (`how-about-proposal-001`): How about can introduce an option. Be all for can register a stance toward an option already introduced.
+- Compare: Expressing support or deciding a case with *in favour of* (`in-favour-of-support-001`)
 - Compare: Qualified endorsement with *there’s something to be said for X* (`there-to-be-said-for-001`)
+- Compare: Taking sides with *vote for*, *vote in favour of* and *vote against* (`vote-for-against-001`)
 
 ## Sources
 

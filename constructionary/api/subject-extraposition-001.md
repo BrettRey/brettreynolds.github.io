@@ -18,12 +18,21 @@ A *that*-clause, an interrogative clause, or an infinitival may occur in the lat
 
 ## Related constructions
 
+- Compare: Evidence with *apparent from* and *evident from* (`apparent-from-evidence-001`)
+- Compare: Attributing a view with *my guess is that* or *it’s my view that* (`attributed-noun-be-that-001`)
 - Compare: Independent *Better to*: Evaluative AdjP⁺ with an Infinitival Predicand (`better-to-evaluative-001`)
 - Compare: Declarative Content Clause (`declarative-content-clause-001`)
+- Compare: Assigning responsibility with *our job is to* and *it’s our duty to* (`duty-noun-be-to-001`)
 - Compare: Evaluative Adjective with *of* and an Infinitival (`evaluation-of-person-001`)
+- Compare: Evaluating a degree with *it’s amazing how* (`evaluative-it-how-001`)
+- Compare: Judging an activity with *it was nice chatting* (`evaluative-it-ing-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: *it*-Cleft (`it-cleft-001`)
+- Compare: Challenging an inference with *it’s a mistake to think* (`it-mistake-to-001`)
+- Compare: Regret with *it’s a pity that* or *it’s a shame that* (`it-pity-that-001`)
+- Compare: Evaluating an experience with *it was a pleasure working* or *it’s fun being* (`it-pleasure-doing-001`)
 - Compare: Time required with *it takes X time to do Y* (`it-take-duration-001`)
+- Compare: Naming a quality a task calls for with *it takes courage to* (`it-take-resource-001`)
 - Compare: Discovery with *it turns out (that) …* (`it-turns-out-discovery-001`)
 - Compare: *No wonder (that) P* (`no-wonder-reaction-001`)
 - Compare: Pronominal Noun Phrase (`np-pron-001`)

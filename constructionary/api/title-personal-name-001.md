@@ -18,6 +18,7 @@ The title helps determine the form of the associated name. In the conventional B
 ## Related constructions
 
 - Compare: Descriptor + Identifier Label (`descriptor-identifier-001`)
+- Compare: Formal address and reference with *Your Honour* and *Her Majesty* (`genitive-honorific-001`)
 - Overlaps with: Kin Title with a Personal Name (`kin-title-name-001`)
 - Compare: Integrated Appositive Name (`restrictive-appositive-name-001`)
 - Compare: Strong Proper Name Construction (`strong-proper-name-001`): These forms can be determinerless personal names.

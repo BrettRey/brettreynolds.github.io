@@ -26,6 +26,7 @@ Gives a range within which the number of the head nominal's referents falls.
 
 - Compare: Variation with *all over the map*, *place* or *lot* (`all-over-the-map-001`)
 - Compare: Numerical PP Determiner: Approximation and Bound (`numerical-pp-determiner-001`)
+- Compare: Two ways of bounding a scale with *range* and *vary* (`range-between-from-to-001`)
 - A kind of: Minor Determiner (Plain NP/PP) (`minor-determiner-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`): Bare-NP endpoints (*from door to door*) are not quantities and form no determiner.
 

@@ -26,6 +26,7 @@ Selects a subset from an established domain.
 - Compare: Magnitude Quantifier Construction (`magnitude-quantifier-001`)
 - Compare: Definite NP Construction (`np-def-001`)
 - Compare: Singling out with *of all people*, *places* or *things* (`of-all-surprise-001`)
+- Compare: Membership in a top group with *one of the best* (`one-of-superlative-001`)
 - Kinds of this: Comparative Quantification with *more of* (`positive-degree-partitive-more-001`)
 - Compare: Qualified description with *something of a* (`something-of-a-description-001`)
 - Compare: Exemplars with *the likes of* (`the-likes-of-exemplars-001`)

@@ -16,8 +16,11 @@ Expresses a change either with an external causer as subject or with the changin
 
 - Interacts with: Monotransitive VP (`monotransitive-vp-001`): The causative member uses the changing participant as direct object.
 - Interacts with: Simple Intransitive VP (`simple-intransitive-vp-001`): The inchoative member uses it as subject.
+- Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
 - Compare: Change Verb in *-ize* (`deadjectival-ize-001`)
 - Compare: Dispositional Middle (`dispositional-middle-001`)
+- Compare: Merging things and things merging (`reciprocal-mixture-alternation-001`)
+- Compare: Changing and causing a change with *into* (`transformation-into-alternation-001`)
 
 ## Sources
 

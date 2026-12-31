@@ -25,6 +25,7 @@ Each cardinal measures one side, and a single unit noun can cover all of them, a
 
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
+- Compare: Naming a dimension with *in length* or *in diameter* (`in-dimension-measure-001`)
 
 ## Sources
 

@@ -27,12 +27,16 @@ Marks current-phase or contingent construal (often contrasted with a default hab
 
 - Interacts with: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - Interacts with: Targeting with *come for* (`come-for-target-001`)
+- Compare: Judging an activity with *it was nice chatting* (`evaluative-it-ing-001`)
 - Compare: Compound Adjective with a Noun and a Gerund-Participle (`gerund-participle-compound-adjective-001`)
 - Compare: Prospective *be going to* (`going-to-future-001`)
+- Compare: Evaluating an experience with *it was a pleasure working* or *it’s fun being* (`it-pleasure-doing-001`)
+- Compare: Naming an activity with *the hard part is finding* or *her job was writing* (`noun-be-activity-001`)
 - Kinds of this: Progressive Futurate (`progressive-futurate-001`)
 - A kind of: Verb Phrase (`vp-001`): The progressive auxiliary and gerund-participial complement form a VP headed by be
 - Compare: Genitive Subject in a Gerund-Participial (`genitive-ing-subject-001`)
 - Kinds of this: Recurrent Progressive with *always* (`recurrent-progressive-always-001`)
+- Compare: Work in progress with *under construction* and *under development* (`under-process-001`)
 
 ## Sources
 

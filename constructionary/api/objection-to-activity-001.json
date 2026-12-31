@@ -1,0 +1,166 @@
+{
+  "id": "objection-to-activity-001",
+  "name": "An attitude towards doing something with <i>objection to</i> or <i>aversion to</i>",
+  "pattern": "Nom[objection or aversion + PP[to + gerund-participial clause or NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/objection-to-activity-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/objection-to-activity-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/objection-to-activity-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/objection-to-activity-001/"
+  },
+  "entry": {
+    "id": "objection-to-activity-001",
+    "name": "An attitude towards doing something with <i>objection to</i> or <i>aversion to</i>",
+    "pattern": "Nom[objection or aversion + PP[to + gerund-participial clause or NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies what someone objects to or dislikes.",
+        "details": "In <i>an objection to paying the fee</i>, the preposition <i>to</i> takes a gerund-participial clause. A noun phrase can occupy the same position in <i>an objection to the fee</i>. Compare <i>an attempt to pay the fee</i>, where <i>to</i> marks an infinitival. An objection can be a reasoned challenge. An aversion expresses dislike.",
+        "examples": [
+          {
+            "form": "[objections to providing the information we requested].",
+            "note": "The activity contains a verb with its own object.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/Letter_WalkerJan30-2001.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the widespread [aversion to reading things on a screen]?",
+            "note": "The verb <i>reading</i> takes <i>things</i> as object.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/34/ArticleIP_2242.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "A fair [objection to this statement]",
+            "note": "An NP follows the same preposition.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/pe1019.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "attempt-noun-infinitival-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "with-an-eye-to-purpose-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "pp-001",
+        "relationship": "related-to"
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s5-to",
+        "locator": "N to n and N to -ing, aversion example",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Replace <i>the fee</i> in <i>an objection to the fee</i> with the activity <i>paying the fee</i>. The preposition remains. Substituting <i>attempt</i> for <i>objection</i> on a goal reading instead favours <i>to pay</i>.",
+        "evidence": "COBUILD illustrates <i>aversion</i> with an activity. OANC supplies both <i>objection</i> and <i>aversion</i> with verbs taking direct objects and an NP after <i>objection to</i>.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "An objection to paying",
+      "summary": "What comes after <i>to</i> depends on the noun before it.",
+      "body": "You can object to the fee itself or to paying it in advance. When you name the action after <i>an objection to</i>, say <i>paying</i>. Switch to <i>an attempt</i> and you get <i>an attempt to pay</i>.",
+      "examples": [
+        {
+          "text": "Lee raised [an objection to paying the fee].",
+          "from": "constructed"
+        },
+        {
+          "text": "Lee made [an attempt to pay the fee].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "What comes after <i>to</i> depends on the noun before it.",
+      "explain": "Start with <i>an objection to the fee</i>. Substitute <i>paying the fee</i> for the noun phrase. Here <i>to</i> is a preposition. With <i>attempt</i> the goal is expressed by an infinitival, so the form after <i>to</i> is <i>pay</i>.",
+      "examples": [
+        {
+          "text": "Lee raised [an objection to paying the fee].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee made [an attempt to pay the fee].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write <i>change the rules</i> on the board. Have pairs describe one attempt and one objection involving that action. Ask them to explain the two forms of <i>change</i>."
+    },
+    "child": {
+      "hook": "Why do we say <i>waiting</i>?",
+      "explain": "A friend asks if you mind waiting. You say <i>I have no objection to waiting</i>. You could also say <i>I have no objection to a short wait</i>.",
+      "examples": [
+        {
+          "text": "I have [no objection to waiting].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Try the same reply about sharing your crayons. Start with <i>I have no objection to</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"An attitude towards doing something with <i>objection to</i> or <i>aversion to</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/objection-to-activity-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

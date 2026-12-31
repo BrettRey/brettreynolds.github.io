@@ -1,0 +1,165 @@
+{
+  "id": "tell-addressee-that-001",
+  "name": "Reporting a Message with <i>tell</i> or <i>inform X that…</i>",
+  "pattern": "VP[tell or inform + NP denoting addressee + declarative content clause]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/tell-addressee-that-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/tell-addressee-that-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/tell-addressee-that-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/tell-addressee-that-001/"
+  },
+  "entry": {
+    "id": "tell-addressee-that-001",
+    "name": "Reporting a Message with <i>tell</i> or <i>inform X that…</i>",
+    "pattern": "VP[tell or inform + NP denoting addressee + declarative content clause]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Reports the content communicated to an identified addressee.",
+        "details": "In <i>Lee told Jo that the key was missing</i>, Jo receives the message. The key is the subject of the embedded clause. The report can be accurate even if the key is exactly where it belongs. This use excludes an inference from a clue, as in <i>Something tells me we’re late</i>.",
+        "examples": [
+          {
+            "form": "He [told me that there was a ghost in it].",
+            "note": "The speaker reports what someone said about a place.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/face-to-face/charlotte/BorelRaymondHydeIII.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a sign [informed me that the 8:30 ferry had already left]",
+            "note": "Written material supplies the message.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/12/Article247_3557.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [told Jo that the key was missing].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The key was in the lock all along.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "declarative-content-clause-001",
+        "relationship": "related-to",
+        "notes": "The content is expressed by a subordinate declarative."
+      },
+      {
+        "id": "inform-person-of-content-001",
+        "relationship": "related-to",
+        "notes": "Compare a nominal description of the news in <i>informed us of the delay</i>."
+      },
+      {
+        "id": "ask-person-question-clause-001",
+        "relationship": "related-to",
+        "notes": "A question can seek the information that a message supplies."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s9-tell",
+        "locator": "V n that",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The addressee can differ from the subject of the embedded clause. The speaker reporting a message can dispute its content.",
+        "evidence": "The two OANC reports separate the recipient from the embedded subject. COBUILD also illustrates a passive. The challenge to the truth of the message is constructed.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Tell someone that something happened",
+      "summary": "Reporting what someone said leaves room to disagree.",
+      "body": "Jo is the person who hears the news. Lee could be wrong about the key and Jo could still give a faithful account of the conversation.",
+      "examples": [
+        {
+          "text": "Lee [told Jo that the key was missing].",
+          "from": "constructed"
+        },
+        {
+          "text": "The key was in the lock all along.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Reporting what someone said leaves room to disagree.",
+      "explain": "Identify the source, addressee and message. Ask whether both sentences can be true together. Then try <i>Jo was told that the key was missing</i> and identify the missing source.",
+      "examples": [
+        {
+          "text": "Lee [told Jo that the key was missing].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The key was in the lock all along.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give groups a short message and a surprise discovery. Have them report both without changing the message."
+    },
+    "child": {
+      "hook": "Who heard the news?",
+      "explain": "Lee did the telling. Jo heard about the missing key. Maybe Lee forgot to check the lock!",
+      "examples": [
+        {
+          "text": "Lee [told Jo that the key was missing].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Hide an imaginary key and tell a friend where you think it is. Let your friend report what you said."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Reporting a Message with <i>tell</i> or <i>inform X that…</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/tell-addressee-that-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

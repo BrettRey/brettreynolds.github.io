@@ -22,6 +22,7 @@ In *talk someone into leaving*, *talk* supplies a means and the object supplies 
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`): Both can license an object to which the result applies.
 - Compare: *out of* Causative with an *-ing* Clause (`out-of-ing-causative-001`)
 - Compare: *make* Causative with a Plain-Form Complement (`plain-make-causative-001`)
+- Compare: Changing and causing a change with *into* (`transformation-into-alternation-001`)
 
 ## Sources
 

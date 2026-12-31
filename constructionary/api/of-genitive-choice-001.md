@@ -19,6 +19,7 @@ The phrase can identify a choice already made or leave the choice for later. In 
 
 ## Related constructions
 
+- Compare: Alternatives and selection pools with *choose between* and *choose from* (`choose-between-from-001`)
 - Compare: *X of one’s own* (`of-genitive-own-001`): *A room of your own* concerns independent use. Someone else could have selected the room.
 - Compare: Definite NP Construction (`np-def-001`): The nominal can be definite while its identity still depends on a decision.
 

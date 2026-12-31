@@ -21,6 +21,7 @@ The speaker may take the situation seriously as an explanation or know it to be 
 
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`): Here the scenario provides a comparison. In *If the tide has turned, we should leave*, it sets a condition.
 - Compare: Scalar Equative *as … as* (`equative-as-as-001`): A comparison of appearances can be made without a degree or a measured standard.
+- Compare: An impression with *looks like* or *sounds like* + clause (`sensory-like-clause-001`)
 
 ## Sources
 

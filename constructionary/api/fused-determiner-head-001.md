@@ -29,6 +29,7 @@ CGEL Ch. 5 §9. Covers anaphoric uses, partitives, the compound determinatives i
 - Compare: Absolute Negator Determinatives (`absolute-negator-determinative-001`): Absolute negators standing alone as NPs instantiate this construction
 - Compare: True Partitive with *of* (`true-partitive-001`)
 - Compare: Pro-Nominal *one* and *ones* (`pro-nominal-one-001`)
+- Compare: A description after *something*, *anyone* or *nothing* (`indefinite-posthead-adjective-001`)
 - See also: Pronominal Noun Phrase (`np-pron-001`)
 - Kinds of this: Fused-head Numerative (`numerative-fused-head-001`)
 

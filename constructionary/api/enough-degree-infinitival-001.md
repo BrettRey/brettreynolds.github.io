@@ -17,6 +17,7 @@ Presents a degree as meeting the threshold for the specified outcome.
 
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Excess Degree *too* with an Infinitival (`too-degree-infinitival-001`): *Ripe enough to eat* places the degree at or above a lower threshold. *Too ripe to eat* places it above an upper threshold.
+- Compare: A result after *adjective + enough that* (`enough-that-result-001`)
 
 ## Sources
 

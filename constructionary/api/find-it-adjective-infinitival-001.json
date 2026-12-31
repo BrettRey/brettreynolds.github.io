@@ -1,0 +1,162 @@
+{
+  "id": "find-it-adjective-infinitival-001",
+  "name": "Judgement with <i>find it hard to</i>",
+  "pattern": "Subject + find + introductory it + evaluative AdjP + to-infinitival",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/find-it-adjective-infinitival-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/find-it-adjective-infinitival-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/find-it-adjective-infinitival-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/find-it-adjective-infinitival-001/"
+  },
+  "entry": {
+    "id": "find-it-adjective-infinitival-001",
+    "name": "Judgement with <i>find it hard to</i>",
+    "pattern": "Subject + find + introductory it + evaluative AdjP + to-infinitival",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents the subject’s assessment of performing an action.",
+        "details": "With <i>I find it hard to read the timetable</i>, the speaker does the assessing and is understood to do the reading. The infinitival has its own object, <i>the timetable</i>. Compare <i>I’ve got the timetable. I find it hard to read</i>. In the second sentence, <i>it</i> can stand for the timetable, understood as the object of <i>read</i>. This entry focuses on judgements of difficulty with a complete infinitival.",
+        "examples": [
+          {
+            "form": "I [find it difficult to discuss Marx today]",
+            "note": "The speaker identifies the topic of discussion inside the infinitival.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3377.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "those parts companies will [find it difficult to replace the business].",
+            "note": "The businesses assess a task they themselves face.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/38/ArticleIP_2626.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [find it hard to read the timetable].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "complement-it-extraposition-001",
+        "relationship": "related-to",
+        "notes": "Compare a judgement on a proposition in <i>I find it odd that the timetable changed</i>."
+      },
+      {
+        "id": "adjective-hollow-infinitival-001",
+        "relationship": "related-to",
+        "notes": "In <i>The timetable is hard to read</i> the timetable is understood as the object of <i>read</i>."
+      },
+      {
+        "id": "make-it-adjective-infinitival-001",
+        "relationship": "related-to",
+        "notes": "An obstacle can make the task hard for someone who then finds it hard."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s3-v-it-inf",
+        "locator": "Opening distinction between the believe and make types, first illustration",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The pattern can introduce a new task without a previously mentioned object for <i>it</i>. The infinitival can already contain the object of its verb.",
+        "evidence": "COBUILD places <i>find</i> among judgement verbs. The OANC examples have explicit objects inside the infinitival. The timetable pair illustrates the boundary.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "I find it hard to read the timetable",
+      "summary": "The speaker names a task after saying how difficult it feels.",
+      "body": "The timetable may be new to the conversation. We get to <i>read</i> and then find out what the speaker is trying to read. If we already know about the timetable, <i>it</i> can do a different job.",
+      "examples": [
+        {
+          "text": "I [find it hard to read the timetable].",
+          "from": "entry"
+        },
+        {
+          "text": "I’ve got the timetable. I [find it hard to read].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The speaker names a task after saying how difficult it feels.",
+      "explain": "In the first example the speaker judges a task and <i>read</i> has an overt object. In the contrast, <i>it</i> can refer back to the timetable, which is understood as the object of <i>read</i>.",
+      "examples": [
+        {
+          "text": "I [find it hard to read the timetable].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I’ve got the timetable. I [find it hard to read].",
+          "from": "constructed",
+          "note": "The context gives the listener something for <i>it</i> to pick out."
+        }
+      ],
+      "activity": "Ask students to underline the expression naming the thing to be read in each version. Which sentence can start the conversation on its own?"
+    },
+    "child": {
+      "hook": "What’s hard to read?",
+      "explain": "You can say <i>I find it hard</i> and then explain the tricky job. Here the job is reading the timetable.",
+      "examples": [
+        {
+          "text": "I [find it hard to read the timetable].",
+          "from": "entry"
+        }
+      ],
+      "play": "Choose a job you find easy. Tell someone with <i>I find it easy to</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Judgement with <i>find it hard to</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/find-it-adjective-infinitival-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

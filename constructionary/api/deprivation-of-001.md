@@ -21,6 +21,7 @@ The person, group or other entity affected comes first. What is lost may be a po
 ## Related constructions
 
 - Compare: Trade-off with *at the expense of* or *at the cost of* (`at-expense-of-tradeoff-001`)
+- Compare: Fraudulent Loss with *cheat X out of Y* (`cheat-person-out-of-001`)
 - Compare: Provision with *provide* or *supply X with Y* (`provide-recipient-with-001`): In *provided the team with a chance* the team gains an opportunity. In *deprived the team of a chance* it loses one.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The loss appears in an *of* phrase selected in these uses.
 - Compare: Burdens with *impose* or *inflict X on Y* (`impose-burden-on-001`)

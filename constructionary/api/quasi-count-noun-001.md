@@ -25,6 +25,7 @@ Denotes aggregates of discrete individuals with weakened individuation, yielding
 - Compare: Grammatical Number (`grammatical-number-001`)
 - Compare: Plural Common Noun (`n-common-pl-001`)
 - Compare: Non-count Noun (`n-non-count-001`)
+- Compare: One item in *a pair of scissors* (`pair-of-plural-item-001`)
 - Compare: Non-count NP for Material from Countable Things (`non-count-material-construal-001`): *Many cattle* has a lexically restricted plural count profile. *Some rabbit* uses a noun productively in non-count syntax to refer to material.
 
 ## Sources

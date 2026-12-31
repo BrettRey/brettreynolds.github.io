@@ -16,8 +16,11 @@ Links a verbal argument through a preposition selected by the lexical sense.
 
 - Compare: Basis with *base* or *build X on Y* (`base-work-on-001`)
 - Compare: Assigning blame with *blame X on Y* and *blame Y for X* (`blame-alternation-001`)
+- Compare: Focus with *centre* or *revolve around* (`centre-around-focus-001`)
+- Compare: Alternatives and selection pools with *choose between* and *choose from* (`choose-between-from-001`)
 - Compare: Targeting with *come for* (`come-for-target-001`)
 - Compare: Loss with *deprive*, *rob* or *strip X of Y* (`deprivation-of-001`)
+- Compare: Telling things apart with *distinguish between* (`distinguish-between-options-001`)
 - Compare: Notification with *inform* or *notify X of Y* (`inform-person-of-content-001`)
 - Compare: Monitoring and looking out with *keep an eye on* or *keep an eye out for* (`keep-eye-watch-001`)
 - Compare: Preposition Fronting in a Relative (`preposition-pied-piping-001`)
@@ -25,6 +28,7 @@ Links a verbal argument through a preposition selected by the lexical sense.
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Prepositional Verb-Particle-Object Construction (`verb-particle-object-001`): Compare *relied on Jo* with *picked the book up*. Jo is the object of selected *on*. The book is an object of the verb and can precede the particle *up*.
 - Compare: Prevention with *keep* or *prevent X from doing Y* (`prevent-from-ing-001`)
+- Compare: Deliberation with *weigh* or *balance X against Y* (`weigh-object-against-001`)
 
 ## Sources
 

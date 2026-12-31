@@ -1,0 +1,151 @@
+{
+  "id": "sensory-like-clause-001",
+  "name": "An impression with <i>looks like</i> or <i>sounds like</i> + clause",
+  "pattern": "<i>look</i> or <i>sound</i> + <i>like</i> followed by a finite clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/sensory-like-clause-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/sensory-like-clause-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/sensory-like-clause-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/sensory-like-clause-001/"
+  },
+  "entry": {
+    "id": "sensory-like-clause-001",
+    "name": "An impression with <i>looks like</i> or <i>sounds like</i> + clause",
+    "pattern": "<i>look</i> or <i>sound</i> + <i>like</i> followed by a finite clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a situation as the impression conveyed by the available evidence.",
+        "details": "The evidence can be a description someone has given. In <i>It sounds like Jo missed the bus</i>, the speaker need not have heard either Jo or the bus. Compare resemblance to a thing in <i>The engine sounds like a tractor</i>.",
+        "examples": [
+          {
+            "form": "It [looks like the bad old days are back again]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1745.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "From your sweet account, it [sounds like he wasn't far off].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3467.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "as-if-as-though-comparison-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>It looks as if we’re late</i>."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s0-v-as-if-v-as-though-v-like",
+        "locator": "V as if, V as though, V like",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The Collins pattern supplies the comparison class. The narrower analysis here is provisional."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A speaker can question whether the inferred situation holds while accepting the description of the evidence.",
+        "evidence": "The examples attest the wording. The contrast with the neighbouring construction is a prediction to check in further contexts.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "It sounds like Jo missed the bus",
+      "summary": "What someone tells you can give you an idea of what happened.",
+      "body": "Perhaps a friend has just told you that Jo is still at the bus stop. You can draw a conclusion without hearing the bus. In the second example you compare two noises.",
+      "examples": [
+        {
+          "text": "It [sounds like Jo missed the bus].",
+          "from": "constructed"
+        },
+        {
+          "text": "The engine sounds like a tractor.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "What someone tells you can give you an idea of what happened.",
+      "explain": "Compare a clause giving an impression with an NP naming something that makes a similar sound.",
+      "examples": [
+        {
+          "text": "It [sounds like Jo missed the bus].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The engine sounds like a tractor.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give a partner two clues. Ask for a guess beginning with <i>It looks like</i>."
+    },
+    "child": {
+      "hook": "Do you need to hear the bus?",
+      "explain": "Perhaps a friend has just told you that Jo is still at the bus stop. You can draw a conclusion without hearing the bus. In the second example you compare two noises.",
+      "examples": [
+        {
+          "text": "It [sounds like Jo missed the bus].",
+          "from": "constructed"
+        },
+        {
+          "text": "The engine sounds like a tractor.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Tell a friend about footprints by the door. Ask them to guess what happened using <i>It looks like</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"An impression with <i>looks like</i> or <i>sounds like</i> + clause.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/sensory-like-clause-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

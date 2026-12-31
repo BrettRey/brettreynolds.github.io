@@ -24,6 +24,7 @@ In *take the bus*, the transport activity can be understood without identifying 
 - Compare: Grammatical Definiteness (`grammatical-definiteness-001`)
 - Compare: Release with *hit the shelves*, *the newsstands* or *the streets* (`hit-the-shelves-release-001`)
 - Compare: Definite NP Construction (`np-def-001`)
+- Compare: Musical skill with *play the piano* (`play-the-instrument-001`)
 
 ## Sources
 

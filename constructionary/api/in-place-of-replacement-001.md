@@ -21,6 +21,7 @@ In *Sam spoke in place of Jo*, Jo is the person whose role Sam filled. The claim
 
 - Compare: Including another item with *in addition to* (`in-addition-to-inclusion-001`)
 - Compare: Substitution with *instead of* (`instead-of-substitution-001`): *Instead of* also introduces a displaced option. The pairing here is limited to the noun phrases examined.
+- Compare: Which item replaces which with *substitute for*? (`substitute-for-alternation-001`)
 
 ## Projection
 

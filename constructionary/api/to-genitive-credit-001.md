@@ -21,6 +21,7 @@ The speaker can praise a particular action while criticizing the same person on 
 
 - Compare: Clause-Orientated Evaluative Adjunct (`evaluative-sentence-adverb-001`): A supplementary evaluation can accompany a report. The genitive here identifies the party whose standing benefits.
 - Compare: Viewpoint with *in my view* or *in my opinion* (`in-genitive-viewpoint-001`): *In her view* identifies the source of a judgment. *To her credit* identifies the person praised.
+- Compare: Reaction with *to my surprise* or *to their delight* (`to-genitive-reaction-001`)
 
 ## Projection
 

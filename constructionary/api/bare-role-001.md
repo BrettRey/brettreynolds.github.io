@@ -46,6 +46,7 @@ A following relational dependent can specify whom the role is held in relation t
 
 ## Related constructions
 
+- Compare: Taking office with *appointment as* or *election as* (`appointment-as-role-001`)
 - A kind of: Bare NP Construction (`np-bare-001`): This is one use of a determinerless NP headed by a nominal.
 - Interacts with: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`): A bare role NP can ascribe a post to the subject.
 - Interacts with: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`): In the appointment frame the predicand is realized as object.
@@ -58,6 +59,7 @@ A following relational dependent can specify whom the role is held in relation t
 - Overlaps with: Matched Bare Endpoints (`matched-bare-endpoints-001`): Role nouns can also occur bare as paired endpoints, as in *from teacher to pupil*. The pairing licenses a source–goal interpretation.
 - Compare: Vocative Construction (`vocative-001`): Compare *Chair, may I respond?* with *Lee remained chair*. The role noun serves as a form of address in the first example and a predicative in the second.
 - Overlaps with: Strong Proper Name Construction (`strong-proper-name-001`): Both are determinerless singular NPs whose definite interpretation is relative to a domain, an organisation for *treasurer* and a household for *Mom*. Function distinguishes them: a bare role NP is predicative or in a licensed frame (*Lee remained treasurer*), while a strong proper name is a referential argument (*Mom called*; compare CGEL’s ∗*I’m told treasurer strongly supports this proposal*, p. 409). Inserting *the* keeps the ascription in *Henry became the treasurer* (p. 409) but loses the name in *The mom called* (constructed). A role form used as a standing name independently licenses referential argument uses.
+- Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`)
 - Compare: *every inch* with a Nominal Predicative (`every-inch-predicative-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 - Compare: Status following a title in *president-elect* and *professor emeritus* (`posthead-role-status-001`)

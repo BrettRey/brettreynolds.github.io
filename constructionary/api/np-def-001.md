@@ -56,6 +56,7 @@ Refers to or predicates property taken as generally characteristic
 - Part of: Activity Weak Definite (`activity-weak-definite-001`)
 - Alternates with: Bare Role Construction (`bare-role-001`)
 - Kinds of this: *the two of us* (`definite-cardinal-of-pronoun-001`)
+- Compare: A currency in *the dollar* (`definite-currency-001`)
 - Compare: Deitality (`deitality-001`)
 - Kinds of this: Demonstrative with an Oblique Genitive (`demonstrative-oblique-genitive-001`)
 - Compare: Determination (`determination-001`)
@@ -68,6 +69,7 @@ Refers to or predicates property taken as generally characteristic
 - Compare: Definite Construction (`definite-001`): Original type: elaborates. Related to meaning 1.
 - Overlaps with: Determined Noun Phrase (`np-det-001`)
 - Compare: Selection with *of your choice* (`of-genitive-choice-001`)
+- Compare: Musical skill with *play the piano* (`play-the-instrument-001`)
 - Compare: Bare Plural with Prenominal Modifier (`prenominal-modifier-001`)
 - Compare: Occasional *the odd N* (`the-odd-occasional-001`)
 - Compare: Representative *your average* or *your typical* (`your-average-representative-001`)

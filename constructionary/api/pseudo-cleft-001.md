@@ -19,6 +19,7 @@ The fused relative in *What I need is a long cool drink* defines what is to be i
 ## Related constructions
 
 - Compare: Restrictive specification with *all I did was …* (`all-cleft-001`)
+- Compare: Identifying a feature with *what’s unusual about X is Y* (`evaluative-what-about-cleft-001`)
 - Compare: Fused Relative NP (`fused-relative-np-001`)
 - A kind of: Clause (`clause-001`): The matrix clause is headed by a copular VP.
 - Compare: *it*-Cleft (`it-cleft-001`): Both foreground a value. Their backgrounded relatives occupy different positions.

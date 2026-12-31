@@ -22,6 +22,7 @@ Specifies rank or order position within a sequence
 - Compare: Fractional Noun (`numerative-fractional-001`)
 - A kind of: Adjective (`adjective-001`)
 - Compare: Rightmost-base Ordinal Formation in Numeratives (`numerative-ordinal-rightmost-001`)
+- Compare: Holding or assigning a place with *rank* (`rank-ordinal-alternation-001`)
 
 ## Sources
 

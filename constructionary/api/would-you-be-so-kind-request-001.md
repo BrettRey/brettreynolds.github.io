@@ -17,6 +17,7 @@ The action appears in the infinitival. The formula can be deferential or sound p
 
 ## Related constructions
 
+- Compare: A consequence with *so dark as to be impassable* (`so-adjective-as-to-001`)
 - Compare: Modal Interrogative Request (`modal-interrogative-request-001`): This fixed Would you frame uses an as to-infinitival to state the action.
 
 ## Sources

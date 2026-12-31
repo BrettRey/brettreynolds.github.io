@@ -20,6 +20,7 @@ Supplies the earlier boundary of the interval under discussion.
 - Compare: Starting point with *from X on* (`from-time-on-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: *Since when?* Challenge (`since-when-001`)
+- Compare: A record over a period with *the biggest … since* (`superlative-since-001`)
 - Compare: Measure before *ago* (`time-measure-ago-001`)
 - Compare: Temporal *until* with an Endpoint (`until-time-boundary-001`)
 

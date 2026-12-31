@@ -14,6 +14,7 @@ Packages an event in a nominal while the verbal head carries tense and complemen
 
 ## Related constructions
 
+- Compare: Assessing an item as *a good read* or *a good buy* (`evaluative-read-buy-001`)
 - Compare: Directed action with *give someone a look* or *a call* (`give-event-ditransitive-001`)
 - Compare: Trying something with *give it a try* (`give-try-attempt-001`)
 - Compare: Monitoring and looking out with *keep an eye on* or *keep an eye out for* (`keep-eye-watch-001`)

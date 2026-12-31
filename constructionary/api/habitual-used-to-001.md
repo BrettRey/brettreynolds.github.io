@@ -14,6 +14,7 @@ Presents a habitual situation or state as characteristic of a past period.
 
 ## Related constructions
 
+- Compare: Familiarity with *be used to* and *be accustomed to* (`accustomed-to-familiarity-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Past Tense *-ed* (`past-tense-ed-001`)
 - Compare: Habitual *be* (`invariant-habitual-be-001`)

@@ -19,6 +19,7 @@ Introduces a candidate referent or asserts its presence, availability, or occurr
 - A kind of: Clause (`clause-001`)
 - Compare: Existential *no* with a Gerund-Participial (`existential-no-gerund-001`)
 - Compare: Presentational *there* with a Lexical Verb (`presentational-there-001`)
+- Compare: Locating a fault with *there’s something wrong with X* (`existential-wrong-with-001`)
 - Kinds of this: Extended Existential with a Predicate (`extended-existential-001`)
 - Compare: Necessity with *have got to* (`necessity-have-got-to-001`)
 - Compare: Denying a category with *no such thing as* (`no-such-thing-as-001`)

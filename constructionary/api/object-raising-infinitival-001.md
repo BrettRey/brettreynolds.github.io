@@ -18,6 +18,7 @@ Presents an assessment of a subordinate situation whose subject is realized in t
 - Compare: Object Control in a *to*-Infinitival Complement (`object-control-infinitival-001`)
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`)
+- Compare: Wanting to go or wanting someone to go (`want-infinitival-alternation-001`)
 
 ## Sources
 

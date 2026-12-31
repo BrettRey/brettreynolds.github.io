@@ -27,6 +27,7 @@ CGEL (Ch. 9, §3.2) treats *no* and *none* as dependent and independent forms of
 - Compare: Adverbial Negation with *never* (`never-adv-negation-001`)
 - Compare: Polarity-Sensitive Temporal *ever* (`negative-polarity-ever-001`)
 - Compare: Fused Determiner-Head Construction (`fused-determiner-head-001`)
+- Compare: How much someone knows or learns *about* a topic (`knowledge-amount-about-001`)
 - Compare: Correlative Coordination with *neither … nor* (`neither-nor-coordination-001`)
 - Compare: Positive Paucal *a few* and *a little* (`positive-paucal-a-001`)
 

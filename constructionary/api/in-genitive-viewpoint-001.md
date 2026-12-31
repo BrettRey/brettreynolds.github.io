@@ -19,6 +19,7 @@ The person identified by the genitive can differ from the speaker and from the s
 
 ## Related constructions
 
+- Compare: Acceptance with *fine by me* (`fine-by-acceptability-001`)
 - Compare: Shifting the focus with *for my part* (`for-genitive-part-001`)
 - Compare: Personal verdict with *if you ask me* (`if-you-ask-me-001`): The speaker can volunteer a personal assessment with either *if you ask me* or *in my view*. The viewpoint phrase also allows another person as source.
 - Compare: Approval with *to someone’s credit* (`to-genitive-credit-001`)

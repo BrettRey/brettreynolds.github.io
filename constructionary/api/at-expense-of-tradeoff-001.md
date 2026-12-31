@@ -20,6 +20,7 @@ In *speed at the expense of accuracy*, accuracy suffers. The loss may be uninten
 
 - Compare: Clarifying a contrast with *as opposed to* (`as-opposed-to-contrast-001`): Simple contrast need imply no harm to either alternative. A trade-off identifies a loss.
 - Compare: Loss with *deprive*, *rob* or *strip X of Y* (`deprivation-of-001`): The deprivation frame can name who suffered the loss as a direct object. A trade-off can contrast two qualities with no affected person named.
+- Compare: Deliberation with *weigh* or *balance X against Y* (`weigh-object-against-001`)
 
 ## Projection
 

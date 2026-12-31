@@ -19,6 +19,7 @@ In a prediction, a present form in the *when* clause can point to the future eve
 
 ## Related constructions
 
+- Compare: Evaluating a situation with *it’s nice when* and *it would be nice if* (`evaluative-it-when-if-001`)
 - Compare: Open Interrogative Clause (`open-interrogative-clause-001`): A question asks for a time. The temporal adjunct supplies one.
 - Compare: Present Futurate (`present-futurate-001`): A present form in this adjunct can locate an event in the future without presenting it as a scheduled arrangement.
 - Compare: Contingent Time with *if and when* (`if-and-when-contingency-001`): Adding *if* can explicitly leave the occurrence in doubt.

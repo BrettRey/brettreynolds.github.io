@@ -1,0 +1,161 @@
+{
+  "id": "ask-addressee-for-001",
+  "name": "Requesting Something with <i>ask X for Y</i>",
+  "pattern": "VP[ask + NP denoting addressee + PP[for + NP denoting what is requested]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/ask-addressee-for-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/ask-addressee-for-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/ask-addressee-for-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/ask-addressee-for-001/"
+  },
+  "entry": {
+    "id": "ask-addressee-for-001",
+    "name": "Requesting Something with <i>ask X for Y</i>",
+    "pattern": "VP[ask + NP denoting addressee + PP[for + NP denoting what is requested]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the person approached and identifies what the speaker wants from them.",
+        "details": "In <i>Lee asked Jo for a key</i>, Jo is approached as someone who might supply a key or arrange for one. Jo may decline. What is sought can also be information, advice or help. Compare a gift bought for Jo, where Jo is the intended recipient.",
+        "examples": [
+          {
+            "form": "a third [asked me for a copy of my 'earlier scheme.']",
+            "note": "The speaker is asked to supply a copy.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3359.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[ask him for help in finding Lewinsky a job]",
+            "note": "The request concerns assistance.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2307.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [asked Jo for a key].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee asked Jo where the key was.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "ask-person-question-clause-001",
+        "relationship": "related-to",
+        "notes": "A finite interrogative after the person can specify a question without requesting the object in question."
+      },
+      {
+        "id": "transitive-to-recipient-001",
+        "relationship": "related-to",
+        "notes": "Giving a key to Jo puts Jo at the receiving end of the transfer."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s9-request",
+        "locator": "V n for n, structure II.1, ask group",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A request can remain unfulfilled. Replacing the thing requested with a service leaves the addressee in the same position.",
+        "evidence": "COBUILD groups requests with related attempts to obtain something. Both OANC examples specify a prospective provider. Refusal is a constructed continuation.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Ask someone for something",
+      "summary": "Look after <i>ask</i> for the person approached and after <i>for</i> for the request.",
+      "body": "Jo might be able to lend Lee a key. In the second story Lee wants to know where the key is. We have yet to find out whether Jo can help.",
+      "examples": [
+        {
+          "text": "Lee [asked Jo for a key].",
+          "from": "constructed"
+        },
+        {
+          "text": "Lee asked Jo where the key was.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Look after <i>ask</i> for the person approached and after <i>for</i> for the request.",
+      "explain": "Identify the addressee in both sentences. Compare a response that hands over a key with one that names a place.",
+      "examples": [
+        {
+          "text": "Lee [asked Jo for a key].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee asked Jo where the key was.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Have partners ask for an object, a favour and information using <i>for</i>. Then invite a polite refusal for each request."
+    },
+    "child": {
+      "hook": "Who might lend Lee a key?",
+      "explain": "Lee asks Jo. Jo might say yes, or Jo might need the key too.",
+      "examples": [
+        {
+          "text": "Lee [asked Jo for a key].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Choose something to borrow. Tell a friend who you asked and what you asked for."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Requesting Something with <i>ask X for Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/ask-addressee-for-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

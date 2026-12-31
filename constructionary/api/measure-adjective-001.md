@@ -22,6 +22,8 @@ The same length is expressed by *six feet long* in a predicate and *six-foot-lon
 - Compare: Dimension *by*: *six foot by four*, *a 15-by-30-foot pool* (`dimension-by-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Gradation (`gradation-001`)
+- Compare: Relative amounts with *heavy on*, *light on* and *short on* (`heavy-on-content-001`)
+- Compare: Naming a dimension with *in length* or *in diameter* (`in-dimension-measure-001`)
 - Compare: Height and Depth by Body Landmark (`landmark-extent-adjective-001`)
 - Compare: Adjective (`adjective-001`): The adjective supplies the dimension measured.
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): The pre-head variant modifies a following noun.

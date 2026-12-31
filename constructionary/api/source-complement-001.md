@@ -26,10 +26,12 @@ Source is a semantic role, while locative complement is the CGEL syntactic funct
 
 ## Related constructions
 
+- Compare: Evidence with *apparent from* and *evident from* (`apparent-from-evidence-001`)
 - Compare: Caused-Motion Construction (`caused-motion-001`)
 - Compare: Perspective with *where X is coming from* (`coming-from-perspective-001`)
 - Compare: Goal Locative-Complement Construction (`goal-complement-001`)
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
+- Compare: Motive with *out of curiosity* or *out of fear* (`out-of-motive-001`)
 - Compare: Depletion with *out of fuel* and *out of ideas* (`out-of-supply-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
 - A kind of: Verb Phrase (`vp-001`): The source-role locative complement is licensed within VP structure

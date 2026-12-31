@@ -19,6 +19,7 @@ With *friends*, the predicand supplies one side of the relationship and the *wit
 
 - Compare: Association with *go hand in hand* (`go-hand-in-hand-001`)
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`)
+- Compare: Joint and separate parties with *reach an agreement* (`reciprocal-agreement-alternation-001`)
 - A kind of: Noun Phrase (`np-001`): The plural noun heads a predicative NP in CGEL's analysis.
 - Compare: Joint and split participants with *collide* and *clash* (`reciprocal-verb-alternation-001`)
 

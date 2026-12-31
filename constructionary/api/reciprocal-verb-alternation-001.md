@@ -21,6 +21,9 @@ For a collision involving two cars, both cars can be named in a single subject o
 
 ## Related constructions
 
+- Compare: Joint and separate parties with *reach an agreement* (`reciprocal-agreement-alternation-001`)
+- Compare: Contact with a joint subject or a direct object (`reciprocal-contact-alternation-001`)
+- Compare: Merging things and things merging (`reciprocal-mixture-alternation-001`)
 - Compare: Reciprocal Predicative NP with a *with*-Phrase (`reciprocal-noun-with-001`): Both patterns can separate the parties using *with*. The reciprocal predicate here is headed by a verb.
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`): Adding *with each other* can make the joint interpretation explicit. The reading is available without a reciprocal pronoun.
 

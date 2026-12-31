@@ -17,6 +17,7 @@ Interprets a direct-object personal pronoun as having the same referent as the s
 
 ## Related constructions
 
+- Compare: Having a good time with *enjoy oneself* (`enjoy-reflexive-001`)
 - Compare: Independent judgment with *see for yourself* (`for-reflexive-independent-001`)
 - Compare: Reciprocal Anaphor (`np-pron-reciprocal-001`)
 - A kind of: Pronominal Noun Phrase (`np-pron-001`): A personal pronoun appears in its reflexive form.

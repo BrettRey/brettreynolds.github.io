@@ -36,6 +36,7 @@ This is the constructional residue: the verb contributes manner or emission whil
 
 - Compare: Full extent with *all the way to* (`all-the-way-to-place-001`)
 - Compare: Caused-Motion Construction (`caused-motion-001`)
+- Compare: Becoming something with *turn*, *grow* or *develop into* (`change-into-result-001`)
 - Compare: Targeting with *come for* (`come-for-target-001`)
 - Compare: Completion with *come to an end* or *come to a close* (`come-to-end-completion-001`)
 - Compare: *come* with a Motion or Sound Participial (`come-with-motion-participial-001`)
@@ -46,6 +47,7 @@ This is the constructional residue: the verb contributes manner or emission whil
 - Compare: Matched Bare Endpoints (`matched-bare-endpoints-001`)
 - Compare: Object-Oriented Resultative Construction (`object-resultative-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`)
+- Compare: Changing and causing a change with *into* (`transformation-into-alternation-001`)
 - Compare: *way*-Motion Construction (`way-motion-001`)
 - Compare: Distance limit with *within X of* (`within-distance-of-001`)
 

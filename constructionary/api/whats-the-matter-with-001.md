@@ -17,6 +17,7 @@ With a person it can express concern about a problem or reproach about their beh
 
 ## Related constructions
 
+- Compare: Locating a fault with *there’s something wrong with X* (`existential-wrong-with-001`)
 - Compare: *What’s with X?* and *What’s up with X?* (`whats-with-001`): Both can seek an explanation. The matter frame explicitly invokes trouble, where what’s with allows a salient feature to be merely unexpected.
 
 ## Sources

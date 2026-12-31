@@ -28,12 +28,14 @@ The *of*-PP expresses a participant in the event denoted by the deverbal noun. I
 
 ## Related constructions
 
+- Compare: Taking office with *appointment as* or *election as* (`appointment-as-role-001`)
 - Compare: Deverbal Noun in *-er* (`deverbal-er-noun-001`)
 - Interacts with: Deverbal Noun in *-ing* (`deverbal-ing-nominal-001`)
 - Alternates with: Genitive *'s* (`genitive-s-001`): "*The failure of WM*" ~ "*WM's failure*"; genitive preferred for agents, *of*-PP for non-agentive arguments
 - Interacts with: Grammatical Definiteness (`grammatical-definiteness-001`): An *of*-argument can contribute to identification. The determiner alternation tests the two properties separately.
 - Compare: Deverbal Noun in *-ing* (`deverbal-ing-nominal-001`)
 - Compare: Noun with a Declarative Content Complement (`content-clause-in-np-001`)
+- Compare: The actor in *the destruction of X by Y* (`event-noun-by-agent-001`)
 - Compare: Genitive Subject in a Gerund-Participial (`genitive-ing-subject-001`)
 - Compare: Medial Adverb Phrase in a Nominal (`nominal-medial-adverb-001`)
 - Compare: Attributing conduct with *on the part of X* (`on-the-part-of-attribution-001`)

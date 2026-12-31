@@ -1,0 +1,160 @@
+{
+  "id": "apparent-from-evidence-001",
+  "name": "Evidence with <i>apparent from</i> and <i>evident from</i>",
+  "pattern": "AdjP[<i>apparent</i> or <i>evident</i> + PP[<i>from</i> + NP identifying evidence]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/apparent-from-evidence-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/apparent-from-evidence-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/apparent-from-evidence-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/apparent-from-evidence-001/"
+  },
+  "entry": {
+    "id": "apparent-from-evidence-001",
+    "name": "Evidence with <i>apparent from</i> and <i>evident from</i>",
+    "pattern": "AdjP[<i>apparent</i> or <i>evident</i> + PP[<i>from</i> + NP identifying evidence]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a source of evidence as making a fact or conclusion recognizable.",
+        "details": "The fact can be identified in the subject or supplied in a following content clause with dummy <i>it</i> as subject. The NP after <i>from</i> gives a basis for recognizing the fact. A time expression such as <i>from the outset</i> can instead locate the onset of awareness.",
+        "examples": [
+          {
+            "form": "These differences are [apparent from the first page in the agencies' web sites]",
+            "note": "The home pages provide a basis for comparing the sites.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/June30-2000_gg00135r.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "it is [evident from the Starr transcripts] that she captivated many members of the grand jury.",
+            "note": "The transcripts supply evidence. The following clause states the conclusion.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/49/ArticleIP_18118.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "It was [apparent from the wet footprints] that someone had come in.",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The problem was [apparent] from the outset.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-extraposition-001",
+        "relationship": "related-to",
+        "notes": "With <i>it</i> in subject position the conclusion can be expressed by a content clause after the adjective phrase."
+      },
+      {
+        "id": "source-complement-001",
+        "relationship": "related-to",
+        "notes": "The source in the present construction is evidence for a conclusion. No physical movement need be involved."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The same conclusion can be associated with different bodies of evidence by replacing the NP after <i>from</i>. A time expression may answer a different question altogether.",
+        "evidence": "COBUILD describes the evidential relation. The cited examples illustrate a referential subject and a following clause. The timing contrast is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s2-apparent-from",
+        "locator": "Apparent group, account of evidence after from",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Apparent from the footprints",
+      "summary": "The words after <i>from</i> can tell you what gave the game away.",
+      "body": "Wet footprints lead straight into the kitchen. That’s the clue that tells us someone came in. In the second example we learn when the problem was clear. We still don’t know what the clue was.",
+      "examples": [
+        {
+          "text": "It was [apparent from the wet footprints] that someone had come in.",
+          "from": "entry"
+        },
+        {
+          "text": "The problem was [apparent] from the outset.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents a source of evidence as making a fact or conclusion recognizable.",
+      "explain": "Ask what evidence led to the conclusion in the first sentence and when the problem was clear in the second. The first uses dummy <i>it</i>. In <i>The leak was evident from the stain</i>, the subject itself identifies what has become clear.",
+      "examples": [
+        {
+          "text": "It was [apparent from the wet footprints] that someone had come in.",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The problem was [apparent] from the outset.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give groups a conclusion about a missing cake. Ask for three different clues to put after <i>apparent from</i>. Try a time expression in the same position and ask which question it answers."
+    },
+    "child": {
+      "hook": "Who left those wet footprints?",
+      "explain": "The wet footprints are a clue. <i>Apparent from the wet footprints</i> tells us how someone figured out that a visitor had come in.",
+      "examples": [
+        {
+          "text": "It was [apparent from the wet footprints] that someone had come in.",
+          "from": "entry"
+        }
+      ],
+      "play": "Invent a mystery about a pet. Name a clue and tell a friend what was clear from it."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Evidence with <i>apparent from</i> and <i>evident from</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/apparent-from-evidence-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

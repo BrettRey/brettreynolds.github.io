@@ -18,6 +18,8 @@ The same proposition can be presented as a concern or a hope by changing the sub
 
 ## Related constructions
 
+- Compare: Attributing a view with *my guess is that* or *it’s my view that* (`attributed-noun-be-that-001`)
+- Compare: Regret with *it’s a pity that* or *it’s a shame that* (`it-pity-that-001`)
 - Compare: Specificational Copular Clause (`specificational-copular-001`): The following clause supplies content for a prior description.
 - Compare: Noun with a Declarative Content Complement (`content-clause-in-np-001`): In *The hope that the river will rise keeps us going*, the content clause belongs with the noun inside the subject.
 - Compare: Introducing a key consideration with *the thing is, …* (`the-thing-is-001`): The entry for *the thing is, …* covers the formula without overt *that* and leaves the integration of the following clause open.

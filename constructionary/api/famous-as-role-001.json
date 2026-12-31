@@ -1,0 +1,160 @@
+{
+  "id": "famous-as-role-001",
+  "name": "Reputation with <i>famous as</i> and <i>notorious as</i>",
+  "pattern": "AdjP[<i>famous</i> or <i>notorious</i> + PP[<i>as</i> + NP describing the same person, place or thing]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/famous-as-role-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/famous-as-role-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/famous-as-role-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/famous-as-role-001/"
+  },
+  "entry": {
+    "id": "famous-as-role-001",
+    "name": "Reputation with <i>famous as</i> and <i>notorious as</i>",
+    "pattern": "AdjP[<i>famous</i> or <i>notorious</i> + PP[<i>as</i> + NP describing the same person, place or thing]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the capacity or description under which someone or something has a reputation.",
+        "details": "In <i>famous as a singer</i> the singer is the person with the reputation. The NP need supply no individual’s name. In <i>as famous as a singer</i> the singer can instead supply a standard for the degree of fame.",
+        "examples": [
+          {
+            "form": "The picturesque village of Avoca has become [famous as the setting for the BBC TV program Ballykissangel].",
+            "note": "The village itself is the setting.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhereToDublin.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Roseanne is [notorious as the worst workplace in television]",
+            "note": "The description after <i>as</i> conveys an unfavourable reputation.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/30/ArticleIP_1820.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo is [famous as a singer].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo is [as famous as a singer].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "equative-as-as-001",
+        "relationship": "related-to",
+        "notes": "<i>As famous as a singer</i> can compare different people."
+      },
+      {
+        "id": "known-as-alias-001",
+        "relationship": "related-to",
+        "notes": "An alias provides another name. A profession or role can describe what the person is known as without providing a name."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "The subject can be identified with the role named after <i>as</i>. Adding a degree marker <i>as</i> before <i>famous</i> opens a comparison in which the two need not coincide.",
+        "evidence": "COBUILD groups this use with recognition and description. The corpus provides two reputation readings. The paired sentences test the change to degree comparison.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s2-famous-as",
+        "locator": "Famous group, reputation examples and adjective list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Famous as a singer",
+      "summary": "A single extra <i>as</i> can turn a description into a comparison.",
+      "body": "In the first sentence Jo is the singer. In the second Jo could be a scientist whose name is just as well known as a singer’s.",
+      "examples": [
+        {
+          "text": "Jo is [famous as a singer].",
+          "from": "entry"
+        },
+        {
+          "text": "Jo is [as famous as a singer].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Identifies the capacity or description under which someone or something has a reputation.",
+      "explain": "Underline the two occurrences of <i>as</i> in the comparison. The first sentence identifies the role in which Jo is famous. In the second a singer supplies a standard of fame. Jo’s occupation can remain unknown.",
+      "examples": [
+        {
+          "text": "Jo is [famous as a singer].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo is [as famous as a singer].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give pairs a card naming a scientist and a singer. Ask for a comparison about fame. Remove the first <i>as</i> and ask what the revised sentence says about the scientist."
+    },
+    "child": {
+      "hook": "Does Jo sing?",
+      "explain": "If Jo is famous as a singer, singing is what people know Jo for. Someone as famous as a singer might be a football player.",
+      "examples": [
+        {
+          "text": "Jo is [famous as a singer].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pick two jobs. Describe a person who is famous for doing one and as famous as someone doing the other."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Reputation with <i>famous as</i> and <i>notorious as</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/famous-as-role-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

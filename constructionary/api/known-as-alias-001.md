@@ -19,8 +19,10 @@ Supplies a name for the same referent and indicates how it relates to another na
 
 ## Related constructions
 
+- Compare: Reputation with *famous as* and *notorious as* (`famous-as-role-001`)
 - Compare: Naming *as*-Clause: *as it is called*, *as they are known* (`naming-as-clause-001`): In *the Rossio, as it is known* the name precedes the supplement. In *better known as the Rossio* the name follows *as*.
 - Compare: Subjectless Participial Supplement (`participial-clause-supplement-001`): A name can be introduced in a supplement with the past participle *known*.
+- Compare: Being taken for something with *pass as* and *pass for* (`pass-as-for-001`)
 
 ## Projection
 

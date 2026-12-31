@@ -1,0 +1,169 @@
+{
+  "id": "superlative-since-001",
+  "name": "A record over a period with <i>the biggest … since</i>",
+  "pattern": "NP with definite or genitive determination, a superlative and a noun, followed by <i>since</i> + a time expression or finite clause.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/superlative-since-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/superlative-since-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/superlative-since-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/superlative-since-001/"
+  },
+  "entry": {
+    "id": "superlative-since-001",
+    "name": "A record over a period with <i>the biggest … since</i>",
+    "pattern": "NP with definite or genitive determination, a superlative and a noun, followed by <i>since</i> + a time expression or finite clause.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Sets the starting point for the period over which the extreme is claimed.",
+        "details": "Calling a storm <i>the worst storm since the station opened</i> leaves earlier storms outside the comparison. Opening the station need have no causal connection to the weather. The reference point may name an event of the same kind, but that event need not be assigned a particular rank by the phrase alone.",
+        "examples": [
+          {
+            "form": "[its lowest level since record-keeping began].",
+            "note": "A finite clause sets the beginning of observation.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/16/Article247_3963.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[the biggest day in Flytrap since the scandal broke].",
+            "note": "An event in the account opens the interval.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/29/ArticleIP_1799.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Colombia suffered [its worst earthquake since 1875].",
+            "note": "A date supplies the boundary.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/49/ArticleIP_17797.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "This is [the biggest crowd since the hall opened].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "since-time-anchor-001",
+        "relationship": "related-to",
+        "notes": "The earlier boundary limits a ranking here."
+      },
+      {
+        "id": "superlative-grade-001",
+        "relationship": "related-to",
+        "notes": "Location and time can each delimit a comparison class."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s1-since",
+        "locator": "Superlative adjectives / Pattern 4: the/poss ADJ-SUPERL n since",
+        "relation": "discusses",
+        "note": "Describes a superlative nominal with a following finite <i>since</i> clause. The date example is a proposed extension.",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Evidence of a more extreme case before the boundary can be consistent with the claim. A more extreme case in the same comparison class inside the interval challenges it.",
+        "evidence": "COBUILD describes the finite-clause pattern. OANC also illustrates a date. The extension to both shapes relies on their shared time-boundary function.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The biggest crowd since the hall opened",
+      "summary": "A record can have a starting point.",
+      "body": "We’re comparing crowds from the opening of the hall up to now. A bigger crowd at the old hall years before would leave this record intact. A bigger crowd here last week would change the story.",
+      "examples": [
+        {
+          "text": "This is [the biggest crowd since the hall opened].",
+          "from": "entry"
+        },
+        {
+          "text": "This is [the biggest crowd this week].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Find the time span before checking a record claim.",
+      "explain": "The <i>since</i> clause supplies an earlier boundary. In the second example the calendar supplies a shorter window if the hall has been open for years. Ask which earlier crowds count in each case.",
+      "examples": [
+        {
+          "text": "This is [the biggest crowd since the hall opened].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "This is [the biggest crowd this week].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Draw a timeline with the opening day and three concerts. Place a larger crowd before the opening, then move it inside the interval and retest the claim."
+    },
+    "child": {
+      "hook": "How far back does the record go?",
+      "explain": "Start on the day the hall opened. Think of all the crowds from then until now. Today’s crowd is the biggest in that stretch of time.",
+      "examples": [
+        {
+          "text": "This is [the biggest crowd since the hall opened].",
+          "from": "entry"
+        }
+      ],
+      "play": "Make a weather chart and point to the warmest day since your chart began."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"A record over a period with <i>the biggest … since</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/superlative-since-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

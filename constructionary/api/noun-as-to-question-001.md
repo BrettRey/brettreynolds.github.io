@@ -18,9 +18,11 @@ With *whether* the issue can be a choice between alternatives. With *why* or *ho
 
 ## Related constructions
 
+- Compare: The subject of *an inquiry into X* (`inquiry-into-topic-001`)
 - Compare: Noun with a Declarative Content Complement (`content-clause-in-np-001`): Compare a declarative clause that gives a possible answer with an interrogative clause identifying the issue.
 - Compare: Subordinate Closed Interrogative with *whether* (`closed-interrogative-whether-001`): The *whether* variant can raise a polar question.
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`): A question about how to proceed can have an infinitival form.
+- Compare: Agreement or dispute with *as to whether* or *as to how* (`verb-as-to-question-001`)
 
 ## Sources
 

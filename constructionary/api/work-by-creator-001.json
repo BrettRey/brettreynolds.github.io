@@ -1,0 +1,155 @@
+{
+  "id": "work-by-creator-001",
+  "name": "Attributing a work with <i>a poem by X</i>",
+  "pattern": "Nom[noun denoting a work + PP[by + creator NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/work-by-creator-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/work-by-creator-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/work-by-creator-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/work-by-creator-001/"
+  },
+  "entry": {
+    "id": "work-by-creator-001",
+    "name": "Attributing a work with <i>a poem by X</i>",
+    "pattern": "Nom[noun denoting a work + PP[by + creator NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Credits a person or group with creating the named work.",
+        "details": "In <i>a portrait of Jo by Lee</i>, Lee painted or drew the portrait and Jo appears in it. The work can exist independently of the act of making it. This attribution can accompany a separate expression identifying the subject. A genitive in <i>Lee’s portrait</i> allows a wider range of relations, including ownership.",
+        "examples": [
+          {
+            "form": "a new [poem by Seamus Heaney].",
+            "note": "The named person wrote the poem.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/33/ArticleIP_2162.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[paintings by Thomas Cole and Frederic Remington].",
+            "note": "The plural can group works by different painters without implying joint production.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/28/ArticleIP_1629.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "event-noun-by-agent-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "genitive-s-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "nom-001",
+        "relationship": "related-to"
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s5-by",
+        "locator": "N by n, Written works or works of art",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In <i>a portrait of Jo by Lee</i>, changing only the name after <i>of</i> changes the sitter. Changing the name after <i>by</i> changes the attribution.",
+        "evidence": "COBUILD and the corpus exemplify works across media. The portrait contrast is constructed. Whether attribution needs a separate syntactic analysis remains open.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "A portrait of Jo by Lee",
+      "summary": "A picture can show one person and be the work of another.",
+      "body": "Imagine a gallery label. Read the name after <i>of</i> to find the person in the picture. Read the name after <i>by</i> to find the artist. Switch the names. Who painted whom now?",
+      "examples": [
+        {
+          "text": "We saw [a portrait of Jo by Lee].",
+          "from": "constructed"
+        },
+        {
+          "text": "We saw [a portrait of Lee by Jo].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A picture can show one person and be the work of another.",
+      "explain": "Ask which name belongs beside the artist’s signature. Compare the less informative <i>Lee’s portrait</i>, where Lee might be the artist or the owner.",
+      "examples": [
+        {
+          "text": "We saw [a portrait of Jo by Lee].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We saw [a portrait of Lee by Jo].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Display a sketch. Ask students to write a label that tells visitors who drew it and who sat for it. Exchange labels and reconstruct the scene."
+    },
+    "child": {
+      "hook": "Who held the pencil?",
+      "explain": "Jo sat still. Lee drew Jo. A label can tell us both their names. The name after <i>by</i> tells us who drew the picture.",
+      "examples": [
+        {
+          "text": "Here is [a picture of Jo by Lee].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Draw a friend or a pet. Make a label with <i>of</i> and <i>by</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Attributing a work with <i>a poem by X</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/work-by-creator-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

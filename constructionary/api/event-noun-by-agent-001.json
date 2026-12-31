@@ -1,0 +1,171 @@
+{
+  "id": "event-noun-by-agent-001",
+  "name": "The actor in <i>the destruction of X by Y</i>",
+  "pattern": "Nom[event noun + (PP[of + affected NP]) + PP[by + actor NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/event-noun-by-agent-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/event-noun-by-agent-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/event-noun-by-agent-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/event-noun-by-agent-001/"
+  },
+  "entry": {
+    "id": "event-noun-by-agent-001",
+    "name": "The actor in <i>the destruction of X by Y</i>",
+    "pattern": "Nom[event noun + (PP[of + affected NP]) + PP[by + actor NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies who performs an action described by a noun.",
+        "details": "In <i>the inspection of the bridge by the council</i>, the council inspects the bridge. Both participants can be named after the event noun. In <i>the council’s inspection of the bridge</i>, the genitive identifies the same actor. Check what follows <i>by</i>. A date can instead set a deadline.",
+        "examples": [
+          {
+            "form": "the [destruction of good jobs by greedy corporations]",
+            "note": "The corporations are cast as the actors.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/31/ArticleIP_1913.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the week-old [invasion of Dagestan by Chechen Islamic commandos].",
+            "note": "The location invaded comes before the invading group.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3406.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the [destruction of most of their arsenals by the year 2004].",
+            "note": "Contrast. The final phrase supplies a deadline.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1049.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "deverbal-noun-of-argument-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "subject-determiner-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "be-passive-001",
+        "relationship": "related-to"
+      },
+      {
+        "id": "work-by-creator-001",
+        "relationship": "related-to"
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s5-by",
+        "locator": "N by n, Actions",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With <i>an inspection of the bridge by Jo</i>, a corresponding active clause puts Jo in subject position and the bridge in object position. <i>By Monday</i> cannot supply the inspector on the deadline reading.",
+        "evidence": "COBUILD separates action nouns from names of works. The corpus provides both agentive and deadline readings with the same event noun.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "An inspection by Jo",
+      "summary": "After a noun naming an action, <i>by</i> can tell you who did it.",
+      "body": "Picture someone checking a bridge. Who is holding the clipboard? In the first example it’s Jo. The second example tells you when the check must be finished and leaves the inspector’s name open.",
+      "examples": [
+        {
+          "text": "We need [an inspection of the bridge by Jo].",
+          "from": "constructed"
+        },
+        {
+          "text": "We need [an inspection of the bridge by Monday].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "After a noun naming an action, <i>by</i> can tell you who did it.",
+      "explain": "Ask who inspects what. Recast the first request as <i>We need Jo to inspect the bridge</i>. In the second, the deadline stays in place even if you name a different inspector.",
+      "examples": [
+        {
+          "text": "We need [an inspection of the bridge by Jo].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We need [an inspection of the bridge by Monday].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write notes about repairs. Give some a deadline and others a person in charge. Ask a partner to sort them and explain each choice."
+    },
+    "child": {
+      "hook": "Who checked the bikes?",
+      "explain": "If you read <i>an inspection of the bikes by Lee</i>, Lee is the person who would check the bikes. Change <i>Lee</i> to <i>Friday</i> and you have a deadline instead.",
+      "examples": [
+        {
+          "text": "We need [an inspection of the bikes by Lee].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Choose a job. Say who should do it. Then try using <i>by</i> to say when it should be done."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"The actor in <i>the destruction of X by Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/event-noun-by-agent-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

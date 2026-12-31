@@ -17,6 +17,7 @@ A decision can take a goal into account even if its attainment remains uncertain
 
 ## Related constructions
 
+- Compare: An attitude towards doing something with *objection to* or *aversion to* (`objection-to-activity-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`): Both can identify a purpose. This frame also permits a nominal goal after to.
 
 ## Sources

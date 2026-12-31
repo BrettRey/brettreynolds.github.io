@@ -23,6 +23,7 @@ The expression following *of* gives the displaced option. The whole sequence can
 - Compare: Replacement with *in place of* or *in lieu of* (`in-place-of-replacement-001`)
 - Compare: Selecting an alternative with *X rather than Y* (`rather-than-alternative-001`): Compare *We chose to walk rather than drive*. With *instead of* the corresponding action can be expressed as *driving*.
 - Compare: Addition with *X as well as Y* (`as-well-as-addition-001`): An addition such as *fruit as well as bread* can leave both items in the bag.
+- Compare: Which item replaces which with *substitute for*? (`substitute-for-alternation-001`)
 
 ## Projection
 

@@ -19,6 +19,7 @@ The dimension may be left to context. In *In contrast to the hall, the kitchen w
 
 ## Related constructions
 
+- Compare: What is compared in *a difference between X and Y* (`difference-between-comparands-001`)
 - Compare: Clarifying a contrast with *as opposed to* (`as-opposed-to-contrast-001`): Both can mark an alternative for comparison. The comparison here may precede the description or follow *be*.
 - Compare: Contrasting facts with *whereas*, *while* or *whilst* (`whereas-while-contrast-001`): A *whereas* clause can spell out the other description explicitly.
 - Compare: Dimension of assessment with *in terms of* (`in-terms-of-dimension-001`): Compare *in terms of temperature*, which names the dimension, with *in contrast to the hall*, which names the other place.

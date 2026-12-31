@@ -33,6 +33,7 @@ Coordinations contrast with phrases, which are headed (see phrase-001). No coord
 - Kinds of this: Corrective *not X but Y* (`corrective-but-coordination-001`)
 - Compare: Corrective *X, not Y* (`corrective-x-not-y-001`)
 - Kinds of this: Delayed Right Constituent in Coordination (`delayed-right-constituent-001`)
+- Compare: What is compared in *a difference between X and Y* (`difference-between-comparands-001`)
 - Interacts with: Directional PP + *with*-PP Directive and Slogan (`directional-with-directive-001`)
 - Kinds of this: Correlative *either … or* (`either-or-coordination-001`)
 - Kinds of this: List Extension *etc.* (`etc-list-extension-001`)

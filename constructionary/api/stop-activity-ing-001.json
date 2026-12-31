@@ -1,0 +1,151 @@
+{
+  "id": "stop-activity-ing-001",
+  "name": "Ending an activity with <i>stop doing</i>",
+  "pattern": "<i>stop</i> followed directly by a gerund-participial clause specifying what ceases.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/stop-activity-ing-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/stop-activity-ing-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/stop-activity-ing-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/stop-activity-ing-001/"
+  },
+  "entry": {
+    "id": "stop-activity-ing-001",
+    "name": "Ending an activity with <i>stop doing</i>",
+    "pattern": "<i>stop</i> followed directly by a gerund-participial clause specifying what ceases.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies an activity that comes to an end, possibly only for a while.",
+        "details": "In <i>Jo stopped singing</i>, singing ceases. In <i>Jo stopped to sing</i>, some other activity is interrupted so Jo can sing. The purpose clause need not describe something Jo actually did.",
+        "examples": [
+          {
+            "form": "she had [stopped working for Thomas]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/22/ArticleIP_1085.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "it [stopped trying to get the financial credits]",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/20/Article247_4385.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "infinitival-purpose-adjunct-001",
+        "relationship": "related-to",
+        "notes": "A following purpose infinitival can explain the interruption."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s0-v-ing",
+        "locator": "V -ing",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The Collins pattern supplies the comparison class. The narrower analysis here is provisional."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the clause after <i>stopped</i> can reverse the inference about whether the activity was already under way.",
+        "evidence": "The examples attest the wording. The contrast with the neighbouring construction is a prediction to check in further contexts.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Stopped singing or stopped to sing?",
+      "summary": "The song can be what ends or the reason for a pause.",
+      "body": "Jo brought the singing to an end. In the second example Jo might have been walking and paused to sing.",
+      "examples": [
+        {
+          "text": "Jo [stopped singing].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo stopped to sing.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The song can be what ends or the reason for a pause.",
+      "explain": "The first version names the activity that ends. The second supplies a purpose and leaves the interrupted activity open.",
+      "examples": [
+        {
+          "text": "Jo [stopped singing].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo stopped to sing.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Act out both sentences. Ask what Jo was doing just before the pause."
+    },
+    "child": {
+      "hook": "Was there music before the pause?",
+      "explain": "Jo brought the singing to an end. In the second example Jo might have been walking and paused to sing.",
+      "examples": [
+        {
+          "text": "Jo [stopped singing].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo stopped to sing.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Walk across the room singing. Stop singing but keep walking. Now stop to sing."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Ending an activity with <i>stop doing</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/stop-activity-ing-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

@@ -14,6 +14,7 @@ Uses a modifier to distinguish a referent while leaving the descriptive noun rec
 
 ## Related constructions
 
+- Compare: Choosing with *the larger of the two* (`comparative-of-two-001`)
 - A kind of: Fused-Head Construction (`fused-head-001`)
 - Compare: Special Fused-Head NP with *the* and an Adjective (`the-adjective-np-001`)
 - Compare: Pro-Nominal *one* and *ones* (`pro-nominal-one-001`)

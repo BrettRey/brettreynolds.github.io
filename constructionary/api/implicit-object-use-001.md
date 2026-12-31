@@ -17,6 +17,7 @@ Leaves a usual participant nonspecific while asserting the activity or event.
 - Compare: Moving one thing by handling another (`caused-motion-displaced-object-001`)
 - Compare: Simple Intransitive VP (`simple-intransitive-vp-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`): Compare *Jo ate lunch* with *Jo ate*. The second leaves the food unspecified. Availability depends on the verb and its use.
+- Compare: Naming the listener with *warn* and *caution against* (`warning-addressee-alternation-001`)
 
 ## Sources
 

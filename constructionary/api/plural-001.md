@@ -29,6 +29,7 @@
 
 - Interacts with: Grammatical Number (`grammatical-number-001`)
 - Can contain: Nominal Construction (`nom-001`)
+- Compare: One item in *a pair of scissors* (`pair-of-plural-item-001`)
 - Alternates with: Singular Construction (`singular-001`): Paradigmatic contrast in the number system
 - A kind of: Plural *-s* (`plural-s-001`): Regular plural suffix is specialization of plural construction
 - Compare: Plural Noun (`n-pl-001`)

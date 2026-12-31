@@ -64,6 +64,7 @@ Semantic features establishing identity relations between entities
 - Kinds of this: Adjective in *-ful* (`endowed-ful-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Kinds of this: Ordinal Adjective (`numerative-ordinal-adjective-001`)
+- Compare: Attributing a quality with *of interest* or *of use* (`of-abstract-property-001`)
 - Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`)
 - Kinds of this: Privative Adjective in *-less* (`privative-less-001`)
 - Compare: Resemblance with *-like* (`resemblance-like-adjective-001`)

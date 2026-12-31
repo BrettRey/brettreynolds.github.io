@@ -16,6 +16,7 @@ Supplies the possibility against which the main action is a precaution.
 
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Open and Remote *if*-Conditionals (`if-conditional-001`)
+- Compare: Naming a risk with *a precaution against* (`precaution-against-risk-001`)
 
 ## Sources
 

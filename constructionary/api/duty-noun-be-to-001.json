@@ -1,0 +1,183 @@
+{
+  "id": "duty-noun-be-to-001",
+  "name": "Assigning responsibility with <i>our job is to</i> and <i>it’s our duty to</i>",
+  "pattern": "NP with genitive determiner and <i>job</i>, <i>duty</i> or <i>responsibility</i> + finite <i>be</i> + to-infinitival, or introductory <i>it</i> + finite <i>be</i> + such an NP + to-infinitival.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/duty-noun-be-to-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/duty-noun-be-to-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/duty-noun-be-to-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/duty-noun-be-to-001/"
+  },
+  "entry": {
+    "id": "duty-noun-be-to-001",
+    "name": "Assigning responsibility with <i>our job is to</i> and <i>it’s our duty to</i>",
+    "pattern": "NP with genitive determiner and <i>job</i>, <i>duty</i> or <i>responsibility</i> + finite <i>be</i> + to-infinitival, or introductory <i>it</i> + finite <i>be</i> + such an NP + to-infinitival.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies a person or group as responsible for carrying out an action.",
+        "details": "In <i>Our job is to check the doors</i>, the genitive identifies the people expected to do the checking. The job itself cannot check a door. The same assignment is possible with <i>It’s our job to check the doors</i>. A statement of responsibility leaves performance open. A different head noun can change the link. In <i>Our advice is to wait</i>, the advisers may be addressing someone else.",
+        "examples": [
+          {
+            "form": "[His job is to make the contestants sweat], but he's no good at it.",
+            "note": "The speaker distinguishes the assignment from competence.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/53/ArticleIP_56265.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[it is her duty to carry on]",
+            "note": "The duty falls to the person identified by <i>her</i>.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/44/ArticleIP_3411.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "we believe [it is our responsibility to lead by example].",
+            "note": "The group takes responsibility for acting.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/Testimony_Jul15-2002_d02940t.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[Our job is to check the doors].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "the-noun-be-to-action-001",
+        "relationship": "related-to",
+        "notes": "A definite task label can leave the person who should act implicit."
+      },
+      {
+        "id": "object-it-duty-to-001",
+        "relationship": "related-to",
+        "notes": "In <i>We see it as our job to check</i>, the speaker reports an assessment of the duty."
+      },
+      {
+        "id": "subject-extraposition-001",
+        "relationship": "related-to",
+        "notes": "The introductory version presents the task after a predicate with a dummy subject."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s6-poss-n-be-to-inf",
+        "locator": "Opening pattern and duty group listing",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Lists responsibility among the uses of a genitive subject NP with an infinitival after <i>be</i>."
+      },
+      {
+        "source": "cobuild-s6-it-v-link-poss-n-to-inf",
+        "locator": "Opening table and duty group listing",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Includes the initial <i>it</i> frame with a job assigned to a group."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing the genitive can change who is expected to perform the action. The same test with <i>advice</i> can instead change the adviser.",
+        "evidence": "COBUILD identifies duty groups under both orders. OANC illustrates the participant link. The comparison with advice is constructed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Whose job is it?",
+      "summary": "One little word can tell us who has to do the work.",
+      "body": "We’re on the door team. The word <i>our</i> tells you we should check the doors. You still need to ask us whether we’ve actually checked them.",
+      "examples": [
+        {
+          "text": "[Our job is to check the doors].",
+          "from": "constructed"
+        },
+        {
+          "text": "[It’s their job to check the doors].",
+          "from": "constructed",
+          "note": "The responsibility has moved to a different group. Starting with <i>it</i> alone would leave it unchanged."
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Track who is expected to act in the infinitival.",
+      "explain": "The genitive points to the people responsible in either order. Change <i>our job</i> to <i>our advice</i>. The people giving advice need not carry it out themselves.",
+      "examples": [
+        {
+          "text": "[Our job is to check the doors].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "[It’s their job to check the doors].",
+          "from": "constructed",
+          "note": "The responsibility has moved to a different group. Starting with <i>it</i> alone would leave it unchanged."
+        }
+      ],
+      "activity": "Assign three jobs to a group. Retell each assignment with introductory <i>it</i> and ask who should do each action."
+    },
+    "child": {
+      "hook": "Who checks the doors?",
+      "explain": "Our team has a job. The word <i>our</i> gives away who should do it. You still have to ask whether we’ve done it yet.",
+      "examples": [
+        {
+          "text": "[Our job is to check the doors].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Share out jobs for a picnic. Tell each helper what their job is."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Assigning responsibility with <i>our job is to</i> and <i>it’s our duty to</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/duty-noun-be-to-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

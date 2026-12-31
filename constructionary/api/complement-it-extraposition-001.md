@@ -16,6 +16,8 @@ Places propositional content after the other complements with *it* in an earlier
 
 - A kind of: Verb Phrase (`vp-001`)
 - Contains: Declarative Content Clause (`declarative-content-clause-001`)
+- Compare: Judgement with *find it hard to* (`find-it-adjective-infinitival-001`)
+- Compare: Taking responsibility with *think it my duty to* or *see it as my job to* (`object-it-duty-to-001`)
 - Compare: Subject Extraposition (`subject-extraposition-001`)
 
 ## Sources

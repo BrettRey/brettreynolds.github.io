@@ -28,6 +28,7 @@ In *she said by way of introduction*, the words themselves serve as the introduc
 
 ## Related constructions
 
+- Compare: Mode of travel with *by train* or *by air* (`by-transport-mode-001`)
 - Compare: Path Locative-Complement Construction (`path-complement-001`): The route reading supplies path information. Whether the phrase is a complement in a given clause requires separate evidence.
 - Compare: Direct Quotation with Reporting Predicate (`direct-quotation-001`): The second reading can characterize the communicative function of words supplied by a quotation.
 

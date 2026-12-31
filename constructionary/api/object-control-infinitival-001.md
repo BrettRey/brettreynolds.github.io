@@ -17,6 +17,10 @@ Interprets a selected object as the participant in the infinitival situation.
 
 - A kind of: Verb Phrase (`vp-001`)
 - Compare: Object Raising with a *to*-Infinitival (`object-raising-infinitival-001`): *Persuaded Kai to stay* requires a persuadee. *Expected there to be trouble* permits dummy *there* in the corresponding position.
+- Compare: Qualifying and qualifying someone to do something (`qualify-infinitival-alternation-001`)
+- Compare: Teaching a Procedure with *show* or *teach X how to…* (`show-person-how-to-001`)
+- Compare: Teaching someone *that* something holds or *to* do something (`teach-fact-action-001`)
+- Compare: Wanting to go or wanting someone to go (`want-infinitival-alternation-001`)
 
 ## Sources
 

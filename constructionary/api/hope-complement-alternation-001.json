@@ -1,0 +1,182 @@
+{
+  "id": "hope-complement-alternation-001",
+  "name": "Hoping for something, hoping that something happens and hoping to act",
+  "pattern": "<i>Hope</i> + PP headed by <i>for</i> with an NP complement, finite declarative content clause, or to-infinitival with subject control.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/hope-complement-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/hope-complement-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/hope-complement-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/hope-complement-alternation-001/"
+  },
+  "entry": {
+    "id": "hope-complement-alternation-001",
+    "name": "Hoping for something, hoping that something happens and hoping to act",
+    "pattern": "<i>Hope</i> + PP headed by <i>for</i> with an NP complement, finite declarative content clause, or to-infinitival with subject control.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a desired outcome by naming it, stating a proposition or describing what the person who hopes would do or experience.",
+        "details": "In <i>I hope for a visit</i>, the identities of the visitor and host can depend on context. In <i>I hope that Jo will visit</i>, the finite clause supplies its own subject. In <i>I hope to visit</i>, the person hoping is understood to be the visitor. A finite clause can also concern a past event whose outcome the speaker does not yet know.",
+        "examples": [
+          {
+            "form": "Francis [hoped for simplicity].",
+            "note": "A noun names the desired quality.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/plos/journal.pbio.0020419.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [hope that you had a good holiday].",
+            "note": "The holiday is already past. The subject of the subordinate clause is the addressee.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3692.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [hope to see you there]!",
+            "note": "The writer expects to be the one doing the seeing if the hope is fulfilled.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/letters/icic/513C-L160.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [hope for a visit].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "I [hope that Jo will visit].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "I [hope to visit].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "subject-control-infinitival-001",
+        "relationship": "related-to",
+        "notes": "The subject of <i>hope</i> supplies the understood subject of <i>to visit</i>."
+      },
+      {
+        "id": "declarative-content-clause-001",
+        "relationship": "related-to",
+        "notes": "A finite clause can specify a different subject and locate the hoped-for situation in the past."
+      },
+      {
+        "id": "factive-content-complement-001",
+        "relationship": "related-to",
+        "notes": "Hoping that something happened leaves open whether it happened."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s11-hope",
+        "locator": "Three hope examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "Illustrates the PP, finite clause and infinitival patterns. How the participants line up in other listed verbs has to be checked separately."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Changing <i>I hope that Jo will visit</i> to <i>I hope to visit</i> changes the understood visitor unless Jo and the speaker are the same person. The PP alone can leave the visitor unidentified.",
+        "evidence": "The three OANC examples show different complements, including a past event in the finite variant. The visit series is constructed to test the interpretation of the subject.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Who hopes and who visits?",
+      "summary": "The person doing the hoping can also be the visitor, but the wording matters.",
+      "body": "In the first sentence I want to make the trip. In the second I want Jo to make it. A third option, <i>I hope for a visit</i>, lets the rest of the conversation tell us who might travel.",
+      "examples": [
+        {
+          "text": "I [hope to visit].",
+          "from": "entry"
+        },
+        {
+          "text": "I [hope that Jo will visit].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The person doing the hoping can also be the visitor, but the wording matters.",
+      "explain": "The subject of <i>hope</i> is also the understood subject of <i>to visit</i>. A finite clause can name someone else. The PP can just name the event. Try <i>I hope that you enjoyed the visit</i> to show uncertainty about a past event.",
+      "examples": [
+        {
+          "text": "I [hope to visit].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I [hope that Jo will visit].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Use name cards for a visitor and a host. Let the host speak first. Change the wording until the visitor can express the same wish from the other side."
+    },
+    "child": {
+      "hook": "Who would like to go?",
+      "explain": "When I say <i>I hope to visit</i>, I’m the one who wants to go. I can name Jo after <i>that</i> to say I want Jo to go.",
+      "examples": [
+        {
+          "text": "I [hope to visit].",
+          "from": "entry"
+        }
+      ],
+      "play": "Give two toys different names. Make one toy say it hopes to visit the other. Then let the other toy say who it hopes will come."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Hoping for something, hoping that something happens and hoping to act.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/hope-complement-alternation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

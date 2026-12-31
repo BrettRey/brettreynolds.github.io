@@ -21,12 +21,15 @@ Property attribution to nominal head
 ## Related constructions
 
 - Compare: Adjective (`adjective-001`)
+- Compare: Clothing identified by colour with *in black* (`in-colour-clothing-001`)
+- Compare: A description after *something*, *anyone* or *nothing* (`indefinite-posthead-adjective-001`)
 - Interacts with: Letter-Case Modifier Construction (`letter-case-modifier-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Inherits from: Pre-head Modifier in Nominal (`nom-premod-000`): Specific type of pre-head modification
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)
 - Compare: Nominal Pre-head Modifier (`nom-prehead-mod-001`)
 - Compare: Medial Adverb Phrase in a Nominal (`nominal-medial-adverb-001`)
+- Compare: Assessing a skill with *a good cook* or *a good listener* (`performance-adjective-noun-001`)
 - Compare: Post-head modification with an expanded adjective phrase (`posthead-adjp-dependent-001`)
 - Compare: Post-head relevance in *the person concerned* (`posthead-relevance-001`)
 - Compare: Bare Plural with Prenominal Modifier (`prenominal-modifier-001`)

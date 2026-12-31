@@ -16,6 +16,7 @@ Quantifies the amount of change on an ordered scale.
 ## Related constructions
 
 - Compare: Progressive change with *by the minute* or *by the day* (`by-the-unit-change-001`)
+- Compare: Two ways of bounding a scale with *range* and *vary* (`range-between-from-to-001`)
 - A kind of: Preposition Phrase (`pp-001`)
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
 

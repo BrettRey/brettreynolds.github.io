@@ -15,6 +15,7 @@ Realizes one participant as a direct object of the verb.
 ## Related constructions
 
 - Interacts with: Causative and Inchoative Alternation (`causative-inchoative-001`)
+- Compare: Both sides in one object with *compare* (`compare-joint-object-001`)
 - Compare: Difficulty with *have trouble doing X* (`have-trouble-ing-001`)
 - Compare: Release with *hit the shelves*, *the newsstands* or *the streets* (`hit-the-shelves-release-001`)
 - Compare: Indefinite Object Omission (`implicit-object-use-001`)

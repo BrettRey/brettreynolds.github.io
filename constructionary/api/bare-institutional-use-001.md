@@ -18,6 +18,7 @@ Refers to participation in an institutional activity or status.
 - A kind of: Bare NP Construction (`np-bare-001`)
 - Compare: Activity Weak Definite (`activity-weak-definite-001`): *Went to school* and *took the bus* both evoke an institutional activity. *School* is bare in the first frame, and *bus* keeps *the* in the second.
 - Overlaps with: Bare Role Construction (`bare-role-001`)
+- Compare: Mode of travel with *by train* or *by air* (`by-transport-mode-001`)
 - Compare: Bare NP Construction (`np-bare-001`)
 
 ## Sources

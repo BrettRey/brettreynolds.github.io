@@ -23,6 +23,7 @@ Measures traversed distance or the spatial extent of a configuration.
 - Compare: Duration with *for* (`for-duration-adjunct-001`): *Walked three kilometres* measures distance. *Walked for an hour* measures the duration and uses a *for*-PP.
 - Compare: Measure Genitive Premodifier (`measure-genitive-001`)
 - Compare: Minimizer under Non-Affirmative Polarity (`minimizer-negative-polarity-001`)
+- Compare: Reporting weight with *weigh* + measure (`weigh-measure-value-001`)
 - Compare: Distance limit with *within X of* (`within-distance-of-001`)
 
 ## Sources

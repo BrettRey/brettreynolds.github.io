@@ -1,0 +1,168 @@
+{
+  "id": "on-request-availability-001",
+  "name": "Conditional supply with <i>on request</i>",
+  "pattern": "<i>On request</i> accompanying an expression of availability, provision or service.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/on-request-availability-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/on-request-availability-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/on-request-availability-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/on-request-availability-001/"
+  },
+  "entry": {
+    "id": "on-request-availability-001",
+    "name": "Conditional supply with <i>on request</i>",
+    "pattern": "<i>On request</i> accompanying an expression of availability, provision or service.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies asking as the step that can secure a particular item or service.",
+        "details": "A notice can offer something <i>on request</i> before anyone has asked. With <i>only</i>, requesting can be a necessary condition while further conditions remain. This entry isolates that use from reports of an event immediately following another, such as <i>on arrival</i>.",
+        "examples": [
+          {
+            "form": "This software is available [on request].",
+            "note": "The condition concerns access to software.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/biomed/1471-2202-3-5.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "A fuller description of the analysis is available [on request].",
+            "note": "The reader can ask for further details.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/biomed/1471-2458-3-20.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "interviews for television news programs are done only [on request] and only when GAO deems them appropriate",
+            "note": "A further condition is explicitly added.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/government/Gen_Account_Office/d01145g.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Large-print copies are available [on request].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "at-request-instigation-001",
+        "relationship": "related-to",
+        "notes": "An action at Jo’s request can be reported after Jo asked. An offer on request can precede any request."
+      },
+      {
+        "id": "only-if-restriction-001",
+        "relationship": "related-to",
+        "notes": "<i>Only on request</i> can express a necessary condition much like <i>only if someone asks</i>."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A sign offering copies <i>on request</i> can be accurate even if nobody has ever requested a copy.",
+        "evidence": "COBUILD groups this with actions prompting a response. The availability examples leave uptake open. The interview policy explicitly sets more than one condition.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s7-on-request",
+        "locator": "on N, request group, availability example and list of bare action nouns",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Available on request",
+      "summary": "A notice can tell you how to get something without saying anyone has asked yet.",
+      "body": "The library has large-print copies. Ask at the desk and you can get one. The second example tells a different story. Jo has already asked and the staff have acted.",
+      "examples": [
+        {
+          "text": "Large-print copies are available [on request].",
+          "from": "constructed"
+        },
+        {
+          "text": "We printed a copy [at Jo’s request].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A notice can tell you how to get something without saying anyone has asked yet.",
+      "explain": "Ask which example reports a completed request. The bare noun in <i>on request</i> can give a condition in a standing offer. In a rule with <i>only on request</i>, ask whether further conditions could apply too.",
+      "examples": [
+        {
+          "text": "Large-print copies are available [on request].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "We printed a copy [at Jo’s request].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write a notice offering a service. Then report what happened when a named visitor asked for it."
+    },
+    "child": {
+      "hook": "How can you get a copy?",
+      "explain": "Ask the person at the desk. The notice tells you what to do even if you’re the first person to ask.",
+      "examples": [
+        {
+          "text": "Large-print copies are available [on request].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Make a sign offering a map on request. Let a friend act out the next step."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Conditional supply with <i>on request</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/on-request-availability-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

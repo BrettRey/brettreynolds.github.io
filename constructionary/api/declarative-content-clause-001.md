@@ -23,16 +23,21 @@ Presents propositional content as part of a larger construction.
 - A kind of: Declarative Clause (`declarative-clause-001`): The subordinate pattern preserves declarative order in the nucleus.
 - Compare: Subject Extraposition (`subject-extraposition-001`): Extraposition creates one position in which that is often optional.
 - Compare: Integrated Relative Modifier (`integrated-relative-modifier-001`): *That* can mark either construction. In *Jo said that Kai read it* the content clause has its own object. In *the book that Kai read* the relative links an object gap to *book*.
+- Compare: A welcome fact after *glad* or *pleased* (`emotion-adjective-that-001`)
 - Interacts with: Factive Predication with a Content Clause (`factive-content-complement-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
+- Compare: Hoping for something, hoping that something happens and hoping to act (`hope-complement-alternation-001`)
 - Part of: Indirect Speech Report (`indirect-report-001`)
 - Interacts with: Indirect Speech Report (`indirect-report-001`)
+- Compare: Naming the topic or reporting the message with *inform* (`inform-topic-content-001`)
 - Kinds of this: Mandative *should* (`mandative-should-001`)
 - Interacts with: Inferred Embedded Negation under a Matrix Negative (`negative-raising-001`)
 - Compare: Backshift in Reported Content (`present-backshift-001`)
 - Part of: Degree *so* with a Result Content Clause (`so-degree-result-001`)
 - Kinds of this: Mandative Subjunctive (`subjunctive-mandative-001`)
 - Part of: Degree *such* with Nominal and Result Clause (`such-nominal-result-001`)
+- Compare: Teaching someone *that* something holds or *to* do something (`teach-fact-action-001`)
+- Compare: Reporting a Message with *tell* or *inform X that…* (`tell-addressee-that-001`)
 
 ## Sources
 

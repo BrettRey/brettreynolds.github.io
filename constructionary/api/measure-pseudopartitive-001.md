@@ -18,6 +18,7 @@ Uses a unit or container expression to specify quantity.
 - Compare: Softened assessment with *a bit of a* (`a-bit-of-a-assessment-001`)
 - Interacts with: Singular Agreement with an Amount Expression (`amount-singular-agreement-001`)
 - Compare: Additive *another* before a Measure or Cardinal (`another-additive-measure-001`)
+- Compare: Naming a container by its contents in *milk bottle* and *wine glass* (`contents-container-modifier-001`)
 - Compare: Large amount with *a great deal of* or *a good deal of* (`deal-of-large-amount-001`)
 - Compare: Small number with *a handful of* (`handful-of-small-number-001`)
 - Compare: Magnitude Quantifier Construction (`magnitude-quantifier-001`)
@@ -25,6 +26,7 @@ Uses a unit or container expression to specify quantity.
 - A kind of: Noun Phrase (`np-001`)
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Compare: Agreement through a Number-Transparent Nominal (`number-transparent-agreement-001`)
+- Compare: One item in *a pair of scissors* (`pair-of-plural-item-001`)
 - Compare: Counting items with *piece of* (`piece-of-item-001`)
 - Compare: True Partitive with *of* (`true-partitive-001`)
 

@@ -1,0 +1,170 @@
+{
+  "id": "buy-benefactive-alternation-001",
+  "name": "Buying someone a present or buying a present <i>for</i> someone",
+  "pattern": "VP[buy + Oi:beneficiary NP + Od:goods NP] or VP[buy + Od:goods NP + PP[for + beneficiary NP]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/buy-benefactive-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/buy-benefactive-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/buy-benefactive-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/buy-benefactive-alternation-001/"
+  },
+  "entry": {
+    "id": "buy-benefactive-alternation-001",
+    "name": "Buying someone a present or buying a present <i>for</i> someone",
+    "pattern": "VP[buy + Oi:beneficiary NP + Od:goods NP] or VP[buy + Od:goods NP + PP[for + beneficiary NP]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a purchase for someone with the intended beneficiary before the goods or in a following <i>for</i> phrase.",
+        "details": "On the gift reading the person is meant to get the purchase. Neither wording guarantees delivery. A <i>for</i> phrase can instead state the price, as in <i>bought a scarf for ten dollars</i>. That reading supplies no beneficiary for the double-object version.",
+        "examples": [
+          {
+            "form": "i [bought her a blanket]",
+            "note": "Switchboard t36 (B). The intended recipient comes first.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/22/sw2277-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "i [bought a curling iron for my daughter]",
+            "note": "Switchboard t15 (A). The intended recipient follows <i>for</i>.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "spoken/telephone/switchboard/27/sw2798-ms98-a-trans.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Sam [bought Jo a scarf].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Sam [bought a scarf for Jo].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "ditransitive-vp-001",
+        "relationship": "related-to",
+        "notes": "The double-object version places the intended beneficiary in indirect object function."
+      },
+      {
+        "id": "transitive-to-recipient-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>sent the scarf to Jo</i>. The purchase example uses <i>for</i>."
+      },
+      {
+        "id": "reflexive-benefactive-ditransitive-001",
+        "relationship": "related-to",
+        "notes": "The intended beneficiary can also be the buyer."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s12-buy",
+        "locator": "V n for n; V n n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A <i>for</i> phrase naming an intended recipient can correspond to the first object of <i>buy</i>. A price phrase fails that test.",
+        "evidence": "COBUILD lists <i>buy</i> among verbs with both patterns. Switchboard gives a purchase in each. The price comparison is a constructed test.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Bought Jo a scarf",
+      "summary": "The person the gift is meant for can come before or after the name of the gift.",
+      "body": "In both examples Sam goes shopping and Jo is meant to get the scarf. The order changes. If the scarf comes first, <i>for</i> brings Jo back into the picture.",
+      "examples": [
+        {
+          "text": "Sam [bought Jo a scarf].",
+          "from": "entry"
+        },
+        {
+          "text": "Sam [bought a scarf for Jo].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Presents a purchase for someone with the intended beneficiary before the goods or in a following <i>for</i> phrase.",
+      "explain": "Identify the buyer, gift and intended recipient. Try replacing <i>for Jo</i> with <i>for ten dollars</i>. A price answers a different question.",
+      "examples": [
+        {
+          "text": "Sam [bought Jo a scarf].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Sam [bought a scarf for Jo].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Write a shopping list with a gift and a name on each line. Partners report the purchases using both orders."
+    },
+    "child": {
+      "hook": "Who gets the scarf?",
+      "explain": "Sam buys the scarf. Jo is the person Sam wants to give it to. Listen for Jo’s name in both sentences.",
+      "examples": [
+        {
+          "text": "Sam [bought Jo a scarf].",
+          "from": "entry"
+        },
+        {
+          "text": "Sam [bought a scarf for Jo].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pick a present for a friend. Say who you bought it for, then try putting your friend’s name first after <i>bought</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Buying someone a present or buying a present <i>for</i> someone.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/buy-benefactive-alternation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

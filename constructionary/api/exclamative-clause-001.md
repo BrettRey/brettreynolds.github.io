@@ -26,6 +26,7 @@ Exclamative *what* and *how* mark clause type while also performing a core role 
 ## Related constructions
 
 - Compare: Evaluative Adjective with *of* and an Infinitival (`evaluation-of-person-001`)
+- Compare: Evaluating a degree with *it’s amazing how* (`evaluative-it-how-001`)
 - Can be how this appears: Exclamation (`exclamation-001`)
 - A kind of: Clause (`clause-001`)
 - Interacts with: Exclamative Use of Indeterminates (`exclamative-word-001`): Exclamative *what*/*how* supplies both a core phrasal role and the feature marking the Clause as exclamative

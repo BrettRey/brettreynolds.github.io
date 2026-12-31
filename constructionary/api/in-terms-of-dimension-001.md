@@ -23,6 +23,7 @@ In *better in terms of cost* the advantage concerns cost. Speed can favour the o
 - Compare: Grounds for judgment with *in light of* or *in the light of* (`in-light-of-assessment-001`)
 - Compare: Domain Adjunct with *-wise* (`domain-wise-adjunct-001`): Compare *cost-wise* with *in terms of cost*. The longer frame also accommodates *being easy to repair*.
 - Compare: Domain Frame with *when it comes to* (`when-it-comes-to-domain-001`): Both can restrict a claim. The comparison here singles out a dimension along which alternatives are assessed.
+- Compare: Attributing a quality with *of interest* or *of use* (`of-abstract-property-001`)
 
 ## Projection
 

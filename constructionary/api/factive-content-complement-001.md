@@ -14,7 +14,10 @@ Treats the content as already true or taken for granted in ordinary uses.
 
 ## Related constructions
 
+- Compare: A welcome fact after *glad* or *pleased* (`emotion-adjective-that-001`)
 - Interacts with: Declarative Content Clause (`declarative-content-clause-001`)
+- Compare: Forgetting *that* something happened or forgetting *to* do it (`forget-fact-action-001`)
+- Compare: Hoping for something, hoping that something happens and hoping to act (`hope-complement-alternation-001`)
 - Compare: Parenthetical *you know* (`you-know-parenthetical-001`)
 
 ## Sources

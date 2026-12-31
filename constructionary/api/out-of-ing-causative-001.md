@@ -17,6 +17,7 @@ Presents the object referent as caused to abandon an action or prevented from ca
 
 ## Related constructions
 
+- Compare: Fraudulent Loss with *cheat X out of Y* (`cheat-person-out-of-001`)
 - Compare: *into*-Causative (`into-causative-001`): Both link the matrix object to the understood subject of a gerund-participial and contrast in the result.
 - Compare: Caused-Motion Construction (`caused-motion-001`): The literal counterpart can have a spatial source after out of.
 - Compare: Prevention with *keep* or *prevent X from doing Y* (`prevent-from-ing-001`)

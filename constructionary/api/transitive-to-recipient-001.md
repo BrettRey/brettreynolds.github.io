@@ -14,6 +14,8 @@ Packages a transferred item as direct object and its intended recipient as a *to
 
 ## Related constructions
 
+- Compare: Requesting Something with *ask X for Y* (`ask-addressee-for-001`)
+- Compare: Buying someone a present or buying a present *for* someone (`buy-benefactive-alternation-001`)
 - Compare: Heavy Complement Postposing (`heavy-np-shift-001`)
 - Compare: Provision with *provide* or *supply X with Y* (`provide-recipient-with-001`)
 - Compare: Recipient Passive with a Retained Object (`recipient-passive-retained-object-001`)

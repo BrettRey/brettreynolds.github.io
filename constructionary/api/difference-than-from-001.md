@@ -14,6 +14,7 @@ Specifies the referent or situation from which something differs.
 
 ## Related constructions
 
+- Compare: What is compared in *a difference between X and Y* (`difference-between-comparands-001`)
 - Compare: Identity Comparison with *same … as* (`same-as-comparison-001`)
 - Compare: Reduced *than* Comparative Clause (`than-reduced-clause-001`)
 

@@ -1,0 +1,164 @@
+{
+  "id": "inform-topic-content-001",
+  "name": "Naming the topic or reporting the message with <i>inform</i>",
+  "pattern": "VP[inform + Od:NP + (PP[about + NP] or declarative content clause with that)]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/inform-topic-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/inform-topic-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/inform-topic-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/inform-topic-content-001/"
+  },
+  "entry": {
+    "id": "inform-topic-content-001",
+    "name": "Naming the topic or reporting the message with <i>inform</i>",
+    "pattern": "VP[inform + Od:NP + (PP[about + NP] or declarative content clause with that)]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Keeps the addressee as object while identifying a topic with <i>about</i> or spelling out a message in a clause.",
+        "details": "A mention of the subject matter can leave several different messages possible. The content clause gives a proposition. A sufficiently detailed NP after <i>about</i> can also convey a specific fact, as in <i>about the cancellation of the race</i>.",
+        "examples": [
+          {
+            "form": "[inform you about times and reservations]",
+            "note": "The topic phrase lists areas of information without giving a timetable.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/travel_guides/berlitz1/WhatToMalaysia.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a sign [informed me that the 8:30 ferry had already left]",
+            "note": "The clause supplies the information conveyed by the sign.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/12/Article247_3557.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The club [informed us about the race].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The club [informed us that the race was off].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "inform-person-of-content-001",
+        "relationship": "related-to",
+        "notes": "An <i>of</i> phrase can also identify the news."
+      },
+      {
+        "id": "declarative-content-clause-001",
+        "relationship": "related-to",
+        "notes": "The second variant states what the addressee is told."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s12-inform",
+        "locator": "V n about n; V n that, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a broad topic NP the reporter can leave the news unspecified. The same addressee can occur with either complement.",
+        "evidence": "COBUILD pairs both forms with <i>inform</i>. The travel and ferry examples illustrate the difference in specificity. The constructed pair holds sender and addressee constant.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "What did the club tell us?",
+      "summary": "You can name the topic of a message or say what the message was.",
+      "body": "If all you know is that the club wrote about the race, you might still be getting your running shoes ready. Once you hear <i>that the race was off</i>, you can put them away.",
+      "examples": [
+        {
+          "text": "The club [informed us about the race].",
+          "from": "entry"
+        },
+        {
+          "text": "The club [informed us that the race was off].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Keeps the addressee as object while identifying a topic with <i>about</i> or spelling out a message in a clause.",
+      "explain": "Keep the sender and the people who receive the news fixed. Compare <i>about the race</i>, <i>about the cancellation</i> and <i>that the race was off</i>. Which versions settle whether to run?",
+      "examples": [
+        {
+          "text": "The club [informed us about the race].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The club [informed us that the race was off].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Write different messages about the race. Report each with <i>that</i> and see which ones fit the same broad <i>about</i> phrase."
+    },
+    "child": {
+      "hook": "Should you put on your running shoes?",
+      "explain": "The club sends a message about the race. Read on to find out if the race will happen.",
+      "examples": [
+        {
+          "text": "The club [informed us about the race].",
+          "from": "entry"
+        },
+        {
+          "text": "The club [informed us that the race was off].",
+          "from": "entry"
+        }
+      ],
+      "play": "Invent some news about a race. Have a friend tell the group what the club said."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Naming the topic or reporting the message with <i>inform</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/inform-topic-content-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

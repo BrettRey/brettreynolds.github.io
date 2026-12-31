@@ -1,0 +1,160 @@
+{
+  "id": "conceal-information-from-001",
+  "name": "Keeping News from Someone with <i>hide</i> or <i>withhold X from Y</i>",
+  "pattern": "VP[hide, conceal or withhold + Od:NP denoting information + PP[from + NP denoting excluded audience]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/conceal-information-from-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/conceal-information-from-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/conceal-information-from-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/conceal-information-from-001/"
+  },
+  "entry": {
+    "id": "conceal-information-from-001",
+    "name": "Keeping News from Someone with <i>hide</i> or <i>withhold X from Y</i>",
+    "pattern": "VP[hide, conceal or withhold + Od:NP denoting information + PP[from + NP denoting excluded audience]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents information as kept back from a person or group.",
+        "details": "The object names the information. The phrase with <i>from</i> identifies someone denied access through this channel. They may learn it elsewhere. The same order in <i>hid the box from Jo</i> can describe physically concealing an object.",
+        "examples": [
+          {
+            "form": "[hide potential problems from investors]",
+            "note": "The problems are what investors might be kept from learning.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/11/Article247_3402.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[withhold relevant safety data from women]",
+            "note": "The withheld information consists of data.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/2/Article247_384.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [hid the result from Lee].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo told Lee that the team had won.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "inform-person-of-content-001",
+        "relationship": "related-to",
+        "notes": "In <i>inform Jo of the problem</i>, Jo receives a message. In <i>hide the problem from Jo</i>, information is withheld from Jo."
+      },
+      {
+        "id": "protect-object-from-001",
+        "relationship": "related-to",
+        "notes": "The NP after <i>from</i> can instead identify a threat to the object referent with <i>protect</i>."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s9-conceal",
+        "locator": "V n from n, conceal group",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Withholding a report from someone can be consistent with their learning its content from a different source.",
+        "evidence": "The corpus supplies the information and audience roles with two verbs. The independent source of information is a constructed test.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Hide the news from someone",
+      "summary": "The words after <i>from</i> identify the person left out.",
+      "body": "Lee might already know the score from a friend. The sentence tells us what Jo kept quiet about and who was left out of Jo’s news.",
+      "examples": [
+        {
+          "text": "Jo [hid the result from Lee].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo told Lee that the team had won.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The words after <i>from</i> identify the person left out.",
+      "explain": "Identify the information and the excluded audience. Contrast the position of Lee with its position after <i>told</i>. Ask how Lee might still have learned the result.",
+      "examples": [
+        {
+          "text": "Jo [hid the result from Lee].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo told Lee that the team had won.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give a group a surprise plan. Have them report who hid what from whom, then say how the secret got out."
+    },
+    "child": {
+      "hook": "Could Lee know the score anyway?",
+      "explain": "Jo kept quiet about the result. Lee might have seen it on a screen.",
+      "examples": [
+        {
+          "text": "Jo [hid the result from Lee].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Invent a surprise party. Who hides the plan from whom? Think of a funny way the guest could find out."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Keeping News from Someone with <i>hide</i> or <i>withhold X from Y</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/conceal-information-from-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

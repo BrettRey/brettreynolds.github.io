@@ -1,0 +1,160 @@
+{
+  "id": "heavy-on-content-001",
+  "name": "Relative amounts with <i>heavy on</i>, <i>light on</i> and <i>short on</i>",
+  "pattern": "AdjP[<i>heavy</i>, <i>light</i> or <i>short</i> + PP[<i>on</i> + NP naming a component or feature]]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/heavy-on-content-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/heavy-on-content-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/heavy-on-content-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/heavy-on-content-001/"
+  },
+  "entry": {
+    "id": "heavy-on-content-001",
+    "name": "Relative amounts with <i>heavy on</i>, <i>light on</i> and <i>short on</i>",
+    "pattern": "AdjP[<i>heavy</i>, <i>light</i> or <i>short</i> + PP[<i>on</i> + NP naming a component or feature]]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Assesses how much of a feature something contains or displays against a contextual expectation.",
+        "details": "<i>Heavy on</i> highlights abundance. <i>Light on</i> presents a contribution as small and <i>short on</i> can suggest insufficiency. The assessment can concern abstract properties and need give no physical measurement. Contrast a bag that is <i>heavy on my shoulder</i>.",
+        "examples": [
+          {
+            "form": "the film is [heavy on melodrama]",
+            "note": "The assessed feature is a quality of the film.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/24/ArticleIP_1290.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Alexander is [short on novelty and excitement] but long on intelligence and dedication",
+            "note": "Different properties of one person are assessed separately.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3397.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The book is [heavy on pictures] and [light on words].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The bag feels [heavy] on my shoulder.",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "deficient-in-shortfall-001",
+        "relationship": "related-to",
+        "notes": "<i>Short on detail</i> can criticize the same omission as <i>lacking in detail</i>."
+      },
+      {
+        "id": "measure-adjective-001",
+        "relationship": "related-to",
+        "notes": "<i>Two metres long</i> gives a measurement. <i>Short on detail</i> gives an assessment relative to expectations."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Two speakers can agree on the length and weight of a book while judging it heavy on one kind of material and light on another.",
+        "evidence": "COBUILD places these adjectives in a quantity group. OANC supplies an account of a film and a contrast between personal qualities. The book example tests two judgments on a single object.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s2-short-on",
+        "locator": "Short and heavy group, quantity interpretation and list of adjectives",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "Heavy on pictures, light on words",
+      "summary": "You can describe what fills a book without weighing it.",
+      "body": "Page after page has big pictures and very little writing. The book might weigh almost nothing. If the book feels heavy on your shoulder, its actual weight matters.",
+      "examples": [
+        {
+          "text": "The book is [heavy on pictures] and [light on words].",
+          "from": "entry"
+        },
+        {
+          "text": "The bag feels [heavy] on my shoulder.",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Assesses how much of a feature something contains or displays against a contextual expectation.",
+      "explain": "Ask what there is plenty of and what there is little of. The first example assesses the content of the book. The second identifies a place where the weight is felt. <i>Short on words</i> can also suggest there ought to be more.",
+      "examples": [
+        {
+          "text": "The book is [heavy on pictures] and [light on words].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The bag feels [heavy] on my shoulder.",
+          "from": "entry"
+        }
+      ],
+      "activity": "Compare two menus. Ask learners to describe one as heavy on one ingredient and light on another. Then ask whether they approve of the balance."
+    },
+    "child": {
+      "hook": "Can a tiny book be heavy on pictures?",
+      "explain": "Yes. Nearly every page could have a picture. The book itself might be easy to lift.",
+      "examples": [
+        {
+          "text": "The book is [heavy on pictures] and [light on words].",
+          "from": "entry"
+        }
+      ],
+      "play": "Find a book with lots of pictures. What else is it heavy on? Is it light on words?"
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Relative amounts with <i>heavy on</i>, <i>light on</i> and <i>short on</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/heavy-on-content-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

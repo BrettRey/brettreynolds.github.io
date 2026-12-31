@@ -88,6 +88,7 @@ Marks organizational or relational connections
 - Compare: Subject-determiner of an event noun (subject reading) (`subject-determiner-001`)
 - Kinds of this: Temporal Genitive Determiner (`temporal-genitive-001`)
 - Interacts with: *way*-Motion Construction (`way-motion-001`)
+- Compare: Attributing a work with *a poem by X* (`work-by-creator-001`)
 
 ## Sources
 

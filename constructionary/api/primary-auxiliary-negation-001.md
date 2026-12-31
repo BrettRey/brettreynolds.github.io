@@ -22,6 +22,7 @@ Expresses clausal negation with *not* associated with the finite auxiliary.
 - Interacts with: Negative determinative *no* in determiner function (`no-determiner-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Secondary Verbal Negation (`secondary-verbal-negation-001`)
+- Compare: Taking sides with *vote for*, *vote in favour of* and *vote against* (`vote-for-against-001`)
 
 ## Sources
 

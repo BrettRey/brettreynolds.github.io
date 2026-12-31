@@ -20,6 +20,7 @@ The object identifies what is allocated. The prepositional phrase identifies who
 
 ## Related constructions
 
+- Compare: Telling things apart with *distinguish between* (`distinguish-between-options-001`)
 - Compare: Distributive Rate with *each* or *apiece* (`distributive-rate-apiece-001`): A total to be divided differs from a rate specified per recipient.
 - Compare: Paired locations with *on either side of* (`either-side-distribution-001`): The allocation pattern can accommodate a set of recipients larger than a pair.
 

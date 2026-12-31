@@ -18,6 +18,7 @@ Identifies a value for a description made salient by the other copular expressio
 - Kinds of this: Restrictive specification with *all I did was …* (`all-cleft-001`)
 - Compare: Bare Role Construction (`bare-role-001`)
 - Compare: Nominal Tautology *X is X* (`nominal-tautology-001`)
+- Compare: Naming an activity with *the hard part is finding* or *her job was writing* (`noun-be-activity-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Pseudo-Cleft (`pseudo-cleft-001`)
 - Compare: Subject-Oriented Ascriptive Predicative (`subject-ascriptive-001`)

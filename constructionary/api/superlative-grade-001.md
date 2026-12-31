@@ -19,8 +19,10 @@ Places the chosen instance at an extreme relative to a contextually delimited se
 - Compare: Suppletive Adjectival Comparison (`comparative-adjective-suppletion-001`)
 - Compare: Extremity with *the mother of all Xs* (`mother-of-all-intensifier-001`)
 - Compare: Emphatic absence with *not the slightest* (`not-the-slightest-001`)
+- Compare: Membership in a top group with *one of the best* (`one-of-superlative-001`)
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Subject-Linked Genitive Superlative (`subject-genitive-superlative-001`)
+- Compare: A record over a period with *the biggest … since* (`superlative-since-001`)
 - Compare: *The X to end all Xs* (`to-end-all-superlative-001`)
 
 ## Sources

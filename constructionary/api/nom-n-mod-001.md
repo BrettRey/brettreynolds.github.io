@@ -60,6 +60,7 @@ Constraints: semantic: The relationship between the two nominals can often be pa
 
 ## Related constructions
 
+- Compare: Naming a container by its contents in *milk bottle* and *wine glass* (`contents-container-modifier-001`)
 - Compare: Nominal Construction (`nom-001`): Original relationship: can-fill.
 - Compare: Noun Phrase (`np-001`): Original relationship: can-be-part-of.
 - Compare: Deverbal Synthetic Noun Compound (`synthetic-noun-compound-001`)

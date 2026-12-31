@@ -29,6 +29,7 @@ Path is a semantic role, while locative complement is the CGEL syntactic functio
 - Compare: Opposite position with *across from* (`across-from-place-001`)
 - Compare: Nearby place with *around the corner* (`around-the-corner-place-001`)
 - Compare: Routes and communicative roles with *by way of* (`by-way-of-001`)
+- Compare: Focus with *centre* or *revolve around* (`centre-around-focus-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Waste or failure with *go down the drain* or *go down the tubes* (`go-down-drain-loss-001`)
 - A kind of: Verb Phrase (`vp-001`): The path-role locative complement is licensed within VP structure

@@ -19,6 +19,8 @@ In *students willing to help*, *willing* heads the adjective phrase. The entire 
 
 ## Related constructions
 
+- Compare: Missing features with *lacking in* and *deficient in* (`deficient-in-shortfall-001`)
+- Compare: A description after *something*, *anyone* or *nothing* (`indefinite-posthead-adjective-001`)
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`): A shorter adjective phrase can occur before the noun.
 - Compare: Complement Postposing within an Adjective Phrase or Noun Phrase (`postposed-nonverbal-complement-001`): Here the whole adjective phrase follows a noun. The adjective and its complement need not be separated by an intervening modifier.
 - Compare: Post-head relevance in *the person concerned* (`posthead-relevance-001`): Some short expressions also occur after the noun without an explicit following dependent.

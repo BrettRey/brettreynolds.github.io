@@ -1,0 +1,165 @@
+{
+  "id": "show-person-how-to-001",
+  "name": "Teaching a Procedure with <i>show</i> or <i>teach X how to…</i>",
+  "pattern": "VP[show or teach + NP denoting learner + subordinate interrogative clause with how + to-infinitival]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/show-person-how-to-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/show-person-how-to-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/show-person-how-to-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/show-person-how-to-001/"
+  },
+  "entry": {
+    "id": "show-person-how-to-001",
+    "name": "Teaching a Procedure with <i>show</i> or <i>teach X how to…</i>",
+    "pattern": "VP[show or teach + NP denoting learner + subordinate interrogative clause with how + to-infinitival]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents a method to someone who might use it.",
+        "details": "In <i>Lee showed Jo how to fold the map</i>, Jo is the learner. Lee might do all the folding during a demonstration. The clause specifies a procedure, leaving open whether Jo actually performs it. The entry covers instruction rather than requests for guidance.",
+        "examples": [
+          {
+            "form": "Just [show me how to do it]",
+            "note": "A request for a demonstration or instructions.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/21/Article247_4465.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[teach them how to acquire free e-mail accounts]",
+            "note": "The procedure concerns getting an account.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/17/Article247_4026.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Lee [showed Jo how to fold the map].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Lee told Jo to fold the map.",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "infinitival-open-interrogative-001",
+        "relationship": "related-to",
+        "notes": "The method is the issue in the subordinate interrogative."
+      },
+      {
+        "id": "object-control-infinitival-001",
+        "relationship": "related-to",
+        "notes": "Compare <i>told Jo to fold it</i>, which can direct Jo to act."
+      },
+      {
+        "id": "ask-person-question-clause-001",
+        "relationship": "related-to",
+        "notes": "In <i>asked Jo how it worked</i>, Jo is approached as a possible source of information."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s9-show",
+        "locator": "V n wh-to-inf",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A learner can receive a demonstration without performing the action. A directive to act need not communicate a method.",
+        "evidence": "The corpus gives two verbs from the COBUILD list in teaching contexts. The difference from directing someone to act is illustrated with the same learner and task.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Show someone how to do it",
+      "summary": "Learning the steps and being asked to carry them out can happen separately.",
+      "body": "Lee might fold the map while Jo watches. In the second story Lee gives Jo a job. Jo might already know all the steps.",
+      "examples": [
+        {
+          "text": "Lee [showed Jo how to fold the map].",
+          "from": "constructed"
+        },
+        {
+          "text": "Lee told Jo to fold the map.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Learning the steps and being asked to carry them out can happen separately.",
+      "explain": "Identify who is learning the method. In the contrast, ask who is expected to fold the map and whether Lee has explained how.",
+      "examples": [
+        {
+          "text": "Lee [showed Jo how to fold the map].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Lee told Jo to fold the map.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Write a request for a demonstration and a direction to perform the same task. Have partners report each with Jo as the learner or helper."
+    },
+    "child": {
+      "hook": "Who folded the map?",
+      "explain": "Maybe Lee did all the folding while Jo watched. It can be Jo’s turn next.",
+      "examples": [
+        {
+          "text": "Lee [showed Jo how to fold the map].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Show a friend how to fold a sheet of paper into a fan. Then swap jobs."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Teaching a Procedure with <i>show</i> or <i>teach X how to…</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/show-person-how-to-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

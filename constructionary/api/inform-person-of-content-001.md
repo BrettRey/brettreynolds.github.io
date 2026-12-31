@@ -19,9 +19,13 @@ The person or organization addressed comes before the news. In a corresponding p
 
 ## Related constructions
 
+- Compare: Keeping News from Someone with *hide* or *withhold X from Y* (`conceal-information-from-001`)
 - Compare: Loss with *deprive*, *rob* or *strip X of Y* (`deprivation-of-001`): In *notify us of a delay* we receive news. In *deprive us of sleep* the same order marks a loss.
 - Compare: Selected Prepositional Complement (`prepositional-verb-frame-001`): The notification sense selects *of* to introduce a nominal expression of content.
+- Compare: Naming the topic or reporting the message with *inform* (`inform-topic-content-001`)
+- Compare: Reporting a Message with *tell* or *inform X that…* (`tell-addressee-that-001`)
 - Compare: Verdict with *acquit* or *convict X of Y* (`verdict-person-of-offence-001`)
+- Compare: Naming the listener with *warn* and *caution against* (`warning-addressee-alternation-001`)
 
 ## Sources
 

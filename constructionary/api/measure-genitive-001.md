@@ -21,6 +21,7 @@ Specifies a duration or monetary measure within a nominal.
 - A kind of: Genitive *'s* (`genitive-s-001`)
 - Compare: Spatial Extent with a Measure NP (`extent-measure-np-001`)
 - Compare: Measure Pseudopartitive with *of* (`measure-pseudopartitive-001`)
+- Compare: Age gap with *years her junior* or *years his senior* (`years-genitive-junior-001`)
 
 ## Sources
 

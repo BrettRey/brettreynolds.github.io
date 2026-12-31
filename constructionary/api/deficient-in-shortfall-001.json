@@ -1,0 +1,156 @@
+{
+  "id": "deficient-in-shortfall-001",
+  "name": "Missing features with <i>lacking in</i> and <i>deficient in</i>",
+  "pattern": "AdjP[<i>lacking</i> or <i>deficient</i> + PP[<i>in</i> + NP]], with two role assignments for <i>lacking</i>",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/deficient-in-shortfall-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/deficient-in-shortfall-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/deficient-in-shortfall-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/deficient-in-shortfall-001/"
+  },
+  "entry": {
+    "id": "deficient-in-shortfall-001",
+    "name": "Missing features with <i>lacking in</i> and <i>deficient in</i>",
+    "pattern": "AdjP[<i>lacking</i> or <i>deficient</i> + PP[<i>in</i> + NP]], with two role assignments for <i>lacking</i>",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Describes a shortfall by relating a missing or insufficient feature to the person or thing expected to have it.",
+        "details": "In <i>The report is lacking in detail</i>, the report needs detail. In <i>Detail is lacking in the report</i>, the same shortfall is presented with the feature as subject. This reversal is illustrated for <i>lacking</i>. The entry leaves open whether the two uses have the same internal analysis and whether other adjectives allow the reversal.",
+        "examples": [
+          {
+            "form": "someone [deficient in the social graces and good sense departments]",
+            "note": "The description identifies what the person is judged to lack.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/50/ArticleIP_21502.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "a precision sorely [lacking in the mainstream coverage of this episode].",
+            "note": "Precision is what the coverage lacks. The phrase after <i>in</i> identifies the coverage.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/47/ArticleIP_3919.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The report is [lacking in detail].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Detail is [lacking in the report].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "posthead-adjp-dependent-001",
+        "relationship": "related-to",
+        "notes": "In <i>precision lacking in the report</i> the adjective phrase follows the noun. Its position alone does not tell us what is missing."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With <i>lacking</i>, either the bearer of the shortfall or the missing feature can be introduced first. The interpretation depends on which participant can plausibly supply the feature.",
+        "evidence": "COBUILD distinguishes both directions. The two OANC examples illustrate different directions with different adjectives. The report pair holds the adjective fixed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s2-lacking-in",
+        "locator": "Lacking group, two interpretations of the phrase after in",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "What’s missing from the report?",
+      "summary": "You can describe the same gap from either end.",
+      "body": "The report needs more detail. You can begin with the report and say what it needs. Or you can begin with detail and say where it is missing.",
+      "examples": [
+        {
+          "text": "The report is [lacking in detail].",
+          "from": "entry"
+        },
+        {
+          "text": "Detail is [lacking in the report].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Describes a shortfall by relating a missing or insufficient feature to the person or thing expected to have it.",
+      "explain": "Ask learners to paraphrase both versions with <i>The report lacks detail</i>. In the first, <i>in</i> introduces what is missing. In the second it introduces the place where the gap is found. Test the pair with <i>lacking</i> before considering other adjectives.",
+      "examples": [
+        {
+          "text": "The report is [lacking in detail].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Detail is [lacking in the report].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give pairs <i>the story</i> and <i>excitement</i>. Have one learner begin with each expression and ask whether both readers want a livelier story."
+    },
+    "child": {
+      "hook": "What does the report need?",
+      "explain": "You can say the report is lacking in detail. You can also say detail is lacking in the report. Both descriptions tell us the report leaves something out.",
+      "examples": [
+        {
+          "text": "The report is [lacking in detail].",
+          "from": "entry"
+        }
+      ],
+      "play": "Imagine a soup that needs salt. Try saying what is lacking, first starting with the soup and then with the salt."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Missing features with <i>lacking in</i> and <i>deficient in</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/deficient-in-shortfall-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

@@ -24,6 +24,7 @@ Compares a degree with a standard without asserting a greater degree in the posi
 - Compare: Degree (`degree-001`)
 - Interacts with: Gradation (`gradation-001`)
 - Compare: Reduced *than* Comparative Clause (`than-reduced-clause-001`)
+- Compare: Reputation with *famous as* and *notorious as* (`famous-as-role-001`)
 - Compare: Gradation (`gradation-001`)
 - Compare: Intensifying similes such as *cute as a button* (`intensifying-as-simile-001`)
 - Compare: Limiting *as far as* / *so far as* (`limiting-as-far-as-001`)

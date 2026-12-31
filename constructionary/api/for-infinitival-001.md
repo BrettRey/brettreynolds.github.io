@@ -19,6 +19,7 @@ Introduces an infinitival with a syntactically expressed subject.
 - Compare: Subject Extraposition (`subject-extraposition-001`)
 - Compare: Infinitival Open Interrogative (`infinitival-open-interrogative-001`)
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`)
+- Compare: Changing what someone can do with *make it easier for X to* (`make-it-adjective-infinitival-001`)
 - Compare: Threshold with *too* + adjective + *for* + NP (`too-for-threshold-001`)
 
 ## Sources

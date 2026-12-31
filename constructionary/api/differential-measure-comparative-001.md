@@ -22,6 +22,7 @@ Gives the numerical difference between a degree and its standard.
 - Compare: Measurement with a Scale Adjective (`measure-adjective-001`)
 - Compare: Comparative Quantification with *more of* (`positive-degree-partitive-more-001`)
 - Compare: Differential *by* in Scalar Change (`scalar-change-by-measure-001`)
+- Compare: Age gap with *years her junior* or *years his senior* (`years-genitive-junior-001`)
 
 ## Sources
 

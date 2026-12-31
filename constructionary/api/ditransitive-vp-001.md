@@ -44,9 +44,11 @@ These participants are still indirect objects on syntactic evidence. CGEL includ
 
 ## Related constructions
 
+- Compare: Buying someone a present or buying a present *for* someone (`buy-benefactive-alternation-001`)
 - A kind of: Verb Phrase (`vp-001`): Ditransitive complementation is a specialization of VP structure
 - Contains: Noun Phrase (`np-001`): The two object slots are normally realized by NPs
 - See also: Caused-Motion Construction (`caused-motion-001`): Caused motion has one Od plus a locative PP complement and is therefore monotransitive, not ditransitive
+- Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`)
 - Kinds of this: Directed action with *give someone a look* or *a call* (`give-event-ditransitive-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)
 - See also: Object-Oriented Resultative Construction (`object-resultative-001`)

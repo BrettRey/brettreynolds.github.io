@@ -21,6 +21,7 @@ The infinitival supplies the goal and leaves its achievement open. In *her attem
 
 - Compare: Infinitival Relative Modifier (`infinitival-relative-modifier-001`): In the relative construction, the head noun corresponds to a gap in the infinitival.
 - Compare: Infinitival Purpose Adjunct (`infinitival-purpose-adjunct-001`): The goal can also be introduced outside the NP, as in *She fetched a key to open the lock*.
+- Compare: An attitude towards doing something with *objection to* or *aversion to* (`objection-to-activity-001`)
 
 ## Sources
 

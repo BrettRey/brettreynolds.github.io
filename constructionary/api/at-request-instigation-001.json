@@ -1,0 +1,168 @@
+{
+  "id": "at-request-instigation-001",
+  "name": "Prompting action with <i>at someone’s request</i>",
+  "pattern": "Adjunct <i>at</i> + genitive + <i>request</i>, <i>insistence</i> or <i>behest</i>, or <i>at the</i> + corresponding noun + <i>of</i> + NP.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/at-request-instigation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/at-request-instigation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/at-request-instigation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/at-request-instigation-001/"
+  },
+  "entry": {
+    "id": "at-request-instigation-001",
+    "name": "Prompting action with <i>at someone’s request</i>",
+    "pattern": "Adjunct <i>at</i> + genitive + <i>request</i>, <i>insistence</i> or <i>behest</i>, or <i>at the</i> + corresponding noun + <i>of</i> + NP.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Presents an action as undertaken in response to an identified person’s or group’s wishes.",
+        "details": "The requester can be named before <i>request</i> or after <i>of</i>. The person acting may be someone else. In a passive the person who acts can remain unmentioned. <i>Insistence</i> can suggest stronger pressure than <i>request</i>. The choice of <i>at</i> here leaves aside expressions of freedom of choice such as <i>at will</i>.",
+        "examples": [
+          {
+            "form": "Powell was briefed by the full CSG, [at his request].",
+            "note": "The genitive identifies the requester. A separate phrase names who briefed him.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_2/technical/911report/chapter-13.4.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "[At the request of the FBI], CIA weapons analysts looked into this possibility",
+            "note": "The two groups have different roles.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/34/ArticleIP_2294.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I once had breakfast with him, [at his behest].",
+            "note": "The other participant prompted the meeting.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/13/Article247_3620.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo opened the hall [at Sam’s request].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "on-request-availability-001",
+        "relationship": "related-to",
+        "notes": "A standing offer <i>on request</i> can be made before anyone asks. The adjunct here can attribute a particular action to someone’s request."
+      },
+      {
+        "id": "be-passive-001",
+        "relationship": "related-to",
+        "notes": "A passive by-phrase can identify the person acting. The requester can be named independently."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "In <i>The hall was opened by Jo at Sam’s request</i>, reversing the names can preserve the event type while exchanging who asked and who acted.",
+        "evidence": "COBUILD groups expressions of wishes and requests. Two written examples explicitly distinguish the actor from the source of the request. The name reversal is a constructed test.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    },
+    "grounds": [
+      {
+        "source": "cobuild-s7-at-request",
+        "locator": "at N, request group, examples with a genitive and an of phrase",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ]
+  },
+  "editions": {
+    "curious": {
+      "title": "At Sam’s request",
+      "summary": "One person can ask and another can act.",
+      "body": "Sam wanted the hall open. Jo had the key and opened it. We can also say <i>at the request of Sam</i> to tell you who asked.",
+      "examples": [
+        {
+          "text": "Jo opened the hall [at Sam’s request].",
+          "from": "constructed"
+        },
+        {
+          "text": "Sam opened the hall [at Jo’s request].",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "One person can ask and another can act.",
+      "explain": "Have students identify the requester and the opener. In <i>The hall was opened by Jo at Sam’s request</i>, the by-phrase names the opener. The genitive still gives the source of the request. Compare <i>at Sam’s insistence</i> for stronger pressure.",
+      "examples": [
+        {
+          "text": "Jo opened the hall [at Sam’s request].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Sam opened the hall [at Jo’s request].",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give one partner a key and the other a request card. Report the action, then swap props and update both names."
+    },
+    "child": {
+      "hook": "Who had the key?",
+      "explain": "Sam asked Jo to open the hall. Jo did the opening. Look for the name just before <i>request</i> to find out who asked.",
+      "examples": [
+        {
+          "text": "Jo opened the hall [at Sam’s request].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Ask a friend to open a pretend door. Tell the story using your own name after <i>at</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Prompting action with <i>at someone’s request</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/at-request-instigation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

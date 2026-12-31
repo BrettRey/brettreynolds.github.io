@@ -20,12 +20,14 @@ In *my surfboard was stolen by Pat*, the active object becomes subject, and a by
 
 - Compare: Adjectival Passive (`adjectival-passive-001`)
 - Compare: *have* with a Past-Participial Predication (`affected-have-participial-001`)
+- Compare: Prompting action with *at someone’s request* (`at-request-instigation-001`)
 - Interacts with: Ordered Auxiliary Chain (`auxiliary-chain-001`)
 - A kind of: Clause (`clause-001`): The be-passive is a voice construction available in headed clauses.
 - Compare: Perfect *have* + V-en (`perfect-have-001`): Both use a past participle, with different auxiliary selection and argument syntax.
 - Compare: Concealed Passive in an *-ing* Complement (`concealed-passive-ing-001`)
 - Compare: Deverbal Adjective in *-able* (`deverbal-able-adjective-001`)
 - Compare: Dispositional Middle (`dispositional-middle-001`)
+- Compare: The actor in *the destruction of X by Y* (`event-noun-by-agent-001`)
 - Alternates with: *get* Passive (`get-event-passive-001`)
 - Compare: Monotransitive VP (`monotransitive-vp-001`)
 - Compare: Passive sense with *need* + past participle (`need-past-participle-001`)
@@ -33,6 +35,7 @@ In *my surfboard was stolen by Pat*, the active object becomes subject, and a by
 - Kinds of this: Prepositional Passive (`prepositional-passive-001`)
 - Compare: Intended function with *be meant to* (`purpose-be-meant-to-001`)
 - Kinds of this: Recipient Passive with a Retained Object (`recipient-passive-retained-object-001`)
+- Compare: Work in progress with *under construction* and *under development* (`under-process-001`)
 
 ## Sources
 

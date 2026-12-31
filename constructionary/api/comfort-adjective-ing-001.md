@@ -19,8 +19,10 @@ In *Jo is comfortable speaking in public*, Jo is understood as the speaker. The 
 
 ## Related constructions
 
+- Compare: Familiarity with *be used to* and *be accustomed to* (`accustomed-to-familiarity-001`)
 - Compare: Depictive Secondary Predication (`depictive-predication-001`): In *She arrived exhausted* the adjective characterizes a participant during an event. Here the activity can remain a possibility.
 - Compare: Adjective (`adjective-001`): The adjectives describe a state of the person and the following activity identifies its scope.
+- Compare: Skill with *good at* and *bad at* (`good-at-skill-001`)
 
 ## Sources
 

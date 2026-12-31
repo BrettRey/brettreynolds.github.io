@@ -1,0 +1,174 @@
+{
+  "id": "knowledge-amount-about-001",
+  "name": "How much someone knows or learns <i>about</i> a topic",
+  "pattern": "<i>Know</i> or <i>learn</i> + optional NP expressing an amount of information + PP headed by <i>about</i> identifying the topic.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/knowledge-amount-about-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/knowledge-amount-about-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/knowledge-amount-about-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/knowledge-amount-about-001/"
+  },
+  "entry": {
+    "id": "knowledge-amount-about-001",
+    "name": "How much someone knows or learns <i>about</i> a topic",
+    "pattern": "<i>Know</i> or <i>learn</i> + optional NP expressing an amount of information + PP headed by <i>about</i> identifying the topic.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names a topic and optionally specifies how much information someone has or gains about it.",
+        "details": "In <i>I know about the plan</i>, the speaker can simply acknowledge awareness. In <i>I know very little about the plan</i>, the amount is explicitly low. In <i>I know nothing about the plan</i>, the inserted expression can deny knowledge. It does not merely add detail to a positive claim. This is a use of an amount expression. A phrase such as <i>a surprising fact</i> in <i>I learned a surprising fact about the plan</i> raises a different attachment question.",
+        "examples": [
+          {
+            "form": "No personal aides [know about the visit].",
+            "note": "The visit is the topic. No amount phrase intervenes.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/35/ArticleIP_2370.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We [know nothing about each other].",
+            "note": "The negative expression gives the amount as zero.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/49/ArticleIP_11121.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "We need to [learn more about Hiss], too.",
+            "note": "The comparison concerns how much is learned.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/40/ArticleIP_2966.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "I [know about the plan].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "I [know very little about the plan].",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "absolute-negator-determinative-001",
+        "relationship": "related-to",
+        "notes": "In <i>know nothing about the plan</i>, the compound determinative provides the negative quantity."
+      },
+      {
+        "id": "fused-head-001",
+        "relationship": "related-to",
+        "notes": "The amount can be given without an overt noun such as <i>information</i>. The internal analysis of each expression is a separate question."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s11-about",
+        "locator": "Opening note on amounts with hear, know, learn and find out, followed by the paired know examples",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The draft limits the claim to amount readings and leaves open the attachment of about after a lexical noun."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "Inserting <i>nothing</i> keeps the topic fixed but can reverse the commitment to knowing something. Removing it need not preserve the original claim.",
+        "evidence": "OANC supplies a topic alone, a negative amount and a comparative amount. The fixed-plan test isolates the effect of changing the quantity.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "I know a little about the plan",
+      "summary": "The topic can stay the same while the amount you know changes.",
+      "body": "You may have heard that a plan exists. Do you know the details? Add <i>very little</i> to say how limited your knowledge is. Put <i>nothing</i> in its place to deny knowing anything about it.",
+      "examples": [
+        {
+          "text": "I [know about the plan].",
+          "from": "entry"
+        },
+        {
+          "text": "I [know very little about the plan].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "The topic can stay the same while the amount you know changes.",
+      "explain": "Keep <i>about the plan</i> in place. Try a quantity before it and ask whether the speaker still claims any knowledge. Try <i>nothing</i>, then <i>a little</i>.",
+      "examples": [
+        {
+          "text": "I [know about the plan].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "I [know very little about the plan].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Give each group a different amount of information about an outing. Have them compare what they know, then swap details and report what they learned."
+    },
+    "child": {
+      "hook": "Do you know the whole plan?",
+      "explain": "You might know there’s a trip but have no idea where you’re going. You know about the plan, but you know very little about it.",
+      "examples": [
+        {
+          "text": "I [know about the plan].",
+          "from": "entry"
+        }
+      ],
+      "play": "Pick a subject you know a lot about. Think of another one you’d like to learn more about."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"How much someone knows or learns <i>about</i> a topic.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/knowledge-amount-about-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

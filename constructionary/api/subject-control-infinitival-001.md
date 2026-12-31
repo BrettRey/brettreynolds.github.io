@@ -14,10 +14,14 @@ Interprets the matrix subject as undertaking, intending, or experiencing the sub
 
 ## Related constructions
 
+- Compare: Forgetting *that* something happened or forgetting *to* do it (`forget-fact-action-001`)
+- Compare: Hoping for something, hoping that something happens and hoping to act (`hope-complement-alternation-001`)
+- Compare: Qualifying and qualifying someone to do something (`qualify-infinitival-alternation-001`)
 - Compare: Tolerating and refusing with *stand* (`stand-tolerance-001`)
 - A kind of: Clause (`clause-001`)
 - Compare: Subject Raising with a Catenative Verb (`subject-raising-infinitival-001`): *Jo promised to return* assigns Jo a role in the promising. *There seems to be a leak* allows dummy *there* because the subject is selected through the infinitival.
 - Alternates with: *Try and* + Plain Form (`try-and-pseudocoordination-001`)
+- Compare: Wanting to go or wanting someone to go (`want-infinitival-alternation-001`)
 - Compare: Absence *without* with a Gerund-Participial (`without-gerund-adjunct-001`)
 
 ## Sources

@@ -14,12 +14,15 @@ Introduces an embedded closed question or choice between alternatives.
 
 ## Related constructions
 
+- Compare: Asking Someone a Question with *ask X where…* (`ask-person-question-clause-001`)
 - Compare: Subordinate Closed Interrogative with *if* (`closed-interrogative-if-001`)
 - A kind of: Closed Interrogative Clause (`closed-interrogative-clause-001`)
 - Compare: *for*-Infinitival with an Overt Subject (`for-infinitival-001`)
 - Compare: Alternative Exhaustive Conditional (`exhaustive-alternative-conditional-001`)
+- Compare: The subject of *an inquiry into X* (`inquiry-into-topic-001`)
 - Compare: Identifying an issue with *N as to whether* or *N as to how* (`noun-as-to-question-001`)
 - Compare: Unresolved questions after *unsure* and *uncertain* (`uncertainty-adjective-question-001`)
+- Compare: Agreement or dispute with *as to whether* or *as to how* (`verb-as-to-question-001`)
 - Compare: Explicit alternatives in *whether or not* questions (`whether-or-not-question-001`)
 
 ## Sources

@@ -15,8 +15,11 @@ Attributes a property, class or condition to the subject referent.
 ## Related constructions
 
 - Kinds of this: Adjectival Passive (`adjectival-passive-001`)
+- Compare: Concern for someone with *afraid for* or *concerned for* (`afraid-for-welfare-001`)
 - Interacts with: Bare Role Construction (`bare-role-001`)
 - Compare: Attributing a quality with *there’s a charm about X* or *there’s a logic to X* (`existential-quality-to-about-001`)
+- Compare: Doing a job with *act*, *function* or *serve as* (`function-as-role-001`)
+- Compare: Skill with *good at* and *bad at* (`good-at-skill-001`)
 - Compare: Adjectival Pre-head Modifier in Nominal (`nom-adjp-mod-001`)
 - Compare: Predicative *for*: *took him for dead*, *passes for a locker* (`predicative-for-001`)
 - Compare: Pro-predicative *so*: *remained so* (`pro-predicative-so-001`)

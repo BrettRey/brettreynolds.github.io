@@ -1,0 +1,169 @@
+{
+  "id": "elect-as-role-alternation-001",
+  "name": "Electing someone captain or <i>as</i> captain",
+  "pattern": "VP[elect + Od:NP + (bare role NP or PP[as + bare role NP])]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/elect-as-role-alternation-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/elect-as-role-alternation-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/elect-as-role-alternation-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/elect-as-role-alternation-001/"
+  },
+  "entry": {
+    "id": "elect-as-role-alternation-001",
+    "name": "Electing someone captain or <i>as</i> captain",
+    "pattern": "VP[elect + Od:NP + (bare role NP or PP[as + bare role NP])]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Names the office a person is chosen to hold, with or without <i>as</i> before the role.",
+        "details": "The office describes the person elected. Compare <i>They elected a captain</i>, where <i>a captain</i> itself identifies the person chosen. A singular office title can appear without an article in either of the role slots illustrated here.",
+        "examples": [
+          {
+            "form": "[elected William McKinley president]",
+            "note": "The office follows the name directly.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/14/Article247_3715.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the people of Minnesota [elected him as governor]",
+            "note": "The office follows <i>as</i>.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/14/Article247_3789.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "The team [elected Jo captain].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "The team [elected Jo as captain].",
+            "note": "Constructed comparison."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "bare-role-001",
+        "relationship": "related-to",
+        "notes": "The role expression can be bare in both versions."
+      },
+      {
+        "id": "object-resultative-001",
+        "relationship": "related-to",
+        "notes": "A successful election can give the person a new status."
+      },
+      {
+        "id": "ditransitive-vp-001",
+        "relationship": "related-to",
+        "notes": "In <i>elect Kim captain</i> the two nominals concern the same person."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s12-elect",
+        "locator": "V n as n; V n n, examples and verb list",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "For a role such as captain the same office can be specified with or without <i>as</i>. Omitting the appointee instead makes the title available as part of the object NP.",
+        "evidence": "COBUILD pairs election examples. The OANC excerpts show both options with different offices. The constructed pair keeps the office fixed.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Who became captain?",
+      "summary": "Put the job title straight after the name or add <i>as</i> between them.",
+      "body": "Jo is the person the team chose. Captain is the job Jo gets. In <i>The team elected a captain</i>, we learn about the job but we don’t find out Jo’s name.",
+      "examples": [
+        {
+          "text": "The team [elected Jo captain].",
+          "from": "entry"
+        },
+        {
+          "text": "The team [elected Jo as captain].",
+          "from": "entry"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "Names the office a person is chosen to hold, with or without <i>as</i> before the role.",
+      "explain": "Have learners point to the person and the office. Notice the absence of an article before <i>captain</i> in both examples. Compare <i>They elected a captain</i>.",
+      "examples": [
+        {
+          "text": "The team [elected Jo captain].",
+          "from": "entry"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The team [elected Jo as captain].",
+          "from": "entry"
+        }
+      ],
+      "activity": "Replace the name and the office with ones from a club election. Use both versions to announce the result."
+    },
+    "child": {
+      "hook": "Who is the new captain?",
+      "explain": "The team has picked Jo. Both sentences tell you what job Jo gets.",
+      "examples": [
+        {
+          "text": "The team [elected Jo captain].",
+          "from": "entry"
+        },
+        {
+          "text": "The team [elected Jo as captain].",
+          "from": "entry"
+        }
+      ],
+      "play": "Choose a captain for a pretend team and announce the result with and without <i>as</i>."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Electing someone captain or <i>as</i> captain.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/elect-as-role-alternation-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

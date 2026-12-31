@@ -20,6 +20,10 @@ In *They saw the delay as a chance to rest*, the subject supplies the perspectiv
 
 ## Related constructions
 
+- Compare: Giving something a label with or without *as* (`label-as-alternation-001`)
+- Compare: A presented identity with *pose* or *masquerade as* (`masquerade-as-identity-001`)
+- Compare: Taking responsibility with *think it my duty to* or *see it as my job to* (`object-it-duty-to-001`)
+- Compare: Being taken for something with *pass as* and *pass for* (`pass-as-for-001`)
 - Compare: Tactical appeal with *play the X card* (`play-the-card-strategy-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`): Compare *considered the program a success*, with a direct predicative NP.
 - Compare: Impressions with *X strikes Y as Z* (`strike-experiencer-as-001`): In *The delay struck us as a good thing* the subject is the target of the assessment.

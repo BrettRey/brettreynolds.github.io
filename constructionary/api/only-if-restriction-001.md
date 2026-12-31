@@ -16,6 +16,7 @@ Restricts the circumstances in which a consequence holds or a permission applies
 
 - Compare: A proviso with *as long as* or *so long as* (`as-long-as-condition-001`)
 - Compare: Optative *if only* (`if-only-wish-001`)
+- Compare: Conditional supply with *on request* (`on-request-availability-001`)
 - A kind of: Open and Remote *if*-Conditionals (`if-conditional-001`)
 - Compare: Concessive Conditional *even if* (`even-if-concessive-conditional-001`)
 

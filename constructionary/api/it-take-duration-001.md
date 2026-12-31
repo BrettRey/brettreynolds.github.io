@@ -21,6 +21,7 @@ In *It took us an hour to get home*, *us* supplies the travellers. Compare *It t
 
 - Compare: Subject Extraposition (`subject-extraposition-001`): Compare *Getting home took us an hour*. The task can occupy subject position.
 - Compare: Time allocation with *spend* + time + *-ing* (`spend-time-ing-001`): Time spent working on a task can fall short of the time it takes to finish.
+- Compare: Naming a quality a task calls for with *it takes courage to* (`it-take-resource-001`)
 
 ## Projection
 

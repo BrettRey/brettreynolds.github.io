@@ -19,6 +19,7 @@ The central reading identifies a person who undertakes the activity, as in *sing
 
 - A kind of: Common Noun (`n-common-001`): The derivation forms an ordinary common noun.
 - Compare: Deverbal Noun *of*-Argument (`deverbal-noun-of-argument-001`): The base verb’s object can supply the argument of an *of*-phrase.
+- Compare: Assessing a skill with *a good cook* or *a good listener* (`performance-adjective-noun-001`)
 - Compare: Deverbal Synthetic Noun Compound (`synthetic-noun-compound-001`)
 
 ## Sources

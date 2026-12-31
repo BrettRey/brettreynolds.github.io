@@ -22,6 +22,8 @@ In *their argument was impossible to follow*, the argument is understood as the 
 - A kind of: Clause (`clause-001`): An adjectival predicative follows the matrix be.
 - Compare: Time-*away* Construction (`time-away-001`): The existing time-away entry uses the tough frame as an objecthood diagnostic.
 - Compare: Concealed Passive in an *-ing* Complement (`concealed-passive-ing-001`)
+- Compare: A discovery after *surprised to* or *puzzled to* (`emotion-adjective-infinitival-001`)
+- Compare: Judgement with *find it hard to* (`find-it-adjective-infinitival-001`)
 - Compare: Preposition Stranding (`preposition-stranding-001`)
 - Compare: Readiness or delay with *quick to* and *slow to* (`response-quick-to-001`)
 

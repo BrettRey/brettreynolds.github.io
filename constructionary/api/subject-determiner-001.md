@@ -20,6 +20,8 @@ The subject-determiner identifies the participant that would be subject of the c
 
 ## Related constructions
 
+- Compare: Taking office with *appointment as* or *election as* (`appointment-as-role-001`)
+- Compare: The actor in *the destruction of X by Y* (`event-noun-by-agent-001`)
 - Compare: Floating *each* (`floating-distributive-001`)
 - Interacts with: Genitive with *every* (`genitive-every-001`)
 - A kind of: Determination (`determination-001`)

@@ -34,6 +34,7 @@ Forms its own intonation phrase, typically with fall-rise or level contour; summ
 - Alternates with: Directive-Ostensive Construction (`directive-ostensive-001`)
 - Compare: Directive-Ostensive Construction (`directive-ostensive-001`)
 - Can be how this appears: Exclamation (`exclamation-001`)
+- Compare: Formal address and reference with *Your Honour* and *Her Majesty* (`genitive-honorific-001`)
 - Compare: Opening an exchange with *How are you?* (`how-are-you-greeting-001`)
 - Interacts with: Kin Title with a Personal Name (`kin-title-name-001`)
 - Compare: Reaction with *Oh my God!* (`oh-my-god-reaction-001`)

@@ -94,6 +94,7 @@ A routine can supply a particular event that can be rescheduled and referred to 
 - Kinds of this: Institutional Bare Singular (`bare-institutional-use-001`)
 - Kinds of this: Bare Role Construction (`bare-role-001`)
 - Kinds of this: Bare Set-Meal NP (`bare-set-meal-001`)
+- Compare: Clothing identified by colour with *in black* (`in-colour-clothing-001`)
 - Compare: Locative Next Door (`next-door-001`)
 - Kinds of this: Next Door for the Neighbours (`next-door-household-001`)
 - Compare: Temporal NP Adjunct (`temporal-np-adjunct-001`): A temporal adjunct may be determined or bare.

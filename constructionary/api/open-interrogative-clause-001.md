@@ -26,7 +26,9 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 
 ## Related constructions
 
+- Compare: Asking Someone a Question with *ask X where…* (`ask-person-question-clause-001`)
 - See also: Closed Interrogative Clause (`closed-interrogative-clause-001`)
+- Compare: Deciding *what to do* or *what someone will do* (`decide-interrogative-alternation-001`)
 - See also: Echo Question (`echo-question-001`)
 - Compare: Inversion in embedded questions (`embedded-interrogative-inversion-001`)
 - See also: Exclamative Clause (`exclamative-clause-001`)

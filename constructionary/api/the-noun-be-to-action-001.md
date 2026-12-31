@@ -18,6 +18,8 @@ In *The trick is to listen*, the listener must recover who could listen. The tri
 
 ## Related constructions
 
+- Compare: Assigning responsibility with *our job is to* and *it’s our duty to* (`duty-noun-be-to-001`)
+- Compare: Naming an activity with *the hard part is finding* or *her job was writing* (`noun-be-activity-001`)
 - Compare: Specificational Copular Clause (`specificational-copular-001`): The infinitival identifies the action described by the subject.
 - Compare: Quasi-Modal *be to* (`quasi-modal-be-to-001`): A quasi-modal can give an instruction to a participant identified by the subject.
 - Compare: Framing a claim with *the problem is that* or *the hope is that* (`the-noun-be-that-001`): Both introduce a label first. Here the following clause presents an action as an aim or technique.

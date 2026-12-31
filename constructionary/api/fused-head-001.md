@@ -27,6 +27,7 @@ This family covers fused determiner-head uses and fused modifier-head uses. The 
 - Kinds of this: Anaphoric Adjective in a Fused-Head NP (`fused-adjective-anaphoric-001`)
 - Kinds of this: Fused Determiner-Head Construction (`fused-determiner-head-001`)
 - A kind of: Noun Phrase (`np-001`): The fused constituent realizes a complete NP without a separate nominal head.
+- Compare: How much someone knows or learns *about* a topic (`knowledge-amount-about-001`)
 - Compare: Noun Phrase (`np-001`)
 - Compare: Subject-Linked Genitive Superlative (`subject-genitive-superlative-001`)
 - Kinds of this: Special Fused-Head NP with *the* and an Adjective (`the-adjective-np-001`)

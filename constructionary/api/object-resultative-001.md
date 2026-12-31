@@ -33,10 +33,13 @@ In *He talked himself hoarse*, *talk* does not require internal complementation 
 
 ## Related constructions
 
+- Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
 - Compare: Depictive Secondary Predication (`depictive-predication-001`)
 - Compare: Exasperation with *drive someone crazy* (`drive-exasperation-001`)
+- Compare: Electing someone captain or *as* captain (`elect-as-role-alternation-001`)
 - Compare: Intensifying *to death* (`intensifying-to-death-001`)
 - Compare: *into*-Causative (`into-causative-001`)
+- Compare: Changing what someone can do with *make it easier for X to* (`make-it-adjective-infinitival-001`)
 - Compare: Object-Oriented Ascriptive Predicative (`object-ascriptive-001`)
 - A kind of: Verb Phrase (`vp-001`): Object-oriented resultatives are VP-level complement constructions
 - Contains: Noun Phrase (`np-001`): The result predicand is realized by an NP direct object; PredComp itself may also be an NP

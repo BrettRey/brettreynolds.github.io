@@ -1,0 +1,151 @@
+{
+  "id": "weigh-measure-value-001",
+  "name": "Reporting weight with <i>weigh</i> + measure",
+  "pattern": "Subject naming the thing measured + <i>weigh</i> + expression of weight.",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/weigh-measure-value-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/weigh-measure-value-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/weigh-measure-value-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/weigh-measure-value-001/"
+  },
+  "entry": {
+    "id": "weigh-measure-value-001",
+    "name": "Reporting weight with <i>weigh</i> + measure",
+    "pattern": "Subject naming the thing measured + <i>weigh</i> + expression of weight.",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Assigns the subject a value on a weight scale.",
+        "details": "A parcel can weigh two kilos while a clerk weighs the parcel. In one use the subject is the thing measured. In the other the subject carries out a measurement. Neither the reading nor the precise function of a following NP follows from its position alone.",
+        "examples": [
+          {
+            "form": "Kirby, [weighs 75 pounds].",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/49/ArticleIP_19310.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "He stands 6 feet tall, [weighs 275 pounds], and bench-presses more than 600 pounds.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/44/ArticleIP_3460.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "extent-measure-np-001",
+        "relationship": "related-to",
+        "notes": "Compare measures of distance after a motion verb."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s0-v-amount",
+        "locator": "V amount",
+        "relation": "discusses",
+        "bears-on": "projection",
+        "note": "The Collins pattern supplies the comparison class. The narrower analysis here is provisional."
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "A question with <i>how much</i> can ask for the weight without implying that anyone has used a scale.",
+        "evidence": "The examples attest the wording. The contrast with the neighbouring construction is a prediction to check in further contexts.",
+        "confidence": "low"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "The parcel weighs two kilos",
+      "summary": "A parcel can weigh something even when nobody is weighing it.",
+      "body": "The first sentence gives a weight. The second tells us what the clerk does. Have we learned the weight in that one?",
+      "examples": [
+        {
+          "text": "The parcel [weighs two kilos].",
+          "from": "constructed"
+        },
+        {
+          "text": "The clerk weighs the parcel.",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "A parcel can weigh something even when nobody is weighing it.",
+      "explain": "Track the parcel across the two versions. The same thing is measured in each, but it is the subject in only one.",
+      "examples": [
+        {
+          "text": "The parcel [weighs two kilos].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "The clerk weighs the parcel.",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give learners a weight and an object. Ask for a sentence reporting the weight and another reporting the act of weighing."
+    },
+    "child": {
+      "hook": "Can a parcel weigh itself?",
+      "explain": "The first sentence gives a weight. The second tells us what the clerk does. Have we learned the weight in that one?",
+      "examples": [
+        {
+          "text": "The parcel [weighs two kilos].",
+          "from": "constructed"
+        },
+        {
+          "text": "The clerk weighs the parcel.",
+          "from": "constructed"
+        }
+      ],
+      "play": "Pretend to put a parcel on a scale. Say what you do and then say what the parcel weighs."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "fixed",
+        "note": "Revised after a separate Codex check against the construction entry and checked again."
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Reporting weight with <i>weigh</i> + measure.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/weigh-measure-value-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

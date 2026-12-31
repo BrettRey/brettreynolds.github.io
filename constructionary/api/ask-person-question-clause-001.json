@@ -1,0 +1,170 @@
+{
+  "id": "ask-person-question-clause-001",
+  "name": "Asking Someone a Question with <i>ask X where…</i>",
+  "pattern": "VP[ask + NP denoting addressee + finite subordinate interrogative clause]",
+  "urls": {
+    "curious": "https://brettreynolds.ca/constructionary/ask-person-question-clause-001/",
+    "teacher": "https://brettreynolds.ca/constructionary/teacher/ask-person-question-clause-001/",
+    "linguist": "https://brettreynolds.ca/constructionary/linguist/ask-person-question-clause-001/",
+    "child": "https://brettreynolds.ca/constructionary/child/ask-person-question-clause-001/"
+  },
+  "entry": {
+    "id": "ask-person-question-clause-001",
+    "name": "Asking Someone a Question with <i>ask X where…</i>",
+    "pattern": "VP[ask + NP denoting addressee + finite subordinate interrogative clause]",
+    "type": "mixed",
+    "meanings": {
+      "1": {
+        "definition": "Identifies the person asked and the issue put to them.",
+        "details": "The addressee need not be the subject of the embedded question. In <i>Jo asked Lee where the key was</i>, Lee might have no idea. An open question can start with <i>where</i> or <i>why</i>. A closed one can start with <i>whether</i> or <i>if</i>. The entry covers the reporting use.",
+        "examples": [
+          {
+            "form": "[asked him how he made decisions]",
+            "note": "The question concerns a method.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/15/Article247_3838.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "the Post reporters [ask him whether it is true]",
+            "note": "The issue is whether a claim is true.",
+            "grounds": [
+              {
+                "source": "oanc",
+                "locator": "written_1/journal/slate/10/Article247_3304.txt",
+                "relation": "attests",
+                "bears-on": "attestation"
+              }
+            ]
+          },
+          {
+            "form": "Jo [asked Lee where the key was].",
+            "note": "Constructed illustration."
+          },
+          {
+            "form": "Jo asked Lee, “Where was the key?”",
+            "note": "Constructed illustration."
+          }
+        ]
+      }
+    },
+    "relatedConstructions": [
+      {
+        "id": "open-interrogative-clause-001",
+        "relationship": "related-to",
+        "notes": "An open question can specify information to be supplied."
+      },
+      {
+        "id": "closed-interrogative-whether-001",
+        "relationship": "related-to",
+        "notes": "A closed question can present alternatives with <i>whether</i>."
+      },
+      {
+        "id": "tell-addressee-that-001",
+        "relationship": "related-to",
+        "notes": "The message after <i>tell</i> can supply an answer."
+      },
+      {
+        "id": "ask-addressee-for-001",
+        "relationship": "related-to",
+        "notes": "Compare asking for an item rather than asking where it is."
+      }
+    ],
+    "grounds": [
+      {
+        "source": "cobuild-s9-ask",
+        "locator": "V n wh",
+        "relation": "discusses",
+        "bears-on": "projection"
+      }
+    ],
+    "kind": {
+      "provisional": true,
+      "projection": {
+        "target": "With a non-subject question phrase the embedded clause can have subject before auxiliary where a direct question has inversion. Reporting the question leaves the reply open.",
+        "evidence": "COBUILD distinguishes finite questions from infinitival ones. The corpus illustrates open and closed complements. The paired word orders are illustrated with a constructed example.",
+        "confidence": "medium"
+      }
+    },
+    "review": {
+      "status": "unreviewed",
+      "drafted": "2026-12-31",
+      "model": "OpenAI Codex"
+    }
+  },
+  "editions": {
+    "curious": {
+      "title": "Ask someone where something is",
+      "summary": "We can name the person we asked and give the question without quoting it.",
+      "body": "Lee might know where the key is. Jo wants to find out. Listen for the order of <i>the key</i> and <i>was</i> when we move from a report to Jo’s own words.",
+      "examples": [
+        {
+          "text": "Jo [asked Lee where the key was].",
+          "from": "constructed"
+        },
+        {
+          "text": "Jo asked Lee, “Where was the key?”",
+          "from": "constructed"
+        }
+      ]
+    },
+    "teacher": {
+      "summary": "We can name the person we asked and give the question without quoting it.",
+      "explain": "Compare subject and auxiliary order after <i>where</i>. Add <i>Jo asked Lee whether the key was missing</i> to bring out the difference between a location question and a yes-or-no question.",
+      "examples": [
+        {
+          "text": "Jo [asked Lee where the key was].",
+          "from": "constructed"
+        }
+      ],
+      "contrasts": [
+        {
+          "text": "Jo asked Lee, “Where was the key?”",
+          "from": "constructed"
+        }
+      ],
+      "activity": "Give partners a mystery. Ask one to question the other, then report the question to the class before revealing the answer."
+    },
+    "child": {
+      "hook": "Does Lee know where the key is?",
+      "explain": "Jo asked Lee. We still need to hear Lee’s answer.",
+      "examples": [
+        {
+          "text": "Jo [asked Lee where the key was].",
+          "from": "constructed"
+        }
+      ],
+      "play": "Imagine you are Lee. Give a helpful answer, then a puzzled one."
+    }
+  },
+  "status": {
+    "entry": "provisional analysis",
+    "secured": "unassessed",
+    "depth": "entry",
+    "review": "unreviewed",
+    "editions": {
+      "status": "draft",
+      "drafted": {
+        "date": "2026-12-31",
+        "model": "OpenAI Codex"
+      },
+      "checked": {
+        "date": "2026-12-31",
+        "model": "Codex (gpt-6.3-astra)",
+        "result": "pass"
+      }
+    }
+  },
+  "licence": "CC-BY-4.0",
+  "cite": "Reynolds, Brett, ed. 2026. \"Asking Someone a Question with <i>ask X where…</i>.\" English Constructionary. https://brettreynolds.ca/constructionary/linguist/ask-person-question-clause-001/ (snapshot 2026-12-31, d87b581).",
+  "snapshot": {
+    "date": "2026-12-31",
+    "commit": "d87b581",
+    "dirty_data": true
+  }
+}

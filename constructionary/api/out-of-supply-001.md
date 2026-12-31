@@ -20,6 +20,7 @@ With *be* the subject lacks a usable supply. With *run* the focus shifts to the 
 ## Related constructions
 
 - Compare: Missing condition with *for lack of* or *for want of* (`for-lack-of-cause-001`)
+- Compare: Motive with *out of curiosity* or *out of fear* (`out-of-motive-001`)
 - Compare: Source Locative-Complement Construction (`source-complement-001`): With a source of motion the subject leaves a place. Running out of ideas requires no movement.
 
 ## Projection

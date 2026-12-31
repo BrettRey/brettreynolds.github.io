@@ -21,6 +21,7 @@ The verb helps select the relevant dimension. In *eat like a horse* the amount c
 
 - Compare: Intensifying similes such as *cute as a button* (`intensifying-as-simile-001`)
 - Compare: Resemblance with *-like* (`resemblance-like-adjective-001`): Compare the adjective *horse-like* with the separate phrase *like a horse*.
+- Compare: Sensory resemblance with *look*, *sound*, *smell*, *taste* or *feel like* (`sensory-like-resemblance-001`)
 
 ## Projection
 

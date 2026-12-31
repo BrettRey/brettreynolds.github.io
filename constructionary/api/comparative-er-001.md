@@ -40,6 +40,7 @@ Semantic operation establishing reference point
 - Compare: Measure Differential in a Comparative (`differential-measure-comparative-001`)
 - Interacts with: Reduced *than* Comparative Clause (`than-reduced-clause-001`): *Longer than we expected* pairs a comparative adjective with a *than*-clause whose missing degree is interpreted through the comparison.
 - Compare: Suppletive Adjectival Comparison (`comparative-adjective-suppletion-001`): *Longer* marks comparative grade with the regular suffix. *Better* expresses comparative grade with a suppletive form.
+- Compare: Choosing with *the larger of the two* (`comparative-of-two-001`)
 - Compare: Comparative Reduplication with *and* (`coordinate-degree-reduplication-001`)
 - Compare: Negative *any more than*: *Kim wouldn't, any more than Pat would* (`negative-any-more-than-001`)
 

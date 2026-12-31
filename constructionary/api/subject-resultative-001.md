@@ -14,6 +14,8 @@ Uses a postverbal complement to specify the state the subject reaches.
 
 ## Related constructions
 
+- Compare: Becoming something with *turn*, *grow* or *develop into* (`change-into-result-001`)
+- Compare: Doors slamming shut and people slamming doors shut (`closure-result-alternation-001`)
 - Compare: Depictive Secondary Predication (`depictive-predication-001`)
 - Compare: *get* Passive (`get-event-passive-001`)
 - A kind of: Verb Phrase (`vp-001`)

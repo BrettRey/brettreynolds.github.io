@@ -4,7 +4,7 @@
 - pattern: Host:SyntacticExpression => Meaning:Question[set of logically possible answers]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -24,6 +24,10 @@ Question is not a clause type and is not identified with the pragmatic act of ma
 - (pragmatic) Information-seeking inquiry is a prototypical use rather than the definition: acknowledgement, wondering, quiz, expository, rhetorical, and indirect-act uses remain possible.
 - (structural) When the host is a Clause, it independently satisfies (Subject +) Head:VP. A coordination or constructionally licensed fragment may host question meaning without being reclassified as a Clause.
 - (semantic) Independent dimensions distinguish polar, alternative, and variable questions; information and direction questions; neutral and biased questions; and ordinary and echo questions.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

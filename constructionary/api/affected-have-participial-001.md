@@ -4,13 +4,17 @@
 - pattern: VP[have + NP + past-participial predicate]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/affected-have-participial-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents an outcome as arranged by or affecting the subject.
 
 - *We [had the roof replaced] in June.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 14 Non-finite constructions and non-clausal predication · 5.2 Participial and infinitival complements after an object](https://brettreynolds.ca/english-in-detail/non-finite-clauses.html#past-participial-complements-after-objects)
 
 ## Related constructions
 

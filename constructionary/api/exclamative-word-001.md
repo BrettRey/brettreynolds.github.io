@@ -4,7 +4,7 @@
 - pattern: what:D / how:Adv (exclamative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamative-word-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ Membership is the tightest of the three packagings: *what* and *how* only. Excla
 - *[what] children*: Determinative in modifier function; notable children evaluated against a norm
 - *[how] fast*: Adverb modifying an adjective; remarkable speed
 - *[What a] day it's been!*: Exclamative NP with singular count noun
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

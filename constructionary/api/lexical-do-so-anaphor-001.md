@@ -4,13 +4,17 @@
 - pattern: VP[do + so]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/lexical-do-so-anaphor-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 The VP *do so* refers back to an action.
 
 - *Kai tied the bundle, and [did so] again the next day.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 2.6 Auxiliary ellipsis and do so](https://brettreynolds.ca/english-in-detail/verbs.html#auxiliary-ellipsis-and-pro-forms)
 
 ## Related constructions
 

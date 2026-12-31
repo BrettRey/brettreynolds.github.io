@@ -4,13 +4,17 @@
 - pattern: Clause[imperative] + and + declarative consequence
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-and-conditional-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Interprets an imperative-shaped first coordinate as a sufficient condition in context.
 
 - *[Touch that wire and the alarm will ring].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 4.10 Reporting a directive](https://brettreynolds.ca/english-in-detail/clause-type.html#reporting-a-directive)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: what + participant subject + be made of in an evaluative use
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-x-is-made-of-qualities-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Show and find out can introduce the frame in a challenge or trial context. The s
 
 - *This is the tough part of the course. Show them [what you’re made of].*: Constructed illustration.
 - *The technician tested the surface to find out [what it was made of].*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

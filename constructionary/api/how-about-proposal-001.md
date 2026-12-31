@@ -4,13 +4,18 @@
 - pattern: how about + NP, gerund-participial or licensed clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/how-about-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Offers an item or course of action for consideration.
 
 - *[How about a short break?]*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 3.9 What an information question takes for granted](https://brettreynolds.ca/english-in-detail/clause-type.html#what-a-question-takes-for-granted)
+- [English in Detail · Chapter 16 Information packaging · 2.3 Left dislocation and complement preposing](https://brettreynolds.ca/english-in-detail/information-packaging.html#initial-np-with-a-pronoun-or-a-gap)
 
 ## Related constructions
 

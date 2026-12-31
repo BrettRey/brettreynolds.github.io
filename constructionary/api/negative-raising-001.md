@@ -4,7 +4,7 @@
 - pattern: matrix negation + opinion/expectation predicate + content clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-raising-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Often invites a negative interpretation in the subordinate content while express
 
 - *I [don’t think the shop is open].*: Constructed illustration.
 - *I [don’t believe the gate is open], but I have no view on whether it is closed.*: Constructed comparison. The continuation can cancel the ordinary interpretation that the speaker believes it closed.
+
+## Further reading
+
+- [English in Detail · Chapter 9 Negation and polarity · 3.3 Negation inferences with verbs of belief and expectation](https://brettreynolds.ca/english-in-detail/negation.html#inferred-lower-negation)
 
 ## Related constructions
 

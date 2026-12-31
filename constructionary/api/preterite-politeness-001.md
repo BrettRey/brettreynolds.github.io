@@ -4,13 +4,17 @@
 - pattern: Clause[preterite of a request-related predicate + complement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/preterite-politeness-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Softens a present request by presenting it as an already entertained thought or intention.
 
 - *[I wanted to ask] if a seat was available.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.6 The preterite in reports, remote clauses, and requests](https://brettreynolds.ca/english-in-detail/verbs.html#preterite-and-remoteness)
 
 ## Related constructions
 

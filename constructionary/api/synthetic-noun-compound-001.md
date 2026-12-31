@@ -4,13 +4,17 @@
 - pattern: N[participant nominal base + derived deverbal noun]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/synthetic-noun-compound-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Builds a compound whose first element supplies a participant associated with the verbal base.
 
 - *They hired a [window-cleaner].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 19 Lexical word formation · 2.3 Noun compounds with an internal argument](https://brettreynolds.ca/english-in-detail/word-formation.html#noun-compounds-with-an-internal-argument)
 
 ## Related constructions
 

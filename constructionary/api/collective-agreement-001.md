@@ -4,13 +4,17 @@
 - pattern: Clause[Subject headed by singular collective N + singular or plural finite agreement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/collective-agreement-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Allows agreement to track a collective unit or its members in appropriate varieties.
 
 - *The committee [have all signed] the report.*: Constructed illustration.
+
+## Further reading
+
+- [Suggested connection · CG-0052 · Plural agreement with a group noun and “consist of” (claim reviewed)](https://brettreynolds.ca/cgel-commentary/CG-0052/)
 
 ## Related constructions
 

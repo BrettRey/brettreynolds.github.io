@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[closed interrogative; main-clause subject–auxiliary inversion]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closed-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ Closed and open interrogatives are distinct primary clause types in CGEL, not sy
 - (syntactic) The construction remains a Clause headed by VP. In a main clause the finite auxiliary precedes the Subject through subject–auxiliary inversion; subordinate closed interrogatives normally have *whether*/*if* marking and no inversion.
 - (semantic) The characteristic question defines a closed answer set; alternative questions are a use of coordination with closed-interrogative syntax, not a sixth clause type.
 - (pragmatic) Inquiry force is not necessary: indirect directives and strongly biased or rhetorical uses retain closed-interrogative clause type.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

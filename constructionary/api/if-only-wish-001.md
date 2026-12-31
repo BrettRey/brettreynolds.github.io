@@ -4,13 +4,17 @@
 - pattern: standalone if only + finite clause, often modally remote
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-only-wish-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Expresses a wish concerning a possibility or unrealized state.
 
 - *[If only we had brought a torch!]*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 5.8 Exclaiming with a declarative or a noun phrase](https://brettreynolds.ca/english-in-detail/clause-type.html#exclaiming-with-a-declarative-or-an-np)
 
 ## Related constructions
 

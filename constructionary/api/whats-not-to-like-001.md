@@ -4,7 +4,7 @@
 - pattern: what’s not to like with optional about phrase identifying the target
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-not-to-like-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Context can supply the target. An ironic use can exploit the clash between the e
 
 - *It’s inexpensive and easy to repair. [What’s not to like?]*: Constructed illustration.
 - *[What’s not to like about a café that lends you an umbrella?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

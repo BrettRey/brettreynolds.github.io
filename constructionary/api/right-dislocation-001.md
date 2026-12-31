@@ -4,7 +4,7 @@
 - pattern: Clause[... overt personal pronounᵢ ...] + NPᵢ
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/right-dislocation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The following NP can disambiguate a pronoun or restate a referent that is alread
 
 - *[I really like him, your dad.]*: The final NP specifies the intended referent of *him*.
 - *[It’s fascinating, this book.]*: From a passage in which the book is already identified.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.4 Right dislocation and identifying a referent](https://brettreynolds.ca/english-in-detail/information-packaging.html#right-dislocation)
 
 ## Related constructions
 

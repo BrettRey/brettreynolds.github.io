@@ -4,13 +4,17 @@
 - pattern: minimal quantity expression in a negative or otherwise licensed context
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/minimizer-negative-polarity-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Uses a minimal unit to emphasize absence of any relevant amount.
 
 - *They didn’t [budge an inch].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 9 Negation and polarity · 4.2 Scales and emphatic polarity items](https://brettreynolds.ca/english-in-detail/negation.html#polarity-and-scales)
 
 ## Related constructions
 

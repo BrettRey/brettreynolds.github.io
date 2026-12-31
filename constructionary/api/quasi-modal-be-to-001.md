@@ -4,13 +4,17 @@
 - pattern: VP[finite be + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/quasi-modal-be-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents a requirement, official arrangement, or projected event.
 
 - *Staff [are to report] at eight.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.7.2 Prospective going to and related expressions](https://brettreynolds.ca/english-in-detail/verbs.html#prospective-verb-constructions)
 
 ## Related constructions
 

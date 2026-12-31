@@ -4,13 +4,17 @@
 - pattern: VP[Head:V + Od:NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/monotransitive-vp-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Realizes one participant as a direct object of the verb.
 
 - *The carpenter [replaced the hinge].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 4.6 Source notes for §§3–4](https://brettreynolds.ca/english-in-detail/clause-patterns.html#source-notes-for-34)
 
 ## Related constructions
 

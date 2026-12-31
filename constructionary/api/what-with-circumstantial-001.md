@@ -4,7 +4,7 @@
 - pattern: adjunct[what + (intervening material) + with + NP, non-finite or verbless predication, or coordination]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-with-circumstantial-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -16,6 +16,11 @@ Presents one or more circumstances as explaining the main situation.
 - *[What with the weather], we never left the house.*: Constructed example with a simple NP.
 - *[what especially with the drastic innovations in its battle system]*: Excerpt from an internet example reported by Felser and Britain. *Especially* separates *what* from *with*.
 - *[what all with this desk job]*: Excerpt from an internet example reported by Felser and Britain, with *what all* before *with*.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
+- [English in Detail · Chapter 14 Non-finite constructions and non-clausal predication · 9.2.1 Licensing of ⁺ phrases](https://brettreynolds.ca/english-in-detail/non-finite-clauses.html#licensing-plus-phrases)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: can or may + first-person subject + plain-form VP in a permission request
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/can-may-i-permission-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Authority and circumstances support the permission reading. With can, the same c
 
 - *[Can I borrow your pencil?]*: Constructed illustration.
 - *[May I put my bag here?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
 
 ## Related constructions
 

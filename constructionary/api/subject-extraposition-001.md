@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:dummy it + VP[... + extraposed content clause or infinitival]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-extraposition-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ A *that*-clause, an interrogative clause, or an infinitival may occur in the lat
 - *[It worries me that he hasn’t phoned.]*: Compare the basic *That he hasn’t phoned worries me*.
 - *[It is unclear why she told him.]*: Interrogative in the later position.
 - *[It would be pointless to resist.]*: Infinitival in the later position.
+
+## Further reading
+
+- [Suggested connection · CG-6455 · Why even a short subject clause can come last (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-6455/)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Independent use of a to-infinitival headed by think with a content clause.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/to-think-exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Context supplies the nature of the reaction, which can be admiration, surprise, 
 
 - *[To think that this used to be a railway station!]*: Constructed illustration.
 - *It astonishes me [to think that this used to be a railway station].*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 5.8 Exclaiming with a declarative or a noun phrase](https://brettreynolds.ca/english-in-detail/clause-type.html#exclaiming-with-a-declarative-or-an-np)
 
 ## Related constructions
 

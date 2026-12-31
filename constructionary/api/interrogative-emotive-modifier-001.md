@@ -4,7 +4,7 @@
 - pattern: interrogative head + the hell, the fuck, or on earth inside an interrogative phrase
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-emotive-modifier-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The modifying expression follows the interrogative head. It leaves the kind of v
 
 - *[Who on earth] could have left the gate open?*: Constructed illustration.
 - *I wonder [where the hell] they parked.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

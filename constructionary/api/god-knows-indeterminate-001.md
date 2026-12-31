@@ -4,7 +4,7 @@
 - pattern: fixed authority expression + knows + indeterminate XP, including inside an argument or modifier
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/god-knows-indeterminate-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ In *He filed God knows how many pages*, the expression supplies an indefinite qu
 
 - *They packed [God knows what] in these boxes.*: Constructed NP object use with an unknown item.
 - *He filed [goodness knows how many pages].*: Constructed example where the unknown value is the number inside the object NP.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

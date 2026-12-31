@@ -4,13 +4,17 @@
 - pattern: whether + subordinate declarative-order nucleus, or whether + to-infinitival
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/closed-interrogative-whether-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Introduces an embedded closed question or choice between alternatives.
 
 - *[Whether to reschedule] still needs discussion.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

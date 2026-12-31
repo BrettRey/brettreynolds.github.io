@@ -4,7 +4,7 @@
 - pattern: licensed predicate + so
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/anaphoric-propositional-so-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Picks up a prior proposition as the content of an attitude or utterance.
 
 - *“Are the keys inside?” “I [think so].”*: Constructed illustration.
 - *Maybe he didn't do a good job and they [told him so].*: With *tell*, *him* is the object and *so* gives the content. English Web Treebank, review text.
+
+## Further reading
+
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 5.4 Propositional so and not](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#propositional-so-and-not)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: what do you say + finite clause or to + proposed item, or a separate proposal followed by what do you say
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-do-you-say-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The proposal can occur inside the turn or immediately before the question. A lit
 
 - *[What do you say we share a taxi?]*: Constructed illustration.
 - *We could try the café on Elm Street. [What do you say?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
 
 ## Related constructions
 

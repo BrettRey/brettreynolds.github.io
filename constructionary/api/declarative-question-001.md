@@ -4,7 +4,7 @@
 - pattern: Question[closed, same-polarity bias] applied to Declarative Clause + question intonation
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -24,6 +24,10 @@ Positive declarative questions are biased toward a positive answer and negative 
 - (semantic) Question is a semantic classification of the whole form–interpretation pairing, while declarative remains the syntactic type of the headed host Clause.
 - (pragmatic) The construction is strongly epistemically biased toward the same-polarity answer and is infelicitous as a neutral request between equally open positive and negative alternatives.
 - (pragmatic) No prior utterance is required. If the form instead queries whether particular wording was said or heard, the independent echo-question construction is involved.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

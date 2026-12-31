@@ -4,7 +4,7 @@
 - pattern: N[cardinal proper] + VP[predication]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/abstract-numeral-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -19,6 +19,10 @@ Cardinal noun denotes an abstract mathematical object rather than a count or qua
 - (syntactic) Cardinal noun heads a bare NP; resists determiners (**the seven is prime*).
 - (syntactic) Resists attributive modifiers (**prime seven is odd*).
 - (semantic) Rigidly designates a particular abstract quantity via nominal number assignment.
+
+## Further reading
+
+- [Suggested connection · CG-7339 · How a numeral can name a number (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-7339/)
 
 ## Related constructions
 

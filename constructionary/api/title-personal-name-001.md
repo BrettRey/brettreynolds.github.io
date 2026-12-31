@@ -4,7 +4,7 @@
 - pattern: NP[pre-head title + conventional personal-name expression]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/title-personal-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The title helps determine the form of the associated name. In the conventional B
 
 - *[Sir James] opened the ceremony.*: Constructed example showing the given-name form.
 - *[Dr Patel] wrote the report.*: Constructed example showing the surname form.
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 7.3 Titles, name parts, and descriptions](https://brettreynolds.ca/english-in-detail/noun-phrases.html#titles-and-dependents-in-names)
 
 ## Related constructions
 

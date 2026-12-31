@@ -1,6 +1,6 @@
 # English Constructionary
 
-> A dictionary of English constructions, from word-level patterns to clause types, edited by Brett Reynolds. Most entries pair form with meaning. Others highlight a grammatical value, as in do-support. Categories and functions follow The Cambridge Grammar of the English Language (Huddleston and Pullum 2002). Each entry states what recognizing the construction lets you predict and how far the evidence secures that. 1308 entries; snapshot 2026-12-31 (3fb87c8).
+> A dictionary of English constructions, from word-level patterns to clause types, edited by Brett Reynolds. Most entries pair form with meaning. Others highlight a grammatical value, as in do-support. Categories and functions follow The Cambridge Grammar of the English Language (Huddleston and Pullum 2002). Each entry states what recognizing the construction lets you predict and how far the evidence secures that. 1308 entries; snapshot 2026-12-31 (cdb7356).
 
 ## How to use this data
 
@@ -20,6 +20,7 @@
 - [All entries](https://brettreynolds.ca/constructionary/api/constructions.jsonl): one JSON object per line (entry, reader editions, status, citation).
 - Per entry: `https://brettreynolds.ca/constructionary/api/<id>.json` and `https://brettreynolds.ca/constructionary/api/<id>.md`, for example [numerical-label-001](https://brettreynolds.ca/constructionary/api/numerical-label-001.json).
 - [Construction schema](https://brettreynolds.ca/constructionary/api/schema/construction.json) and [edition schema](https://brettreynolds.ca/constructionary/api/schema/edition.json).
+- [Book and commentary links](https://brettreynolds.ca/constructionary/api/connections.json) keyed by construction ID. Commentary links are suggestions.
 - [Relation graph](https://brettreynolds.ca/constructionary/api/graph.json): constructions, sources, lexemes and their typed links.
 - [Sources](https://brettreynolds.ca/constructionary/api/sources.json) and [families](https://brettreynolds.ca/constructionary/api/families.json).
 - [Snapshot](https://brettreynolds.ca/constructionary/api/snapshot.json): date, commit and counts.

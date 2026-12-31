@@ -4,7 +4,7 @@
 - pattern: so + gradable expression + (that) content clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-degree-result-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Identifies a high degree through a resulting or evidentially linked situation.
 
 - *The street was [so narrow that the van couldn’t turn].*: Constructed illustration.
 - *It was a formidable weapon but [weighed so much that it could be transported only 5-kms (3-miles) per day]; often the fighting had finished before it could be brought into play.*: *So* modifies *much*, which stays a determinative. Open American National Corpus, travel guide.
+
+## Further reading
+
+- [Suggested connection · CG-7698 · Using negation to distinguish two uses of “so” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-7698/)
 
 ## Related constructions
 

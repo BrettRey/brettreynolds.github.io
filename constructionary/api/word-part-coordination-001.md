@@ -4,7 +4,7 @@
 - pattern: A coordinator joins word-parts within a larger lexical formation, with material expressed once applying to both coordinates
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/word-part-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ The coordinates need not be whole words. In *five- or six-armed*, the numeral al
 
 - (morphological) The available coordinate types and the compatibility of shared material depend on the word-formation pattern; coordination is not unrestricted.
 - (semantic) The coordinator contributes the appropriate alternative or additive relation while the shared material is interpreted with each coordinate.
+
+## Further reading
+
+- [Suggested connection · CG-3556 · Joining prefixes that differ without being opposites (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3556/)
 
 ## Related constructions
 

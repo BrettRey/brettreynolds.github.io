@@ -4,7 +4,7 @@
 - pattern: measure NP + comparative AdjP/AdvP
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/differential-measure-comparative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Gives the numerical difference between a degree and its standard.
 
 - *The replacement is [two centimetres wider] than the old bracket.*: Constructed illustration.
 - *It was [two centimetres wide].*: Constructed comparison. In the plain-grade measurement frame the measure gives the total width.
+
+## Further reading
+
+- [English in Detail · Chapter 13 Comparative constructions · 1.4 Difference, ratio, and the quantity being compared](https://brettreynolds.ca/english-in-detail/comparative-constructions.html#comparison-measures)
 
 ## Related constructions
 

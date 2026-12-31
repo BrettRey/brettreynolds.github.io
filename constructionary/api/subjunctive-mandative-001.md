@@ -4,7 +4,7 @@
 - pattern: content clause[(that) + Subject + plain-form V]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subjunctive-mandative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Presents the content of a requirement, recommendation, or request.
 
 - *They requested [that the gate remain closed].*: Constructed illustration.
 - *They requested [that the gate not be opened].*: Constructed comparison. The subjunctive uses plain *be* after *not*, without support from *do*.
+
+## Further reading
+
+- [Suggested connection · CG-7975 · Does “it’s vital that” always express a requirement? (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-7975/)
 
 ## Related constructions
 

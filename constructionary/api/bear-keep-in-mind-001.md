@@ -4,7 +4,7 @@
 - pattern: *Bear* or *keep* + NP + *in mind*, or *bear* or *keep in mind* + declarative content clause.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bear-keep-in-mind-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

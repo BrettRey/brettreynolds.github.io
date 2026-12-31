@@ -4,7 +4,7 @@
 - pattern: NPᵢ + Clause[... overt personal pronounᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/left-dislocation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ A pronoun in the clause takes the referent of the initial NP. The pronoun may be
 
 - *[Her parents, I don’t like them at all.]*: The object *them* is overt.
 - *[Some guys, they just show up without even calling first.]*: The initial NP can introduce a class of people to the discourse.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.3 Left dislocation and complement preposing](https://brettreynolds.ca/english-in-detail/information-packaging.html#initial-np-with-a-pronoun-or-a-gap)
 
 ## Related constructions
 

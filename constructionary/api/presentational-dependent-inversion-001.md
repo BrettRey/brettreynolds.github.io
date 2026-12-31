@@ -4,7 +4,7 @@
 - pattern: Clause[locative or temporal dependent + V(P) + postposed Subject:NP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/presentational-dependent-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ In *Three days later came another eight offers*, the temporal phrase is an adjun
 
 - *[Three days later came another eight offers.]*: After mention of the first fourteen credit offers.
 - *[On the wall hung a portrait].*: Constructed locative example with a lexical verb.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 7.3 Inversion with a participial complement](https://brettreynolds.ca/english-in-detail/information-packaging.html#inversion-with-participial-complement)
 
 ## Related constructions
 

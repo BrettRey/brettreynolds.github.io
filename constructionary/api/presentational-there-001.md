@@ -4,13 +4,17 @@
 - pattern: Clause[dummy there + lexical V + postverbal NP]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/presentational-there-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Introduces an entity through an event of appearance, presence or emergence.
 
 - *[There appeared a crack in the plaster].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 4.4 Modifiers within the displaced NP and extensions outside it](https://brettreynolds.ca/english-in-detail/information-packaging.html#extensions-and-np-modifiers)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:recipient NP + passive be + V-en + retained theme NP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/recipient-passive-retained-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Makes the recipient the passive subject while keeping the theme in object positi
 
 - *Lee [was sent a replacement key].*: Constructed illustration.
 - *[A replacement key was sent to Lee].*: Constructed comparison. Theme subject with an oblique recipient.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 4.6 Source notes for §§3–4](https://brettreynolds.ca/english-in-detail/clause-patterns.html#source-notes-for-34)
 
 ## Related constructions
 

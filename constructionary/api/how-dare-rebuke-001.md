@@ -4,7 +4,7 @@
 - pattern: How dare + overt subject + plain-form verbal complement.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/how-dare-rebuke-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ In the rebuke, dare precedes the subject and takes a plain-form verb complement.
 
 - *[How dare she open my mail!]*: Constructed illustration.
 - *[How did she dare to open it?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 7.6 Interrogative parentheticals in questions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-parentheticals)
 
 ## Related constructions
 

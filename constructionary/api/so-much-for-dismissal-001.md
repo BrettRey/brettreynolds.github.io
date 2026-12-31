@@ -4,7 +4,7 @@
 - pattern: Standalone so much for followed by an expression identifying an expectation, proposal, or topic.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/so-much-for-dismissal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The complement of for names the expectation, proposed course, or property that c
 
 - *The power has gone out. [So much for our live broadcast!]*: Constructed illustration.
 - *The label peeled off in the rain. [So much for waterproof packaging.]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.1 Shifting the topic with what about](https://brettreynolds.ca/english-in-detail/information-packaging.html#carrying-a-question-over)
 
 ## Related constructions
 

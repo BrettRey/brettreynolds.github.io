@@ -4,7 +4,7 @@
 - pattern: Clause[Subject NPᵢ + V + to-infinitival with understood subjectᵢ]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-raising-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Combines a verbal assessment or aspectual predicate with a subject selected thro
 
 - *[There seems to be a leak].*: Constructed illustration.
 - *[Jo seems to have checked the lock].*: Constructed comparison. The corresponding passive, *The lock seems to have been checked by Jo*, preserves the subordinate event being assessed.
+
+## Further reading
+
+- [Suggested connection · CG-3320 · Testing subject raising with idioms (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3320/)
 
 ## Related constructions
 

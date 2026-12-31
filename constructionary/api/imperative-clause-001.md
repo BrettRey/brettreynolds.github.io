@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[plain-form imperative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -23,6 +23,10 @@ Imperative is defined by its grammatical profile, not by directive force. The Su
 - (syntactic) The construction is a Clause headed by a plain-form VP. A second-person Subject is omissible; an overt Subject precedes the positive VP but normally follows *don't* in a negative imperative.
 - (syntactic) Supportive *do* is required in verbal negation and emphatic polarity even with *be*; imperative clauses are normally restricted to main-clause distribution.
 - (pragmatic) Directive force is characteristic, not necessary: wishes and conditional interpretations retain imperative clause type, while interrogative, declarative, non-finite, and non-headed expressions can convey directives without becoming imperatives.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

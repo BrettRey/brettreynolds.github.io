@@ -4,13 +4,17 @@
 - pattern: anaphoric NP[they/them/their] with a singular referent or antecedent
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/singular-anaphoric-they-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Uses the *they* paradigm for a single antecedent, including a bound variable or a known person.
 
 - *Every applicant said [they were] ready.*: Constructed illustration.
+
+## Further reading
+
+- [Suggested connection · CG-0513 · Singular “they” referring back to a personal name (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-0513/)
 
 ## Related constructions
 

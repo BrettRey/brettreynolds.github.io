@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[predicand] + PredComp:AdjP/NP[resultative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/object-resultative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -30,6 +30,10 @@ In *He talked himself hoarse*, *talk* does not require internal complementation 
 - (syntactic) An optional resultative is still a complement; an optional depictive such as *almost raw* in *ate the steak almost raw* is an adjunct in CGEL's analysis.
 - (syntactic) Marked state-goal PPs such as *to sleep* and *into a stupor* are locative complements rather than PredComp and therefore fall outside this pattern.
 - (structural) With an agentive intransitive base such as *talk*, the resultative subtype requires a reflexive Od; the reflexive and PredComp are jointly licensed.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 4.6 Source notes for §§3–4](https://brettreynolds.ca/english-in-detail/clause-patterns.html#source-notes-for-34)
 
 ## Related constructions
 

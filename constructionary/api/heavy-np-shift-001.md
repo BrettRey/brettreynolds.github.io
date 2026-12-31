@@ -4,13 +4,17 @@
 - pattern: VP[V + short dependent + relatively heavy NP complement]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/heavy-np-shift-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Places a bulky complement after a lighter dependent of the same verb.
 
 - *She [handed to the chair a folder containing all the amended exhibits].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 7.3 Inversion with a participial complement](https://brettreynolds.ca/english-in-detail/information-packaging.html#inversion-with-participial-complement)
 
 ## Related constructions
 

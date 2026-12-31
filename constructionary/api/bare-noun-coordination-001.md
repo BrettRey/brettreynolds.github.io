@@ -4,7 +4,7 @@
 - pattern: Coordination[bare singular count form + and + bare singular count form]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-noun-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ The context may make the pair identifiable or introduce its members as new. In t
 - *[between husband and wife]*: CGEL illustrates the pairing inside a PP.
 - *[Bride and dog] can be customized!*: Attested subject. The bride and dog are already salient from the description of the invitation.
 - *He had [pad and pencil].*: Attested object introducing the two items.
+
+## Further reading
+
+- [Suggested connection · CG-5132 · Pairing two bare nouns without mentioning them first (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-5132/)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Plural or coordinated subject + reciprocal verb, alternating with subject + the same verb + *with* + NP naming the other participant.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reciprocal-verb-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

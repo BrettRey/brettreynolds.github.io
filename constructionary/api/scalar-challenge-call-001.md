@@ -4,7 +4,7 @@
 - pattern: You call that (a) [N/PRED]?
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/scalar-challenge-call-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ Challenges category membership rather than scalar degree (though the two are rel
 - (syntactic) Declarative clause with 2nd person subject and "*call*" as main verb; typically layered with the declarative-question construction
 - (semantic) Complement is a category label (N or predicative expression)
 - (pragmatic) Challenges appropriateness of categorization
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

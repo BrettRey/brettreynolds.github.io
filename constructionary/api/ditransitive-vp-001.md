@@ -4,7 +4,7 @@
 - pattern: Head:V + Oi:NP + Od:NP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/ditransitive-vp-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -41,6 +41,10 @@ These participants are still indirect objects on syntactic evidence. CGEL includ
 - (syntactic) A *to*- or *for*-PP is not an indirect object. In *sent a copy to Sue*, the VP is monotransitive: *a copy* is Od, the *to*-PP is a complement, and *Sue* is oblique within that PP.
 - (syntactic) With only one object in a canonical active VP, that object is Od even when its semantic role corresponds to the Oi of a ditransitive alternant.
 - (semantic) Recipient, animacy, and caused receipt are central tendencies, not necessary conditions for membership in the CGEL syntactic class.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 4.6 Source notes for §§3–4](https://brettreynolds.ca/english-in-detail/clause-patterns.html#source-notes-for-34)
 
 ## Related constructions
 

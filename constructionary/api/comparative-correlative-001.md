@@ -4,7 +4,7 @@
 - pattern: A dependent the-comparative unit, or a coordination of such units, plus a head unit with a fronted the-comparative; also matrix comparative plus final dependent the-comparative unit
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-correlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -16,6 +16,13 @@ Makes variation on one scale contingent on the value on another.
 - *[He becomes more cynical the older he gets.]*: The dependent comparative comes last.
 - *[The sooner, the better.]*: Both units are reduced.
 - *[The finer the thread, and the more complex the pattern, the more expensive the piece.]*: Two dependent comparative units coordinate as a single adjunct to the third unit, the Head of an expanded clause analogue. Each individual unit has two Members and no Head; the treebank analysis is Brett’s Q0905 judgment.
+
+## Further reading
+
+- [English in Detail · Chapter 13 Comparative constructions · 4.1 Comparative correlatives](https://brettreynolds.ca/english-in-detail/comparative-constructions.html#correlated-change)
+- [Suggested connection · CG-3210 · Which half of a comparative pair is subordinate? (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3210/)
+- [Suggested connection · CG-3212 · When the first half has no verb (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3212/)
+- [Suggested connection · CG-8109 · Why some speakers put “that” after “the more” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-8109/)
 
 ## Related constructions
 

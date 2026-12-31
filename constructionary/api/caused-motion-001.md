@@ -4,7 +4,7 @@
 - pattern: Head:V + Od:NP[theme] + Comp:PP[locative: source/path/goal/direction]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/caused-motion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ The construction, not necessarily the verb's lexical valency, licenses the theme
 - (semantic) The external subject must be construable as the source of causal force; volition is not required, as *sneeze* and *knock* show.
 - (semantic) The direct-object referent is construed as the moving theme, and the PP supplies source, path, goal, or direction. Static caused-location uses require a separate extension and are not included in this core pattern.
 - (semantic) The verbal event must be construable as causally relevant means or manner; productivity is constrained by semantic similarity and statistical pre-emption.
+
+## Further reading
+
+- [Suggested connection · CG-5554 · How laughing or sneezing can express caused motion (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-5554/)
 
 ## Related constructions
 

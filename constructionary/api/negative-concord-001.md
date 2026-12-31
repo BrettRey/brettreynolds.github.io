@@ -4,13 +4,17 @@
 - pattern: clause with verbal negation and/or multiple negative expressions interpreted together
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-concord-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Expresses a single negation through more than one negative-marked item in the relevant variety.
 
 - *I [didn’t tell nobody] about it.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 9 Negation and polarity · 5.2 Negative concord in English varieties](https://brettreynolds.ca/english-in-detail/negation.html#negative-concord)
 
 ## Related constructions
 

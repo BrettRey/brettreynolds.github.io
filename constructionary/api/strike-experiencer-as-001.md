@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + strike + Od:NP denoting experiencer + PP[as + AdjP or NP describing NPᵢ]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/strike-experiencer-as-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

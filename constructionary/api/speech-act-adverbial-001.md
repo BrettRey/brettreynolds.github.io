@@ -4,13 +4,17 @@
 - pattern: supplementary adverbial oriented to the utterance act
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/speech-act-adverbial-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Characterizes the speaker’s manner or purpose in making the utterance.
 
 - *[Frankly], the repair won’t last.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 6 Adjectives and adverbs · 5.1 Where the evaluation attaches](https://brettreynolds.ca/english-in-detail/adjectives-and-adverbs.html#where-the-evaluation-attaches)
 
 ## Related constructions
 

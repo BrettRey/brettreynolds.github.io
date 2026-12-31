@@ -4,7 +4,7 @@
 - pattern: Anchor:Clause[declarative | exclamative] + Tag:Clause[Head:VP[Head:V[auxiliary]]; Subject:NP[personal pronoun]; surface Auxiliary–Subject (+ not)] => Meaning:Question
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/tag-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -26,6 +26,10 @@
 - (morphological) A negative tag permits synthetic auxiliary negation in ordinary style or analytic final *not* in more formal style.
 - (semantic) The tag has polarity opposite to the anchor in the frequent reversed-polarity variant and the same polarity in the constant-polarity variant; semantically negative anchors such as *Few of them liked it* select a positive reversed tag.
 - (pragmatic) Prosody is constructionally significant: a reversed rising tag normally requests verification, a reversed falling tag seeks acknowledgement, and a constant tag characteristically has a slight rise with attributional or emotive effects.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

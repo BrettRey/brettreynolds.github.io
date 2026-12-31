@@ -4,13 +4,17 @@
 - pattern: Clause[progressive be + V-ing + future anchor]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/progressive-futurate-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents a future event as already arranged, planned or settled in the relevant circumstances.
 
 - *[We’re meeting Jo on Tuesday].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.7.1 A schedule, an arrangement, or a prediction](https://brettreynolds.ca/english-in-detail/verbs.html#the-futurate-and-prediction)
 
 ## Related constructions
 

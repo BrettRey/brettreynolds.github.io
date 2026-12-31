@@ -4,7 +4,7 @@
 - pattern: fronted interrogative XPᵢ + clause containing a subordinate clause with gapᵢ
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/long-distance-open-interrogative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Questions a dependent associated with a predicate inside an embedded clause.
 
 - *[Which tool did Lee say Jo had borrowed?]*: Constructed illustration.
 - *[Which tool did Jo borrow?]*: Constructed comparison. Local counterpart. The same interrogative is associated directly with the main verb.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

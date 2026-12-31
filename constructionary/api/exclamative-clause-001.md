@@ -4,7 +4,7 @@
 - pattern: Clause: Exclamative:XP[what/how] + (Subject:XP +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ Exclamative *what* and *how* mark clause type while also performing a core role 
 - (syntactic) The construction is a Clause headed by VP and contains an exclamative phrase based on *what* or *how*; Subject–Predicator order is usual but not invariant.
 - (structural) A phrase-only expression such as *What a disaster!* is not an instance of this headed construction; its clausal interpretation belongs under clause-analogue-001.
 - (pragmatic) Exclamatory statement is the characteristic use, but exclamative clause type is not coextensive with exclamation or with exclamatory prosody.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

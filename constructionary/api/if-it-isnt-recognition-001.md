@@ -4,7 +4,7 @@
 - pattern: Standalone if + it or that + isn’t + predicative NP.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/if-it-isnt-recognition-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The subject may be it or that. A proper name or a descriptive NP can identify th
 
 - *Well, [if it isn’t the missing suitcase!]*: Constructed illustration.
 - *[If it isn’t the missing suitcase], call the airline.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 5.8 Exclaiming with a declarative or a noun phrase](https://brettreynolds.ca/english-in-detail/clause-type.html#exclaiming-with-a-declarative-or-an-np)
 
 ## Related constructions
 

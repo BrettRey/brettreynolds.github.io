@@ -4,7 +4,7 @@
 - pattern: be + about + to-infinitival
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imminent-be-about-to-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The orientation can be past or present. An interruption is compatible with past 
 
 - *The train [is about to leave].*: Constructed illustration.
 - *I [was about to call] when the power failed.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.7.2 Prospective going to and related expressions](https://brettreynolds.ca/english-in-detail/verbs.html#prospective-verb-constructions)
 
 ## Related constructions
 

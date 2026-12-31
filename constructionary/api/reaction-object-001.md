@@ -4,7 +4,7 @@
 - pattern: VP[Head:V[expression or action] + NP[reaction expressed]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/reaction-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ In *smiled her thanks*, the smile is the means of expressing thanks. The NP can 
 
 - *She [nodded satisfaction].*: Published example. The NP denotes the attitude expressed by the nod.
 - *He [grunted assent].*: COCA example of a bare response NP.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 9.3.1 Light uses of give, have, take, and do](https://brettreynolds.ca/english-in-detail/clause-patterns.html#light-verb-families)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: NP[quantificational head or fused head + PP[of + definite/domain-establishing NP]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/true-partitive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ Selects a subset from an established domain.
 - *If [any one of the several operators] speeds up or slows down, the line becomes unbalanced.*: *Any one* in a partitive. Open American National Corpus, non-fiction.
 - *They tried [one or two of the keys].*: A coordination of cardinals in the fused head. Constructed illustration.
 - *[Most but not all of the guests] had left.*: Coordinated quantifiers sharing one *of*-PP. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 4.6 Partitives, pseudopartitives, and other quantity constructions](https://brettreynolds.ca/english-in-detail/noun-phrases.html#nominal-partitives)
 
 ## Related constructions
 

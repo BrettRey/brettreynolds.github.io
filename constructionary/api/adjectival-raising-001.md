@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + be + PredComp:AdjP[Adj + to-infinitival with understood subjectᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjectival-raising-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Locates likelihood or a related assessment in the situation expressed by the inf
 
 - *[There is likely to be enough food left.]*: Dummy *there* is licensed within the existential situation assessed.
 - *[Liz was likely to convince them.]*: The situation remains the same in *They were likely to be convinced by Liz*.
+
+## Further reading
+
+- [English in Detail · Chapter 6 Adjectives and adverbs · 2.5 Subject interpretation and gaps in infinitival complements](https://brettreynolds.ca/english-in-detail/adjectives-and-adverbs.html#adjective-infinitival-contrasts)
 
 ## Related constructions
 

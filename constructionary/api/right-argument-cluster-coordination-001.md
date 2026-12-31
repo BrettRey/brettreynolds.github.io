@@ -4,13 +4,17 @@
 - pattern: V + [argument sequence] + coordinator + [argument sequence]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/right-argument-cluster-coordination-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Coordinates corresponding postverbal bundles that need not form ordinary independent phrases.
 
 - *I took [Jo to the station and Lee home].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 15 Coordination and supplementation · 4.2 Right argument-cluster coordination](https://brettreynolds.ca/english-in-detail/coordination-and-supplementation.html#right-argument-cluster-coordination)
 
 ## Related constructions
 

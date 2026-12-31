@@ -4,7 +4,7 @@
 - pattern: NP[each other or one another], optionally genitive
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-reciprocal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ In *Kim and Pat defended each other*, Kim defended Pat and Pat defended Kim on t
 
 - *Kim and Pat defended [each other].*: Constructed two-participant example.
 - *They blamed [each other’s] parents.*: The reciprocal occurs in genitive determiner function.
+
+## Further reading
+
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 3.4 Reciprocals in different functions](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#reciprocals-in-different-functions)
 
 ## Related constructions
 

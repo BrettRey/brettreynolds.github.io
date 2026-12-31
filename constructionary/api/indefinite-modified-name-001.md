@@ -4,7 +4,7 @@
 - pattern: NP[a/an + attributive AdjP + personal name form]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/indefinite-modified-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ In *a visibly shaken Giuliani*, the name identifies a person already introduced 
 - *[A visibly shaken Giuliani] noted the tragic circumstances during a hospital press conference.*: The report has already named Rudolph Giuliani and described his emotional state.
 - *next to [a smiling Hootie Johnson]*: The modified name is a preposition’s complement within the description of a photograph.
 - *[a visibly unhappy Paulo]*: An evidential adverb can qualify the attribution made by the adjective.
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 7.4 Descriptions built from names](https://brettreynolds.ca/english-in-detail/noun-phrases.html#descriptive-uses-of-names)
 
 ## Related constructions
 

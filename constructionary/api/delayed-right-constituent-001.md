@@ -4,7 +4,7 @@
 - pattern: coordination[XP₁ ... gap + Coordinator + XP₂ ...] + shared right-edge constituent
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/delayed-right-constituent-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -16,6 +16,10 @@ In *She knew of but never mentioned the proposal*, *the proposal* completes both
 - *I am [interested in but worried about the new plan].*: Constructed example where different prepositions precede the delayed NP.
 - *By 9:15, the number of FDNY personnel [en route to or present at] the scene was far greater than the commanding chiefs at the scene had requested.*: Two different predicative phrases share the delayed NP *the scene*. Open American National Corpus, 9/11 Commission Report.
 - *[A mother proud and a father equally proud] of the result.*: The *of*-PP completes both adjectives. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 15 Coordination and supplementation · 4.3 A delayed final constituent shared by the coordinates](https://brettreynolds.ca/english-in-detail/coordination-and-supplementation.html#delayed-right-constituent)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Clause[stressed locative here/there + V + full NP], or here/there + pronoun + V
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deictic-here-there-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Draws attention to an arrival, presence or departure in the relevant perceptual 
 
 - *[Here comes the bus].*: Constructed illustration.
 - *[Here it comes].*: Constructed comparison. Ordinary order when the subject is a personal pronoun.
+
+## Further reading
+
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 6.1.1 Locating the deictic centre in space](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#deictic-place-and-motion)
 
 ## Related constructions
 

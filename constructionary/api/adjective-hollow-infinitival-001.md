@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + be + PredComp:AdjP[Adj + to-infinitival Clause with non-subject gapᵢ]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/adjective-hollow-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ In *their argument was impossible to follow*, the argument is understood as the 
 - *[Their argument was impossible to follow.]*: The argument is the understood object of *follow*.
 - *[His performance was easy to find fault with.]*: The gap is the object of *with*.
 - *[The instructions were hard for us to follow.]*: Constructed with an overt subject in the infinitival.
+
+## Further reading
+
+- [English in Detail · Chapter 6 Adjectives and adverbs · 2.5 Subject interpretation and gaps in infinitival complements](https://brettreynolds.ca/english-in-detail/adjectives-and-adverbs.html#adjective-infinitival-contrasts)
 
 ## Related constructions
 

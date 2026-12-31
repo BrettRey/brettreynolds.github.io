@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NP[fused relative] + be + PredComp:XP[value]], or reversed alignment
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/pseudo-cleft-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ The fused relative in *What I need is a long cool drink* defines what is to be i
 - *[What I need is a long cool drink.]*: The drink supplies the value of what I need.
 - *[A long cool drink is what I need.]*: Reversed alignment.
 - *[What you must do is apply for special leave.]*: Plain-form value. An infinitival with *to* is also possible here.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

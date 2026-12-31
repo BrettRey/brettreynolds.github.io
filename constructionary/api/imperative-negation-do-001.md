@@ -4,7 +4,7 @@
 - pattern: Do not/Don't + VP (imperative)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-negation-do-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -21,6 +21,10 @@ Uses *do*-support for negation in imperatives, even when an auxiliary could nega
 
 - (syntactic) Imperative clause with base-form VP.
 - (structural) Negation is expressed with *do*-support (*do not*/*don't*) in imperatives.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Clause[Subject:NPᵢ + VP[V + phrase[dependent genitiveᵢ + superlative]]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/subject-genitive-superlative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ In *worked our hardest*, *our* refers to the people doing the work and *hardest*
 - *Kate and I have [worked our hardest] to raise them that way.*: COCA example in CASA. *Our* is linked to the subject.
 - *They [worked at their hardest].*: Published comparison with the separate at-pattern, using the same verb.
 - *They [worked their hardest].*: Published illustration of the bare variant.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 9.3.1 Light uses of give, have, take, and do](https://brettreynolds.ca/english-in-detail/clause-patterns.html#light-verb-families)
 
 ## Related constructions
 

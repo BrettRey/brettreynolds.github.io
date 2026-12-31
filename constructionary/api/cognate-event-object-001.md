@@ -4,7 +4,7 @@
 - pattern: VP[Head:V[event] + Od:NP[event nominal cognate with V]]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/cognate-event-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ An otherwise intransitive verb such as *die* can occur with a cognate event noun
 
 - *He [died a long and agonising death].*: The NP supplies information about how he died.
 - *She [fought a heroic fight].*: The event nominal elaborates the fight.
+
+## Further reading
+
+- [Suggested connection · CG-2319 · How a cognate object can tell us how long an event lasted (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-2319/)
 
 ## Related constructions
 

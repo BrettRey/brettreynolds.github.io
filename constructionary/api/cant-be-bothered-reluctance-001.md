@@ -4,7 +4,7 @@
 - pattern: Negative *can/could* + *be bothered* + *to*-infinitival clause, gerund-participial clause or *with* phrase.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/cant-be-bothered-reluctance-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

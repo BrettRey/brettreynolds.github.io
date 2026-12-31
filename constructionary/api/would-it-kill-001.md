@@ -4,7 +4,7 @@
 - pattern: would + dummy it + kill + object NP + to-infinitival clause
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/would-it-kill-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ The object can name the addressee or another prospective actor. When it names th
 - *[Would it kill you to send me the revised schedule?] I’ve asked twice.*: Constructed illustration of reproach and an indirect request.
 - *[Would it kill someone to put in a escalator!]*: Published guestbook excerpt with a generic actor. The article and punctuation are as printed.
 - *[Would it kill you to express concern for public health and safety], when you invite them to a public meeting to comment?*: Published public-comment statement. The speaker criticizes what the officials have omitted.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

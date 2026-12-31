@@ -4,7 +4,7 @@
 - pattern: NP[Det:the + fused Modifier–Head:AdjP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/the-adjective-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ With *the very wealthy*, the default special interpretation is plural and human.
 
 - *[The very wealthy] are exempt.*: Constructed human-class reading with plural agreement.
 - *[The seemingly impossible] is now routine.*: Constructed abstract reading with singular agreement.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 2.4 When a verb requires a manner expression](https://brettreynolds.ca/english-in-detail/clause-patterns.html#when-a-verb-requires-a-manner-expression)
 
 ## Related constructions
 

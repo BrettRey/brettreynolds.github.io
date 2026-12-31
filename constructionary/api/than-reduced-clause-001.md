@@ -4,13 +4,17 @@
 - pattern: comparative governor + than + finite clause with constructionally unexpressed element
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/than-reduced-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Supplies a comparison standard through a subordinate clause with predictable reduction.
 
 - *It took longer [than we had expected it to take].*: Constructed illustration.
+
+## Further reading
+
+- [Suggested connection · CG-3163 · What remains of the clause after “than” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3163/)
 
 ## Related constructions
 

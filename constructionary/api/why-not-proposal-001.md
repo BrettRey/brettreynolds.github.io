@@ -4,13 +4,17 @@
 - pattern: why not + plain verbal predicate
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/why-not-proposal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Invites consideration of an action by asking for a reason against it.
 
 - *[Why not call again tomorrow?]*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 3.9 What an information question takes for granted](https://brettreynolds.ca/english-in-detail/clause-type.html#what-a-question-takes-for-granted)
 
 ## Related constructions
 

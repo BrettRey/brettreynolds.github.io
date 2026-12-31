@@ -4,7 +4,7 @@
 - pattern: VP[blame + Od:NP denoting outcome + PP[on + NP denoting attributed cause]] or VP[blame + Od:NP denoting attributed cause + PP[for + expression denoting outcome or conduct]]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/blame-alternation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

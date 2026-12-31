@@ -4,7 +4,7 @@
 - pattern: Host expressing a conventional activity + NP[the + N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/activity-weak-definite-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,11 @@ In *take the bus*, the transport activity can be understood without identifying 
 
 - *We [took the bus].*: Conventional transport use. The NP sits inside the bracketed activity frame.
 - *Lee [parked the bus].*: Constructed identifying control. The verb and activity are different, with the noun and article held fixed.
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 4.1 Determiner form and interpretation](https://brettreynolds.ca/english-in-detail/noun-phrases.html#definite-forms-and-their-interpretations)
+- [Suggested connection · CG-0023 · How to recognise an activity reading of a definite noun phrase (claim reviewed)](https://brettreynolds.ca/cgel-commentary/CG-0023/)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: Clause[preposed negative/restrictive dependent + finite Aux + Subject + VP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/negative-initial-inversion-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,11 @@ Uses auxiliary-first order within the nucleus after certain negative or restrict
 
 - *[Only after the meeting did I find out].*: Constructed illustration.
 - *[After the meeting I found out].*: Constructed comparison. The non-restrictive fronted adjunct does not trigger inversion.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
+- [English in Detail · Chapter 9 Negation and polarity · 1.3 Four tests for the polarity of the whole clause](https://brettreynolds.ca/english-in-detail/negation.html#polarity-tests)
 
 ## Related constructions
 

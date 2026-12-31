@@ -4,7 +4,7 @@
 - pattern: NP[relative expressionᵢ + ... linked gapᵢ ...]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/fused-relative-np-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -16,6 +16,10 @@ In *what she wrote*, the initial expression supplies both the nominal reference 
 - *[What books she has] are in the attic.*: The NP has plural agreement despite containing a finite clause.
 - *Nobody knows [who or what] caused it.*: Coordinated relative words sharing one gap. Constructed illustration.
 - *And Taylor thinks: If I really believe what I've been writing, don't I have a patriotic duty to do [whatever I can] to prevent this tragedy?*: The clause ends at *can*: the missing VP is ellipsis, so there is no gap linked to *whatever* after it. Open American National Corpus, Slate.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 6.2 Interrogative clauses as complements](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-clauses-as-complements)
 
 ## Related constructions
 

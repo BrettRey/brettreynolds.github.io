@@ -4,7 +4,7 @@
 - pattern: coordination[Clause₁ + (Coordinator) + Clause₂ with a medial gap between remnants]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/coordination-gapping-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -16,6 +16,10 @@ In *Kim lives in Perth, Pat in Melbourne*, the second clause is understood with 
 - *[Sam ordered tea and Lee coffee].*: Constructed example with two contrasting remnants in the second clause.
 - *They lived in a place where the nights were long and [the days short].*: Gapping inside a relative clause, with an AdjP remnant. Constructed illustration.
 - *There were two doctors on duty, and [occasionally three].*: Existential remnant: the second clause is understood with *there were*. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 15 Coordination and supplementation · 4.1 Gapped coordinates](https://brettreynolds.ca/english-in-detail/coordination-and-supplementation.html#gapped-coordinates)
 
 ## Related constructions
 

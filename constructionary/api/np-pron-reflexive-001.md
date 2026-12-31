@@ -4,7 +4,7 @@
 - pattern: NP[Pron.REFLᵢ] as direct object with local Subject:NPᵢ
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/np-pron-reflexive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ Interprets a direct-object personal pronoun as having the same referent as the s
 
 - *Sue defended [herself].*: The reflexive is co-referential with the subject Sue.
 - *The players congratulated [themselves].*: Constructed plural example with a matching local antecedent.
+
+## Further reading
+
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 3.3 Reflexives licensed by a noun or by a discourse perspective](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#reflexives-licensed-by-a-noun-or-by-a-discourse-perspective)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: utterance with contrasting focus A + let alone + corresponding focus B; shared material can follow both foci
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/let-alone-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

@@ -4,13 +4,17 @@
 - pattern: VP[be + going + to-infinitival]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/going-to-future-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents an event as prospective in light of an intention or present indications.
 
 - *[It’s going to freeze tonight].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.7.2 Prospective going to and related expressions](https://brettreynolds.ca/english-in-detail/verbs.html#prospective-verb-constructions)
 
 ## Related constructions
 

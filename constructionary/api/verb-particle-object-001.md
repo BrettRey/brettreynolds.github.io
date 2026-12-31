@@ -4,7 +4,7 @@
 - pattern: Head:V + Comp:PP[particle, Head:P[intransitive]] + Od:NP ↔ Head:V + Od:NP + Comp:PP[particle, Head:P[intransitive]]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/verb-particle-object-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -23,6 +23,10 @@ Particle is a syntactic use, not a lexical category. In the central case, the pa
 - (position) An ordinary non-pronominal Od generally permits Head–particle–Od and Head–Od–particle orders, but an unstressed personal-pronoun Od must immediately follow the verb: *take it off*, not **take off it*.
 - (syntactic) Particle + Od cannot normally be fronted, foregrounded in an *it*-cleft, or repeated as a coordinated phrase; these failures distinguish the sequence from a transitive PP.
 - (position) Heavy-NP postposing and lexical fossilisation can obscure the ordinary alternation, so no single placement test is necessary in every token.
+
+## Further reading
+
+- [Suggested connection · CG-1277 · Where “through” can go in “push the legislation through” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-1277/)
 
 ## Related constructions
 

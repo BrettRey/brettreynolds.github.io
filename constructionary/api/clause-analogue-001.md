@@ -4,7 +4,7 @@
 - pattern: Clause-like constituent[no Head:VP]; basic non-headed units or a headed expansion
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-analogue-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ This node houses non-headed units with clause-like content that are not Clauses.
 - (structural) Basic units may have non-headed Member structure; an expanded clause analogue can have a clause-analogue Head and an adjunct. The absence of a VP Head holds at both levels.
 - (semantic) Clause-like content is recovered from the licensed construction and context; the analysis does not posit an unpronounced verbal Head.
 - (syntactic) Membership is construction-specific: an arbitrary non-verbal fragment does not automatically instantiate this construction.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

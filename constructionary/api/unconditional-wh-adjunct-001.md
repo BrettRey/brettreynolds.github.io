@@ -4,7 +4,7 @@
 - pattern: adjunct[interrogative XP or wh-ever + finite clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/unconditional-wh-adjunct-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Makes the main claim hold across values for an open variable.
 
 - *[Whatever Jo suggests], we need a vote.*: Constructed illustration.
 - *[However much she practises], she still gets nervous.*: The gap is in modifier position: *she practises so much*. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.1 Interrogative expressions](https://brettreynolds.ca/english-in-detail/clause-type.html#interrogative-expressions)
 
 ## Related constructions
 

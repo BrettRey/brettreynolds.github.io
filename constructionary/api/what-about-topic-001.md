@@ -4,7 +4,7 @@
 - pattern: what about + NP or gerund-participial expression
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-about-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Introduces something for consideration, often as a related topic or proposed act
 
 - *[What about asking Lee first?]*: Constructed illustration of a proposal.
 - *A: Everything we need is packed. B: [What about the spare key?]*: Constructed dialogue. B flags an item that may have been overlooked.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.3 Left dislocation and complement preposing](https://brettreynolds.ca/english-in-detail/information-packaging.html#initial-np-with-a-pronoun-or-a-gap)
 
 ## Related constructions
 

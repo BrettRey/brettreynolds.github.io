@@ -4,7 +4,7 @@
 - pattern: interrogative XP with the remaining clause unexpressed
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-sluicing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,11 @@ Recovers a question with only the questioned part overt.
 
 - *Someone moved the keys, but I don’t know [who].*: Constructed illustration.
 - *She left early. It isn't clear [why].*: Bare *why* as the extraposed subject of *clear*. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 3.9 What an information question takes for granted](https://brettreynolds.ca/english-in-detail/clause-type.html#what-a-question-takes-for-granted)
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 5.3 Question fragments, recovered content, and comparison](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#question-fragments-recovered-content-and-comparison)
 
 ## Related constructions
 

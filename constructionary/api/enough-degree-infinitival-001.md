@@ -4,7 +4,7 @@
 - pattern: AdjP/AdvP[gradable head + enough + to-infinitival]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/enough-degree-infinitival-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Presents a degree as meeting the threshold for the specified outcome.
 
 - *The wall is [high enough to hide the bins].*: Constructed illustration.
 - *They wanted a shelf [low enough for a child to climb onto].*: Hollow infinitival with a *for*-subject: the gap after *onto* is linked to the noun *shelf*. Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 14 Non-finite constructions and non-clausal predication · 7.2 Indirect and construction-licensed complements](https://brettreynolds.ca/english-in-detail/non-finite-clauses.html#non-finite-degree-complements)
 
 ## Related constructions
 

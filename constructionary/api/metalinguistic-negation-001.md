@@ -4,13 +4,17 @@
 - pattern: negated expression followed or contextualized by correction of wording or scale
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/metalinguistic-negation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Rejects the wording, implication, or strength of a description as inadequate.
 
 - *It isn’t [warm]. It’s scorching.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 9 Negation and polarity · 3.5 Scalar strengthening and objections to wording](https://brettreynolds.ca/english-in-detail/negation.html#negation-and-wording)
 
 ## Related constructions
 

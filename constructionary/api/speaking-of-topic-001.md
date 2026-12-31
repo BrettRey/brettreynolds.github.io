@@ -4,7 +4,7 @@
 - pattern: Speaking of followed by a topic-denoting expression. A shorter use can recover the topic from a preceding turn.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/speaking-of-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The topic marker can frame a question whose grammatical subject is not the speak
 
 - *[Speaking of the deadline], has the venue confirmed?*: Constructed illustration.
 - *[Speaking quietly], Pat described the deadline.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.3 Left dislocation and complement preposing](https://brettreynolds.ca/english-in-detail/information-packaging.html#initial-np-with-a-pronoun-or-a-gap)
 
 ## Related constructions
 

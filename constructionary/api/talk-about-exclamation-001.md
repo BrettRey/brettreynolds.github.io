@@ -4,7 +4,7 @@
 - pattern: Independent talk about plus an expression giving an evaluation or description.
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/talk-about-exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,11 @@ The literal directive Talk about bad timing during the debrief asks for discussi
 
 - *The alarm went off during our sound check. [Talk about bad timing!]*: Constructed illustration.
 - *[Talk about bad timing] during the debrief.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
+- [Suggested connection · CG-6887 · Why “Talk about arrogance!” looks like a command (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-6887/)
 
 ## Related constructions
 

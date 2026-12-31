@@ -4,7 +4,7 @@
 - pattern: Clause[present-tense predicate + future-time anchoring]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/present-futurate-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Presents a future occurrence as scheduled or fixed by an arrangement.
 
 - *[The ferry leaves at dawn tomorrow].*: Constructed illustration.
 - *[The Sun sets at five tomorrow].*: Constructed comparison. A calculable future event with the simple present.
+
+## Further reading
+
+- [English in Detail · Chapter 3 Verbs, tense, aspect, mood, and modality · 3.7.1 A schedule, an arrangement, or a prediction](https://brettreynolds.ca/english-in-detail/verbs.html#the-futurate-and-prediction)
 
 ## Related constructions
 

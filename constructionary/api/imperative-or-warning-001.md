@@ -4,13 +4,17 @@
 - pattern: Clause[imperative] + or + declarative consequence
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/imperative-or-warning-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents the second state of affairs as what may happen if the directive is ignored.
 
 - *[Hold still or you’ll fall].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 4.10 Reporting a directive](https://brettreynolds.ca/english-in-detail/clause-type.html#reporting-a-directive)
 
 ## Related constructions
 

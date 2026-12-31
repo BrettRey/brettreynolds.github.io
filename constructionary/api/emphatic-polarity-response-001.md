@@ -4,7 +4,7 @@
 - pattern: hell + yeah | shit + no | fuck + {yeah, yes, no} | fucking + {yes, no} | hell fucking no
 - status: analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/emphatic-polarity-response-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -29,6 +29,10 @@ This is a family of related local patterns, not a claim that every emphatic form
 - (structural) Norrick explicitly reports one intonation unit and primary stress on *hell* for the SCoSE *hell yeah* example. This does not establish a uniform stress rule for the other combinations. Commas do not determine intonation, Discourse Act boundaries or internal bracketing.
 - (syntactic) Nominal answer expressions such as *a big fucking yes*/*no* are a separate environment. Their nominal packaging does not establish that bare response *yes*/*no* is nominal. Alternative questions such as *yes or fucking no*, *no idea*, *no* before a noun, and verbal *fucking* are also outside this entry.
 - (structural) The internal analysis of *hell fucking no* remains open: the string alone does not decide nested modification, multiple emphatic dependents or a stored larger formula.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
 
 ## Related constructions
 

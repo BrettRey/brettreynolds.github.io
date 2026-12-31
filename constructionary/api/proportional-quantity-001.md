@@ -4,7 +4,7 @@
 - pattern: NP[Det:DP[Head:D (cardinal) + Mod:PP[in or out of + Comp:DP (cardinal)]] + Head:Nom (plural)]
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/proportional-quantity-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

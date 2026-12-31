@@ -4,7 +4,7 @@
 - pattern: Clause: Interrogative:XP[non-subject] + (Subject:XP +) Head:VP / Subject:XP[interrogative] + Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-interrogative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -23,6 +23,10 @@ The interrogative phrase is based on *who*, *whom*, *whose*, *which*, *what*, *w
 - (syntactic) An interrogative Subject remains in basic Subject position; subordinate open interrogatives normally lack subject–auxiliary inversion.
 - (structural) A phrase-only reduction such as *Which one?* is not an instance of this headed construction; its clausal interpretation belongs under clause-analogue-001.
 - (pragmatic) A request for information is characteristic but not necessary; open interrogatives can be rhetorical or convey indirect directives and evaluations.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

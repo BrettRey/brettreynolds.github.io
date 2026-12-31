@@ -4,7 +4,7 @@
 - pattern: what of + NP as a standalone follow-up
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-of-topic-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The prior discussion supplies the question or concern to transfer to the new top
 
 - *We know the tenants can stay. [And what of the shopkeepers?]*: Constructed illustration.
 - *You’ve told me about costs. [What of the risks?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 2.3 Left dislocation and complement preposing](https://brettreynolds.ca/english-in-detail/information-packaging.html#initial-np-with-a-pronoun-or-a-gap)
 
 ## Related constructions
 

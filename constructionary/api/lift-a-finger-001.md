@@ -4,7 +4,7 @@
 - pattern: *Lift a finger* under negation or within the scope of a refusal, optionally with a to-infinitival naming the intended action.
 - status: provisional analysis; evidence level: unassessed; drafted with AI assistance, not yet reviewed by the editor
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/lift-a-finger-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 

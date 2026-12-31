@@ -4,7 +4,7 @@
 - pattern: NP[vocative]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/vocative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -27,6 +27,11 @@ Forms its own intonation phrase, typically with fall-rise or level contour; summ
 - (pragmatic) Requires addressee to be present (real or imagined)
 - (structural) Forms separate intonation phrase with fall-rise, level, or calling contour
 - (position) Can occur clause-initially, clause-medially, or clause-finally
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
+- [English in Detail · Chapter 5 Nouns and noun phrases · 7.5 Vocatives and their addressees](https://brettreynolds.ca/english-in-detail/noun-phrases.html#vocatives-and-their-addressees)
 
 ## Related constructions
 

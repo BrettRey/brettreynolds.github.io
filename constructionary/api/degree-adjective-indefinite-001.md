@@ -4,7 +4,7 @@
 - pattern: [Deg + Adj + (of) + a(n) + N]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/degree-adjective-indefinite-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -28,6 +28,11 @@ A degree-marked adjective phrase, including certain comparatives, precedes the i
 - (syntactic) Article must be indefinite *a(n)*; definite *the* is ungrammatical
 - (syntactic) "*How*" variant can be interrogative, fronting to clause-initial position
 - (pragmatic) Acceptability and register depend on the degree phrase and the availability of the intervening *of* variant.
+
+## Further reading
+
+- [English in Detail · Chapter 6 Adjectives and adverbs · 3.4 Degree before the indefinite article](https://brettreynolds.ca/english-in-detail/adjectives-and-adverbs.html#degree-and-attribute-order)
+- [English in Detail · Chapter 10 Clause types and their uses · 2.7 Asking for a description with what … like](https://brettreynolds.ca/english-in-detail/clause-type.html#asking-for-a-description)
 
 ## Related constructions
 

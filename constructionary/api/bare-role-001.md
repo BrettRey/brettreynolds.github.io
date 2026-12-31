@@ -4,7 +4,7 @@
 - pattern: NP[Det:absent + Nom[Head:singular count role noun]], in a licensed role slot
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/bare-role-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -43,6 +43,11 @@ A following relational dependent can specify whom the role is held in relation t
 - (syntactic) A bare role NP can describe the subject or object. It does not ordinarily occupy the subject or object position as a referential expression for the roleholder.
 - (semantic) The choice of noun and context must support a role reading. Predicative function alone does not license removal of the article from become a miser or become a teacher.
 - (semantic) The role can have multiple holders. A counterpart with an overt determiner can also ascribe a role, as in *became a co-captain* or *remained our captain*. With *be*, a counterpart with *the* can additionally identify the contextually relevant incumbent.
+
+## Further reading
+
+- [English in Detail · Chapter 4 Valency and complementation in the clause · 4.6 Source notes for §§3–4](https://brettreynolds.ca/english-in-detail/clause-patterns.html#source-notes-for-34)
+- [Suggested connection · CG-5129 · Using an office title as the subject without an article (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-5129/)
 
 ## Related constructions
 

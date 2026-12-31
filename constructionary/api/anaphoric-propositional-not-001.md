@@ -4,13 +4,17 @@
 - pattern: licensed predicate + not
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/anaphoric-propositional-not-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Picks up the negative counterpart of a prior proposition.
 
 - *“Is the screen broken?” “I [hope not].”*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 17 Deixis, anaphora, and reference · 5.4 Propositional so and not](https://brettreynolds.ca/english-in-detail/deixis-and-anaphora.html#propositional-so-and-not)
 
 ## Related constructions
 

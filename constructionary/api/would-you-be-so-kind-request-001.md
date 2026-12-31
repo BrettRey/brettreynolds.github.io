@@ -4,7 +4,7 @@
 - pattern: would you be so kind as + to-infinitival naming the requested action
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/would-you-be-so-kind-request-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The action appears in the infinitival. The formula can be deferential or sound p
 
 - *[Would you be so kind as to close the window?]*: Constructed illustration.
 - *[Would you be so kind as to pass those papers down the table?]*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
 
 ## Related constructions
 

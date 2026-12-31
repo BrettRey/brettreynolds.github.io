@@ -4,7 +4,7 @@
 - pattern: Clause[Subject + finite auxiliary + unexpressed complement]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/auxiliary-vp-ellipsis-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,11 @@ Recovers a predicate from the preceding discourse while pronouncing the auxiliar
 
 - *Nora could repair it, and [Kai could too].*: Constructed illustration.
 - *Nora repaired it, but [Kai didn’t].*: Constructed comparison. The antecedent is positive and has a lexical preterite. The ellipsis host supplies negative *do*.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
+- [Suggested connection · CG-3918 · Why “become” behaves differently from an auxiliary (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3918/)
 
 ## Related constructions
 

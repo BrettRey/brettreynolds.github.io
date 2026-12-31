@@ -4,13 +4,17 @@
 - pattern: selected verb stems with present, preterite and participial vowel alternants
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/irregular-ablaut-verb-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Distinguishes verbal inflectional forms through lexicalized changes in the stem vowel.
 
 - *Jo [sang] yesterday and has [sung] twice today.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 18 Inflection, clitics, and weak forms · 4.1 Irregular verb paradigms](https://brettreynolds.ca/english-in-detail/inflection.html#irregular-groups)
 
 ## Related constructions
 

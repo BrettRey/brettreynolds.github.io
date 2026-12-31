@@ -4,13 +4,17 @@
 - pattern: N[verb base + derivational -ing] with nominal dependents
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/deverbal-ing-nominal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Names an activity, result, or product using nominal syntax.
 
 - *[The careful sorting of the files] took hours.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 19 Lexical word formation · 2.3 Noun compounds with an internal argument](https://brettreynolds.ca/english-in-detail/word-formation.html#noun-compounds-with-an-internal-argument)
 
 ## Related constructions
 

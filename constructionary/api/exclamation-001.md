@@ -4,7 +4,7 @@
 - pattern: Utterance with exclamatory prosody and heightened-stance force
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/exclamation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -21,6 +21,10 @@ Terminology: exclamative is the clause type (syntactic), exclamatory the propert
 
 - (pragmatic) Not at-issue; the force resists direct denial (*That's false* cannot target the exclamatory stance).
 - (structural) Exclamatory prosody is non-reducible; deaccenting removes membership.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

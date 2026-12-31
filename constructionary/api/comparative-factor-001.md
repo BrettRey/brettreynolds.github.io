@@ -4,13 +4,17 @@
 - pattern: multiplier + as + gradable expression + as-phrase
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/comparative-factor-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Expresses a ratio between quantities on a scale.
 
 - *This cabinet is [twice as deep as that one].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 13 Comparative constructions · 1.4 Difference, ratio, and the quantity being compared](https://brettreynolds.ca/english-in-detail/comparative-constructions.html#comparison-measures)
 
 ## Related constructions
 

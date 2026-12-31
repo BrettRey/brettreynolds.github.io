@@ -4,7 +4,7 @@
 - pattern: NP[Determiner + Nominal based on a proper name, optionally plural or modified]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/proper-name-secondary-use-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -29,6 +29,10 @@ Selects a manifestation, product, or copy associated with the named entity.
 *The Paris of her youth* identifies a period or version of Paris. *A Rembrandt* can refer to a painting. *Some Beethoven* can refer to music. A copy of a publication can be described by the title with a possessive determiner.
 
 - *They bought [a Rembrandt].*: Constructed example with count syntax and an artwork interpretation.
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 7.6 Introducing a person by name or by description](https://brettreynolds.ca/english-in-detail/noun-phrases.html#reference-across-a-report)
 
 ## Related constructions
 

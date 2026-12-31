@@ -4,7 +4,7 @@
 - pattern: independent NP[what + a/an + singular count Nom] or NP[what + plural or non-count Nom]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-np-exclamative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,11 @@ Expresses an affective evaluation through an apt nominal description.
 - *[What a mess!]*: Constructed illustration.
 - *[What beautiful flowers!]*: Plural count nominal.
 - *[What lovely weather!]*: Non-count nominal.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
+- [Suggested connection · CG-5849 · Exclaiming about quantities with “what” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-5849/)
 
 ## Related constructions
 

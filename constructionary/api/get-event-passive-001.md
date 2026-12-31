@@ -4,13 +4,17 @@
 - pattern: Clause[affected Subject + get + verbal past participle]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/get-event-passive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents the subject as undergoing a passive event, often with subject relevance or affectedness.
 
 - *Jo [got promoted] last week.*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 16 Information packaging · 3.4 A participial verb or an adjective?](https://brettreynolds.ca/english-in-detail/information-packaging.html#participial-verbs-and-adjectives)
 
 ## Related constructions
 

@@ -4,7 +4,7 @@
 - pattern: what + progressive be + subject + waiting for, in a context with a salient next action
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/what-are-you-waiting-for-urge-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -14,6 +14,10 @@ The action can be evident from the previous turn. With a first-person plural sub
 
 - *The doors are open. [What are we waiting for?]*: Constructed illustration.
 - *A: I’m waiting by the lift. B: [What are you waiting for?] A: The courier.*: Constructed comparison.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.2 Replies, requests, and proposals](https://brettreynolds.ca/english-in-detail/clause-type.html#replies-requests-and-proposals)
 
 ## Related constructions
 

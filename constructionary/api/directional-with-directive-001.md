@@ -4,7 +4,7 @@
 - pattern: standalone directional PP + with-PP[with + NP]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/directional-with-directive-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -26,6 +26,10 @@ Presents a change, action, or stance concerning the referent of the *with*-NP, a
 - (syntactic) The independent construction has no overt VP. Its directive use does not by itself make it an imperative clause. Quotation can report the utterance; that differs from embedding the expression as an ordinary subordinate clause.
 - (semantic) The first PP contributes a direction or a conventional extension appropriate to the situation. The frame does not license an arbitrary verb-particle idiom: the intended reading of *up with your lunch* as 'throw up your lunch' is not licensed.
 - (pragmatic) The action, target and force depend on the first PP, the NP and context. Support and opposition slogans need not describe actual spatial motion.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 4.10 Reporting a directive](https://brettreynolds.ca/english-in-detail/clause-type.html#reporting-a-directive)
 
 ## Related constructions
 

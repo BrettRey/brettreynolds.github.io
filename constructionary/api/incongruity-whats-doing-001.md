@@ -4,7 +4,7 @@
 - pattern: interrogative[what + be + Subject + doing + expression predicated of the Subject]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/incongruity-whats-doing-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -12,6 +12,10 @@ Asks for an explanation of a state, presence or action presented as anomalous.
 
 - *[What’s that ladder doing in the hall?]*: Constructed illustration.
 - *[What are you doing naked?]*: Kay and Fillmore’s example (31h). The adjective phrase *naked* functions as a predicative complement describing the subject *you*. On the incongruity reading, the speaker asks why you are naked.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 3.9 What an information question takes for granted](https://brettreynolds.ca/english-in-detail/clause-type.html#what-a-question-takes-for-granted)
 
 ## Related constructions
 

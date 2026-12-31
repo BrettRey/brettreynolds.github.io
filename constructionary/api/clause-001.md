@@ -4,7 +4,7 @@
 - pattern: (Subject +) Head:VP
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ Clause is defined here without exception as a headed Phrase. Its immediate Head 
 - (syntactic) The Subject is optional in the general Clause pattern and, when present, is a dependent of Clause rather than VP.
 - (structural) Clause-level markers, prenuclear material, and supplements do not replace the VP as Head.
 - (structural) A coordination of Clauses is a non-headed coordination, not itself a Clause.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

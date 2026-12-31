@@ -4,7 +4,7 @@
 - pattern: interrogative[what + be + the good of + NP or gerund-participial clause]
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/whats-good-of-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ A thing or an activity can be evaluated. The question can receive an informative
 - *The deadline has passed and the form can’t be changed. [What’s the good of appealing now?]*: Constructed illustration with a futility inference.
 - *[What's the good of crying?]*: Published literary dialogue with an activity filler.
 - *and [what was the good of new coats] unless you could give parties?*: Excerpt of published narrative with a nominal filler and past-tense *was*.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

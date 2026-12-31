@@ -4,7 +4,7 @@
 - pattern: who/whom/whose/what/which/where/when/why/how (interrogative packaging)
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/interrogative-word-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -22,6 +22,10 @@ On the pro-form gender analysis, *who* requires a person. Choosing independent *
 ## Constraints
 
 - (syntactic) The interrogative property percolates from the indeterminate to its phrase and clause. Non-subject phrases are normally fronted and trigger subject–auxiliary inversion in main clauses; subjects are not fronted, subordinate clauses normally do not invert, and echoes may leave the phrase in situ.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

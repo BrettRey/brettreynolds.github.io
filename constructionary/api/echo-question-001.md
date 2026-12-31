@@ -4,7 +4,7 @@
 - pattern: Question[echo] applied to Host:Clause[clause type preserved] / Non-headed clausal-semantics construction + echo prosody (+ variable phrase in situ)
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/echo-question-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -30,6 +30,10 @@ Variable echoes normally retain the word order and clause type of the stimulus r
 - (pragmatic) Requires a recoverable linguistic stimulus whose wording or interpretation is being repeated or clarified.
 - (syntactic) The echo overlay does not determine syntactic category: an underlying declarative, closed-interrogative, imperative, or other headed Clause retains its defining syntax, and a licensed non-headed host does not become a Clause.
 - (structural) Variable echoes may leave the questioned phrase in the position corresponding to the stimulus and may reduce other recoverable material.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

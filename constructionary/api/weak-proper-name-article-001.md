@@ -4,13 +4,17 @@
 - pattern: NP[lexically conventional article + name expression]
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/weak-proper-name-article-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Realizes a conventional proper name that uses an article in ordinary argument position.
 
 - *They crossed [the Thames].*: Constructed illustration.
+
+## Further reading
+
+- [Suggested connection · CG-7935 · When river names appear without “the” (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-7935/)
 
 ## Related constructions
 

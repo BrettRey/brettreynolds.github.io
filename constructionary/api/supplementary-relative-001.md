@@ -4,13 +4,17 @@
 - pattern: anchor + supplementary wh-relative clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/supplementary-relative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Adds a separate predication about a referent or a larger anchor.
 
 - *Jo visited Bath, [which she had never seen before].*: Constructed illustration.
+
+## Further reading
+
+- [Suggested connection · CG-3088 · When a supplementary relative makes the main point (claim unreviewed)](https://brettreynolds.ca/cgel-commentary/CG-3088/)
 
 ## Related constructions
 

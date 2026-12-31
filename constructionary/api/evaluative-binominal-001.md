@@ -4,7 +4,7 @@
 - pattern: NP[... Nom₁ of NP₂], with Nom₁ predicated of the referent of NP₂
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/evaluative-binominal-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -15,6 +15,10 @@ Evaluates the person or thing introduced by the second nominal.
 - *[her stupid nitwit of a husband]*: The husband is the target of the evaluation.
 - *[wobbly jellies of men]*: BNC example with a bare plural oblique.
 - *[that destroyer of education of a minister]*: Published judgment. Education is what the minister destroys.
+
+## Further reading
+
+- [English in Detail · Chapter 14 Non-finite constructions and non-clausal predication · 9.7 Predication inside noun phrases](https://brettreynolds.ca/english-in-detail/non-finite-clauses.html#predication-inside-a-noun-phrase)
 
 ## Related constructions
 

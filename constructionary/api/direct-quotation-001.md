@@ -4,13 +4,17 @@
 - pattern: quotation + reporting predicate or reporting predicate + quotation
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/direct-quotation-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents words as directly voiced or displayed against a reporting frame.
 
 - *[“I’ll call tomorrow,” Jo said].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 20 Punctuation and written structure · 4.2 Voices, alterations, and nested quotations](https://brettreynolds.ca/english-in-detail/punctuation.html#voices-alterations-and-nested-quotations)
 
 ## Related constructions
 

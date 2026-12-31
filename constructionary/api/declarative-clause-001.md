@@ -4,7 +4,7 @@
 - pattern: Clause: (Subject:XP +) Head:VP[declarative]
 - status: provisional analysis; evidence level: stable
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/declarative-clause-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -20,6 +20,10 @@ Declarative is a category of syntactic form, not a statement-force category. Bas
 
 - (syntactic) The construction is a Clause headed by VP, with an optional Subject; declarative is the default type and lacks the specialized type-marking properties of closed interrogatives, open interrogatives, exclamatives, and imperatives.
 - (pragmatic) Statement is the characteristic use, not a necessary condition: declarative syntax is compatible with indirect questions and directives and with performative forces such as promising.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 8.3 Exclamations and challenges](https://brettreynolds.ca/english-in-detail/clause-type.html#exclamations-and-challenges)
 
 ## Related constructions
 

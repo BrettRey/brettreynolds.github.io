@@ -4,7 +4,7 @@
 - pattern: Any linguistic form that functions to uniquely identify
 - status: provisional analysis; evidence level: unassessed
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/proper-name-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
@@ -47,6 +47,10 @@ Certain name elements (*Inc.*, *Ltd.*, *Co.*, etc.) have legal force, indicating
 
 - *Apple Inc.*: Corporate designation indicating incorporation
 - *Johnson & Johnson Limited Partnership*: Multiple status indicators
+
+## Further reading
+
+- [English in Detail · Chapter 5 Nouns and noun phrases · 7.6 Introducing a person by name or by description](https://brettreynolds.ca/english-in-detail/noun-phrases.html#reference-across-a-report)
 
 ## Related constructions
 

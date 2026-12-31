@@ -4,13 +4,17 @@
 - pattern: imperative let + non-inclusive NP + plain-form non-finite clause
 - status: provisional analysis; evidence level: unassessed; early sketch (one example, evidence not yet written up)
 - linguist edition: https://brettreynolds.ca/constructionary/linguist/open-let-imperative-001/
-- licence: CC BY 4.0; snapshot 2026-12-31 (3fb87c8)
+- licence: CC BY 4.0; snapshot 2026-12-31 (cdb7356)
 
 ## Meaning 1
 
 Presents a wish, stipulation, or instruction involving the referent of the post-*let* NP.
 
 - *[Let everyone draw a ticket].*: Constructed illustration.
+
+## Further reading
+
+- [English in Detail · Chapter 10 Clause types and their uses · 4.10 Reporting a directive](https://brettreynolds.ca/english-in-detail/clause-type.html#reporting-a-directive)
 
 ## Related constructions
 

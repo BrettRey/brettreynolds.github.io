@@ -3,8 +3,8 @@
   "author": "Brett Reynolds",
   "url": "https://brettreynolds.ca/cgel-commentary/",
   "snapshot": {
-    "date": "2026-12-30",
-    "commit": "c623a9e7",
+    "date": "2027-01-01",
+    "commit": "bfb9b9b",
     "dirty_data": false
   },
   "reference": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP (corrected printing used for the audit)",
@@ -3659,7 +3659,7 @@
     },
     {
       "id": "CG-0086",
-      "topic": "Genitive subjects after <i>without</i>",
+      "topic": "Genitive subjects after <i>with</i> and <i>without</i>",
       "assessment": "Correction",
       "reviewed": false,
       "cgel": {
@@ -3668,14 +3668,14 @@
         "page": 461
       },
       "claim": "In the clausal complement of <i>with</i> or <i>without</i>, a gerund-participial cannot take a genitive subject.",
-      "evidence_summary": "CGEL itself treats <i>without</i> as part of the construction (n. 61; [23id]). Edited prose: Owens (2012) <i>without my having communicated</i>; Thomasson (2015) <i>without their being governed by the standard rules of use</i>; Mill <i>without our being aware of it</i>.",
-      "finding": "Genitive subjects occur after <i>without</i>. The restriction may hold for absolute <i>with</i>, as in [16i] <i>with me staying on its tail</i>. P. 463 makes the matching claim about [23id], <i>without you or I knowing anything about it</i>: a single pronoun there would have to be accusative. A genitive is possible there too, as in <i>without our knowing anything about it</i>.",
-      "semantic_inference": false,
+      "evidence_summary": "The examples from Owens, Thomasson and Mill have a genitive after <i>without</i>. Compare <i>our having</i> and <i>his being</i> in adjuncts introduced by <i>with</i>.",
+      "finding": "After <i>without</i>, the genitive is well attested. Page 463 [23id] has <i>without you or I knowing anything about it</i>. CGEL says that replacing the coordination with a single pronoun would require <i>us</i>. Another possibility is <i>our</i>. Genitives also occur with <i>with</i> in adjuncts giving a reason or a background circumstance. In <i>With our having such good fishing</i>, <i>having</i> takes a direct object. Whether the same choice is available for an accompanying circumstance like [16i] remains open.",
+      "semantic_inference": true,
       "condition": "Distributional restriction",
       "internal_tension": false,
-      "related": "461 [16] and n. 61. 463 [23id]. 1267",
-      "proposed_wording": "In the absolute construction with <i>with</i>, a gerund-participial cannot take a genitive subject. After <i>without</i> a genitive subject is possible. On p. 463, say that a single pronoun in place of the coordination in [23id] can be accusative or genitive.",
-      "inference": "Does <i>without</i> exclude a genitive subject in its gerund-participial complement?",
+      "related": "p. 461 [16] and n. 61, p. 463 [23id], p. 1267 [1iii].",
+      "proposed_wording": "Give the accusative as the ordinary case. Allow for genitive subjects after <i>without</i> and in reason-giving adjuncts introduced by <i>with</i>. On p. 463 note that both <i>us</i> and <i>our</i> can replace <i>you or I</i> in [23id].",
+      "inference": "Does the case restriction apply alike to a clause giving a reason and one describing an accompanying circumstance?",
       "family": "Genitives, nominal arguments and subjecthood",
       "evidence": [
         {
@@ -3721,9 +3721,9 @@
           "role": "Constructed control",
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
-          "locator": "p. 463 [23id]",
+          "locator": "Proposed substitution in p. 463 [23id]",
           "example": "<i>He had intended to leave at dawn, without our knowing anything about it.</i>",
-          "establishes": "A genitive single pronoun is available in the [23id] position, so the accusative isn't required.",
+          "establishes": "This replaces printed <i>you or I</i> with <i>our</i>. CGEL gives <i>us</i> as the replacement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -3734,6 +3734,22 @@
           "example": "<i>without your having to get wet</i>",
           "establishes": "A gerund-participial clause after <i>without</i> can have a genitive personal pronoun as subject.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Maine Fly Fish, Fishing Reports, 12 September 2015",
+          "url": "https://forums.maineflyfish.com/blogs/blog/9-fishing-reports/",
+          "locator": "Great Miramichi Fall Salmon Run expected, opening sentence",
+          "example": "<i>With our having such good fishing in the first week of September</i>",
+          "establishes": "The initial adjunct sets the background for the following week’s report. The verb <i>having</i> takes <i>such good fishing</i> as its object."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, Baby edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text KB7, sentence 14961",
+          "example": "<i>with his being tied up with a pension</i>",
+          "establishes": "The transcript gives a genitive in an adjunct offering an explanation. A transcription alone leaves some uncertainty about the pronoun."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-0086/"
@@ -4612,7 +4628,7 @@
     },
     {
       "id": "CG-0110",
-      "topic": "<i>At dark</i> as a time of day",
+      "topic": "<i>At dark</i> and <i>at daytime</i> as expressions of time",
       "assessment": "Correction",
       "reviewed": false,
       "cgel": {
@@ -4622,13 +4638,13 @@
       },
       "claim": "Bare NPs for times of day follow <i>at</i>, <i>by</i>, <i>before</i>, <i>until</i> and <i>after</i>, but <i>morning</i>, <i>daytime</i>, <i>evening</i> and <i>dark</i> take <i>in</i> + <i>the</i> instead of <i>at</i>.",
       "evidence_summary": "OED quotations with <i>at dark</i> for nightfall: <i>returned at dark with only five men</i> (D. Haig, diary, 1915); <i>We reached Biela at dark</i> (<i>Daily News</i>, 1877); <i>At dark John Henry came to the back door</i> (C. McCullers, <i>The Member of the Wedding</i>, 1946); <i>at daybreak or at dark</i> (<i>Hunting Annual</i>, 1980).",
-      "finding": "<i>Dark</i> patterns with <i>night</i> and <i>dawn</i> in taking bare <i>at</i>. <i>In the dark</i> is a locative or state expression rather than a time of day. The claim holds for <i>morning</i>, <i>daytime</i> and <i>evening</i>.",
+      "finding": "<i>At dark</i> occurs in the sense “at nightfall”. <i>In the daytime</i> is the ordinary expression, though bare <i>at daytime</i> also occurs. In one spoken example it is paired with <i>at night</i>.",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
       "related": "410 [20v]",
-      "proposed_wording": "note, however, that <i>morning</i>, <i>daytime</i> and <i>evening</i> take <i>in</i> + <i>the</i> instead of <i>at</i>: <i>in the</i> / ∗<i>at morning</i>",
-      "inference": "Does <i>dark</i>, as a time of day, take <i>in the</i> rather than <i>at</i>?",
+      "proposed_wording": "Remove <i>dark</i> from the list. Say that <i>morning</i>, <i>daytime</i> and <i>evening</i> normally take <i>in</i> + <i>the</i>. Mention the occasional use of <i>at daytime</i> in a contrast such as <i>at night and not at day time</i>.",
+      "inference": "Which of the listed times of day occur after <i>at</i> without a determiner?",
       "family": "Definiteness, reference and names",
       "evidence": [
         {
@@ -4639,6 +4655,14 @@
           "example": "1877 <i>We reached Biela at dark</i> (<i>Daily News</i>, under <i>earth-coloured</i>, adj.). 1915 <i>returned at dark</i> (Haig, under <i>dark</i>, n.). 1946 <i>At dark John Henry came to the back door</i> (McCullers, under <i>weekend</i>, n.). 1980 <i>at daybreak or at dark</i> (<i>Hunting Ann.</i>, under <i>owling</i>, n.).",
           "establishes": "<i>At dark</i> for nightfall in edited British and American prose across a century.",
           "locator": "Quotation search, 9 results, 4 relevant. Accessed 19 November 2026."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text JAA, sentence 74, with 75 for context",
+          "example": "<i>at night and not at day time</i>",
+          "establishes": "The speaker contrasts night and day in an astronomy lesson and then uses <i>during the day time</i> in the same turn. The transcription has two words in both places."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-0110/"
@@ -13627,7 +13651,7 @@
     },
     {
       "id": "CG-0367",
-      "topic": "Human <i>all that</i> with a subject gap in two Bible translations",
+      "topic": "Human <i>all that</i> with a subject gap in tributes and acknowledgements",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -13636,8 +13660,8 @@
         "page": 1053
       },
       "claim": "CGEL says <i>who</i> is required when pronominal <i>all</i> applies to people, and stars <i>*all that heard her speak</i>.",
-      "finding": "The King James Bible and Montgomery's 1924 translation both have human <i>all</i> with a <i>that</i> relative at Luke 2:47, in wording close to the starred example. That shows the construction in the English of Bible translation up to 1924. It doesn't show present-day use, which is what CGEL sets out to describe (pp. 2–3). Within CGEL, the star can be compared with p. 1054, where <i>the boy that threw the dart</i> is called “certainly fully grammatical”. A personal antecedent with a subject gap doesn't rule out <i>that</i> in general.",
-      "proposed_wording": "Keep <i>who</i> as the form for present-day English, and note that human <i>all that</i> with a subject gap occurs in older Bible translations.",
+      "finding": "Human <i>all</i> with a <i>that</i> relative and a subject gap survives in modern tributes and acknowledgements, as in <i>by all that knew him</i> and <i>to all that participated</i>. The whole NP is complement of a preposition in these examples.",
+      "proposed_wording": "Give <i>all who</i> as the usual form for people. Mention present-day <i>all that</i> in these settings and leave open the acceptability of <i>All that heard her speak were deeply impressed by her sincerity</i> with the whole NP as subject.",
       "related": "p. 1053 [63ii]; pp. 2–3; p. 1054 (h)",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -13656,14 +13680,32 @@
           "source": "King James Bible",
           "url": "https://www.ccel.org/ccel/b/bible/kjv/cache/kjv.pdf#page=2349",
           "locator": "Luke 2:47",
-          "example": "<i>all that heard him</i>"
+          "example": "<i>all that heard him</i>",
+          "establishes": "Here the entire NP functions as subject. The relative also has a subject gap."
         },
         {
           "role": "Attestation",
           "source": "Helen Barrett Montgomery, Centenary Translation",
           "url": "https://scripture.dbs.org/pdfs/English-1924-Centenary-Translation-Montgomery-of-New-Testamanet.pdf#page=82",
           "locator": "Luke 2:47",
-          "example": "<i>All that heard him</i>"
+          "example": "<i>All that heard him</i>",
+          "establishes": "This 1924 translation provides a later example of the same wording."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, written, annual fund letter",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "written_1/letters/icic/526C-L275.txt, lines 15–16",
+          "example": "<i>to all that participated</i>",
+          "establishes": "The writer thanks people for participating. The gap is subject of <i>participated</i> and the whole NP is complement of <i>to</i>."
+        },
+        {
+          "role": "Attestation",
+          "source": "UK Ministry of Defence, “Private Craig O’Donnell killed in Afghanistan”, 5 September 2006",
+          "url": "https://www.gov.uk/government/fatalities/private-craig-odonnell-killed-in-afghanistan",
+          "locator": "Statement by the family, fourth paragraph",
+          "example": "<i>He will be remembered by all that knew him forever.</i>",
+          "establishes": "The relative has an overt object <i>him</i> and a subject gap. The entire NP is complement of <i>by</i>."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-0367/"
@@ -29750,7 +29792,7 @@
     },
     {
       "id": "CG-0921",
-      "topic": "But and correlative both … and allow only two coordinates",
+      "topic": "The number of coordinates with <i>but</i> and correlative <i>both</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -29759,9 +29801,9 @@
         "page": 66
       },
       "claim": "CGEL gives as a distinctive property of coordination that there is no grammatical limit to the number of coordinates that may combine in a single construction.",
-      "finding": "The statement covers coordination in general, and <i>but</i> is one of the three coordinators the section has just named and illustrated, in [1i]. Ch. 15 says that <i>but</i> lacks this property (p. 1293) and, unlike <i>and</i>, is restricted to binary coordination (p. 1312), and that <i>both</i> occurs only in constructions with just two coordinates (p. 1305). So the grammar does set a limit in these two cases.",
-      "proposed_wording": "Say that coordinations marked by <i>and</i> or <i>or</i> have no grammatical limit on the number of coordinates, and that <i>but</i> and correlative <i>both</i> are restricted to two, with a cross-reference to pp. 1293, 1305 and 1312.",
-      "related": "p. 66 §15 [1i] and last paragraph on coordination; pp. 1293, 1305 and 1312",
+      "finding": "The generalisation holds for <i>and</i> and <i>or</i>. Yet [1i] illustrates <i>but</i>, which Chapter 15 restricts to two coordinates (pp. 1293, 1312). Correlative <i>both</i> normally goes with two as well. Page 1305 makes that a requirement, though some writers use <i>both</i> with a longer list. Compare the three nouns in <i>both region, varietal, and vintage</i>. The number of coordinates here is a separate issue from the size of the set in an NP such as <i>both players</i>, where <i>both</i> functions as determiner.",
+      "proposed_wording": "Say that <i>and</i> and <i>or</i> impose no grammatical limit on the number of coordinates, whereas <i>but</i> is restricted to two. Correlative <i>both</i> normally introduces two coordinates, though it also occurs with longer lists.",
+      "related": "p. 66 §15 [1i] and last paragraph on coordination, pp. 1293, 1305 [39] and 1312 [57]. See also CG-2244 on p. 361.",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": true,
@@ -29793,6 +29835,22 @@
           "example": "<i>*I both locked the doors and set the alarm and informed the police.</i>",
           "establishes": "CGEL itself limits correlative <i>both</i> to two coordinates.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Universal Dependencies, English Web Treebank",
+          "url": "https://universaldependencies.org/treebanks/en_ewt/",
+          "locator": "reviews-292997-0005, en_ewt-ud-train",
+          "example": "<i>both region, varietal, and vintage</i>",
+          "establishes": "Three parallel nouns follow <i>both</i> in a review. A written list alone leaves room for internal grouping."
+        },
+        {
+          "role": "Reference",
+          "source": "Gertrude Block, 2007, 'Language for Lawyers', The Federal Lawyer (May 2007)",
+          "url": "https://www.fedbar.org/wp-content/uploads/2007/05/language-may07-pdf-1.pdf",
+          "locator": "p. 51",
+          "example": "<i>I keep seeing it used with three or more, by newspaper journalists and on television.</i>",
+          "establishes": "The column quotes a reader’s example with three NPs, <i>Both the city, the county, and the state of Florida apply luxury taxes</i>, and objects to this use."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-0921/"
@@ -48180,7 +48238,7 @@
     },
     {
       "id": "CG-1552",
-      "topic": "<i>Every other day</i> and <i>every two or three days</i> show a separate difference from <i>each</i>",
+      "topic": "Intervals with <i>every</i> and <i>each</i>",
       "assessment": "Argument gap",
       "reviewed": false,
       "cgel": {
@@ -48189,8 +48247,8 @@
         "page": 378
       },
       "claim": "Under the heading that <i>each</i>, unlike <i>every</i>, normally involves an identifiable set, CGEL says that this requirement is less evident in time expressions, but that <i>every</i> occurs more freely there. Its evidence is <i>∗each other day</i> against <i>every other day</i>, and <i>∗each two or three days</i> against <i>every two or three days</i>.",
-      "finding": "These examples don't bear on identifiable sets. <i>Every other day</i> and <i>every two or three days</i> give the interval between occasions, a use that <i>each</i> lacks. With plain <i>day</i>, where no interval is given, CGEL itself accepts <i>each day</i>. Nor is a numeral what rules out <i>each</i>: page 354 has <i>Each fifty bars was a new challenge</i>, where <i>each</i> ranges over stretches of music.",
-      "proposed_wording": "List this as a separate difference: <i>every</i>, but not <i>each</i>, is used to give an interval, as in <i>every other day</i> and <i>every two or three days</i>.",
+      "finding": "The contrast with <i>every</i> is clearest when we specify the interval between occasions. CGEL accepts <i>each day</i> but stars <i>each other day</i> and <i>each two or three days</i>. For a fixed interval, however, <i>each</i> can precede a numeral and a unit. In one report the spacing of injections was increased to <i>each seven days</i>. Compare <i>Each fifty bars was a new challenge</i> (p. 354), where <i>each</i> distributes over stretches of music. Neither the numeral nor the identifiability of a set accounts for the whole contrast.",
+      "proposed_wording": "Discuss intervals separately. The usual choice is <i>every</i>, as in <i>every other day</i> and <i>every two or three days</i>. Forms such as <i>each seven days</i> also occur for fixed intervals. This leaves the judgements on the two starred expressions intact.",
       "related": "p. 378 §7.4(a) [20iii] and discussion; p. 354 [73ii]; p. 715 [9ii]",
       "semantic_inference": true,
       "condition": "Diagnostic only",
@@ -48214,6 +48272,14 @@
           "example": "<i>Each fifty bars was a new challenge.</i>",
           "establishes": "CGEL accepts <i>each</i> with a numeral when it isn't giving an interval.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, written, biomedical research",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "written_2/technical/biomed/1475-2867-2-10.txt",
+          "example": "<i>spacing of injections was increased to each seven days</i>",
+          "establishes": "The measure gives the interval between successive events. The same article also uses <i>each 4 days</i>."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-1552/"
@@ -49976,7 +50042,7 @@
     },
     {
       "id": "CG-1616",
-      "topic": "Definitions also take bare non-count NPs",
+      "topic": "Bare non-count NPs and definite descriptions in definitions",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -49985,8 +50051,8 @@
         "page": 403
       },
       "claim": "CGEL says that in definitions both predicand and predicative complement are indefinite NPs. It specifies either a singular NP with the indefinite article or a bare plural.",
-      "finding": "Bare non-count NPs also serve as definiendum and definiens, as in <i>Sleet is rain mixed with snow</i>. The list leaves them out.",
-      "proposed_wording": "Change the list to \"a singular NP determined by <i>a</i>, a bare plural, or a bare non-count NP\".",
+      "finding": "In <i>Sleet is rain mixed with snow</i>, both the expression being defined and its definition are bare non-count NPs. The two sides needn’t have the same form. In <i>Mediation is the process of acting as a go-between, or guide</i>, the predicand is again bare, but the predicative complement is definite. The sentence can serve as a definition. Whether it illustrates the particular use of specifying <i>be</i> in [8] is a further question.",
+      "proposed_wording": "Include bare non-count NPs among the indefinite NPs in definitions. Compare definitions with a definite predicative complement, leaving open whether these belong to the same subtype of specifying <i>be</i>.",
       "related": "p. 403 §8.3(c) [8] and preceding text",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -50010,6 +50076,22 @@
           "example": "<i>Gross national saving is a nation's total income minus its consumption</i>",
           "establishes": "A bare noncount NP can serve as the predicand in a definition.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, Baby edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text HXH, sentence 1513",
+          "example": "<i>MEDIATION is the process of acting as a go-between, or guide.</i>",
+          "establishes": "A bare non-count predicand is paired with a definite description. The form of the complement is clear even if the analysis of <i>be</i> is open."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text BLW, sentence 1134",
+          "example": "<i>Adolescence is the process of growing up.</i>",
+          "establishes": "Here too the complement begins with <i>the</i>."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-1616/"
@@ -57978,8 +58060,8 @@
     },
     {
       "id": "CG-1876",
-      "topic": "Many region names not ending in ·ia are strong",
-      "assessment": "Correction",
+      "topic": "Strong region names without <i>·ia</i> and the two forms of <i>Crimea</i>",
+      "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
         "chapter": 5,
@@ -57987,8 +58069,8 @@
         "page": "517–518"
       },
       "claim": "Names in the categories of [3ii–vi] are said to be normally weak. Region names formed from Latinate proper nouns in <i>·ia</i> are given as the strong exception.",
-      "finding": "Many region names without <i>·ia</i> are strong: <i>Jutland</i>, <i>Lapland</i>, <i>Kashmir</i>, <i>Flanders</i>, <i>Normandy</i>, <i>Provence</i>, and <i>Tuscany</i>. The label in [3ii] is ‘geographically defined regions’, but the historical regions can't be set aside on that ground, because CGEL's own <i>Transylvania</i> is one.",
-      "proposed_wording": "Say that region names are often strong, whether or not they end in <i>·ia</i> (<i>Siberia</i>, <i>Lapland</i>, <i>Normandy</i>), and that others, such as <i>the Crimea</i> and <i>the Ruhr</i>, are weak.",
+      "finding": "Many region names without <i>·ia</i> are strong, including <i>Jutland</i>, <i>Lapland</i>, <i>Kashmir</i>, <i>Flanders</i>, <i>Normandy</i>, <i>Provence</i> and <i>Tuscany</i>. Historical regions count here, since CGEL itself includes <i>Transylvania</i>. And the same name can occur both ways. Alongside <i>the Crimea</i> in [3ii] we find bare <i>Crimea</i> even in a phrase giving the geographical origin of a wine.",
+      "proposed_wording": "Say that many region names are strong, whether or not they end in <i>·ia</i>. Some, such as <i>the Ruhr</i>, are normally weak. Both <i>Crimea</i> and <i>the Crimea</i> occur.",
       "related": "pp. 517–518 §20.2.1 [3ii–vi] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -58038,6 +58120,22 @@
           "example": "<i>the western marshlands of Tuscany</i>",
           "establishes": "<i>Tuscany</i> is a strong region name that doesn’t end in <i>·ia</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text BNP, sentence 1233",
+          "example": "<i>bottles of sweet red sparkling stuff from Crimea</i>",
+          "establishes": "The name is a complete NP without an article in a phrase of geographical origin."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text B1X, sentence 90",
+          "example": "<i>a year later he was in the Crimea</i>",
+          "establishes": "The name takes the definite article here, as in [3ii]."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-1876/"
@@ -78304,7 +78402,7 @@
     },
     {
       "id": "CG-2485",
-      "topic": "Or-coordinated unless phrases are acceptable",
+      "topic": "Repeating <i>unless</i> with <i>and</i> and <i>or</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -78313,8 +78411,8 @@
         "page": 756
       },
       "claim": "CGEL says <i>unless</i> can't replace <i>if not</i> in [55vi], because the two <i>unless</i> phrases can't be coordinated with <i>and</i> and the coordination has to be within the complement. It compares <i>except Kim and except Pat</i>.",
-      "finding": "This holds for <i>and</i>, but <i>or</i>-coordinated <i>unless</i> phrases are acceptable: <i>You can't enter unless you have a ticket or unless a member signs you in</i>. On the reading of [55vi] where it takes both failures to stop them paying, the <i>unless</i> counterpart has <i>or</i>: <i>They won't be able to pay the mortgage unless Philip finds a better job or unless Paula gets a substantial pay-rise</i>. So on that reading there's an <i>unless</i> counterpart that keeps two separate phrases, with <i>or</i> for <i>and</i>, and the coordination doesn't have to go inside the complement. Iatridou and Brennan independently noted that <i>unless</i> phrases seem to allow coordination with <i>or</i>, as reported in von Fintel (1994: 177), who leaves the judgment open.",
-      "proposed_wording": "Restrict the claim to <i>and</i>-coordination, and note that [55vi] has a counterpart with <i>or</i>-coordinated <i>unless</i> phrases on the reading where both failures are needed.",
+      "finding": "Two questions arise. Which connective preserves the intended meaning, and can the speaker repeat <i>unless</i>? On the reading where it takes both failures to prevent payment, [55vi] has the counterpart <i>They won’t be able to pay the mortgage unless Philip finds a better job or unless Paula gets a substantial pay-rise</i>. Repetition with <i>and</i> also occurs. One speaker says that jogging will do you no good unless you’re fit for it and unless the conditions are right. Here both requirements must be met. The two phrases may be separate adjuncts to the same clause. Von Fintel (1994, p. 177) reports Iatridou’s and Brennan’s observation about <i>or</i> and leaves the judgement open.",
+      "proposed_wording": "Retain the star on the particular substitution for [55vi]. Distinguish the choice of connective from the possibility of repeating <i>unless</i>. Repetition occurs with <i>or</i> for alternative exceptions and with <i>and</i> where two requirements must both be met.",
       "related": "p. 756 §14.3 [55vi] and discussion; CG-2484",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -78338,6 +78436,22 @@
           "example": "<i>I will leave at eight unless Bill calls soon or unless there is going to be free beer.</i>",
           "establishes": "Von Fintel reports Iatridou's and Brennan's observation but questions the status of the example and suggests that <i>or</i> may be epistemic.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text G4G, sentence 124",
+          "example": "<i>unless you're in the right condition to do jogging and unless you've got the right conditions to jog</i>",
+          "establishes": "The speaker gives two requirements for jogging to be beneficial. Both adjuncts have overt <i>unless</i>."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, written, Slate",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "written_1/journal/slate/51/ArticleIP_33771.txt",
+          "example": "<i>Don't serve Grolsch unless you know people will consider it exotic, or unless you've invited me.</i>",
+          "establishes": "The two <i>unless</i> phrases give alternative exceptions to a single directive."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-2485/"
@@ -79109,7 +79223,7 @@
     },
     {
       "id": "CG-2502",
-      "topic": "No matter if occurs, though if is said to be excluded",
+      "topic": "<i>No matter if</i> and <i>regardless of if … or not</i>",
       "assessment": "Correction",
       "reviewed": false,
       "cgel": {
@@ -79118,9 +79232,9 @@
         "page": 763
       },
       "claim": "CGEL says <i>if</i> is excluded from the governed construction as well as the ungoverned one. It attributes this to the general rule that <i>whether</i> is normally required in closed interrogatives that are complement of a preposition.",
-      "finding": "<i>No matter if</i> is common, especially in informal style: <i>No matter if it rains, we're going</i>; <i>no matter if you're rich or poor</i>. The prepositional rule accounts for the heads that take <i>of</i>, but not for <i>no matter</i>, which takes the clause directly. Its acceptance of <i>if</i> also bears on whether it has been reanalysed as a preposition.",
-      "proposed_wording": "Restrict the exclusion of <i>if</i> to the heads that take <i>of</i>, and note <i>no matter if</i> as an informal alternant of <i>no matter whether</i>.",
-      "related": "p. 763 §14.6.2 second paragraph after [76]; p. 761 §14.6.1 [72] and discussion",
+      "finding": "<i>No matter if</i> occurs alongside <i>no matter whether</i>. An exclusion covering all the heads that take <i>of</i> would also miss uses such as <i>regardless of if they work or not</i> in informal writing.",
+      "proposed_wording": "With <i>regardless of</i>, <i>whether</i> is the usual choice. Informal writing also has <i>regardless of if … or not</i>. Retain <i>no matter if</i> as an informal alternative to <i>no matter whether</i>.",
+      "related": "p. 763 §14.6.2 after [76], p. 761 §14.6.1 [72], p. 974 [12] and n. 9. See CG-2496 and CG-0330.",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
@@ -79130,8 +79244,40 @@
           "role": "Constructed control",
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
-          "example": "<i>No matter if it rains, we're going.</i> / *<i>Regardless of if it rains, we're going.</i>",
-          "establishes": "<i>If</i> is possible after <i>no matter</i> but not after heads taking <i>of</i>.",
+          "example": "<i>No matter if it rains, we're going.</i> / <i>Regardless of whether it rains, we're going.</i>",
+          "establishes": "The clause follows <i>no matter</i> directly. With <i>regardless</i> the preposition <i>of</i> intervenes. The alternative with <i>if</i> after <i>of</i> is illustrated below.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text CL1, sentence 567",
+          "example": "<i>no matter if he's black, white, pink or yellow</i>",
+          "establishes": "Several alternatives are made explicit after <i>no matter if</i>."
+        },
+        {
+          "role": "Attestation",
+          "source": "The Archdruid Report, comments on “Salvaging Energy”",
+          "url": "http://thearchdruidreport.blogspot.com/2011/07/salvaging-energy.html",
+          "locator": "Discussion of repairable equipment, archived sentence 926 (July 2016 web collection)",
+          "establishes": "The writer says that some items have no value either way. After <i>regardless of</i>, an <i>if</i>-clause ending in <i>or not</i> gives the alternatives."
+        },
+        {
+          "role": "Attestation",
+          "source": "Kaushik Dhamodaran, Accessibility, Security, and Privacy: A Comparative Analysis of NVDA and Chrome Addon Ecosystems. Royal Holloway, University of London",
+          "url": "https://www.royalholloway.ac.uk/research-and-education/subjects/information-security/research/explore-our-research/isg-technical-reports/",
+          "locator": "RHUL-ISG-2024-2, §6.3.1, paragraph before Figure 20",
+          "example": "<i>every other addon can be installed regardless of if they work or not</i>",
+          "establishes": "The two alternatives are that the add-ons work and that they don’t. The installation is possible in either case."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 974 [12] and n. 9",
+          "example": "<i>It depends on [whether/∗if we have enough time left].</i>",
+          "establishes": "The note acknowledges occasional examples of interrogative <i>if</i> after a preposition and judges them marginal at best.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -84894,7 +85040,7 @@
     },
     {
       "id": "CG-2707",
-      "topic": "<i>Very</i> modifies determinatives as well as adjectives and adverbs",
+      "topic": "<i>Very</i> also modifies degree determinatives and a few PPs",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -84903,9 +85049,9 @@
         "page": 722
       },
       "claim": "CGEL says <i>very</i> \"modifies adjectives and adverbs but not verbs\", which is why <i>much</i> takes its place with verbs.",
-      "finding": "CGEL classes <i>many</i>, <i>much</i>, <i>few</i>, and <i>little</i> as degree determinatives (p. 356 [5xii], p. 393 §7.11), and <i>very</i> modifies them: <i>very much</i> in this same paragraph, <i>very little</i> on p. 723, <i>very many</i> on p. 921, and <i>very few</i>. So 'adjectives and adverbs' is incomplete. Quirk et al. (1985: 385) already include <i>very</i> among the degree adverbs that can modify <i>many</i> and <i>much</i>.",
-      "proposed_wording": "<i>Very</i> modifies adjectives, adverbs, and the degree determinatives <i>many</i>, <i>much</i>, <i>few</i>, and <i>little</i>, but not verbs.",
-      "related": "p. 722 §11(b), second paragraph after [10]",
+      "finding": "CGEL classes <i>many</i>, <i>much</i>, <i>few</i> and <i>little</i> as degree determinatives (pp. 356, 393). Compare <i>very much</i> in this paragraph, <i>very little</i> on p. 723, <i>very many</i> on p. 921 and <i>very few</i>. Quirk et al. (1985, p. 385) also include <i>very</i> among the degree adverbs modifying <i>many</i> and <i>much</i>. CGEL itself allows a few PPs on p. 563. Compare <i>very out of date</i>. The resemblance use in <i>very like his father</i> is a different case, since CGEL treats <i>like</i> there as an adjective (p. 608).",
+      "proposed_wording": "Say that <i>very</i> modifies adjectives, adverbs, the degree determinatives <i>many</i>, <i>much</i>, <i>few</i> and <i>little</i>, and a few PPs (p. 563). It doesn’t modify verbs.",
+      "related": "p. 722 §11(b) after [10], p. 563 [2] and discussion, p. 608 [14]. Compare CG-1389 on <i>too</i>.",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
@@ -84955,6 +85101,23 @@
           "example": "<i>Have you seen (very) many houses for sale?</i>",
           "establishes": "The quantifiers Quirk et al. describe as taking degree adverbs such as <i>very</i> include <i>many</i> and <i>much</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 563, discussion of [2]",
+          "example": "<i>modify adjectives and adverbs (and a few PPs)</i>",
+          "establishes": "CGEL explicitly includes a small set of PPs with degree <i>very</i> and <i>too</i>.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text B25, sentence 634",
+          "example": "<i>its facts are now very out of date indeed</i>",
+          "establishes": "<i>Very</i> occurs with the conventional expression <i>out of date</i>. The example leaves the range of other PPs open."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-2707/"
@@ -91779,7 +91942,7 @@
     },
     {
       "id": "CG-2948",
-      "topic": "Interrogative if is also excluded from core complements of nouns like <i>question</i> and <i>test</i>",
+      "topic": "<i>Whether</i> and <i>if</i> after the noun <i>question</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -91788,9 +91951,9 @@
         "page": "973–974"
       },
       "claim": "Section 5.2 lists six environments where only <i>whether</i> is permitted. They include the complement of <i>be</i> and a supplement to an NP, but not the core complement of a noun.",
-      "finding": "The finite core complements of <i>test</i> and <i>rulings</i> in [34ii] and [34iii] don't accept <i>if</i> either. Compare <i>the test whether damped fires are really alight</i> with <i>*the test if damped fires are really alight</i>, and <i>rulings whether cargo should be confiscated</i> with <i>*rulings if cargo should be confiscated</i>. Quirk et al. (1985: 1054) already exclude noun complements by restricting interrogative <i>if</i>-clauses to complements of verbs and adjectives. The restriction parallels (e), where the clause specifies the content of a question noun. It doesn't extend to <i>I've no idea if he'll come</i>, where CGEL treats <i>have no idea</i> as a verbal idiom (p. 978 [25]).",
-      "proposed_wording": "Add the core complement of nouns like <i>question</i>, <i>test</i>, and <i>ruling</i> to the whether-only environments, e.g. <i>the question whether/*if he intends to build any new towns</i>.",
-      "related": "p. 974 §5.2(e) [11]; p. 980 §5.3.1(g) [33]–[34]",
+      "finding": "The section on <i>whether</i> and <i>if</i> leaves core complements of nouns unmentioned. After <i>question</i>, <i>whether</i> is usual. In one example the NP headed by <i>question</i> is object of <i>explores</i>. The <i>if</i>-clause that follows <i>question</i> appears to give its content. Its status as core complement or supplement remains uncertain.",
+      "proposed_wording": "Discuss core complements of nouns alongside [11]. Give <i>whether</i> as the usual choice after <i>question</i> and retain the commentary’s judgements on substituting <i>if</i> in [34ii–iii]. Leave open how far interrogative <i>if</i> is possible in this construction.",
+      "related": "p. 974 §5.2(d–e) [10–11], p. 978 [25], p. 980 §5.3.1(g) [33–34] and [37i]",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
@@ -91809,9 +91972,9 @@
           "role": "Constructed control",
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
-          "locator": "p. 980 [34ii], [34iii] with if",
+          "locator": "p. 980 [34ii–iii], with if substituted for whether",
           "example": "<i>*The test if damped fires are really alight is to see whether they can burn up when poked.</i> / <i>*rulings if cargo should be confiscated</i>",
-          "establishes": "Substituting <i>if</i> in the core noun complement is unacceptable.",
+          "establishes": "The stars record the commentary’s judgements on these two substitutions. CGEL prints the versions with <i>whether</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -91822,6 +91985,30 @@
           "example": "“complementation of verbs and adjectives”",
           "establishes": "Quirk et al.'s general restriction excludes core complements of nouns, though their example with <i>question</i> illustrates a supplement.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Talkers, Salem Radio Network archive",
+          "url": "http://www.talkers.com/tag/salem-radio-network/",
+          "locator": "Item on a film about the Exodus, archived sentence 1520 (July 2016 web collection)",
+          "establishes": "An <i>if</i>-clause following <i>the fundamental question</i> concerns the evidence for the event. A conditional reading is unlikely. The clause could be integrated into the NP or added as a supplement."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 974 [10–11] and p. 980 [33i], [37i]",
+          "example": "<i>the question whether or not he intends to build any new towns</i>",
+          "establishes": "In [33i] replacing <i>whether</i> alone gives <i>if or not</i>, independently excluded by [10]. A supplement such as [37i] falls under the separate restriction in [11ii].",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, written, biomedical research",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "written_2/technical/biomed/1472-6890-1-4.txt, discussion of cell cycle proteins",
+          "example": "<i>raises the question if it is associated with some other cell cycle proteins</i>",
+          "establishes": "The clause gives the content of the question, though <i>raise the question</i> might function as a verbal unit. Compare the treatment of <i>have no idea</i> on p. 978 [25]."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-2948/"
@@ -92211,7 +92398,7 @@
     },
     {
       "id": "CG-2963",
-      "topic": "The ban on alternative questions holds for <i>doubt</i>, not the whole class",
+      "topic": "<i>Or not</i> after <i>doubt</i> and other dubitatives",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -92220,10 +92407,10 @@
         "page": 983
       },
       "claim": "CGEL says the closed interrogative after the dubitative items can't contain an or-coordination marking an alternative question, and illustrates with <i>doubt</i>.",
-      "finding": "All the examples use the verb <i>doubt</i>, and the explanation on p. 984 concerns <i>doubt</i> alone. With <i>question</i> and <i>questionable</i> the alternative is natural: <i>He questioned whether the measures were necessary or not</i>, <i>It is questionable whether or not this is lawful</i>.",
-      "proposed_wording": "Confine the restriction to <i>doubt</i>, or state the result of testing <i>or not</i> with each item separately.",
-      "related": "p. 983 §5.3.3 after [45]; p. 984 discussion of [46iii]",
-      "semantic_inference": false,
+      "finding": "The examples on p. 983 and the explanation on p. 984 concern <i>doubt</i>. Compare <i>It is questionable whether or not this is lawful</i>. Even affirmative <i>doubt</i> occurs with explicit alternatives, as in <i>Maybe you’re doubting whether you can hear God’s voice or not</i>. Giving both alternatives leaves open whether the speaker inclines towards a negative answer. The case of <i>a man or a woman</i> on p. 983 needs separate treatment.",
+      "proposed_wording": "State the restrictions for each dubitative separately. Record <i>whether … or not</i> with affirmative <i>doubt</i>, distinguishing a proposition and its negation from two alternatives such as <i>a man or a woman</i>. Keep the judgement on the particular example after [45] separate.",
+      "related": "p. 983 §5.3.3 after [45], p. 984 discussion of [46iii]. Compare CG-2972 on p. 990.",
+      "semantic_inference": true,
       "condition": "Distributional restriction",
       "internal_tension": false,
       "family": "Content clauses and reported speech",
@@ -92245,6 +92432,14 @@
           "example": "“This would explain why we can add <i>or not</i> in [iib] but not [iiib].”",
           "establishes": "The explanation offered covers only <i>doubt</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Joyce Meyer, “Overcome Doubt and Live With Bold Faith”, The Christian Post, 13 July 2013",
+          "url": "https://www.christianpost.com/news/overcome-doubt-and-live-with-bold-faith-141899/",
+          "locator": "Paragraph beginning “Maybe you’re doubting”",
+          "example": "<i>Maybe you're doubting whether you can hear God's voice or not.</i>",
+          "establishes": "Affirmative verbal <i>doubt</i> takes a <i>whether</i> complement with clause-final <i>or not</i>. This example has the progressive, unlike CGEL’s simple present."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-2963/"
@@ -92572,9 +92767,9 @@
         "page": 990
       },
       "claim": "CGEL says the ungoverned conditional, like all subordinate closed interrogatives, allows <i>or not</i> to follow <i>whether</i>, as in [64].",
-      "finding": "This holds only when the alternatives are a proposition and its negation. When an or-coordination already supplies two other alternatives, as in [63i], adding <i>or not</i> is excluded on that reading: *<i>They will attend the meeting whether or not it is in Paris or in Bonn</i>. The same goes for governed clauses. By CGEL's own account on pp. 983–984, <i>or not</i> is also excluded after <i>doubt</i>. So “all” is too strong, though [64] still shows that the two constructions behave alike.",
-      "proposed_wording": "Restrict the claim to closed interrogatives that express polar-alternative questions, as in [63ii] and [64], and except those governed by <i>doubt</i>.",
-      "related": "p. 990 §5.3.6 [63i], [64] and discussion; pp. 983–984 §5.3.3 [45–46]",
+      "finding": "This holds only when the alternatives are a proposition and its negation. When an or-coordination already supplies two other alternatives, as in [63i], adding <i>or not</i> is excluded on that reading: *<i>They will attend the meeting whether or not it is in Paris or in Bonn</i>. The same goes for governed clauses. CGEL also excludes <i>or not</i> after <i>doubt</i> (pp. 983–984), though this combination is attested (CG-2963). So “all” is too strong, though [64] still shows that the two constructions behave alike.",
+      "proposed_wording": "Restrict the claim to closed interrogatives that express polar-alternative questions, as in [63ii] and [64]. Discuss the evidence for <i>doubt</i> separately (CG-2963).",
+      "related": "p. 990 §5.3.6 [63i], [64] and discussion; pp. 983–984 §5.3.3 [45–46]. See CG-2963.",
       "semantic_inference": false,
       "condition": "Distributional restriction",
       "internal_tension": false,
@@ -92604,7 +92799,7 @@
           "url": null,
           "locator": "p. 983 §5.3.3, after [45]",
           "example": "*<i>I doubt whether he wrote it or not.</i>",
-          "establishes": "CGEL itself excludes an alternative-question or-coordination after <i>doubt</i>, so <i>or not</i> isn't available in all subordinate closed interrogatives.",
+          "establishes": "This is CGEL’s judgement on the example. For an attested <i>whether … or not</i> complement of affirmative <i>doubt</i>, see CG-2963.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         }
       ],
@@ -109495,7 +109690,7 @@
     },
     {
       "id": "CG-3517",
-      "topic": "<i>Either X or Y or both</i> explicitly allows X and Y together",
+      "topic": "<i>Either X or Y or both</i> and the judgement on <i>either … and/or</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -109504,9 +109699,9 @@
         "page": 1307
       },
       "claim": "Note 27 illustrates “an explicitly inclusive <i>either</i>” with one attested example containing <i>and/or</i>, which it describes as “surely ungrammatical”.",
-      "finding": "The attested <i>either X or Y or both</i> is a fully grammatical way to allow X and Y together. A reader who has only the starred example could take allowing both to be the problem, when the problem is <i>either</i> with <i>and/or</i>. The pattern doesn't show that <i>either</i> itself is inclusive, since <i>or both</i> can be a third alternative that excludes the other two (p. 898).",
-      "proposed_wording": "Add that <i>either X or Y or both</i> is a fully grammatical way to allow both possibilities together. Say that the starred example fails because <i>either</i> is paired with <i>and/or</i>.",
-      "related": "p. 1307 §2.3, Either and the exclusiveness implicature, note 27",
+      "finding": "<i>Either X or Y or both</i> allows X and Y together. In note 27 <i>of</i> can govern both coordinates, given the placement illustrated in [44]. The combination <i>either … and/or</i> also occurs with short parallel coordinates. Its acceptability remains open.",
+      "proposed_wording": "Give <i>either X or Y or both</i> as a grammatical way of allowing both possibilities. Keep the judgement on the cited example in note 27 separate from any explanation of it. Cross-refer to [44] for the possible position of <i>either</i>.",
+      "related": "p. 1307 §2.3, n. 27 and [44i], p. 898 [2]",
       "semantic_inference": true,
       "condition": "None",
       "internal_tension": false,
@@ -109529,6 +109724,40 @@
           "example": "Various covariates have been shown to affect <i>either beta cell function or insulin sensitivity or both</i>.",
           "establishes": "The sentence explicitly allows an effect on both variables.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 1307 [44ia] and n. 27",
+          "example": "<i>This was made clear both to [the men] [and their employers].</i>",
+          "establishes": "Here <i>both</i> precedes the preposition governing two coordinated NPs. In note 27 the corresponding reading is <i>either of [materials and components …] [and/or final goods …]</i>.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 898 [2] and discussion",
+          "example": "<i>Would you like cheese, fruit, or both?</i>",
+          "establishes": "The third alternative can be distinguished from cheese alone and fruit alone. Allowing both possibilities together therefore leaves the contribution of <i>either</i> open.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text CE8, sentence 1489",
+          "example": "<i>either a local income tax and/or a local sales tax</i>",
+          "establishes": "The two coordinates are short parallel NPs. The pairing recurs independently of the placement of <i>of</i> in note 27."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, written, biomedical research",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "written_2/technical/biomed/1471-2210-1-7.txt, line 526",
+          "example": "<i>either prime and/or trigger the microglia</i>",
+          "establishes": "The verbs share a direct object. This is a further instance of the pairing with short parallel coordinates."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-3517/"
@@ -128874,7 +129103,7 @@
     },
     {
       "id": "CG-4164",
-      "topic": "Baseball <i>fly</i> has the regular preterite <i>flied</i>",
+      "topic": "Baseball <i>fly</i> has both <i>flied out</i> and <i>flew out</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -128883,8 +129112,8 @@
         "page": 1607
       },
       "claim": "Class 3g lists <i>fly</i> with the forms <i>flew</i> and <i>flown</i>.",
-      "finding": "The baseball verb <i>fly</i> \"hit a fly ball\" is regular: <i>He flied out to center</i>. The American Heritage Dictionary treats it as a sense of <i>fly</i>¹ with its own inflection. CGEL makes a comparable split on p. 1601 between irregular <i>cost</i>1 and regular <i>cost</i>2.",
-      "proposed_wording": "Add a note that <i>fly</i> in the baseball sense \"hit a fly ball\" is regular: <i>flied</i>.",
+      "finding": "In baseball reporting the regular preterite <i>flied</i> occurs alongside <i>flew</i>. Compare <i>Blackmon flied out to center</i> and <i>Jose Tabata flew out to center field</i>. Both report what happened to a batter. The American Heritage Dictionary lists <i>flied</i> as both preterite and past participle for this sense of <i>fly</i>. The reports illustrate only the preterite.",
+      "proposed_wording": "Add the regular preterite <i>flied</i> for the baseball sense “hit a fly ball”. Note that <i>flew out</i> also occurs in accounts of a batter making an out on a fly ball.",
       "related": "p. 1607 §5.3.3 Class 3g [52]; p. 1601 §5.3.1 Class 1c, on <i>cost</i>",
       "semantic_inference": true,
       "condition": "None",
@@ -128906,7 +129135,23 @@
           "url": "https://ahdictionary.com/word/search.html?q=fly",
           "locator": "fly¹, intransitive verb sense 7",
           "example": "<i>past tense and past participle</i> <i>flied</i> (flīd) Baseball To hit a fly ball.",
-          "establishes": "The baseball verb fly has the regular preterite and past participle flied."
+          "establishes": "The dictionary records <i>flied</i> as both preterite and past participle in this sense."
+        },
+        {
+          "role": "Attestation",
+          "source": "“Chatwood Leads Rockies Past Giants 10-2”, CBS San Francisco, 18 May 2013",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/chatwood-leads-rockies-past-giants-10-2/",
+          "locator": "Report of the fourth inning",
+          "example": "<i>Blackmon flied out to center</i>",
+          "establishes": "The regular preterite describes a batter making an out on a fly ball."
+        },
+        {
+          "role": "Attestation",
+          "source": "Associated Press, “Oswalt’s gem propels Astros to sweep of Pirates”, MySA, 8 July 2010",
+          "url": "https://www.mysanantonio.com/sports/article/oswalt-s-gem-propels-astros-to-sweep-of-pirates-784731.php",
+          "locator": "Report of Tabata’s out before McCutchen tried to steal second",
+          "example": "<i>Jose Tabata flew out to center field</i>",
+          "establishes": "The irregular preterite occurs in the same baseball construction, again with the destination given."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-4164/"
@@ -149197,19 +149442,19 @@
     },
     {
       "id": "CG-4833",
-      "topic": "Perception could allows a single actualized event with a plain-form non-finite complement",
-      "assessment": "Correction",
+      "topic": "Perception <i>could</i> with a plain-form complement reporting one event",
+      "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
         "chapter": 3,
         "section": "9.8.1",
         "page": 197
       },
-      "claim": "CGEL says imperfective <i>rattling</i> in [47vi] can't be replaced by perfective <i>rattle</i>. It stars <i>Last night I could hear the clock strike two</i>.",
-      "finding": "With perception verbs, <i>could</i> does occur with a plain-form non-finite complement for a single actualized event. CGEL itself cites <i>I could feel the hair stand up on the back of my neck</i> on p. 479, where it questions only the genitive later in the sentence. <i>I could feel my knees collapse</i> and <i>I could feel my heart sink</i> are similar. The ∗ is too strong for perception <i>could</i>.",
-      "proposed_wording": "Remove the ∗ from <i>could hear the clock strike two</i>, or mark it %. Note that actualized-ability <i>could</i> with perception verbs can take a plain-form complement for a completed event.",
+      "claim": "CGEL says affirmative <i>could</i> is normally excluded with a single actualised situation viewed perfectively. It rejects substituting <i>rattle</i> for <i>rattling</i> in [47vi] and stars <i>Last night I could hear the clock strike two</i>.",
+      "finding": "In <i>As Ramsay reached it, he could hear the draw-bar within click into place</i>, the click is a single event with a clear endpoint. With singular <i>the draw-bar</i>, the present tense would be <i>clicks</i>. The plain form <i>click</i> presents the whole event, though the ability to hear it can be viewed as a state. Compare <i>I could feel my knees collapse</i>. CGEL itself cites <i>I could feel the hair stand up</i> on p. 479, where the judgement concerns genitive marking later in the sentence.",
+      "proposed_wording": "Allow for cases where <i>could hear</i> or <i>could feel</i> takes a plain-form complement reporting a single actual event. Keep the judgement on the particular clock example separate. These attestations don’t settle its acceptability or establish variation between speakers.",
       "related": "p. 197 §9.8.1 [47vi], [48] and discussion; p. 479 Ch. 5 §16.6, fn 65; p. 1237 Ch. 14 §5.4",
-      "semantic_inference": false,
+      "semantic_inference": true,
       "condition": "Distributional restriction",
       "internal_tension": true,
       "family": "The verb",
@@ -149230,6 +149475,14 @@
           "locator": "written_1/journal/slate/41/ArticleIP_3072.txt",
           "example": "<i>I could feel my knees collapse and then nothing</i>",
           "establishes": "Could feel takes a bare infinitive describing a single collapse that actually occurred."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text CD8, sentence 563, following 562",
+          "example": "<i>As Ramsay reached it, he could hear the draw-bar within click into place.</i>",
+          "establishes": "The preceding sentence describes someone slamming a door shut. The time clause locates the perception, and <i>into place</i> supplies the endpoint of the event."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-4833/"
@@ -151910,7 +152163,7 @@
     },
     {
       "id": "CG-4941",
-      "topic": "The motion/state tendency in footnote 49 has clear exceptions",
+      "topic": "Particle-first order with stative <i>keep on</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -151919,8 +152172,8 @@
         "page": 286
       },
       "claim": "Footnote 49 notes a tendency for locative intransitive prepositions to precede the object with verbs of motion rather than state. It stars <i>kept on her hat</i> and <i>left down the curtains</i>.",
-      "finding": "CGEL calls this only a tendency, but stative uses with the particle first aren't hard to find: <i>He held up a banner</i>, <i>The barrier kept out the sea</i>. CGEL itself describes braces as straps for holding up trousers (p. 341). Footnote 47 itself gives <i>leave behind</i> as a particle combination, and particles are defined as able to precede the object. So <i>keep</i> and <i>leave</i> don't resist the order as such. The stars in the note belong to particular combinations, such as <i>keep on</i> and <i>leave down</i>.",
-      "proposed_wording": "Keep the tendency, but add that some stative combinations allow the particle first, such as <i>keep out</i> and <i>hold up</i>.",
+      "finding": "CGEL describes a tendency. Even with <i>keep on</i> and the very noun used in the footnote, a full NP can follow the particle. In <i>He had kept on his hat</i> the next sentence describes how the hat sits on his head. Compare <i>kept on her fingerless gloves against the cold</i>. Both describe continued wearing. The hat example has a perfect where CGEL has a preterite, and neither example tests <i>left down the curtains</i>.",
+      "proposed_wording": "Keep the motion–state tendency. Note that stative <i>keep</i> allows <i>on</i> before a full NP in some contexts, as in <i>He had kept on his hat</i>. Leave the judgement on the particular preterite example open.",
       "related": "p. 286 n. 49; p. 281 n. 47; p. 280 §6.2; p. 341",
       "semantic_inference": true,
       "condition": "Distributional restriction",
@@ -151942,7 +152195,7 @@
           "url": null,
           "locator": "stative verbs with the particle first",
           "example": "<i>He held up a banner.</i> / <i>The barrier kept out the sea.</i>",
-          "establishes": "Particle-first order is natural with stative verbs.",
+          "establishes": "These examples use other particles with stative verbs. Neither tests the order with <i>keep on</i> directly.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -151953,6 +152206,22 @@
           "example": "<i>hold up the massive stone</i>",
           "establishes": "The locative particle <i>up</i> can precede the object of <i>hold</i> meaning ‘support in position’.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text FSP, sentence 2265, with 2266 for context",
+          "example": "<i>He had kept on his hat.</i>",
+          "establishes": "The following sentence describes the hat on the wearer’s head. The full NP follows <i>on</i>."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text HGF, sentence 521",
+          "example": "<i>kept on her fingerless gloves against the cold</i>",
+          "establishes": "The particle precedes another full NP denoting something the subject continues to wear."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-4941/"
@@ -160292,7 +160561,7 @@
     },
     {
       "id": "CG-5262",
-      "topic": "Kin terms also serve as appellations",
+      "topic": "Kin terms as appellations before given names",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -160301,10 +160570,10 @@
         "page": 519
       },
       "claim": "Appellations express the status of the individual, and the kinds listed are rank, office, academic status and the default set <i>Mr</i>, <i>Ms</i>, <i>Mrs</i>, <i>Miss</i>, <i>Master</i>.",
-      "finding": "Kin terms combine with given names in the same way: <i>Aunt Jane</i>, <i>Uncle Fred</i>, <i>Cousin Jack</i>. They express a family relation, to the speaker or to someone whose point of view the speaker takes, rather than a status, and they connect with the kin-term names on p. 518. CGEL uses one itself in <i>Uncle Oswald</i> (p. 1066 [22i]). Zwicky (1974: 793–794) already distinguishes kin titles and notes that speakers differ as to which ones combine with given names or surnames.",
-      "proposed_wording": "Add kin appellations (<i>Aunt</i>, <i>Uncle</i>, <i>Cousin</i>, <i>Grandma</i>) to the inventory, noting that they express a family relation rather than status.",
+      "finding": "Kin terms combine with given names in <i>Aunt Jane</i>, <i>Uncle Fred</i> and <i>Cousin Jack</i>. CGEL itself has <i>Uncle Oswald</i> (p. 1066 [22i]). The appellation needn’t assert the corresponding relationship. In one novel the speaker calls a woman <i>Aunt Alice</i> but explains that she and the speaker’s mother are distant cousins. Zwicky (1974, pp. 793–794) distinguishes kin titles and notes variation in which ones combine with given names or surnames.",
+      "proposed_wording": "Add kin appellations such as <i>Aunt</i>, <i>Uncle</i>, <i>Cousin</i> and <i>Grandma</i>. They typically indicate a family relationship, but a form such as <i>Aunt Alice</i> can also be a conventional way of referring to someone who isn’t the speaker’s aunt.",
       "related": "p. 519 §20.2.2 Appellations; p. 518 Simple heads",
-      "semantic_inference": false,
+      "semantic_inference": true,
       "condition": "None",
       "internal_tension": false,
       "family": "Definiteness, reference and names",
@@ -160335,6 +160604,14 @@
           "example": "<i>aunt</i>, <i>uncle</i>, <i>grandmother</i>, <i>grandfather</i>",
           "establishes": "In Zwicky's usage, <i>aunt</i> and <i>uncle</i> combine only with given names and <i>grandmother</i> and <i>grandfather</i> only with surnames.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, Baby edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text CFY, sentences 375–380, especially 378–380",
+          "example": "<i>Mam and Aunt Alice are cousins twice removed, so to speak.</i>",
+          "establishes": "The speaker has just denied that the woman is really an aunt, explaining the form of address with <i>We call them that</i>. The subsequent reference still includes <i>Aunt</i>."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-5262/"
@@ -177646,7 +177923,7 @@
     },
     {
       "id": "CG-5858",
-      "topic": "Imprecative retorts convey emphatic denial",
+      "topic": "Emphatic rejection in <i>Like hell you will!</i> and <i>Like hell you don’t!</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -177655,9 +177932,9 @@
         "page": 924
       },
       "claim": "CGEL describes the imprecative retort only by its form: an expletive, a personal pronoun subject, and an auxiliary with anaphoric ellipsis of the complement.",
-      "finding": "The meaning isn't stated. <i>Like hell you will!</i> conveys <i>you will not</i>, a positive form with negative force. That emphatic denial is what sets the retort apart from the other exclamations in §8.3.",
-      "proposed_wording": "Add that the retort emphatically denies or rejects the previous speaker's proposition, despite its positive form.",
-      "related": "p. 924 §8.3(d) [19]",
+      "finding": "The retort emphatically rejects what has been put forward. It can echo the polarity of a positive or a negative clause. The negation need not be expressed in the same way in the two turns.",
+      "proposed_wording": "Add a negative exchange beside [19], e.g. <i>I don’t understand.</i> / <i>Like hell you don’t!</i> The respondent emphatically rejects the claim to lack understanding.",
+      "related": "p. 924 §8.3(d) [19]. For subject choice see CG-0311 and for ellipsis see CG-2841.",
       "semantic_inference": true,
       "condition": "None",
       "internal_tension": false,
@@ -177671,6 +177948,22 @@
           "example": "A: <i>I’ll invite them round for dinner.</i> B: <i>Like hell you will!</i>",
           "establishes": "B rejects A's statement; the force is negative though no negator is present.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text GW0, sentences 2248–2249",
+          "example": "<i>I don't understand.</i> / <i>Like hell you don't.</i>",
+          "establishes": "Both clauses are negative. The second speaker maintains that the first does understand."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text JY1, sentences 1368–1369",
+          "example": "<i>That's none of your business!</i> / <i>Like hell it isn't!</i>",
+          "establishes": "The first speaker uses <i>none</i>. The respondent uses <i>isn’t</i> to reject the claim while retaining negative polarity."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-5858/"
@@ -181487,8 +181780,8 @@
     },
     {
       "id": "CG-6005",
-      "topic": "Obligatory Type iii in [19ii] reflects the adjective chief",
-      "assessment": "Extension",
+      "topic": "Why must <i>chief</i> accompany <i>among whom</i> in [19ii]?",
+      "assessment": "Open",
       "reviewed": false,
       "cgel": {
         "chapter": 12,
@@ -181496,8 +181789,8 @@
         "page": 1042
       },
       "claim": "CGEL says Type iii percolation is obligatory in [19ii], while [19i] has the less favoured alternant <i>among which sexual attraction is prominent</i>.",
-      "finding": "No reason is given here for the difference, but p. 558 supplies one: predicative <i>chief</i> occurs only in front position with an <i>among(st)</i> phrase, as in <i>Chief among them is the issue of cost</i>. So <i>?the Chancellor was chief among them</i> is odd beside <i>sexual attraction is prominent among them</i>. The obligatoriness is a lexical property of <i>chief</i>, not of Type iii.",
-      "proposed_wording": "Add that the difference follows from <i>chief</i>, whose predicative use is limited to front position with <i>among(st)</i> (p. 558).",
+      "finding": "CGEL gives <i>chief among whom was the Chancellor</i> in [19ii]. Why can’t <i>chief</i> remain after <i>was</i>, as <i>prominent</i> can in the alternative to [19i]? Page 558 notes a minor fronted use of predicative <i>chief</i>. It doesn’t say that fronting is obligatory in ordinary clauses. In fact <i>chief among them</i> can follow <i>were</i> with a plural subject. That leaves the difference between the two supplementary relatives unexplained.",
+      "proposed_wording": "Explain why [19ii] requires the whole adjective phrase to be fronted, whereas [19i] allows fronting of the preposition phrase alone. A general prohibition on predicative <i>chief</i> after <i>be</i> won’t account for the contrast.",
       "related": "p. 1042 §3.2.3 [19i–ii] and final paragraph; p. 558 (Ch. 6)",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -181508,9 +181801,9 @@
           "role": "Constructed control",
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
-          "locator": "constructed",
+          "locator": "Alternative to [19ii], p. 1042",
           "example": "<i>?Several MPs were interviewed, among whom the Chancellor was chief.</i>",
-          "establishes": "The unfronted alternant fails because of <i>chief</i>.",
+          "establishes": "This is the alternative to test against [19ii]. Its status cannot be inferred from an ordinary clause with <i>chief</i> after <i>be</i>.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -181518,9 +181811,26 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "locator": "constructed",
-          "example": "<i>Sexual attraction is prominent among them.</i> / <i>?The Chancellor was chief among them.</i>",
-          "establishes": "<i>Prominent</i> occurs freely as a postverbal predicative; <i>chief</i> in this sense doesn't.",
+          "example": "<i>Sexual attraction is prominent among them.</i> / <i>The Chancellor was chief among them.</i>",
+          "establishes": "These main clauses isolate the position of the adjective. A singular human subject also allows a reading of <i>chief</i> as a role noun.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Internal comparison",
+          "source": "CGEL, ninth printing (2016)",
+          "url": null,
+          "locator": "p. 558 n. 12",
+          "example": "<i>Chief among them is the issue of cost.</i>",
+          "establishes": "The footnote describes a fronted use without saying that it is the only predicative use.",
+          "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text B0R, sentence 657",
+          "example": "<i>were chief among them</i>",
+          "establishes": "The subject coordinates John Cruikshank and his wife. With a plural subject the singular role noun reading is unlikely. The clause is declarative and contains no relative phrase."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-6005/"
@@ -183871,7 +184181,7 @@
     },
     {
       "id": "CG-6097",
-      "topic": "Many, not much, modifies more and fewer before plural count nouns",
+      "topic": "<i>Many more</i>, <i>many fewer</i> and <i>much fewer</i> with plural count nouns",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -183880,8 +184190,8 @@
         "page": 1131
       },
       "claim": "[29i] lists the modifiers of inequality governors, starting with <i>much</i> and <i>far</i>. The text adds that <i>very</i> is replaced by <i>much</i>, as in <i>much bigger</i>.",
-      "finding": "Where <i>more</i> or <i>fewer</i> is determiner to a plural count noun, the degree modifier is <i>many</i>: <i>many more books</i>, <i>many fewer errors</i>, not <i>*much more books</i>. Neither the list nor the note on <i>much</i> records this alternation. Pollard and Sag (1994: 365) already give the <i>many</i>/<i>much</i> alternation with comparative determiners.",
-      "proposed_wording": "After the discussion of [29i], add that <i>many</i> replaces <i>much</i> as modifier of <i>more</i> and <i>fewer</i> before plural count nouns, as in <i>many more books</i>, <i>*much more books</i>.",
+      "finding": "Before plural count nouns, <i>many</i> commonly modifies <i>more</i> and <i>fewer</i>, as in <i>many more ways</i> and <i>many fewer errors</i>. <i>Much fewer</i> is also attested before a plural count noun in speech and writing. The evidence for <i>much more</i> in the corresponding construction is thinner.",
+      "proposed_wording": "Include <i>many</i> in the discussion of [29i] and illustrate <i>many more books</i> and <i>many fewer errors</i>. Record the occurrence of <i>much fewer problems</i>. Treat the status of <i>much more books</i> separately.",
       "related": "p. 1131 §4.4.1 [29i] and discussion",
       "semantic_inference": false,
       "condition": "Distributional restriction",
@@ -183902,8 +184212,8 @@
           "source": "Full extraction pass, 4 December 2026",
           "url": null,
           "locator": "p. 1131 [29i]",
-          "example": "<i>many more books</i> / <i>*much more books</i>; <i>much more money</i> / <i>*many more money</i>",
-          "establishes": "The choice between <i>many</i> and <i>much</i> depends on the noun that <i>more</i> determines.",
+          "example": "<i>many more books</i> / <i>much more money</i>",
+          "establishes": "These illustrate the ordinary choices with plural count and non-count nouns. The comparison leaves the status of <i>much more books</i> open.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
         },
         {
@@ -183941,6 +184251,29 @@
           "example": "<i>many more ways</i>",
           "establishes": "<i>Many</i> modifies <i>more</i> when <i>more</i> is determiner to a plural count noun.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Open American National Corpus, spoken, telephone conversation",
+          "url": "https://anc.org/data/oanc/",
+          "locator": "spoken/telephone/switchboard/22/sw2291-ms98-a-trans.txt, line 44",
+          "example": "<i>rural schools tend to have much fewer problems</i>",
+          "establishes": "The speaker uses <i>much fewer</i> with the plural count noun <i>problems</i>."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text C9A, sentence 916",
+          "example": "<i>much fewer temperature differentials</i>",
+          "establishes": "Here too <i>fewer</i> is followed by a plural count noun. This written occurrence rules out treating all such examples as speech repairs."
+        },
+        {
+          "role": "Attestation",
+          "source": "Clinical HIV Research Unit, Community Advisory Board",
+          "url": "http://www.chru.co.za/About-Us/the-community-advisory-board-cab",
+          "locator": "Discussion of HIV infection among women and men, archived sentence 176 (July 2016 web collection)",
+          "establishes": "The text has <i>much more</i> before the plural noun <i>women</i>, with <i>than men</i> giving the comparison. One such example tells us little about the wider acceptance of the pattern."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-6097/"
@@ -200511,7 +200844,7 @@
     },
     {
       "id": "CG-6713",
-      "topic": "Cleave covers two lexemes with different inflection",
+      "topic": "The preterite <i>clove</i> in the sense “adhere”",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -200520,8 +200853,8 @@
         "page": 1607
       },
       "claim": "CGEL lists <i>cleave</i> in Class 3f and says on p. 1607 that it has <i>cleft</i> as a variant for the preterite and past participle. On p. 1602 it says <i>cleave</i> is usually regular. It treats <i>cleave</i> as a single verb throughout.",
-      "finding": "<i>Cleave</i> “split” and <i>cleave</i> “adhere” are distinct lexemes, and only the first has irregular forms (<i>clove</i>, <i>cleft</i>, <i>cloven</i>). The second is always regular (<i>cleaved</i>), so “usually regular” runs together one verb that varies and one that doesn't. The chapter separates homonyms that differ in inflection elsewhere, as with lie1 and lie2.",
-      "proposed_wording": "Distinguish cleave1 “split” from cleave2 “adhere”, and say that the irregular forms belong to cleave1 only while cleave2 is regular.",
+      "finding": "Distinguish <i>cleave</i> “split” from <i>cleave</i> “adhere”, as the chapter distinguishes the two verbs <i>lie</i>. The first has regular and irregular forms. The second normally has <i>cleaved</i>, but two works of fiction have <i>clove</i> with <i>tongue</i> as subject. They illustrate the same expression. They give us a preterite, leaving open which past participles occur in that sense.",
+      "proposed_wording": "Distinguish the two verbs. For <i>cleave</i> “adhere”, give regular <i>cleaved</i> and note the literary preterite <i>clove</i>, as in <i>her tongue clove to her palate</i>. Treat the past participle separately.",
       "related": "p. 1607 §5.3.3, paragraph before Class 3g; p. 1602 §5.3.1 Class 1g; p. 1606 [51]; p. 1608 §5.3.5 index",
       "semantic_inference": true,
       "condition": "None",
@@ -200534,7 +200867,7 @@
           "url": "https://ahdictionary.com/word/search.html?q=cleave",
           "locator": "s.v. cleave¹ ‘split’ and cleave² ‘adhere’",
           "example": "cleave¹: <i>cleft</i> or <i>cleaved</i> or <i>clove</i>, <i>cleft</i> or <i>cleaved</i> or <i>cloven</i>; cleave²: <i>cleaved</i>, <i>cleaving</i>, <i>cleaves</i>",
-          "establishes": "‘Split’ and ‘adhere’ are separate lexemes, and only ‘split’ has irregular forms. ‘Adhere’ is regular."
+          "establishes": "The dictionary distinguishes the two verbs and lists only regular forms for the second. The attestations below qualify that account of the preterite."
         },
         {
           "role": "Internal comparison",
@@ -200544,6 +200877,30 @@
           "example": "“<i>Lie</i>1 has the meaning of position: <i>lie</i>2 “tell a lie” is regular.”",
           "establishes": "The chapter already separates homonymous verbs that differ in inflection.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, Baby edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text G0S, sentence 827",
+          "example": "<i>her tongue clove to her palate</i>",
+          "establishes": "The tongue sticks to the palate. <i>Clove</i> is the preterite of the verb meaning “adhere”."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text JXU, sentence 995",
+          "example": "<i>her tongue clove to the roof of her mouth</i>",
+          "establishes": "A second work has the same preterite in a closely similar description."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text BP4, sentence 1309",
+          "example": "<i>which cleaved to the belief</i>",
+          "establishes": "The regular preterite occurs with an abstract complement."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-6713/"
@@ -210430,7 +210787,7 @@
     },
     {
       "id": "CG-7102",
-      "topic": "The exclusion of irrealis <i>were</i> in [11] is shown only for factive matrix verbs",
+      "topic": "Backshifted <i>was</i> and the extended uses of <i>were</i>",
       "assessment": "Qualification",
       "reviewed": false,
       "cgel": {
@@ -210439,8 +210796,8 @@
         "page": 152
       },
       "claim": "CGEL says irrealis <i>were</i> can't replace <i>was</i> in a backshifted complement within the scope of a modally remote preterite. It cites <i>If he knew she was/*were too busy</i> and <i>I wish he realised that she was/*were too busy</i>.",
-      "finding": "The test works for <i>know</i> and <i>realise</i>, whose complements are taken to be true, so that no remoteness attaches to them. The rule is stated for the construction as a whole, though, and with non-factive <i>think</i> it's too strong for speakers who accept <i>If I thought it were true, I'd tell you</i>. There the truth of the complement is itself in doubt. The extended uses of <i>were</i> on p. 87 include backshift for some speakers, but p. 152 doesn't refer to them, and none of the examples on p. 87 has a complement clause within a remote conditional.",
-      "proposed_wording": "Limit the statement to complements that aren't themselves in doubt, as with <i>know</i> and <i>realise</i>. Add that some speakers use <i>were</i> after <i>think</i>, as in <i>If I thought it were true, I'd tell you</i>, and refer to §1.7.",
+      "finding": "In <i>If he knew she was too busy</i>, it’s his knowing that is presented as remote. Her being too busy is taken for granted. That distinction survives even if the form of the verb is an imperfect test for it. Page 87 records extended uses of <i>were</i> in backshift for some speakers. Compare <i>If I thought it were true, I’d tell you</i>. A published interview has first-person singular <i>were</i> after <i>knew</i> to refer to the very conversation in progress. A printed quotation alone can’t tell us whether the speaker distinguishes irrealis <i>were</i> from preterite <i>was</i>.",
+      "proposed_wording": "Keep the distinction between modal remoteness in the matrix clause and backshift in the complement. Refer to §1.7 [33] for variation in the use of <i>were</i>. The form alone doesn’t tell us whether the truth of the complement is in doubt.",
       "related": "p. 152 §6.2.1(a) [11] and discussion; p. 87 §1.7 [33]",
       "semantic_inference": true,
       "condition": "Diagnostic only",
@@ -210462,8 +210819,15 @@
           "url": null,
           "locator": "p. 152 §6.2.1(a)",
           "example": "<i>If I thought it were true, I'd tell you.</i>",
-          "establishes": "For some speakers, <i>were</i> is possible in the complement of a non-factive verb in a remote conditional.",
+          "establishes": "For speakers who accept this example, <i>were</i> is possible under <i>think</i> in a remote conditional. The example leaves open what favours it.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "Westword, interview reported in the July 2016 web archive",
+          "url": "http://www.westword.com/news/if-that-dont-beat-al-5053739",
+          "locator": "Article 5053739, archived sentences 88–89",
+          "establishes": "The interviewee requests anonymity. In the ensuing conditional, <i>knew</i> takes a complement with <i>I</i> and <i>were</i> referring to the ongoing interview. The archived text establishes the sequence in print. Transcription, editing and dialectal levelling remain possible."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-7102/"
@@ -226089,7 +226453,7 @@
     },
     {
       "id": "CG-7735",
-      "topic": "On the contrary needs a preceding negative or rejected proposition",
+      "topic": "Correction and contrast with <i>on the contrary</i>",
       "assessment": "Extension",
       "reviewed": false,
       "cgel": {
@@ -226098,8 +226462,8 @@
         "page": 778
       },
       "claim": "[10] lists <i>on the contrary</i> among connectives of addition and comparison. The only restrictions noted on using them concern <i>either</i> and <i>too</i>: their polarity sensitivity in [11] and the need for the similarity to be in the foreground in [12].",
-      "finding": "<i>On the contrary</i> is corrective. It needs a preceding negative or a proposition being rejected, as when a speaker denies what someone has just asserted (p. 1425 [36i]). <i>Kim isn't lazy; on the contrary, she works hard</i> is fine, but <i>#Kim is hard-working; on the contrary, she works long hours</i> isn't.",
-      "proposed_wording": "Note alongside <i>either</i> and <i>too</i> that <i>on the contrary</i> requires a preceding negated or rejected proposition.",
+      "finding": "In a corrective reply, <i>on the contrary</i> introduces a rejection of what the other speaker has put forward, as in [36i] on p. 1425. A speaker can also negate a proposition and then offer a correction. But <i>on the contrary</i> can mark opposition between alternatives joined by <i>or</i>. A writer can ask which of two descriptions fits while leaving both possibilities open.",
+      "proposed_wording": "Distinguish the corrective use across assertions, where a proposition is negated or rejected, from <i>or, on the contrary,</i> introducing a contrasting alternative. In the latter use the first alternative can remain open.",
       "related": "p. 778 §19(b) [10], [11], [12] and discussion; p. 1425 [36i]",
       "semantic_inference": true,
       "condition": "Distributional restriction",
@@ -226112,8 +226476,24 @@
           "url": null,
           "locator": "preceding clause positive vs negative",
           "example": "<i>Kim isn't lazy; on the contrary, she works hard</i> vs <i>#Kim is hard-working; on the contrary, she works long hours</i>",
-          "establishes": "<i>On the contrary</i> needs a negated or rejected proposition before it.",
+          "establishes": "In the first pair the second assertion corrects a view already negated. In the second it merely adds support for the preceding assertion.",
           "note": "Local source (working note, unpublished draft or local copy); not online."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text FTV, sentence 637",
+          "example": "<i>or whether, on the contrary, the question of an ultimate choice</i>",
+          "establishes": "Two <i>whether</i> clauses give opposing alternatives within the scope of <i>irrespective of</i>. The first needn’t be rejected."
+        },
+        {
+          "role": "Attestation",
+          "source": "British National Corpus, XML edition",
+          "url": "https://www.natcorp.ox.ac.uk/",
+          "locator": "text EVJ, sentence 180",
+          "example": "<i>or on the contrary as highly skilled</i>",
+          "establishes": "The writer contrasts two reported descriptions of work within a single sentence."
         }
       ],
       "url": "https://brettreynolds.ca/cgel-commentary/CG-7735/"
